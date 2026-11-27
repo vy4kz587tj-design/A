@@ -23,13 +23,14 @@ PARTS = [
    (PFX+"farinks.pdf",   "Farinks ve özefagus anatomisi",         "sorular_farinks"),
    (PFX+"karin.pdf",     "Karın kasları ve inguinal kanal",       "sorular_karin"),
    (PFX+"agiz.pdf",      "Ağız, damak ve tükürük bezleri",        "sorular_agiz"),
+   (PFX+"kitap_ana.pdf", "Kitap kaynaklı sorular",                "sorular_kitap_ana"),
  ]),
  ("BÖLÜM 2 – HİSTOLOJİ", [
    (PFX+"ozmh.pdf",      "Özefagus ve mide histolojisi",          "sorular_ozmh"),
    (PFX+"bagirsak.pdf",  "İnce ve kalın bağırsak histolojisi",    "sorular_bagirsak"),
    (PFX+"agizhisto.pdf", "Ağız ve bağlantılı yapılar histolojisi","sorular_agizhisto"),
    (PFX+"tukpank.pdf",   "Tükürük bezleri ve pankreas histolojisi","sorular_tukpank"),
-   ("v2_histoprat.pdf", "Histoloji pratik – preparat soruları",   "sorular_histoprat"),
+   (PFX+"histoprat.pdf", "Pratik – preparat soruları",            "sorular_histoprat"),
  ]),
  ("BÖLÜM 3 – TIBBİ BİYOKİMYA", [
    (PFX+"karb.pdf",      "Karbonhidrat metabolizması",            "sorular_karb"),
@@ -41,10 +42,11 @@ PARTS = [
    (PFX+"ricnoc.pdf",    "Rickettsia ve Nocardia",                "sorular_ricnoc"),
    (PFX+"chlamyc.pdf",   "Chlamydia ve Mycoplasma",               "sorular_chlamyc"),
    (PFX+"borlep.pdf",    "Borrelia ve Leptospira",                "sorular_borlep"),
+   (PFX+"kitap_mik.pdf", "Kitap kaynaklı sorular",                "sorular_kitap_mik"),
  ]),
  ("BÖLÜM 5 – ANATOMİ LABORATUVARI", [
-   ("v2_lab.pdf",       "Atlas (maket) soruları",                "sorular_lab"),
-   ("v2_anoprat.pdf",   "Pratik defteri (maket) soruları",       "sorular_anoprat"),
+   (PFX+"lab.pdf",       "Atlas (maket) soruları",                "sorular_lab"),
+   (PFX+"anoprat.pdf",   "Pratik defteri (maket) soruları",       "sorular_anoprat"),
  ]),
 ]
 
@@ -104,11 +106,11 @@ def front(path, toc, totals, FRONT_PAGES):
     c.setFillColorRGB(*BLK); c.setFont("DJ", 13)
     c.drawCentredString(W/2, H-78*mm, "Dönem II  •  Gastrointestinal Sistem ve Metabolizma Ders Kurulu")
     c.setFont("DJB", 15); c.setFillColorRGB(*NAVY)
-    c.drawCentredString(W/2, H-96*mm, "%d soru  •  %d sayfa  •  %d slayt/atlas sayfası" % (totals["q"], totals["p"], totals["slides"]))
+    c.drawCentredString(W/2, H-96*mm, "%d soru  •  %d sayfa  •  soru + ekran görüntüsü düzeni" % (totals["q"], totals["p"]))
     c.setFillColorRGB(*BLK); c.setFont("DJ", 11); y = H-112*mm
-    for ln in ["Tamamı ders slaytlarından ve lab atlasından üretildi",
+    for ln in ["Slaytlar, lab atlası, pratik defterleri ve konu kitaplarından üretildi",
                "Her soruda: doğru cevap, slayttan birebir gerekçe, çeldirici açıklamaları",
-               "Her soruda kaynağın ekran görüntüsü ve kırmızı ok",
+               "Her sorunun altında kaynağın ekran görüntüsü ve kırmızı ok",
                "21/22, 22/23, 23/24 ve 24/25 çıkmış sorularından slaytla örtüşenler işaretli",
                "Bölüm sonlarında cevap anahtarları"]:
         c.drawCentredString(W/2, y, "•  " + ln); y -= 7*mm

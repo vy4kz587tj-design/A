@@ -31,6 +31,6 @@ for key in sys.argv[1:]:
     t0 = time.time()
     print("BASLA", key, flush=True)
     build(src, shuffle_q(M.Q), os.environ.get("PFX","v2_")+"%s.pdf" % key, header, title, rat=M.R, xtag=xt, jq=int(os.environ.get("JQ","80")),
-          imgfilter=(key not in NOFILTER))
+          imgfilter=(key not in NOFILTER), slides=(os.environ.get("SLIDES","1")=="1"))
     print("OK", key, len(M.Q), "soru", round(time.time()-t0), "sn", flush=True)
 print("BITTI", flush=True)

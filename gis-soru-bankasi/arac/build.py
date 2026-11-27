@@ -190,7 +190,7 @@ def _otsu(lum, np_):
         if v>best: best=v; thr=cen[b]
     return thr
 
-def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None, jq=80, imgfilter=True):
+def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None, jq=80, imgfilter=True, slides=True, srclabel=None, pageoff=0):
     import numpy as np
     base=os.path.splitext(os.path.basename(src_pdf))[0]
     wd="r_"+base; os.makedirs(wd, exist_ok=True)
@@ -305,7 +305,8 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
             L=LLp[li]; y=int((L["top"]+L["bottom"])/2*SC); tip=int(L["x0"]*SC)-int(6*SC/2.08); tail=tip-int(30*SC/2.08)
             d.line([tail,y,tip,y],fill=(220,0,0),width=max(2,int(3.2*SC/2.08))); hh=int(6*SC/2.08)
             d.polygon([(tip,y),(tip-hh*2,y-hh),(tip-hh*2,y+hh)],fill=(220,0,0))
-        p=os.path.join(wd,"hl-%03d.jpg"%pg); im.save(p,"JPEG",quality=jq,optimize=True); slide_imgs[pg]=p
+        if slides:
+            p=os.path.join(wd,"hl-%03d.jpg"%pg); im.save(p,"JPEG",quality=jq,optimize=True); slide_imgs[pg]=p
     crops={}
     for idx in range(1,len(questions)+1):
         pg,sent=qline.get(idx,(None,[]))
@@ -332,10 +333,11 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
     c.setFont("DJB",19); y=H/2+30*mm
     for t in title_lines: c.drawCentredString(W/2,y,t); y-=10*mm
     c.setFont("DJ",11)
-    c.drawCentredString(W/2,y-6*mm,"%d soru  •  fosforlu altı çizili slaytlar  •  cevaplar kırmızı okla"%len(questions))
-    c.drawCentredString(W/2,y-14*mm,"Altı çizgi: kırmızı=özne/başlık, lacivert=yüklem, yeşil=nesne, siyah=vurgu  •  Cevap anahtarı sonda")
-    newpage(False); c.setFont("DJB",13); c.drawCentredString(W/2,H/2,"SLAYTLAR"); newpage(False)
-    for pg in range(1,npages+1):
+    c.drawCentredString(W/2,y-6*mm,("%d soru  •  fosforlu altı çizili slaytlar  •  cevaplar kırmızı okla" if slides else "%d soru  •  her sorunun altında slayttan kanıt görüntüsü")%len(questions))
+    c.drawCentredString(W/2,y-14*mm,("Altı çizgi: kırmızı=özne/başlık, lacivert=yüklem, yeşil=nesne, siyah=vurgu  •  Cevap anahtarı sonda" if slides else "Doğru cevap, slayttan gerekçe, çeldirici açıklamaları ve kırmızı oklu kanıt  •  Cevap anahtarı sonda"))
+    if slides:
+        newpage(False); c.setFont("DJB",13); c.drawCentredString(W/2,H/2,"SLAYTLAR"); newpage(False)
+    for pg in (range(1,npages+1) if slides else []):
         if pg not in slide_imgs: continue
         p=slide_imgs[pg]; iw,ih=Image.open(p).size; PW=iw*72.0/DPI; PH=ih*72.0/DPI
         c.setPageSize((PW,PH)); c.drawImage(p,0,0,PW,PH)
@@ -375,7 +377,7 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
         h=sum(it[1] if it[0]=="gap" else (9.0*1.35 if it[0]=="ans" else len(it[1])*it[2]*1.3) for it in B)
         ihp=0.0
         if idx in crops:
-            iw,ihh=Image.open(crops[idx]).size; ihp=min(COLW*ihh/iw,52*mm)
+            iw,ihh=Image.open(crops[idx]).size; ihp=min(COLW*ihh/iw,(52 if slides else 70)*mm)
         h+=(2*mm+ihp if ihp else 0)+2*mm+6.6*mm+5*mm
         if y-h<BOT:
             col+=1
@@ -403,7 +405,7 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
         if ihp: y-=2*mm; c.drawImage(crops[idx],x,y-ihp,COLW,ihp); y-=ihp
         y-=2*mm; bh=6.6*mm; c.setFillColorRGB(*RED); c.roundRect(x,y-bh,COLW,bh,2.2*mm,stroke=0,fill=1)
         c.setFillColorRGB(1,1,1); c.setFont("DJB",7.4)
-        c.drawCentredString(x+COLW/2,y-bh+2.3*mm,("Bu PDF'te sayfa %d – cevap kırmızı okla gösterildi"%sp) if sp else "Slayt %d"%pg)
+        c.drawCentredString(x+COLW/2,y-bh+2.3*mm,("Bu PDF'te sayfa %d – cevap kırmızı okla gösterildi"%sp) if sp else ((srclabel%(pg+pageoff)) if srclabel else "Slayt %d"%pg))
         c.setFillColorRGB(0,0,0); y-=bh+5*mm
     newpage()
     c.setFont("DJB",13); c.drawCentredString(W/2,H-28*mm,"CEVAP ANAHTARI"); colw=(W-36*mm)/6; y=H-42*mm; c.setFont("DJ",9.2); i=0
