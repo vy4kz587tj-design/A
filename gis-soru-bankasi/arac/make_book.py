@@ -29,6 +29,7 @@ PARTS = [
    (PFX+"bagirsak.pdf",  "İnce ve kalın bağırsak histolojisi",    "sorular_bagirsak"),
    (PFX+"agizhisto.pdf", "Ağız ve bağlantılı yapılar histolojisi","sorular_agizhisto"),
    (PFX+"tukpank.pdf",   "Tükürük bezleri ve pankreas histolojisi","sorular_tukpank"),
+   ("v2_histoprat.pdf", "Histoloji pratik – preparat soruları",   "sorular_histoprat"),
  ]),
  ("BÖLÜM 3 – TIBBİ BİYOKİMYA", [
    (PFX+"karb.pdf",      "Karbonhidrat metabolizması",            "sorular_karb"),
@@ -43,6 +44,7 @@ PARTS = [
  ]),
  ("BÖLÜM 5 – ANATOMİ LABORATUVARI", [
    ("v2_lab.pdf",       "Atlas (maket) soruları",                "sorular_lab"),
+   ("v2_anoprat.pdf",   "Pratik defteri (maket) soruları",       "sorular_anoprat"),
  ]),
 ]
 

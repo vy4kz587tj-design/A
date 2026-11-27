@@ -1,7 +1,7 @@
 # GİS Kurulu Soru Bankası
 
-Dönem II Gastrointestinal Sistem ve Metabolizma ders kurulu için, **ders slaytlarından
-ve anatomi lab atlasından** üretilmiş 1127 soruluk bankanın kaynak dosyaları.
+Dönem II Gastrointestinal Sistem ve Metabolizma ders kurulu için, **ders slaytlarından,
+lab atlasından ve pratik defterlerinden** üretilmiş 1289 soruluk bankanın kaynak dosyaları.
 
 ## İçerik
 
@@ -9,9 +9,11 @@ ve anatomi lab atlasından** üretilmiş 1127 soruluk bankanın kaynak dosyalar�
 |---|---|---|
 | Anatomi | Mide, dil-diş, farinks-özefagus, karın kasları-inguinal kanal, ağız-damak-tükürük bezleri | 319 |
 | Histoloji | Özefagus-mide, ince-kalın bağırsak, ağız ve bağlantılı yapılar, tükürük bezleri-pankreas | 219 |
+| Histoloji pratik | Pratik defterindeki preparatlar (37–50) | 75 |
 | Tıbbi biyokimya | Karbonhidrat metabolizması | 95 |
 | Tıbbi mikrobiyoloji | Enterik gram negatifler, Salmonella-Shigella, Neisseria-Moraxella, Rickettsia-Nocardia, Chlamydia-Mycoplasma, Borrelia-Leptospira | 411 |
 | Anatomi laboratuvarı | Atlas (maket) soruları | 83 |
+| Anatomi pratik | Pratik defterindeki maket ve kesit fotoğrafları | 87 |
 
 64 soru gerçek çıkmış sınav sorusudur (21/22, 22/23, 23/24, 24/25); yalnızca slaytta
 karşılığı olanlar alınmıştır.
@@ -27,6 +29,8 @@ karşılığı olanlar alınmıştır.
   blokları, kırmızı oklu kesit ve cevap anahtarı üretir.
 - `arac/build_all.py` — bütün desteleri tek tek derler (`JQ` ve `PFX` ortam değişkenleri).
 - `arac/build_lab.py` — atlas sayfalarından lab bölümünü üretir.
+- `arac/build_prep.py` — pratik defterlerinden (preparat/maket fotoğrafı) pratik bölümlerini üretir.
+- `arac/make_vols.py` — kitabı yükleme sınırına sığan ciltler hâlinde üretir.
 - `arac/make_book.py` — kapak, içindekiler ve yüksek verimli konular sayfasını
   üretip bütün bölümleri tek kitapta birleştirir.
 - `arac/check_rat.py` — her gerekçenin ilgili slayt sayfasında birebir geçtiğini doğrular.
