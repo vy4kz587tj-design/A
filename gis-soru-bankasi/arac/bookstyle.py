@@ -3,25 +3,28 @@
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 
-RED = (219/255.0, 33/255.0, 50/255.0)   # kitaptan ölçülen kırmızı
+RED = (220/255.0, 4/255.0, 20/255.0)     # TUSDATA soru kitabından ölçülen kırmızı
+RED_DARK = (176/255.0, 0/255.0, 11/255.0)
+HILITE = (255/255.0, 240/255.0, 154/255.0)   # doğru şık vurgu sarısı
+CHECK = (0.0, 0.60, 0.25)                    # yeşil onay işareti
 RED_SOFT = (0.985, 0.90, 0.905)
 
 # --- kitaptan ölçülen sayfa geometrisi ---
-PAGE = (467.65, 666.2)
-MARGIN_L = 43.0
-MARGIN_T = 35.3
+PAGE = (468.0, 666.96)
+MARGIN_L = 45.0
+MARGIN_T = 31.4
 MARGIN_B = 34.0
-COLW = 180.0
-COLGAP = 10.0
-LEAD = 1.086          # 7 punto gövdede 7.6 pt satır aralığı
-S_Q = 7.0             # soru metni (kalın)
-S_OPT = 7.0           # şıklar
-S_ANS = 7.0           # "Doğru cevap" (kalın italik)
-S_EXP = 7.0           # açıklama
-S_DIS = 7.0           # çeldirici satırları
-S_HEAD = 6.0          # kırmızı ara başlık
-S_TAG = 5.6           # [Komite] etiketi
-S_BAND = 6.0          # görsel altı bant yazısı
+COLW = 178.0
+COLGAP = 18.0
+LEAD = 1.21           # 8 punto gövdede 9.7 pt satır aralığı
+S_Q = 8.0             # soru metni (kırmızı kalın)
+S_OPT = 8.0           # şıklar (kırmızı)
+S_ANS = 8.0           # "Doğru cevap" (kalın italik)
+S_EXP = 8.0           # açıklama
+S_DIS = 7.6           # çeldirici satırları
+S_HEAD = 7.0          # kırmızı ara başlık
+S_TAG = 6.0           # [Komite] etiketi
+S_BAND = 7.0          # görsel altı bant yazısı
 BLK = (0.07, 0.07, 0.07)
 GRY = (0.45, 0.45, 0.45)
 UNDERLINE_WORDS = {
@@ -42,7 +45,25 @@ def should_underline(word):
 
 
 def ribbon(c, W, H, lines, y_top=None, h=None):
-    """Bölüm başlığı: kırmızı kurdele bant, beyaz büyük harf başlık."""
+    """Bölüm başlığı: kitaptaki gibi yuvarlak köşeli kırmızı bant, beyaz büyük harf."""
+    bw = W - 2 * MARGIN_L
+    bh = h or (26.0 if len(lines) == 1 else 40.0)
+    y = (y_top if y_top is not None else H - 90) - bh
+    x = MARGIN_L
+    c.setFillColorRGB(*RED)
+    c.roundRect(x, y, bw, bh, 5.0, stroke=0, fill=1)
+    c.setFillColorRGB(1, 1, 1)
+    n = len(lines)
+    size = 13.5 if n > 1 else 15.0
+    ty = y + bh / 2 + ((n - 1) * (size + 3) / 2) - size * 0.35
+    for ln in lines:
+        c.setFont("DJB", size); c.drawCentredString(W / 2, ty, ln)
+        ty -= size + 3
+    c.setFillColorRGB(0, 0, 0)
+    return y
+
+
+def _old_ribbon(c, W, H, lines, y_top=None, h=None):
     bw = W - 30 * mm
     bh = h or (13.5 * mm if len(lines) == 1 else 20 * mm)
     y = (y_top if y_top is not None else H - 32 * mm) - bh
@@ -68,7 +89,7 @@ def ribbon(c, W, H, lines, y_top=None, h=None):
 
 def running_head(c, W, H, book, chapter):
     """Üst bilgi: siyah kalın kitap adı + kırmızı kalın bölüm adı, altında kırmızı çizgi."""
-    y = H - 12 * mm
+    y = H - MARGIN_T
     c.setFont("DJB", 8.2)
     t1 = book + " – "
     w1 = pdfmetrics.stringWidth(t1, "DJB", 8.2)
@@ -79,21 +100,22 @@ def running_head(c, W, H, book, chapter):
             chapter = chapter[:-2]
             w2 = pdfmetrics.stringWidth(chapter + "…", "DJB", 8.2)
         chapter = chapter + "…"
-    c.setFillColorRGB(*BLK); c.drawString(x, y, t1)
-    c.setFillColorRGB(*RED); c.drawString(x + w1, y, chapter)
+    xr = W - MARGIN_L - w1 - w2
+    c.setFillColorRGB(*BLK); c.drawString(xr, y, t1)
+    c.setFillColorRGB(*RED); c.drawString(xr + w1, y, chapter)
     c.setStrokeColorRGB(*RED); c.setLineWidth(0.8)
-    c.line(15 * mm, y - 2.4 * mm, W - 15 * mm, y - 2.4 * mm)
+    c.line(MARGIN_L, y - 4.0, W - MARGIN_L, y - 4.0)
     c.setFillColorRGB(0, 0, 0)
 
 
 def page_foot(c, W, n):
     """Alt bilgi: ortada sayfa numarası, iki yanında ince çizgi."""
-    y = 10 * mm
+    y = 20.0
     s = str(n)
     c.setFont("DJB", 8.6); tw = pdfmetrics.stringWidth(s, "DJB", 8.6)
     c.setStrokeColorRGB(*RED); c.setLineWidth(0.6)
-    c.line(15 * mm, y + 1.1 * mm, W / 2 - tw / 2 - 3 * mm, y + 1.1 * mm)
-    c.line(W / 2 + tw / 2 + 3 * mm, y + 1.1 * mm, W - 15 * mm, y + 1.1 * mm)
+    c.line(MARGIN_L, y + 3.0, W / 2 - tw / 2 - 8, y + 3.0)
+    c.line(W / 2 + tw / 2 + 8, y + 3.0, W - MARGIN_L, y + 3.0)
     c.setFillColorRGB(*BLK); c.drawCentredString(W / 2, y, s)
     c.setFillColorRGB(0, 0, 0)
 

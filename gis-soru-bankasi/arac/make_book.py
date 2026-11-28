@@ -35,6 +35,7 @@ PARTS = [
  ]),
  ("BÖLÜM 3 – TIBBİ BİYOKİMYA", [
    (PFX+"karb.pdf",      "Karbonhidrat metabolizması",            "sorular_karb"),
+   (PFX+"karb2.pdf",     "Karbonhidrat – ek sorular",             "sorular_karb2"),
  ]),
  ("BÖLÜM 4 – TIBBİ MİKROBİYOLOJİ", [
    (PFX+"enterik.pdf",   "Enterik gram negatif çomaklar",         "sorular_enterik"),
@@ -47,6 +48,7 @@ PARTS = [
  ]),
  ("BÖLÜM 5 – ANATOMİ LABORATUVARI", [
    (PFX+"lab.pdf",       "Atlas (maket) soruları",                "sorular_lab"),
+   (PFX+"lab2.pdf",      "Atlas – yapı tanıma soruları",          "sorular_lab2"),
    (PFX+"anoprat.pdf",   "Pratik defteri (maket) soruları",       "sorular_anoprat"),
  ]),
 ]
