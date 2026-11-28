@@ -7,6 +7,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas as rcanvas
+import bookstyle as BS
 
 DJ="/usr/share/fonts/truetype/dejavu/"
 LB="/usr/share/fonts/truetype/liberation/"
@@ -324,17 +325,22 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
         ry0=int(min(l["top"] for l in SL)*SC)-5-top; Lb=SL[-1]; ry1=int(Lb["bottom"]*SC)+int((Lb["bottom"]-Lb["top"])*SC*0.34)+5-top
         dc.rectangle([max(0,rx0),max(0,ry0),min(cr.width-1,rx1),min(cr.height-1,ry1)],outline=(214,0,0),width=max(2,int(2.2*SC/2.08)))
         cp=os.path.join(wd,"crop-%04d.jpg"%idx); cr.save(cp,"JPEG",quality=88,optimize=True); crops[idx]=cp
-    W,H=A4; c=rcanvas.Canvas(out_pdf,pagesize=A4)
-    RED=(0.78,0.07,0.09); GRY=(0.45,0.45,0.45); BLK=(0.05,0.05,0.05); pno=[0]
+    W,H=BS.PAGE; c=rcanvas.Canvas(out_pdf,pagesize=BS.PAGE)
+    RED=BS.RED; GRY=BS.GRY; BLK=BS.BLK; pno=[0]
+    BOOK=os.environ.get("BOOKNAME","GİS KURULU SORU BANKASI")
+    CHAP=(title_lines[0] if title_lines else header)
     def newpage(h=True):
+        if h: BS.page_foot(c,W,pno[0]+1)
         c.showPage(); pno[0]+=1
-        if h:
-            c.setFont("DJ",7.5); c.setFillColorRGB(*GRY); c.drawRightString(W-13*mm,H-9*mm,header); c.setFillColorRGB(0,0,0)
-    c.setFont("DJB",19); y=H/2+30*mm
-    for t in title_lines: c.drawCentredString(W/2,y,t); y-=10*mm
-    c.setFont("DJ",11)
-    c.drawCentredString(W/2,y-6*mm,("%d soru  •  fosforlu altı çizili slaytlar  •  cevaplar kırmızı okla" if slides else "%d soru  •  her sorunun altında slayttan kanıt görüntüsü")%len(questions))
-    c.drawCentredString(W/2,y-14*mm,("Altı çizgi: kırmızı=özne/başlık, lacivert=yüklem, yeşil=nesne, siyah=vurgu  •  Cevap anahtarı sonda" if slides else "Doğru cevap, slayttan gerekçe, çeldirici açıklamaları ve kırmızı oklu kanıt  •  Cevap anahtarı sonda"))
+        if h: BS.running_head(c,W,H,BOOK,CHAP)
+    BS.ribbon(c,W,H,title_lines,y_top=H-46*mm)
+    c.setFillColorRGB(*BLK); c.setFont("DJ",10.5)
+    y=H-80*mm
+    c.drawCentredString(W/2,y,"%d soru"%len(questions))
+    c.setFillColorRGB(*GRY); c.setFont("DJ",9.2)
+    c.drawCentredString(W/2,y-7*mm,"Her soruda doğru cevap, gerekçe, çeldirici açıklamaları")
+    c.drawCentredString(W/2,y-13*mm,"ve kaynağın ekran görüntüsü  •  Cevap anahtarı bölümün sonunda")
+    c.setFillColorRGB(0,0,0)
     if slides:
         newpage(False); c.setFont("DJB",13); c.drawCentredString(W/2,H/2,"SLAYTLAR"); newpage(False)
     for pg in (range(1,npages+1) if slides else []):
@@ -347,7 +353,7 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
         slide_imgs[pg]=(p,pno[0]+1); c.showPage(); pno[0]+=1
     c.setPageSize((W,H)); spo={pg:v[1] for pg,v in slide_imgs.items() if isinstance(v,tuple)}
     c.setFont("DJB",13); c.drawCentredString(W/2,H/2,"SORULAR"); newpage()
-    LM,TOP,BOT,GAP=12*mm,H-15*mm,13*mm,6*mm; COLW=(W-2*LM-GAP)/2; colx=[LM,LM+COLW+GAP]; col=0; y=TOP
+    LM=BS.MARGIN_L; TOP=H-BS.MARGIN_T-11; BOT=BS.MARGIN_B; GAP=BS.COLGAP; COLW=BS.COLW; colx=[LM,LM+COLW+GAP]; col=0; y=TOP
     def wrap(runs,size,width):
         out=[]; cur=[]; cw=0.0
         for txt,f in runs:
@@ -358,57 +364,98 @@ def build(src_pdf, questions, out_pdf, header, title_lines, rat=None, xtag=None,
                 cur.append((w_+" ",f)); cw+=ww
         if cur: out.append(cur)
         return out
+    BLOCKS=[]
     for idx,q in enumerate(questions,start=1):
         qt,opts,cor,pg,flag=q; sp=spo.get(pg)
         tag="[Çıkmış soru – %s, %s]"%(flag[0],flag[1]) if isinstance(flag,tuple) else "[Komite]"
-        B=[]; NW=pdfmetrics.stringWidth("%d.  "%idx,"DJB",9.2)
-        B.append(("hang",wrap([(qt,"DJB")],9.2,COLW-NW),9.2,RED,NW,"%d."%idx,0))
-        OW=pdfmetrics.stringWidth("A) ","DJB",8.6)
-        for i,o in enumerate(opts): B.append(("hang",wrap([(o,"DJ")],8.6,COLW-4.5*mm-OW),8.6,RED,OW,"%s)"%"ABCDE"[i],4.5*mm))
-        B+=[("gap",3),("ans",cor,tag)]
+        B=[]; NW=pdfmetrics.stringWidth("%d.  "%idx,"DJB",BS.S_Q)
+        B.append(("hang",wrap([(qt,"DJB")],BS.S_Q,COLW-NW),BS.S_Q,RED,NW,"%d."%idx,0,BLK,True))
+        OW=pdfmetrics.stringWidth("A) ","DJB",BS.S_OPT)
+        for i,o in enumerate(opts): B.append(("hang",wrap([(o,"DJ")],BS.S_OPT,COLW-3.4*mm-OW),BS.S_OPT,RED,OW,"%s)"%"ABCDE"[i],3.4*mm,BLK,False))
+        B+=[("gap",5),("ans",cor,tag)]
         if xtag and idx-1<len(xtag) and xtag[idx-1]:
-            B+=[("rich",wrap([("Kitapta da soruluyor: ","DJB"),(xtag[idx-1],"DJBI")],7.6,COLW),7.6,(0.08,0.25,0.62))]
-        B+=[("gap",2),("rich",wrap([(rationale.get(idx,""),"DJBI")],8.2,COLW),8.2,BLK),("gap",2)]
+            B+=[("rich",wrap([("Kitapta da soruluyor: ","DJB"),(xtag[idx-1],"DJBI")],6.2,COLW),6.2,BS.RED)]
+        _ans=opts["ABCDE".index(cor)]
+        B+=[("gap",4),("rich",wrap(BS.runs_bold_terms(rationale.get(idx,""),[_ans]),BS.S_EXP,COLW),BS.S_EXP,BLK),("gap",4),
+            ("head","DİĞER ŞIKLAR",BS.S_HEAD)]
         ci="ABCDE".index(cor)
         for i,o in enumerate(opts):
             if i==ci: continue
             ot=o if len(o)<=72 else o[:72].rsplit(" ",1)[0]+"..."
-            B.append(("rich",wrap([(ot,"DJB"),("; doğru cevap değildir.","DJ")],8.0,COLW),8.0,BLK))
-        h=sum(it[1] if it[0]=="gap" else (9.0*1.35 if it[0]=="ans" else len(it[1])*it[2]*1.3) for it in B)
+            B.append(("rich",wrap([(ot,"DJB"),(" – doğru cevap değildir.","DJ")],BS.S_DIS,COLW-3.0*mm),BS.S_DIS,BLK,"b"))
+        h=sum(it[1] if it[0]=="gap" else (BS.S_ANS*BS.LEAD if it[0]=="ans" else (it[2]*1.6 if it[0]=="head" else len(it[1])*it[2]*BS.LEAD)) for it in B)
         ihp=0.0
         if idx in crops:
-            iw,ihh=Image.open(crops[idx]).size; ihp=min(COLW*ihh/iw,(52 if slides else 70)*mm)
-        h+=(2*mm+ihp if ihp else 0)+2*mm+6.6*mm+5*mm
-        if y-h<BOT:
-            col+=1
-            if col>1: col=0; newpage()
-            y=TOP
-        x=colx[col]
-        for it in B:
-            if it[0]=="gap": y-=it[1]; continue
-            if it[0]=="ans":
-                c.setFillColorRGB(*BLK); c.setFont("DJBI",9.0); t="Doğru cevap: %s"%it[1]; c.drawString(x,y-9.0,t)
-                c.setFillColorRGB(*GRY); c.setFont("DJ",7.4); c.drawString(x+pdfmetrics.stringWidth(t,"DJBI",9.0)+3*mm,y-8.8,it[2]); y-=9.0*1.35; continue
-            if it[0]=="hang":
-                _,ls,size,colr,nw,lbl,left=it; c.setFillColorRGB(*colr); c.setFont("DJB",size); c.drawString(x+left,y-size,lbl)
-                for run in ls:
-                    cx=x+left+nw
-                    for txt,f in run: c.setFont(f,size); c.drawString(cx,y-size,txt); cx+=pdfmetrics.stringWidth(txt,f,size)
-                    y-=size*1.3
-                continue
-            _,ls,size,colr=it; c.setFillColorRGB(*colr)
-            for run in ls:
-                cx=x
-                for txt,f in run: c.setFont(f,size); c.drawString(cx,y-size,txt); cx+=pdfmetrics.stringWidth(txt,f,size)
-                y-=size*1.3
-        c.setFillColorRGB(0,0,0)
-        if ihp: y-=2*mm; c.drawImage(crops[idx],x,y-ihp,COLW,ihp); y-=ihp
-        y-=2*mm; bh=6.6*mm; c.setFillColorRGB(*RED); c.roundRect(x,y-bh,COLW,bh,2.2*mm,stroke=0,fill=1)
-        c.setFillColorRGB(1,1,1); c.setFont("DJB",7.4)
-        c.drawCentredString(x+COLW/2,y-bh+2.3*mm,("Bu PDF'te sayfa %d – cevap kırmızı okla gösterildi"%sp) if sp else ((srclabel%(pg+pageoff)) if srclabel else "Slayt %d"%pg))
-        c.setFillColorRGB(0,0,0); y-=bh+5*mm
+            iw,ihh=Image.open(crops[idx]).size; ihp=min(COLW*ihh/iw,(40 if slides else 40)*mm)
+        h+=(2*mm+ihp if ihp else 0)+2*mm+6.2*mm
+        BLOCKS.append({"B":B,"h":h,"ihp":ihp,"img":crops.get(idx),"sp":sp,"pg":pg})
+    # --- blokları sütunlara dağıt, artan boşluğu sorular arasına eşit paylaştır ---
+    COLH=TOP-BOT; GMIN=5*mm; GMAX=16*mm
+    COLS=[]; cur=[]; used=0.0
+    for b in BLOCKS:
+        add=b["h"]+(GMIN if cur else 0)
+        if cur and used+add>COLH:
+            COLS.append(cur); cur=[]; used=0.0; add=b["h"]
+        cur.append(b); used+=add
+    if cur: COLS.append(cur)
+    col=-1
+    for items in COLS:
+        col+=1
+        if col>1: col=0; newpage()
+        hsum=sum(b["h"] for b in items); n=len(items)
+        gap=GMIN if n<2 else min(GMAX,max(GMIN,(COLH-hsum)/(n-1)))
+        y=TOP; x=colx[col]
+        for bi,blk in enumerate(items):
+            B=blk["B"]; ihp=blk["ihp"]; sp=blk["sp"]; pg=blk["pg"]
+            for it in B:
+                    if it[0]=="gap": y-=it[1]; continue
+                    if it[0]=="ans":
+                        c.setFillColorRGB(*BLK); c.setFont("DJBI",BS.S_ANS); t="Doğru cevap: %s"%it[1]; c.drawString(x,y-BS.S_ANS,t)
+                        c.setFillColorRGB(*GRY); c.setFont("DJ",BS.S_TAG); c.drawString(x+pdfmetrics.stringWidth(t,"DJBI",BS.S_ANS)+2*mm,y-BS.S_ANS,it[2]); y-=BS.S_ANS*BS.LEAD; continue
+                    if it[0]=="hang":
+                        if len(it)==9: _,ls,size,colr,nw,lbl,left,tcol,uline=it
+                        else: _,ls,size,colr,nw,lbl,left=it; tcol=colr; uline=False
+                        c.setFillColorRGB(*colr); c.setFont("DJB",size); c.drawString(x+left,y-size,lbl)
+                        c.setFillColorRGB(*tcol)
+                        availw=COLW-left-nw
+                        for li,run in enumerate(ls):
+                            cx=x+left+nw
+                            extra=BS.justify_gap(run,size,availw,li==len(ls)-1)
+                            for wi,(txt,f) in enumerate(run):
+                                c.setFont(f,size); c.drawString(cx,y-size,txt)
+                                wsp=pdfmetrics.stringWidth(txt,f,size)
+                                if uline and BS.should_underline(txt):
+                                    ww=pdfmetrics.stringWidth(txt.rstrip(),f,size)
+                                    c.setStrokeColorRGB(*tcol); c.setLineWidth(0.6)
+                                    c.line(cx,y-size-1.3,cx+ww,y-size-1.3)
+                                cx+=wsp+(extra if wi<len(run)-1 else 0)
+                            y-=size*BS.LEAD
+                        continue
+                    if it[0]=="head":
+                        BS.red_label(c,x,y-it[2],it[1],it[2]); y-=it[2]*1.6; continue
+                    _,ls,size,colr=it[0],it[1],it[2],it[3]
+                    bullet = (it[0]=="bullet") if False else (len(it)>4 and it[4]=="b")
+                    c.setFillColorRGB(*colr)
+                    ind = 3.0*mm if bullet else 0
+                    for li,run in enumerate(ls):
+                        cx=x+ind
+                        if bullet and li==0:
+                            c.setFillColorRGB(*BS.RED); c.setFont("DJB",size); c.drawString(x,y-size,"•")
+                            c.setFillColorRGB(*colr)
+                        extra=BS.justify_gap(run,size,COLW-ind,li==len(ls)-1)
+                        for wi,(txt,f) in enumerate(run):
+                            c.setFont(f,size); c.drawString(cx,y-size,txt)
+                            cx+=pdfmetrics.stringWidth(txt,f,size)+(extra if wi<len(run)-1 else 0)
+                        y-=size*BS.LEAD
+            c.setFillColorRGB(0,0,0)
+            if ihp: y-=2*mm; c.drawImage(blk["img"],x,y-ihp,COLW,ihp); y-=ihp
+            y-=2*mm; bh=4.4*mm; c.setFillColorRGB(*RED); c.roundRect(x,y-bh,COLW,bh,1.6*mm,stroke=0,fill=1)
+            c.setFillColorRGB(1,1,1); c.setFont("DJB",BS.S_BAND)
+            c.drawCentredString(x+COLW/2,y-bh+1.4*mm,("Bu PDF'te sayfa %d – cevap kırmızı okla gösterildi"%sp) if sp else ((srclabel%(pg+pageoff)) if srclabel else "Slayt %d"%pg))
+            c.setFillColorRGB(0,0,0); y-=bh
+            if bi<len(items)-1: y-=gap
     newpage()
-    c.setFont("DJB",13); c.drawCentredString(W/2,H-28*mm,"CEVAP ANAHTARI"); colw=(W-36*mm)/6; y=H-42*mm; c.setFont("DJ",9.2); i=0
+    BS.ribbon(c,W,H,["CEVAP ANAHTARI"],y_top=H-20*mm,h=11*mm); colw=(W-36*mm)/6; y=H-45*mm; c.setFont("DJ",9.2); i=0
     while i<len(questions):
         if y<20*mm: newpage(); c.setFont("DJ",9.2); y=H-24*mm
         for cc in range(6):

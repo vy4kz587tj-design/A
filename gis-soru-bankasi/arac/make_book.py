@@ -9,12 +9,13 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas as rcanvas
+import bookstyle as BS
 
 LB = "/usr/share/fonts/truetype/liberation/"
 for n, f in [("DJ","Regular"),("DJB","Bold"),("DJI","Italic"),("DJBI","BoldItalic")]:
     pdfmetrics.registerFont(TTFont(n, LB+"LiberationSans-%s.ttf" % f))
-W, H = A4
-RED = (0.78,0.07,0.09); GRY=(0.42,0.42,0.42); BLK=(0.06,0.06,0.06); NAVY=(0.08,0.25,0.62)
+W, H = BS.PAGE
+RED = (0.78,0.07,0.09); GRY=(0.42,0.42,0.42); BLK=(0.06,0.06,0.06); NAVY=BS.RED
 
 PARTS = [
  ("BÖLÜM 1 – ANATOMİ", [
@@ -98,11 +99,12 @@ def qcount(mod):
 
 
 def front(path, toc, totals, FRONT_PAGES):
-    c = rcanvas.Canvas(path, pagesize=A4)
+    c = rcanvas.Canvas(path, pagesize=BS.PAGE)
     # 1. kapak
-    c.setFillColorRGB(*RED); c.rect(0, H-58*mm, W, 58*mm, stroke=0, fill=1)
-    c.setFillColorRGB(1,1,1); c.setFont("DJB", 30); c.drawCentredString(W/2, H-33*mm, "GİS KURULU")
-    c.setFont("DJB", 22); c.drawCentredString(W/2, H-47*mm, "SORU BANKASI")
+    c.setFillColorRGB(*RED); c.rect(0, H-62*mm, W, 62*mm, stroke=0, fill=1)
+    c.setFillColorRGB(1,1,1); c.setFont("DJB", 13); c.drawCentredString(W/2, H-20*mm, "DÖNEM II  •  2. KURUL")
+    c.setFont("DJB", 31); c.drawCentredString(W/2, H-36*mm, "GASTROİNTESTİNAL SİSTEM")
+    c.setFont("DJB", 23); c.drawCentredString(W/2, H-50*mm, "SORU BANKASI")
     c.setFillColorRGB(*BLK); c.setFont("DJ", 13)
     c.drawCentredString(W/2, H-78*mm, "Dönem II  •  Gastrointestinal Sistem ve Metabolizma Ders Kurulu")
     c.setFont("DJB", 15); c.setFillColorRGB(*NAVY)
@@ -119,10 +121,9 @@ def front(path, toc, totals, FRONT_PAGES):
     c.showPage()
     # 2-3. içindekiler
     def head(t):
-        c.setFillColorRGB(*RED); c.setFont("DJB", 16); c.drawString(18*mm, H-24*mm, t)
-        c.setStrokeColorRGB(*RED); c.setLineWidth(1.2); c.line(18*mm, H-27*mm, W-18*mm, H-27*mm)
+        BS.ribbon(c, W, H, [t], y_top=H-14*mm, h=11*mm)
         c.setFillColorRGB(*BLK)
-    head("İÇİNDEKİLER"); y = H-40*mm
+    head("İÇİNDEKİLER"); y = H-42*mm
     for title, rows in toc:
         if y < 30*mm: c.showPage(); head("İÇİNDEKİLER (devam)"); y = H-40*mm
         c.setFont("DJB", 12); c.setFillColorRGB(*NAVY); c.drawString(18*mm, y, title); y -= 8*mm
@@ -139,7 +140,7 @@ def front(path, toc, totals, FRONT_PAGES):
         y -= 3*mm
     c.showPage()
     # 4. nasıl kullanılır
-    head("BU KİTAP NASIL KULLANILIR?"); y = H-42*mm
+    head("BU KİTAP NASIL KULLANILIR?"); y = H-44*mm
     c.setFont("DJ", 10.5)
     for ln in ["Her bölüm üç parçadan oluşur: (1) fosforlu kalemle işaretlenmiş slaytlar, (2) sorular, (3) cevap anahtarı.",
                "Slayt bölümünde cümleler öğesine göre renkli altı çizgilerle işaretlendi:",
@@ -164,7 +165,7 @@ def front(path, toc, totals, FRONT_PAGES):
         c.drawString(18*mm, y, "•  " + ln); y -= 6.4*mm
     c.showPage()
     # 5-6. yüksek verimli konular
-    head("YÜKSEK VERİMLİ KONULAR"); y = H-40*mm
+    head("YÜKSEK VERİMLİ KONULAR"); y = H-42*mm
     c.setFont("DJI", 9.5); c.setFillColorRGB(*GRY)
     c.drawString(18*mm, y, "Dört yılın çıkmış sorularında ve slaytlarda en çok tekrar eden başlıklar."); y -= 9*mm
     c.setFillColorRGB(*BLK)
@@ -192,6 +193,26 @@ def layout(FRONT):
     return toc, order, totq, cur
 
 
+def renumber(src, dst, front):
+    """Birleştirilmiş kitapta sayfa numaralarını baştan sona sürekli hale getirir."""
+    from pypdf import PdfReader, PdfWriter
+    import io
+    r = PdfReader(src); w = PdfWriter()
+    for i, page in enumerate(r.pages):
+        if i >= front:
+            pw = float(page.mediabox.width); ph = float(page.mediabox.height)
+            buf = io.BytesIO()
+            oc = rcanvas.Canvas(buf, pagesize=(pw, ph))
+            oc.setFillColorRGB(1, 1, 1)
+            oc.rect(10*mm, 6*mm, pw-20*mm, 8.5*mm, stroke=0, fill=1)
+            BS.page_foot(oc, pw, i+1)
+            oc.showPage(); oc.save(); buf.seek(0)
+            page.merge_page(PdfReader(buf).pages[0])
+        w.add_page(page)
+    with open(dst, "wb") as f:
+        w.write(f)
+
+
 def main():
     FRONT = 4
     toc, order, totq, cur = layout(FRONT)
@@ -208,7 +229,9 @@ def main():
     else:
         raise RuntimeError("kapak sayfa sayısı oturmadı")
     out = OUTN
-    subprocess.run(["pdfunite"] + ["front.pdf"] + order + [out], check=True)
+    subprocess.run(["pdfunite"] + ["front.pdf"] + order + ["_merged.pdf"], check=True)
+    renumber("_merged.pdf", out, FRONT)
+    os.remove("_merged.pdf")
     print("TOPLAM", totq, "soru,", pages(out), "sayfa,", round(os.path.getsize(out)/1e6), "MB")
 
 
