@@ -147,10 +147,10 @@ def search(terms, books, top=6, show=2):
 # ------------------------------------------------------------------ SS: sayfadan kırp, kırmızı kutu + ok
 def _match(words, find):
     """find ifadesinin sayfadaki en iyi ardışık kelime penceresi → (puan, [kelimeler])"""
-    ft = [fold(re.sub(r"[^\w\s'’-]", " ", x)) for x in find.split()]
-    ft = [t.strip("'’- ") for t in ft if t.strip("'’- ")]
+    ft = [fold(re.sub(r"[^\w]", "", x)) for x in find.split()]
+    ft = [t for t in ft if t]
     if not ft: return 0, []
-    wn = [fold(re.sub(r"[^\w'’-]", "", w["text"])).strip("'’-") for w in words]
+    wn = [fold(re.sub(r"[^\w]", "", w["text"])) for w in words]
     def eq(a, b):
         if not a or not b: return False
         if a == b: return True
@@ -291,6 +291,8 @@ def render_q(f, q, tag):
     for l in ql:
         f.need(ld + 1); x = f.x(); c.setFillColorRGB(*QRED); draw(c, x + 18, f.y - 9, l, "LSB", fs); f.y -= ld + 1
     f.y -= 3
+    if q.get("figimg"):
+        image_block(f, q["figimg"], "Sorunun orijinal şekli (ÖSYM kitapçığından)")
     if grid:
         for r in rows:
             h = max(len(wrap(q["o"][i], "LS", fs, half)) for i in r) * ld
@@ -351,7 +353,7 @@ def render_q(f, q, tag):
         image_block(f, schema(q["schema"]), "Özet şema — bu sorunun cevabı kaynak kitaplarda tek bir sayfada geçmediği için tablo hâlinde özetlendi")
     f.y -= 16
 
-def answer_key(c, head, topic, qs):
+def answer_key(c, head, topic, qs, note=None):
     f = Flow(c, head, topic + " – CEVAP ANAHTARI")
     c.setFillColorRGB(*QRED); draw(c, M, f.y - 14, "CEVAP ANAHTARI", "LSB", 14); f.y -= 34
     colw = (W - 2 * M) / 5
@@ -362,8 +364,8 @@ def answer_key(c, head, topic, qs):
         c.setFillColorRGB(*GREEN); draw(c, xx + 4, f.y, q["a"], "LSB", 10)
     f.y -= 30
     c.setFillColorRGB(*GRAY)
-    for l in wrap("Numaralar TUS 2026 Temel Bilimler sınavındaki soru numaralarıdır. Her sorunun altında şık şık çözüm, "
-                  "cevabın geçtiği kaynak kitap sayfasının SS'i (kırmızı kutu + ok) ya da özet şema vardır.", "LSI", 7.5, W - 2 * M):
+    for l in wrap(note or ("Numaralar TUS 2026 Temel Bilimler sınavındaki soru numaralarıdır. Her sorunun altında şık şık çözüm, "
+                  "cevabın geçtiği kaynak kitap sayfasının SS'i (kırmızı kutu + ok) ya da özet şema vardır."), "LSI", 7.5, W - 2 * M):
         draw(c, M, f.y, l, "LSI", 7.5); f.y -= 10
     f.finish()
 
@@ -415,3 +417,16 @@ if __name__ == "__main__":
             else: print(f"  S{q['n']}: SS bulunamadı (eşleşme {sc:.2f}) → şema", flush=True)
     p = build(code, S["head"], S["topic"], S["qs"], S["out"])
     print(p, f"{os.path.getsize(p)/1e6:.2f} MB")
+
+def build_bank(head, topic, sections, outname):
+    from io import BytesIO
+    buf = BytesIO(); c = canvas.Canvas(buf, pagesize=(W, H)); c.setTitle(outname[:-4]); c.setAuthor("TUS çalışma notu")
+    f = Flow(c, head, topic); allq = []
+    for title, qs in sections:
+        section_banner(f, f"{title} ({len(qs)} soru)")
+        for q in qs:
+            render_q(f, q, q["tag"]); allq.append(q)
+    f.finish()
+    answer_key(c, head, topic, allq, note="Sorular 2006-2026 arası TUS Temel Bilimler sınavlarından (ÖSYM) komite konularına göre seçildi; "
+               "her sorunun yanında sınav yılı ve orijinal soru numarası yazılıdır. Çözümler şık şık; SS önce komite slaytından, yoksa TUS kitabından alınmıştır.")
+    c.save(); path = os.path.join(OUT, outname); open(path, "wb").write(buf.getvalue()); return path
