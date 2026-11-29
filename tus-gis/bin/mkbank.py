@@ -124,7 +124,7 @@ def build(subj, selfile, solpat, head, topic, outname, fix=None):
             st = re.sub(r'\s*(Bu sorunun orijinal hali.*|\(DUS.{0,3}(ta|da) sorulmaya uygun\))', '', st)
             st = re.sub(r'\n(?!\s*(I{1,3}|IV|V)\.\s)', ' ', st)
             st = re.sub(r'(?<=\S)\s+(?=(II|III|IV|V)\.\s)', '\n', st)
-            st = re.sub(r'(?<=[a-zçğıöşü\)])\s+(?=(Yukarıdaki|Bu hastada|Buna göre)\b)', '\n', st) if re.search(r'(^|\n)I\.\s', st) else st
+            st = re.sub(r'(?<=[a-zçğıöşü\)\.0-9])\s+(?=(Yukarıdaki|Bu hastada|Buna göre|Bu fetusta|Penis bölümleri|Nervus vagus|Regio epigastrica|Hem spatium|Monosakkaritlerin|Kolesistokininin|Gastrointestinal peristaltik|Yağların sindirim|Sperm))', '\n', st) if re.search(r'(^|\n)I\.\s', st) else st
             st = re.sub(r'[ \t]+', ' ', st).strip()
             opts = sol.get('o') or [re.sub(r'\s+', ' ', re.sub(r'\s*(BİLİMLERİ TESTİ.*|TESTİ\s*\d?.*|Diğer sayfaya.*|\d{4} TESTİ.*)$', '', o)).strip() for o in base['o']]
             q = dict(n=n, q=st, o=opts, a=sol.get('a') or base['a'], exp=sol['exp'], oe=sol['oe'], kod=sol.get('kod'),

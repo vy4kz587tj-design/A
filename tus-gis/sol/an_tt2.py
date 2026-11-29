@@ -307,3 +307,5 @@ FIX = {
 }
 for k, v in FIX.items():
     SOL[k]['ss'] = v
+
+SOL['2022_ilkbahar#13']['q'] = "Aşağıdaki yapılardan hangisi, abdominal apse kaynaklı peritoneal sıvının sağ ve sol recessus subphrenicus'lar arasında geçişini sınırlar?"
