@@ -41,6 +41,8 @@ def blocks_from_lines(lines, bank, page_of):
         if cur: qs.append(cur); cur = None
     for idx, ln in enumerate(lines):
         ln = ln.strip()
+        ln = re.sub(r"^[∅θ√ØΘ☐□✓✔×x]\s*(?=\(?[A-E][\)\.])", "", ln)
+        if re.fullmatch(r"[∅θ√ØΘ☐□✓✔×]+", ln): continue
         if not ln: continue
         pg = page_of[idx]
         m = QST.match(ln)

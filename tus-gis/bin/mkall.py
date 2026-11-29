@@ -7,11 +7,13 @@ sys.path.insert(0, os.path.join(ROOT, "bin"))
 import tus, mkbank, td
 from pypdf import PdfReader, PdfWriter
 
-ALLDECKS = [d for s in ("AN", "HE", "FZ", "BK") for d in mkbank.BOOKSETS[s][0]]
+ALLDECKS = [d for s in ("AN", "HE", "FZ", "BK", "MB") for d in mkbank.BOOKSETS[s][0]]
 PARTS = [("AN", "Anatomi", "an.txt", "an_tt*.py", "Ağız, farinks, özofagus, karın duvarı, mide, karaciğer, periton, damarlar, bağırsaklar, pankreas"),
          ("HE", "Histoloji ve Embriyoloji", "he.txt", "he_tt*.py", "Sindirim kanalı ve bezlerin histolojisi, sindirim sisteminin gelişimi"),
          ("FZ", "Fizyoloji", "fz.txt", "fz_tt*.py", "GİS organizasyonu, motilite, salgı, sindirim, emilim, pankreas hormonları"),
-         ("BK", "Biyokimya", "bk.txt", "bk_tt*.py", "Karbonhidrat, lipit, amino asit, nükleotid metabolizması ve entegrasyon")]
+         ("BK", "Biyokimya", "bk.txt", "bk_tt*.py", "Karbonhidrat, lipit, amino asit, nükleotid metabolizması ve entegrasyon"),
+         ("MB", "Mikrobiyoloji", None, None, "Enterik bakteriler, anaeroplar, spiroketler, Salmonella ve Brucella (okul sınavı soruları)"),
+         ("PN", "Panel", None, None, "Obezite ve vücut kompozisyonu paneli (okul sınavı)")]
 CACHE = os.path.join(ROOT, "qb", "slidehit.json")
 HC = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 
@@ -61,6 +63,7 @@ def deck_hit(subj, sol, extra=""):
 
 
 def collect(subj, selfile, solpat):
+    if not selfile: return [], []
     Q = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "qb/all_tt.json")))}
     SOL = mkbank.load_sol(solpat)
     sections, dropped = [], []
@@ -122,7 +125,7 @@ def add_bank(subj, sections):
             hit = deck_hit(subj, sol, sol["q"] + " " + " ".join(sol["o"]))
         elif i in SL:
             sl = SL[i]["slide"]; hit = (1.0, sl["deck"], sl["page"], sl["find"])
-        else: hit = None
+        else: hit = deck_hit(subj, sol, sol["q"] + " " + " ".join(sol["o"]))
         if not hit: drop.append(i); continue
         sc, b, p, fd = hit
         img, _ = tus.ss(b + ".pdf", p, fd)
@@ -135,6 +138,88 @@ def add_bank(subj, sections):
         bysec[title].append(q); nadd += 1
     print(f"  banka: {subj} +{nadd}, slayt dışı {len(drop)}: {drop}", flush=True)
     return [(t, bysec[t]) for t in order if bysec[t]]
+
+
+FZTOP = {"k_fz_org": "Sindirim Sisteminin Yapısı, Düz Kas ve Motilite", "k_fz_motilite": "Sindirim Sisteminin Yapısı, Düz Kas ve Motilite",
+         "k_fz_salgi": "GİS Hormonları ve Salgı İşlevleri", "k_fz_sindirim": "Sindirim ve Emilim", "k_fz_emilim": "Sindirim ve Emilim", "k_fz_pankreas": "Pankreas Hormonları"}
+
+
+def split_exp(q):
+    """Meditus açıklaması: ilk kısım doğru şıkkı, sonra 'Şık; açıklama.' parçaları → şık şık oe"""
+    exp = re.sub(r"^\s*\[(Komite|TUS)\]\s*", "", q["exp"]); src = re.match(r"^\s*\[(Komite|TUS)\]", q["exp"])
+    ai = "ABCDE".index(q["a"]); opts = q["o"]; pos = {}
+    low = exp.lower()
+    for i, o in enumerate(opts):
+        key = re.sub(r"\s+", " ", re.sub(r"[∅θ√Ø☆]", "", o)).strip().lower()[:28]
+        j = low.find(key, 1 if i == ai else 0) if key else -1
+        if i != ai and j > 3: pos[i] = j
+    if not pos: return None
+    first = min(pos.values()); main = exp[:first].strip()
+    order = sorted(pos.items(), key=lambda kv: kv[1]); seg = {}
+    for n, (i, j) in enumerate(order):
+        end = order[n + 1][1] if n + 1 < len(order) else len(exp)
+        t = exp[j:end].strip(); t = re.sub(r"^[^;:\.]{0,90}[;:]\s*", "", t, count=1) if re.match(r"^[^;:\.]{0,90}[;:]", t) else t
+        seg[i] = t
+    oe = []; good = re.sub(r"\s+", " ", re.sub(r"[∅θ√Ø☆]", "", opts[ai])).strip()
+    for i in range(5):
+        if i == ai: oe.append("Doğru. " + (main.split(". ")[0].rstrip(".") + "." if main else "Doğru yanıt."))
+        else:
+            t = seg.get(i) or ""
+            t = re.sub(r"\s*Bu PDF.{0,10}sayfa.*$", "", t).strip()
+            if (not t) or re.match(r"^(doğru cevap değildir|doğru cevap değil)", t.lower()) or len(t) < 25:
+                t = f"Yanlış. Soru kökünün istediği bilgiyi vermez; doğru yanıt {q['a']}) {good[:90]}."
+            t = re.sub(r"^\s*(doğru cevap değildir\.?)\s*", "Yanlış. ", t, flags=re.I)
+            oe.append(t)
+    return main, oe
+
+
+def add_medfz(sections):
+    import bank_slide
+    bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]; nadd = 0; skip = 0
+    for bank, lab in (("fz_med200", "Meditus 200 soru"), ("fz_med148", "Meditus 148 soru")):
+        for q in json.load(open(os.path.join(ROOT, "qb/banks", bank + ".json"))):
+            r = split_exp(q)
+            if not r: skip += 1; continue
+            main, oe = r
+            cand = dict(subj="FZ", stem=q["stem"], o=q["o"], a=q["a"])
+            best = bank_slide.find_slide(cand)
+            if not best: skip += 1; continue
+            b, p, ph, m, nctx = best
+            img, _ = tus.ss(b + ".pdf", p, ph)
+            if not img: skip += 1; continue
+            title = FZTOP.get(b, "GİS Hormonları ve Salgı İşlevleri")
+            st = re.sub(r"\s*∅|\s*θ", "", q["stem"]); st = re.sub(r"^VAKA:\s*", "", st)
+            qq = dict(id=f"{bank}#{q['n']}", q=st, o=[re.sub(r"\s*[∅θ√Ø☆]\s*", " ", o).strip() for o in q["o"]], a=q["a"], exp=main, oe=oe, kod=None,
+                      tag=f"({lab} · S{q['n']})", ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
+            if title not in bysec: bysec[title] = []; order.append(title)
+            bysec[title].append(qq); nadd += 1
+    print(f"  Meditus FZ: +{nadd}, atlanan {skip}", flush=True)
+    return [(t, bysec[t]) for t in order if bysec[t]]
+
+
+def add_exam(subj, sections):
+    SOLE = mkbank.load_sol("exam/*.py"); items = sorted([(v["n"], k, v) for k, v in SOLE.items() if v["sec"] == subj])
+    if not items: return sections
+    qs = []; nohit = []
+    for n, k, sol in items:
+        hit = deck_hit(subj, sol, sol["q"] + " " + " ".join(sol["o"]))
+        q = dict(id=k, q=sol["q"], o=sol["o"], a=sol["a"], exp=sol["exp"], oe=sol["oe"], kod=sol.get("kod"),
+                 tag=f"(Arel GİS Kurul Sınavı · S{n} · {sol['doc']})")
+        if sol.get("fig"): q["figimg"] = os.path.join(ROOT, sol["fig"])
+        img = None
+        if hit:
+            sc, b, p, fd = hit; img, _ = tus.ss(b + ".pdf", p, fd)
+            if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+        if not img and sol.get("f"):
+            try: h2 = mkbank.find_ss(sol["f"], subj, sol.get("d"), minscore=0.6)
+            except Exception: h2 = None
+            if h2:
+                sc, b, p = h2; img, _ = tus.ss(b + ".pdf", p, sol["f"])
+                if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+        if not q.get("ss"): nohit.append(k)
+        qs.append(q)
+    print(f"  sınav: {subj} {len(qs)} soru, SS yok: {nohit}", flush=True)
+    return [("Arel GİS Kurul Sınavı (20.12.2024)", qs)] + sections
 
 
 def cover(b, total, counts):
@@ -188,6 +273,8 @@ def main(outname):
     for subj, name, sel, pat, sub in PARTS:
         secs, drop = collect(subj, sel, pat)
         secs = add_bank(subj, secs)
+        if subj == "FZ": secs = add_medfz(secs)
+        secs = add_exam(subj, secs)
         n = sum(len(q) for _, q in secs)
         print(f"{name}: {n} soru, slayt dışı çıkarılan {len(drop)}: {drop}", flush=True)
         data.append((subj, name, sub, secs))

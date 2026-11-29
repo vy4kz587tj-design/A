@@ -52,6 +52,25 @@ def phrases(q):
     return ph[:14]
 
 
+def find_slide(q):
+    subj = q["subj"]; own = DECKS[subj]; others = [d for d in ALLD if d not in own]
+    ctx = {w for w in words(q["stem"] + " " + q["o"]["ABCDE".index(q["a"])]) if w not in STOP}
+    best = None
+    for ph in phrases(q):
+        pw = set(words(ph))
+        for grp in (own, others):
+            for sc, b, p in fast_search(ph, grp):
+                pg = page_texts(b)[p - 1]
+                nctx = sum(1 for w in ctx if w not in pw and w in pg)
+                if nctx < 2: continue
+                try: m = tus._match(mkbank.words_of(b, p), ph)[0]
+                except Exception: continue
+                if m >= 0.8 and (best is None or (nctx, m) > (best[4], best[3])): best = (b, p, ph, m, nctx)
+            if best: break
+        if best and best[4] >= 3: break
+    return best
+
+
 def main():
     cand = json.load(open(os.path.join(ROOT, "qb/bank_cand.json")))
     out, miss = [], 0

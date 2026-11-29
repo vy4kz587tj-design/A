@@ -26,8 +26,13 @@ LAB = {
  'k_bk_solunum': 'Komite slaytı – Biyokimya: Hücresel Solunum', 'k_bk_oksijen': 'Komite slaytı – Biyokimya: Hücresel Oksijen Kullanımı',
  'k_bk_lipit': 'Komite slaytı – Biyokimya: Lipit Metabolizması', 'k_bk_lipojenez': 'Komite slaytı – Biyokimya: Lipojenez',
  'k_bk_amino': 'Komite slaytı – Biyokimya: Amino Asit Metabolizması', 'k_bk_nukleotid': 'Komite slaytı – Biyokimya: Nükleotid Metabolizması',
+ 'k_mb_anaerop': 'Komite slaytı – Mikrobiyoloji: Anaerop Bakteriler', 'k_mb_anaerop_spor': 'Komite slaytı – Mikrobiyoloji: Sporlu Anaeroplar ve Spiroketler',
+ 'k_mb_enterik': 'Komite slaytı – Mikrobiyoloji: Enterik Bakteriler', 'k_mb_salmonella': 'Komite slaytı – Mikrobiyoloji: Salmonella ve Brucella',
+ 'mb_speetus': 'Speetus Mikrobiyoloji', 'mb_fasttrack': 'Fast Track Mikrobiyoloji', 'mb_sampiyon2': 'Şampiyon Mikrobiyoloji', 'mb_immun': 'Mikrobiyoloji-İmmünoloji (TUS kitabı)',
  'bk_sampiyon1': 'Şampiyon Biyokimya 1', 'bk_sampiyon2': 'Şampiyon Biyokimya 2', 'bk_tusanaliz': 'TUS Analiz Biyokimya'}
 BOOKSETS = {
+ 'MB': (['k_mb_enterik', 'k_mb_salmonella', 'k_mb_anaerop', 'k_mb_anaerop_spor'], ['mb_speetus', 'mb_fasttrack', 'mb_sampiyon2', 'mb_immun']),
+ 'PN': ([], ['fz_sampiyon2', 'bk_sampiyon1']),
  'AN': (['k_an_agiz', 'k_an_tukuruk', 'k_an_dil', 'k_an_pharynx', 'k_an_ozofagus', 'k_an_inguinal', 'k_an_mide', 'k_an_karaciger', 'k_an_periton',
          'k_an_karin_arter', 'k_an_bagirsak', 'k_an_pankreas'], ['an_sampiyon', 'an_tusem', 'an_tusanaliz']),
  'HE': (['k_hi_agiz', 'k_hi_tukuruk', 'k_hi_ozofagus_mide', 'k_hi_bagirsak', 'k_hi_kc', 'k_em_sindirim'], ['hi_meditus', 'hi_fasttrack']),
