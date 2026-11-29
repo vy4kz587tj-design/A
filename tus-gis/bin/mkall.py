@@ -1,0 +1,190 @@
+# -*- coding: utf-8 -*-
+"""Tek PDF: GİS komitesi (Anatomi + Histoloji-Embriyoloji + Fizyoloji + Biyokimya) TUS çıkmışları, Tusdata düzeni.
+Yalnız komite slaytında karşılığı bulunan sorular alınır; SS her zaman komite slaytından."""
+import sys, os, json, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "bin"))
+import tus, mkbank, td
+from pypdf import PdfReader, PdfWriter
+
+ALLDECKS = [d for s in ("AN", "HE", "FZ", "BK") for d in mkbank.BOOKSETS[s][0]]
+PARTS = [("AN", "Anatomi", "an.txt", "an_tt*.py", "Ağız, farinks, özofagus, karın duvarı, mide, karaciğer, periton, damarlar, bağırsaklar, pankreas"),
+         ("HE", "Histoloji ve Embriyoloji", "he.txt", "he_tt*.py", "Sindirim kanalı ve bezlerin histolojisi, sindirim sisteminin gelişimi"),
+         ("FZ", "Fizyoloji", "fz.txt", "fz_tt*.py", "GİS organizasyonu, motilite, salgı, sindirim, emilim, pankreas hormonları"),
+         ("BK", "Biyokimya", "bk.txt", "bk_tt*.py", "Karbonhidrat, lipit, amino asit, nükleotid metabolizması ve entegrasyon")]
+CACHE = os.path.join(ROOT, "qb", "slidehit.json")
+HC = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+
+
+STOP = set("aşağıdakilerden hangisi hangileri ilgili olarak değildir yanlıştır doğrudur ifadelerden yukarıdaki sentezi enzimi eksikliği seçeneği".split())
+
+
+def ctx_terms(sol, extra):
+    t = " ".join(re.findall(r"\*\*(.+?)\*\*", sol["exp"])) + " " + (sol.get("kod") or "") + " " + extra
+    out = {tus.fold(w) for w in re.findall(r"[\wçğıöşüÇĞİÖŞÜ]{5,}", t)}
+    return {w for w in out if w not in STOP}
+
+
+def deck_hit(subj, sol, extra=""):
+    """komite slaytında eşleşme: (puan, deste, sayfa, ifade) ya da None.
+    Otomatik bulunan sayfada, aranan ifadeden başka en az bir bağlam terimi de geçmeli (yanlış slayt SS'ini önler)."""
+    if sol.get("ss") and sol["ss"][0].startswith("k_"):
+        b, p, fd = sol["ss"]; return (1.0, b, p, fd)
+    phrases = [x for x in [sol.get("f"), sol["ss"][2] if sol.get("ss") else None] if x]
+    bold = [re.sub(r"[()*]", "", b).strip() for b in re.findall(r"\*\*(.+?)\*\*", sol["exp"])]
+    phrases += [b for b in bold if 5 <= len(b) <= 40 and not re.search(r"^(I|II|III|IV|V)[ ,]|ve$", b)]
+    ctx = ctx_terms(sol, extra)
+    pref = sol.get("d") if (sol.get("d") or "").startswith("k_") else None
+    own = mkbank.BOOKSETS[subj][0]
+    for fp in phrases:
+        key = f"v2|{subj}|{pref}|{fp}|{'/'.join(sorted(ctx))[:300]}"
+        if key not in HC:
+            best = None
+            for group in ([pref] if pref else [], own, [d for d in ALLDECKS if d not in own]):
+                if not group: continue
+                cands = tus.search([(t, 2 if len(t) >= 6 else 1) for t in re.findall(r"[\wçğıöşüÇĞİÖŞÜ]{3,}", fp)],
+                                   [(g + ".pdf", g) for g in group], top=12, show=1)
+                ftoks = {tus.fold(w) for w in re.findall(r"[\wçğıöşüÇĞİÖŞÜ]+", fp)}
+                for sc_, b, p, _ in cands:
+                    b = b[:-4]
+                    pg = tus.fold(tus.index_book(os.path.join(tus.BOOKS, b + ".pdf"))[p - 1])
+                    nctx = sum(1 for w in ctx if w not in ftoks and w in pg)
+                    if nctx < 1: continue
+                    try: m = tus._match(mkbank.words_of(b, p), fp)[0]
+                    except Exception: continue
+                    if m >= 0.75 and (best is None or (nctx, m) > (best[3], best[0])): best = (m, b, p, nctx)
+                if best: break
+            HC[key] = list(best[:3]) if best else None
+        r = HC[key]
+        if r: return (r[0], r[1], r[2], fp)
+    return None
+
+
+def collect(subj, selfile, solpat):
+    Q = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "qb/all_tt.json")))}
+    SOL = mkbank.load_sol(solpat)
+    sections, dropped = [], []
+    for line in open(os.path.join(ROOT, "sel", selfile)):
+        if "|" not in line: continue
+        title, ids = line.strip().split("|")
+        qs = []
+        for i in ids.split():
+            if i not in SOL: continue
+            base, sol = Q[i], SOL[i]
+            hit = deck_hit(subj, sol, (sol.get("o") or base["o"])["ABCDE".index(sol.get("a") or base["a"])] + " " + base["stem"])
+            if not hit: dropped.append(i); continue
+            st = sol.get("q") or re.sub(r"[ \t]+", " ", base["stem"]).strip()
+            st = re.sub(r"\s*(Bu sorunun orijinal hali.*|\(DUS.{0,3}(ta|da) sorulmaya uygun\))", "", st)
+            st = re.sub(r"\n(?!\s*(I{1,3}|IV|V|VI)\.\s)", " ", st)
+            st = re.sub(r"(?<=\S)\s+(?=(II|III|IV|V|VI)\.\s)", "\n", st)
+            if re.search(r"(^|\n)I\.\s", st):
+                # numaralı listeden sonra gelen soru cümlesini ayrı satıra al
+                st = re.sub(r"(?<=[a-zçğıöşü\)\.0-9])\s+(?=(Yukarıdaki|Bu hastada|Buna göre|Bu fetusta|[A-ZÇĞİÖŞÜ][a-zçğıöşü]+ ile ilgili yukarıdaki|[A-ZÇĞİÖŞÜ][^\n]{0,60} yukarıdaki))", "\n", st, count=1)
+            st = re.sub(r"[ \t]+", " ", st).strip()
+            opts = sol.get("o") or [re.sub(r"\s+", " ", re.sub(r"\s*(BİLİMLERİ TESTİ.*|TESTİ\s*\d?.*|Diğer sayfaya.*|\d{4} TESTİ.*)$", "", o)).strip() for o in base["o"]]
+            q = dict(id=i, q=st, o=opts, a=sol.get("a") or base["a"], exp=sol["exp"], oe=sol["oe"], kod=sol.get("kod"),
+                     tag=f"({mkbank.exam_label(base['exam'])} · S{base['n']})")
+            if sol.get("fig"):
+                fp = mkbank.fig_crop(base)
+                if fp: q["figimg"] = fp
+            sc, b, p, fd = hit
+            img, _ = tus.ss(b + ".pdf", p, fd)
+            if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+            elif sol.get("schema"): q["schema"] = sol["schema"]
+            qs.append(q)
+        if qs: sections.append((title, qs))
+    json.dump(HC, open(CACHE, "w"), ensure_ascii=False)
+    return sections, dropped
+
+
+def cover(b, total, counts):
+    b.new_page(plain=True); c = b.c; W, H = td.W, td.H
+    c.setFillColorRGB(0.55, 0.06, 0.20); c.rect(0, 0, W, H, stroke=0, fill=1)
+    c.setFillColorRGB(1, 1, 1); c.rect(36, 36, W - 72, H - 72, stroke=0, fill=1)
+    c.setFillColorRGB(0.55, 0.06, 0.20); c.rect(36, H - 250, W - 72, 150, stroke=0, fill=1)
+    c.setFillColorRGB(0.1, 0.1, 0.1)
+    t = "Dönem II · 3. Ders Kurulu · Konu Konu Sıralı Soru Kitabı"; tus.draw(c, (W - tus.tw(t, "LSB", 13)) / 2, H - 75, t, "LSB", 13)
+    c.setFillColorRGB(1, 1, 1)
+    for t, s, y in (("TÜM TUS", 46, H - 165), ("SORULARI", 46, H - 215)):
+        tus.draw(c, (W - tus.tw(t, "LSB", s)) / 2, y, t, "LSB", s)
+    c.setFillColorRGB(0.1, 0.1, 0.1)
+    t = "GİS KOMİTESİ"; tus.draw(c, (W - tus.tw(t, "LSB", 30)) / 2, H - 310, t, "LSB", 30)
+    t = "Gastrointestinal Sistem ve Metabolizma Ders Kurulu"; tus.draw(c, (W - tus.tw(t, "LS", 13)) / 2, H - 334, t, "LS", 13)
+    t = "TUS 2006 – 2026 · Temel Bilimler"; tus.draw(c, (W - tus.tw(t, "LSI", 13)) / 2, H - 354, t, "LSI", 13)
+    y = H - 420
+    for name, n in counts:
+        c.setFillColorRGB(0.93, 0.93, 0.93); c.roundRect(130, y - 8, W - 260, 30, 4, stroke=0, fill=1)
+        c.setFillColorRGB(0.1, 0.1, 0.1); tus.draw(c, 146, y + 2, name, "LSB", 15)
+        s = f"{n} soru"; tus.draw(c, W - 146 - tus.tw(s, "LS", 14), y + 2, s, "LS", 14); y -= 42
+    lines = [f"Toplam {total} soru · konu konu sıralı · her soruda şık şık çözüm",
+             "Yalnız komite slaytlarında karşılığı olan sorular alındı",
+             "Her sorunun altında cevabın geçtiği komite slaytı (kırmızı kutu)",
+             "Her dersin sonunda cevap anahtarı"]
+    y -= 10
+    for l in lines:
+        tus.draw(c, (W - tus.tw(l, "LS", 11.5)) / 2, y, l, "LS", 11.5); y -= 19
+
+
+def toc_pdf(path, entries, total_pages):
+    b = td.Book("İçindekiler"); b.new_page(plain=True); c = b.c; W, H = td.W, td.H
+    tus.draw(c, 70, H - 90, "İÇİNDEKİLER", "LSB", 24); c.setLineWidth(2); c.line(70, H - 100, W - 70, H - 100)
+    y = H - 135
+    for lvl, t, p in entries:
+        if y < 60:
+            b.new_page(plain=True); y = H - 70
+        f, s, ind = ("LSB", 12.5, 0) if lvl == 0 else ("LS", 10.2, 18)
+        if lvl == 0: y -= 8
+        tus.draw(c, 70 + ind, y, t, f, s); ps = str(p)
+        x1 = W - 70 - tus.tw(ps, f, s); tus.draw(c, x1, y, ps, f, s)
+        xd = 70 + ind + tus.tw(t, f, s) + 6
+        c.setFillColorRGB(0.6, 0.6, 0.6)
+        while xd < x1 - 8: c.circle(xd, y + 2.5, 0.6, stroke=0, fill=1); xd += 4
+        c.setFillColorRGB(0, 0, 0); y -= 17 if lvl == 0 else 14.5
+    return b.save(path)
+
+
+def main(outname):
+    data = []
+    for subj, name, sel, pat, sub in PARTS:
+        secs, drop = collect(subj, sel, pat)
+        n = sum(len(q) for _, q in secs)
+        print(f"{name}: {n} soru, slayt dışı çıkarılan {len(drop)}: {drop}", flush=True)
+        data.append((subj, name, sub, secs))
+    total = sum(len(q) for *_, s in data for _, q in s)
+    b = td.Book(outname[:-4])
+    cover(b, total, [(nm, sum(len(q) for _, q in s)) for _, nm, _, s in data])
+    toc = []
+    TOCP = 2                       # içindekiler sonradan 2 sayfa olarak eklenecek
+    b.page += TOCP
+    for subj, name, sub, secs in data:
+        part_start = b.page + 1
+        td.part_page(b, name, sub, sum(len(q) for _, q in secs), [(t, len(q)) for t, q in secs])
+        toc.append((0, td.tr_upper(name), part_start))
+        n = 0; allq = []
+        for title, qs in secs:
+            b.tab = name
+            if b.y < td.H - td.MT - 1 and b.y - 200 < td.MB:
+                if b.col == 0: b.col = 1; b.y = td.H - td.MT
+                else: b.new_page()
+            toc.append((1, title, b.page))
+            td.topic_head(b, title, len(qs))
+            for q in qs:
+                n += 1; q["n"] = n; td.render_q(b, q); allq.append(q)
+        td.answer_key(b, name, allq)
+    out = os.path.join(tus.OUT, outname)
+    tmp = out + ".body.pdf"; b.save(tmp)
+    tp = toc_pdf(out + ".toc.pdf", toc, b.page)
+    body = PdfReader(tmp); tocr = PdfReader(tp); w = PdfWriter()
+    w.add_page(body.pages[0])
+    tocpages = list(tocr.pages)[:TOCP]
+    for pg in tocpages: w.add_page(pg)
+    for _ in range(TOCP - len(tocpages)): w.add_blank_page(td.W, td.H)
+    for pg in body.pages[1:]: w.add_page(pg)
+    w.add_metadata({"/Title": outname[:-4]})
+    w.write(out); os.remove(tmp); os.remove(tp)
+    print(out, f"{os.path.getsize(out)/1e6:.1f} MB", total, "soru", flush=True)
+    return out
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "GIS Komitesi - TUM TUS SORULARI 2006-2026 (Tusdata duzeni, tek kitap).pdf")
