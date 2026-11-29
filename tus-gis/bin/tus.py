@@ -362,6 +362,30 @@ def answer_key(c, head, topic, qs):
         draw(c, M, f.y, l, "LSI", 7.5); f.y -= 10
     f.finish()
 
+def section_banner(f, title):
+    # banner bir sütunun başında dursun (sütun ortasında kalmasın)
+    if not (f.y > H - 60):
+        if f.col == 0: f.col = 1; f.y = H - 52
+        else: f.new_page()
+    c = f.c; x = f.x(); bh = 15
+    c.setFillColorRGB(*QRED); c.roundRect(x, f.y - bh, CW, bh, 3, stroke=0, fill=1)
+    c.setFillColorRGB(1, 1, 1); draw(c, x + 7, f.y - bh + 4.3, title.upper(), "LSB", 8.6)
+    f.y -= bh + 9
+
+def build_multi(head, topic, sections, outname):
+    from io import BytesIO
+    buf = BytesIO(); c = canvas.Canvas(buf, pagesize=(W, H)); c.setTitle(outname[:-4]); c.setAuthor("TUS çalışma notu")
+    f = Flow(c, head, topic); allq = []
+    for title, qs in sections:
+        section_banner(f, title)
+        for q in qs:
+            tag = f"(Çıkmış soru – TUS 2026 Temel, S{q['n']})"
+            if q.get("komite"): tag += f"   ◆ {q['komite']}"
+            render_q(f, q, tag); allq.append(q)
+    f.finish()
+    answer_key(c, head, topic, allq)
+    c.save(); path = os.path.join(OUT, outname); open(path, "wb").write(buf.getvalue()); return path
+
 def build(code, head, topic, qs, outname):
     from io import BytesIO
     buf = BytesIO(); c = canvas.Canvas(buf, pagesize=(W, H))

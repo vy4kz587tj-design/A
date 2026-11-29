@@ -307,3 +307,111 @@ SOL.update({
  kod="Statin miyopatisi + 3A4 inhibitörü: nefazodon, makrolid, azol, proteaz inhibitörü, greyfurt. Pravastatin/rosuvastatin güvenli seçenek.",
  kw=[("simvastatin", 3), ("nefazodon", 4), ("miyopati", 2), ("CYP3A4", 2)]),
 })
+
+# ---- SS (komite slaytı / TUS kitabı) ve şema atamaları ----
+def _S(book, label, p, find): return {"book": book + ".pdf", "label": label, "p": p, "find": find}
+KFS = "Komite Fizyoloji — Sindirim kanalının salgı işlevleri"
+KFM = "Komite Fizyoloji — GİS Motilitesi"
+KBG = "Komite Biyokimya — Glikojen metabolizması"
+KBN = "Komite Biyokimya — Nükleotid metabolizması"
+KBL = "Komite Biyokimya — Lipit metabolizması"
+KBO = "Komite Biyokimya — Hücresel oksijen kullanımı"
+BS1 = "Biyokimya Şampiyonların Notu (21. baskı) Cilt 1"
+BS2 = "Biyokimya Şampiyonların Notu (21. baskı) Cilt 2"
+FS2 = "Fizyoloji Şampiyonların Notu (21. baskı) Cilt 2"
+
+SOL[19]["ss"] = _S("k_fz_salgi", KFS, 23, "Gastrin, G hücrelerinden salgılanan bir hormondur")
+SOL[22]["ss"] = _S("k_fz_motilite", KFM, 51, "internal anal sfinkter || gevşer ve eğer aynı anda eksternal")
+SOL[29]["ss"] = _S("bk_sampiyon2", BS2, 87, "Glukoz-6-fosfataz eksikliğine bağlı olarak hiperürisemi görülür")
+SOL[30]["ss"] = _S("bk_sampiyon1", BS1, 13, "Ayırıcılar (Uncoupler)")
+SOL[32]["ss"] = _S("bk_sampiyon2", BS2, 88, "ürik asidi suda çözünen allantoine çeviren ürat oksidaz")
+SOL[33]["ss"] = _S("k_bk_nukleotid", KBN, 41, "β-alanin, β-aminoisobutirat")
+SOL[36]["ss"] = _S("fz_sampiyon2", FS2, 111, "İştahı Azaltan")
+SOL[37]["ss"] = _S("k_bk_lipit", KBL, 11, "GM-2 gangliozit ve globozit birikir")
+SOL[38]["ss"] = _S("k_bk_lipit", KBL, 22, "Hormona duyarlı lipaz, (özellikle epinefrin ve glukagon")
+SOL[42]["ss"] = _S("k_bk_oksijen", KBO, 12, "hidroksillenemez yıkımdan kaçar")
+MBS = "Mikrobiyoloji Şampiyonların Notu (21. baskı) Cilt 2"
+MBI = "Komite Mikrobiyoloji — İmmünoloji ders notu"
+SOL[50]["ss"] = _S("k_mb_anaerop", "Komite Mikrobiyoloji — Anaerop bakteriler", 51, "C.perfringens kolonileri: İç içe iki || hemoliz zonu")
+SOL[51]["ss"] = _S("k_mb_enterik", "Komite Mikrobiyoloji — Enterik gram negatif çomaklar", 13, "XLD.(Xylose Lysine Deoxycholate)")
+SOL[56]["ss"] = _S("mb_sampiyon2", MBS, 86, "Calicivirüs")
+SOL[61]["ss"] = _S("mb_immun", MBI, 1, "Tip 1 aşırı duyarlılık reaksiyonunda görev alan IgE")
+SOL[62]["ss"] = _S("mb_sampiyon2", MBS, 8, "Isospora belli (insan) || İmmün yetmezliklilerde kronik ishal")
+SOL[68]["ss"] = _S("mb_sampiyon2", MBS, 77, "Epstein-Barr || C3d Kompleman resept örü CR2")
+
+SOL[48]["schema"] = {"title": "Kıvrık gram negatif basiller (üreaz ayrımı)",
+ "head": ["Özellik", "H. pylori", "Campylobacter jejuni"], "widths": [0.26, 0.37, 0.37],
+ "rows": [["Oksidaz / Katalaz", "Pozitif", "Pozitif"], ["Üreaz", "POZİTİF (güçlü)", "Negatif"],
+          ["Üreme ısısı", "37 °C (mikroaerofil)", "42 °C"], ["Yerleşim", "Mide antrumu", "İnce/kalın bağırsak"],
+          ["İlişkili hastalık", "Gastrit, ülser, MALT lenfoma, Ca", "Enterit, Guillain-Barré"]],
+ "note": "Mide biyopsisi + üreaz(+) kıvrık GNB = H. pylori (üre nefes / CLO testi)."}
+SOL[53]["schema"] = {"title": "Listeria monocytogenes — ayırt edici özellikler",
+ "head": ["Özellik", "Listeria monocytogenes"], "widths": [0.4, 0.6],
+ "rows": [["Morfoloji", "Sporsuz, aerop, gram (+) kısa basil; V/L (Çin harfi) dizilim"],
+          ["Hareket", "25 °C'de takla (tumbling); yarı katıda şemsiye"],
+          ["Üreme", "4 °C'de üreyebilir (soğukta zenginleştirme)"],
+          ["Bulaş", "Pastörize olmayan süt/peynir, şarküteri, az pişmiş et"],
+          ["Risk / tedavi", "Gebe-yenidoğan-yaşlı-immünsüprese; ampisilin (sefalosporine doğal dirençli)"]]}
+SOL[55]["schema"] = {"title": "Replikasyonda revers transkriptaz kullanan viruslar",
+ "head": ["Virus", "Genom → replikasyon"], "widths": [0.4, 0.6],
+ "rows": [["Hepatit B (Hepadnaviridae)", "Kısmi dsDNA → PREGENOMİK RNA → (RT) → DNA"],
+          ["Retroviruslar (HIV)", "(+)ssRNA → (RT) → DNA → entegrasyon"],
+          ["HPV, HSV, Adeno, Pox", "dsDNA → DNA polimeraz (RT YOK)"]],
+ "note": "DNA virüsü olup RT kullanan tek grup HBV → tenofovir / entekavir etkili."}
+
+# Kaynağı tek sayfada geçmeyen sorular → özet şema
+SOL[28]["schema"] = {"title": "Pıhtılaşma faktörlerinin sentez yeri",
+ "head": ["Faktör", "Sentez yeri", "Not"], "widths": [0.30, 0.34, 0.36],
+ "rows": [["I, II, V, VII, IX, X, XI, XIII", "Karaciğer (hepatosit)", "II-VII-IX-X: K vitamini bağımlı"],
+          ["III (doku faktörü)", "Subendotel fibroblast / düz kas", "Karaciğer DIŞI — ekstrinsik yolu başlatır"],
+          ["IV (Ca²⁺)", "Diyet / kemik", "Kofaktör"],
+          ["vWF", "Endotel + megakaryosit", "FVIII taşıyıcısı"],
+          ["VIII", "Karaciğer sinüzoidal endotel", "Karaciğerde, hepatositte değil"]]}
+SOL[35]["schema"] = {"title": "Nörotransmitter öncülü amino asitler",
+ "head": ["Amino asit", "Ürün (nörotransmitter)"], "widths": [0.4, 0.6],
+ "rows": [["Glutamat", "GABA (glutamat dekarboksilaz, B6) — ayrıca uyarıcı NT"],
+          ["Histidin", "Histamin (histidin dekarboksilaz)"],
+          ["Tirozin", "Dopamin → Noradrenalin → Adrenalin"],
+          ["Triptofan", "Serotonin → Melatonin"],
+          ["VALİN", "Nörotransmitter YAPMAZ — süksinil-KoA'ya yıkılır"]]}
+SOL[44]["schema"] = {"title": "Mangan (Mn²⁺) gerektiren enzimler ve sfingozin sentezi",
+ "head": ["Basamak / Enzim", "Rol"], "widths": [0.46, 0.54],
+ "rows": [["Serin + Palmitoil-KoA → 3-ketosfinganin", "Serin palmitoiltransferaz (PLP + Mn²⁺)"],
+          ["3-ketosfinganin → sfinganin", "NADPH"],
+          ["Sfinganin → seramid → sfingozin", "Açillenme + FAD'li desatüraz"],
+          ["Diğer Mn enzimleri", "Arginaz, piruvat karboksilaz, Mn-SOD (mitokondri)"]],
+ "note": "Soruda sorulan element: Manganez (Mn)."}
+SOL[46]["schema"] = {"title": "Koenzim – taşıdığı grup (doğru eşleştirmeler)",
+ "head": ["Koenzim", "Taşıdığı grup / reaksiyon"], "widths": [0.4, 0.6],
+ "rows": [["Koenzim A", "Açil grubu"],
+          ["Biotin", "CO₂ — karboksilasyon"],
+          ["Piridoksal fosfat (B6)", "Amino grubu — transaminasyon"],
+          ["FAD / FMN", "Elektron — oksidasyon/redüksiyon"],
+          ["Tiamin pirofosfat (TPP)", "ALDEHİT (aktif aldehit, 2C) — transketolaz"],
+          ["Lipoik asit (YANLIŞ eşleşme)", "Açil + elektron taşır — aldehit DEĞİL"]],
+ "note": "E şıkkı yanlış: aldehit transferi TPP'nin işidir, lipoik asidin değil."}
+
+PA1 = "Patoloji Şampiyonların Notu (21. baskı) Cilt 1"
+PA2 = "Patoloji Şampiyonların Notu (21. baskı) Cilt 2"
+FA2 = "Farmakoloji Şampiyonların Notu (21. baskı) Cilt 2"
+SOL[65]["ss"] = _S("pa_sampiyon2", PA2, 69, "tebeşir beyazı yağ nekrozu alanları izlenir")
+SOL[69]["ss"] = _S("pa_sampiyon1", PA1, 55, "obliteratif flebit ile karakterize bir hasta")
+SOL[78]["ss"] = _S("pa_sampiyon2", PA2, 33, "düşük dereceli (eski ismi mukosel) ve yüksek dereceli müsinöz neoplaziler")
+SOL[81]["ss"] = _S("pa_sampiyon2", PA2, 61, "yıldız tipinde santral skar görülür")
+SOL[82]["ss"] = _S("pa_sampiyon2", PA2, 68, "Tripsin aktivasyonunun akut pankreatiti başlatan olaydır")
+SOL[87]["ss"] = _S("fa_sampiyon2", FA2, 213, "Antrakinon türevleri (Aloe, senna")
+SOL[96]["ss"] = _S("fa_sampiyon2", FA2, 57, "GLP-1 reseptör agonisti")
+SOL[84]["schema"] = {"title": "CYP3A4: indükleyiciler ve inhibitörler",
+ "head": ["İndükleyiciler (düzeyi düşürür)", "İnhibitörler (düzeyi yükseltir)"], "widths": [0.5, 0.5],
+ "rows": [["Rifampin", "Ritonavir / kobisistat (proteaz inh.)"],
+          ["Karbamazepin, Fenitoin, Fenobarbital", "Klaritromisin, eritromisin (makrolid)"],
+          ["St. John's wort", "Ketokonazol, itrakonazol, posakonazol (azol)"],
+          ["Griseofulvin, Rifabutin", "Verapamil, diltiazem; greyfurt suyu"]],
+ "note": "Soruda inhibisyon YAPMAYAN = Rifampin (güçlü indükleyici)."}
+SOL[99]["schema"] = {"title": "Statin + CYP3A4 inhibitörü = miyopati/rabdomiyoliz",
+ "head": ["Konu", "Açıklama"], "widths": [0.34, 0.66],
+ "rows": [["CYP3A4 ile yıkılan statinler", "Simvastatin, lovastatin, atorvastatin"],
+          ["Riski artıran (3A4 inhib.)", "Nefazodon, makrolid, azol, proteaz inh., greyfurt, verapamil"],
+          ["Sonuç", "Statin düzeyi ↑ → yaygın kas ağrısı, CK ↑, rabdomiyoliz"],
+          ["Güvenli statin", "Pravastatin, rosuvastatin (CYP3A4 substratı değil)"]],
+ "note": "Bu hastada eklenen antidepresan: Nefazodon (güçlü CYP3A4 inhibitörü)."}
