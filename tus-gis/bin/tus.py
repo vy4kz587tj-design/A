@@ -168,9 +168,9 @@ def _match(words, find):
         if hit == L: break
     return best[0] / L, best[1]
 
-def ss(book, p, find, dpi=150):
+def ss(book, p, find, dpi=300):
     """find: 'ifade' ya da 'ifade1 || ifade2' (her biri ayrı kırmızı kutu; ok ilkine)"""
-    key = hashlib.md5(f"{book}|{p}|{find}|{dpi}|v4".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{book}|{p}|{find}|{dpi}|v5".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, 1.0
     src = os.path.join(BOOKS, book)
@@ -189,28 +189,33 @@ def ss(book, p, find, dpi=150):
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
         row = [w for w in words if w["bottom"] * s > y0 - 2 and w["top"] * s < y1 + 2]
         lx0 = min([x0] + [w["x0"] * s for w in row]); lx1 = max([x1] + [w["x1"] * s for w in row])
-        cw = min(IW, max(lx1 - lx0 + 60, IW * 0.55)); ch = min(IH, max(y1 - y0 + 170, cw * 0.52))
-        cx, cy = (lx0 + lx1) / 2, (y0 + y1) / 2 - 10
+        u0 = s / 2.08
+        cw = min(IW, max(lx1 - lx0 + 60 * u0, IW * 0.55)); ch = min(IH, max(y1 - y0 + 170 * u0, cw * 0.52))
+        cx, cy = (lx0 + lx1) / 2, (y0 + y1) / 2 - 10 * u0
         Lc = min(max(0, cx - cw / 2), IW - cw); Tc = min(max(0, cy - ch / 2), IH - ch)
-        d = ImageDraw.Draw(im); pad = 6; red = (205, 25, 25)
+        d = ImageDraw.Draw(im); red = (205, 25, 25)
+        u = s / 2.08                       # 150 dpi referans birimi; dpi ile orantılı kalınlık
+        pad = int(6 * u); bw = max(3, int(4 * u)); rad = int(6 * u)
         for bx in boxes[1:]:
-            d.rounded_rectangle([bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad], radius=6, outline=red, width=4)
+            d.rounded_rectangle([bx[0] - pad, bx[1] - pad, bx[2] + pad, bx[3] + pad], radius=rad, outline=red, width=bw)
         x0, y0, x1, y1 = boxes[0]
-        d.rounded_rectangle([x0 - pad, y0 - pad, x1 + pad, y1 + pad], radius=6, outline=red, width=4)
-        tipx, tipy = x0 + min(40, (x1 - x0) / 3), y0 - pad - 3
-        if tipy - Tc > 55: sx, sy = tipx - 30, max(Tc + 8, tipy - 70)
+        d.rounded_rectangle([x0 - pad, y0 - pad, x1 + pad, y1 + pad], radius=rad, outline=red, width=bw)
+        aw = max(4, int(5 * u)); ah = int(18 * u)
+        tipx, tipy = x0 + min(40 * u, (x1 - x0) / 3), y0 - pad - 3 * u
+        if tipy - Tc > 55 * u: sx, sy = tipx - 30 * u, max(Tc + 8 * u, tipy - 70 * u)
         else:
-            tipx, tipy = x0 - pad - 3, (y0 + y1) / 2; sx, sy = max(Lc + 8, tipx - 80), tipy
-            if tipx - Lc < 40: tipx, tipy = (x0 + x1) / 2, y1 + pad + 3; sx, sy = tipx, min(Tc + ch - 8, tipy + 70)
-        d.line([sx, sy, tipx, tipy], fill=red, width=5)
+            tipx, tipy = x0 - pad - 3 * u, (y0 + y1) / 2; sx, sy = max(Lc + 8 * u, tipx - 80 * u), tipy
+            if tipx - Lc < 40 * u: tipx, tipy = (x0 + x1) / 2, y1 + pad + 3 * u; sx, sy = tipx, min(Tc + ch - 8 * u, tipy + 70 * u)
+        d.line([sx, sy, tipx, tipy], fill=red, width=aw)
         a = math.atan2(tipy - sy, tipx - sx)
         for da in (0.5, -0.5):
-            d.line([tipx, tipy, tipx - 18 * math.cos(a + da), tipy - 18 * math.sin(a + da)], fill=red, width=5)
+            d.line([tipx, tipy, tipx - ah * math.cos(a + da), tipy - ah * math.sin(a + da)], fill=red, width=aw)
         im = im.crop((int(Lc), int(Tc), int(Lc + cw), int(Tc + ch)))
     else:
         os.remove(base + ".png"); return None, score
-    if im.width > 720: im = im.resize((720, int(im.height * 720 / im.width)), Image.LANCZOS)
-    im.save(out, "JPEG", quality=68, optimize=True); os.remove(base + ".png")
+    cap = 1500
+    if im.width > cap: im = im.resize((cap, int(im.height * cap / im.width)), Image.LANCZOS)
+    im.save(out, "JPEG", quality=92, optimize=True); os.remove(base + ".png")
     return out, score
 
 # ------------------------------------------------------------------ özet şema (kaynak SS'i yoksa)
@@ -264,7 +269,7 @@ def schema(sc):
 # ------------------------------------------------------------------ soru çizimi
 def image_block(f, path, caption):
     im = Image.open(path); iw = CW; ih = iw * im.height / im.width
-    if ih > 165: ih = 165; iw = ih * im.width / im.height
+    if ih > 205: ih = 205; iw = ih * im.width / im.height
     capl = wrap(caption, "LSI", 6.3, CW)
     f.need(ih + 10 + 8 * len(capl)); x = f.x(); c = f.c
     c.drawImage(ImageReader(path), x, f.y - ih, iw, ih)
