@@ -97,6 +97,46 @@ def collect(subj, selfile, solpat):
     return sections, dropped
 
 
+BLAB = {"an_tusworld": "Tusworld", "an_meditus2": "Meditus", "an_meditus19": "Meditus", "an_klinisyen": "Klinisyen", "an_tusem_soru": "TUSEM", "an_vaka": "Vaka",
+        "bk_24deneme": "Deneme", "bk_prime": "Prime", "bk_vaka": "Vaka", "bk_tbk": "TBK", "fz_vaka": "Vaka", "fz_24deneme": "Deneme", "an_24deneme": "Deneme", "an_tipak": "Tıpak"}
+DTOP = {"k_an_agiz": "Ağız Boşluğu, Damak ve Dişler", "k_an_tukuruk": "Tükürük Bezleri", "k_an_dil": "Dil", "k_an_pharynx": "Pharynx", "k_an_ozofagus": "Oesophagus",
+        "k_an_inguinal": "Karın Duvarı ve İnguinal Kanal", "k_an_mide": "Mide", "k_an_karaciger": "Karaciğer ve Safra Yolları", "k_an_periton": "Periton",
+        "k_an_karin_arter": "Karın Arterleri, Portal Dolaşım ve Otonom İnervasyon", "k_an_bagirsak": "Bağırsaklar ve Anal Kanal", "k_an_pankreas": "Pankreas ve Dalak",
+        "k_bk_glikojen": "Glikojen Metabolizması ve Glikojen Depo Hastalıkları", "k_bk_kh": "Glikoliz, Glukoneogenez ve Pirüvat Metabolizması",
+        "k_bk_uronik": "Pentoz Fosfat Yolu, Uronik Asit Yolu, Fruktoz-Galaktoz-Sorbitol", "k_bk_sas": "Sitrik Asit Siklusu",
+        "k_bk_solunum": "Elektron Transport Zinciri, Oksidatif Fosforilasyon ve Serbest Radikaller", "k_bk_oksijen": "Elektron Transport Zinciri, Oksidatif Fosforilasyon ve Serbest Radikaller",
+        "k_bk_lipit": "Yağ Asidi Oksidasyonu, Keton Cisimleri ve Lipoliz", "k_bk_lipojenez": "Lipojenez, Kolesterol, Lipoproteinler ve Kompleks Lipitler",
+        "k_bk_amino": "Amino Asit Metabolizması, Üre Döngüsü ve Amino Asit Türevleri", "k_bk_nukleotid": "Nükleotid Metabolizması",
+        "k_fz_sindirim": "Sindirim Biyokimyası: Pankreas Enzimleri ve Safra Asitleri", "k_fz_salgi": "Sindirim Biyokimyası: Pankreas Enzimleri ve Safra Asitleri",
+        "k_em_sindirim": "Sindirim Sisteminin Gelişimi (Embriyoloji)"}
+
+
+def add_bank(subj, sections):
+    SOLB = mkbank.load_sol("bank/*.py")
+    SL = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "qb/bank_slide.json")))}
+    bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]; nadd = 0; drop = []
+    for i, sol in SOLB.items():
+        bank = i.split("#")[0]; sj = sol.get("subj") or (SL[i]["subj"] if i in SL else {"an": "AN", "bk": "BK", "fz": "FZ", "hi": "HE"}[bank[:2]])
+        if sj != subj: continue
+        if sol.get("f"):
+            hit = deck_hit(subj, sol, sol["q"] + " " + " ".join(sol["o"]))
+        elif i in SL:
+            sl = SL[i]["slide"]; hit = (1.0, sl["deck"], sl["page"], sl["find"])
+        else: hit = None
+        if not hit: drop.append(i); continue
+        sc, b, p, fd = hit
+        img, _ = tus.ss(b + ".pdf", p, fd)
+        if not img: drop.append(i); continue
+        n = i.split("#")[1].split("@")[0]
+        q = dict(id=i, q=sol["q"], o=sol["o"], a=sol["a"], exp=sol["exp"], oe=sol["oe"], kod=sol.get("kod"),
+                 tag=f"({BLAB.get(bank, bank)} · S{n})", ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
+        title = DTOP.get(b, "Diğer")
+        if title not in bysec: bysec[title] = []; order.append(title)
+        bysec[title].append(q); nadd += 1
+    print(f"  banka: {subj} +{nadd}, slayt dışı {len(drop)}: {drop}", flush=True)
+    return [(t, bysec[t]) for t in order if bysec[t]]
+
+
 def cover(b, total, counts):
     b.new_page(plain=True); c = b.c; W, H = td.W, td.H
     c.setFillColorRGB(0.55, 0.06, 0.20); c.rect(0, 0, W, H, stroke=0, fill=1)
@@ -147,6 +187,7 @@ def main(outname):
     data = []
     for subj, name, sel, pat, sub in PARTS:
         secs, drop = collect(subj, sel, pat)
+        secs = add_bank(subj, secs)
         n = sum(len(q) for _, q in secs)
         print(f"{name}: {n} soru, slayt dışı çıkarılan {len(drop)}: {drop}", flush=True)
         data.append((subj, name, sub, secs))
