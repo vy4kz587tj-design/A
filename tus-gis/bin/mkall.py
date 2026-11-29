@@ -4,6 +4,7 @@ Yalnız komite slaytında karşılığı bulunan sorular alınır; SS her zaman 
 import sys, os, json, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "bin"))
+import numpy as np
 import tus, mkbank, td
 from pypdf import PdfReader, PdfWriter
 
@@ -197,6 +198,41 @@ def add_medfz(sections):
     return [(t, bysec[t]) for t in order if bysec[t]]
 
 
+def add_lab(subj, sections):
+    """Anatomi pratik fotoğraflarından spot soruları: seçilen etiket kutusu kapatılır, '?' konur."""
+    if subj != "AN": return sections
+    import random
+    from PIL import Image, ImageDraw, ImageFont
+    sys.path.insert(0, os.path.join(ROOT, "sol", "lab")); import spots
+    bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]; n = 0
+    fnt = ImageFont.truetype(tus.FONTS["DJB"], 120)
+    for pg, ans, cx, cy, bw, bh, dis, topic in spots.LAB:
+        src = os.path.join(ROOT, f"qb2/lab/p-{pg:02d}.png")
+        if not os.path.exists(src): continue
+        im = Image.open(src).convert("RGB"); W, H = im.size
+        qo = os.path.join(tus.IMG, f"lab_q_{pg}.jpg"); oo = os.path.join(tus.IMG, f"lab_o_{pg}.jpg")
+        if not (os.path.exists(qo) and os.path.exists(oo)):
+            q_im = im.copy(); d = ImageDraw.Draw(q_im)
+            x0, y0, x1, y1 = (cx - bw / 2 * 1.08) * W, (cy - bh / 2 * 1.12) * H, (cx + bw / 2 * 1.08) * W, (cy + bh / 2 * 1.12) * H
+            d.rounded_rectangle([x0, y0, x1, y1], radius=22, fill=(235, 235, 235), outline=(200, 30, 30), width=8)
+            tw_ = d.textlength("?", font=fnt); d.text(((x0 + x1) / 2 - tw_ / 2, (y0 + y1) / 2 - 70), "?", font=fnt, fill=(200, 30, 30))
+            for im_, out in ((q_im, qo), (im, oo)):
+                a = np.array(im_.convert("L")); ys, xs = np.where(a < 245)
+                box = (max(0, xs.min() - 10), max(0, ys.min() - 10), min(W, xs.max() + 10), min(H, ys.max() + 10)) if len(xs) else (0, 0, W, H)
+                c = im_.crop(box); c.thumbnail((1500, 1900)); c.save(out, "JPEG", quality=88)
+        rnd = random.Random(pg * 7919); opts = [ans] + list(dis); rnd.shuffle(opts); a = "ABCDE"[opts.index(ans)]
+        oe = []
+        for o in opts:
+            oe.append(f"Doğru. Kırmızı '?' ile kapatılan etiket **{ans}**'dir." if o == ans else f"Yanlış. **{o}**, aynı bölgenin başka bir yapısıdır; işaretli yapı değildir.")
+        q = dict(id=f"lab#{pg}", q="Pratik soru: Anatomi laboratuvarı modelinde, fotoğrafta kırmızı '?' ile kapatılan etiketin gösterdiği yapı aşağıdakilerden hangisidir?",
+                 o=opts, a=a, exp=f"Okla gösterilen yapı **{ans}**'dir ({topic.lower()}). Aşağıdaki etiketli fotoğraf aynı modelin cevap anahtarıdır.", oe=oe, kod=None,
+                 tag=f"(Anatomi Pratik · Komite · fotoğraf {pg})", figimg=qo, ss=dict(img=oo, label="Anatomi pratik – etiketli fotoğraf", p=pg))
+        if topic not in bysec: bysec[topic] = []; order.append(topic)
+        bysec[topic].append(q); n += 1
+    print(f"  pratik spot: +{n}", flush=True)
+    return [(t, bysec[t]) for t in order if bysec[t]]
+
+
 def add_exam(subj, sections):
     SOLE = mkbank.load_sol("exam/*.py"); items = sorted([(v["n"], k, v) for k, v in SOLE.items() if v["sec"] == subj])
     if not items: return sections
@@ -274,6 +310,7 @@ def main(outname):
         secs, drop = collect(subj, sel, pat)
         secs = add_bank(subj, secs)
         if subj == "FZ": secs = add_medfz(secs)
+        secs = add_lab(subj, secs)
         secs = add_exam(subj, secs)
         n = sum(len(q) for _, q in secs)
         print(f"{name}: {n} soru, slayt dışı çıkarılan {len(drop)}: {drop}", flush=True)

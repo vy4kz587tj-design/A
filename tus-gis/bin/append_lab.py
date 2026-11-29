@@ -9,8 +9,7 @@ from reportlab.lib.utils import ImageReader
 from pypdf import PdfReader, PdfWriter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 base = sys.argv[1]; outp = sys.argv[2]
-SRC = [("ANATOMİ PRATİK ATLASI (LAB)", "GİS Komitesi · model fotoğrafları, yapılar etiketli · Ağız, farinks, özofagus, karın, mide, bağırsak, karaciğer, pankreas", os.path.join(ROOT, "qb2/an_komite4_pratik.pdf")),
-       ("HİSTOLOJİ PRATİK NOTLARI (LAB)", "GİS Histoloji laboratuvarı · preparat görüntüleri ve el notları", os.path.join(ROOT, "qb2/hi_gis_lab_furkan.pdf"))]
+SRC = [("HİSTOLOJİ PRATİK NOTLARI (LAB)", "GİS Histoloji laboratuvarı · preparat görüntüleri ve el notları", os.path.join(ROOT, "qb2/hi_gis_lab_furkan.pdf"))]
 buf = BytesIO(); c = canvas.Canvas(buf, pagesize=(td.W, td.H)); tmp = os.path.join(ROOT, "qb2/lab_pages"); os.makedirs(tmp, exist_ok=True)
 for title, sub, pdf in SRC:
     c.setFillColorRGB(*td.TABBG); c.rect(0, td.H * 0.52, td.W, 150, stroke=0, fill=1); c.setFillColorRGB(1, 1, 1)
