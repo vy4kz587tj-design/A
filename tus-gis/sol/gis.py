@@ -7,13 +7,12 @@ import importlib.util, os
 _sp = importlib.util.spec_from_file_location("anat", os.path.join(os.path.dirname(__file__), "anatomi.py"))
 _an = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_an)
 
-SECTIONS = [("Anatomi", [3, 8, 9, 10, 11, 12]),
-            ("Histoloji", [19]),
-            ("Fizyoloji", [22, 28]),
-            ("Biyokimya - Metabolizma", [29, 30, 32, 33, 35, 36, 37, 38, 42, 44, 46]),
-            ("Mikrobiyoloji - İmmünoloji", [48, 50, 51, 53, 55, 56, 61, 62, 68]),
-            ("Patoloji", [65, 69, 78, 81, 82]),
-            ("Farmakoloji", [84, 87, 96, 99])]
+# Gastrointestinal Sistem komitesi — yalnız komite dersleri (Anatomi, Histoloji, Embriyoloji, Fizyoloji, Biyokimya/Metabolizma).
+# Mikrobiyoloji/Patoloji/Farmakoloji bu komiteye girmez; S11 (üriner) ve S28 (hematoloji) GİS dışı olduğu için alınmadı.
+SECTIONS = [("Anatomi", [3, 8, 9, 10, 12]),
+            ("Histoloji ve Embriyoloji", [19]),
+            ("Fizyoloji", [22]),
+            ("Biyokimya (Metabolizma)", [29, 30, 32, 33, 35, 36, 37, 38, 42, 44, 46])]
 
 SOL = {n: dict(_an.SOL[n]) for n in (3, 8, 9, 10, 11, 12)}
 

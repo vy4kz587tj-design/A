@@ -42,7 +42,8 @@ def build():
                     if not q.get("schema"): q["ss"] = None  # şema yoksa SS'siz bırak
             qs.append(q)
         sections.append((title, qs))
-    out = "TUS 2026 Temel - GIS ve Metabolizma kurulu - 38 soru (Meditus tarzi, ss li, sik sik cozum).pdf"
+    ntot = sum(len(q) for _, q in sections)
+    out = f"GIS Komitesi - {ntot} soru cozumlu (Meditus tarzi, ss li) - TUS cikmislari.pdf"
     p = tus.build_multi("TUS 2026 TEMEL — GİS VE METABOLİZMA", "GİS ve Metabolizma kurulu", sections, out)
     print(p, f"{os.path.getsize(p)/1e6:.2f} MB")
     return p
