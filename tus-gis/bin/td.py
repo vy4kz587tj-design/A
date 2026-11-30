@@ -132,6 +132,7 @@ def tag_box(b, text, x):
 
 
 def image_block(b, path, caption):
+    if not os.path.exists(path): return
     im = Image.open(path); iw = b.cw(); ih = iw * im.height / im.width
     if ih > 250: ih = 250; iw = ih * im.width / im.height
     capl = wrap(caption, "LSBI", 8, b.cw())

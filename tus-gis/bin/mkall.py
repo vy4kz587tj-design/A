@@ -74,6 +74,9 @@ def collect(subj, selfile, solpat):
         qs = []
         for i in ids.split():
             if i not in SOL: continue
+            if i not in Q:
+                print(f"  SKIP {i}: not in all_tt.json", file=sys.stderr)
+                continue
             base, sol = Q[i], SOL[i]
             hit = deck_hit(subj, sol, (sol.get("o") or base["o"])["ABCDE".index(sol.get("a") or base["a"])] + " " + base["stem"])
             if not hit: dropped.append(i); continue
@@ -188,7 +191,9 @@ def add_medfz(sections, hesections=None):
             ("hi_meditus", "Meditus Fizyoloji-Histoloji", lambda x: 154 <= x["page"] <= 185 or (x["page"], x["n"]) in ((33, 35), (37, 44)))]
     osym = [bank_gis.toks(x["stem"] + " " + " ".join(x["o"])) for x in json.load(open(os.path.join(ROOT, "qb/all_tt.json")))]
     for bank, lab, flt in jobs:
-        for q in json.load(open(os.path.join(ROOT, "qb/banks", bank + ".json"))):
+        bpath = os.path.join(ROOT, "qb/banks", bank + ".json")
+        if not os.path.exists(bpath): print(f"  SKIP {bank}: no JSON", flush=True); continue
+        for q in json.load(open(bpath)):
             if not flt(q) or len(q["o"]) != 5: continue
             tk = toks(q)
             if bank == "hi_meditus" and (any(len(tk & o) / max(1, len(tk | o)) >= 0.62 for o in seen) or any(len(tk & o) / max(1, len(tk | o)) >= 0.62 for o in osym)): skip += 1; continue
@@ -259,19 +264,25 @@ def toks_(s):
 
 def add_flash(subj, sections):
     if subj != "AN": return sections
-    qs = json.load(open(os.path.join(ROOT, "qb/flash_q.json"))); sections = list(sections); by = {}; order = []
+    fp = os.path.join(ROOT, "qb/flash_q.json")
+    if not os.path.exists(fp): print("  Netter flash: SKIP (no flash_q.json)", flush=True); return sections
+    qs = json.load(open(fp)); sections = list(sections); by = {}; order = []; skip = 0
     for x in qs:
+        imgp = os.path.join(ROOT, x["img"])
+        if not os.path.exists(imgp): skip += 1; continue
         t = "Netter Flash Card – " + x["card"]
         if t not in by: by[t] = []; order.append(t)
         by[t].append(dict(id=x["id"], q=x["q"], o=x["o"], a=x["a"], exp=x["exp"], oe=x["oe"], kod=None, tag=f"(Netter Anatomy Flash Cards · kart {x['page']})",
-                          figimg=os.path.join(ROOT, x["img"]), figcap="Netter Flash Card – kırmızı okla gösterilen numaralı yapı"))
-    print(f"  Netter flash: +{len(qs)}", flush=True)
+                          figimg=imgp, figcap="Netter Flash Card – kırmızı okla gösterilen numaralı yapı"))
+    print(f"  Netter flash: +{len(qs)-skip}, resim eksik {skip}", flush=True)
     return sections + [(t, by[t]) for t in order]
 
 
 def add_lab(subj, sections):
     """Anatomi pratik fotoğraflarından spot soruları: seçilen etiket kutusu kapatılır, '?' konur."""
     if subj != "AN": return sections
+    labdir = os.path.join(ROOT, "qb2/lab")
+    if not os.path.isdir(labdir): print("  pratik spot: SKIP (no qb2/lab)", flush=True); return sections
     import random
     from PIL import Image, ImageDraw, ImageFont
     sys.path.insert(0, os.path.join(ROOT, "sol", "lab")); import spots
