@@ -105,7 +105,8 @@ def collect(subj, selfile, solpat):
 
 
 BLAB = {"an_tusworld": "Tusworld", "an_meditus2": "Meditus", "an_meditus19": "Meditus", "an_klinisyen": "Klinisyen", "an_tusem_soru": "TUSEM", "an_vaka": "Vaka",
-        "bk_24deneme": "Deneme", "bk_prime": "Prime", "bk_vaka": "Vaka", "bk_tbk": "TBK", "fz_vaka": "Vaka", "fz_24deneme": "Deneme", "an_24deneme": "Deneme", "an_tipak": "Tıpak"}
+        "bk_24deneme": "Deneme", "bk_prime": "Prime", "bk_vaka": "Vaka", "bk_tbk": "TBK", "fz_vaka": "Vaka", "fz_24deneme": "Deneme", "an_24deneme": "Deneme", "an_tipak": "Tıpak",
+        "fz_med200": "Meditus Salgı", "fz_med200b": "Meditus Motilite", "fz_med148": "Meditus 148"}
 DTOP = {"k_an_agiz": "Ağız Boşluğu, Damak ve Dişler", "k_an_tukuruk": "Tükürük Bezleri", "k_an_dil": "Dil", "k_an_pharynx": "Pharynx", "k_an_ozofagus": "Oesophagus",
         "k_an_inguinal": "Karın Duvarı ve İnguinal Kanal", "k_an_mide": "Mide", "k_an_karaciger": "Karaciğer ve Safra Yolları", "k_an_periton": "Periton",
         "k_an_karin_arter": "Karın Arterleri, Portal Dolaşım ve Otonom İnervasyon", "k_an_bagirsak": "Bağırsaklar ve Anal Kanal", "k_an_pankreas": "Pankreas ve Dalak",
@@ -187,7 +188,8 @@ def add_medfz(sections, hesections=None):
     hes = {} if hesections is None else {t: qs for t, qs in hesections}; heorder = [] if hesections is None else [t for t, _ in hesections]
     seen = []
     def toks(x): return bank_gis.toks(x["stem"] + " " + " ".join(x["o"]))
-    jobs = [("fz_med200", "Meditus 200 soru", lambda x: True), ("fz_med148", "Meditus 148 soru", lambda x: True),
+    jobs = [("fz_med200", "Meditus Salgı 200", lambda x: True), ("fz_med200b", "Meditus Motilite 200", lambda x: True),
+            ("fz_med148", "Meditus 148 soru", lambda x: True),
             ("hi_meditus", "Meditus Fizyoloji-Histoloji", lambda x: 154 <= x["page"] <= 185 or (x["page"], x["n"]) in ((33, 35), (37, 44)))]
     osym = [bank_gis.toks(x["stem"] + " " + " ".join(x["o"])) for x in json.load(open(os.path.join(ROOT, "qb/all_tt.json")))]
     for bank, lab, flt in jobs:
@@ -386,12 +388,47 @@ def toc_pdf(path, entries, total_pages):
     return b.save(path)
 
 
+def add_cand(subj, sections):
+    import bank_slide, bank_gis
+    cpath = os.path.join(ROOT, "qb/bank_cand.json")
+    if not os.path.exists(cpath): return sections
+    cands = [q for q in json.load(open(cpath)) if q.get("subj") == subj]
+    if not cands: return sections
+    bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]
+    exist_ids = {q["id"] for _, qs in sections for q in qs}
+    exist_toks = [bank_gis.toks(q["q"] + " " + " ".join(q["o"])) for _, qs in sections for q in qs]
+    nadd = 0; skip = 0
+    for q in cands:
+        if q["id"] in exist_ids: continue
+        tk = bank_gis.toks(q["stem"] + " " + " ".join(q["o"]))
+        if any(len(tk & e) / max(1, len(tk | e)) >= 0.62 for e in exist_toks): skip += 1; continue
+        cand = dict(subj=subj, stem=q["stem"], o=q["o"], a=q["a"])
+        best = bank_slide.find_slide(cand)
+        if not best: skip += 1; continue
+        b, p, ph, m, nctx = best
+        img, _ = tus.ss(b + ".pdf", p, ph)
+        if not img: skip += 1; continue
+        bank = q["bank"]; ai = "ABCDE".index(q["a"]); good = q["o"][ai]
+        exp = re.sub(r"\s+", " ", q.get("exp", "")).strip()[:600] or f"Doğru yanıt {q['a']}) {good}."
+        oe = [(f"Doğru. {good}.") if i == ai else f"Yanlış. Doğru yanıt {q['a']}) {good[:90]}." for i in range(5)]
+        st = re.sub(r"\s+", " ", q["stem"]).strip()
+        qq = dict(id=q["id"], q=st, o=[re.sub(r"\s+", " ", o).strip() for o in q["o"]], a=q["a"],
+                  exp=exp, oe=oe, kod=None, tag=f"({BLAB.get(bank, bank)} · S{q['n']})",
+                  ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
+        title = DTOP.get(b, HETOP.get(b, FZTOP.get(b, "Diğer")))
+        if title not in bysec: bysec[title] = []; order.append(title)
+        bysec[title].append(qq); exist_toks.append(tk); nadd += 1
+    print(f"  bank_cand: {subj} +{nadd}, atlanan {skip}", flush=True)
+    return [(t, bysec[t]) for t in order if bysec[t]]
+
+
 def main(outname):
     data = []; hex_ = []
     for subj, name, sel, pat, sub in PARTS:
         secs, drop = collect(subj, sel, pat)
         secs = add_bank(subj, secs)
         if subj == "FZ": secs, hex_ = add_medfz(secs)
+        secs = add_cand(subj, secs)
         secs = add_mb(subj, secs)
         secs = add_flash(subj, secs)
         secs = add_lab(subj, secs)
