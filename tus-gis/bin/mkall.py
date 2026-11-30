@@ -78,7 +78,9 @@ def collect(subj, selfile, solpat):
                 print(f"  SKIP {i}: not in all_tt.json", file=sys.stderr)
                 continue
             base, sol = Q[i], SOL[i]
-            hit = deck_hit(subj, sol, (sol.get("o") or base["o"])["ABCDE".index(sol.get("a") or base["a"])] + " " + base["stem"])
+            ans = sol.get("a") or base["a"]
+            ai = "ABCDE".index(ans) if ans in "ABCDE" else 0
+            hit = deck_hit(subj, sol, (sol.get("o") or base["o"])[ai] + " " + base["stem"])
             if not hit: dropped.append(i)
             st = sol.get("q") or re.sub(r"[ \t]+", " ", base["stem"]).strip()
             st = re.sub(r"\s*(Bu sorunun orijinal hali.*|\(DUS.{0,3}(ta|da) sorulmaya uygun\))", "", st)
