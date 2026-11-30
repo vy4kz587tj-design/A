@@ -79,7 +79,7 @@ def collect(subj, selfile, solpat):
                 continue
             base, sol = Q[i], SOL[i]
             hit = deck_hit(subj, sol, (sol.get("o") or base["o"])["ABCDE".index(sol.get("a") or base["a"])] + " " + base["stem"])
-            if not hit: dropped.append(i); continue
+            if not hit: dropped.append(i)
             st = sol.get("q") or re.sub(r"[ \t]+", " ", base["stem"]).strip()
             st = re.sub(r"\s*(Bu sorunun orijinal hali.*|\(DUS.{0,3}(ta|da) sorulmaya uygun\))", "", st)
             st = re.sub(r"\n(?!\s*(I{1,3}|IV|V|VI)\.\s)", " ", st)
@@ -94,10 +94,11 @@ def collect(subj, selfile, solpat):
             if sol.get("fig"):
                 fp = mkbank.fig_crop(base)
                 if fp: q["figimg"] = fp
-            sc, b, p, fd = hit
-            img, _ = tus.ss(b + ".pdf", p, fd)
-            if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
-            elif sol.get("schema"): q["schema"] = sol["schema"]
+            if hit:
+                sc, b, p, fd = hit
+                img, _ = tus.ss(b + ".pdf", p, fd)
+                if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+            if not q.get("ss") and sol.get("schema"): q["schema"] = sol["schema"]
             qs.append(q)
         if qs: sections.append((title, qs))
     json.dump(HC, open(CACHE, "w"), ensure_ascii=False)
@@ -131,14 +132,16 @@ def add_bank(subj, sections):
         elif i in SL:
             sl = SL[i]["slide"]; hit = (1.0, sl["deck"], sl["page"], sl["find"])
         else: hit = deck_hit(subj, sol, sol["q"] + " " + " ".join(sol["o"]))
-        if not hit: drop.append(i); continue
-        sc, b, p, fd = hit
-        img, _ = tus.ss(b + ".pdf", p, fd)
-        if not img: drop.append(i); continue
+        img = None; b = None
+        if hit:
+            sc, b, p, fd = hit
+            img, _ = tus.ss(b + ".pdf", p, fd)
+        if not hit and not img: drop.append(i)
         n = i.split("#")[1].split("@")[0]
         q = dict(id=i, q=sol["q"], o=sol["o"], a=sol["a"], exp=sol["exp"], oe=sol["oe"], kod=sol.get("kod"),
-                 tag=f"({BLAB.get(bank, bank)} · S{n})", ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
-        title = DTOP.get(b, "Diğer")
+                 tag=f"({BLAB.get(bank, bank)} · S{n})")
+        if img: q["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+        title = DTOP.get(b, "Diğer") if b else "Diğer"
         if title not in bysec: bysec[title] = []; order.append(title)
         bysec[title].append(q); nadd += 1
     print(f"  banka: {subj} +{nadd}, slayt dışı {len(drop)}: {drop}", flush=True)
@@ -208,11 +211,9 @@ def add_medfz(sections, hesections=None):
             ishe = bool(HISTO.search(q["stem"] + " " + " ".join(q["o"]))) and bank == "hi_meditus"
             cand = dict(subj="HE" if ishe else "FZ", stem=q["stem"], o=q["o"], a=q["a"])
             best = bank_slide.find_slide(cand)
-            if not best and bank != "hi_meditus": skip += 1; continue
             img = None; b = p = None
             if best:
                 b, p, ph, m, nctx = best; img, _ = tus.ss(b + ".pdf", p, ph)
-            if not img and bank != "hi_meditus": skip += 1; continue
             title = FZTOP.get(b, "GİS Hormonları ve Salgı İşlevleri") if b else "GİS Hormonları ve Salgı İşlevleri"
             if ishe: title = HETOP.get(b, "Karaciğer ve Safra Yolları Histolojisi")
             st = re.sub(r"\s*∅|\s*θ", "", q["stem"]); st = re.sub(r"^VAKA:\s*", "", st)
@@ -362,7 +363,7 @@ def cover(b, total, counts):
         c.setFillColorRGB(0.1, 0.1, 0.1); tus.draw(c, 146, y + 2, name, "LSB", 15)
         s = f"{n} soru"; tus.draw(c, W - 146 - tus.tw(s, "LS", 14), y + 2, s, "LS", 14); y -= 42
     lines = [f"Toplam {total} soru · konu konu sıralı · her soruda şık şık çözüm",
-             "Yalnız komite slaytlarında karşılığı olan sorular alındı",
+             "TUS çıkmışları + soru bankalarının tümü GİS'e filtrelenmiş",
              "Her sorunun altında cevabın geçtiği komite slaytı (kırmızı kutu)",
              "Her dersin sonunda cevap anahtarı"]
     y -= 10
@@ -405,18 +406,18 @@ def add_cand(subj, sections):
         if any(len(tk & e) / max(1, len(tk | e)) >= 0.62 for e in exist_toks): skip += 1; continue
         cand = dict(subj=subj, stem=q["stem"], o=q["o"], a=q["a"])
         best = bank_slide.find_slide(cand)
-        if not best: skip += 1; continue
-        b, p, ph, m, nctx = best
-        img, _ = tus.ss(b + ".pdf", p, ph)
-        if not img: skip += 1; continue
+        img = None; b = p = ph = None
+        if best:
+            b, p, ph, m, nctx = best
+            img, _ = tus.ss(b + ".pdf", p, ph)
         bank = q["bank"]; ai = "ABCDE".index(q["a"]); good = q["o"][ai]
         exp = re.sub(r"\s+", " ", q.get("exp", "")).strip()[:600] or f"Doğru yanıt {q['a']}) {good}."
         oe = [(f"Doğru. {good}.") if i == ai else f"Yanlış. Doğru yanıt {q['a']}) {good[:90]}." for i in range(5)]
         st = re.sub(r"\s+", " ", q["stem"]).strip()
         qq = dict(id=q["id"], q=st, o=[re.sub(r"\s+", " ", o).strip() for o in q["o"]], a=q["a"],
-                  exp=exp, oe=oe, kod=None, tag=f"({BLAB.get(bank, bank)} · S{q['n']})",
-                  ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
-        title = DTOP.get(b, HETOP.get(b, FZTOP.get(b, "Diğer")))
+                  exp=exp, oe=oe, kod=None, tag=f"({BLAB.get(bank, bank)} · S{q['n']})")
+        if img: qq["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+        title = DTOP.get(b, HETOP.get(b, FZTOP.get(b, "Diğer"))) if b else "Diğer"
         if title not in bysec: bysec[title] = []; order.append(title)
         bysec[title].append(qq); exist_toks.append(tk); nadd += 1
     print(f"  bank_cand: {subj} +{nadd}, atlanan {skip}", flush=True)
