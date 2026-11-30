@@ -203,7 +203,7 @@ def render_q(b, q):
         b.para(segs, FS + 0.2, LD + 0.4, indent=ind + (10 if roman else 0))
     b.y -= 3
     b.need(15); tag_box(b, q["tag"], b.x() + ind); b.y -= 17
-    if q.get("figimg"): image_block(b, q["figimg"], "Sorunun ÖSYM kitapçığındaki orijinal şekli")
+    if q.get("figimg"): image_block(b, q["figimg"], q.get("figcap") or "Sorunun ÖSYM kitapçığındaki orijinal şekli")
     options(b, q["o"])
     b.y -= 5
     # açıklama — madde imli, kalın anahtar sözcükler

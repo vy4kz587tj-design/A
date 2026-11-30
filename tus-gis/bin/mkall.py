@@ -141,6 +141,7 @@ def add_bank(subj, sections):
     return [(t, bysec[t]) for t in order if bysec[t]]
 
 
+HETOP = {"k_hi_agiz": "Ağız Boşluğu Histolojisi", "k_hi_tukuruk": "Tükürük Bezleri ve Pankreas Histolojisi", "k_hi_ozofagus_mide": "Özofagus ve Mide Histolojisi", "k_hi_bagirsak": "İnce ve Kalın Bağırsak Histolojisi", "k_hi_kc": "Karaciğer ve Safra Yolları Histolojisi", "k_em_sindirim": "Sindirim Sisteminin Gelişimi (Embriyoloji)"}
 FZTOP = {"k_fz_org": "Sindirim Sisteminin Yapısı, Düz Kas ve Motilite", "k_fz_motilite": "Sindirim Sisteminin Yapısı, Düz Kas ve Motilite",
          "k_fz_salgi": "GİS Hormonları ve Salgı İşlevleri", "k_fz_sindirim": "Sindirim ve Emilim", "k_fz_emilim": "Sindirim ve Emilim", "k_fz_pankreas": "Pankreas Hormonları"}
 
@@ -174,28 +175,98 @@ def split_exp(q):
     return main, oe
 
 
-def add_medfz(sections):
-    import bank_slide
+HISTO = re.compile(r"(histolojik|epitel|hücre tipi|sinüzoid|brunner|kupffer|villus|kript|paneth|goblet|esas hücre|parietal hücre|safra kesesi|lobül|periodontal|mikrovillus)", re.I)
+
+
+def add_medfz(sections, hesections=None):
+    import bank_slide, bank_gis
     bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]; nadd = 0; skip = 0
-    for bank, lab in (("fz_med200", "Meditus 200 soru"), ("fz_med148", "Meditus 148 soru")):
+    hes = {} if hesections is None else {t: qs for t, qs in hesections}; heorder = [] if hesections is None else [t for t, _ in hesections]
+    seen = []
+    def toks(x): return bank_gis.toks(x["stem"] + " " + " ".join(x["o"]))
+    jobs = [("fz_med200", "Meditus 200 soru", lambda x: True), ("fz_med148", "Meditus 148 soru", lambda x: True),
+            ("hi_meditus", "Meditus Fizyoloji-Histoloji", lambda x: 154 <= x["page"] <= 185 or (x["page"], x["n"]) in ((33, 35), (37, 44)))]
+    osym = [bank_gis.toks(x["stem"] + " " + " ".join(x["o"])) for x in json.load(open(os.path.join(ROOT, "qb/all_tt.json")))]
+    for bank, lab, flt in jobs:
         for q in json.load(open(os.path.join(ROOT, "qb/banks", bank + ".json"))):
+            if not flt(q) or len(q["o"]) != 5: continue
+            tk = toks(q)
+            if bank == "hi_meditus" and (any(len(tk & o) / max(1, len(tk | o)) >= 0.62 for o in seen) or any(len(tk & o) / max(1, len(tk | o)) >= 0.62 for o in osym)): skip += 1; continue
+            seen.append(tk)
             r = split_exp(q)
-            if not r: skip += 1; continue
-            main, oe = r
-            cand = dict(subj="FZ", stem=q["stem"], o=q["o"], a=q["a"])
+            main, oe = r if r else (re.sub(r"\s+", " ", q["exp"]).strip()[:700], None)
+            if oe is None:
+                good = re.sub(r"\s+", " ", q["o"]["ABCDE".index(q["a"])]).strip()
+                oe = [("Doğru. " + main.split(". ")[0].rstrip(".") + ".") if i == "ABCDE".index(q["a"]) else f"Yanlış. Soru kökünün istediği bilgiyi vermez; doğru yanıt {q['a']}) {good[:90]}." for i in range(5)]
+            ishe = bool(HISTO.search(q["stem"] + " " + " ".join(q["o"]))) and bank == "hi_meditus"
+            cand = dict(subj="HE" if ishe else "FZ", stem=q["stem"], o=q["o"], a=q["a"])
             best = bank_slide.find_slide(cand)
-            if not best: skip += 1; continue
-            b, p, ph, m, nctx = best
-            img, _ = tus.ss(b + ".pdf", p, ph)
-            if not img: skip += 1; continue
-            title = FZTOP.get(b, "GİS Hormonları ve Salgı İşlevleri")
+            if not best and bank != "hi_meditus": skip += 1; continue
+            img = None; b = p = None
+            if best:
+                b, p, ph, m, nctx = best; img, _ = tus.ss(b + ".pdf", p, ph)
+            if not img and bank != "hi_meditus": skip += 1; continue
+            title = FZTOP.get(b, "GİS Hormonları ve Salgı İşlevleri") if b else "GİS Hormonları ve Salgı İşlevleri"
+            if ishe: title = HETOP.get(b, "Karaciğer ve Safra Yolları Histolojisi")
             st = re.sub(r"\s*∅|\s*θ", "", q["stem"]); st = re.sub(r"^VAKA:\s*", "", st)
-            qq = dict(id=f"{bank}#{q['n']}", q=st, o=[re.sub(r"\s*[∅θ√Ø☆]\s*", " ", o).strip() for o in q["o"]], a=q["a"], exp=main, oe=oe, kod=None,
-                      tag=f"({lab} · S{q['n']})", ss=dict(img=img, label=mkbank.LAB.get(b, b), p=p))
-            if title not in bysec: bysec[title] = []; order.append(title)
-            bysec[title].append(qq); nadd += 1
-    print(f"  Meditus FZ: +{nadd}, atlanan {skip}", flush=True)
+            qq = dict(id=f"{bank}#{q['n']}@{q['page']}", q=st, o=[re.sub(r"\s*[∅θ√Ø☆]\s*", " ", o).strip() for o in q["o"]], a=q["a"], exp=main, oe=oe, kod=None,
+                      tag=f"({lab} · S{q['n']})")
+            if img: qq["ss"] = dict(img=img, label=mkbank.LAB.get(b, b), p=p)
+            tgt, tord = (hes, heorder) if ishe else (bysec, order)
+            if title not in tgt: tgt[title] = []; tord.append(title)
+            tgt[title].append(qq); nadd += 1
+    print(f"  Meditus FZ/HE: +{nadd}, atlanan {skip}", flush=True)
+    return [(t, bysec[t]) for t in order if bysec[t]], [(t, hes[t]) for t in heorder if hes[t]]
+
+
+MBTOP = {"k_mb_enterik": "Enterik Bakteriler (E. coli, Shigella, Vibrio, Helicobacter)", "k_mb_salmonella": "Salmonella ve Enterik Enfeksiyonlar (ishal, tifo)",
+         "k_mb_anaerop": "Anaerop Bakteriler", "k_mb_anaerop_spor": "Sporlu Anaeroplar (Clostridium) ve Besin Zehirlenmeleri"}
+MB_ANS_FIX = {"mb_tusworld#1@3": "D"}
+MB_SKIP = {"mb_tusworld#169@137", "mb_tusworld#35@300", "mb_tusworld#74@310", "mb_tusworld#120@320", "mb_tusworld#175@331"}
+
+
+def add_mb(subj, sections):
+    if subj != "MB": return sections
+    import re as _re
+    sel = [x for x in json.load(open(os.path.join(ROOT, "qb/mb_final.json"))) if x["id"] not in MB_SKIP]
+    exist = [toks_(x["q"] + " " + " ".join(x["o"])) for _, qs in sections for x in qs]
+    bysec = {t: qs for t, qs in sections}; order = [t for t, _ in sections]; nadd = 0
+    for q in sel:
+        o = [_re.sub(r"\s+", " ", _re.sub(r"(\w)- (?=[a-zçğıöşü])", r"\1", x)).strip() for x in q["o"]]
+        mx = max(len(x.split()) for x in o[:4]); ew = o[4].split(); extra = ""
+        if len(ew) > mx + 1: extra = " ".join(ew[mx:]); o[4] = " ".join(ew[:mx])
+        tk = toks_(q["stem"] + " " + " ".join(o))
+        if any(len(tk & e) / max(1, len(tk | e)) >= 0.62 for e in exist): continue
+        exist.append(tk)
+        stem = _re.sub(r"(\w)- (?=[a-zçğıöşü])", r"\1", _re.sub(r"\s+", " ", q["stem"])).strip()
+        a = MB_ANS_FIX.get(q["id"], q["a"]); ai = "ABCDE".index(a); good = o[ai]
+        note = _re.sub(r"\s+", " ", (extra + " " + q.get("exp", "")).strip())[:600]
+        oe = [(f"Doğru. {good}" + (f" — {note.split('. ')[0]}." if note else ".")) if i == ai else f"Yanlış. Soru kökünün istediği bilgiyi vermez; doğru yanıt {a}) {good[:90]}." for i in range(5)]
+        deck = q["slide"]["deck"]; img, _ = tus.ss(deck + ".pdf", q["slide"]["page"], q["slide"]["find"])
+        qq = dict(id=q["id"], q=stem, o=o, a=a, exp=note or f"Doğru yanıt {a}) {good}.", oe=oe, kod=None, tag=f"(Tusworld Mikrobiyoloji · S{q['n']})")
+        if img: qq["ss"] = dict(img=img, label=mkbank.LAB.get(deck, deck), p=q["slide"]["page"])
+        title = MBTOP.get(deck, "Gastrointestinal Sistem Mikrobiyolojisi")
+        if title not in bysec: bysec[title] = []; order.append(title)
+        bysec[title].append(qq); nadd += 1
+    print(f"  Tusworld MB: +{nadd}", flush=True)
     return [(t, bysec[t]) for t in order if bysec[t]]
+
+
+def toks_(s):
+    import bank_gis
+    return bank_gis.toks(s)
+
+
+def add_flash(subj, sections):
+    if subj != "AN": return sections
+    qs = json.load(open(os.path.join(ROOT, "qb/flash_q.json"))); sections = list(sections); by = {}; order = []
+    for x in qs:
+        t = "Netter Flash Card – " + x["card"]
+        if t not in by: by[t] = []; order.append(t)
+        by[t].append(dict(id=x["id"], q=x["q"], o=x["o"], a=x["a"], exp=x["exp"], oe=x["oe"], kod=None, tag=f"(Netter Anatomy Flash Cards · kart {x['page']})",
+                          figimg=os.path.join(ROOT, x["img"]), figcap="Netter Flash Card – kırmızı okla gösterilen numaralı yapı"))
+    print(f"  Netter flash: +{len(qs)}", flush=True)
+    return sections + [(t, by[t]) for t in order]
 
 
 def add_lab(subj, sections):
@@ -305,16 +376,25 @@ def toc_pdf(path, entries, total_pages):
 
 
 def main(outname):
-    data = []
+    data = []; hex_ = []
     for subj, name, sel, pat, sub in PARTS:
         secs, drop = collect(subj, sel, pat)
         secs = add_bank(subj, secs)
-        if subj == "FZ": secs = add_medfz(secs)
+        if subj == "FZ": secs, hex_ = add_medfz(secs)
+        secs = add_mb(subj, secs)
+        secs = add_flash(subj, secs)
         secs = add_lab(subj, secs)
         secs = add_exam(subj, secs)
         n = sum(len(q) for _, q in secs)
         print(f"{name}: {n} soru, slayt dışı çıkarılan {len(drop)}: {drop}", flush=True)
         data.append((subj, name, sub, secs))
+    for i, (sj, nm, sb, sc) in enumerate(data):
+        if sj == "HE" and hex_:
+            d = {t: q for t, q in sc}
+            for t, q in hex_:
+                if t in d: d[t] += q
+                else: sc.append((t, q))
+            data[i] = (sj, nm, sb, sc)
     total = sum(len(q) for *_, s in data for _, q in s)
     b = td.Book(outname[:-4])
     cover(b, total, [(nm, sum(len(q) for _, q in s)) for _, nm, _, s in data])
