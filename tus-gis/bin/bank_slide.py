@@ -44,7 +44,8 @@ def words(s): return [w for w in re.findall(r"[a-z0-9]{3,}", tus.fold(s))]
 
 
 def phrases(q):
-    a = q["o"]["ABCDE".index(q["a"])]
+    ai = "ABCDE".index(q["a"]) if q["a"] in "ABCDE" else 0
+    a = q["o"][ai]
     ph = []
     if 2 <= len(a) <= 40 and not re.match(r"^(I|II|III|IV|V|Yalnız|Hepsi)", a): ph.append(a)
     w = [x for x in re.findall(r"[A-Za-zÇĞİÖŞÜçğıöşü\-’']{4,}", q["stem"]) if tus.fold(x) not in STOP]
@@ -54,7 +55,8 @@ def phrases(q):
 
 def find_slide(q):
     subj = q["subj"]; own = DECKS[subj]; others = [d for d in ALLD if d not in own]
-    ctx = {w for w in words(q["stem"] + " " + q["o"]["ABCDE".index(q["a"])]) if w not in STOP}
+    ai = "ABCDE".index(q["a"]) if q["a"] in "ABCDE" else 0
+    ctx = {w for w in words(q["stem"] + " " + q["o"][ai]) if w not in STOP}
     best = None
     for ph in phrases(q):
         pw = set(words(ph))
@@ -76,7 +78,8 @@ def main():
     out, miss = [], 0
     for k, q in enumerate(cand):
         subj = q["subj"]; own = DECKS[subj]; others = [d for d in ALLD if d not in own]
-        ctx = {w for w in words(q["stem"] + " " + q["o"]["ABCDE".index(q["a"])]) if w not in STOP}
+        ai = "ABCDE".index(q["a"]) if q["a"] in "ABCDE" else 0
+        ctx = {w for w in words(q["stem"] + " " + q["o"][ai]) if w not in STOP}
         best = None
         for ph in phrases(q):
             pw = set(words(ph))

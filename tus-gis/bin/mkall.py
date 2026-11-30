@@ -105,9 +105,11 @@ def collect(subj, selfile, solpat):
     return sections, dropped
 
 
-BLAB = {"an_tusworld": "Tusworld", "an_meditus2": "Meditus", "an_meditus19": "Meditus", "an_klinisyen": "Klinisyen", "an_tusem_soru": "TUSEM", "an_vaka": "Vaka",
-        "bk_24deneme": "Deneme", "bk_prime": "Prime", "bk_vaka": "Vaka", "bk_tbk": "TBK", "fz_vaka": "Vaka", "fz_24deneme": "Deneme", "an_24deneme": "Deneme", "an_tipak": "Tıpak",
-        "fz_med200": "Meditus Salgı", "fz_med200b": "Meditus Motilite", "fz_med148": "Meditus 148"}
+BLAB = {"an_tusworld": "Tusworld", "an_meditus2": "Meditus", "an_meditus19": "Meditus", "an_klinisyen": "Klinisyen", "an_tusem_soru": "TUSEM", "an_vaka": "Klinisyen Vaka",
+        "bk_24deneme": "Deneme", "bk_prime": "Prime", "bk_vaka": "Vaka", "bk_tbk": "Tustime BK", "bk_tipak": "Tıpak BK", "bk_sampiyon1": "Şampiyon", "bk_sampiyon2": "Şampiyon",
+        "fz_vaka": "Vaka", "fz_24deneme": "Deneme", "an_24deneme": "Deneme", "an_tipak": "Tıpak", "an_kamp": "Kamp",
+        "fz_med200": "Meditus Salgı", "fz_med200b": "Meditus Motilite", "fz_med148": "Meditus 148", "fz_tipak": "Tıpak FZ",
+        "tb_tipak": "Tıpak TB", "an_paranazal30": "Paranazal", "an_thorax30": "Thorax"}
 DTOP = {"k_an_agiz": "Ağız Boşluğu, Damak ve Dişler", "k_an_tukuruk": "Tükürük Bezleri", "k_an_dil": "Dil", "k_an_pharynx": "Pharynx", "k_an_ozofagus": "Oesophagus",
         "k_an_inguinal": "Karın Duvarı ve İnguinal Kanal", "k_an_mide": "Mide", "k_an_karaciger": "Karaciğer ve Safra Yolları", "k_an_periton": "Periton",
         "k_an_karin_arter": "Karın Arterleri, Portal Dolaşım ve Otonom İnervasyon", "k_an_bagirsak": "Bağırsaklar ve Anal Kanal", "k_an_pankreas": "Pankreas ve Dalak",
@@ -401,7 +403,7 @@ def add_cand(subj, sections):
     nadd = 0; skip = 0
     for q in cands:
         if q["id"] in exist_ids: continue
-        if q.get("a") not in "ABCDE": skip += 1; continue
+        if q.get("a") not in "ABCDE?": skip += 1; continue
         tk = bank_gis.toks(q["stem"] + " " + " ".join(q["o"]))
         if any(len(tk & e) / max(1, len(tk | e)) >= 0.62 for e in exist_toks): skip += 1; continue
         cand = dict(subj=subj, stem=q["stem"], o=q["o"], a=q["a"])
@@ -410,9 +412,14 @@ def add_cand(subj, sections):
         if best:
             b, p, ph, m, nctx = best
             img, _ = tus.ss(b + ".pdf", p, ph)
-        bank = q["bank"]; ai = "ABCDE".index(q["a"]); good = q["o"][ai]
-        exp = re.sub(r"\s+", " ", q.get("exp", "")).strip()[:600] or f"Doğru yanıt {q['a']}) {good}."
-        oe = [(f"Doğru. {good}.") if i == ai else f"Yanlış. Doğru yanıt {q['a']}) {good[:90]}." for i in range(5)]
+        bank = q["bank"]
+        if q["a"] in "ABCDE":
+            ai = "ABCDE".index(q["a"]); good = q["o"][ai]
+            exp = re.sub(r"\s+", " ", q.get("exp", "")).strip()[:600] or f"Doğru yanıt {q['a']}) {good}."
+            oe = [(f"Doğru. {good}.") if i == ai else f"Yanlış. Doğru yanıt {q['a']}) {good[:90]}." for i in range(5)]
+        else:
+            exp = re.sub(r"\s+", " ", q.get("exp", "")).strip()[:600] or "Cevap anahtarında belirtilmemiş."
+            oe = ["" for _ in range(5)]
         st = re.sub(r"\s+", " ", q["stem"]).strip()
         qq = dict(id=q["id"], q=st, o=[re.sub(r"\s+", " ", o).strip() for o in q["o"]], a=q["a"],
                   exp=exp, oe=oe, kod=None, tag=f"({BLAB.get(bank, bank)} · S{q['n']})")

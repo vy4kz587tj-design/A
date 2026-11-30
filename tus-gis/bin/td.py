@@ -210,11 +210,12 @@ def render_q(b, q):
     # açıklama — madde imli, kalın anahtar sözcükler
     b.para(rich(q["exp"]), FS, LD, indent=14, lead=("•", "LSB", INK, 4))
     b.y -= 2
-    ai = "ABCDE".index(q["a"])
+    ai = "ABCDE".index(q["a"]) if q["a"] in "ABCDE" else -1
     for k in range(5):
         ok = k == ai
-        segs = [(f"{'ABCDE'[k]} seçeneği:", "LSB", INK, False)] + rich(re.sub(r"^Doğru\.\s*", "", q["oe"][k]) if ok else q["oe"][k])
-        b.para(segs, FS - 0.5, LD - 1.0, indent=28, lead=("✓" if ok else "✗", "DJB", (0.05, 0.45, 0.15) if ok else (0.55, 0.1, 0.1), 16))
+        oe_text = q["oe"][k] if q["oe"][k] else ""
+        segs = [(f"{'ABCDE'[k]} seçeneği:", "LSB", INK, False)] + (rich(re.sub(r"^Doğru\.\s*", "", oe_text) if ok else oe_text) if oe_text else [])
+        b.para(segs, FS - 0.5, LD - 1.0, indent=28, lead=("✓" if ok else "✗" if ai >= 0 else "–", "DJB", (0.05, 0.45, 0.15) if ok else (0.55, 0.1, 0.1) if ai >= 0 else (0.4, 0.4, 0.4), 16))
     if q.get("kod"):
         b.y -= 4; info_box(b, "Akılda kalsın:", q["kod"])
     sk = q.get("ss")
@@ -223,7 +224,8 @@ def render_q(b, q):
     elif q.get("schema"):
         b.y -= 2; image_block(b, tus.schema(q["schema"]), "Özet şema")
     b.need(LD + 2); c.setFillColorRGB(*INK)
-    draw(c, b.x(), b.y - FS - 1, f"Doğru cevap: {q['a']}", "LSBI", FS + 0.8); b.y -= LD + 16
+    ans_text = f"Doğru cevap: {q['a']}" if q["a"] in "ABCDE" else "Doğru cevap: belirtilmemiş"
+    draw(c, b.x(), b.y - FS - 1, ans_text, "LSBI", FS + 0.8); b.y -= LD + 16
 
 
 def topic_head(b, title, n):
