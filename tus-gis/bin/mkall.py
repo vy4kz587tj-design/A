@@ -400,6 +400,7 @@ def add_cand(subj, sections):
     nadd = 0; skip = 0
     for q in cands:
         if q["id"] in exist_ids: continue
+        if q.get("a") not in "ABCDE": skip += 1; continue
         tk = bank_gis.toks(q["stem"] + " " + " ".join(q["o"]))
         if any(len(tk & e) / max(1, len(tk | e)) >= 0.62 for e in exist_toks): skip += 1; continue
         cand = dict(subj=subj, stem=q["stem"], o=q["o"], a=q["a"])
