@@ -14,8 +14,9 @@ from tus import runs, tw, draw, wrap
 W, H = 595.28, 841.89
 MT, MB, MI, MO = 62, 46, 40, 52          # üst, alt, iç (cilt) ve dış kenar boşluğu
 GAP = 22
-INK = (0.07, 0.07, 0.07); GR = (0.42, 0.42, 0.42); TAG = (0.80, 0.80, 0.80)
-BOXBG = (0.93, 0.93, 0.93); TABBG = (0.12, 0.12, 0.12); ACC = (0.70, 0.10, 0.14)
+INK = (0.07, 0.07, 0.07); GR = (0.42, 0.42, 0.42); TAG = (0.82, 0.82, 0.80)
+BOXBG = (0.94, 0.93, 0.90); TABBG = (0.12, 0.12, 0.12); ACC = (0.70, 0.10, 0.14)
+PAGEBG = (0.995, 0.993, 0.975)                       # kremsi sayfa arka planı
 FS, LD = 9.3, 12.6                      # gövde yazı boyu / satır aralığı
 NEG = r"(değildir|değil|yanlıştır|yanlış|olmaz|bulunmaz|görülmez|görülmesi beklenmez|beklenmez|kullanılmaz|katılmaz|almaz|" \
       r"yer almaz|oluşmaz|içermez|etkilemez|artmaz|azalmaz|en az|en olası|en fazla|en önemli|en sık|öncelikle|sadece|yalnız|" \
@@ -37,8 +38,10 @@ class Book:
     def new_page(self, plain=False):
         if self.open: self.c.showPage()
         self.page += 1; self.open = True; self.col = 0; self.y = H - MT
+        c = self.c
+        c.setFillColorRGB(*PAGEBG); c.rect(0, 0, W, H, stroke=0, fill=1)
         if plain: return
-        c = self.c; L = self.left(); x0 = self.x0(); x1 = W - (MI if L else MO)
+        L = self.left(); x0 = self.x0(); x1 = W - (MI if L else MO)
         # başlık: sol sayfada "34 ◀ GİS KOMİTESİ", sağda "ANATOMİ ▶ 35"
         c.setFillColorRGB(*INK)
         if L:
@@ -51,7 +54,7 @@ class Book:
             xx = x1 - wpn; draw(c, xx, H - 40, pn, "LSB", 13)
             xx -= 8 + tw("▶", "DJB", 9); draw(c, xx, H - 40, "▶", "DJB", 9)
             xx -= 4 + tw(t, "LSB", 11); draw(c, xx, H - 40, t, "LSB", 11)
-        c.setStrokeColorRGB(*INK); c.setLineWidth(1.6); c.line(x0, H - 47, x1, H - 47)
+        c.setStrokeColorRGB(*ACC); c.setLineWidth(2.0); c.line(x0, H - 47, x1, H - 47)
         # kenar sekmesi (siyah, döndürülmüş konu adı)
         if self.tab:
             th = 128; ty = H - 150 - th; tw_ = 17
@@ -63,7 +66,7 @@ class Book:
             draw(c, -tw(lab, "LSB", 8.2) / 2, 0, lab, "LSB", 8.2); c.restoreState()
         # sütun ayırıcı ince çizgi
         cx = self.x0() + self.cw() + GAP / 2
-        c.setStrokeColorRGB(0.78, 0.78, 0.78); c.setLineWidth(0.4); c.line(cx, MB, cx, H - MT + 4)
+        c.setStrokeColorRGB(0.80, 0.78, 0.72); c.setLineWidth(0.4); c.line(cx, MB, cx, H - MT + 4)
 
     def need(self, h):
         if self.y - h < MB:
@@ -176,7 +179,7 @@ def info_box(b, title, text):
     tl = wrap(title, "LSBI", 8.8, inner); bl = wrap(re.sub(r"\*\*", "", text), "LSB", 8.6, inner)
     h = len(tl) * 11 + len(bl) * 11.2 + 14
     b.need(h + 4); x = b.x()
-    c.setFillColorRGB(*BOXBG); c.setStrokeColorRGB(0.25, 0.25, 0.25); c.setLineWidth(0.8)
+    c.setFillColorRGB(*BOXBG); c.setStrokeColorRGB(0.55, 0.42, 0.28); c.setLineWidth(1.0)
     c.rect(x, b.y - h, cw, h, stroke=1, fill=1)
     yy = b.y - 6
     c.setFillColorRGB(*INK)
@@ -223,7 +226,7 @@ def render_q(b, q):
         b.y -= 2; image_block(b, sk["img"], f"“{sk['label']}” — s. {sk['p']} (kırmızı kutu)")
     elif q.get("schema"):
         b.y -= 2; image_block(b, tus.schema(q["schema"]), "Özet şema")
-    b.need(LD + 2); c.setFillColorRGB(*INK)
+    b.need(LD + 2); c.setFillColorRGB(*ACC)
     ans_text = f"Doğru cevap: {q['a']}" if q["a"] in "ABCDE" else "Doğru cevap: belirtilmemiş"
     draw(c, b.x(), b.y - FS - 1, ans_text, "LSBI", FS + 0.8); b.y -= LD + 16
 
@@ -237,12 +240,13 @@ def topic_head(b, title, n):
     t = title.replace("i", "İ").upper() if False else tr_upper(title)
     ls = wrap(t, "LSB", 11, cw - 20)
     b.y -= 4
-    c.setFillColorRGB(*INK); c.rect(x, b.y - 3, cw, 3, stroke=0, fill=1); b.y -= 10
+    c.setFillColorRGB(*ACC); c.rect(x, b.y - 3, cw, 3, stroke=0, fill=1); b.y -= 10
     for l in ls:
+        c.setFillColorRGB(*INK)
         draw(c, x + (cw - tw(l, "LSB", 11)) / 2, b.y - 11, l, "LSB", 11); b.y -= 14
     sub = f"{n} soru"
     c.setFillColorRGB(*GR); draw(c, x + (cw - tw(sub, "LSI", 8)) / 2, b.y - 8, sub, "LSI", 8); b.y -= 12
-    c.setFillColorRGB(*INK); c.rect(x, b.y - 1, cw, 1, stroke=0, fill=1); b.y -= 14
+    c.setFillColorRGB(*ACC); c.rect(x, b.y - 1, cw, 1, stroke=0, fill=1); b.y -= 14
 
 
 def tr_upper(s):
@@ -255,7 +259,9 @@ def part_page(b, part, subtitle, n, topics):
     b.new_page(plain=True); c = b.c
     if not b.left():
         pass
+    c.setFillColorRGB(0.70, 0.10, 0.14); c.rect(0, H * 0.52 + 150, W, 4, stroke=0, fill=1)
     c.setFillColorRGB(*TABBG); c.rect(0, H * 0.52, W, 150, stroke=0, fill=1)
+    c.setFillColorRGB(0.70, 0.10, 0.14); c.rect(0, H * 0.52 - 4, W, 4, stroke=0, fill=1)
     c.setFillColorRGB(1, 1, 1)
     t = tr_upper(part); draw(c, (W - tw(t, "LSB", 40)) / 2, H * 0.52 + 82, t, "LSB", 40)
     draw(c, (W - tw(subtitle, "LS", 13)) / 2, H * 0.52 + 50, subtitle, "LS", 13)
