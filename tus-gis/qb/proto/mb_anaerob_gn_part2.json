@@ -1,0 +1,1458 @@
+[
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae tanısında üreme faktörü gereksiniminin gösterilmesinde slaytta sayılan yöntemler hangileridir?",
+"o": [
+"X/V stripleri veya diskleri ve çikolata agar (quad plate)",
+"Yalnızca koagülaz testi",
+"Yalnızca safra-eskülin testi",
+"Yalnızca optokin diski",
+"Yalnızca bacitracin diski"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta üreme faktörü gereksiniminin **X/V stripleri veya diskleri** ile ve **çikolata agar besiyeri/quad plate** ile gösterildiği belirtilmiştir.",
+"x": {
+"B": "Koagülaz testi stafilokok tanısındadır; doğru cevap değildir.",
+"C": "Safra-eskülin enterokok testidir; doğru cevap değildir.",
+"D": "Optokin diski pnömokok ayrımında kullanılır; doğru cevap değildir.",
+"E": "Bacitracin diski A grubu streptokok için kullanılır; doğru cevap değildir."
+},
+"trap": "Faktör gereksinimi testi Haemophilus tür ayrımının temelidir.",
+"p": 18,
+"hl": "Growth Factor Requirements 2. Çikolata Agar",
+"akilda": "Faktör testi: X/V strip-disk + quad plate."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "X ve V faktör diskleri konulan bir besiyerinde H. influenzae nerede ürer?",
+"o": [
+"Yalnızca X diskinin çevresinde",
+"Yalnızca V diskinin çevresinde",
+"Hem X hem V (hemin ve NAD) içeren diskin çevresinde",
+"Tüm plak yüzeyinde homojen olarak",
+"Diskten en uzak bölgede"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta H. influenzae'nın **yalnızca hemin (X) ve NAD (V) içeren diskin çevresinde** ürediği yazılıdır; iki faktöre birlikte gereksinimi vardır.",
+"x": {
+"A": "Yalnızca X çevresinde üreme H. ducreyi için beklenir; doğru cevap değildir.",
+"B": "Yalnızca V çevresinde üreme H. parainfluenzae için beklenir; doğru cevap değildir.",
+"D": "Faktör olmayan bölgede üremez; doğru cevap değildir.",
+"E": "Üreme faktör kaynağının çevresinde yoğunlaşır; doğru cevap değildir."
+},
+"trap": "Disk testinde üremenin konumu doğrudan faktör gereksinimini gösterir.",
+"p": 18,
+"hl": "1. X/V stripleri veya diskleri Quad Plate",
+"akilda": "Üreme: hemin + NAD içeren diskin çevresinde."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Quad plate'te %5 at kanı içeren bölümde H. influenzae ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"Ürer ancak hemoliz yapmaz",
+"Hiç üremez",
+"Ürer ve beta hemoliz yapar",
+"Ürer ve alfa hemoliz yapar",
+"Yalnızca anaerob koşulda ürer"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **%5 at kanı içeren bölümde üreyeceği ancak hemoliz yapmayacağı** yazılıdır; bu özellik H. haemolyticus'tan ayırmada yardımcıdır.",
+"x": {
+"B": "Bu bölümde üreme olur; doğru cevap değildir.",
+"C": "Beta hemoliz yapmaz; doğru cevap değildir.",
+"D": "Alfa hemoliz tanımı slaytta yoktur; doğru cevap değildir.",
+"E": "Anaerobiyoz gerekmez, CO2'li ortam yeterlidir; doğru cevap değildir."
+},
+"trap": "Üreme var ama hemoliz yok; iki bilgiyi birlikte hatırlamak gerekir.",
+"p": 18,
+"hl": "containing 5% horse blood, but will not hemolyze it.",
+"akilda": "At kanlı bölümde ürer, hemoliz yapmaz."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae tanısında satellitizm neyi ifade eder?",
+"o": [
+"S. aureus kolonileri yanında büyümesi",
+"Besiyerinde yayılarak üremesi",
+"Safralı besiyerinde erimesi",
+"Kolonilerinin pigment yapması",
+"Hemolizle çevrili koloni oluşturması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta satellitizm **S. aureus yanında büyümesi** olarak tanımlanmıştır; stafilokok V faktörü (NAD) sağlar.",
+"x": {
+"B": "Yayılan üreme (swarming) Proteus özelliğidir; doğru cevap değildir.",
+"C": "Safrada erime pnömokok özelliğidir; doğru cevap değildir.",
+"D": "Pigment yapımı Chromobacterium ve Pseudomonas için düşünülür; doğru cevap değildir.",
+"E": "Hemoliz halkası beta hemolitik bakterilerin özelliğidir; doğru cevap değildir."
+},
+"trap": "Satellitizm hem tanısal bir yöntem hem de 'süt annelik' benzetmesinin karşılığıdır.",
+"p": 19,
+"hl": "Satellitism (S. aureus yanında büyümesi)",
+"akilda": "Satellitizm: S. aureus yanında üreme."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Slaytta H. influenzae'nın biyokimyasal reaksiyonlarının kontrolü için sayılan ticari sistemler hangileridir?",
+"o": [
+"API veya RapID NH",
+"CAMP ve PYR",
+"Coombs ve VDRL",
+"ELISA ve Western blot",
+"Oksidaz ve katalaz diski"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta biyokimyasal reaksiyonların kontrolü için **API veya RapID NH** sistemleri verilmiştir.",
+"x": {
+"B": "CAMP ve PYR streptokok testleridir; doğru cevap değildir.",
+"C": "Coombs ve VDRL serolojik testlerdir, kimlikleme sistemi değildir; doğru cevap değildir.",
+"D": "ELISA ve Western blot antijen/antikor testleridir; doğru cevap değildir.",
+"E": "Oksidaz ve katalaz tek enzim testleridir, sistem değildir; doğru cevap değildir."
+},
+"trap": "API/RapID NH kimlikleme kitleridir; serolojik testlerle karıştırılmamalıdır.",
+"p": 19,
+"hl": "API veya RapID NH",
+"akilda": "Kimlikleme: API veya RapID NH."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae tanısında slaytta sayılan yöntemler arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Serolojik tipleme (lam aglütinasyonu)",
+"İmmünfloresan (IFA)",
+"Karşıt immünelektroforez",
+"Real-time PCR",
+"Tüberkülin deri testi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta satellitizm, API/RapID NH, immünfloresan (IFA), serolojik tipleme, **karşıt immünelektroforez ve real-time PCR** sayılmıştır; deri testi yoktur.",
+"x": {
+"A": "Serolojik tipleme slaytta sayılmıştır; doğru cevap değildir.",
+"B": "IFA slaytta sayılmıştır; doğru cevap değildir.",
+"C": "Karşıt immünelektroforez slaytta sayılmıştır; doğru cevap değildir.",
+"D": "Real-time PCR slaytta sayılmıştır; doğru cevap değildir."
+},
+"trap": "Deri testleri tüberküloz/lepra için kullanılır, Haemophilus tanısında yer almaz.",
+"p": 19,
+"hl": "Karşıt immunelektroforez • Real-time PCR",
+"akilda": "Tanı: IFA, serolojik tipleme, karşıt immünelektroforez, PCR."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae tedavisinde slaytta sayılan antibiyotikler arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Ampisilin",
+"Kloramfenikol",
+"Seftriakson",
+"Sefotaksim",
+"Metronidazol"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta seçilecek antibiyotikler **ampisilin, kloramfenikol ve 3. kuşak sefalosporinler (seftriakson, sefotaksim)** olarak verilmiştir; metronidazol yoktur.",
+"x": {
+"A": "Ampisilin slaytta sayılmıştır; doğru cevap değildir.",
+"B": "Kloramfenikol slaytta sayılmıştır; doğru cevap değildir.",
+"C": "Seftriakson slaytta sayılmıştır; doğru cevap değildir.",
+"D": "Sefotaksim slaytta sayılmıştır; doğru cevap değildir."
+},
+"trap": "Metronidazol anaerob tedavisinde kullanılır; bu slaytta Mobiluncus ile ilgili olarak geçer.",
+"p": 20,
+"hl": "Seçilecek Antibiyotikler: - Ampisilin - Kloramfenikol",
+"akilda": "Tedavi: ampisilin, kloramfenikol, 3. kuşak sefalosporin."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae tedavisinde slaytta örnek verilen 3. kuşak sefalosporinler hangileridir?",
+"o": [
+"Sefazolin ve sefaleksin",
+"Sefuroksim ve sefaklor",
+"Seftriakson ve sefotaksim",
+"Sefepim ve seftobiprol",
+"Sefoksitin ve sefotetan"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta 3. kuşak sefalosporin örnekleri **seftriakson veya sefotaksim** olarak verilmiştir.",
+"x": {
+"A": "Sefazolin/sefaleksin 1. kuşaktır; doğru cevap değildir.",
+"B": "Sefuroksim/sefaklor 2. kuşaktır; doğru cevap değildir.",
+"D": "Sefepim 4. kuşaktır ve slaytta geçmez; doğru cevap değildir.",
+"E": "Sefoksitin/sefotetan sefamisinlerdir ve slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Menenjitte BOS'a geçen 3. kuşak sefalosporinler tercih edilir.",
+"p": 20,
+"hl": "3. Kuşak Sefalosporinler Seftriakson veya Sefotaksim gibi",
+"akilda": "3. kuşak: seftriakson, sefotaksim."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Slayta göre H. influenzae enfeksiyonunda tedavi süresi ne kadardır?",
+"o": [
+"3 gün",
+"5 gün",
+"7 gün",
+"10 gün",
+"21 gün"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **10 günlük tedavi** önerilmiştir.",
+"x": {
+"A": "3 gün slaytta geçmez; doğru cevap değildir.",
+"B": "5 gün slaytta geçmez; doğru cevap değildir.",
+"C": "7 gün slaytta geçmez; doğru cevap değildir.",
+"E": "21 gün slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Tedavi süresi sayısal ayrıntı olarak sorulabilir.",
+"p": 20,
+"hl": "10 günlük tedavi.",
+"akilda": "Tedavi süresi: 10 gün."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. influenzae kökenlerinin çoğunda bulunan ve direnç oluşturan enzim hangisidir?",
+"o": [
+"Koagülaz",
+"Katalaz",
+"Beta-laktamaz",
+"Hyalüronidaz",
+"Üreaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **H. influenzae kökenlerinin çoğunun beta-laktamaz üretebildiği** yazılıdır; bu nedenle ampisilin tek başına güvenilir değildir.",
+"x": {
+"A": "Koagülaz S. aureus enzimidir; doğru cevap değildir.",
+"B": "Katalaz bakterinin tanısal enzimidir, direnç enzimi değildir; doğru cevap değildir.",
+"D": "Hyalüronidaz yayılma enzimidir ve slaytta geçmez; doğru cevap değildir.",
+"E": "Üreaz slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Beta-laktamaz üretimi ampisilin direncinin nedenidir; HACEK grubunda da bulunur.",
+"p": 20,
+"hl": "H. influenza kökenlerinin çoğu Beta-laktamaz üretebilir.",
+"akilda": "Çoğu köken beta-laktamaz üretir."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Beta-laktamaz pozitifliği saptanan bir H. influenzae enfeksiyonunda slayta göre hangi antibiyotik tercih edilir?",
+"o": [
+"Penisilin",
+"Ampisilin",
+"Amoksisilin",
+"Seftriakson",
+"Eritromisin"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta beta-laktamaz pozitifliği varsa **seftriaksonun penisilin ve ampisilin yerine seçilebileceği** yazılıdır.",
+"x": {
+"A": "Penisilin beta-laktamazla parçalanır; doğru cevap değildir.",
+"B": "Ampisilin beta-laktamazla parçalanır; doğru cevap değildir.",
+"C": "Amoksisilin de bir aminopenisilindir ve slaytta önerilmemiştir; doğru cevap değildir.",
+"E": "Eritromisin bu slaytta Legionella tedavisinde geçer; doğru cevap değildir."
+},
+"trap": "Beta-laktamaz varlığında aminopenisilinler terk edilir, 3. kuşak sefalosporine geçilir.",
+"p": 20,
+"hl": "Seftriakson, Penisilin ve Ampisilin yerine seçilebilir.",
+"akilda": "Beta-laktamaz (+): seftriakson."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Slayta göre Hib aşısı hangi yaş grubuna önerilir?",
+"o": [
+"5 yaş altı",
+"5-10 yaş",
+"10-15 yaş",
+"Tüm erişkinler",
+"65 yaş üstü"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **Hib aşısının 5 yaş altına önerildiği** yazılıdır; invaziv hastalık riski bu yaşta yüksektir.",
+"x": {
+"B": "5-10 yaş önerilmemiştir; doğru cevap değildir.",
+"C": "10-15 yaş önerilmemiştir; doğru cevap değildir.",
+"D": "Tüm erişkinlere rutin öneri yoktur; doğru cevap değildir.",
+"E": "65 yaş üstü için öneri verilmemiştir; doğru cevap değildir."
+},
+"trap": "Risk yaşı (3 ay-3 yaş) ile aşı önerisi (<5 yaş) birbirini tamamlar.",
+"p": 21,
+"hl": "Hib vaccine <5 yaş önerilir.",
+"akilda": "Hib aşısı: <5 yaş."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Hib aşısının koruyuculuğu ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"Yalnızca tip b enfeksiyonlarını önler, diğer tiplerden korumaz",
+"Tüm Haemophilus türlerinden korur",
+"Yalnızca kapsülsüz kökenlerden korur",
+"Hem Hib hem H. ducreyi'den korur",
+"Hiçbir tipten korumaz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta aşılamanın **H. influenzae tip b (Hib) infeksiyonlarını önleyebileceği ama diğer tiplerden korumadığı** yazılıdır.",
+"x": {
+"B": "Tüm türlerden koruma sağlamaz; doğru cevap değildir.",
+"C": "Kapsülsüz (NTHi) kökenlere karşı koruma sağlamaz; doğru cevap değildir.",
+"D": "Şankroid etkenine karşı aşı yoktur; doğru cevap değildir.",
+"E": "Tip b'ye karşı etkili bir aşıdır; doğru cevap değildir."
+},
+"trap": "Aşı tip b kapsül antijenine (PRP) özgüdür; NTHi otiti aşıya rağmen görülebilir.",
+"p": 21,
+"hl": "infeksiyonlarını önleyebilir ama diğer tiplerden korumaz.",
+"akilda": "Aşı yalnızca tip b'den korur."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Koch-Weeks basili olarak da bilinen tür hangisidir?",
+"o": [
+"H. influenzae",
+"H. ducreyi",
+"H. aegypticus",
+"H. parainfluenzae",
+"H. haemolyticus"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **H. aegypticus (aegyptius) Koch-Weeks basili** olarak adlandırılmıştır; konjunktivit etkenidir.",
+"x": {
+"A": "H. influenzae Pfeiffer basili olarak bilinir; doğru cevap değildir.",
+"B": "H. ducreyi şankroid etkenidir; doğru cevap değildir.",
+"D": "H. parainfluenzae flora üyesidir; doğru cevap değildir.",
+"E": "H. haemolyticus nadir solunum yolu enfeksiyonu yapar; doğru cevap değildir."
+},
+"trap": "Pfeiffer basili = H. influenzae, Koch-Weeks basili = H. aegyptius.",
+"p": 22,
+"hl": "H. aegypticus • Koch-Weeks basili",
+"akilda": "Koch-Weeks basili = H. aegypticus."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. aegypticus'un yaptığı göz tablosu slayta göre hangisidir?",
+"o": [
+"Kronik granülomatöz üveit",
+"Retinit",
+"Akut veya subakut konjunktivit",
+"Keratomikoz",
+"Optik nörit"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta H. aegypticus'un **akut veya subakut konjunktivit** yaptığı belirtilmiştir.",
+"x": {
+"A": "Granülomatöz üveit slaytta geçmez; doğru cevap değildir.",
+"B": "Retinit bu slaytta yer almaz; doğru cevap değildir.",
+"D": "Keratomikoz mantar enfeksiyonudur; doğru cevap değildir.",
+"E": "Optik nörit slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Tablo akut/subakut seyirlidir; kronik granülomatöz tablolarla karıştırılmamalı.",
+"p": 22,
+"hl": "Akut veya sub akut konjuktuvit",
+"akilda": "H. aegypticus: akut/subakut konjunktivit."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. aegypticus konjunktiviti ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"Erişkinlerde görülür ve bulaşıcı değildir",
+"Yalnızca immün yetmezlikte görülür",
+"Yalnızca yenidoğanda görülür",
+"Çocuklarda görülür ve çok bulaşıcıdır",
+"Cinsel yolla bulaşır"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta tablonun **çocuklarda görüldüğü ve çok bulaşıcı** olduğu (pink eye) belirtilmiştir.",
+"x": {
+"A": "Çocuklarda görülür ve oldukça bulaşıcıdır; doğru cevap değildir.",
+"B": "İmmün yetmezlik koşulu belirtilmemiştir; doğru cevap değildir.",
+"C": "Yenidoğan sınırlaması yoktur; doğru cevap değildir.",
+"E": "Cinsel yolla bulaş H. ducreyi içindir; doğru cevap değildir."
+},
+"trap": "'Pink eye' çok bulaşıcı çocuk konjunktivitinin halk arasındaki adıdır.",
+"p": 22,
+"hl": "Çocuklarda ve çok bulaşıcı – Pink eye",
+"akilda": "Çocuklarda, çok bulaşıcı: pink eye."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Brezilya purpurik ateşi ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"H. ducreyi'nin yaptığı genital ülserdir",
+"Legionella'nın hastane kaynaklı formudur",
+"Önce ateş, sonra şankroid gelişir",
+"H. influenzae biyotip III ile ilişkilidir ve önce konjunktivit, sonra ateş görülür",
+"Pasteurella multocida'nın sistemik enfeksiyonudur"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Brezilya purpurik ateşinin **H. influenzae biyotip III** ile ilişkili olduğu ve **önce konjunktivit, sonra ateş** şeklinde seyrettiği yazılıdır.",
+"x": {
+"A": "Genital ülser şankroiddir; doğru cevap değildir.",
+"B": "Hastane kaynaklı form Lejyoner hastalığının epidemiyolojik tipidir; doğru cevap değildir.",
+"C": "Sıra önce konjunktivit, sonra ateştir; doğru cevap değildir.",
+"E": "Pasteurella multocida ısırık sonrası enfeksiyon yapar; doğru cevap değildir."
+},
+"trap": "H. aegyptius konjunktiviti ile Brezilya purpurik ateşi aynı slaytta birlikte verilir.",
+"p": 22,
+"hl": "Brezilya purpurik ateşi (H.influenzae biyotip III)",
+"akilda": "Brezilya purpurik ateşi: konjunktivit, sonra ateş (biyotip III)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Ulcus molle (yumuşak şankr) etkeni hangi bakteridir?",
+"o": [
+"Treponema pallidum",
+"Gardnerella vaginalis",
+"Calymmatobacterium granulomatis",
+"H. ducreyi",
+"Chlamydia trachomatis"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **H. ducreyi yumuşak şankr (ulcus molle) etkeni** olarak verilmiştir.",
+"x": {
+"A": "T. pallidum sert şankr (sifiliz) yapar; doğru cevap değildir.",
+"B": "G. vaginalis bakteriyel vaginoza katkıda bulunur; doğru cevap değildir.",
+"C": "C. granulomatis granüloma inguinale etkenidir; doğru cevap değildir.",
+"E": "C. trachomatis bu slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Sert şankr = sifiliz (ağrısız), yumuşak şankr = H. ducreyi (ağrılı).",
+"p": 23,
+"hl": "Yumuşak şankr etkeni =(Ulcus molle)",
+"akilda": "H. ducreyi = ulcus molle."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. ducreyi'nin bulaş yolu slayta göre hangisidir?",
+"o": [
+"Damlacık yolu",
+"Fekal-oral yol",
+"Hayvan ısırığı",
+"Aerosol",
+"Cinsel ilişki"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta H. ducreyi'nin **cinsel ilişki ile bulaştığı** yazılıdır; şankroid CYBH grubundadır.",
+"x": {
+"A": "Damlacık yolu H. influenzae bulaşıdır; doğru cevap değildir.",
+"B": "Fekal-oral bulaş enterik patojenlere aittir; doğru cevap değildir.",
+"C": "Hayvan ısırığı Pasteurella bulaşıdır; doğru cevap değildir.",
+"D": "Aerosol Legionella bulaşıdır; doğru cevap değildir."
+},
+"trap": "Aynı cins içinde bulaş yolları farklıdır: influenzae damlacık, ducreyi cinsel.",
+"p": 23,
+"hl": "Cinsel ilişki ile bulaşır",
+"akilda": "H. ducreyi: cinsel yolla bulaşır."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Genital bölgede ağrılı ülser ve inguinal lenfadenopati ile başvuran bir hastada slayta göre en olası etken hangisidir?",
+"o": [
+"H. ducreyi",
+"H. aegyptius",
+"Legionella pneumophila",
+"Pasteurella multocida",
+"Streptobacillus moniliformis"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta H. ducreyi'nin **genital bölgede ağrılı ülserler ve inguinal LAP** yaptığı belirtilmiştir.",
+"x": {
+"B": "H. aegyptius konjunktivit yapar; doğru cevap değildir.",
+"C": "Legionella pnömoni yapar; doğru cevap değildir.",
+"D": "P. multocida ısırık yerinde selülit yapar; doğru cevap değildir.",
+"E": "S. moniliformis fare ısırığı hastalığı yapar; doğru cevap değildir."
+},
+"trap": "Şankroid ülseri AĞRILIdır; sifiliz şankrı ağrısızdır.",
+"p": 23,
+"hl": "Genital bölgede ağrılı ülserler ,inguinal LAP",
+"akilda": "Ağrılı genital ülser + inguinal LAP: H. ducreyi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "H. ducreyi lezyonunda görülen bakteri kümeleri slaytta hangi benzetmelerle tanımlanmıştır?",
+"o": [
+"Çengelli iğne ve Donovan cisimciği",
+"Clue cells ve balıksı koku",
+"Su damlası ve tereyağı",
+"Balık sürüsü ve tren rayı",
+"Kahve çekirdeği ve mızrak başı"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta lezyondaki bakteri kümelerinin **'balık sürüsü', 'tren rayı'** şeklinde tanımlandığı yazılıdır.",
+"x": {
+"A": "Çengelli iğne ve Donovan cisimcikleri Calymmatobacterium granulomatis içindir; doğru cevap değildir.",
+"B": "Clue cells ve balıksı koku bakteriyel vaginozdadır; doğru cevap değildir.",
+"C": "Su damlası H. influenzae kolonisi, tereyağı görünümü Pasteurella kolonisidir; doğru cevap değildir.",
+"E": "Kahve çekirdeği Neisseria morfolojisidir; doğru cevap değildir."
+},
+"trap": "Bu slaytta birçok görsel benzetme var; hangi etkene ait olduğu karıştırılmamalıdır.",
+"p": 23,
+"hl": "Lezyonda “balık sürüsü”, “tren rayı” diye tanımlanan",
+"akilda": "H. ducreyi: balık sürüsü, tren rayı."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığı ilk olarak hangi yıl ve nerede tanımlanmıştır?",
+"o": [
+"1956 – Chicago",
+"1966 – New York",
+"1976 – Philadelphia",
+"1986 – Pontiac",
+"1996 – Atlanta"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta hastalığın **1976 yılında Philadelphia'da** Amerikan Lejyonerlerinin katıldığı bir kongrede zatürre salgını ile tanımlandığı yazılıdır.",
+"x": {
+"A": "1956 ve Chicago slaytta geçmez; doğru cevap değildir.",
+"B": "1966 ve New York slaytta geçmez; doğru cevap değildir.",
+"D": "Pontiac bir şehir adı olarak ateş tablosuna ad vermiştir, salgın yeri değildir; doğru cevap değildir.",
+"E": "1996 ve Atlanta slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Pontiac adı ayrı bir klinik tablonun adıdır; ilk salgın Philadelphia'dadır.",
+"p": 24,
+"hl": "Hastalık ilk olarak 1976 yılında Philadephia’da",
+"akilda": "1976 Philadelphia: ilk salgın."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının ilk salgını hangi ortamda ve kimler arasında görülmüştür?",
+"o": [
+"Askeri kışlada erler arasında",
+"Bir okulda öğrenciler arasında",
+"Hastanede yatan yoğun bakım hastaları arasında",
+"Otelde kalan kongre katılımcıları (Amerikan Lejyonerleri) arasında",
+"Bir fabrikada işçiler arasında"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta salgının **Amerikan Lejyonerlerinin katıldığı bir kongrede otelde kalan katılımcılar** arasında zatürre ile seyrettiği yazılıdır.",
+"x": {
+"A": "Kışla ortamı slaytta geçmez; doğru cevap değildir.",
+"B": "Okul ortamı slaytta geçmez; doğru cevap değildir.",
+"C": "Hastane kaynaklı form ayrı bir epidemiyolojik tiptir, ilk salgın değildir; doğru cevap değildir.",
+"E": "Fabrika ortamı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "'Lejyoner' adı askerlikten değil, Amerikan Lejyonu adlı dernek üyelerinden gelir.",
+"p": 24,
+"hl": "Amerikan Lejyonerlerinin katıldığı bir kongrede",
+"akilda": "Otelde kongre: Amerikan Lejyonerleri."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "İlk Lejyoner hastalığı salgınında etkilenen ve ölen katılımcı sayıları slayta göre hangisidir?",
+"o": [
+"89 etkilenen, 9 ölüm",
+"129 etkilenen, 19 ölüm",
+"289 etkilenen, 39 ölüm",
+"189 etkilenen, 29 ölüm",
+"89 etkilenen, 29 ölüm"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta kongre katılımcılarından **189'unun etkilendiği ve 29'unun yaşamını kaybettiği** belirtilmiştir.",
+"x": {
+"A": "Sayılar slaytla uyuşmaz; doğru cevap değildir.",
+"B": "Sayılar slaytla uyuşmaz; doğru cevap değildir.",
+"C": "Sayılar slaytla uyuşmaz; doğru cevap değildir.",
+"E": "Etkilenen sayısı 189'dur; doğru cevap değildir."
+},
+"trap": "189 ve 29 sayıları birlikte hatırlanmalıdır.",
+"p": 24,
+"hl": "Kongreye katılan katılımcılardan 189’u etkilenmiştir.",
+"akilda": "189 etkilendi, 29 öldü."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının etkeni slayta göre nasıl ve ne zaman izole edilmiştir?",
+"o": [
+"Salgın sırasında balgam kültüründen",
+"Salgından bir hafta sonra idrardan",
+"Salgından bir yıl sonra kan kültüründen",
+"Salgından beş ay sonra akciğer otopsi materyalinden",
+"Salgından beş yıl sonra su örneğinden"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **salgından beş ay sonra, ölenlerden birinin akciğer otopsi materyalinden** hiçbir bakteri türüne ait olmayan bir bakterinin izole edildiği yazılıdır.",
+"x": {
+"A": "İzolasyon salgın sırasında yapılamamıştır; doğru cevap değildir.",
+"B": "Bir hafta ve idrar örneği slaytta geçmez; doğru cevap değildir.",
+"C": "Süre beş aydır ve örnek otopsi materyalidir; doğru cevap değildir.",
+"E": "Su örneği izolasyonu bu tarihsel bilgide yer almaz; doğru cevap değildir."
+},
+"trap": "Bakterinin güç üremesi, izolasyonun aylar sonra yapılabilmesini açıklar.",
+"p": 25,
+"hl": "Salgından beş ay sonra, ölenlerden birinin akciğer otopsi materyalinden",
+"akilda": "Beş ay sonra akciğer otopsi materyalinden izole edildi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Etkene 'Legionella pneumophila' adının verilme nedeni slayta göre hangisidir?",
+"o": [
+"Lejyonerlerin anısına ve akciğerleri tutması nedeniyle",
+"İlk izole edildiği şehir nedeniyle",
+"Pontiac kasabası nedeniyle",
+"Keşfeden araştırmacının adı nedeniyle",
+"Suda yaşaması nedeniyle"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta hastalığa **salgından etkilenenlerin anısına Lejyoner hastalığı**, etkene de **akciğerleri tutması nedeniyle Legionella pneumophila** dendiği yazılıdır.",
+"x": {
+"B": "Şehir adı (Philadelphia) bakteriye verilmemiştir; doğru cevap değildir.",
+"C": "Pontiac adı başka bir klinik tabloya aittir; doğru cevap değildir.",
+"D": "Araştırmacı adı verilmemiştir; doğru cevap değildir.",
+"E": "Sudaki yaşamı adlandırmanın gerekçesi değildir; doğru cevap değildir."
+},
+"trap": "'pneumophila' = akciğer sever; adlandırmanın gerekçesi doğrudan slayttadır.",
+"p": 25,
+"hl": "akciğerleri tutması nedeniyle Legionella pneumophila denilmiştir.",
+"akilda": "Lejyoner hastalığı + pneumophila (akciğer tutulumu)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın Gram boyama özelliği slayta göre hangisidir?",
+"o": [
+"Gram pozitif, iyi boyanan kok",
+"Aside dirençli çomak",
+"Gram pozitif sporlu basil",
+"Gram negatif, zor boyanan çomak",
+"Gram pozitif, dallanan basil"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella **Gram (-), zor boyanan bir çomak** olarak tanımlanmıştır; bu nedenle gümüş boyaları ve Gimenez kullanılır.",
+"x": {
+"A": "Gram pozitif kok tanımı uygun değildir; doğru cevap değildir.",
+"B": "Aside dirençli boyama mikobakterilere özgüdür; doğru cevap değildir.",
+"C": "Legionella sporsuzdur; doğru cevap değildir.",
+"E": "Dallanma Actinomyces/Nocardia özelliğidir; doğru cevap değildir."
+},
+"trap": "Zor boyanması nedeniyle Gram preparatında bakteri görülmemesi tanıyı düşündürür.",
+"p": 26,
+"hl": "Gram (-), zor boyanan bir çomak",
+"akilda": "Legionella: Gram (-), zor boyanır."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın oksijen gereksinimi ve morfolojisi slayta göre hangisidir?",
+"o": [
+"Zorunlu anaerob, kalın kısa basil",
+"Fakültatif anaerob, kokobasil",
+"Zorunlu aerob, ince uzun ve pleomorfik",
+"Mikroaerofilik, kıvrık çomak",
+"Zorunlu aerob, diplokok"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella **zorunlu aerob, ince uzun ve pleomorfik** olarak tanımlanmıştır.",
+"x": {
+"A": "Zorunlu anaerob tanımı Mobiluncus gibi bakteriler içindir; doğru cevap değildir.",
+"B": "Fakültatif anaeroblık Haemophilus/Pasteurella/Gardnerella özelliğidir; doğru cevap değildir.",
+"D": "Mikroaerofilik kıvrık çomak Campylobacter'i tanımlar; doğru cevap değildir.",
+"E": "Diplokok morfolojisi Neisseria'ya aittir; doğru cevap değildir."
+},
+"trap": "Ders başlığı 'fakültatif anaerob' olsa da Legionella ZORUNLU AEROBdur.",
+"p": 26,
+"hl": "Zorunlu aerob, İnce uzun ve pleomorfik",
+"akilda": "Legionella: zorunlu aerob, ince uzun, pleomorfik."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın gösterilmesinde kullanılan boyalar slayta göre hangileridir?",
+"o": [
+"Gümüş boyaları ve Gimenez",
+"Ziehl-Neelsen ve kinyoun",
+"Giemsa ve Wright",
+"India ink ve mukikarmen",
+"Metilen mavisi ve safranin"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella için **gümüş boyaları ve Gimenez** boyası verilmiştir; bakteri Gram ile zor boyanır.",
+"x": {
+"B": "Ziehl-Neelsen aside dirençli boyamadır; doğru cevap değildir.",
+"C": "Giemsa bu slaytta Donovan cisimcikleri için geçer; doğru cevap değildir.",
+"D": "India ink kapsüllü mantar (Cryptococcus) içindir; doğru cevap değildir.",
+"E": "Metilen mavisi ve safranin Gram boyamanın bileşenleridir; doğru cevap değildir."
+},
+"trap": "Gram ile zor boyanan bakterilerde özel boyalar gerekir.",
+"p": 26,
+"hl": "Gümüş boyaları, Gimenez,",
+"akilda": "Boyalar: gümüş, Gimenez."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila konakta hangi hücrelerin içinde fakültatif olarak çoğalır?",
+"o": [
+"Eritrositler",
+"Nötrofil granülleri",
+"Alveolar makrofajlar, monositler ve alveolar epitel hücreleri",
+"Trombositler",
+"Lenfosit çekirdeği"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **alveolar makrofajlar, monositler ve alveolar epitel hücrelerinde fakültatif çoğalan** intrasellüler bir bakteri olduğu yazılıdır.",
+"x": {
+"A": "Eritrosit içi yaşam Bartonella/Plasmodium için düşünülür; doğru cevap değildir.",
+"B": "Nötrofil granülü içinde çoğalma tanımı slaytta yoktur; doğru cevap değildir.",
+"D": "Trombositler slaytta geçmez; doğru cevap değildir.",
+"E": "Lenfosit çekirdeği içinde çoğalma tanımı yoktur; doğru cevap değildir."
+},
+"trap": "'Fakültatif intrasellüler' hücre içinde de dışında da çoğalabilmek demektir.",
+"p": 27,
+"hl": "İntrasellüler, (Alveolar makrofajlar, monositler ve",
+"akilda": "Alveolar makrofaj, monosit, alveolar epitelde çoğalır."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella'nın hücre içinde yaşamasını sağlayan temel mekanizma slayta göre hangisidir?",
+"o": [
+"Kapsül yapımı",
+"Beta-laktamaz üretimi",
+"Spor oluşturma",
+"Katalaz salgılayarak oksijen radikallerini yok etme",
+"Fagolizozom füzyonunun inhibisyonu"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin hücre içinde yaşadığından **fagolizozom füzyonunu inhibe ettiği** yazılıdır; böylece lizozomal sindirimden kaçar.",
+"x": {
+"A": "Legionella kapsülsüzdür; doğru cevap değildir.",
+"B": "Beta-laktamaz H. influenzae ve HACEK için belirtilmiştir; doğru cevap değildir.",
+"C": "Sporsuzdur; doğru cevap değildir.",
+"D": "Katalaz mekanizması slaytta verilmemiştir; doğru cevap değildir."
+},
+"trap": "Hücre içi yaşam, hücre duvarına etkili beta-laktamların yanıtsızlığını da açıklar.",
+"p": 27,
+"hl": "Hücre içinde yaşadığından fagolizozom füzyonunu inhibe eder",
+"akilda": "Fagolizozom füzyonunu inhibe eder."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+"o": [
+"Sporsuzdur",
+"Kapsülsüzdür",
+"Gram negatiftir",
+"Kutupsal kirpiklidir",
+"Kalın bir kapsülü vardır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella **sporsuz ve kapsülsüz**, Gram negatif ve kutupsal kirpikli olarak verilmiştir; kapsülü yoktur.",
+"x": {
+"A": "Sporsuzluk slaytta yazılıdır; doğru cevap değildir.",
+"B": "Kapsülsüzlük slaytta yazılıdır; doğru cevap değildir.",
+"C": "Gram negatiflik slaytta yazılıdır; doğru cevap değildir.",
+"D": "Kutupsal kirpiklilik slaytta yazılıdır; doğru cevap değildir."
+},
+"trap": "Hücre içi yaşayan bakteride kapsül beklenmez; korunma mekanizması farklıdır.",
+"p": 27,
+"hl": "• Sporsuz, kapsülsüz • Gram negatif, kutupsal kirpikli",
+"akilda": "Sporsuz, kapsülsüz, kutupsal kirpikli."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın hareket özelliği slayta göre hangisidir?",
+"o": [
+"Hareketsizdir",
+"Peritriş kirpiklidir",
+"Kutupsal kirpiklidir",
+"Aksiyel filamenti vardır",
+"Kayma hareketi yapar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella **Gram negatif, kutupsal kirpikli** olarak tanımlanmıştır.",
+"x": {
+"A": "Hareketsizlik Haemophilus ve Pasteurella özelliğidir; doğru cevap değildir.",
+"B": "Peritriş kirpik enterik bakterilerde görülür; doğru cevap değildir.",
+"D": "Aksiyel filament spiroketlere aittir; doğru cevap değildir.",
+"E": "Kayma hareketi slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Aynı derste Haemophilus hareketsiz, Legionella kirpiklidir.",
+"p": 27,
+"hl": "Gram negatif, kutupsal kirpikli",
+"akilda": "Kutupsal kirpikli."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın hücre yapısı ile ilgili slayttaki özellik hangisidir?",
+"o": [
+"Mikolik asit içerir",
+"Peptidoglikan içermez",
+"Teikoik asidi bol bulunur",
+"Hücre duvarı yoktur",
+"Bol miktarda dallanmış yağ asidi vardır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella'da **bol miktarda dallanmış yağ asidi** bulunduğu yazılıdır; bu kimyasal özellik tanımlamada kullanılır.",
+"x": {
+"A": "Mikolik asit mikobakterilere özgüdür; doğru cevap değildir.",
+"B": "Gram negatif bakteride peptidoglikan bulunur; doğru cevap değildir.",
+"C": "Teikoik asit Gram pozitif duvar bileşenidir; doğru cevap değildir.",
+"D": "Hücre duvarsızlık Mycoplasma özelliğidir; doğru cevap değildir."
+},
+"trap": "Dallanmış yağ asidi profili Legionella'nın kromatografik tanımlamasında kullanılır.",
+"p": 28,
+"hl": "Bol miktarda dallanmış yağ asidi vardır",
+"akilda": "Bol dallanmış yağ asidi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın enerji/karbon kaynağı kullanımı slayta göre hangisidir?",
+"o": [
+"Karbonhidrat kullanır, aminoasit kullanmaz",
+"Hiçbir organik kaynak kullanmaz",
+"Hem aminoasit hem karbonhidrat kullanır",
+"Yalnızca yağ asidi kullanır",
+"Aminoasit kullanır, karbonhidrat kullanmaz"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **aminoasit kullandığı ancak karbonhidrat kullanmadığı** (A.a kullanır ancak K.H kullanmaz) yazılıdır.",
+"x": {
+"A": "Durum tam tersidir; doğru cevap değildir.",
+"B": "Aminoasit kullanır; doğru cevap değildir.",
+"C": "Karbonhidrat kullanmaz; doğru cevap değildir.",
+"D": "Yağ asidi yapısında bol bulunur ama enerji kaynağı olarak verilmemiştir; doğru cevap değildir."
+},
+"trap": "Karbonhidrat kullanmaması, şeker fermentasyon testlerinin Legionella'da işe yaramamasını açıklar.",
+"p": 28,
+"hl": "A.a kullanır ancak K.H kullanmaz",
+"akilda": "Aminoasit (+), karbonhidrat (-)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın üreme özelliği ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"Adi besiyerinde kolayca ürer",
+"Sabouraud agarda ürer",
+"Yalnızca hücre kültüründe ürer",
+"MacConkey agarda iyi ürer",
+"Adi besiyerinde üremez"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella'nın **adi besiyerinde üremediği** yazılıdır; BCYE gibi özel besiyerleri gerekir.",
+"x": {
+"A": "Adi besiyerinde üreyemez; doğru cevap değildir.",
+"B": "Sabouraud mantar besiyeridir; doğru cevap değildir.",
+"C": "Özel besiyerinde (BCYE) üretilebilir, hücre kültürü zorunlu değildir; doğru cevap değildir.",
+"D": "MacConkey enterik bakteri besiyeridir; doğru cevap değildir."
+},
+"trap": "Chromobacterium genel besiyerlerinde ürerken Legionella üremez.",
+"p": 28,
+"hl": "Adi besiyerinde üremez,",
+"akilda": "Adi besiyerinde üremez."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella kolonizasyonu açısından uygun ortamlar arasında slaytta sayılanlar hangileridir?",
+"o": [
+"Soğutma kuleleri, duşlar, su depoları, klimalar",
+"Toprak ve gübre",
+"Çiğ et ve süt ürünleri",
+"Kedi ve köpek ağız florası",
+"İnsan nazofarinksi"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **soğutma kuleleri, duşlar, su depoları ve klimaların** kolonizasyon açısından uygun olduğu yazılıdır.",
+"x": {
+"B": "Toprak Chromobacterium için verilmiştir; doğru cevap değildir.",
+"C": "Gıda kaynaklı bulaş Legionella için tanımlanmamıştır; doğru cevap değildir.",
+"D": "Kedi-köpek ağız florası Pasteurella multocida kaynağıdır; doğru cevap değildir.",
+"E": "Nazofarinks H. influenzae kolonizasyon yeridir; doğru cevap değildir."
+},
+"trap": "Su sistemleri Legionella'nın çevresel rezervuarıdır; insan rezervuar değildir.",
+"p": 29,
+"hl": "Soğutma kuleleri, duşlar, su depoları, klimalar",
+"akilda": "Su sistemleri: soğutma kulesi, duş, depo, klima."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella için en uygun çevresel ortam slayta göre hangisidir?",
+"o": [
+"Klorlanmış temiz içme suyu",
+"Asidik mide içeriği",
+"Tuzlu deniz suyu",
+"Kuru toprak",
+"İçinde algler ve amipler bulunan kirli sular"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **özellikle içinde algler ve amipler bulunan kirli suların** Legionella için uygun ortam olduğu yazılıdır.",
+"x": {
+"A": "Temiz klorlu su uygun ortam olarak verilmemiştir; doğru cevap değildir.",
+"B": "Mide içeriği slaytta geçmez; doğru cevap değildir.",
+"C": "Tuzlu su slaytta geçmez; doğru cevap değildir.",
+"D": "Kuru toprak slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Amip ve algler bakteriye hem besin hem korunak sağlar.",
+"p": 29,
+"hl": "Özellikle içinde algler ve amipler bulunan kirli sular",
+"akilda": "Alg ve amip içeren kirli sular."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın bulaş yolu slayta göre hangisidir?",
+"o": [
+"Fekal-oral",
+"Cinsel temas",
+"Aerosoller",
+"Hayvan ısırığı",
+"Kan transfüzyonu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella'nın **aerosoller yoluyla bulaştığı** yazılıdır; kaynak kolonize su sistemleridir.",
+"x": {
+"A": "Fekal-oral bulaş tanımlanmamıştır; doğru cevap değildir.",
+"B": "Cinsel temas H. ducreyi bulaşıdır; doğru cevap değildir.",
+"D": "Hayvan ısırığı Pasteurella bulaşıdır; doğru cevap değildir.",
+"E": "Transfüzyon bulaşı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Su içmekle değil, su aerosolünü solumakla bulaşır.",
+"p": 30,
+"hl": "Aerosoller yoluyla bulaşır",
+"akilda": "Bulaş: aerosol."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının bulaşı ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"İnsandan insana kolayca bulaşır",
+"Fekal-oral yolla kişiden kişiye geçer",
+"Damlacık yoluyla kişiden kişiye geçer",
+"Direkt temasla bulaşır",
+"İnsandan insana bulaşmaz"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **insandan insana bulaşmadığı** açıkça belirtilmiştir; bu nedenle izolasyon önlemleri H. influenzae'dan farklıdır.",
+"x": {
+"A": "İnsandan insana bulaş yoktur; doğru cevap değildir.",
+"B": "Fekal-oral geçiş tanımlanmamıştır; doğru cevap değildir.",
+"C": "Damlacıkla kişiden kişiye geçiş H. influenzae özelliğidir; doğru cevap değildir.",
+"D": "Direkt temas bulaşı tanımlanmamıştır; doğru cevap değildir."
+},
+"trap": "Salgınlarda ortak kaynak sudur, hasta değil.",
+"p": 30,
+"hl": "İnsandan insana bulaşmaz",
+"akilda": "İnsandan insana bulaşmaz."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella cinsinde slayta göre kaç tür izole edilmiştir?",
+"o": [
+"Beşe yakın",
+"Ona yakın",
+"Yirmiye yakın",
+"Elliye yakın",
+"Yüze yakın"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **elliye yakın tür** izole edildiği belirtilmiştir; hastalıkların çoğundan L. pneumophila sorumludur.",
+"x": {
+"A": "Beş sayısı slaytta geçmez; doğru cevap değildir.",
+"B": "On sayısı slaytta geçmez; doğru cevap değildir.",
+"C": "Yirmi sayısı slaytta geçmez; doğru cevap değildir.",
+"E": "Yüz sayısı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Tür sayısı (≈50) ile serogrup bilgisi (serogrup 1) karıştırılmamalıdır.",
+"p": 30,
+"hl": "Elliye yakın tür izole edilmiştir",
+"akilda": "Elliye yakın tür."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella'nın doğadaki yaşam biçimi ve çevresel davranışı slayta göre hangisidir?",
+"o": [
+"Toprakta spor olarak kalır",
+"Bitki köklerinde simbiyoz yapar",
+"Yalnızca insan nazofarinksinde yaşar",
+"Kedi ağzında kolonize olur",
+"Amipler içinde yaşayıp çoğalır ve havalandırma-su sistemlerini kolonize eder"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **doğada amipler içinde yaşayıp çoğaldığı** ve **havalandırma ile su sistemlerini kolonize ettiği** yazılıdır.",
+"x": {
+"A": "Sporsuzdur; doğru cevap değildir.",
+"B": "Bitki simbiyozu slaytta geçmez; doğru cevap değildir.",
+"C": "İnsan rezervuar değildir; doğru cevap değildir.",
+"D": "Kedi ağzı Pasteurella kaynağıdır; doğru cevap değildir."
+},
+"trap": "Amip içi yaşam, hücre içi çoğalma yeteneğinin çevresel karşılığıdır.",
+"p": 30,
+"hl": "Doğada amipler içinde yaşayıp çoğalırlar",
+"akilda": "Amipler içinde yaşar, su sistemlerini kolonize eder."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Slayttaki şemaya göre Hasta A ve Hasta B'de enfeksiyon nasıl oluşmuştur?",
+"o": [
+"Hasta A'dan Hasta B'ye damlacıkla geçerek",
+"Her ikisine de aerosol ile bulaşma sonucu ayrı ayrı",
+"Hasta B'den Hasta A'ya direkt temasla",
+"Ortak kullanılan yiyecekle",
+"Kan yoluyla"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayttaki şemada **aerosol → bulaşma → infeksiyon** zinciri her iki hasta için ayrı ayrı gösterilmiştir; bakteri insandan insana geçmez.",
+"x": {
+"A": "İnsandan insana bulaş yoktur; doğru cevap değildir.",
+"C": "Direkt temas bulaşı şemada yok; doğru cevap değildir.",
+"D": "Gıda kaynaklı bulaş tanımlanmamıştır; doğru cevap değildir.",
+"E": "Kan yolu bulaşı tanımlanmamıştır; doğru cevap değildir."
+},
+"trap": "Şemada iki hastanın aynı kaynaktan bağımsız olarak enfekte olması esastır.",
+"p": 31,
+"hl": "Aerosol Bulaşma Infeksiyon Infeksiyon Hastalık",
+"akilda": "Ortak aerosol kaynağı, kişiden kişiye bulaş yok."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın virülansından sorumlu tutulan yapı slayta göre hangisidir?",
+"o": [
+"Poliribozil ribitol fosfat",
+"Makrofaj inflamatuar protein (MİP)",
+"Lipoteikoik asit",
+"Protein A",
+"Sitolizin (hemolizin)"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta virülanstan **Makrofaj inflamatuar protein (MİP)** adı verilen yapının sorumlu olduğu yazılıdır.",
+"x": {
+"A": "PRP Hib kapsül antijenidir; doğru cevap değildir.",
+"C": "Lipoteikoik asit Gram pozitif duvar bileşenidir; doğru cevap değildir.",
+"D": "Protein A stafilokok yüzey proteinidir; doğru cevap değildir.",
+"E": "Sitolizin Gardnerella vaginalis için verilmiştir; doğru cevap değildir."
+},
+"trap": "MİP adı 'makrofaj inflamatuar protein' olarak açılır; kapsül antijenleri ile karıştırılmamalı.",
+"p": 32,
+"hl": "Virulansında Makrofaj inflamatuar protein (MİP) adı",
+"akilda": "Virülans: MİP."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "MİP yapısının Legionella patogenezindeki işlevi slayta göre hangisidir?",
+"o": [
+"Komplemanı aktive eder",
+"Fagozom içinde çoğalarak makrofajı öldürmeye yardım eder",
+"Antibiyotikleri parçalar",
+"Mukozaya tutunmayı sağlar",
+"Kapsül sentezini başlatır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta MİP'in **fagozom içinde çoğalarak makrofajı öldürmeye yardım eden** bir yapı olduğu belirtilmiştir.",
+"x": {
+"A": "Kompleman aktivasyonu slaytta yazılı değildir; doğru cevap değildir.",
+"C": "Antibiyotik parçalama beta-laktamazın işidir; doğru cevap değildir.",
+"D": "Mukozaya tutunma Gardnerella'nın fibril ve pilileri ile ilişkilidir; doğru cevap değildir.",
+"E": "Legionella kapsülsüzdür; doğru cevap değildir."
+},
+"trap": "MİP işlevi, fagolizozom füzyonunun inhibisyonu ile birlikte hücre içi yaşamı sağlar.",
+"p": 32,
+"hl": "fagozom içinde çoğalarak makrofajı öldürmeye yardım eden",
+"akilda": "MİP: fagozomda çoğalıp makrofajı öldürür."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella pneumophila'nın yaptığı iki klinik tablo slayta göre hangileridir?",
+"o": [
+"Pontiac ateşi ve Lejyoner hastalığı",
+"Brezilya purpurik ateşi ve şankroid",
+"Haverhill humması ve eritema artriticum",
+"Bakteriyel vaginoz ve selülit",
+"Granüloma inguinale ve otit"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **ya Pontiac ateşi ya da Lejyoner hastalığı** yaptığı belirtilmiştir.",
+"x": {
+"B": "Bu tablolar Haemophilus türlerine aittir; doğru cevap değildir.",
+"C": "Haverhill humması Streptobacillus moniliformis'e aittir; doğru cevap değildir.",
+"D": "Bakteriyel vaginoz Gardnerella/Mobiluncus ile ilişkilidir; doğru cevap değildir.",
+"E": "Granüloma inguinale Calymmatobacterium granulomatis'e aittir; doğru cevap değildir."
+},
+"trap": "Aynı etken iki çok farklı ağırlıkta tablo yapar; ayrımı kuluçka ve pnömoni varlığıdır.",
+"p": 33,
+"hl": "Ya Pontiac ateş yapar",
+"akilda": "İki tablo: Pontiac ateşi, Lejyoner hastalığı."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının klinik tablosu slayta göre hangisidir?",
+"o": [
+"Pnömonisiz, soğuk algınlığı benzeri hastalık",
+"Yüksek ateş, baş ağrısı ve pnömoni ile seyreden hastalık",
+"Yalnızca ishalle seyreden hastalık",
+"Yalnızca döküntü ile seyreden hastalık",
+"Asemptomatik seyreden tablo"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Lejyoner hastalığı **yüksek ateş, baş ağrısı, pnömoni ile seyreden hastalık** olarak tanımlanmıştır.",
+"x": {
+"A": "Pnömonisiz soğuk algınlığı benzeri tablo Pontiac ateşidir; doğru cevap değildir.",
+"C": "İshal eşlik eden bir bulgudur, tek başına tanım değildir; doğru cevap değildir.",
+"D": "Döküntü slaytta yer almaz; doğru cevap değildir.",
+"E": "Asemptomatik seyir tanımı verilmemiştir; doğru cevap değildir."
+},
+"trap": "Pnömoninin varlığı Lejyoner hastalığını Pontiac ateşinden ayırır.",
+"p": 33,
+"hl": "Yüksek ateş, baş ağrısı, pnömoni",
+"akilda": "Lejyoner: ateş, baş ağrısı, pnömoni."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pontiac ateşinin klinik özelliği slayta göre hangisidir?",
+"o": [
+"Ağır pnömoni ile seyreder",
+"Soğuk algınlığı benzeri, pnömonisiz formdur",
+"Mortalitesi %10-40'tır",
+"Bildirimi zorunludur",
+"Uzun süreli tedavi gerektirir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Pontiac ateşi **soğuk algınlığı benzeri hastalık, pnömonisiz form** olarak tanımlanmıştır.",
+"x": {
+"A": "Pnömoni Lejyoner hastalığında görülür; doğru cevap değildir.",
+"C": "%10-40 mortalite hastane kaynaklı Lejyoner hastalığına aittir; doğru cevap değildir.",
+"D": "Bildirim zorunluluğu Lejyoner hastalığı içindir; doğru cevap değildir.",
+"E": "Pontiac ateşi tedavi gerektirmez; doğru cevap değildir."
+},
+"trap": "Pontiac ateşi hafif ve kendiliğinden geçen formdur.",
+"p": 33,
+"hl": "Soğuk algınlığı benzeri hastalık,",
+"akilda": "Pontiac: pnömonisiz, soğuk algınlığı benzeri."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının kuluçka süresi slayta göre hangisidir?",
+"o": [
+"1-2 gün",
+"2-10 gün",
+"10-21 gün",
+"3-6 saat",
+"4-8 hafta"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Lejyoner hastalığı için kuluçka süresi **2-10 gün** olarak verilmiştir.",
+"x": {
+"A": "1-2 gün Pontiac ateşinin kuluçka süresidir; doğru cevap değildir.",
+"C": "10-21 gün slaytta geçmez; doğru cevap değildir.",
+"D": "Saatlerle ölçülen kuluçka süresi verilmemiştir; doğru cevap değildir.",
+"E": "Haftalarla ölçülen süre verilmemiştir; doğru cevap değildir."
+},
+"trap": "2-10 gün Lejyoner, 1-2 gün Pontiac; sayılar ters öğrenilmemeli.",
+"p": 33,
+"hl": "Kuluçka süresi: 2-10 gün,",
+"akilda": "Lejyoner kuluçka: 2-10 gün."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının mortalitesi slayta göre hangisidir?",
+"o": [
+"Toplum kaynaklıda %0, hastane kaynaklıda %5",
+"Toplum kaynaklıda %10-20, hastane kaynaklıda %10-40",
+"Toplum kaynaklıda %40-60, hastane kaynaklıda %60-80",
+"Her iki formda %0",
+"Her iki formda %50"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta mortalite **toplum kaynaklı enfeksiyonda %10-20, hastane kaynaklı enfeksiyonda %10-40** olarak verilmiştir.",
+"x": {
+"A": "%0 mortalite Pontiac ateşine aittir; doğru cevap değildir.",
+"C": "Bu oranlar slaytta geçmez; doğru cevap değildir.",
+"D": "Lejyoner hastalığı ölümcül olabilir; doğru cevap değildir.",
+"E": "%50 oranı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Hastane kaynaklı enfeksiyonda mortalite daha yüksektir (%10-40).",
+"p": 33,
+"hl": "enfeksiyonda %10-20, hastane",
+"akilda": "Mortalite: toplum %10-20, hastane %10-40."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pontiac ateşi ile Lejyoner hastalığının bildirim ve tedavi açısından karşılaştırılmasında slayta göre doğru ifade hangisidir?",
+"o": [
+"İkisinin de bildirimi zorunludur",
+"İkisi de tedavi gerektirir",
+"Pontiac ateşinin sürveyansı zorunlu değildir ve tedavi gerektirmez",
+"Pontiac ateşinin bildirimi zorunlu, Lejyoner hastalığının değildir",
+"İkisinin de sürveyansı zorunludur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Pontiac ateşi için **sürveyansı zorunlu değildir** ve **tedavi gerektirmez**, Lejyoner hastalığı için bildirimi zorunlu ve tedavi gerektirir denmiştir.",
+"x": {
+"A": "Yalnızca Lejyoner hastalığının bildirimi zorunludur; doğru cevap değildir.",
+"B": "Pontiac ateşi tedavi gerektirmez; doğru cevap değildir.",
+"D": "Durum tam tersidir; doğru cevap değildir.",
+"E": "Pontiac ateşinin sürveyansı zorunlu değildir; doğru cevap değildir."
+},
+"trap": "Mortalitesi %0 olan Pontiac ateşi bildirim ve tedavi gerektirmez.",
+"p": 33,
+"hl": "Sürveyansı zorunlu değildir.",
+"akilda": "Pontiac: sürveyans/tedavi gerekmez; Lejyoner: bildirim zorunlu."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığı özellikle hangi hasta grubunda beklenir?",
+"o": [
+"Sağlıklı genç erişkinlerde",
+"İmmünitesi bozuk kişilerde",
+"Yalnızca yenidoğanlarda",
+"Yalnızca gebelerde",
+"Yalnızca splenektomililerde"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta klinik başlığı altında hastalığın **özellikle immünitesi bozuk kişilerde** görüldüğü belirtilmiştir.",
+"x": {
+"A": "Sağlıklı gençler için özel vurgu yoktur; doğru cevap değildir.",
+"C": "Yenidoğan vurgusu slaytta yoktur; doğru cevap değildir.",
+"D": "Gebelik slaytta risk olarak verilmemiştir; doğru cevap değildir.",
+"E": "Splenektomi slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Hücre içi yaşayan bakterilere karşı hücresel bağışıklık gereklidir.",
+"p": 34,
+"hl": "Özellikle immünitesi bozuk kişilerde",
+"akilda": "Özellikle immünitesi bozuk kişilerde."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığında görülen pnömoninin niteliği slayta göre hangisidir?",
+"o": [
+"Hafif, kendiliğinden geçen lober pnömoni",
+"Ağır, mortalitesi yüksek atipik pnömoni",
+"Yalnızca radyolojik, asemptomatik pnömoni",
+"Kronik kaviter pnömoni",
+"Aspirasyon pnömonisi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta tablo **ağır, mortalitesi yüksek atipik pnömoni** olarak tanımlanmıştır.",
+"x": {
+"A": "Hafif seyir Pontiac ateşine uyar; doğru cevap değildir.",
+"C": "Asemptomatik tanımı slaytta yoktur; doğru cevap değildir.",
+"D": "Kaviter kronik pnömoni tüberkülozu andırır; doğru cevap değildir.",
+"E": "Aspirasyon pnömonisi slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Atipik pnömoni tanımı, beta-laktam yanıtsızlığı ile birlikte düşünülmelidir.",
+"p": 34,
+"hl": "Ağır, mortalitesi yüksek atipik pnömoni",
+"akilda": "Ağır, mortalitesi yüksek atipik pnömoni."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Ağır pnömonisi olan bir hastada hiponatremi, ishal ve beta laktam antibiyotiklere yanıtsızlık saptanması slayta göre öncelikle hangi etkeni düşündürür?",
+"o": [
+"Streptococcus pneumoniae",
+"Legionella pneumophila",
+"Haemophilus influenzae",
+"Pasteurella multocida",
+"Gardnerella vaginalis"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **hiponatremi, ishal ve beta laktam antibiyotiklere yanıtsızlık** bulgularının uyarıcı olması gerektiği belirtilmiştir; bunlar Lejyoner hastalığının ipuçlarıdır.",
+"x": {
+"A": "Pnömokok pnömonisi beta laktamlara yanıt verir; doğru cevap değildir.",
+"C": "H. influenzae bu bulgu üçlüsü ile tanımlanmamıştır; doğru cevap değildir.",
+"D": "P. multocida ısırık enfeksiyonu etkenidir; doğru cevap değildir.",
+"E": "G. vaginalis vajinal flora ile ilişkilidir; doğru cevap değildir."
+},
+"trap": "Beta laktam yanıtsızlığı hücre içi yaşayan bakteriyi düşündürür.",
+"p": 34,
+"hl": "– Hiponatremi -İshal – Beta laktam antibiyotiklere yanıtsızlık",
+"akilda": "Hiponatremi + ishal + beta laktam yanıtsızlığı: Legionella."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığının slaytta belirtilen iki önemli epidemiyolojik formu hangisidir?",
+"o": [
+"Akut ve kronik form",
+"Toplum kaynaklı ve hastane kaynaklı form",
+"Pontiac ve purpurik form",
+"Lokalize ve invaziv form",
+"Çocukluk ve erişkin formu"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta iki önemli epidemiyolojik form **toplum-kaynaklı ve hastane-kaynaklı Lejyoner hastalığı** olarak verilmiştir.",
+"x": {
+"A": "Akut-kronik ayrımı slaytta yoktur; doğru cevap değildir.",
+"C": "Pontiac ateşi klinik tablodur, epidemiyolojik form değildir; doğru cevap değildir.",
+"D": "Lokalize-invaziv ayrımı H. influenzae için kullanılır; doğru cevap değildir.",
+"E": "Yaş temelli form ayrımı slaytta yoktur; doğru cevap değildir."
+},
+"trap": "Mortalite farkı (%10-20 ve %10-40) bu iki forma göre verilir.",
+"p": 35,
+"hl": "Lejyoner hastalığının iki önemli epidemiyolojik formu vardır",
+"akilda": "İki form: toplum kaynaklı, hastane kaynaklı."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Toplum kaynaklı Lejyoner hastalığının slaytta sayılan alt başlıkları hangileridir?",
+"o": [
+"Seyahat-ilişkili ve diğer yaşam alanlarından kaynaklanan",
+"Yoğun bakım ve servis kaynaklı",
+"Okul ve kreş kaynaklı",
+"Mesleki ve laboratuvar kaynaklı",
+"Perinatal ve nozokomiyal"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta toplum kaynaklı formun altında **seyahat-ilişkili** ve **diğer yaşam alanlarından kaynaklanan** Lejyoner hastalığı sayılmıştır.",
+"x": {
+"B": "Yoğun bakım/servis ayrımı hastane kaynaklı formun içinde ayrıntılandırılmamıştır; doğru cevap değildir.",
+"C": "Okul-kreş başlığı slaytta yoktur; doğru cevap değildir.",
+"D": "Mesleki/laboratuvar başlığı slaytta yoktur; doğru cevap değildir.",
+"E": "Perinatal başlık slaytta yoktur; doğru cevap değildir."
+},
+"trap": "Otel/seyahat ilişkili olgular toplum kaynaklı grupta yer alır.",
+"p": 35,
+"hl": "Toplum-kaynaklı Lejyoner hastalığı • Seyahat-ilişkili",
+"akilda": "Toplum kaynaklı: seyahat-ilişkili ve diğer yaşam alanları."
+}
+]
