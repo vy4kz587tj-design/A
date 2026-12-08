@@ -84,7 +84,7 @@ def locate(deck, p, hl):
         if s >= 0.85 and q in order[:5]: return best
     return best
 
-UCOL = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
+UCOL = [(220, 25, 25), (30, 90, 220), (15, 30, 110)]  # kırmızı, mavi, lacivert kalem
 
 def _segments(ws, s):
     """kelimeleri satırlara ve bitişik parçalara böl -> [(x0,y0,x1,y1)] px"""
@@ -109,7 +109,7 @@ def _underline(d, segs, pad, u):
         x, y = b[0], b[3] + pad + 1.2 * u; wd = max(3, int(3.2 * u))
         L = b[2] - b[0]; n = max(1, int(L / (70 * u)) + 1); step = L / n
         for i in range(n):
-            d.line([x + i * step, y, x + (i + 1) * step, y], fill=UCOL[(k + i) % 4], width=wd)
+            d.line([x + i * step, y, x + (i + 1) * step, y], fill=UCOL[(k + i) % len(UCOL)], width=wd)
         k += n
 
 def _topic(segs, boxes):
@@ -128,11 +128,11 @@ def _topic(segs, boxes):
                 blk.append(b); pool.remove(b); changed = True; break
     return blk
 
-def shot(deck, p, hl, dpi=170):
+def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v10".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v11".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -191,7 +191,7 @@ def shot(deck, p, hl, dpi=170):
         im = im.crop((max(0, bb[0] - p), max(0, bb[1] - p), min(im.width, bb[2] + p), min(im.height, bb[3] + p)))
     cap = 1100
     if im.width > cap: im = im.resize((cap, int(im.height * cap / im.width)), Image.LANCZOS)
-    im.save(out, "JPEG", quality=85, optimize=True)
+    im.save(out, "JPEG", quality=88, optimize=True)
     return out, q, sc
 
 if __name__ == "__main__":
