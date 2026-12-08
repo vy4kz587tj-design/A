@@ -74,6 +74,33 @@ Slaytı mevcut 15 destenin HEPSİ yapılacak. İş sırası (tek tek, sırayla):
 5. PDF'i GÖNDERME — kullanıcı "hepsini yap öyle at" dedi: tüm desteler bitince topluca SendUserFile.
 6. DEVAM.md durum tablosunu güncelle → `git add` → commit → push (her deste bitince, kaybı önlemek için).
 
+### Metinli sayfa sayıları (hl için kullanılabilir sayfalar) ve hedefler
+`hl` yalnızca metinli sayfalardan alınabilir. Hedef: **full ≈ 5 × metinli sayfa (üst sınır 170)**,
+**practice ≈ 3,5 × metinli sayfa (üst sınır 120)**. Alt sınır sayfa başına 4 full + 3 practice.
+Kaliteyi korumak için bu sayıların altına düşmek serbest; **şablon/tekrar soru üretmek yasak**.
+
+| deste | sayfa | metinli | full hedef | practice hedef |
+|---|---|---|---|---|
+| mb_kivrik | 80 | 70 | 170 | 120 |
+| mb_kucuk | 47 | 43 | 170 | 120 |
+| mb_nonferm | 47 | 33 | 165 | 115 |
+| mb_anaerop | 66 | 62 | 170 | 120 |
+| an_pankreas | 79 | 64 | 170 | 120 |
+| an_periton | 49 | 32 | 160 | 112 |
+| an_arter | 61 | 51 | 170 | 120 |
+| bk_protein | 114 | 102 | 170 | 120 |
+| fz_salgi | 43 | 40 | 170 | 120 |
+| fz_emilim | 45 | 36 | 170 | 120 |
+| fz_sindirim | 42 | 36 | 170 | 120 |
+| fz_beslenme | 33 | 31 | 155 | 108 |
+| mb_chlamydia | 50 | 48 | 170 | 120 |
+| mb_salmonella | 60 | 54 | 170 | 120 |
+| mb_enterik | 88 | 72 | 170 | 120 |
+| mb_rickettsia | 49 | 40 | 170 | 120 |
+| mb_borrelia | 61 | 57 | 170 | 120 |
+
+Slayt kelime önbellekleri (`idx/slwords/`) 17 deste için hazırlandı — doğrulama hızlı çalışır.
+
 ### Ajan prompt şablonu
 `qb/proto/mbN_part1.json` (full) ve `mbN_part4.json` (practice) biçim/kalite referansı olarak verilir.
 Hedef: **≥170 full (part1–3, dosya başına ≤60) + ≥120 practice (part4–5)**.
