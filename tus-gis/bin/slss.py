@@ -1,0 +1,146 @@
+# -*- coding: utf-8 -*-
+"""Slayt SS: slayt sayfasında ifadeyi bul, sarı fosfor + lacivert kutu + lacivert ok + kırmızı alt çizgi, kırp."""
+import os, re, json, math, hashlib, subprocess, unicodedata
+import pdfplumber
+from PIL import Image, ImageDraw, ImageChops
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SLIDES = os.path.join(ROOT, "slides")
+IMG = os.path.join(ROOT, "img", "slss"); os.makedirs(IMG, exist_ok=True)
+WCACHE = os.path.join(ROOT, "idx", "slwords"); os.makedirs(WCACHE, exist_ok=True)
+
+NAVY = (20, 40, 110); RED = (205, 25, 25); YEL = (255, 240, 0)
+
+def fold(t):
+    t = unicodedata.normalize("NFKD", (t or "").replace("İ", "i").replace("I", "ı").lower())
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    return t.replace("ı", "i")
+
+def _norm(w): return fold(re.sub(r"[^\w]", "", w))
+
+_mem = {}
+def words(deck):
+    """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
+    if deck in _mem: return _mem[deck]
+    key = os.path.join(WCACHE, deck + ".json")
+    if os.path.exists(key):
+        _mem[deck] = json.load(open(key)); return _mem[deck]
+    src = os.path.join(SLIDES, deck + ".pdf"); out = []
+    with pdfplumber.open(src) as pdf:
+        for pg in pdf.pages:
+            ws = [{"text": w["text"], "x0": w["x0"], "x1": w["x1"], "top": w["top"], "bottom": w["bottom"]}
+                  for w in pg.extract_words() if w["text"].strip()]
+            out.append([pg.width, pg.height, ws])
+    if sum(len(p[2]) for p in out) < 20 * len(out):   # görsel slayt -> OCR
+        out = _ocr(src, out)
+    json.dump(out, open(key, "w"), ensure_ascii=False); _mem[deck] = out
+    return out
+
+def _ocr(src, pages):
+    res = []
+    for i, (pw, ph, ws) in enumerate(pages, 1):
+        base = os.path.join(IMG, "ocr_tmp")
+        subprocess.run(["pdftoppm", "-r", "200", "-f", str(i), "-l", str(i), "-png", "-singlefile", src, base], check=True)
+        tsv = subprocess.run(["tesseract", base + ".png", "-", "-l", "tur", "tsv"], capture_output=True, text=True).stdout
+        s = 200 / 72.0; new = []
+        for ln in tsv.splitlines()[1:]:
+            f = ln.split("\t")
+            if len(f) < 12 or not f[11].strip(): continue
+            l, t, w, h = (int(x) for x in f[6:10])
+            new.append({"text": f[11], "x0": l / s, "x1": (l + w) / s, "top": t / s, "bottom": (t + h) / s})
+        res.append([pw, ph, new])
+    return res
+
+def match(ws, find):
+    ft = [t for t in (_norm(x) for x in find.split()) if t]
+    if not ft: return 0, []
+    wn = [_norm(w["text"]) for w in ws]
+    def eq(a, b):
+        if not a or not b: return False
+        if a == b: return True
+        n = min(len(a), len(b))
+        return n >= 4 and (a.startswith(b) or b.startswith(a)) or (len(a) >= 6 and len(b) >= 6 and a[:5] == b[:5])
+    best = (0, []); L = len(ft)
+    for i in range(len(ws)):
+        if not any(eq(wn[i], t) for t in ft[:2]): continue
+        hit, j, k, used = 0, i, 0, []
+        while j < len(ws) and j < i + L + 4 and k < L:
+            if eq(wn[j], ft[k]): hit += 1; used.append(j); k += 1; j += 1
+            elif k + 1 < L and eq(wn[j], ft[k + 1]): hit += 1; used.append(j); k += 2; j += 1
+            else: j += 1
+        if hit > best[0] and used: best = (hit, [ws[x] for x in range(used[0], used[-1] + 1)])
+        if hit == L: break
+    return best[0] / L, best[1]
+
+def locate(deck, p, hl):
+    """(skor, sayfa) — önce verilen sayfa, sonra ±2, sonra tüm deste"""
+    pages = words(deck); n = len(pages)
+    order = [p] + [q for d in (1, -1, 2, -2) for q in [p + d]] + list(range(1, n + 1))
+    best = (0, p)
+    for q in order:
+        if not (1 <= q <= n): continue
+        s, _ = match(pages[q - 1][2], hl)
+        if s > best[0]: best = (s, q)
+        if s >= 0.85 and q in order[:5]: return best
+    return best
+
+def shot(deck, p, hl, dpi=170):
+    """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
+    sc, q = locate(deck, p, hl) if hl else (0, p)
+    if sc < 0.6: q = p
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v4".encode()).hexdigest()[:14]
+    out = os.path.join(IMG, key + ".jpg")
+    if os.path.exists(out): return out, q, sc
+    pw, ph, ws = words(deck)[q - 1]
+    base = os.path.join(IMG, key + "_raw")
+    subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(q), "-l", str(q), "-png", "-singlefile",
+                    os.path.join(SLIDES, deck + ".pdf"), base], check=True)
+    im = Image.open(base + ".png").convert("RGB"); os.remove(base + ".png")
+    s = im.width / pw; IW, IH = im.size; u = s / 2.2
+    _, hw = match(ws, hl) if (hl and sc >= 0.6) else (0, [])
+    if hw:
+        # satır satır kutular
+        lines = {}
+        for w in hw: lines.setdefault(round(w["top"] / 4), []).append(w)
+        boxes = [(min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
+                  max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in lines.values()]
+        boxes.sort(key=lambda b: (b[1], b[0]))
+        ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
+        pad = 3 * u
+        for b in boxes: od.rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], fill=YEL)
+        im = ImageChops.multiply(im, ov)
+        d = ImageDraw.Draw(im)
+        for b in boxes:
+            d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(2, int(2.6 * u)))
+        x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
+        d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 2 * u], outline=NAVY, width=max(2, int(2.4 * u)))
+        # ok: soldan
+        ty = boxes[0][1] + (boxes[0][3] - boxes[0][1]) / 2; tx = x0 - 2 * pad - 2 * u
+        sx = max(4 * u, tx - 70 * u)
+        if tx - sx < 25 * u:      # solda yer yok: üstten
+            tx, ty = x0 + min(30 * u, (x1 - x0) / 3), y0 - 2 * pad - 2 * u; sx, sy = tx, max(4 * u, ty - 55 * u)
+        else: sy = ty
+        aw = max(3, int(3.2 * u)); ah = 13 * u
+        d.line([sx, sy, tx, ty], fill=NAVY, width=aw)
+        a = math.atan2(ty - sy, tx - sx)
+        for da in (0.45, -0.45):
+            d.line([tx, ty, tx - ah * math.cos(a + da), ty - ah * math.sin(a + da)], fill=NAVY, width=aw)
+        # kırp: ifade çevresi, en az %60 genişlik
+        cw = min(IW, max(x1 - x0 + 160 * u, IW * 0.62)); ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
+        cx = (min(x0, sx) + x1) / 2; cy = (min(y0, sy) + y1) / 2
+        L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - ch / 2), IH - ch)
+        im = im.crop((int(L), int(T), int(L + cw), int(T + ch)))
+    # beyaz kenarları kırp
+    g = im.convert("L").point(lambda v: 255 if v < 235 else 0)
+    bb = g.getbbox()
+    if bb:
+        p = int(14 * u)
+        im = im.crop((max(0, bb[0] - p), max(0, bb[1] - p), min(im.width, bb[2] + p), min(im.height, bb[3] + p)))
+    cap = 1100
+    if im.width > cap: im = im.resize((cap, int(im.height * cap / im.width)), Image.LANCZOS)
+    im.save(out, "JPEG", quality=85, optimize=True)
+    return out, q, sc
+
+if __name__ == "__main__":
+    import sys
+    print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))
