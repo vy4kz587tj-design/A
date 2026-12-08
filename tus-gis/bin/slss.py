@@ -103,14 +103,61 @@ def _segments(ws, s):
         if cur: out.append(tuple(cur))
     return out
 
-def _underline(d, segs, pad, u):
-    k = 0
-    for b in segs:
-        x, y = b[0], b[3] + pad + 1.2 * u; wd = max(3, int(3.2 * u))
-        L = b[2] - b[0]; n = max(1, int(L / (70 * u)) + 1); step = L / n
-        for i in range(n):
-            d.line([x + i * step, y, x + (i + 1) * step, y], fill=UCOL[(k + i) % len(UCOL)], width=wd)
-        k += n
+def _rolelines(d, im, ws, s, segs, pad, u):
+    wd = max(5, int(6 * u)); rows = []
+    for b in sorted(segs, key=lambda b: (b[3], b[0])):
+        if rows and abs(rows[-1][3] - b[3]) < 0.5 * (b[3] - b[1]):
+            r = rows[-1]; rows[-1] = (min(r[0], b[0]), min(r[1], b[1]), max(r[2], b[2]), max(r[3], b[3]))
+        else: rows.append(tuple(b))
+    for k, b in enumerate(rows):
+        y = b[3] + pad + 2 * u
+        d.line([b[0] - pad, y, b[2] + pad, y], fill=UCOL[k % len(UCOL)], width=wd)
+        r = wd / 2
+        for x in (b[0] - pad, b[2] + pad): d.ellipse([x - r, y - r, x + r, y + r], fill=UCOL[k % len(UCOL)])
+
+YUK = ("dır","dir","dur","dür","tır","tir","tur","tür","ır","ir","ur","ür","ar","er","maz","mez","mış","miş","muş","müş","dı","di","du","dü","ti","tı")
+RCOL = {"ozne": (215, 20, 20), "nesne": (25, 95, 230), "yuklem": (10, 25, 105)}
+
+def _rolelines(d, im, ws, s, segs, pad, u):
+    """özne=kırmızı, nesne/tümleç=mavi, yüklem=lacivert; slaytta renkli (vurgulu) kelimeye çift çizgi"""
+    wd = max(8, int(9 * u)); px = im.load()
+    def inside(w):
+        cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
+        return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in segs)
+    def vurgu(w):
+        x0, y0, x1, y1 = int(w["x0"] * s), int(w["top"] * s), int(w["x1"] * s), int(w["bottom"] * s)
+        n = c = 0
+        for x in range(x0, x1, 2):
+            for y in range(y0, y1, 2):
+                r, g, b = px[x, y][:3]; n += 1
+                if max(r, g, b) - min(r, g, b) > 110 and not (r > 180 and g > 150): c += 1
+        return n and c / n > 0.06
+    rows = {}
+    for w in ws:
+        if w["text"].strip() in ("•", "-", "–", "▪", "") or not inside(w): continue
+        rows.setdefault(round(w["bottom"] / 4), []).append(w)
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); n = len(g); role = ["nesne"] * n
+        k = next((i for i, w in enumerate(g) if w["text"][-1] in ",;:"), None)
+        k = k + 1 if k is not None else max(1, round(n / 3))
+        for i in range(min(k, n)): role[i] = "ozne"
+        last = g[-1]["text"].rstrip(".,;:!)").lower()
+        if g[-1]["text"].endswith(".") or (n > 1 and last.endswith(YUK)):
+            role[-1] = "yuklem"
+            if n == 1: role[0] = "yuklem"
+        i = 0
+        while i < n:
+            j = i
+            while j + 1 < n and role[j + 1] == role[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
+            x0, x1 = g[i]["x0"] * s, g[j]["x1"] * s; y = max(w["bottom"] for w in g[i:j + 1]) * s + pad + 2.5 * u
+            col = RCOL[role[i]]; r = wd / 2
+            d.line([x0, y, x1, y], fill=col, width=wd)
+            for x in (x0, x1): d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+            i = j + 1
+        for w in g:
+            if vurgu(w):
+                y = w["bottom"] * s + pad + 2.5 * u + wd * 1.4
+                d.line([w["x0"] * s, y, w["x1"] * s, y], fill=RCOL[role[g.index(w)]], width=max(4, wd // 2))
 
 def _topic(segs, boxes):
     """cevap satırlarından dikey/yatay komşu satırlara genişleyen konu bloğu (+ üstündeki başlık)"""
@@ -132,7 +179,7 @@ def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v11".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v15".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -156,7 +203,7 @@ def shot(deck, p, hl, dpi=230):
         for b in boxes: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=(255, 196, 0))
         im = ImageChops.multiply(im, ov)
         d = ImageDraw.Draw(im)
-        _underline(d, segs, pad, u)
+        _rolelines(d, im, ws, s, segs, pad, u)
         for b in boxes:
             d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(3, int(3.6 * u)))
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
