@@ -52,15 +52,15 @@ DECKS = {
 MB_ORDER = ["mb_ozet", "mb_enterik", "mb_salmonella", "mb_lab", "mb_anaerob_gn", "mb_kivrik", "mb_kucuk",
             "mb_nonferm", "mb_neisseria", "mb_anaerop", "mb_sporlu", "mb_chlamydia", "mb_rickettsia", "mb_borrelia"]
 # kitap kodu -> (dosya adı, başlık, desteler, json glob'ları)
-BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json"]) for k in DECKS if not k.startswith("mb_")}
+BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json", f"{k}_bank*.json"]) for k in DECKS if not k.startswith("mb_")}
 BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json", "mb4a_part*.json", "mb4b_part*.json", "mb4c_part*.json", "mbA_part*.json", "mbB_part*.json", "mbC_part*.json"])
 
 for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC"), ("mb_neisseria", "mbN"), ("mb_sporlu", "mbS")):
-    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json"])
+    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_bank*.json"])
 
 for _k in DECKS:
     if _k.startswith("mb_") and _k not in BOOKS:
-        BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_k}_part*.json"])
+        BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_k}_part*.json", f"{_k}_bank*.json"])
 
 MOTTO = ["Bugün anlamadığın bir konu, yarın tekrar baktığında yerine oturacak. Kendine o zamanı tanı.",
          "Her doğru cevap bir tuğla; sınav günü duvar kendiliğinden yükselir.",
