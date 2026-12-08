@@ -149,14 +149,14 @@ def _rolelines(d, im, ws, s, segs, pad, u):
         while i < n:
             j = i
             while j + 1 < n and role[j + 1] == role[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
-            x0, x1 = g[i]["x0"] * s, g[j]["x1"] * s; y = max(w["bottom"] for w in g[i:j + 1]) * s + pad + 2.5 * u
+            x0, x1 = g[i]["x0"] * s, g[j]["x1"] * s; hh = (g[i]["bottom"] - g[i]["top"]) * s; wd = max(3, int(0.13 * hh)); y = (g[i]["top"] * s) + 0.84 * hh + wd / 2
             col = RCOL[role[i]]; r = wd / 2
             d.line([x0, y, x1, y], fill=col, width=wd)
             for x in (x0, x1): d.ellipse([x - r, y - r, x + r, y + r], fill=col)
             i = j + 1
         for w in g:
             if vurgu(w):
-                y = w["bottom"] * s + pad + 2.5 * u + wd * 1.4
+                y = w["top"] * s + 0.84 * hh + wd * 1.6
                 d.line([w["x0"] * s, y, w["x1"] * s, y], fill=RCOL[role[g.index(w)]], width=max(4, wd // 2))
 
 def _topic(segs, boxes):
@@ -178,10 +178,49 @@ def _topic(segs, boxes):
 UCOL4 = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
 SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 
+def _roles4(g):
+    """satır kelimeleri -> renk indeksi: 0 özne(kırmızı) 1 nesne(siyah) 2 tümleç(mavi) 3 yüklem(yeşil)"""
+    n = len(g); r = [1] * n
+    k = next((i for i, w in enumerate(g) if w["text"][-1] in ",;:" and i < n - 1), None)
+    k = k + 1 if k is not None else max(1, round(n * 0.3))
+    for i in range(min(k, n)): r[i] = 0
+    last = g[-1]["text"].rstrip(".,;:!)").lower()
+    vb = g[-1]["text"][-1] in ".:!" or last.endswith(YUK)
+    if vb: r[-1] = 3
+    mid = [i for i in range(n) if r[i] == 1]
+    for i in mid[len(mid) // 2:]: r[i] = 2
+    if n == 1: r[0] = 3 if vb else 0
+    return r
+
+def _line4(d, ws, s, keep=None):
+    """prototip altçizgi: her satırda öğelere göre kırmızı/siyah/mavi/yeşil, kalın, yazının hemen altında"""
+    rows = {}
+    for w in ws:
+        if w["text"].strip() in ("•", "-", "–", "▪", "►", "▶", "") : continue
+        if keep and not keep(w): continue
+        rows.setdefault(round(w["bottom"] / 4), []).append(w)
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); r = _roles4(g)
+        h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h))
+        y = max(w["bottom"] for w in g) * s + wd / 2; i = 0
+        while i < len(g):
+            j = i
+            while j + 1 < len(g) and r[j + 1] == r[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
+            x0 = g[i]["x0"] * s - 0.08 * h
+            x1 = (g[j + 1]["x0"] * s if j + 1 < len(g) and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]) else g[j]["x1"] * s + 0.08 * h)
+            d.line([x0, y, x1, y], fill=UCOL4[r[i]], width=wd); i = j + 1
+
+def _bright(im, ov):
+    """fosfor: kutu içinde açık arka planı beyazlat, koyu yazıyı koru, sonra sarı ile çarp"""
+    g = im.convert("L"); txt = g.point(lambda v: 255 if v < 125 else 0)
+    lit = Image.composite(im, Image.new("RGB", im.size, (255, 255, 255)), txt)
+    box = ov.convert("L").point(lambda v: 255 if v < 250 else 0)
+    return Image.composite(ImageChops.multiply(lit, ov), im, box)
+
 def slide_full(deck, p, dpi=170):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f2.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f6.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -191,14 +230,11 @@ def slide_full(deck, p, dpi=170):
     ws = [w for w in ws if not (w["text"].strip().isdigit() and w["x0"] > 0.8 * pw and w["top"] < 0.25 * ph)]
     segs = _segments(ws, sc)
     ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
-    for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
-    im = ImageChops.multiply(im, ov); d = ImageDraw.Draw(im)
-    wd = max(9, int(11 * u)); k = 0
     for b in segs:
-        x, y = b[0] - pad, b[3] + pad + 1.5 * u; L = b[2] + pad - x
-        n = max(1, int(L / (80 * u)) + 1); st = L / n
-        for i in range(n): d.line([x + i * st, y, x + (i + 1) * st, y], fill=UCOL4[(k + i) % 4], width=wd)
-        k += n
+        hp = 0.10 * (b[3] - b[1])
+        od.rounded_rectangle([b[0] - hp, b[1] - hp * 0.5, b[2] + hp, b[3]], radius=int(hp + 1), fill=YEL)
+    im = _bright(im, ov); d = ImageDraw.Draw(im)
+    _line4(d, ws, sc)
     im.save(out, "JPEG", quality=84, optimize=True)
     return out, pw, ph
 
@@ -206,7 +242,7 @@ def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v16".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v19".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -228,9 +264,12 @@ def shot(deck, p, hl, dpi=230):
         segs = _topic(_segments(ws, s), boxes)
         for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
         for b in boxes: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=(255, 196, 0))
-        im = ImageChops.multiply(im, ov)
+        im = _bright(im, ov)
         d = ImageDraw.Draw(im)
-        _rolelines(d, im, ws, s, segs, pad, u)
+        def _in(w, S=segs):
+            cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
+            return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in S)
+        _line4(d, ws, s, _in)
         for b in boxes:
             d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(3, int(3.6 * u)))
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
