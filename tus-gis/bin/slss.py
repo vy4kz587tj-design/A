@@ -84,11 +84,55 @@ def locate(deck, p, hl):
         if s >= 0.85 and q in order[:5]: return best
     return best
 
+UCOL = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
+
+def _segments(ws, s):
+    """kelimeleri satırlara ve bitişik parçalara böl -> [(x0,y0,x1,y1)] px"""
+    rows = {}
+    for w in ws: rows.setdefault(round(w["top"] / 5), []).append(w)
+    out = []
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); cur = None
+        for w in g:
+            h = w["bottom"] - w["top"]
+            if cur and w["x0"] - cur[2] / s < 2.2 * h:
+                cur[2] = w["x1"] * s; cur[1] = min(cur[1], w["top"] * s); cur[3] = max(cur[3], w["bottom"] * s)
+            else:
+                if cur: out.append(tuple(cur))
+                cur = [w["x0"] * s, w["top"] * s, w["x1"] * s, w["bottom"] * s]
+        if cur: out.append(tuple(cur))
+    return out
+
+def _underline(d, segs, pad, u):
+    k = 0
+    for b in segs:
+        x, y = b[0], b[3] + pad + 1.2 * u; wd = max(3, int(3.2 * u))
+        L = b[2] - b[0]; n = max(1, int(L / (70 * u)) + 1); step = L / n
+        for i in range(n):
+            d.line([x + i * step, y, x + (i + 1) * step, y], fill=UCOL[(k + i) % 4], width=wd)
+        k += n
+
+def _topic(segs, boxes):
+    """cevap satırlarından dikey/yatay komşu satırlara genişleyen konu bloğu (+ üstündeki başlık)"""
+    blk = [tuple(b) for b in boxes]; pool = [b for b in segs if b not in blk]
+    def hh(b): return b[3] - b[1]
+    changed = True
+    while changed and len(blk) < 14:
+        changed = False
+        x0 = min(b[0] for b in blk); x1 = max(b[2] for b in blk)
+        y0 = min(b[1] for b in blk); y1 = max(b[3] for b in blk)
+        for b in list(pool):
+            ov = min(x1, b[2]) - max(x0, b[0])
+            gap = max(b[1] - y1, y0 - b[3])
+            if ov > 0.3 * min(x1 - x0, b[2] - b[0]) and gap < 1.7 * hh(b):
+                blk.append(b); pool.remove(b); changed = True; break
+    return blk
+
 def shot(deck, p, hl, dpi=170):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v7".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v10".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -107,11 +151,14 @@ def shot(deck, p, hl, dpi=170):
         boxes.sort(key=lambda b: (b[1], b[0]))
         ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
         pad = 3 * u
-        for b in boxes: od.rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], fill=YEL)
+        segs = _topic(_segments(ws, s), boxes)
+        for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
+        for b in boxes: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=(255, 196, 0))
         im = ImageChops.multiply(im, ov)
         d = ImageDraw.Draw(im)
+        _underline(d, segs, pad, u)
         for b in boxes:
-            d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(2, int(2.6 * u)))
+            d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(3, int(3.6 * u)))
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
         d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 2 * u], outline=NAVY, width=max(2, int(2.4 * u)))
         # ok: soldan
