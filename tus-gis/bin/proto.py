@@ -50,7 +50,7 @@ MB_ORDER = ["mb_ozet", "mb_enterik", "mb_salmonella", "mb_lab", "mb_anaerob_gn",
             "mb_nonferm", "mb_neisseria", "mb_anaerop", "mb_sporlu", "mb_chlamydia", "mb_rickettsia", "mb_borrelia"]
 # kitap kodu -> (dosya adı, başlık, desteler, json glob'ları)
 BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json"]) for k in DECKS if not k.startswith("mb_")}
-BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json"])
+BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json", "mb4a_part*.json", "mb4b_part*.json", "mb4c_part*.json"])
 
 MOTTO = ["Bugün anlamadığın bir konu, yarın tekrar baktığında yerine oturacak. Kendine o zamanı tanı.",
          "Her doğru cevap bir tuğla; sınav günü duvar kendiliğinden yükselir.",
