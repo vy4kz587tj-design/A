@@ -62,6 +62,9 @@ Slaytı mevcut 15 destenin HEPSİ yapılacak. İş sırası (tek tek, sırayla):
 13. fz_beslenme (33s)
 14. mb_chlamydia (50s) — 115 full var, Mycoplasma slayt 35–48 eksiği + 120 practice eklenecek
 15. mb_salmonella (60s) — 70 full + 25 practice var, 170+120'ye tamamlanacak
+16. mb_enterik (88s) — slayt 2026-12-08'de geldi; mevcut 90 full + 30 practice "sorunlu 0" doğrulandı, 170+120'ye tamamlanacak
+17. mb_rickettsia (49s) — slayt 2026-12-08'de geldi, sıfırdan
+18. mb_borrelia (61s) — slayt 2026-12-08'de geldi, sıfırdan
 
 ### Her deste için döngü
 1. Tek ajan başlat (şablon aşağıda), bitmesini bekle.
