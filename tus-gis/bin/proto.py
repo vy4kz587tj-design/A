@@ -72,14 +72,14 @@ def U(s):  # Türkçe büyük harf
 class Book:
     def __init__(self, path, head):
         self.c = canvas.Canvas(path, pagesize=(W, H)); self.head = head
-        self.page = 0; self.col = 0; self.y = TOP
+        self.page = 0; self.off = 0; self.col = 0; self.y = TOP
     # ---------------------------------------------------- sayfa
     def new_page(self, header=True):
         if self.page: self.c.showPage()
         self.page += 1; self.col = 0; self.y = TOP
         c = self.c
         if header:
-            c.setFillColorRGB(*INK); x = draw(c, M, H - 26, f"{self.page} ", "LSB", 7.5)
+            c.setFillColorRGB(*INK); x = draw(c, M, H - 26, f"{self.page + self.off} ", "LSB", 7.5)
             c.setFillColorRGB(*RED); x = draw(c, x, H - 26, "◀ ", "LSB", 7.5)
             draw(c, x, H - 26, self.head, "LSB", 6.8)
             c.setStrokeColorRGB(*INK); c.setLineWidth(0.6); c.line(M, H - 31, W - M, H - 31)
@@ -134,6 +134,15 @@ class Book:
             else: cw += (sp if cw else 0) + ww
         return n * ld
 
+    def slides_section(self, deck):
+        """önce tüm ders slaytları: baştan sona sarı fosfor + 4 renk altçizgi (slayt no = PDF sayfa no)"""
+        n = len(slss.words(deck)); c = self.c
+        for p in range(1, n + 1):
+            path, pw, ph = slss.slide_full(deck, p)
+            c.setPageSize((pw, ph)); c.drawImage(ImageReader(path), 0, 0, pw, ph)
+            c.showPage()
+        c.setPageSize((W, H)); self.off = n
+
     # ---------------------------------------------------- bölüm açılışı
     def section(self, title, count, desc, motto, sub=None, force=False):
         self.full_width_break(110, force)
@@ -181,7 +190,10 @@ class Book:
             self.para([(o, "LS", RED)], 8.4, 10.6, indent=18, justify=False, lead=(f"{L})", "LSB", RED, 12))
         self.y -= 4
         if not full:
-            self.y -= 14; return
+            self.y -= 4
+            c.setStrokeColorRGB(0.78, 0.80, 0.86); c.setLineWidth(0.6)
+            c.roundRect(self.x() - 4, self.y, CW + 8, y0 - self.y + 4, 4)
+            self.y -= 12; return
         self.explain(q)
 
     def explain(self, q):
@@ -226,7 +238,7 @@ class Book:
         self.y -= ih
         c.setFillColorRGB(*CRIMSON); c.rect(self.x() + 8, self.y - cap, iw, cap, stroke=0, fill=1)
         c.setFillColorRGB(1, 1, 1)
-        t = f"{DECKS[q['deck']][1]} dersi – slayt {pg}"
+        t = f"{DECKS[q['deck']][1]} – slayt {pg} · bu PDF'te sayfa {pg}"
         while tw(t, "LSB", 7.2) > iw - 6: t = t[:-2]
         c.setFont("LSB", 7.2); x0 = self.x() + 8 + (iw - tw(t, "LSB", 7.2)) / 2
         draw(c, x0, self.y - cap + 4, t, "LSB", 7.2)
@@ -303,6 +315,8 @@ def build(code):
     head = f"{ders} · {U(title)} · SLAYT SORULARI + ÇIKMIŞLAR"
     out = os.path.join(ROOT, "out", f"SORU_{fname}.pdf")
     b = Book(out, head)
+    for d in decks:
+        if os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
     # kapak
     b.new_page(header=True); c = b.c
     y = H - 170

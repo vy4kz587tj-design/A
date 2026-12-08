@@ -175,6 +175,33 @@ def _topic(segs, boxes):
                 blk.append(b); pool.remove(b); changed = True; break
     return blk
 
+UCOL4 = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
+SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
+
+def slide_full(deck, p, dpi=170):
+    """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
+    pw, ph, ws = words(deck)[p - 1]
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f1.jpg")
+    if os.path.exists(out): return out, pw, ph
+    base = out[:-4] + "_raw"
+    subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
+                    os.path.join(SLIDES, deck + ".pdf"), base], check=True)
+    im = Image.open(base + ".png").convert("RGB"); os.remove(base + ".png")
+    sc = im.width / pw; u = sc / 2.2; pad = 3 * u
+    ws = [w for w in ws if not (w["text"].strip().isdigit() and w["x0"] > 0.8 * pw and w["top"] < 0.25 * ph)]
+    segs = _segments(ws, sc)
+    ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
+    for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
+    im = ImageChops.multiply(im, ov); d = ImageDraw.Draw(im)
+    wd = max(6, int(7 * u)); k = 0
+    for b in segs:
+        x, y = b[0] - pad, b[3] + pad + 1.5 * u; L = b[2] + pad - x
+        n = max(1, int(L / (80 * u)) + 1); st = L / n
+        for i in range(n): d.line([x + i * st, y, x + (i + 1) * st, y], fill=UCOL4[(k + i) % 4], width=wd)
+        k += n
+    im.save(out, "JPEG", quality=84, optimize=True)
+    return out, pw, ph
+
 def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
