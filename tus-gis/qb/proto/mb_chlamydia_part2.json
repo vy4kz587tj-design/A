@@ -1,0 +1,687 @@
+[
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Konak hücresine EC'lerin girmesi ve RC'ye dönüşümü yaklaşık ne kadar sürer?",
+  "o": [
+   "~2 saat",
+   "~6 saat",
+   "~48 saat",
+   "~20 saat",
+   "~7 gün"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Konak hücresine EC girişi ve **RC'ye dönüşüm ~20 saat** sürer; EC verimi 48-72 saatte maksimuma ulaşır.",
+  "p": 12,
+  "hl": "RC’ye dönüşümü ~ 20 saat (s) sürer",
+  "akilda": "EC → RC dönüşümü ~20 saat."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya üreme döngüsünde EC verimi enfeksiyondan ne kadar süre sonra maksimuma ulaşır?",
+  "o": [
+   "6-12 saat",
+   "20 saat",
+   "1-2 hafta",
+   "2-6 hafta",
+   "48-72 saat"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Klamidya EC verimi enfeksiyondan 48-72 saat sonra** maksimuma ulaşır; sonunda EC'ler hücreyi patlatır.",
+  "trap": "20 saat = EC→RC dönüşümü; 48-72 saat = maksimum EC verimi.",
+  "p": 12,
+  "hl": "48-72 s. sonra maksimuma ulaşır",
+  "akilda": "EC verimi 48-72 saatte maksimum."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Retiküler cisimciklerin yeni enfeksiyöz EC yavrulara dönüşme mekanizması hangisidir?",
+  "o": [
+   "Tomurcuklanma",
+   "Dış hücre duvar sentezinden sonra ikili fisyon",
+   "Sporulasyon",
+   "Konjugasyon",
+   "Konak hücre mitozu ile pasif bölünme"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "RC'ler **dış hücre duvar sentezinden sonra ikili fisyon** bölünmeleriyle yeni EC'lere dönüşür.",
+  "x": {
+   "A": "Slaytta geçmez.",
+   "C": "Klamidyalar spor yapmaz.",
+   "D": "Gen aktarım yoludur, çoğalma değildir.",
+   "E": "RC kendisi bölünür."
+  },
+  "p": 12,
+  "hl": "ikili fisyon bölünmelerle",
+  "akilda": "RC → ikili fisyon → yeni EC."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya üreme döngüsünde genomun RNA'ya dönüştürüldüğü, proteinlerin sentezlendiği ve DNA'nın çoğaltıldığı form hangisidir?",
+  "o": [
+   "Retiküler cisimcik",
+   "Elementer cisimcik",
+   "İnklüzyon dışındaki serbest EC",
+   "Spor",
+   "Fagolizozom"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**RC'lerde genom RNA'ya dönüştürülür, proteinler sentezlenir ve DNA çoğaltılır.**",
+  "x": {
+   "B": "Metabolik inaktiftir.",
+   "C": "Hücre dışı enfeksiyöz formdur, metabolik inaktiftir.",
+   "D": "Klamidyada spor yoktur.",
+   "E": "Klamidya fagolizozom oluşumunu engeller."
+  },
+  "p": 12,
+  "hl": "RC’lerde genom RNA'ya dönüştürülür",
+  "akilda": "RC: transkripsiyon, protein sentezi, DNA replikasyonu."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Enfeksiyöz EC'lerin enfeksiyöz olmayan RC'lere dönüşümü konak hücrenin neresinde gerçekleşir?",
+  "o": [
+   "Çekirdekte",
+   "Mitokondride",
+   "Sitoplazmik bir vakuol içinde",
+   "Hücre dışında",
+   "Fagolizozomda"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Enfeksiyöz EC'ler enfekte hücrede **sitoplazmik bir vakuol içinde** RC'lere dönüşür.",
+  "x": {
+   "A": "Slayta göre sitoplazmiktir.",
+   "B": "Slaytta geçmez.",
+   "D": "EC'ler hücreye girdikten sonra dönüşür.",
+   "E": "Fago-lizozom birleşmesi engellenir."
+  },
+  "p": 12,
+  "hl": "sitoplazmik bir vakuol içinde",
+  "akilda": "EC → RC: sitoplazmik vakuol içinde."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya üreme döngüsünün sonunda gerçekleşen olay hangisidir?",
+  "o": [
+   "RC'lerin konak hücreden salınması",
+   "EC'lerin konak hücreyi patlatarak yeni hücreleri enfekte etmesi",
+   "Konak hücrenin sporla dolması",
+   "EC'lerin lizozomlarda sindirilmesi",
+   "Bakterinin konak genomuna entegre olması"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Süre sonunda **EC'ler konak hücreyi patlatır ve yeni hücreleri enfekte eder**.",
+  "x": {
+   "A": "Salınan form EC'dir.",
+   "C": "Spor oluşmaz.",
+   "D": "Fago-lizozom engellenir.",
+   "E": "Slaytta yoktur."
+  },
+  "p": 12,
+  "hl": "EC’ler konak hc.yi patlatır ve yeni hc.leri enfekte eder",
+  "akilda": "Döngü sonunda EC'ler konak hücreyi patlatır."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Hücre dışındaki EC'lerin konak epitel hücrelerine girişini sağlayan yapı hangisidir?",
+  "o": [
+   "Flagella",
+   "Kapsül",
+   "Ekzotoksin",
+   "Adezinler",
+   "Pili tip IV ile kayma hareketi"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Hücre dışındaki EC'ler **adezinleri aracılığıyla konak epitel hücrelere** girer.",
+  "x": {
+   "A": "Klamidyalar hareketsizdir.",
+   "B": "Slaytta yoktur.",
+   "C": "Klamidyalarda ekzotoksin yoktur.",
+   "E": "Slaytta yoktur."
+  },
+  "p": 13,
+  "hl": "adezinleri aracılığıyla konak epitel",
+  "akilda": "EC'ler adezinleriyle epitel hücreye girer."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya ile enfekte hücrede görülen sitoplazmik inklüzyon cisimciği neden oluşur?",
+  "o": [
+   "Birkaç RC ve EC'den",
+   "Yalnızca konak glikojeninden",
+   "Viral kapsidlerden",
+   "Yalnızca EC'lerden",
+   "Lizozom artıklarından"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Sitoplazmik inklüzyon cisimciği birkaç RC ve EC'den oluşur.**",
+  "x": {
+   "B": "İnklüzyon bakteri formlarından oluşur.",
+   "C": "Virüs yapısıdır.",
+   "D": "Hem RC hem EC içerir.",
+   "E": "Slaytta yoktur."
+  },
+  "p": 13,
+  "hl": "Sitoplazmik inklüzyon cisimciği birkaç RC ve EC’den",
+  "akilda": "İnklüzyon cisimciği = RC + EC."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların patogenezi ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "Güçlü bir ekzotoksin salgılarlar",
+   "RC'ler toksik formdur",
+   "Fago-lizozom birleşmesini hızlandırırlar",
+   "Süperantijen ekzotoksini ile şok yaparlar",
+   "Ekzotoksin yoktur, EC'ler toksiktir"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Klamidyalarda ekzotoksin yoktur, EC'ler toksiktir.**",
+  "x": {
+   "A": "Ekzotoksin yoktur.",
+   "B": "Toksik olan EC'lerdir.",
+   "C": "Engellerler.",
+   "D": "Slaytta yoktur."
+  },
+  "p": 14,
+  "hl": "Klamidyalarda ekzotoksin yok, EC’ler toksiktir",
+  "akilda": "Ekzotoksin yok; EC'ler toksik."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların en önemli virulans faktörleri aşağıdakilerin hangisinde birlikte verilmiştir?",
+  "o": [
+   "Kapsül ve ekzotoksin",
+   "P1 adezin ve süperantijen etkisi",
+   "Hemaglutinin ve fago-lizozom oluşumunun engellenmesi",
+   "Flagella ve IgA proteaz",
+   "Koagülaz ve hemolizin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "En önemli virulans faktörleri: **hemaglutinin** (hücreye penetrasyonu kolaylaştırır) **ve fago-lizozom oluşumunun engellenmesi**.",
+  "x": {
+   "A": "İkisi de slaytta yoktur.",
+   "B": "M. pneumoniae'ye aittir.",
+   "D": "Slaytta yoktur.",
+   "E": "Stafilokok virulansıdır."
+  },
+  "p": 14,
+  "hl": "Hemaglutinin içermeleri: Penetrasyon",
+  "akilda": "Virulans: hemaglutinin + fago-lizozom engellenmesi."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların fago-lizozom birleşmesi ile öldürülebildiği durumlardan hangisi slaytta SAYILMAZ?",
+  "o": [
+   "Dış zarın hasarlı olması",
+   "Bakterinin ısı ile inaktive edilmesi",
+   "Bakterinin antikorla kaplanması",
+   "Bakterinin RC formunda olması",
+   "Dış zar bütünlüğünün bozulması"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Fago-lizozom birleşmesi ancak **dış zar hasarlı, ısıyla inaktive veya antikorla kaplı** ise gerçekleşir.",
+  "x": {
+   "A": "Sayılır.",
+   "B": "Sayılır.",
+   "C": "Sayılır.",
+   "E": "Dış zar hasarı ile aynıdır, sayılır."
+  },
+  "p": 14,
+  "hl": "Antikorla kaplanmışsa gerçekleşir",
+  "akilda": "Öldürülme: dış zar hasarı, ısı inaktivasyonu, antikor kaplanması."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "EC'lerin hücre içinde öldürülmekten kurtulmasını sağlayan mekanizma hangisidir?",
+  "o": [
+   "Katalaz ile oksidatif patlamayı nötralize etmesi",
+   "Fagozomdan sitoplazmaya kaçması",
+   "Kapsül ile fagositozu engellemesi",
+   "Lizozimi parçalaması",
+   "Dış membranın lizozom-vakuol birleşmesini engellemesi"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**EC'lerin dış membranı**, lizozomlarla EC taşıyan vakuollerin birleşmesini **engelleyerek bakteri ölümünü önler**.",
+  "x": {
+   "A": "Slaytta yoktur.",
+   "B": "Slayta göre vakuol içinde kalır.",
+   "C": "Kapsül yoktur.",
+   "D": "Lizozim zaten etkisizdir; mekanizma bu değildir."
+  },
+  "p": 14,
+  "hl": "vakuollerin birleşmesini engelleyerek bakteri ölümünü önler",
+  "akilda": "EC dış membranı → fago-lizozom birleşmesi yok."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyalar genellikle hangi tip enfeksiyonlara neden olur?",
+  "o": [
+   "Mukoz membranlarda lokalize enfeksiyonlar",
+   "Deri ve yumuşak doku apseleri",
+   "Kemik iliği tutulumlu sistemik enfeksiyonlar",
+   "Toksin aracılı gastroenteritler",
+   "Merkezi sinir sistemi enfeksiyonları"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyalar genellikle **mukoz membranlarda lokalize enfeksiyonlara** neden olur.",
+  "x": {
+   "B": "Slaytta yoktur.",
+   "C": "Slaytta yoktur.",
+   "D": "Ekzotoksin yoktur.",
+   "E": "Slaytta yoktur."
+  },
+  "p": 15,
+  "hl": "mukoz membranlarda lokalize enf.lara",
+  "akilda": "Mukoz membranlarda lokalize enfeksiyon."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "EC'lerin reseptör hücreleri aşağıdakilerden hangisidir?",
+  "o": [
+   "Silli solunum epiteli",
+   "Silsiz silindirik-kübik epitel hücreleri",
+   "Çok katlı yassı keratinize epitel",
+   "Eritrositler",
+   "Nöronlar"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "EC'lerin reseptör hücreleri **silsiz silindirik-kübik epitel hücreleridir**.",
+  "x": {
+   "A": "Silli epitel M. pneumoniae'nin hedefidir.",
+   "C": "Slaytta yoktur.",
+   "D": "M. pneumoniae P1 adezini eritrositlere bağlanır.",
+   "E": "Slaytta yoktur."
+  },
+  "trap": "Klamidya = silsiz epitel; M. pneumoniae = silli epitel.",
+  "p": 15,
+  "hl": "silsiz silindirik - kübik epitel hc.ler",
+  "akilda": "EC reseptörü: silsiz silindirik-kübik epitel."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi klamidyaların enfekte ettiği mukoza epitel bölgeleri arasında slaytta SAYILMAZ?",
+  "o": [
+   "Konjunktiva",
+   "Fallop tüpleri",
+   "Vajinal çok katlı yassı epitel",
+   "Anorektum",
+   "Endoserviks"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Sayılan bölgeler: **konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks**.",
+  "x": {
+   "A": "Sayılır.",
+   "B": "Sayılır.",
+   "D": "Sayılır.",
+   "E": "Sayılır."
+  },
+  "p": 15,
+  "hl": "endometriyum ve endoserviks mukoza epitel",
+  "akilda": "Hedef: konjunktiva, solunum, anorektum, tuba, üretra, endometriyum, endoserviks."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya enfeksiyonlarında klinik belirtilerin ortaya çıkış nedeni hangisidir?",
+  "o": [
+   "Ekzotoksin aracılı hücre ölümü",
+   "Doğrudan hücre yıkımı ve yıkılan hücrelerin uyardığı enflamatuvar sitokin cevabı",
+   "Yalnızca antikor aracılı hasar",
+   "Kapsül aracılı fagositoz engeli",
+   "Süperantijen aracılı poliklonal T aktivasyonu"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klinik belirtiler **replikasyon sürecindeki doğrudan hücre yıkımı ve yıkılan hücrelerin uyardığı enflamatuvar sitokin cevabı** sonucudur.",
+  "x": {
+   "A": "Ekzotoksin yoktur.",
+   "C": "Slayt sitokin cevabını vurgular.",
+   "D": "Kapsül yoktur.",
+   "E": "M. pneumoniae için anlatılır."
+  },
+  "p": 15,
+  "hl": "Yıkılan hc.lerin uyardığı enflamatuvar sitokin cevabı",
+  "akilda": "Belirti = hücre yıkımı + enflamatuvar sitokin cevabı."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya enfeksiyonu sonrası bağışıklık ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "Ömür boyu koruyucu bağışıklık bırakır",
+   "Oluşan antikorlar yeni enfeksiyonu engeller",
+   "Tekrar enfeksiyonlar giderek hafifler",
+   "Hücresel bağışıklığın rolü kesin olarak bilinmektedir",
+   "Uzun süreli bağışıklık bırakmaz, tekrar enfeksiyon kuvvetli enflamatuvar cevap indükler"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Enfeksiyon uzun süreli bağışıklık bırakmaz**; tersine tekrar enfeksiyon doku zararına neden olan kuvvetli enflamatuvar cevabı indükler.",
+  "x": {
+   "A": "Uzun süreli bağışıklık bırakmaz.",
+   "B": "Engellemez.",
+   "C": "Tersine doku hasarı artar.",
+   "D": "Tam bilinmemektedir."
+  },
+  "p": 16,
+  "hl": "Enfeksiyon uzun süreli bağışıklık bırakmaz",
+  "akilda": "Uzun süreli bağışıklık yok; reenfeksiyon → kuvvetli enflamasyon."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Tekrarlayan genital klamidya enfeksiyonu geçiren bir kadında beklenen geç komplikasyon hangisidir?",
+  "o": [
+   "Görme kaybı",
+   "Hemolitik anemi",
+   "Glomerülonefrit",
+   "Skarlaşma sonucu kısırlık",
+   "Toksik şok"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Genital enfeksiyonlu hastada seksüel fonksiyon bozukluğu ve **skarlaşma sonucu kısırlık** gelişir.",
+  "x": {
+   "A": "Kronik oküler enfeksiyonun sonucudur.",
+   "B": "Slaytta yoktur.",
+   "C": "Slaytta yoktur.",
+   "E": "Ekzotoksin yoktur."
+  },
+  "p": 16,
+  "hl": "skarlaşma sonucu kısırlığa neden olur",
+  "akilda": "Tekrarlayan genital enfeksiyon → skar → kısırlık."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Tekrarlayan klamidya enfeksiyonunun indüklediği kuvvetli enflamatuvar yanıtın kronik oküler enfeksiyondaki sonucu hangisidir?",
+  "o": [
+   "Görme kaybı",
+   "Kısırlık",
+   "Bubon",
+   "Proktit",
+   "İnfant pnömonisi"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Tekrarlayan enfeksiyonun enflamatuvar cevabı **kronik oküler enfeksiyonlu hastada görme kaybına** yol açar.",
+  "x": {
+   "B": "Genital enfeksiyonun sonucudur.",
+   "C": "LGV bulgusudur.",
+   "D": "LGV'de görülür.",
+   "E": "Yenidoğanda görülür."
+  },
+  "p": 16,
+  "hl": "Kronik oküler enfeksiyonlu hastada görme kaybı",
+  "akilda": "Kronik oküler enfeksiyon → görme kaybı."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis'in bulaşma yolları arasında aşağıdakilerden hangisi slaytta SAYILMAZ?",
+  "o": [
+   "Cinsel yolla",
+   "Kontamine parmak, havlu ve fomitlerle",
+   "Enfekte kuştan solunum yoluyla",
+   "Enfekte doğum kanalından yenidoğana",
+   "ÜGS'den göze kontamine elle"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Kuştan solunum yoluyla bulaşan **C. psittaci**'dir; C. trachomatis cinsel yol, fomit/parmak ve doğum kanalı ile bulaşır.",
+  "x": {
+   "A": "Genital enfeksiyonlar böyle bulaşır.",
+   "B": "Göz-ÜGS arası bulaş böyledir.",
+   "D": "Sayılır.",
+   "E": "Sayılır."
+  },
+  "p": 17,
+  "hl": "Genital enf.lar cinsel yolla bulaşır",
+  "akilda": "C. trachomatis: cinsel, fomit/parmak, doğum kanalı."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis'in ürogenital sistemden gözlere ve gözden ürogenital sisteme bulaşması hangi yolla olur?",
+  "o": [
+   "Solunum damlacıkları ile",
+   "Kan transfüzyonu ile",
+   "Fekal-oral yolla",
+   "Kontamine parmaklar, havlu veya diğer fomitlerle",
+   "Kuş dışkısı aerosolü ile"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "ÜGS'den gözlere ve tersi bulaş **kontamine parmaklar, havlu veya diğer fomitler** (cansız eşya) ile olur.",
+  "x": {
+   "A": "C. pneumoniae bulaş yoludur.",
+   "B": "Slaytta yoktur.",
+   "C": "Slaytta yoktur.",
+   "E": "C. psittaci bulaş yoludur."
+  },
+  "p": 17,
+  "hl": "kontamine parmaklar, havlu veya diğer fomitler",
+  "akilda": "Göz ↔ ÜGS: parmak, havlu, fomit."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Trahom salgınlarının tipik olarak görüldüğü toplum özelliği hangisidir?",
+  "o": [
+   "Soğuk ve nemli iklimli sanayi toplumları",
+   "Kümes hayvancılığı yapan kırsal toplumlar",
+   "Su kıtlığı yaşanan, hijyenin düşük olduğu sıcak-kuru toplumlar",
+   "Yalnızca hastane ortamları",
+   "Yüksek rakımlı dağlık bölgeler"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Hastalık **su kıtlığı yaşanan, hijyenin düşük olduğu sıcak-kuru toplumlarda** salgınlar şeklinde görülür.",
+  "x": {
+   "A": "Slaytta yoktur.",
+   "B": "Psittakoz için risktir.",
+   "D": "Slaytta yoktur.",
+   "E": "Slaytta yoktur."
+  },
+  "p": 17,
+  "hl": "su kıtlığı yaşanan hijyenin düşük olduğu sıcak-kuru",
+  "akilda": "Trahom: su kıtlığı, düşük hijyen, sıcak-kuru toplum."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Aşağıdaki klamidya türlerinden hangisi enfekte bireyden solunum yoluyla bulaşır ve cinsel yolla BULAŞMAZ?",
+  "o": [
+   "C. trachomatis",
+   "C. pneumoniae",
+   "C. trachomatis LGV biyovarı",
+   "C. psittaci",
+   "C. muridarum"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. pneumoniae** enfekte bireyden solunum yoluyla bulaşır, **cinsel yolla bulaşmaz**.",
+  "x": {
+   "A": "Cinsel yolla bulaşır.",
+   "C": "Cinsel yolla bulaşır.",
+   "D": "Enfekte kuştan/hayvandan bulaşır, insandan değil.",
+   "E": "İnsanda enfeksiyon yapmaz."
+  },
+  "trap": "C. psittaci de solunum yoluyla bulaşır ama kaynak kuş/hayvandır.",
+  "p": 17,
+  "hl": "CİNSEL YOLLA BULAŞMAZ",
+  "akilda": "C. pneumoniae: insan→insan solunum, cinsel yolla bulaşmaz."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Evinde papağan besleyen bir kişide gelişen pnömonide etkenin bulaşma yolu hangisidir?",
+  "o": [
+   "Enfekte kuş/hayvandan solunum yoluyla",
+   "Cinsel yolla",
+   "Kontamine havlu ile",
+   "Kene ısırığı ile",
+   "Enfekte insandan damlacıkla"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. psittaci enfekte kuş/hayvandan solunum yoluyla** bulaşır.",
+  "x": {
+   "B": "C. trachomatis bulaşıdır.",
+   "C": "C. trachomatis göz bulaşıdır.",
+   "D": "Slaytta yoktur.",
+   "E": "C. pneumoniae bulaşıdır."
+  },
+  "p": 17,
+  "hl": "psittaci enfekte kuş / hayvandan solunum yoluyla",
+  "akilda": "C. psittaci: kuş/hayvan → solunum."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis'in kişiden kişiye yayılmasıyla oluşan klinik tablolar arasında aşağıdakilerden hangisi YOKTUR?",
+  "o": [
+   "Trahom",
+   "Yetişkin inklüzyon konjunktiviti",
+   "İnfant pnömonisi",
+   "Lenfogranüloma venereum",
+   "Psittakoz"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Psittakoz C. psittaci** hastalığıdır; C. trachomatis trahom, yetişkin inklüzyon konjunktiviti, yenidoğan konjunktiviti, infant pnömonisi, ürogenital enfeksiyon ve LGV yapar.",
+  "x": {
+   "A": "C. trachomatis tablosudur.",
+   "B": "C. trachomatis tablosudur.",
+   "C": "C. trachomatis tablosudur.",
+   "D": "C. trachomatis tablosudur."
+  },
+  "p": 18,
+  "hl": "Yetişkin inklüzyon konjunktiviti",
+  "akilda": "C. trachomatis: trahom, inklüzyon konj., yenidoğan konj., infant pnömonisi, ÜG enf., LGV."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Trahomda ilk enfeksiyon genellikle çocukluk döneminde görülürken aktif hastalık sonunda tablonun ortaya çıktığı tipik yaş aralığı hangisidir?",
+  "o": [
+   "Yenidoğan dönemi",
+   "1-3 yaş",
+   "20-30 yaş",
+   "10-15 yaş",
+   "60 yaş üstü"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İlk enfeksiyon çocuklukta olur ve aktif hastalık sonunda tablo **genellikle 10-15 yaşta** ortaya çıkar.",
+  "p": 19,
+  "hl": "(genellikle 10-15 yaş)",
+  "akilda": "Trahom: ilk enfeksiyon çocuklukta; sonuç genellikle 10-15 yaş."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Lenfogranüloma venereumun ilk bulgusu olan lezyonun özelliği hangisidir?",
+  "o": [
+   "Ağrılı, kirli tabanlı ülser",
+   "Pannus",
+   "Yaygın makülopapüler döküntü",
+   "Kalıcı sert şankr",
+   "Enfeksiyon bölgesinde kendiliğinden iyileşen ağrısız ülser"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "LGV'de enfeksiyon bölgesinde **kendiliğinden iyileşen ağrısız ülser** gelişir.",
+  "x": {
+   "A": "LGV ülseri ağrısızdır.",
+   "B": "Trahom lezyonudur.",
+   "C": "Slaytta yoktur.",
+   "D": "LGV ülseri kendiliğinden iyileşir."
+  },
+  "p": 20,
+  "hl": "kendiliğinden iyileşen ağrısız ülser gelişir",
+  "akilda": "LGV: kendiliğinden iyileşen ağrısız ülser."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Genital bölgesinde ağrısız bir ülser kendiliğinden iyileştikten sonra inguinal bölgede ağrılı, büyüyerek yırtılabilen lenf nodu kitleleri gelişen hastada en olası tanı hangisidir?",
+  "o": [
+   "Trahom",
+   "İnklüzyon konjunktiviti",
+   "Lenfogranüloma venereum",
+   "Psittakoz",
+   "İnfant pnömonisi"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**LGV**'de inguinal nodlar ağrılı, büyüyerek **yırtılabilen bubonlar** oluşturur; bubonlar fistüle dönüşebilir.",
+  "x": {
+   "A": "Oküler hastalıktır.",
+   "B": "Gözü tutar.",
+   "D": "Pnömonidir.",
+   "E": "Yenidoğan hastalığıdır."
+  },
+  "p": 20,
+  "hl": "yırtılabilen bubonları oluşturur",
+  "akilda": "LGV: ağrılı inguinal bubon → fistül."
+ }
+]
