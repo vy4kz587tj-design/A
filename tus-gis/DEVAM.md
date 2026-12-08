@@ -33,7 +33,7 @@ Gerekli paketler: reportlab, pdfplumber, pypdf, Pillow, numpy, scipy, fonttools 
 | deste | full | practice | not |
 |---|---|---|---|
 | mb_lab | 150 | 100 | BİTTİ (commit 9b0b41d), PDF gönderilmedi — slides/mb_lab.pdf yok |
-| mb_neisseria | **177** | **0** | mbN_part1 (52) + part2 (60) + part3 (65) yazıldı, hepsi "sorunlu 0". **SIRADAKİ İŞ: practice kartları** |
+| mb_neisseria | **177** | **123** | BİTTİ, PDF gönderildi (41,9 MB, 79 s.) |
 | mb_ozet (mbA) | 112 | 40 | 150+100'e tamamlanacak |
 | mb_enterik (mbB) | 90 | 30 | tamamlanacak |
 | mb_salmonella (mbC) | 70 | 25 | tamamlanacak |
@@ -45,7 +45,7 @@ Gerekli paketler: reportlab, pdfplumber, pypdf, Pillow, numpy, scipy, fonttools 
 | diğerleri | 0 | 0 | |
 
 ## Sıradaki adımlar
-1. **mb_neisseria practice**: `mbN_part4.json` + `mbN_part5.json` (~60'ar, toplam ≥120 practice). `sec:"practice"`, `x`/`trap`/`akilda` opsiyonel; `why`/`p`/`hl` zorunlu. Sayfa dağılımı: part4 → s.4–29, part5 → s.31–54.
+1. ~~mb_neisseria practice~~ BİTTİ.
 2. `python3 -I bin/proto.py mb_neisseria` → boyut kontrolü (≤60 MB; aşarsa iki parçaya böl) → SendUserFile → commit/push.
 3. Sırayla tek ajanla: mb_anaerob_gn → mb_kivrik → mb_kucuk → mb_nonferm → mb_anaerop → an_pankreas → an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_sindirim → fz_beslenme.
 4. Eski desteleri 150+100'e tamamla (yukarıdaki tablo).
