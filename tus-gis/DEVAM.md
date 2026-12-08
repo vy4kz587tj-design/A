@@ -34,14 +34,14 @@ Gerekli paketler: reportlab, pdfplumber, pypdf, Pillow, numpy, scipy, fonttools 
 |---|---|---|---|
 | mb_lab | 150 | 100 | BİTTİ (commit 9b0b41d), PDF gönderilmedi — slides/mb_lab.pdf yok |
 | mb_neisseria | **177** | **123** | BİTTİ, PDF gönderildi (41,9 MB, 79 s.) |
-| mb_ozet (mbA) | 112 | 40 | 150+100'e tamamlanacak |
-| mb_enterik (mbB) | 90 | 30 | tamamlanacak |
-| mb_salmonella (mbC) | 70 | 25 | tamamlanacak |
-| mb_sporlu (mbS) | 150 | 78 | practice 100'e tamamlanacak |
-| mb_chlamydia | 115 | 0 | Mycoplasma slayt 35–48 + 100 practice eksik |
-| mb_nonferm | 42 | 100 | eski 42 full şüpheli, sıfırdan yaz; BOOKS girdisi `_yok_.json` → `mb_nonferm_part*.json` |
-| bk_lipit | 60 | 0 | 330 slayt → 60 MB için İKİ PARÇA |
-| fz_sindirim | 12 | 0 | |
+| mb_ozet (mbA) | 112 | 40 | "sorunlu 0" doğrulanamadı (slayt yok); s.2-36 kapsar, cevap dağılımı dengeli |
+| mb_enterik (mbB) | 90 | 30 | **sorunlu 0** ✔ s.2-88 (71 farklı sayfa), cevaplar dengeli; 170+120'ye tamamlanacak |
+| mb_salmonella (mbC) | 70 | 25 | **sorunlu 0** ✔ s.2-60 (52 farklı), cevaplar dengeli; 170+120'ye tamamlanacak |
+| mb_sporlu (mbS) | 150 | 78 | slayt yok, doğrulanamaz; practice 120'ye tamamlanacak |
+| mb_chlamydia | 115 | 0 | **sorunlu 0** ✔ ama yalnızca s.4-35; **Mycoplasma s.36-48 hiç kapsanmamış** + 120 practice eksik |
+| mb_nonferm | 42 | 100 | **ÇÖP — SİL, SIFIRDAN YAZ**: 142 sorunun 54'ü doğrulamayı geçmiyor, part3'te aynı soru tekrarlıyor, cevap dağılımı bozuk (C:83, B:46, A:1) |
+| bk_lipit | 60 | 0 | slayt yok; 330 slayt → 60 MB için İKİ PARÇA |
+| fz_sindirim | 12 | 0 | **sorunlu 0** ✔ ama yalnızca s.3-10 (8 sayfa / 36 metinli) — pratikte sıfırdan yazılacak |
 | diğerleri | 0 | 0 | |
 
 ## Kullanıcı talebi: "Hepsini yap devam et"
