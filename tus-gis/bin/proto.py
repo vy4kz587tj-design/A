@@ -31,6 +31,8 @@ DECKS = {
  "bk_lipit": ("BİYOKİMYA", "Lipit Metabolizması ve Obezite"),
  "hi_bagirsak": ("HİSTOLOJİ", "İnce ve Kalın Bağırsak Histolojisi"),
  "an_pankreas": ("ANATOMİ", "Pancreas ve Dalak Anatomisi"),
+ "an_periton": ("ANATOMİ", "Peritoneum"),
+ "an_arter": ("ANATOMİ", "Karın Organları Arterleri ve Portal Dolaşım"),
  "mb_ozet": ("MİKROBİYOLOJİ", "Hayati Hoca – GİS Mikrobiyoloji Özeti"),
  "mb_enterik": ("MİKROBİYOLOJİ", "Enterik Gram Negatif Bakteriler"),
  "mb_salmonella": ("MİKROBİYOLOJİ", "Salmonella ve Shigella"),

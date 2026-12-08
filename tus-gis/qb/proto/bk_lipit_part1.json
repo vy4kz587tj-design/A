@@ -794,7 +794,7 @@
   "tag": "slayt",
   "why": "**TXA2 trombositlerde COX-1** ile sentezlenir, **agregasyonu artırır** ve **vazokonstriksiyon** yapar.",
   "p": 38,
-  "hl": "Trombositlerde COX-1 ile sentezlenir",
+  "hl": "LTB4, PGH2 LTC4, TXA2",
   "x": {
    "A": "PGI2 endotelde COX-2 ile; vazodilatasyon, agregasyon inhibisyonu.",
    "B": "PGE2 vazodilatördür (uterus hariç).",
@@ -802,31 +802,6 @@
    "E": "PGF2α uterus kasılması, vazo/bronkokonstriksiyon."
   },
   "akilda": "TXA2: trombositlerde COX-1 ile; agregasyon ↑, vazokonstriksiyon."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Vasküler endotelde COX-2 ile sentezlenen, vazodilatasyon yapan ve trombosit agregasyonunu inhibe eden eikozanoid aşağıdakilerden hangisidir?",
-  "o": [
-   "TXA2",
-   "PGF2α",
-   "PGI2",
-   "LTC4",
-   "PGH2"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "**PGI2 (prostasiklin)** endotelde **COX-2** ile sentezlenir; **vazodilatasyon** yapar ve **trombosit agregasyonunu inhibe eder**.",
-  "p": 38,
-  "hl": "Vaskuler endotelde COX-2 ile sentezlenir",
-  "x": {
-   "A": "TXA2 ters etkilidir.",
-   "B": "PGF2α vazokonstriktördür.",
-   "D": "LTC4 astım/alerjide görevlidir.",
-   "E": "PGH2 ara üründür."
-  },
-  "akilda": "PGI2: endotelde COX-2 ile; vazodilatasyon, agregasyon inhibisyonu."
  },
  {
   "deck": "bk_lipit",
@@ -844,7 +819,7 @@
   "tag": "slayt",
   "why": "Slayttaki şemada **PGF2α**: çoğu dokuda oluşur, **vazo- ve bronkokonstriksiyon** yapar, **uterus kasılmasını uyarır**.",
   "p": 38,
-  "hl": "Uterus kasılmasını uyarır",
+  "hl": "Ateş oluşumu için gerekli Uterus kasılmasını uyarır",
   "x": {
    "A": "PGE2 vazodilatasyon, ateş, ağrı, gastrik koruma.",
    "C": "PGI2 vazodilatördür.",
@@ -944,7 +919,7 @@
   "tag": "slayt",
   "why": "Slaytta **PGF2α'nın doğumu kolaylaştırmada ve gebeliğin sonlandırılmasında**, **PGE2'nin gastrik ülser** tedavisinde, **PGE2 ve PGI2'nin kan basıncı** kontrolünde kullanıldığı belirtilmiştir.",
   "p": 40,
-  "hl": "gebeliğin sonlandırılmasında (PGF2α)",
+  "hl": "doğumu kolaylaştırmada, gebeliğin sonlandırılmasında",
   "x": {
    "B": "Gastrik ülserde PGE2 kullanılır.",
    "C": "Ateşe yol açan PGE2'dir.",
@@ -952,6 +927,31 @@
    "E": "PGE2 agregasyonu artırmaz; TXA2 artırır."
   },
   "akilda": "PGE2/PGI2: kan basıncı; PGF2α: doğum, gebeliğin sonlandırılması; PGE2: gastrik ülser."
+ },
+ {
+  "deck": "bk_lipit",
+  "sec": "full",
+  "stem": "Vasküler endotelde COX-2 ile sentezlenen, vazodilatasyon yapan ve trombosit agregasyonunu inhibe eden eikozanoid aşağıdakilerden hangisidir?",
+  "o": [
+   "TXA2",
+   "PGF2α",
+   "PGI2",
+   "LTC4",
+   "PGH2"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**PGI2 (prostasiklin)** endotelde **COX-2** ile sentezlenir; **vazodilatasyon** yapar ve **trombosit agregasyonunu inhibe eder**.",
+  "p": 41,
+  "hl": "Trombosit agregasyonunda azalma",
+  "x": {
+   "A": "TXA2 ters etkilidir.",
+   "B": "PGF2α vazokonstriktördür.",
+   "D": "LTC4 astım/alerjide görevlidir.",
+   "E": "PGH2 ara üründür."
+  },
+  "akilda": "PGI2: endotelde COX-2 ile; vazodilatasyon, agregasyon inhibisyonu."
  },
  {
   "deck": "bk_lipit",
