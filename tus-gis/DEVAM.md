@@ -148,3 +148,47 @@ Ajan PDF üretmez, git işlemi yapmaz.
 an_arter 61s, an_pankreas 79s, an_periton 49s, bk_protein 114s, fz_beslenme 33s, fz_emilim 45s,
 fz_salgi 43s, fz_sindirim 42s, mb_anaerob_gn 57s, mb_anaerop 66s, mb_chlamydia 50s, mb_kivrik 80s,
 mb_kucuk 47s, mb_neisseria 56s, mb_nonferm 47s, mb_salmonella 60s
+
+## GÜNCEL DURUM — 8 Aralık 2026, 22:20
+
+### Bitmiş kitaplar (out/)
+| deste | full | deneme | sayfa | boyut |
+|---|---|---|---|---|
+| mb_neisseria | 177 | 123 | 79 | 41.9 MB (gönderildi) |
+| mb_anaerob_gn | 174 | 120 | 76 | 33.7 MB |
+| mb_chlamydia | 170 | 172 | 80 | 44.0 MB |
+| mb_rickettsia | 170 | 101 | 59 | 30.5 MB |
+| mb_borrelia | 170 | 107 | 59 | 37.3 MB |
+
+### Hazır soru bankası aktarımı (YENİ — en verimli yol)
+Kullanıcı 2836 soruluk hazır Meditus tarzı bankayı yükledi → `src/bank_meditus.md`
+(slayt metinleri: `src/bank_slayt_metinleri.md`).
+Aktarım: `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm adı>"`
+Script her soru için slides/txt içinden birebir `hl` + doğru `p` bulur, `slss.locate` ile
+doğrular, doğrulanmayanı atar. Çıktı `qb/proto/<deste>_bank*.json`. 1009 soru aktarıldı, sorunlu 0.
+Bölüm→deste eşlemesi: Peritoneum→an_periton, Karın Arterleri ve Portal Dolaşım→an_arter,
+Pankreas ve Dalak→an_pankreas, Salgı İşlevleri→fz_salgi, GİS'te Emilim→fz_emilim,
+Beslenmenin Düzenlenmesi ve Kusma→fz_beslenme, Chlamydia ve Mycoplasma→mb_chlamydia,
+Rickettsia ve Nocardia→mb_rickettsia, Borrelia ve Leptospira→mb_borrelia.
+
+### Tespitler
+- `slides/fz_sindirim.pdf` = salgı işlevleri destesinin KOPYASI. Gerçek "GİS'te Sindirim"
+  slaytı yok; fz_sindirim_part1.json'daki 12 soru yanlış desteye yazılmış.
+- Bankanın şu bölümleri için slayt PDF'i YOK (≈1800 soru beklemede): Ağız ve Tükürük Bezleri,
+  Ağız, Tükürük Bezleri ve Tonsilla, Dil ve Diş, Dişler, Pharynx ve Oesophagus, Pharynx,
+  Oesophagus, Karın Kasları ve İnguinal Kanal, Mide, Karaciğer ve Safra Yolları, Bağırsaklar,
+  Histoloji (2 bölüm), GİS Yapı ve Organizasyon, GİS Motilitesi, GİS'te Sindirim,
+  Karbonhidrat Metabolizması. PDF yüklenirse bank2proto ile dakikalar içinde girer.
+- Yüklenen Meditus Fizyoloji-Histoloji kitabı PDF'i OCR'ı bozuk + iki sütun karışık;
+  otomatik soru çıkarımı güvenilir değil, kullanılmadı.
+- Diğer repolar (tus-gis-sorular, tus-notlar, tus-tools, portfolio) boş — sadece README.
+
+### Token tasarrufu
+- `a/.claude/skills_pasif/`: 25 kullanılmayan beceri oraya taşındı (sistem promptu küçüldü).
+- `tus-gis/CLAUDE.md`: kısa kurallar, DEVAM.md okumaya gerek bırakmaz.
+- `bin/durum.py`: tüm destelerin durumu tek komut.
+
+### Sıra (tek ajan)
+mb_kivrik (çalışıyor) → mb_kucuk → mb_nonferm (sil+yeniden) → mb_anaerop → an_pankreas →
+an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenme →
+mb_salmonella/mb_enterik takviye. Anatomi+fizyoloji destelerinde bank tohumu (44-49 soru) hazır.
