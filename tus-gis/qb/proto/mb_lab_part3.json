@@ -1,0 +1,636 @@
+[
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ agarda üst asit / dip asit reaksiyonu veren bakteriler slayta göre hangileridir?",
+  "o": [
+   "E. coli ve Klebsiella-Enterobacter",
+   "Salmonella ve Citrobacter",
+   "Shigella türleri",
+   "Pseudomonas aeruginosa",
+   "Proteus ve Shigella"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: Üst asit / dip asit reaksiyonu **E. coli ve Klebsiella-Enterobacter gibi laktozu fermente eden koliformların** özelliğidir. Slayt 5'te de bu bakteriler laktoz kullanan grup olarak verilmiştir.",
+  "x": {
+   "B": "Bunlar K/A + siyah verir.",
+   "C": "K/A verir.",
+   "D": "K/K verir.",
+   "E": "Laktoz negatiftir; slaytta A/A örneği değildir."
+  },
+  "p": 18,
+  "hl": "E.coli ve Klebsiella- Enterobacter gibi laktozu fermante eden koliformların",
+  "akilda": "A/A: E. coli, Klebsiella, Enterobacter (laktoz + koliformlar)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ besiyerinde gaz oluşumu slayta göre nasıl anlaşılır ve örnek bakteri hangisidir?",
+  "o": [
+   "Dipte siyah renk oluşur; Salmonella",
+   "Üst kısım pembeye döner; Proteus",
+   "Besiyeri maviye döner; Klebsiella",
+   "Besiyeri içinde hava kabarcıkları oluşur, besiyerini yukarı iter; E. coli",
+   "Besiyeri bulanıklaşır; E. coli"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: **Gaz oluşumu: besiyeri içinde hava kabarcıkları oluşur, besiyerini yukarı iter. Örn. E. coli.** Slayt 16'da da Enterobacterales'in gaz oluşturabildiği belirtilir.",
+  "x": {
+   "A": "Siyahlık H2S'yi gösterir.",
+   "B": "Pembe renk üre besiyerinde üre hidrolizini gösterir.",
+   "C": "Mavi renk sitrat besiyerinde sitrat kullanımını gösterir.",
+   "E": "Bulanıklık SİM/MİO'da hareketi gösterir."
+  },
+  "p": 18,
+  "hl": "Gaz oluşumu; besiyeri içinde hava kabarcıkları oluşur",
+  "akilda": "TSİ'de gaz = kabarcık + besiyeri yukarı itilir (E. coli).",
+  "trap": "E. coli seçeneği iki şıkta var; bulanıklık hareketin, kabarcık/yukarı itme gazın göstergesidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testi slayta göre bakterilerin hangi aminoasidi ayrıştırarak indol oluşturma yeteneğini belirler?",
+  "o": [
+   "Ornitin",
+   "Triptofan",
+   "Tirozin",
+   "Lizin",
+   "Fenilalanin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: İndol testi **bakterilerin bir aminoasit olan triptofanı ayrıştırarak indol meydana getirebilme yeteneğini** belirlemek için kullanılır. Triptofan triptofanaz enzimiyle parçalanır.",
+  "x": {
+   "A": "Ornitin dekarboksilaz ayrı bir testtir.",
+   "C": "Slaytta geçmez.",
+   "D": "Slaytta geçmez.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 19,
+  "hl": "triptofanı ayrıştırarak indol",
+  "akilda": "İndol testi: triptofan → (triptofanaz) → indol."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testinde triptofanın parçalanmasından sorumlu bakteriyel enzim slayta göre hangisidir?",
+  "o": [
+   "Sitokrom C oksidaz",
+   "Üreaz",
+   "Citratase",
+   "Ornitin dekarboksilaz",
+   "Triptofanaz"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: Pozitif sonuçta oluşan kırmızı ürün, **bakterilerdeki triptofanaz enzimiyle triptofanın parçalanması** sonucu oluşan indolden kaynaklanır.",
+  "x": {
+   "A": "Oksidaz testinin konusudur.",
+   "B": "Üre hidrolizini sağlar.",
+   "C": "Sitrat kullanımında rol oynar.",
+   "D": "Ayrı bir biyokimyasal testtir."
+  },
+  "p": 19,
+  "hl": "triptofanaz enzimiyle",
+  "akilda": "Triptofanaz → indol → Kovaks ile kırmızı halka."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testinde inkübasyon sonrası tüpe eklenen ayıraç ve miktarı slayta göre hangisidir?",
+  "o": [
+   "5 damla metil kırmızısı",
+   "1 mL %40 KOH",
+   "0,5 mL Kovaks ayıracı",
+   "3 mL %5 alfa naftol",
+   "Tetrametil fenilendiamin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: İnkübasyondan sonra **tüpün kenarından yavaşça 0,5 mL Kovaks ayıracı** ilave edilir ve tüp çalkalanır. 1-2 dakika içinde üst kısımda parlak kırmızı halka pozitifliktir.",
+  "x": {
+   "A": "MR testinde kullanılır.",
+   "B": "VP testinde kullanılır.",
+   "D": "VP testinde kullanılır.",
+   "E": "Oksidaz testinde kullanılır."
+  },
+  "p": 19,
+  "hl": "0,5 mL kovaks ayıracı",
+  "akilda": "İndol: 0,5 mL Kovaks → üstte kırmızı halka."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testinde pozitif sonuç slayta göre nasıl görülür?",
+  "o": [
+   "5-30 saniye içinde mor renk",
+   "1-2 dakika içinde besiyerinin üst kısmında parlak kırmızı halka",
+   "Besiyerinin tamamının sarıya dönmesi",
+   "Besiyerinin maviye dönmesi",
+   "Ekim çizgisi dışında bulanıklık"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: **1-2 dakika içinde besiyerinin üst kısmında parlak kırmızı bir halka oluşması** testin pozitif olduğunu gösterir. Örnek: E. coli.",
+  "x": {
+   "A": "Oksidaz testinin pozitifliğidir.",
+   "C": "MR testinde negatif sonuçtur.",
+   "D": "Sitrat pozitifliğidir.",
+   "E": "Hareket pozitifliğidir."
+  },
+  "p": 19,
+  "hl": "parlak kırmızı bir\nhalka oluşması",
+  "akilda": "İndol (+): 1-2 dk, üstte parlak kırmızı halka (E. coli).",
+  "trap": "Halka 'üst kısımda' oluşur; çünkü Kovaks ayıracı tüpün kenarından yavaşça eklenip yüzeyde kalır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testi için ekim yapılan besiyeri slayta göre hangisidir?",
+  "o": [
+   "Glukoz-fosfat broth",
+   "Yarı-katı SİM besiyeri",
+   "Bromtimol mavili katı sitrat besiyeri",
+   "Thayer-Martin besiyeri",
+   "Triptofanca zengin sıvı besiyeri (peptonlu su veya buyyon)"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: **Tüp içerisindeki triptofanca zengin bir sıvı besiyerine (peptonlu su veya buyyon)** koloniden öze ile ekim yapılır; 37°C'de 2-7 gün inkübe edilir.",
+  "x": {
+   "A": "MR ve VP testlerinde kullanılır.",
+   "B": "Slaytta indol testi için sıvı peptonlu su/buyyon tarif edilmiştir.",
+   "C": "Sitrat testinde kullanılır.",
+   "D": "Neisseria kültürü içindir."
+  },
+  "p": 19,
+  "hl": "peptonlu\nsu veya buyyon",
+  "akilda": "İndol: peptonlu su/buyyon, 37°C 2-7 gün, Kovaks.",
+  "trap": "SİM (Sulfide Indole Motility) adında indol geçse de slayt 19'daki indol testi tarifi peptonlu su/buyyondur."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İndol testinde ekim sonrası inkübasyon koşulu slayta göre hangisidir?",
+  "o": [
+   "37°C'de 1-7 gün",
+   "%5-10 CO2'de 37°C'de 48 saat",
+   "Etüvde 37°C'de 2-7 gün",
+   "Oda ısısında 5-30 saniye",
+   "42°C'de 24 saat"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 19: İndol testinde **etüvde 37°C'de 2-7 gün** inkübe edilir. MR testi de aynı sürededir (2-7 gün); VP testinde süre 1-7 gün olarak verilmiştir.",
+  "x": {
+   "A": "Bu süre VP testi için verilmiştir.",
+   "B": "Neisseria kültür koşuludur.",
+   "D": "Oksidaz testinin okuma süresidir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 19,
+  "hl": "Etüvde, 37oC’de 2-7 gün inkübe edilir.",
+  "akilda": "İndol: 37°C, 2-7 gün.",
+  "trap": "İndol ve MR = 2-7 gün; VP = 1-7 gün. Küçük sayısal farklar sorulabilir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Metil kırmızısı testi slayta göre hangi esasa dayanır?",
+  "o": [
+   "Glukozun fermente edilip organik asit oluşturularak pH'nın 4,4'ün altına düşürülmesi",
+   "Glukozdan nötral asetil metil karbinol oluşturulması",
+   "Sitratın tek karbon kaynağı olarak kullanılması",
+   "Üreden amonyak açığa çıkması",
+   "Triptofandan indol oluşması"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 20: MR testi, **bakterilerin glukozu fermente edip organik asit oluşturarak ortamın pH'sını 4,4'ün altına düşürme** esasına dayanır. Pozitifte kırmızı (E. coli), negatifte sarı renk (K. pneumoniae) oluşur.",
+  "x": {
+   "B": "Bu VP testinin esasıdır.",
+   "C": "Sitrat testinin esasıdır.",
+   "D": "Üre testinin esasıdır.",
+   "E": "İndol testinin esasıdır."
+  },
+  "p": 20,
+  "hl": "pH'sını 4,4'ün altına düşürme",
+  "akilda": "MR: güçlü asit, pH < 4,4 → kırmızı.",
+  "trap": "MR ve VP aynı besiyerini (glukoz-fosfat broth) kullanır; MR kuvvetli asit, VP nötral ürün (acetoin) arar."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Metil kırmızısı testinde ayıraç kullanımı slayta göre nasıldır?",
+  "o": [
+   "0,5 mL Kovaks ayıracı tüp kenarından",
+   "1 mL %40 KOH ve 3 mL %5 alfa naftol",
+   "Kurutma kağıdına tetrametil fenilendiamin",
+   "5 mL bakteri gelişmiş besiyerine 5 damla metil kırmızısı ayıracı",
+   "Ayıraç eklenmez, renk kendiliğinden değişir"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 20: Glukoz-fosfat broth'ta 37°C'de 2-7 gün inkübasyondan sonra tüpe, **5 mL bakteri gelişmiş besiyerine 5 damla olacak şekilde metil kırmızısı ayıracı** eklenir ve karıştırılır.",
+  "x": {
+   "A": "İndol testidir.",
+   "B": "VP testidir.",
+   "C": "Oksidaz testidir.",
+   "E": "MR testinde ayıraç eklenir."
+  },
+  "p": 20,
+  "hl": "5 mL bakteri gelişmiş besiyerine 5 damla",
+  "akilda": "MR: 5 mL'ye 5 damla ayıraç; kırmızı = pozitif."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Metil kırmızısı testinde pozitif ve negatif sonuç ile örnekleri slayta göre hangisidir?",
+  "o": [
+   "Sarı = pozitif (E. coli); kırmızı = negatif (K. pneumoniae)",
+   "Kırmızı = pozitif (K. pneumoniae); sarı = negatif (E. coli)",
+   "Kırmızı = pozitif (E. coli); sarı = negatif (Klebsiella pneumoniae)",
+   "Mavi = pozitif (K. pneumoniae); yeşil = negatif",
+   "Pembe = pozitif (Proteus); sarı = negatif"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 20: **Kırmızı renk oluşması testin pozitif olduğunu (örn. E. coli), sarı renk oluşması ise negatif olduğunu (örn. Klebsiella pneumoniae)** gösterir.",
+  "x": {
+   "A": "Renkler terstir.",
+   "B": "Örnekler terstir.",
+   "D": "Bu sitrat testidir.",
+   "E": "Bu üre testidir."
+  },
+  "p": 20,
+  "hl": "kırmızı renk oluşması testin pozitif olduğunu",
+  "akilda": "MR: E. coli kırmızı (+), K. pneumoniae sarı (-).",
+  "trap": "E. coli ve K. pneumoniae İMVİC'te birbirinin aynası gibidir: E. coli MR (+), K. pneumoniae VP (+) ve sitrat (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Metil kırmızısı testinde ekim yapılan besiyeri slayta göre hangisidir?",
+  "o": [
+   "Glukoz-fosfat broth",
+   "Peptonlu su",
+   "Simmons sitrat besiyeri",
+   "TSİ agar",
+   "Üre besiyeri"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 20: İncelenecek bakteri kolonisinden öze ile alınarak **glukoz-fosfat broth** besiyerine ekim yapılır. VP testi de aynı besiyerini kullanır (slayt 21).",
+  "x": {
+   "B": "İndol testinde kullanılır.",
+   "C": "Sitrat kullanımında kullanılır.",
+   "D": "Karbonhidrat fermentasyonu ve H2S içindir.",
+   "E": "Üre hidrolizi içindir."
+  },
+  "p": 20,
+  "hl": "Glukoz-\nFosfat Broth",
+  "akilda": "MR ve VP: glukoz-fosfat broth."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Voges-Proskauer testinde araştırılan, glukozdan oluşan nötral ürün slayta göre hangisidir?",
+  "o": [
+   "İndol",
+   "Amonyak",
+   "Hidrojen sülfür",
+   "Asetil metil karbinol (acetoin)",
+   "Karışık organik asitler"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: Bazı bakteriler karbonhidrat fermentasyonu sonucunda glukozu parçalayarak **nötral bir ürün olan asetil metil karbinol (acetoin)** oluşturur. Acetoin KOH ve oksijen varlığında diasetile okside olur; diasetil alfa naftol ile kırmızı renk verir.",
+  "x": {
+   "A": "İndol testinde triptofandan oluşur.",
+   "B": "Üre hidrolizinde açığa çıkar.",
+   "C": "TSİ'de ferröz sülfat ile saptanır.",
+   "E": "MR testinin araştırdığı ürünlerdir."
+  },
+  "p": 21,
+  "hl": "asetil metil karbinol (acetoin)",
+  "akilda": "VP = acetoin (asetil metil karbinol) arar."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "VP testinde acetoinin KOH ve oksijen varlığında okside olarak dönüştüğü ürün hangisidir?",
+  "o": [
+   "İndol",
+   "Diasetil",
+   "Amonyak",
+   "Piruvat",
+   "Laktik asit"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: **Acetoin; KOH ve oksijen varlığında okside olarak diasetil meydana getirir. Bu ürün alfa naftol ile reaksiyona girdiğinde kırmızı renk oluşturur.** Bu yüzden tüp oksijenle temas için kuvvetle çalkalanır.",
+  "x": {
+   "A": "İndol testi ürünüdür.",
+   "C": "Üre hidrolizi ürünüdür.",
+   "D": "Slaytta bu aşama için verilmemiştir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 21,
+  "hl": "Acetoin; KOH ve oksijen varlığında okside olarak diasetil",
+  "akilda": "Acetoin → (KOH + O2) → diasetil → (alfa naftol) → kırmızı."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "VP testinde inkübasyondan sonra eklenen ayıraçlar ve miktarları slayta göre hangisidir?",
+  "o": [
+   "3 mL %40 KOH, ardından 1 mL %5 alfa naftol",
+   "0,5 mL Kovaks ayıracı",
+   "5 damla metil kırmızısı",
+   "Tetrametil fenilendiamin",
+   "1 mL %40'lık KOH, ardından 3 mL %5'lik alfa naftol"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: İnkübasyondan sonra üzerine **1 mL %40'lık KOH, daha sonra 3 mL %5'lik alfa naftol** ilave edilir ve karıştırılır; hava ile temas için kuvvetle çalkalanır.",
+  "x": {
+   "A": "Miktarlar terstir.",
+   "B": "İndol testinde kullanılır.",
+   "C": "MR testinde kullanılır.",
+   "D": "Oksidaz ayıracıdır."
+  },
+  "p": 21,
+  "hl": "1 mL %40’lık KOH, daha sonra 3 mL %5’lik alfa naftol",
+  "akilda": "VP: 1 mL %40 KOH + 3 mL %5 alfa naftol.",
+  "trap": "Yüzdeler ve hacimler ters eşleştirilerek şık yapılır: KOH = 1 mL ve %40; alfa naftol = 3 mL ve %5."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "VP testinde ayıraçlar eklendikten sonra tüpün kuvvetle çalkalanmasının amacı slayta göre nedir?",
+  "o": [
+   "Kovaks ayıracının üstte halka yapmasını sağlamak",
+   "Bakterilerin hareketini göstermek",
+   "H2S'nin siyah çökelti yapmasını sağlamak",
+   "Besiyerinin hava (oksijen) ile temas etmesini sağlamak",
+   "Amonyağın uçmasını sağlamak"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: Acetoin **KOH ve oksijen varlığında** diasetile okside olur. Bu nedenle **besiyerinin hava ile temas etmesi için kuvvetli çalkalandıktan sonra 2-5 dakika içinde pembe-kırmızı renk** pozitifliği gösterir.",
+  "x": {
+   "A": "Bu indol testine aittir.",
+   "B": "Hareket SİM/MİO'da değerlendirilir.",
+   "C": "TSİ'ye aittir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 21,
+  "hl": "Besiyerinin hava ile temas etmesi için kuvvetli çalkalandıktan",
+  "akilda": "VP: oksijen gerekir → kuvvetle çalkala → 2-5 dk'da pembe-kırmızı."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre Voges-Proskauer testi pozitif olan bakteriler hangileridir?",
+  "o": [
+   "Escherichia coli, Shigella",
+   "Klebsiella, Enterobacter, Serratia",
+   "Salmonella, Citrobacter",
+   "Proteus, Pseudomonas",
+   "Neisseria, Moraxella"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: VP testi pozitif örnekler: **Klebsiella, Enterobacter, Serratia.** Pozitiflik 2-5 dakika içinde pembe-kırmızı renk oluşmasıyla anlaşılır.",
+  "x": {
+   "A": "E. coli slaytta MR (+) örneğidir.",
+   "C": "Slaytta TSİ'de H2S (+) örnekleridir.",
+   "D": "Slaytta VP (+) örneği değildir.",
+   "E": "Gram negatif koklardır."
+  },
+  "p": 21,
+  "hl": "Örn; Klebsiella, Enterobacter, Serratia",
+  "akilda": "VP (+): Klebsiella, Enterobacter, Serratia."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "VP testinde inkübasyon süresi slayta göre hangisidir?",
+  "o": [
+   "37°C'de 2-7 gün",
+   "37°C'de 48 saat, %5-10 CO2",
+   "5-30 saniye",
+   "1-2 dakika",
+   "37°C'de 1-7 gün"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: VP testinde ekim sonrası **etüvde 37°C'de 1-7 gün** inkübe edilir. İndol ve MR testlerinde bu süre 2-7 gündür.",
+  "x": {
+   "A": "Bu süre indol ve MR testleri için verilmiştir.",
+   "B": "Neisseria kültür koşuludur.",
+   "C": "Oksidaz testinin okuma süresidir.",
+   "D": "İndol testinde halka oluşma süresidir."
+  },
+  "p": 21,
+  "hl": "Etüvde, 37oC’de 1-7 gün inkübe edilir.",
+  "akilda": "VP: 37°C, 1-7 gün.",
+  "trap": "İnkübasyon süreleri: indol 2-7 gün, MR 2-7 gün, VP 1-7 gün."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Sitrat besiyerinde slayta göre neyin araştırıldığı aşağıdakilerden hangisidir?",
+  "o": [
+   "Azot kaynağı olarak üreyi kullanan bakteriler",
+   "Triptofanı parçalayan bakteriler",
+   "Karbon kaynağı olarak sitratı kullanabilen bakteriler",
+   "Hareketli bakteriler",
+   "H2S oluşturan bakteriler"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 22: Sitrat besiyerinde **karbon kaynağı olarak sitratı kullanabilen bakteriler** araştırılır. Sitratı kullanan bakteride bromtimol mavisi indikatörlü besiyeri maviye döner (örn. K. pneumoniae).",
+  "x": {
+   "A": "Üre besiyerinin konusudur.",
+   "B": "İndol testinin konusudur.",
+   "D": "SİM/MİO'nun konusudur.",
+   "E": "TSİ'nin konusudur."
+  },
+  "p": 22,
+  "hl": "Karbon kaynağı olarak sitratı kullanabilen bakteriler",
+  "akilda": "Sitrat testi: sitrat tek karbon kaynağı → mavi."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Sitrat besiyerinde kullanılan pH indikatörü ve nötr rengi slayta göre hangisidir?",
+  "o": [
+   "Bromtimol mavisi; nötrde yeşil",
+   "Nötral kırmızısı; nötrde turuncu-kırmızı",
+   "Metil kırmızısı; nötrde sarı",
+   "Bromtimol mavisi; nötrde mavi",
+   "Eosin; nötrde pembe"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 22: Tüpte hazırlanan katı sitrat besiyerinde **pH indikatörü olarak bromtimol mavisi (nötr = yeşil)** bulunur. Bakteri sitratı kullandığında besiyeri maviye döner.",
+  "x": {
+   "B": "TSİ'nin indikatörüdür.",
+   "C": "MR testinin ayıracıdır.",
+   "D": "Nötr renk yeşildir; mavi pozitifliği gösterir.",
+   "E": "EMB'nin inhibitör boyasıdır."
+  },
+  "p": 22,
+  "hl": "bromtimol mavisi (nötr=yeşil)",
+  "akilda": "Sitrat: bromtimol mavisi, yeşil (nötr) → mavi (pozitif).",
+  "trap": "'Bromtimol mavisi' adı nedeniyle nötr rengin mavi sanılması klasik tuzaktır; nötr yeşil, pozitif mavidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre bakterinin sitratı kullanmasını sağlayan enzimler hangileridir?",
+  "o": [
+   "Triptofanaz",
+   "Üreaz",
+   "Sitokrom C oksidaz",
+   "Ornitin dekarboksilaz",
+   "Citratase veya citrate demolase"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 22: Ekilen bakteri **sitratı (citratase veya citrate demolase enzimleri ile)** kullandığında besiyerinin rengi maviye döner.",
+  "x": {
+   "A": "İndol testinin enzimidir.",
+   "B": "Üre hidrolizini sağlar.",
+   "C": "Oksidaz testinin enzimidir.",
+   "D": "Ayrı bir testtir."
+  },
+  "p": 22,
+  "hl": "citratase veya citrate demolase",
+  "akilda": "Sitrat kullanımı: citratase / citrate demolase."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta sitrat besiyerinde rengi maviye döndüren (sitrat pozitif) örnek bakteri hangisidir?",
+  "o": [
+   "Escherichia coli",
+   "Shigella",
+   "Klebsiella pneumoniae",
+   "Pseudomonas aeruginosa",
+   "Haemophilus influenzae"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 22: Sitrat besiyerinde pozitiflik örneği **Klebsiella pneumoniae**'dır. K. pneumoniae slayt 20'de MR negatif, slayt 21'de VP pozitif örnekleri arasındadır.",
+  "x": {
+   "A": "Slaytta indol ve MR pozitif örneğidir.",
+   "B": "Slaytta sitrat örneği değildir.",
+   "D": "Slaytta sitrat örneği olarak verilmemiştir.",
+   "E": "Zor üreyen bakteridir, sitrat örneği değildir."
+  },
+  "p": 22,
+  "hl": "Örn; Klebsiella pneumoniae",
+  "akilda": "K. pneumoniae: MR (-), VP (+), sitrat (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "SİM/MİO besiyerinde hareket testi slayta göre nasıl yapılır?",
+  "o": [
+   "Yarı-katı besiyerine iğne ile dik şekilde ekim yapılır",
+   "Katı yatık besiyerine öze ile yüzeysel ekim yapılır",
+   "Sıvı peptonlu suya öze ile ekim yapılır",
+   "Kurutma kağıdına tahta çubukla sürülür",
+   "Glukoz-fosfat broth'a öze ile ekim yapılır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 23: **Tüpte hazırlanan yarı-katı besiyeri içerisine araştırılmak istenen bakteri iğne ile dik bir şekilde ekilir** ve inkübasyona bırakılır. Bulanıklaşma hareketi gösterir.",
+  "x": {
+   "B": "Hareket testinde yarı-katı besiyerine dik ekim yapılır.",
+   "C": "İndol testinin tarifidir.",
+   "D": "Oksidaz testinin tarifidir.",
+   "E": "MR/VP testlerinin tarifidir."
+  },
+  "p": 23,
+  "hl": "yarı-katı besiyeri",
+  "akilda": "Hareket: yarı-katı SİM/MİO, iğneyle dik ekim."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "SİM/MİO besiyerinde hareketli bir bakteride slayta göre ne görülür?",
+  "o": [
+   "Sadece ekim çizgisi üzerinde üreme",
+   "Besiyerinin maviye dönmesi",
+   "Besiyerinin pembeye dönmesi",
+   "Besiyerinin bulanıklaşması",
+   "Yüzeyde parlak kırmızı halka"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 23: **Besiyerinin bulanıklaşması bakterinin hareketli (örn. E. coli)** olduğunu gösterir; sadece ekim çizgisi üzerinde üreme olması ve bulanıklık olmaması hareketsizliği (örn. Klebsiella, Shigella) gösterir.",
+  "x": {
+   "A": "Hareketsiz bakteride görülür.",
+   "B": "Sitrat pozitifliğidir.",
+   "C": "Üre pozitifliğidir.",
+   "E": "İndol pozitifliğidir."
+  },
+  "p": 23,
+  "hl": "Besiyerinin bulanıklaşması bakterinin hareketli",
+  "akilda": "Bulanık = hareketli (E. coli); sadece ekim çizgisi = hareketsiz (Klebsiella, Shigella)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "SİM/MİO besiyerinde yalnız ekim çizgisi üzerinde üreyip besiyerini bulandırmayan (hareketsiz) bakteriler slayta göre hangileridir?",
+  "o": [
+   "Escherichia coli, Proteus",
+   "Klebsiella, Shigella",
+   "Pseudomonas aeruginosa, E. coli",
+   "Salmonella, Proteus",
+   "Proteus, Pseudomonas"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 23: Sadece ekim çizgisinin üzerinde üreme olması ve besiyerinin bulanıklaşmaması bakterinin **hareketsiz (örn. Klebsiella, Shigella)** olduğunu gösterir.",
+  "x": {
+   "A": "E. coli slaytta hareketli örneğidir; Proteus swarming yapar.",
+   "C": "Her ikisi de hareketlidir.",
+   "D": "Slaytta hareketsiz örnekleri değildir.",
+   "E": "Hareketlidirler."
+  },
+  "p": 23,
+  "hl": "(Örn; Klebsiella, Shigella)",
+  "akilda": "Hareketsiz: Klebsiella, Shigella."
+ }
+]
