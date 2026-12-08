@@ -44,12 +44,44 @@ Gerekli paketler: reportlab, pdfplumber, pypdf, Pillow, numpy, scipy, fonttools 
 | fz_sindirim | 12 | 0 | |
 | diğerleri | 0 | 0 | |
 
-## Sıradaki adımlar
-1. ~~mb_neisseria practice~~ BİTTİ.
-2. `python3 -I bin/proto.py mb_neisseria` → boyut kontrolü (≤60 MB; aşarsa iki parçaya böl) → SendUserFile → commit/push.
-3. Sırayla tek ajanla: mb_anaerob_gn → mb_kivrik → mb_kucuk → mb_nonferm → mb_anaerop → an_pankreas → an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_sindirim → fz_beslenme.
-4. Eski desteleri 150+100'e tamamla (yukarıdaki tablo).
-5. Slaytı eksik desteler için kullanıcıdan PDF iste: fz_yapi, fz_motilite, bk_lipit, hi_bagirsak, mb_ozet, mb_enterik, mb_lab, mb_sporlu, mb_rickettsia, mb_borrelia.
+## Kullanıcı talebi: "Hepsini yap devam et"
+Slaytı mevcut 15 destenin HEPSİ yapılacak. İş sırası (tek tek, sırayla):
+
+1. mb_anaerob_gn (57s) — **ajan çalışıyor**
+2. mb_kivrik (80s)
+3. mb_kucuk (47s)
+4. mb_nonferm (47s) — eski 42 full soruyu SİL, sıfırdan yaz; `bin/proto.py` BOOKS girdisini `_yok_.json` → `mb_nonferm_part*.json` yap
+5. mb_anaerop (66s)
+6. an_pankreas (79s)
+7. an_periton (49s)
+8. an_arter (61s)
+9. bk_protein (114s) — büyük deste, PDF 60 MB'ı aşarsa iki parça
+10. fz_salgi (43s)
+11. fz_emilim (45s)
+12. fz_sindirim (43s) — mevcut 12 full soru korunur, üstüne eklenir
+13. fz_beslenme (33s)
+14. mb_chlamydia (50s) — 115 full var, Mycoplasma slayt 35–48 eksiği + 120 practice eklenecek
+15. mb_salmonella (60s) — 70 full + 25 practice var, 170+120'ye tamamlanacak
+
+### Her deste için döngü
+1. Tek ajan başlat (şablon aşağıda), bitmesini bekle.
+2. `python3 -I bin/chk_proto.py qb/proto/<deste>_part*.json` → "sorunlu 0" doğrula (ajana güvenme, kendin çalıştır).
+3. Soru sayılarını ve cevap harfi dağılımını kontrol et (her harf ~%20).
+4. `python3 -I bin/proto.py <deste>` → `out/SORU_<deste>.pdf`, boyut ≤60 MB.
+5. PDF'i GÖNDERME — kullanıcı "hepsini yap öyle at" dedi: tüm desteler bitince topluca SendUserFile.
+6. DEVAM.md durum tablosunu güncelle → `git add` → commit → push (her deste bitince, kaybı önlemek için).
+
+### Ajan prompt şablonu
+`qb/proto/mbN_part1.json` (full) ve `mbN_part4.json` (practice) biçim/kalite referansı olarak verilir.
+Hedef: **≥170 full (part1–3, dosya başına ≤60) + ≥120 practice (part4–5)**.
+Mutlak kurallar: `hl` slayt metninden BİREBİR (OCR hataları dahil); metni olmayan sayfa `hl` için kullanılmaz;
+cevaplar A–E dengeli; aynı bilgiden en fazla 2 soru; metni olan tüm sayfalar kapsanır; artan `p` sırası;
+olumsuz kökler büyük harf (YANLIŞTIR/DEĞİLDİR/YER ALMAZ); slayt dışı bilgi yok; her dosya "sorunlu 0" olana kadar düzeltilir.
+Ajan PDF üretmez, git işlemi yapmaz.
+
+## Sonraki (slayt bekleyen) işler
+- Eski desteleri 170+120'ye tamamla: mb_ozet (112/40), mb_enterik (90/30), mb_sporlu (150/78), mb_lab (150/100 tamam).
+- Slaytı eksik desteler için kullanıcıdan PDF iste: fz_yapi, fz_motilite, bk_lipit, hi_bagirsak, mb_ozet, mb_enterik, mb_lab, mb_sporlu, mb_rickettsia, mb_borrelia.
 
 ## Mevcut slaytlar (slides/, 16 adet)
 an_arter 61s, an_pankreas 79s, an_periton 49s, bk_protein 114s, fz_beslenme 33s, fz_emilim 45s,

@@ -60,7 +60,7 @@ for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC
 
 for _k in DECKS:
     if _k.startswith("mb_") and _k not in BOOKS:
-        BOOKS[_k] = (_k, DECKS[_k][1], [_k], ["_yok_.json"] if _k == "mb_nonferm" else [f"{_k}_part*.json"])
+        BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_k}_part*.json"])
 
 MOTTO = ["Bugün anlamadığın bir konu, yarın tekrar baktığında yerine oturacak. Kendine o zamanı tanı.",
          "Her doğru cevap bir tuğla; sınav günü duvar kendiliğinden yükselir.",
