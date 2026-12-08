@@ -1,0 +1,752 @@
+[
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Chlamydiaceae ailesinin klinik önemi olan türlerinden hangisi yalnızca insanda bulunur ve adı 'pürtüklü' anlamına gelen trahom kelimesinden türemiştir?",
+  "o": [
+   "Chlamydia psittaci",
+   "Chlamydia muridarum",
+   "Chlamydia pneumoniae",
+   "Chlamydia pecorum",
+   "Chlamydia trachomatis"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. trachomatis** yalnız insanda hastalık yapar; trachoma 'pürtüklü' anlamına gelir.",
+  "x": {
+   "A": "C. psittaci kuşlarla ilişkilidir, insanı nadiren enfekte eder.",
+   "B": "C. muridarum insanda enfeksiyon yapmaz.",
+   "C": "C. pneumoniae de yalnız insanda bulunur ancak adı pnömoniden gelir.",
+   "D": "Slaytta klinik önemi olan dört tür arasında sayılmaz."
+  },
+  "p": 4,
+  "hl": "Yalnız insanda (trachomatis, trachoma= pürtüklü)",
+  "akilda": "C. trachomatis: yalnız insanda (trachoma = pürtüklü)."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Papağan gibi kuşlarla ilişkili olup insanı yalnızca nadiren enfekte eden klamidya türü hangisidir?",
+  "o": [
+   "Chlamydia trachomatis",
+   "Chlamydia psittaci",
+   "Chlamydia pneumoniae",
+   "Chlamydia muridarum",
+   "Mycoplasma pneumoniae"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. psittaci (Chlamydophila psittaci)** kuşlarla (papağan) ilişkilidir, nadiren insanda hastalık yapar.",
+  "x": {
+   "A": "Yalnız insanda bulunur.",
+   "C": "Yalnız insanda, pnömoni ile ilişkilidir.",
+   "D": "İnsanda enfeksiyon yapmaz.",
+   "E": "Klamidya türü değildir; Mollicutes sınıfındadır."
+  },
+  "trap": "Psittakos = papağan; kuş teması olan pnömonide akla gelmeli.",
+  "p": 4,
+  "hl": "Kuşlarla ilgili (papağan), nadiren insan",
+  "akilda": "C. psittaci: kuşlarla ilgili (papağan), nadiren insan."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Chlamydia cinsinin slaytta sayılan dört türünden hangisi insanda enfeksiyon oluşturmaz?",
+  "o": [
+   "C. trachomatis",
+   "C. pneumoniae",
+   "C. muridarum",
+   "C. psittaci",
+   "Chlamydophila pneumoniae"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. muridarum** klinik önemli dört tür arasında sayılsa da insanda enfeksiyon yapmaz.",
+  "x": {
+   "A": "Trahom, LGV ve ürogenital enfeksiyon etkenidir.",
+   "B": "Atipik pnömoni etkenidir.",
+   "D": "Nadiren de olsa insanda psittakoz yapar.",
+   "E": "C. pneumoniae'nin diğer adıdır; insanda hastalık yapar."
+  },
+  "p": 4,
+  "hl": "C. muridarum: İnsanda enf. yapmaz",
+  "akilda": "C. muridarum: insanda enfeksiyon yapmaz."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların konak hücre ile ilişkisini en doğru tanımlayan ifade hangisidir?",
+  "o": [
+   "Fakültatif hücre içi bakteridir",
+   "Ekstrasellüler yaşayan patojendir",
+   "Yapay besiyerinde kolayca üreyen saprofittir",
+   "Ökaryot hücrelerin zorunlu hücre içi parazitidir",
+   "Yalnızca prokaryot hücreleri enfekte eder"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyalar **ökaryot hücrelerin zorunlu hücre içi parazitidir**; ATP dahil ara maddeler için konağa bağımlıdır.",
+  "x": {
+   "A": "Konak dışında üreyemezler; fakültatif değil zorunludur.",
+   "B": "Bu tanım M. pneumoniae için slaytta kullanılır.",
+   "C": "Canlı hücre kültürü gerekir; yapay besiyerinde üremez.",
+   "E": "Ökaryot hücreleri enfekte eder."
+  },
+  "p": 5,
+  "hl": "Ökaryot hc.lerin zorunlu HÜCRE İÇİ paraziti",
+  "akilda": "Klamidya: ökaryot hücrelerin zorunlu HÜCRE İÇİ paraziti."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların morfolojik özelliği aşağıdakilerden hangisidir?",
+  "o": [
+   "Küçük, hareketsiz, kokoidal",
+   "Büyük, peritrik flagellalı basil",
+   "Spiral, endoflagellalı",
+   "Pleomorfik, hücre duvarsız",
+   "Dallanan, hif oluşturan"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayta göre klamidyaların morfolojisi **küçük, hareketsiz kokoidal**dir.",
+  "x": {
+   "B": "Klamidyalar hareketsizdir.",
+   "C": "Spiroketlerin özelliğidir.",
+   "D": "Mycoplasma'nın özelliğidir.",
+   "E": "Aktinomiset tarzı bakterilere aittir."
+  },
+  "p": 5,
+  "hl": "Morfolojisi küçük, hareketsiz kokoidal",
+  "akilda": "Küçük, hareketsiz kokoidal."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri olarak slaytta vurgulanan cins hangisidir?",
+  "o": [
+   "Mycoplasma",
+   "Rickettsia",
+   "Ureaplasma",
+   "Chlamydia",
+   "Neisseria"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidya, enfekte ettiği hücrede **inklüzyon cisimcikleri oluşturan tek bakteri**dir.",
+  "x": {
+   "A": "Ekstrasellüler yerleşir, inklüzyon oluşturmaz.",
+   "B": "Slaytta bu özellik yalnız klamidya için verilir.",
+   "C": "Mollicutes üyesidir; hücre içi inklüzyon yapmaz.",
+   "E": "Ekstrasellüler Gram-negatif koktur."
+  },
+  "trap": "İnklüzyon = viral hastalıkları çağrıştırsa da bakteriler içinde klamidyaya özgüdür.",
+  "p": 5,
+  "hl": "inklüzyon cisimcikleri oluşturan TEK bakteri",
+  "akilda": "Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların zorunlu hücre içi yaşamasının temel nedeni aşağıdakilerden hangisidir?",
+  "o": [
+   "ATP dahil ara maddeler için konak hücreye bağımlı olmaları",
+   "Hücre duvarı içermemeleri",
+   "Nükleik asit olarak yalnızca RNA içermeleri",
+   "Ribozomlarının olmaması",
+   "Protein sentezleyememeleri"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Birkaç metabolik ve biyosentetik yoldan yoksundurlar; **ATP dahil ara maddeler için konak hücreye bağımlıdırlar** (enerji paraziti).",
+  "x": {
+   "B": "Hücre duvarsızlık Mycoplasma'ya özgüdür.",
+   "C": "Hem DNA hem RNA içerirler.",
+   "D": "Ribozomları vardır.",
+   "E": "Kendi proteinlerini sentezlerler."
+  },
+  "p": 5,
+  "hl": "ATP dahil ara maddeler için konak hücreye BAĞIMLI",
+  "akilda": "ATP dahil ara maddeler için konak hücreye BAĞIMLI."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların hücre yapısında merkezi yoğun kor bölge neyle çevrilidir?",
+  "o": [
+   "Kalın peptidoglikan ve teikoik asit",
+   "Yalnızca sterol içeren hücre zarı",
+   "Sitoplazma zarı ve çift katlı dış zar",
+   "Polisakkarit kapsül",
+   "Mikolik asitli lipid tabaka"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Merkezi yoğun kor bölge **sitoplazma zarı ve çift katlı dış zar** ile çevrilidir.",
+  "x": {
+   "A": "Gram-pozitif hücre duvarı özelliğidir.",
+   "B": "Mycoplasma yapısıdır.",
+   "D": "Slaytta kapsülden söz edilmez.",
+   "E": "Aside dirençli bakterilere özgüdür."
+  },
+  "p": 5,
+  "hl": "çift katlı dış zar ile çevrili",
+  "akilda": "Kor bölge sitoplazma zarı ve çift katlı dış zarla çevrili."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların önceleri virüs olarak kabul edilmesine rağmen bakteri sayılmasını sağlayan özelliklerden hangisi slaytta YER ALMAZ?",
+  "o": [
+   "Gram-negatife benzer iç ve dış membran",
+   "DNA ve RNA'yı birlikte içermeleri",
+   "Ribozom ve enzim içermeleri",
+   "Birçok antibiyotiğe duyarlı olmaları",
+   "Yapay besiyerinde üreyebilmeleri"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyalar zorunlu hücre içi olduğundan **yapay besiyerinde üreyemez**; bakteri sayılma gerekçeleri membran, DNA+RNA, ribozom/enzim, kendi sentezi ve antibiyotik duyarlılığıdır.",
+  "x": {
+   "A": "Sert hücre duvarı sağlayan bu yapı bakteri kanıtıdır.",
+   "B": "Virüsler tek tip nükleik asit taşır.",
+   "C": "Bakteri kanıtı olarak sayılır.",
+   "D": "Bakteri kanıtı olarak sayılır."
+  },
+  "p": 6,
+  "hl": "Bu nedenle önceleri virüs olarak kabul edilmiş",
+  "akilda": "Önceleri virüs kabul edilmiş; DNA+RNA, ribozom, antibiyotik duyarlılığı ile bakteri."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların bakteri olarak sınıflandırılmasında kullanılan biyosentetik özellik hangisidir?",
+  "o": [
+   "Konak ribozomlarını kullanması",
+   "Kendi protein, nükleik asit ve yağlarını sentezlemesi",
+   "Yalnızca konak ATP'si ile protein sentezlemesi",
+   "Kapsid proteini oluşturması",
+   "Ters transkriptaz taşıması"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyalar **kendi protein, nükleik asit ve yağlarını sentezler**; bu özellik bakterilere dahil edilme gerekçelerindendir.",
+  "x": {
+   "A": "Kendi ribozomları vardır.",
+   "C": "ATP'ye bağımlıdır ama sentezi kendisi yapar.",
+   "D": "Virüs özelliğidir.",
+   "E": "Slaytta geçmez; retrovirüs özelliğidir."
+  },
+  "p": 6,
+  "hl": "Kendi protein, nükleik asit ve yağlarını sentezler",
+  "akilda": "Kendi protein, nükleik asit ve yağlarını sentezler."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların üreme döngüsünde dönüştüğü iki farklı form aşağıdakilerin hangisinde doğru verilmiştir?",
+  "o": [
+   "Spor ve vejetatif form",
+   "Trofozoit ve kist",
+   "Promastigot ve amastigot",
+   "L formu ve protoplast",
+   "Elementer cisimcik ve retiküler cisimcik"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Üreme döngüsünde **elementer cisimcik (EC)** ve **retiküler cisimcik (RC)** formlarına dönüşür.",
+  "x": {
+   "A": "Sporlu bakterilerin formlarıdır.",
+   "B": "Protozoon formlarıdır.",
+   "C": "Leishmania formlarıdır.",
+   "D": "Hücre duvarı hasarlı bakteri formlarıdır."
+  },
+  "p": 6,
+  "hl": "Elementer cisimcik (EC) ve retiküler cisimcik (RC)",
+  "akilda": "Üreme döngüsü: EC ve RC."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya hücre duvarı ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "NAMA bulunur, NAGA bulunmaz",
+   "N-asetil glukozamin bulunur, N-asetil müramik asit bulunmaz",
+   "Kalın klasik peptidoglikan tabaka içerir",
+   "Teikoik asit içerir",
+   "Membranında sterol bulunur"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidya hücre duvarında **NAGA bulunur, NAMA bulunmaz**; dolayısıyla gerçek peptidoglikan tabaka içermez.",
+  "x": {
+   "A": "Tersidir: NAGA var, NAMA yok.",
+   "C": "Gerçek peptidoglikan tabaka içermez.",
+   "D": "Slaytta geçmez; Gram-pozitif özelliği.",
+   "E": "Mycoplasma özelliğidir."
+  },
+  "trap": "NAMA yok ≠ peptidoglikan hiç yok: bölünmeye yetecek kadar işlevsel peptidoglikan vardır.",
+  "p": 7,
+  "hl": "N-asetil müramik asit (NAMA) bulunmaz",
+  "akilda": "NAGA var, NAMA yok → gerçek peptidoglikan yok."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Ürogenital klamidya enfeksiyonunda penisilin tedavisinin etkisiz olmasının nedeni aşağıdakilerden hangisidir?",
+  "o": [
+   "Beta-laktamaz üretmesi",
+   "Hücre duvarının tamamen olmaması",
+   "Membranında sterol bulunması",
+   "Gerçek peptidoglikan tabaka içermemesi",
+   "Efluks pompası taşıması"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "NAMA içermediği için **gerçek peptidoglikan yoktur**; bu nedenle hücre duvarına etkili **beta-laktamlar etkisizdir**.",
+  "x": {
+   "A": "Slaytta direnç mekanizması enzim değil yapısaldır.",
+   "B": "Hücre duvarı vardır; tamamen yok olan Mycoplasma'dır.",
+   "C": "Mycoplasma özelliğidir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 7,
+  "hl": "Hücre duvarına etkili olan beta laktam antibiyotikler etkisiz",
+  "akilda": "Beta laktam antibiyotikler etkisiz."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Lizozimin klamidyalar üzerine etkisiz olmasının nedeni hangisidir?",
+  "o": [
+   "Kapsül ile korunması",
+   "Lizozim inhibitörü salgılaması",
+   "Hücre duvarında beta 1-4 glikozit bağlarının olmaması",
+   "Hücre duvarı olmaması",
+   "Dış zarın LPS içermemesi"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidya hücre duvarında **beta 1-4 glikozit bağları olmadığı için lizozimler etkisizdir**.",
+  "x": {
+   "A": "Slaytta kapsül yoktur.",
+   "B": "Slaytta geçmez.",
+   "D": "Klamidyanın hücre duvarı vardır.",
+   "E": "LPS içerir (zayıf endotoksin)."
+  },
+  "p": 7,
+  "hl": "Beta 1-4 glikozit bağları olmadığı için lizozimler etkisiz",
+  "akilda": "Beta 1-4 glikozit bağı yok → lizozim etkisiz."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların hücre duvarı ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+  "o": [
+   "Gram yöntemiyle Gram-negatif olarak kolayca tanımlanır",
+   "Zayıf endotoksin yapısında LPS içerir",
+   "Kendi bölünmesini sağlayacak kadar işlevsel peptidoglikanı vardır",
+   "N-asetil glukozamin bulunur",
+   "Lizozimler etkisizdir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyalar **Gram yöntemi ile tanımlanmaz**; diğer ifadeler slaytta doğrudur.",
+  "x": {
+   "B": "Doğrudur.",
+   "C": "Doğrudur.",
+   "D": "Doğrudur.",
+   "E": "Doğrudur."
+  },
+  "p": 7,
+  "hl": "Gram yöntemi ile tanımlanmaz",
+  "akilda": "Hücre duvarında zayıf endotoksin LPS; Gram yöntemi ile tanımlanmaz."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Gerçek peptidoglikan tabakası olmayan klamidyaların ikili bölünmesini mümkün kılan özellik hangisidir?",
+  "o": [
+   "Konaktan peptidoglikan alması",
+   "Bölünmeye yetecek kadar az miktarda işlevsel peptidoglikan",
+   "Sterol içeren zar",
+   "Kalın teikoik asit tabakası",
+   "Hücre duvarı yerine kapsül"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "NAMA olmamasına rağmen klamidyalar **çok az da olsa kendi bölünmesini sağlayacak kadar işlevsel peptidoglikana** sahiptir.",
+  "x": {
+   "A": "Slaytta geçmez.",
+   "C": "Mycoplasma özelliğidir.",
+   "D": "Bulunmaz.",
+   "E": "Bulunmaz."
+  },
+  "p": 7,
+  "hl": "Çok az da olsa kendi bölünmesini sağlayacak kadar işlevsel",
+  "akilda": "Az miktarda işlevsel peptidoglikan bölünmeyi sağlar."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyayı Gram-negatif bakterilerden ayıran ve yalnızca elementer cisimciklerde bulunan yapı hangisidir?",
+  "o": [
+   "Peptidoglikandaki NAMA",
+   "Lipopolisakkarit",
+   "OmcA ve OmcB ile disülfit çapraz bağlı MOMP",
+   "Sterol içeren sitoplazma zarı",
+   "Peritrik flagella"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Klamidyayı Gram-negatiflerden ayıran, **yalnız EC'lerde** bulunan **OmcB ve OmcA ile disülfit çapraz bağlı MOMP**'tur.",
+  "x": {
+   "A": "Klamidyada NAMA bulunmaz.",
+   "B": "LPS Gram-negatiflerde de vardır.",
+   "D": "Mycoplasma özelliğidir.",
+   "E": "Klamidyalar hareketsizdir."
+  },
+  "p": 8,
+  "hl": "disülfit çapraz bağlı majör dış zar protein (MOMP)",
+  "akilda": "Yalnız EC'lerde: OmcA/OmcB ile disülfit çapraz bağlı MOMP."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Elementer cisimciklerin hücre dışındaki zor koşullara bakteri sporları gibi dayanıklı olmasına katkı verdiği düşünülen özellik hangisidir?",
+  "o": [
+   "Kalın polisakkarit kapsül",
+   "Dipikolinik asit içeriği",
+   "Metabolik olarak aktif olması",
+   "Sterol içeren zar",
+   "Dış zar proteinleri arasındaki disülfit çapraz bağlar"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Disülfit çapraz bağlar** EC duvarının sertliği ve osmotik kararlılığına katkı verir; EC'ler **sporlar gibi zor koşullara dayanıklıdır**.",
+  "x": {
+   "A": "Slaytta yoktur.",
+   "B": "Gerçek spor özelliğidir; klamidyada geçmez.",
+   "C": "EC metabolik inaktiftir.",
+   "D": "Mycoplasma özelliğidir."
+  },
+  "p": 8,
+  "hl": "EC’ler bakteri sporları gibi zor koşullara",
+  "akilda": "Çapraz bağ → sertlik, osmotik kararlılık; EC spor gibi dayanıklı."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidya EC'lerinde bulunan OmcA ve OmcB proteinlerinin ortak özelliği hangisidir?",
+  "o": [
+   "Sisteinden zengin olmaları",
+   "Glisinden zengin olmaları",
+   "Yalnız RC'de bulunmaları",
+   "Ekzotoksin aktivitesi göstermeleri",
+   "Sitoplazmada yer almaları"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**OmcB ve OmcA'nın her ikisi de sisteinden zengindir**; disülfit çapraz bağlar bu sisteinlerle kurulur.",
+  "x": {
+   "B": "Slayta göre sisteinden zengindir.",
+   "C": "Yalnız EC'lerde bulunurlar.",
+   "D": "Klamidyalarda ekzotoksin yoktur.",
+   "E": "Periplazma/dış zarla ilişkilidir."
+  },
+  "p": 8,
+  "hl": "OmcB ve OmcA’nın her ikisi de sisteinden zengin",
+  "akilda": "OmcA ve OmcB sisteinden zengin."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "MOMP geni homojen olduğu için tek serovara (TWAR) sahip klamidya türü hangisidir?",
+  "o": [
+   "C. trachomatis",
+   "C. psittaci",
+   "C. muridarum",
+   "C. pneumoniae",
+   "Trahom biyovarı"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**C. pneumoniae'de MOMP geni homojendir, serovar tektir (TWAR).**",
+  "x": {
+   "A": "MOMP değişken bölgeleri ile çok sayıda serovara ayrılır.",
+   "B": "MOMP geninde değişken bölgeler vardır.",
+   "C": "Slaytta serovar bilgisi verilmez; insan patojeni değildir.",
+   "E": "C. trachomatis biyovarıdır, çok serotipi vardır."
+  },
+  "trap": "Fakültede soruldu: 'C. pneumoniae biyovar/serovarlara ayrılır' ifadesi YANLIŞ.",
+  "p": 8,
+  "hl": "C. pneumoniae’de MOMP geni homojen, serovar tektir",
+  "akilda": "C. pneumoniae: MOMP homojen, tek serovar (TWAR)."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Chlamydia cinsi bakteriler için aşağıdaki özelliklerden hangisi yanlıştır?",
+  "o": [
+   "Elementer cisim bulaştırıcı, retiküler cisim üreme formudur",
+   "C. trachomatis trahom ve genital enfeksiyon etkenidir",
+   "C. pneumoniae MOMP geninin değişken bölgelerine göre biyovar ve serovarlara ayrılır",
+   "Zorunlu hücre içi bakterilerdir",
+   "Hücre duvarlarında klasik peptidoglikan (muramik asit) bulunmaz"
+  ],
+  "a": "C",
+  "src": "2024-25 GİS, çıkmış",
+  "tag": "fakulte",
+  "why": "MOMP genindeki değişken bölgelere göre biyovar/serovara ayrılanlar **C. trachomatis ve C. psittaci**'dir; **C. pneumoniae tek serovarlıdır**.",
+  "x": {
+   "A": "Doğru: EC enfeksiyöz, RC replikatif form.",
+   "B": "Doğrudur.",
+   "D": "Doğrudur.",
+   "E": "Doğru: NAMA yoktur."
+  },
+  "p": 8,
+  "hl": "MOMP’ları kodlayan genin değişken",
+  "akilda": "C.trachomatis ve C.psittaci'de MOMP genin değişken bölgeleri → biyovar/serovar."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis zar yapısı şemasında EC periplazmasında gösterilen dış zar ilişkili bileşenlerden hangisi şemada YER ALMAZ?",
+  "o": [
+   "MOMP",
+   "Teikoik asit",
+   "OmcB",
+   "Omp85",
+   "Pmps"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Şemada **LPS, PG, MOMP, Pmps, OmcA, OmcB ve Omp85** gösterilir; teikoik asit Gram-pozitif bileşenidir.",
+  "x": {
+   "A": "Şemada gösterilir.",
+   "C": "Şemada gösterilir.",
+   "D": "Şemada gösterilir.",
+   "E": "Şemada gösterilir."
+  },
+  "p": 9,
+  "hl": "Lipopolisakkarit (LPS), peptidoglikan (PG), MOMP, Pmps, OmcA, OmcB ve Omp85",
+  "akilda": "EC dış zar bileşenleri: LPS, PG, MOMP, Pmps, OmcA, OmcB, Omp85."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların enfeksiyöz formu olan elementer cisimcik (EC) için aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "Çapı 250-300 nm'dir ve metabolik olarak inaktiftir",
+   "Çapı 500-600 nm'dir",
+   "Metabolik olarak aktiftir",
+   "Replikasyon ve büyüme ile ilgili intrasitoplazmik formdur",
+   "Enfeksiyöz değildir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**EC**: 250-300 nm, **enfeksiyöz**, enfekte parçalanmış konak hücrelerden salınır, **metabolik inaktif**.",
+  "x": {
+   "B": "RC'nin çapıdır.",
+   "C": "RC metabolik aktiftir.",
+   "D": "RC'nin tanımıdır.",
+   "E": "EC enfeksiyöz formdur."
+  },
+  "trap": "Küçük olan (EC) bulaştırır; büyük olan (RC) çoğalır.",
+  "p": 10,
+  "hl": "Enfeksiyöz form",
+  "akilda": "EC: 250-300 nm, enfeksiyöz, metabolik inaktif."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyanın retiküler cisimciği (RC) için aşağıdakilerden hangisi YANLIŞTIR?",
+  "o": [
+   "Çapı 500-600 nm'dir",
+   "Metabolik olarak aktiftir",
+   "Enfeksiyöz değildir",
+   "Replikasyon ve büyümeden sorumlu intrasitoplazmik formdur",
+   "Enfekte parçalanmış konak hücrelerden salınarak yeni hücreleri enfekte eder"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Konak hücreden salınıp yeni hücreleri enfekte eden **EC**'dir; **RC enfeksiyöz değildir**, hücre içinde çoğalır.",
+  "x": {
+   "A": "Doğrudur.",
+   "B": "Doğrudur.",
+   "C": "Doğrudur.",
+   "D": "Doğrudur."
+  },
+  "p": 10,
+  "hl": "Replikasyon ve büyüme ile ilgili intrasitoplazmik form",
+  "akilda": "RC: 500-600 nm, enfeksiyöz değil, metabolik aktif, replikatif."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Slayta göre elementer cisimciğin içeriğinde bulunan yapılardan hangisi gizli (kriptik) genetik elemandır?",
+  "o": [
+   "Ribozom",
+   "RNA polimeraz",
+   "Peptidoglikan",
+   "DNA plazmiti",
+   "MOMP"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "EC temel gövdesi DNA, **gizli DNA plazmiti**, RNA polimeraz ve ribozomları içerir.",
+  "x": {
+   "A": "Protein sentezi organelidir, genetik eleman değildir.",
+   "B": "Enzimdir.",
+   "C": "Hücre duvarı bileşenidir.",
+   "E": "Dış zar proteinidir."
+  },
+  "p": 10,
+  "hl": "Temel gövde DNA, gizli DNA plazmiti, RNA polimeraz ve ribozomları",
+  "akilda": "EC: DNA, gizli DNA plazmiti, RNA polimeraz, ribozom."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "Klamidyaların konak hücre içinde ürerken diğer bakterilerden farklı olarak gösterdiği özellik hangisidir?",
+  "o": [
+   "Spor oluşturması",
+   "Tomurcuklanarak çoğalması",
+   "Konak çekirdeğinde çoğalması",
+   "Yapı ve işlevi farklı iki form geliştirmesi",
+   "Yalnızca hücre dışında çoğalması"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Üreme evrimi farklıdır: konakta ürerken **yapı ve işlevi farklı iki form (EC ve RC)** gelişir.",
+  "x": {
+   "A": "Klamidyalar spor oluşturmaz; EC sadece spora benzer dayanıklılıktadır.",
+   "B": "RC ikili fisyonla bölünür.",
+   "C": "Sitoplazmik vakuolde çoğalır.",
+   "E": "Zorunlu hücre içidir."
+  },
+  "p": 10,
+  "hl": "Üreme evrimi diğer bakterilerden farklı",
+  "akilda": "Konakta yapı ve işlevi farklı iki form gelişir."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis'in insanı enfekte eden biyovarları aşağıdakilerin hangisinde birlikte verilmiştir?",
+  "o": [
+   "Trahom ve fare pnömoni biyovarları",
+   "LGV ve TWAR",
+   "Trahom ve LGV biyovarları",
+   "Yalnızca fare pnömoni biyovarı",
+   "LGV ve psittakoz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "C. trachomatis'in üç biyovarı vardır; insanı enfekte edenler **trahom ve LGV biyovarlarıdır**.",
+  "x": {
+   "A": "Fare pnömoni biyovarı insanı enfekte etmez.",
+   "B": "TWAR C. pneumoniae'dir.",
+   "D": "İnsanı enfekte etmez.",
+   "E": "Psittakoz C. psittaci hastalığıdır."
+  },
+  "p": 11,
+  "hl": "Lenfogranüloma (LGV) biyovarı",
+  "akilda": "İnsanı enfekte eden: trahom ve LGV biyovarları."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis biyovarları MOMP'taki antijenik farklılıklara göre kaç serotipe ayrılır?",
+  "o": [
+   "19",
+   "3",
+   "12",
+   "15",
+   "25"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Biyovarlar **MOMP'taki antijenik farklılıklara göre 19 serotipe** ayrılır (A-K, L1, L2, L2a, L3 ve alt tipler).",
+  "p": 11,
+  "hl": "antijenik farklılıklara göre 19 serotipe",
+  "akilda": "MOMP antijenik farklılığı → 19 serotip."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis'in okülo-genital hastalıklarla ilişkili biyovarı hangisidir?",
+  "o": [
+   "LGV biyovarı",
+   "Trahom biyovarı",
+   "Fare pnömoni biyovarı",
+   "TWAR",
+   "Psittakoz biyovarı"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Trahom biyovarı okülo-genital hastalıklarla** ilişkilidir.",
+  "x": {
+   "A": "Lenfogranüloma venereum etkenidir.",
+   "C": "İnsanı enfekte etmez.",
+   "D": "C. pneumoniae serovarıdır.",
+   "E": "Slaytta C. trachomatis biyovarı olarak geçmez."
+  },
+  "p": 11,
+  "hl": "Trahom biyovarı, okülo-genital",
+  "akilda": "Trahom biyovarı: okülo-genital hastalıklar."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "sec": "full",
+  "stem": "C. trachomatis serotipleri arasında L harfi ile gösterilen (L1, L2, L2a, L3) serotipler hangi biyovara aittir?",
+  "o": [
+   "Trahom",
+   "Fare pnömoni",
+   "TWAR",
+   "Psittakoz",
+   "Lenfogranüloma venereum (LGV)"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**L1, L2, L2a ve L3** serotipleri **LGV** (lenfogranüloma) biyovarına aittir.",
+  "x": {
+   "A": "A-K serotipleri trahom biyovarındadır.",
+   "B": "İnsan serotipi değildir.",
+   "C": "C. pneumoniae'dir.",
+   "D": "C. psittaci'dir."
+  },
+  "trap": "L = LGV; A-C trahom, D-K okülogenital.",
+  "p": 11,
+  "hl": "K, L1, L2, L2a ve L3",
+  "akilda": "Serotipler: A...K, L1, L2, L2a, L3."
+ }
+]
