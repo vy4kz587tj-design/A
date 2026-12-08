@@ -101,6 +101,37 @@ Kaliteyi korumak için bu sayıların altına düşmek serbest; **şablon/tekrar
 
 Slayt kelime önbellekleri (`idx/slwords/`) 17 deste için hazırlandı — doğrulama hızlı çalışır.
 
+### Ek kaynaklar — her ajana VERİLECEK
+Depoda `src/proto_*.txt` altında, önceki kitabın metni olarak ~2000 adet **cevaplı, slayt sayfasına eşlenmiş**
+ÖSYM TUS / fakülte sorusu duruyor ("Doğru cevap: X" ve "Akılda kalsın (slayttan)" satırlarıyla).
+İlgili olanların HEPSİ taranıp slaytla doğrulanarak kullanılmalı (`tag:"tus"` veya `tag:"fakulte"`).
+Deste → kaynak eşleşmesi:
+
+| deste | kaynak dosya(lar) | soru |
+|---|---|---|
+| an_periton | `proto_peri_ton_99_soru.txt` | 95 |
+| an_pankreas | `proto_pankreas_ve_dalak_58_soru.txt` | 57 |
+| an_arter | `proto_arterler_ve_portal_si_stem_107_soru.txt` | 106 |
+| fz_salgi / fz_emilim / fz_sindirim / fz_beslenme | `proto_gi_s_fi_zyoloji_si_152_soru.txt`, `proto_gi_s_bi_yoki_myasi_si_ndi_ri_m_emi_li_m_.txt` | 147 + 7 |
+| bk_protein | `proto_protei_n_ve_ami_noasi_t_metaboli_zmasi_b.txt` | 18 |
+| mikrobiyoloji desteleri | `proto_genel_mi_krobi_yoloji_bakteri_vi_rus_par.txt`, `proto_i_mmunoloji_mi_krobi_yoloji_11_soru.txt`, `qb/mb_final.json` | 31 + 10 |
+| hepsi | `qb/all_tt.json` (1273 ÖSYM TUS), `qb/bank_cand.json` | — |
+
+Kural: kaynaktan alınan sorunun cevabı **slaytta doğrulanamıyorsa KULLANILMAZ**. Alınan soru şık metni ve
+sırası değiştirilmeden eklenir, `src` alanına yıl/kaynak yazılır.
+
+### Google Drive — fakülte çıkmış sınavları (indirilecek)
+Kullanıcının "Çıkmış Sorular" arşivi (`1-3QM--mfy42xXK6NJrS9bNcjWXhZA7yO`) haritalandı; her yılın **3. kurulu GİS**:
+- 24/25 `Kurul 3 - 20.12.24.pdf` → `1tbmENH_OJux5zfcD-0gyZYRd4s2qsxXp`
+- 23/24 `3-Sindirim Sistemi.pdf` → `1nMExkUySxMipIcWcG-asWo9QzX0EQmBO`
+- 22/23 `Kurul-3 GİS.docx` → `1THtnxtrBG1EM_aEA8ikX_uRcPEja98ID`
+- 21/22 `GİS.pdf` → `1qFen0PB1D_cERCYUqQZ-d9KxIj9Xpnfv`
+İkincil (GİS içeren final/bütünleme): 23/24 Final `1fT_pw-g1d8lUA8gNFhCvzkAXAXMm_ATw`, Bütünleme `1hGcBJPJGBsaLmEEX_SoIoHrbGAcAD5l4`;
+22/23 Final `1XFZfT7uEuarwxsA7BuvOmcEDWuHclMGx`, Bütünleme `18x2j6Q50_cOOV2fbCa4bUhZxxvkxVa8B`, cevap anahtarı `1BCar9JLgK4rSIXQJqeRTEl4d5dMK5OLi`;
+21/22 FİNAL `1l6jhlnyYS7kGIQ9oKoN7ZBauenQ-TPJg`, BÜTÜNLEME `1ISm_bYe-XZHGXlIQ_BsTWp0Sd2HRg04M`.
+Not: PDF'ler büyük; `download_file_content` base64 döndürdüğü için bağlamı şişirir —
+`mcp__Google_Drive__read_file_content` ile metin alınıp alt ajan içinde `src/fak_*.txt` olarak diske yazılmalı.
+
 ### Ajan prompt şablonu
 `qb/proto/mbN_part1.json` (full) ve `mbN_part4.json` (practice) biçim/kalite referansı olarak verilir.
 Hedef: **≥170 full (part1–3, dosya başına ≤60) + ≥120 practice (part4–5)**.
