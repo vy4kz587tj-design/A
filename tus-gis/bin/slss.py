@@ -179,18 +179,10 @@ UCOL4 = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
 SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 
 def _roles4(g):
-    """satır kelimeleri -> renk indeksi: 0 özne(kırmızı) 1 nesne(siyah) 2 tümleç(mavi) 3 yüklem(yeşil)"""
-    n = len(g); r = [1] * n
-    k = next((i for i, w in enumerate(g) if w["text"][-1] in ",;:" and i < n - 1), None)
-    k = k + 1 if k is not None else max(1, round(n * 0.3))
-    for i in range(min(k, n)): r[i] = 0
-    last = g[-1]["text"].rstrip(".,;:!)").lower()
-    vb = g[-1]["text"][-1] in ".:!" or last.endswith(YUK)
-    if vb: r[-1] = 3
-    mid = [i for i in range(n) if r[i] == 1]
-    for i in mid[len(mid) // 2:]: r[i] = 2
-    if n == 1: r[0] = 3 if vb else 0
-    return r
+    """satır kelimeleri -> 0..3 (kırmızı, siyah, mavi, yeşil) sırayla, kelime sınırında eşit parçalar"""
+    x0 = g[0]["x0"]; L = max(1e-6, g[-1]["x1"] - x0); h = max(w["bottom"] - w["top"] for w in g)
+    n = max(1, min(4, int(L / (4 * h)))) if len(g) > 1 else 1
+    return [min(n - 1, int(n * ((w["x0"] + w["x1"]) / 2 - x0) / L)) for w in g]
 
 def _line4(d, ws, s, keep=None):
     """prototip altçizgi: her satırda öğelere göre kırmızı/siyah/mavi/yeşil, kalın, yazının hemen altında"""
@@ -220,7 +212,7 @@ def _bright(im, ov):
 def slide_full(deck, p, dpi=170):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f6.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f7.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -242,7 +234,7 @@ def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v19".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v20".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -263,28 +255,19 @@ def shot(deck, p, hl, dpi=230):
         pad = 3 * u
         segs = _topic(_segments(ws, s), boxes)
         for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
-        for b in boxes: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=(255, 196, 0))
         im = _bright(im, ov)
         d = ImageDraw.Draw(im)
         def _in(w, S=segs):
             cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
             return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in S)
         _line4(d, ws, s, _in)
-        for b in boxes:
-            d.line([b[0], b[3] + pad + 1.5 * u, b[2], b[3] + pad + 1.5 * u], fill=RED, width=max(3, int(3.6 * u)))
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
-        d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 2 * u], outline=NAVY, width=max(2, int(2.4 * u)))
-        # ok: soldan
-        ty = boxes[0][1] + (boxes[0][3] - boxes[0][1]) / 2; tx = x0 - 2 * pad - 2 * u
-        sx = max(4 * u, tx - 70 * u)
-        if tx - sx < 25 * u:      # solda yer yok: üstten
-            tx, ty = x0 + min(30 * u, (x1 - x0) / 3), y0 - 2 * pad - 2 * u; sx, sy = tx, max(4 * u, ty - 55 * u)
-        else: sy = ty
-        aw = max(3, int(3.2 * u)); ah = 13 * u
-        d.line([sx, sy, tx, ty], fill=NAVY, width=aw)
-        a = math.atan2(ty - sy, tx - sx)
-        for da in (0.45, -0.45):
-            d.line([tx, ty, tx - ah * math.cos(a + da), ty - ah * math.sin(a + da)], fill=NAVY, width=aw)
+        lw = max(3, int(2.8 * u))
+        d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 3 * u], outline=RED, width=lw)
+        tx = x0 + 6 * u; ty = y0 - 2 * pad - lw; sx, sy = tx, max(4 * u, ty - 60 * u)
+        aw = max(3, int(3.2 * u)); ah = 12 * u
+        d.line([sx, sy, tx, ty], fill=RED, width=aw)
+        for dx in (-0.6, 0.6): d.line([tx, ty, tx + dx * ah, ty - ah], fill=RED, width=aw)
         # kırp: ifade çevresi, en az %60 genişlik
         cw = IW; ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
         cx = (min(x0, sx) + x1) / 2; cy = (min(y0, sy) + y1) / 2

@@ -11,10 +11,11 @@ from tus import runs, draw, tw, wrap
 import slss
 
 ROOT = slss.ROOT
-W, H = 595.28, 841.89
-M, GAP = 44, 22
+W, H = 468.0, 667.0
+M, GAP = 22, 14
 CW = (W - 2 * M - GAP) / 2
-TOP = H - 50; BOT = 40
+TOP = H - 40; BOT = 34
+LW, LH, LM = 960.0, 540.0, 30.0
 
 RED = (0.78, 0.06, 0.18); CRIMSON = (0.78, 0.06, 0.18); NAVY = (0.10, 0.16, 0.42)
 INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
@@ -83,10 +84,12 @@ class Book:
         self.page += 1; self.col = 0; self.y = TOP
         c = self.c
         if header:
-            c.setFillColorRGB(*INK); x = draw(c, M, H - 26, f"{self.page + self.off} ", "LSB", 7.5)
-            c.setFillColorRGB(*RED); x = draw(c, x, H - 26, "◀ ", "LSB", 7.5)
-            draw(c, x, H - 26, self.head, "LSB", 6.8)
-            c.setStrokeColorRGB(*INK); c.setLineWidth(0.6); c.line(M, H - 31, W - M, H - 31)
+            c.setFillColorRGB(*INK); x = draw(c, M, H - 24, self.head, "LSB", 7.2)
+            c.setFillColorRGB(*RED); draw(c, x, H - 24, getattr(self, "head2", ""), "LSB", 7.2)
+            c.setStrokeColorRGB(*INK); c.setLineWidth(0.6); c.line(M, H - 30, W - M, H - 30)
+            n = str(self.page); nw = tw(n, "LSB", 7.5); tx = (W - nw) / 2
+            c.setFillColorRGB(*INK); draw(c, tx, 15, n, "LSB", 7.5); c.setLineWidth(0.5)
+            c.line(M, 18, tx - 10, 18); c.line(tx + nw + 10, 18, W - M, 18)
     def x(self): return M + self.col * (CW + GAP)
     def need(self, h):
         if self.y - h < BOT:
@@ -147,41 +150,74 @@ class Book:
             c.showPage()
         c.setPageSize((W, H)); self.off = n
 
-    # ---------------------------------------------------- kart bölümü (SORULAR)
-    CTAG = {"tus": "TUS", "fakulte": "Komite", "banka": "Banka", "slayt": "Slayt"}
+    # ---------------------------------------------------- yatay sayfa (kart / anahtar)
+    def lpage(self, band, sub):
+        c = self.c
+        if self.page: c.showPage()
+        self.page += 1; self.lp = getattr(self, "lp", 0) + 1; c.setPageSize((LW, LH))
+        c.setFillColorRGB(0.09, 0.13, 0.27); c.rect(0, LH - 40, LW, 40, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1); x = draw(c, LM, LH - 26, band, "LSB", 15)
+        c.setFillColorRGB(0.45, 0.82, 0.88); draw(c, x + 8, LH - 26, sub, "LSB", 7.5)
+        c.setFillColorRGB(*GRAY); draw(c, LW - LM - 30, 12, f"Sayfa {self.lp}", "LS", 6)
+    CTAG = {"tus": "TUS", "fakulte": "Komite", "banka": "Banka", "kitap": "Kitap", "slayt": "Slayt"}
     def cards_section(self, title, items, start=1):
-        """items: [q]; iki sütun kart, doğru şık işaretsiz (cevaplar en sonda). -> [(no,q)]"""
-        c = self.c; out = []; TEAL = (0.16, 0.45, 0.45)
+        c = self.c; out = []; TEAL = (0.10, 0.48, 0.48); cw = (LW - 2 * LM - 24) / 2; self.lp = 0
         def page():
-            self.new_page(header=False); c.setFillColorRGB(*NAVY); c.rect(0, H - 62, W, 62, stroke=0, fill=1)
-            c.setFillColorRGB(1, 1, 1); x = draw(c, M, H - 40, f"SORULAR – {title}", "LSB", 15)
-            c.setFillColorRGB(0.55, 0.85, 0.9); draw(c, x + 8, H - 40, f"{len(items)} soru", "LSB", 8)
-            c.setFillColorRGB(*INK); draw(c, M, H - 78, "Her soruda tek doğru cevap vardır. Önce kendin çöz; cevaplar ve açıklamalar kitabın en sonundaki CEVAP ANAHTARI'nda.", "LS", 7.4)
-            self.col = 0; self.y = H - 92
-        page(); y = [self.y, self.y]; col = 0
+            self.lpage(f"SORULAR – {title}", f"{len(items)} soru")
+            c.setFillColorRGB(*INK); draw(c, LM, LH - 54, "Her soruda tek doğru cevap vardır. Önce kendin çöz; cevaplar ve açıklamalar en sondaki CEVAP ANAHTARI'nda.", "LS", 7)
+            return [LH - 64, LH - 64]
+        y = page(); col = 0
         for i, q in enumerate(items):
-            n = start + i; tg = self.CTAG.get(q.get("tag", "slayt"), "Slayt"); pw = tw(tg, "LSB", 7) + 10
-            stem = wrap(f"{n}. {q['stem']}", "LSB", 8.8, CW - 16 - pw - 4)
-            opts = [wrap(f"{'ABCDE'[k]}) {o}", "LS", 8.2, CW - 22) for k, o in enumerate(q["o"][:5])]
-            h = 10 + 11.5 * len(stem) + 3 + sum(10.4 * len(o) for o in opts) + 8
-            if y[col] - h < BOT:
-                if col == 0: col = 1
-                else: page(); y = [self.y, self.y]; col = 0
-                if y[col] - h < BOT: page(); y = [self.y, self.y]; col = 0
-            x = M + col * (CW + GAP); top = y[col]
-            c.setStrokeColorRGB(0.78, 0.80, 0.86); c.setLineWidth(0.7); c.setFillColorRGB(1, 1, 1)
-            c.roundRect(x, top - h, CW, h, 5, stroke=1, fill=1)
-            c.setFillColorRGB(*TEAL); c.roundRect(x + 8, top - 18, pw, 11, 2.5, stroke=0, fill=1)
-            c.setFillColorRGB(1, 1, 1); draw(c, x + 13, top - 15.6, tg, "LSB", 7)
-            yy = top - 15.6; c.setFillColorRGB(*INK)
+            n = start + i; tg = self.CTAG.get(q.get("tag", "slayt"), "Slayt"); pw = tw(tg, "LSB", 6.5) + 9
+            stem = wrap(f"{n}. {q['stem']}", "LSB", 8.6, cw - 16 - pw - 4)
+            opts = [wrap(f"{o}", "LS", 8.2, cw - 30) for o in q["o"][:5]]
+            h = 9 + 11 * len(stem) + 3 + sum(10.6 * len(o) for o in opts) + 8
+            if y[col] - h < 24:
+                col += 1
+                if col > 1: y = page(); col = 0
+            x = LM + col * (cw + 24); top = y[col]
+            c.setStrokeColorRGB(0.80, 0.82, 0.86); c.setLineWidth(0.7); c.setFillColorRGB(1, 1, 1)
+            c.roundRect(x, top - h, cw, h, 4, stroke=1, fill=1)
+            c.setFillColorRGB(*TEAL); c.roundRect(x + 7, top - 16, pw, 10, 2, stroke=0, fill=1)
+            c.setFillColorRGB(1, 1, 1); draw(c, x + 11.5, top - 13.6, tg, "LSB", 6.5)
+            yy = top - 14.2; c.setFillColorRGB(*INK)
             for k, ln in enumerate(stem):
-                draw(c, x + 8 + (pw + 4 if k == 0 else 0), yy, ln, "LSB", 8.8); yy -= 11.5
-            yy -= 1.5
-            for o in opts:
+                draw(c, x + 7 + (pw + 4 if k == 0 else 0), yy, ln, "LSB", 8.6); yy -= 11
+            yy -= 2
+            for k2, o in enumerate(opts):
                 for k, ln in enumerate(o):
-                    draw(c, x + 10 + (0 if k == 0 else 11), yy, ln, "LS", 8.2); yy -= 10.4
-            y[col] = top - h - 7; out.append((n, q))
+                    if k == 0: draw(c, x + 8, yy, "ABCDE"[k2] + ")", "LSB", 8.2)
+                    draw(c, x + 21, yy, ln, "LS", 8.2); yy -= 10.6
+            y[col] = top - h - 8; out.append((n, q))
         return out
+
+    def answer_key(self, items, title=""):
+        c = self.c; self.lp = 0
+        self.lpage(f"CEVAP ANAHTARI – {title}", "açıklamalı"); y = LH - 52
+        cols = 10; cw = (LW - 2 * LM) / cols; ch = 18
+        for r0 in range(0, len(items), cols):
+            if y - ch < 30: self.lpage(f"CEVAP ANAHTARI – {title}", "açıklamalı"); y = LH - 52
+            for k, (n, q) in enumerate(items[r0:r0 + cols]):
+                x = LM + k * cw; c.setStrokeColorRGB(0.10, 0.48, 0.48); c.setLineWidth(0.8)
+                c.roundRect(x + 2, y - ch + 2, cw - 4, ch - 3, 4); t = f"{n}-{q['a']}"
+                c.setFillColorRGB(*INK); draw(c, x + (cw - tw(t, "LSB", 7.6)) / 2, y - ch + 7.5, t, "LSB", 7.6)
+            y -= ch
+        y -= 8; colw = (LW - 2 * LM - 24) / 2; col = 0; ys = [y, y]
+        for n, q in items:
+            t = re.sub(r"\*\*", "", q.get("why", "")).strip()
+            ref = f" [slayt {q.get('p','')}]"
+            lab = f"{n}-{q['a']}"; lw = tw(lab, "LSB", 7) + 8
+            lines = wrap(t + ref, "LSB", 7.2, colw - lw - 6)[:3]; h = 4 + 9.6 * len(lines) + 4
+            if ys[col] - h < 26:
+                col += 1
+                if col > 1:
+                    self.lpage(f"CEVAP ANAHTARI – {title}", "açıklamalı"); ys = [LH - 52, LH - 52]; col = 0
+            x = LM + col * (colw + 24); yt = ys[col]
+            c.setFillColorRGB(0.80, 0.10, 0.12); c.roundRect(x, yt - 12, lw, 11, 2.5, stroke=0, fill=1)
+            c.setFillColorRGB(1, 1, 1); draw(c, x + 4, yt - 9.3, lab, "LSB", 7)
+            c.setFillColorRGB(*INK)
+            for k, ln in enumerate(lines): draw(c, x + lw + 6, yt - 9.3 - 9.6 * k, ln, "LSB", 7.2)
+            ys[col] = yt - h
 
     # ---------------------------------------------------- bölüm açılışı
     def section(self, title, count, desc, motto, sub=None, force=False):
@@ -219,11 +255,6 @@ class Book:
         y0 = self.y
         c.setFillColorRGB(*RED); draw(c, self.x(), self.y - 8, num, "LSB", 8.6)
         self.para(stem, 8.6, 11, indent=ind, justify=False)
-        # etiket
-        tg = TAGTXT.get(q.get("tag", "slayt"), TAGTXT["slayt"])
-        self.need(14); x = self.x() + 8; wdt = tw(tg, "LSB", 6.8) + 8
-        c.setFillColorRGB(*PINK); c.rect(x, self.y - 11, wdt, 11, stroke=0, fill=1)
-        c.setFillColorRGB(*INK); draw(c, x + 4, self.y - 8.2, tg, "LSB", 6.8); self.y -= 16
         # şıklar
         for i, o in enumerate(q["o"][:5]):
             L = "ABCDE"[i]
@@ -239,8 +270,9 @@ class Book:
     def explain(self, q):
         c = self.c; a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
         corr = q["o"][ai]; why = q.get("why", "")
+        self.need(16); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
         pre = [] if slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
-        self.para([("▸ ", "LSB", INK)] + pre + self.rich(why), 8.2, 10.6, indent=8)
+        self.para(pre + self.rich(why), 8.2, 10.6)
         self.y -= 3
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
@@ -258,8 +290,7 @@ class Book:
         # akılda kalsın
         if q.get("akilda"):
             self.akilda(q["akilda"])
-        self.need(14)
-        draw(self.c, self.x() + 8, self.y - 8, f"Doğru cevap: {a}", "LSBI", 8.4); self.y -= 30
+        self.y -= 18
 
     def slide(self, q):
         try:
@@ -268,21 +299,16 @@ class Book:
             print("SS hata:", q.get("deck"), q.get("p"), e); return
         iw = CW - 8; ir = ImageReader(path); w0, h0 = ir.getSize()
         ih = iw * h0 / w0
-        if ih > 190: ih = 190; iw2 = ih * w0 / h0
+        if ih > 150: ih = 150; iw2 = ih * w0 / h0
         else: iw2 = iw
         cap = 13
         self.need(ih + cap + 4)
         x = self.x() + 8 + (iw - iw2) / 2; c = self.c
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
-        self.y -= ih
-        c.setFillColorRGB(*CRIMSON); c.rect(self.x() + 8, self.y - cap, iw, cap, stroke=0, fill=1)
-        c.setFillColorRGB(1, 1, 1)
-        t = f"{DECKS[q['deck']][1]} – slayt {pg} · bu PDF'te sayfa {pg}"
-        while tw(t, "LSB", 7.2) > iw - 6: t = t[:-2]
-        c.setFont("LSB", 7.2); x0 = self.x() + 8 + (iw - tw(t, "LSB", 7.2)) / 2
-        draw(c, x0, self.y - cap + 4, t, "LSB", 7.2)
-        self.y -= cap + 6
+        self.y -= ih + 2
+        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer kırmızı okla gösterildi", "LSI", 5.8)
+        self.y -= 14
 
     def akilda(self, text):
         segs = [("Akılda kalsın (slayttan): ", "LSB", NAVY)] + self.rich(text)
@@ -297,31 +323,6 @@ class Book:
         self.y -= 4
         self.para(segs, 7.8, 10, indent=24 - 8 + 8, width=CW - 6, justify=False)
         self.y = y0 - h - 8
-
-    # ---------------------------------------------------- cevap anahtarı
-    def answer_key(self, items):
-        """items: [(no, q)]"""
-        self.new_page(); self.top_now = TOP; c = self.c
-        c.setFillColorRGB(*RED); draw(c, M, self.y - 18, "CEVAP ANAHTARI", "LSB", 17)
-        c.setFillColorRGB(*GRAY); draw(c, M, self.y - 30, f"Deneme bölümü · {len(items)} soru · açıklama ve slayt referansıyla", "LS", 7.8)
-        y = self.y - 38; c.setStrokeColorRGB(*RED); c.setLineWidth(1.4); c.line(M, y, W - M, y)
-        # ızgara
-        y -= 10; cols = 10; cw = (W - 2 * M) / cols; ch = 15
-        for r0 in range(0, len(items), cols):
-            if y - ch < BOT:
-                self.new_page(); y = self.y
-            for cc, (n, q) in enumerate(items[r0:r0 + cols]):
-                x = M + cc * cw
-                c.setStrokeColorRGB(*NAVY); c.setLineWidth(0.6); c.roundRect(x + 1.5, y - ch + 2, cw - 3, ch - 3, 3)
-                c.setFillColorRGB(*NAVY); t = f"{n}-{q['a']}"
-                draw(c, x + (cw - tw(t, "LSB", 7.6)) / 2, y - ch + 6, t, "LSB", 7.6)
-            y -= ch
-        self.y = y - 14; self.top_now = self.y
-        for n, q in items:
-            a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
-            lab = f"{n}-{a}"; ref = f"[{DECKS[q['deck']][1]}, slayt {q['p']}] "
-            segs = [(lab + "  ", "LSB", RED), (q["o"][ai] + ": ", "LSB", INK)] + self.rich(q.get("why", "")) + [(ref, "LSI", GRAY)]
-            self.para(segs, 7.4, 9.4, justify=False); self.y -= 4
 
     def save(self): self.c.showPage(); self.c.save()
 
@@ -357,45 +358,16 @@ def build(code):
     b = Book(out, head)
     for d in decks:
         if os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
-    # kapak
-    b.new_page(header=True); c = b.c
-    y = H - 170
-    c.setFillColorRGB(*RED);
-    for ln in wrap(title, "LSB", 26, W - 2 * M - 40):
-        draw(c, M + 20, y, ln, "LSB", 26); y -= 32
-    c.setFillColorRGB(*INK); draw(c, M + 20, y - 4, f"{ders} · Arel Üniversitesi Tıp · Dönem II · 3. Ders Kurulu (GİS)", "LSB", 10)
-    y -= 26
-    info = (f"{nf} soru her sorunun altında açıklama, çeldirici analizi ve ilgili ders slaytı (cevap sarı fosfor, "
-            f"lacivert ok ve kırmızı alt çizgiyle) · ardından {npr} soruluk deneme bölümü, cevap anahtarı en sonda.")
-    for ln in wrap(info, "LS", 9.5, W - 2 * M - 40):
-        draw(c, M + 20, y, ln, "LS", 9.5); y -= 13
-    y -= 10
-    tus_n = sum(1 for q in qs if q.get("tag") == "tus"); fak_n = sum(1 for q in qs if q.get("tag") == "fakulte")
-    ban_n = sum(1 for q in qs if q.get("tag") == "banka")
-    c.setFillColorRGB(*GRAY)
-    for ln in [f"Kaynaklar: ders slaytları · Arel fakülte çıkmışları ({fak_n}) · ÖSYM TUS ({tus_n}) · soru bankaları ({ban_n})",
-               "Slaytın dışına çıkan soru alınmamıştır."]:
-        draw(c, M + 20, y, ln, "LS", 8.5); y -= 12
-    y -= 16
-    c.setFillColorRGB(*RED); draw(c, M + 20, y, "İÇİNDEKİLER", "LSB", 11); y -= 16
+    b.head = f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
+    b.new_page(); b.top_now = TOP; n = 0
     for d in decks:
-        if not full[d] and not prac[d]: continue
-        c.setFillColorRGB(*INK); draw(c, M + 30, y, DECKS[d][1], "LS", 9)
-        t = f"{len(full[d])} + {len(prac[d])} soru"; draw(c, W - M - 20 - tw(t, "LS", 9), y, t, "LS", 9); y -= 13
-        if y < 80: break
-    # bölüm 1
-    n = 0
-    for k, d in enumerate(decks):
-        if not full[d]: continue
-        b.section(DECKS[d][1], len(full[d]), "Her sorunun altında doğru şıkkın nedeni, çeldiricilerin analizi, slayt görüntüsü (sarı fosfor + ok) ve 'Akılda kalsın' kutusu. Kişisel çalışma derlemesidir; paylaşmayınız.",
-                  MOTTO[k % len(MOTTO)], sub="SS'li · açıklamalı", force=(n == 0))
         for q in full[d]:
             n += 1; b.question(n, q, full=True)
     # bölüm 2 — deneme (kart formatı, cevap anahtarı sonda)
     items = []
     for d in decks:
         if prac[d]: items += b.cards_section(DECKS[d][1], prac[d], start=len(items) + 1)
-    if items: b.answer_key(items)
+    if items: b.answer_key(items, title)
     b.save()
     print(f"{out}: {nf} full + {npr} deneme, {b.page} sayfa, {os.path.getsize(out)/1e6:.1f} MB")
     return out
