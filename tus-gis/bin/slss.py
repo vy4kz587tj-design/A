@@ -1,0 +1,295 @@
+# -*- coding: utf-8 -*-
+"""Slayt SS: slayt sayfasında ifadeyi bul, sarı fosfor + lacivert kutu + lacivert ok + kırmızı alt çizgi, kırp."""
+import os, re, json, math, hashlib, subprocess, unicodedata
+import pdfplumber
+from PIL import Image, ImageDraw, ImageChops
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SLIDES = os.path.join(ROOT, "slides")
+IMG = os.path.join(ROOT, "img", "slss"); os.makedirs(IMG, exist_ok=True)
+WCACHE = os.path.join(ROOT, "idx", "slwords"); os.makedirs(WCACHE, exist_ok=True)
+
+NAVY = (20, 40, 110); RED = (205, 25, 25); YEL = (255, 240, 0)
+
+def fold(t):
+    t = unicodedata.normalize("NFKD", (t or "").replace("İ", "i").replace("I", "ı").lower())
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    return t.replace("ı", "i")
+
+def _norm(w): return fold(re.sub(r"[^\w]", "", w))
+
+_mem = {}
+def words(deck):
+    """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
+    if deck in _mem: return _mem[deck]
+    key = os.path.join(WCACHE, deck + ".json")
+    if os.path.exists(key):
+        _mem[deck] = json.load(open(key)); return _mem[deck]
+    src = os.path.join(SLIDES, deck + ".pdf"); out = []
+    with pdfplumber.open(src) as pdf:
+        for pg in pdf.pages:
+            ws = [{"text": w["text"], "x0": w["x0"], "x1": w["x1"], "top": w["top"], "bottom": w["bottom"]}
+                  for w in pg.extract_words() if w["text"].strip()]
+            out.append([pg.width, pg.height, ws])
+    if sum(len(p[2]) for p in out) < 20 * len(out):   # görsel slayt -> OCR
+        out = _ocr(src, out)
+    json.dump(out, open(key, "w"), ensure_ascii=False); _mem[deck] = out
+    return out
+
+def _ocr(src, pages):
+    res = []
+    for i, (pw, ph, ws) in enumerate(pages, 1):
+        base = os.path.join(IMG, "ocr_tmp")
+        subprocess.run(["pdftoppm", "-r", "200", "-f", str(i), "-l", str(i), "-png", "-singlefile", src, base], check=True)
+        tsv = subprocess.run(["tesseract", base + ".png", "-", "-l", "tur", "tsv"], capture_output=True, text=True).stdout
+        s = 200 / 72.0; new = []
+        for ln in tsv.splitlines()[1:]:
+            f = ln.split("\t")
+            if len(f) < 12 or not f[11].strip(): continue
+            l, t, w, h = (int(x) for x in f[6:10])
+            new.append({"text": f[11], "x0": l / s, "x1": (l + w) / s, "top": t / s, "bottom": (t + h) / s})
+        res.append([pw, ph, new])
+    return res
+
+def match(ws, find):
+    ft = [t for t in (_norm(x) for x in find.split()) if t]
+    if not ft: return 0, []
+    wn = [_norm(w["text"]) for w in ws]
+    def eq(a, b):
+        if not a or not b: return False
+        if a == b: return True
+        n = min(len(a), len(b))
+        return n >= 4 and (a.startswith(b) or b.startswith(a)) or (len(a) >= 6 and len(b) >= 6 and a[:5] == b[:5])
+    best = (0, []); L = len(ft)
+    for i in range(len(ws)):
+        if not any(eq(wn[i], t) for t in ft[:2]): continue
+        hit, j, k, used = 0, i, 0, []
+        while j < len(ws) and j < i + L + 4 and k < L:
+            if eq(wn[j], ft[k]): hit += 1; used.append(j); k += 1; j += 1
+            elif k + 1 < L and eq(wn[j], ft[k + 1]): hit += 1; used.append(j); k += 2; j += 1
+            else: j += 1
+        if hit > best[0] and used: best = (hit, [ws[x] for x in range(used[0], used[-1] + 1)])
+        if hit == L: break
+    return best[0] / L, best[1]
+
+def locate(deck, p, hl):
+    """(skor, sayfa) — önce verilen sayfa, sonra ±2, sonra tüm deste"""
+    pages = words(deck); n = len(pages)
+    order = [p] + [q for d in (1, -1, 2, -2) for q in [p + d]] + list(range(1, n + 1))
+    best = (0, p)
+    for q in order:
+        if not (1 <= q <= n): continue
+        s, _ = match(pages[q - 1][2], hl)
+        if s > best[0]: best = (s, q)
+        if s >= 0.85 and q in order[:5]: return best
+    return best
+
+UCOL = [(220, 25, 25), (30, 90, 220), (15, 30, 110)]  # kırmızı, mavi, lacivert kalem
+
+def _segments(ws, s):
+    """kelimeleri satırlara ve bitişik parçalara böl -> [(x0,y0,x1,y1)] px"""
+    rows = {}
+    for w in ws: rows.setdefault(round(w["top"] / 5), []).append(w)
+    out = []
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); cur = None
+        for w in g:
+            h = w["bottom"] - w["top"]
+            if cur and w["x0"] - cur[2] / s < 2.2 * h:
+                cur[2] = w["x1"] * s; cur[1] = min(cur[1], w["top"] * s); cur[3] = max(cur[3], w["bottom"] * s)
+            else:
+                if cur: out.append(tuple(cur))
+                cur = [w["x0"] * s, w["top"] * s, w["x1"] * s, w["bottom"] * s]
+        if cur: out.append(tuple(cur))
+    return out
+
+def _rolelines(d, im, ws, s, segs, pad, u):
+    wd = max(5, int(6 * u)); rows = []
+    for b in sorted(segs, key=lambda b: (b[3], b[0])):
+        if rows and abs(rows[-1][3] - b[3]) < 0.5 * (b[3] - b[1]):
+            r = rows[-1]; rows[-1] = (min(r[0], b[0]), min(r[1], b[1]), max(r[2], b[2]), max(r[3], b[3]))
+        else: rows.append(tuple(b))
+    for k, b in enumerate(rows):
+        y = b[3] + pad + 2 * u
+        d.line([b[0] - pad, y, b[2] + pad, y], fill=UCOL[k % len(UCOL)], width=wd)
+        r = wd / 2
+        for x in (b[0] - pad, b[2] + pad): d.ellipse([x - r, y - r, x + r, y + r], fill=UCOL[k % len(UCOL)])
+
+YUK = ("dır","dir","dur","dür","tır","tir","tur","tür","ır","ir","ur","ür","ar","er","maz","mez","mış","miş","muş","müş","dı","di","du","dü","ti","tı")
+RCOL = {"ozne": (215, 20, 20), "nesne": (25, 95, 230), "yuklem": (10, 25, 105)}
+
+def _rolelines(d, im, ws, s, segs, pad, u):
+    """özne=kırmızı, nesne/tümleç=mavi, yüklem=lacivert; slaytta renkli (vurgulu) kelimeye çift çizgi"""
+    wd = max(11, int(13 * u)); px = im.load()
+    def inside(w):
+        cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
+        return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in segs)
+    def vurgu(w):
+        x0, y0, x1, y1 = int(w["x0"] * s), int(w["top"] * s), int(w["x1"] * s), int(w["bottom"] * s)
+        n = c = 0
+        for x in range(x0, x1, 2):
+            for y in range(y0, y1, 2):
+                r, g, b = px[x, y][:3]; n += 1
+                if max(r, g, b) - min(r, g, b) > 110 and not (r > 180 and g > 150): c += 1
+        return n and c / n > 0.06
+    rows = {}
+    for w in ws:
+        if w["text"].strip() in ("•", "-", "–", "▪", "") or not inside(w): continue
+        rows.setdefault(round(w["bottom"] / 4), []).append(w)
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); n = len(g); role = ["nesne"] * n
+        k = next((i for i, w in enumerate(g) if w["text"][-1] in ",;:"), None)
+        k = k + 1 if k is not None else max(1, round(n / 3))
+        for i in range(min(k, n)): role[i] = "ozne"
+        last = g[-1]["text"].rstrip(".,;:!)").lower()
+        if g[-1]["text"].endswith(".") or (n > 1 and last.endswith(YUK)):
+            role[-1] = "yuklem"
+            if n == 1: role[0] = "yuklem"
+        i = 0
+        while i < n:
+            j = i
+            while j + 1 < n and role[j + 1] == role[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
+            x0, x1 = g[i]["x0"] * s, g[j]["x1"] * s; hh = (g[i]["bottom"] - g[i]["top"]) * s; wd = max(3, int(0.13 * hh)); y = (g[i]["top"] * s) + 0.84 * hh + wd / 2
+            col = RCOL[role[i]]; r = wd / 2
+            d.line([x0, y, x1, y], fill=col, width=wd)
+            for x in (x0, x1): d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+            i = j + 1
+        for w in g:
+            if vurgu(w):
+                y = w["top"] * s + 0.84 * hh + wd * 1.6
+                d.line([w["x0"] * s, y, w["x1"] * s, y], fill=RCOL[role[g.index(w)]], width=max(4, wd // 2))
+
+def _topic(segs, boxes):
+    """cevap satırlarından dikey/yatay komşu satırlara genişleyen konu bloğu (+ üstündeki başlık)"""
+    blk = [tuple(b) for b in boxes]; pool = [b for b in segs if b not in blk]
+    def hh(b): return b[3] - b[1]
+    changed = True
+    while changed and len(blk) < 14:
+        changed = False
+        x0 = min(b[0] for b in blk); x1 = max(b[2] for b in blk)
+        y0 = min(b[1] for b in blk); y1 = max(b[3] for b in blk)
+        for b in list(pool):
+            ov = min(x1, b[2]) - max(x0, b[0])
+            gap = max(b[1] - y1, y0 - b[3])
+            if ov > 0.3 * min(x1 - x0, b[2] - b[0]) and gap < 1.7 * hh(b):
+                blk.append(b); pool.remove(b); changed = True; break
+    return blk
+
+UCOL4 = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
+SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
+
+def _roles4(g):
+    """satır kelimeleri -> 0..3 (kırmızı, siyah, mavi, yeşil) sırayla, kelime sınırında eşit parçalar"""
+    x0 = g[0]["x0"]; L = max(1e-6, g[-1]["x1"] - x0); h = max(w["bottom"] - w["top"] for w in g)
+    n = max(1, min(4, int(L / (4 * h)))) if len(g) > 1 else 1
+    return [min(n - 1, int(n * ((w["x0"] + w["x1"]) / 2 - x0) / L)) for w in g]
+
+def _line4(d, ws, s, keep=None):
+    """prototip altçizgi: her satırda öğelere göre kırmızı/siyah/mavi/yeşil, kalın, yazının hemen altında"""
+    rows = {}
+    for w in ws:
+        if w["text"].strip() in ("•", "-", "–", "▪", "►", "▶", "") : continue
+        if keep and not keep(w): continue
+        rows.setdefault(round(w["bottom"] / 4), []).append(w)
+    for g in rows.values():
+        g.sort(key=lambda w: w["x0"]); r = _roles4(g)
+        h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h))
+        y = max(w["bottom"] for w in g) * s + wd / 2; i = 0
+        while i < len(g):
+            j = i
+            while j + 1 < len(g) and r[j + 1] == r[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
+            x0 = g[i]["x0"] * s - 0.08 * h
+            x1 = (g[j + 1]["x0"] * s if j + 1 < len(g) and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]) else g[j]["x1"] * s + 0.08 * h)
+            d.line([x0, y, x1, y], fill=UCOL4[r[i]], width=wd); i = j + 1
+
+def _bright(im, ov):
+    """fosfor: kutu içinde açık arka planı beyazlat, koyu yazıyı koru, sonra sarı ile çarp"""
+    g = im.convert("L"); txt = g.point(lambda v: 255 if v < 125 else 0)
+    lit = Image.composite(im, Image.new("RGB", im.size, (255, 255, 255)), txt)
+    box = ov.convert("L").point(lambda v: 255 if v < 250 else 0)
+    return Image.composite(ImageChops.multiply(lit, ov), im, box)
+
+def slide_full(deck, p, dpi=170):
+    """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
+    pw, ph, ws = words(deck)[p - 1]
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f7.jpg")
+    if os.path.exists(out): return out, pw, ph
+    base = out[:-4] + "_raw"
+    subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
+                    os.path.join(SLIDES, deck + ".pdf"), base], check=True)
+    im = Image.open(base + ".png").convert("RGB"); os.remove(base + ".png")
+    sc = im.width / pw; u = sc / 2.2; pad = 3 * u
+    ws = [w for w in ws if not (w["text"].strip().isdigit() and w["x0"] > 0.8 * pw and w["top"] < 0.25 * ph)]
+    segs = _segments(ws, sc)
+    ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
+    for b in segs:
+        hp = 0.10 * (b[3] - b[1])
+        od.rounded_rectangle([b[0] - hp, b[1] - hp * 0.5, b[2] + hp, b[3]], radius=int(hp + 1), fill=YEL)
+    im = _bright(im, ov); d = ImageDraw.Draw(im)
+    _line4(d, ws, sc)
+    im.save(out, "JPEG", quality=84, optimize=True)
+    return out, pw, ph
+
+def shot(deck, p, hl, dpi=230):
+    """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
+    sc, q = locate(deck, p, hl) if hl else (0, p)
+    if sc < 0.6: q = p
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v20".encode()).hexdigest()[:14]
+    out = os.path.join(IMG, key + ".jpg")
+    if os.path.exists(out): return out, q, sc
+    pw, ph, ws = words(deck)[q - 1]
+    base = os.path.join(IMG, key + "_raw")
+    subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(q), "-l", str(q), "-png", "-singlefile",
+                    os.path.join(SLIDES, deck + ".pdf"), base], check=True)
+    im = Image.open(base + ".png").convert("RGB"); os.remove(base + ".png")
+    s = im.width / pw; IW, IH = im.size; u = s / 2.2
+    _, hw = match(ws, hl) if (hl and sc >= 0.6) else (0, [])
+    if hw:
+        # satır satır kutular
+        lines = {}
+        for w in hw: lines.setdefault(round(w["top"] / 4), []).append(w)
+        boxes = [(min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
+                  max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in lines.values()]
+        boxes.sort(key=lambda b: (b[1], b[0]))
+        ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
+        pad = 3 * u
+        segs = _topic(_segments(ws, s), boxes)
+        for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
+        im = _bright(im, ov)
+        d = ImageDraw.Draw(im)
+        def _in(w, S=segs):
+            cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
+            return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in S)
+        _line4(d, ws, s, _in)
+        x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
+        lw = max(3, int(2.8 * u))
+        d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 3 * u], outline=RED, width=lw)
+        tx = x0 + 6 * u; ty = y0 - 2 * pad - lw; sx, sy = tx, max(4 * u, ty - 60 * u)
+        aw = max(3, int(3.2 * u)); ah = 12 * u
+        d.line([sx, sy, tx, ty], fill=RED, width=aw)
+        for dx in (-0.6, 0.6): d.line([tx, ty, tx + dx * ah, ty - ah], fill=RED, width=aw)
+        # kırp: ifade çevresi, en az %60 genişlik
+        cw = IW; ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
+        cx = (min(x0, sx) + x1) / 2; cy = (min(y0, sy) + y1) / 2
+        L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - ch / 2), IH - ch)
+        im = im.crop((int(L), int(T), int(L + cw), int(T + ch)))
+    # siyah letterbox şeritlerini kırp (sütunun %85'i koyuysa şerit)
+    bw = im.convert("L").point(lambda v: 255 if v < 60 else 0)
+    cnt = bw.resize((im.width, 1), Image.BOX).tobytes(); a, b = 0, im.width
+    while a < b - 10 and max(cnt[a:a + 6]) > 216: a += 1
+    while b > a + 10 and max(cnt[max(0, b - 6):b]) > 216: b -= 1
+    if a > 0 or b < im.width: im = im.crop((a, 0, b, im.height))
+    # beyaz kenarları kırp
+    g = im.convert("L").point(lambda v: 255 if v < 235 else 0)
+    bb = g.getbbox()
+    if bb:
+        p = int(14 * u)
+        im = im.crop((max(0, bb[0] - p), max(0, bb[1] - p), min(im.width, bb[2] + p), min(im.height, bb[3] + p)))
+    cap = 1100
+    if im.width > cap: im = im.resize((cap, int(im.height * cap / im.width)), Image.LANCZOS)
+    im.save(out, "JPEG", quality=88, optimize=True)
+    return out, q, sc
+
+if __name__ == "__main__":
+    import sys
+    print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))

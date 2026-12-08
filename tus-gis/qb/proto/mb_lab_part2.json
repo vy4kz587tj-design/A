@@ -1,0 +1,638 @@
+[
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre gram negatif basiller ilk aşamada hangi iki özelliğe göre gruplandırılır?",
+  "o": [
+   "Glikoz fermentasyonu ve sitokrom C oksidaz enzimi varlığı",
+   "Laktoz fermentasyonu ve H2S oluşumu",
+   "İndol ve sitrat kullanımı",
+   "Üre hidrolizi ve hareket",
+   "X ve V faktörü gereksinimi"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11 ve 15: Gram negatif basiller **glikozu fermente etmelerine ve sitokrom C oksidaz enzimi varlığına göre** ayrılır. Fermentatif + oksidaz negatif = Enterobacterales; fermentatif + oksidaz pozitif = Vibrio ailesi; nonfermentatif = Acinetobacter, Pseudomonas, Stenotrophomonas, Burkholderia.",
+  "x": {
+   "B": "Bunlar TSİ'de enterikler arası ayrımda kullanılır.",
+   "C": "İMVİC testleri Enterobacterales içi ayrımdır.",
+   "D": "Bunlar Enterobacterales içi biyokimyasal testlerdir.",
+   "E": "Haemophilus'a özgü üreme gereksinimidir."
+  },
+  "p": 11,
+  "hl": "Glikozu fermente etmelerine ve sitokrom C",
+  "akilda": "Gram (-) basil ilk ayrım: glikoz fermentasyonu + oksidaz."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki algoritmada non-fermentatif gram negatif basiller arasında sayılmayan hangisidir?",
+  "o": [
+   "Acinetobacter",
+   "Pseudomonas",
+   "Stenotrophomonas",
+   "Vibrio",
+   "Burkholderia"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11 ve 15: Non-fermentatif kol: **Acinetobacter, Pseudomonas, Stenotrophomonas, Burkholderia.** Vibrio ise glikozu fermente eden ve oksidaz pozitif olan Vibrio ailesi kolundadır.",
+  "x": {
+   "A": "Non-fermentatif koldadır.",
+   "B": "Non-fermentatif koldadır.",
+   "C": "Non-fermentatif koldadır.",
+   "E": "Non-fermentatif koldadır."
+  },
+  "p": 11,
+  "hl": "Stenotrophomonas",
+  "akilda": "Non-fermentatif: Acinetobacter, Pseudomonas, Stenotrophomonas, Burkholderia.",
+  "trap": "Vibrio da Pseudomonas gibi oksidaz pozitiftir; fakat fermentatiftir. Oksidaz pozitifliği tek başına non-fermentatif demek değildir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Oksidaz testi ile bakteride hangi enzimin varlığı araştırılır?",
+  "o": [
+   "Triptofanaz",
+   "Sitokrom C oksidaz",
+   "Üreaz",
+   "Katalaz",
+   "Ornitin dekarboksilaz"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: Oksidaz testinde **bakterideki sitokrom C oksidaz enziminin varlığı** araştırılır. Ayıraç tetrametil fenilendiamin hidroksikloriddir; 5-30 sn içinde mor renk oluşumu pozitif sonuçtur.",
+  "x": {
+   "A": "İndol testinde triptofanı parçalayan enzimdir.",
+   "C": "Üre hidrolizini sağlar; üre besiyerinde araştırılır.",
+   "D": "Ayrı bir testle araştırılır; oksidaz testinin konusu değildir.",
+   "E": "Enterobacterales ayrımında ayrı bir testtir."
+  },
+  "p": 12,
+  "hl": "Sitokrom C oksidaz enziminin varlığının araştırılır.",
+  "akilda": "Oksidaz testi = sitokrom C oksidaz → 5-30 sn'de mor renk."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Oksidaz testinde kurutma kağıdına damlatılan ayıraç slayta göre hangisidir?",
+  "o": [
+   "Kovaks ayıracı",
+   "Alfa naftol",
+   "Metil kırmızısı",
+   "%40'lık KOH",
+   "Tetrametil fenilendiamin hidroksiklorid"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: Lam üzerine kurutma kağıdı yerleştirilir, üzerine bir miktar **oksidaz ayıracı (tetrametil fenilendiamin hidroksiklorid)** damlatılır; koloni tahta çubukla alınıp ayıracın olduğu kısma sürülür.",
+  "x": {
+   "A": "İndol testinde kullanılır.",
+   "B": "VP testinde kullanılır.",
+   "C": "MR testinde kullanılır.",
+   "D": "VP testinde kullanılır."
+  },
+  "p": 12,
+  "hl": "(Tetrametil fenilendiamin hidroksiklorid)",
+  "akilda": "Oksidaz ayıracı: tetrametil fenilendiamin hidroksiklorid."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Oksidaz testinde pozitif sonuç slayta göre nasıl değerlendirilir?",
+  "o": [
+   "1-2 dakika içinde parlak kırmızı halka oluşması",
+   "2-5 dakika içinde pembe-kırmızı renk oluşması",
+   "5-30 saniye içinde mor renk oluşması",
+   "Besiyerinin maviye dönmesi",
+   "Besiyerinin pembeye dönmesi"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: Oksidaz testinde **5-30 sn içinde mor renk oluşumu testin pozitif** olduğunu gösterir. Test çok hızlı okunur; diğer biyokimyasal testlerden (dakikalar/günler) farklıdır.",
+  "x": {
+   "A": "İndol testinin pozitif sonucudur.",
+   "B": "VP testinin pozitif sonucudur.",
+   "D": "Sitrat testinin pozitif sonucudur.",
+   "E": "Üre testinin pozitif sonucudur."
+  },
+  "p": 12,
+  "hl": "5-30 sn içinde mor renk oluşumu",
+  "akilda": "Oksidaz (+) = 5-30 sn'de mor.",
+  "trap": "Renk ve süre eşleşmeleri sık sorulur: oksidaz = mor/5-30 sn; indol = kırmızı halka/1-2 dk; VP = pembe-kırmızı/2-5 dk."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Oksidaz testinde koloni besiyerinden slayta göre hangi araçla alınarak ayıraca sürülür?",
+  "o": [
+   "Metal öze",
+   "Tahta çubuk",
+   "İğne",
+   "Pastör pipeti",
+   "Steril eküvyon"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: Besiyerinde üretilmiş koloni **bir tahta çubuk yardımıyla** alınıp ayıracın bulunduğu kurutma kağıdına sürülür. Metal özeler yanlış pozitifliğe yol açabileceği için tahta çubuk tercih edilir.",
+  "x": {
+   "A": "Slaytta koloni almak için tahta çubuk belirtilmiştir.",
+   "C": "İğne SİM/MİO besiyerine dik ekimde kullanılır.",
+   "D": "Slaytta geçmez.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 12,
+  "hl": "bir tahta çubuk",
+  "akilda": "Oksidaz: kurutma kağıdı + ayıraç + tahta çubukla koloni → mor.",
+  "trap": "Diğer testlerde (indol, MR, VP) koloni öze ile alınır; oksidaz testinde ise tahta çubuk kullanılır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Neisseria spp.'nin gram boyalı preparattaki görünümü slayta göre nasıldır?",
+  "o": [
+   "Zincir yapan gram pozitif koklar",
+   "Küçük kokobasil ya da pleomorfik çomaklar",
+   "Virgül şeklinde gram negatif basiller",
+   "Üzüm salkımı şeklinde gram pozitif koklar",
+   "Polimorf çekirdekli lökositlerin içinde/dışında kahve çekirdeği görünümünde gram negatif diplokoklar"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Mikroskopide gram boyanmış preparatlarda **polimorf çekirdekli lökositlerin içinde/dışında gram negatif diplokoklar (kahve çekirdeği görünümünde)** görülür. Moraxella da gram negatif diplokoktur (slayt 14).",
+  "x": {
+   "A": "Neisseria gram negatiftir.",
+   "B": "Bu H. influenzae'nin görünümüdür.",
+   "C": "Bu Campylobacter için kullanılan tanımdır.",
+   "D": "S. aureus görünümüdür."
+  },
+  "p": 13,
+  "hl": "kahve\nçekirdeği görünümünde",
+  "akilda": "Neisseria: PNL içi/dışı, kahve çekirdeği gram (-) diplokok."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Neisseria türlerinin üretilmesi için slaytta belirtilen özel (selektif) besiyeri hangisidir?",
+  "o": [
+   "MacConkey agar",
+   "EMB agar",
+   "Thayer-Martin besiyeri",
+   "SS agar",
+   "TSİ agar"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Neisseria'nın üremesi için **özel (selektif) besiyeri olan Thayer-Martin besiyeri** veya çikolatamsı besiyerinde %5-10 CO2'li ortamda, 37°C'de 48 saat inkübe edilir.",
+  "x": {
+   "A": "Enterik gram negatifler için seçicidir.",
+   "B": "Enterik gram negatifler için seçicidir.",
+   "D": "Salmonella-Shigella için yüksek seçicidir.",
+   "E": "Karbonhidrat kullanımı ve H2S için kullanılır."
+  },
+  "p": 13,
+  "hl": "Thayer-Martin besiyeri",
+  "akilda": "Neisseria: Thayer-Martin / çikolatamsı, %5-10 CO2, 37°C, 48 saat."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Neisseria kültürü için slaytta belirtilen inkübasyon koşulu hangisidir?",
+  "o": [
+   "%5-10 CO2'li ortamda, 37°C'de 48 saat",
+   "Aerop ortamda, 37°C'de 18-24 saat",
+   "Anaerop ortamda, 37°C'de 48 saat",
+   "%5-10 CO2'li ortamda, 42°C'de 24 saat",
+   "Aerop ortamda, 25°C'de 7 gün"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Neisseria Thayer-Martin veya çikolatamsı besiyerinde **%5-10 CO2'li ortamda, 37°C'de 48 saat** inkübe edilir. Buna karşılık Moraxella kanlı ve çikolatamsı besiyerinde aerop koşullarda ürer (slayt 14).",
+  "x": {
+   "B": "Slaytta Neisseria için CO2'li ortam belirtilmiştir.",
+   "C": "Anaerop koşul belirtilmemiştir.",
+   "D": "Sıcaklık 37°C, süre 48 saattir.",
+   "E": "Slaytla uyumsuzdur."
+  },
+  "p": 13,
+  "hl": "%5-10 CO2’li ortamda",
+  "akilda": "Neisseria: %5-10 CO2, 37°C, 48 saat.",
+  "trap": "Moraxella'nın 'aerop koşullarda' üremesi ile Neisseria'nın 'CO2'li ortam' gereksinimini karıştırma."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre N. meningitidis'i N. gonorrhoeae'dan ayıran karbonhidrat kullanım özelliği hangisidir?",
+  "o": [
+   "N. meningitidis yalnızca glikozu fermente eder",
+   "N. meningitidis laktozu fermente eder",
+   "N. gonorrhoeae hem glikoz hem maltozu fermente eder",
+   "N. meningitidis glikoza ek olarak maltozu da fermente eder",
+   "İkisi de hiçbir karbonhidratı fermente etmez"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: **N. gonorrhoeae glikozu fermente ederken, N. meningitidis hem glikoz hem maltozu** fermente eder. Maltoz fermentasyonu iki türü ayırır.",
+  "x": {
+   "A": "Yalnız glikozu fermente eden N. gonorrhoeae'dır.",
+   "B": "Slaytta laktoz ayrımı Neisseria için verilmemiştir.",
+   "C": "Tersi doğrudur.",
+   "E": "Her ikisi de glikozu fermente eder."
+  },
+  "p": 13,
+  "hl": "N. meningitidis hem glikoz hem maltozu fermente eder.",
+  "akilda": "Gonokok: glikoz; meningokok: glikoz + maltoz.",
+  "trap": "'Meningitidis = Maltoz' baş harf eşlemesiyle hatırla."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Neisseria türlerinin koloni görünümü slayta göre nasıldır?",
+  "o": [
+   "Büyük, mukoid, laktoz pozitif pembe",
+   "Yüzeyi dalga dalga kaplayan swarming",
+   "Küçük, grimsi, parlak, S tipi; bazen mukoid",
+   "Mavi-yeşil pigmentli, meyvemsi kokulu",
+   "Öze ile bozulmadan kayan küçük gri koloni"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Neisseria koloni görünümü **küçük, grimsi renkte, parlak, S tipi koloniler**dir; bazen koloniler mukoid olabilir.",
+  "x": {
+   "A": "Bu MacConkey'de Klebsiella görünümüne uyar.",
+   "B": "Proteus özelliğidir.",
+   "D": "P. aeruginosa özelliğidir.",
+   "E": "Bu Moraxella'nın hockey puck özelliğidir."
+  },
+  "p": 13,
+  "hl": "küçük, grimsi renkte, parlak, S tipi koloniler",
+  "akilda": "Neisseria koloni: küçük, grimsi, parlak, S tipi (bazen mukoid).",
+  "trap": "Moraxella kolonileri de 'küçük, gri'dir; ayırt edici olan öze ile kayma (hockey puck) özelliğidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Kolonileri besiyeri üzerinde öze yardımıyla bozulmadan kayabilen ('Hockey Puck') gram negatif diplokok hangisidir?",
+  "o": [
+   "Moraxella",
+   "Neisseria gonorrhoeae",
+   "Neisseria meningitidis",
+   "Haemophilus influenzae",
+   "Klebsiella"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 14: Moraxella kanlı ve çikolatamsı besiyerinde aerop koşullarda ürer, küçük gri koloniler oluşturur; **koloniler besiyeri üzerinde öze yardımı ile bozulmadan kayabilir (Hockey Puck).** Oksidaz, katalaz ve DNaz pozitiftir.",
+  "x": {
+   "B": "Küçük, grimsi, parlak S koloni yapar; hockey puck tanımı Moraxella içindir.",
+   "C": "Slaytta hockey puck özelliği verilmemiştir.",
+   "D": "Kokobasildir, diplokok değildir.",
+   "E": "Mukoid koloni yapan basildir."
+  },
+  "p": 14,
+  "hl": "(Hockey Puck)",
+  "akilda": "Hockey puck = Moraxella (koloni öze ile bütün hâlde kayar)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Moraxella spp.'nin üreme koşulu slayta göre hangisidir?",
+  "o": [
+   "Yalnızca çikolatamsı agarda, X ve V faktörü varlığında",
+   "Thayer-Martin besiyerinde %5-10 CO2'de",
+   "Yalnızca anaerop ortamda",
+   "Kanlı ve çikolatamsı besiyerinde aerop koşullarda",
+   "Yalnızca MacConkey agarda"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 14: Moraxella **kanlı ve çikolatamsı besiyerinde aerop koşullarda** ürer ve küçük, gri koloniler oluşturur.",
+  "x": {
+   "A": "Bu H. influenzae için geçerlidir.",
+   "B": "Neisseria için verilen koşuldur.",
+   "C": "Slaytta aerop koşul belirtilmiştir.",
+   "E": "Slaytta kanlı ve çikolatamsı besiyeri belirtilmiştir."
+  },
+  "p": 14,
+  "hl": "Kanlı ve çikolatamsı besiyerinde aerop koşullarda",
+  "akilda": "Moraxella: kanlı + çikolatamsı, aerop; küçük gri koloni."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre oksidaz, katalaz ve DNaz testlerinin üçü de pozitif olan gram negatif kok hangisidir?",
+  "o": [
+   "Neisseria gonorrhoeae",
+   "Moraxella spp.",
+   "Neisseria meningitidis",
+   "Haemophilus influenzae",
+   "Escherichia coli"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 14: Moraxella için **oksidaz, katalaz ve DNaz testi pozitiftir.** Slayt 11'deki algoritmada da gram negatif koklarda DNaz pozitif kol Moraxella'dır.",
+  "x": {
+   "A": "Oksidaz ve katalaz pozitif; DNaz pozitifliği Moraxella için verilmiştir.",
+   "C": "DNaz pozitifliği slaytta Neisseria için belirtilmemiştir.",
+   "D": "Kokobasildir.",
+   "E": "Basildir ve oksidaz negatiftir."
+  },
+  "p": 14,
+  "hl": "Oksidaz, katalaz ve DNaz testi pozitiftir.",
+  "akilda": "Moraxella: oksidaz + katalaz + DNaz pozitif."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Enterobacterales takımının katalaz ve oksidaz özellikleri slayta göre nasıldır?",
+  "o": [
+   "Katalaz negatif, oksidaz pozitif",
+   "Katalaz ve oksidaz pozitif",
+   "Katalaz ve oksidaz negatif",
+   "Katalaz pozitif, tamamı oksidaz pozitif",
+   "Katalaz pozitif, çoğu oksidaz negatif"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16: Enterobacterales (Enterobacteriaceae'nın yeni adı) **katalaz pozitif, çoğu oksidaz negatiftir.** Glikozu çoğunlukla fermente eder, gaz oluşturabilir.",
+  "x": {
+   "A": "Tam tersidir.",
+   "B": "Bu Neisseria/Moraxella gibi gram negatif koklar için verilmiştir.",
+   "C": "Enterobacterales katalaz pozitiftir.",
+   "D": "Çoğu oksidaz negatiftir."
+  },
+  "p": 16,
+  "hl": "Katalaz pozitif, çoğu oksidaz negatiftir.",
+  "akilda": "Enterobacterales: katalaz (+), çoğu oksidaz (-), glikoz fermente eder.",
+  "trap": "'Çoğu' ifadesine dikkat: slayt tüm üyelerin oksidaz negatif olduğunu söylemez."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Enterobacterales için slayttaki aşağıdaki ifadelerden hangisi doğrudur?",
+  "o": [
+   "Glikozu fermente etmez, non-fermentatiftir",
+   "Tamamı laktozu fermente eder",
+   "Üremeleri için X ve V faktörü gerekir",
+   "Glikozu çoğunlukla fermente eder, gaz oluşturabilir",
+   "Çok küçük bir ailedir"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16: Enterobacterales **çok geniş bir ailedir; katalaz pozitif, çoğu oksidaz negatiftir; glikozu çoğunlukla fermente eder ve gaz oluşturabilir.** Üyeleri biyokimyasal testlerle (KH kullanımı, İMVİC, hareket, üre, ornitin dekarboksilaz) ayrılır.",
+  "x": {
+   "A": "Non-fermentatifler Pseudomonas, Acinetobacter vb.dir.",
+   "B": "Salmonella, Shigella, Proteus laktoz negatiftir.",
+   "C": "Bu Haemophilus için geçerlidir.",
+   "E": "Slaytta 'çok geniş bir aile' denir."
+  },
+  "p": 16,
+  "hl": "Glikozu çoğunlukla fermente ederler. Gaz oluşturabilirler.",
+  "akilda": "Enterobacterales: geniş aile, glikoz fermentasyonu, gaz oluşturabilir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta Enterobacterales üyelerinin birbirinden ayrılmasında kullanılan biyokimyasal testler arasında sayılmayan hangisidir?",
+  "o": [
+   "İMVİC testleri",
+   "X ve V faktörü gereksinimi",
+   "Üre hidrolizi",
+   "Ornitin dekarboksilaz testi",
+   "Hareket"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16: Enterobacterales çeşitli biyokimyasal testlerle ayrılır: **karbonhidrat kullanımı (glikoz, laktoz, sukroz), İMVİC (indol, MR, VP, sitrat), hareket, üre hidrolizi ve ornitin dekarboksilaz testi.** X ve V faktörü gereksinimi Haemophilus'un tanısında kullanılır (slayt 26).",
+  "x": {
+   "A": "Slaytta sayılmıştır.",
+   "C": "Slaytta sayılmıştır.",
+   "D": "Slaytta sayılmıştır.",
+   "E": "Slaytta sayılmıştır."
+  },
+  "p": 16,
+  "hl": "Ornitin dekarboksilaz testi",
+  "akilda": "Enterobacterales ayrımı: KH, İMVİC, hareket, üre, ornitin dekarboksilaz."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "İMVİC kısaltmasında yer alan testler slayta göre hangileridir?",
+  "o": [
+   "İndol, motilite, VP, sitrat",
+   "İndol, metil kırmızısı, VP, üre",
+   "İnositol, metil kırmızısı, VP, sitrat",
+   "İndol, maltoz, VP, katalaz",
+   "İndol, metil kırmızısı, Voges-Proskauer, sitrat"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16-22: **İMVİC = İndol, Metil kırmızısı, Voges-Proskauer (VP) ve Sitrat.** Bu dört test Enterobacterales üyelerinin ayrımında kullanılır. 'İ' kısaltmadaki okunuşu kolaylaştırmak için eklenmiştir.",
+  "x": {
+   "A": "M = metil kırmızısı'dır, motilite değil.",
+   "B": "C = sitrat (citrate)'tır.",
+   "C": "İ = indol'dür.",
+   "D": "Uyumsuzdur."
+  },
+  "p": 16,
+  "hl": "İMVİC- İndol, Metil Kırmızısı, Voges – Proskauer (VP) ve Sitrat",
+  "akilda": "İMVİC: İndol – MR – VP – Citrate.",
+  "trap": "SİM/MİO besiyerinde de 'M' (motility) vardır; İMVİC'teki M metil kırmızısıdır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ (Three Sugar Iron) besiyerindeki karbonhidrat konsantrasyonları slayta göre hangisidir?",
+  "o": [
+   "Glikoz 10 g/L, laktoz 1 g/L, sukroz 1 g/L",
+   "Glikoz, laktoz ve sukroz eşit 10 g/L",
+   "Glikoz 1 g/L, laktoz 10 g/L, sukroz 10 g/L",
+   "Glikoz 1 g/L, laktoz 1 g/L, sukroz 10 g/L",
+   "Yalnızca glikoz 10 g/L"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 17: TSİ tüpte hazırlanan katı besiyeridir; içinde **glikoz (1 g/L), laktoz (10 g/L) ve sukroz (10 g/L)** bulunur. Glikozun düşük konsantrasyonu nedeniyle yalnız glikozu fermente eden bakteride üst kısım alkaliye döner, dip asit kalır.",
+  "x": {
+   "A": "Oranlar terstir.",
+   "B": "Glikoz on kat daha düşüktür.",
+   "D": "Laktoz 10 g/L'dir.",
+   "E": "TSİ'de üç şeker vardır."
+  },
+  "p": 17,
+  "hl": "glikoz (1 g/L),",
+  "akilda": "TSİ: glikoz 1, laktoz 10, sukroz 10 g/L (glikoz 1/10).",
+  "trap": "Glikozun az olması, slayt 18'deki 'üst alkali/dip asit' reaksiyonunun temelidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ besiyerinde H2S oluşumunun gözlemlenmesini sağlayan bileşen slayta göre hangisidir?",
+  "o": [
+   "Ferröz sülfat",
+   "Nötral kırmızısı",
+   "Bromtimol mavisi",
+   "Safra tuzları",
+   "Kristal viyole"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 17: TSİ'de **ferröz sülfat ile H2S oluşumu gözlemlenir**; H2S oluşturan bakteride (Salmonella, Citrobacter) dipte siyah renk görülür (slayt 18).",
+  "x": {
+   "B": "pH indikatörüdür.",
+   "C": "Sitrat besiyerinin indikatörüdür.",
+   "D": "MacConkey'nin seçici bileşenidir.",
+   "E": "MacConkey'nin seçici bileşenidir."
+  },
+  "p": 17,
+  "hl": "Ayrıca ferröz sülfat ile H2S oluşumu gözlemlenir.",
+  "akilda": "TSİ: ferröz sülfat → H2S → siyahlaşma."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ besiyerinde pH indikatörü olarak bulunan madde ve nötr pH'daki rengi slayta göre hangisidir?",
+  "o": [
+   "Bromtimol mavisi; nötrde yeşil",
+   "Fenol kırmızısı; nötrde sarı",
+   "Metil kırmızısı; nötrde kırmızı",
+   "Metilen mavisi; nötrde mavi",
+   "Nötral kırmızısı; nötrde turuncu-kırmızı"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 17: TSİ'de **pH indikatörü olarak nötral kırmızısı bulunur (nötr = turuncu-kırmızı).** Aynı indikatör MacConkey agarda da laktoz pozitif kolonileri pembe yapar (slayt 5).",
+  "x": {
+   "A": "Bu sitrat besiyerine aittir.",
+   "B": "Slayta göre üre besiyeri nötrde sarıdır; TSİ indikatörü nötral kırmızısıdır.",
+   "C": "Metil kırmızısı MR testinin ayıracıdır.",
+   "D": "EMB'nin inhibitör boyasıdır."
+  },
+  "p": 17,
+  "hl": "pH indikatörü olarak nötral kırmızısı bulunur",
+  "akilda": "TSİ indikatörü: nötral kırmızısı (nötr = turuncu-kırmızı).",
+  "trap": "Her besiyerinin indikatör-nötr renk eşleşmesini ayrı hatırla: TSİ nötral kırmızısı (turuncu-kırmızı), sitrat bromtimol mavisi (yeşil), üre nötr sarı."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ agarda 'üst alkali / dip alkali' reaksiyonu slayta göre neyi gösterir ve hangi bakteriye özgüdür?",
+  "o": [
+   "Yalnız glikoz fermente olmuş; Shigella",
+   "Glikoz fermente, H2S oluşmuş; Salmonella",
+   "Karbonhidrat fermentasyonu yok; Pseudomonas aeruginosa",
+   "Glikoz ve laktoz/sukroz fermente; E. coli",
+   "Yalnız laktoz fermente olmuş; Klebsiella"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: **Üst alkali / dip alkali: karbonhidrat fermentasyonu yok; fermentatif olmayan Pseudomonas aeruginosa gibi bakterinin özelliği.** Slayt 25'te de P. aeruginosa'nın non-fermentatif olduğu için TSİ'nin renginde değişiklik yapmadığı belirtilir.",
+  "x": {
+   "A": "Bu üst alkali/dip asit reaksiyonudur.",
+   "B": "Bu üst alkali/dip asit, siyah reaksiyonudur.",
+   "D": "Bu üst asit/dip asit reaksiyonudur.",
+   "E": "Slaytta böyle bir reaksiyon tanımlanmamıştır."
+  },
+  "p": 18,
+  "hl": "Üst alkali / dip alkali",
+  "akilda": "TSİ K/K = fermentasyon yok = P. aeruginosa."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ agarda üst alkali / dip asit (H2S yok) reaksiyonu veren bakteri slayta göre hangisidir?",
+  "o": [
+   "Shigella",
+   "Salmonella",
+   "Escherichia coli",
+   "Pseudomonas aeruginosa",
+   "Klebsiella"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: **Üst alkali / dip asit — glukoz fermente olmuş, laktoz veya sukroz fermente olmamış; Shigella türleri gibi laktozu fermente etmeyen bakterilerin özelliği.** H2S olmadığı için siyahlık yoktur.",
+  "x": {
+   "B": "Salmonella H2S oluşturduğu için dipte siyahlık görülür.",
+   "C": "Üst asit/dip asit verir.",
+   "D": "Üst alkali/dip alkali verir.",
+   "E": "Üst asit/dip asit verir."
+  },
+  "p": 18,
+  "hl": "Shigella türleri gibi laktozu fermante etmeyen",
+  "akilda": "TSİ K/A (siyahsız) = Shigella; K/A + siyah = Salmonella, Citrobacter.",
+  "trap": "Salmonella da K/A verir ama 'siyah' eklenir (H2S). H2S yoksa düşünülecek örnek Shigella'dır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ agarda üst alkali / dip asit ve siyahlaşma görülen bir izolat için slayta göre olası bakteriler hangileridir?",
+  "o": [
+   "Shigella, Proteus",
+   "E. coli, Klebsiella",
+   "Pseudomonas, Acinetobacter",
+   "Salmonella, Citrobacter",
+   "Neisseria, Moraxella"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: **Üst alkali / dip asit, siyah — glukoz fermente olmuş, laktoz fermente olmamış, H2S oluşmuş; laktozu fermente etmeyen, H2S oluşturan Salmonella, Citrobacter gibi bakterilerin özelliği.** Siyahlık ferröz sülfatın H2S ile reaksiyonundandır.",
+  "x": {
+   "A": "Shigella H2S oluşturmaz; slaytta siyah reaksiyon örneği Salmonella ve Citrobacter'dir.",
+   "B": "Üst asit/dip asit verirler.",
+   "C": "Non-fermentatiftirler, K/K verirler.",
+   "E": "Gram negatif koklardır, TSİ örneklerinde yer almazlar."
+  },
+  "p": 18,
+  "hl": "Üst alkali / dip asit, siyah",
+  "akilda": "K/A + siyah (H2S) = Salmonella, Citrobacter."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "TSİ agarda üst asit / dip asit reaksiyonu slayta göre neyi ifade eder?",
+  "o": [
+   "Hiçbir karbonhidrat fermente olmamıştır",
+   "Glukoz ve laktoz veya sukroz fermente olmuştur",
+   "Yalnız glukoz fermente olmuştur",
+   "Yalnız H2S oluşmuştur",
+   "Yalnız üre hidroliz olmuştur"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 18: **Üst asit / dip asit — glukoz ve laktoz veya sukroz fermente olmuşlar; E. coli ve Klebsiella-Enterobacter gibi laktozu fermente eden koliformların özelliği.** Laktoz/sukroz yüksek konsantrasyonda (10 g/L) olduğundan üst kısım da asit kalır.",
+  "x": {
+   "A": "Bu üst alkali/dip alkali reaksiyonudur.",
+   "C": "Bu üst alkali/dip asit reaksiyonudur.",
+   "D": "H2S siyahlık ile gösterilir, asit/asit reaksiyonu değildir.",
+   "E": "Üre hidrolizi TSİ'de değil üre besiyerinde değerlendirilir."
+  },
+  "p": 18,
+  "hl": "Glukoz ve laktoz veya sukroz fermente olmuşlar.",
+  "akilda": "TSİ A/A = glukoz + laktoz/sukroz fermentasyonu = koliformlar."
+ }
+]

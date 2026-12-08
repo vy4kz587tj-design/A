@@ -1,0 +1,36 @@
+feature,area,priority,original,clone,notes
+Profile picker at start,profiles,must,yes,no,S01
+Add and edit profiles with avatar,profiles,must,yes,no,S02
+Kids profile shows only 7+ titles,profiles,must,yes,no,maturity filter
+Hero billboard with play and more info,browse,must,yes,no,S03
+Horizontal title rows by genre,browse,must,yes,no,S03
+Top 10 row with big rank numbers,browse,should,yes,no,S03 S10
+Continue watching row with progress bar,browse,must,yes,no,F03
+Hover card with quick actions,browse,should,yes,no,S06
+Title details modal,details,must,yes,no,S05
+Season picker and episode list,details,must,yes,no,S05
+More like this,details,should,yes,no,S05 genre match
+Add to and remove from My List,my list,must,yes,no,F05
+My List page,my list,must,yes,no,S09
+Search by name genre and cast,search,must,yes,no,S08 Turkish-aware matching
+Series and Films pages,browse,should,yes,no,S04
+New and Popular page,browse,could,yes,no,S10
+Player play pause seek volume fullscreen,player,must,yes,no,S07
+Resume at saved position,player,must,yes,no,F03
+Skip intro button,player,should,yes,no,S07
+Next episode countdown,player,must,yes,no,F04
+Keyboard shortcuts in player,player,should,yes,no,space f m arrows
+Controls auto-hide,player,should,yes,no,S07
+Thumbs rating,details,could,yes,no,
+Match percentage,details,could,yes,no,derived not personalized
+Toast on list change,feedback,should,yes,no,
+Responsive layout on phones,all,must,yes,no,
+Persist state per profile,all,must,yes,no,local browser storage in the demo
+Licensed catalogue and artwork,content,skip,yes,no,licensed content; original fictional titles instead
+Netflix name logo and red brand,brand,skip,yes,no,owned by Netflix; own brand Perde instead
+Recommendation engine,personalization,skip,yes,no,needs real viewing data
+Plans and payments,billing,skip,yes,no,out of scope for the demo
+DRM and adaptive streaming,player,skip,yes,no,no real video
+Downloads and offline,player,skip,yes,no,mobile apps only
+TV and console apps,platforms,skip,yes,no,out of scope
+Profile lock with PIN,profiles,could,yes,no,

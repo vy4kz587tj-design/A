@@ -1,0 +1,25 @@
+# Large binary files (downloaded PDFs, generated images)
+books/
+fc/
+img/
+out/*.pdf
+out/split/
+qb/*.pdf
+qb/ocrb/
+qb/ocrc/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build logs
+out/*.log
+
+# Partial downloads
+*.part
+
+# Build index cache
+idx/
+
+# Slayt PDFleri (yerel kopya)
+slides/*.pdf

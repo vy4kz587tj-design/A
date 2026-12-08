@@ -1,0 +1,632 @@
+[
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "SİM besiyeri adındaki harfler slayta göre neyi ifade eder?",
+  "o": [
+   "Sulfide, Indole, Motility",
+   "Sitrat, İndol, Metil kırmızısı",
+   "Sukroz, İndol, Maltoz",
+   "Sulfide, İndol, Ornitin",
+   "Safra, İnositol, Mannitol"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 23: **SİM = Sulfide Indole Motility; MİO = Motility Indole Ornithine** besiyeri. Her ikisi de bakterilerin hareketli olup olmadığını test etmek için kullanılır.",
+  "x": {
+   "B": "Bunlar İMVİC'in parçalarıdır.",
+   "C": "Uyumsuzdur.",
+   "D": "Ornitin MİO'da yer alır.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 23,
+  "hl": "Sulfide Indole Motility",
+  "akilda": "SİM: sülfür-indol-hareket; MİO: hareket-indol-ornitin.",
+  "trap": "MİO'da O = ornitin; SİM'de S = sülfür. Harfleri karıştırma."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Üre besiyerinde pozitif sonuçta renk değişiminin nedeni slayta göre nedir?",
+  "o": [
+   "Glukoz fermentasyonu ile oluşan asit",
+   "Sitrat kullanımı ile oluşan alkali ürünler",
+   "H2S'nin demirle reaksiyonu",
+   "Üre hidrolizi ile açığa çıkan amonyak",
+   "Triptofandan indol oluşumu"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 24: Üre besiyeri pH nötr (= sarı) olacak şekilde hazırlanır. **Ekilen bakteri üreyi hidroliz ediyorsa açığa çıkan amonyaktan dolayı besiyerinin rengi pembeye döner.** Örnek: Klebsiella, Proteus.",
+  "x": {
+   "A": "Asit oluşumu TSİ/MR testlerinde değerlendirilir.",
+   "B": "Sitrat testinin mekanizmasıdır.",
+   "C": "TSİ'de siyahlaşmanın nedenidir.",
+   "E": "İndol testinin mekanizmasıdır."
+  },
+  "p": 24,
+  "hl": "açığa çıkan amonyaktan dolayı",
+  "akilda": "Üre (+): amonyak → sarıdan pembeye."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Üre besiyeri slayta göre hangi renkte (pH nötr) hazırlanır ve pozitif sonuçta hangi renge döner?",
+  "o": [
+   "Yeşil hazırlanır, maviye döner",
+   "Sarı hazırlanır, pembeye döner",
+   "Turuncu-kırmızı hazırlanır, sarıya döner",
+   "Pembe hazırlanır, sarıya döner",
+   "Mavi hazırlanır, yeşile döner"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 24: Üre besiyeri **pH nötr (= sarı)** olacak şekilde hazırlanır; bakteri üreyi hidroliz ederse açığa çıkan amonyak pH'yı yükseltir ve **besiyeri pembeye döner** (örn. Klebsiella, Proteus).",
+  "x": {
+   "A": "Sitrat besiyerinin renk değişimidir.",
+   "C": "TSİ'deki nötral kırmızısının asit tarafı ile karışır; üreyle ilgisi yoktur.",
+   "D": "Tersidir.",
+   "E": "Slaytla uyumsuzdur."
+  },
+  "p": 24,
+  "hl": "Besiyeri pH nötr (=sarı) olacak şekilde hazırlanır.",
+  "akilda": "Üre: sarı → pembe (amonyak).",
+  "trap": "Sitrat (yeşil→mavi) ile üre (sarı→pembe) karıştırılır; her ikisi de alkali yönde renk değişimidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre üre besiyerinde pozitif sonuç veren bakteriler hangileridir?",
+  "o": [
+   "Escherichia coli, Shigella",
+   "Salmonella, Citrobacter",
+   "Neisseria, Moraxella",
+   "Pseudomonas, Acinetobacter",
+   "Klebsiella, Proteus"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 24: Üre besiyerinde pozitif örnekler **Klebsiella ve Proteus**'tur. Proteus aynı zamanda swarming (slayt 9) ve laktoz negatifliği (slayt 5) ile tanınır.",
+  "x": {
+   "A": "Slaytta üre pozitif örneği değildir.",
+   "B": "Slaytta TSİ'de H2S örnekleridir.",
+   "C": "Gram negatif koklardır.",
+   "D": "Non-fermentatiflerdir; slaytta üre örneği değildir."
+  },
+  "p": 24,
+  "hl": "Örn; Klebsiella, Proteus",
+  "akilda": "Üre (+): Klebsiella, Proteus."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Swarming hareketi gösteren ve MacConkey'de şeffaf koloni yapan bir izolatın üre besiyerinde beklenen sonucu slayta göre hangisidir?",
+  "o": [
+   "Üreyi hidroliz etmez, besiyeri sarı kalır",
+   "Besiyeri maviye döner",
+   "Üreyi hidroliz eder, besiyeri pembeye döner",
+   "Besiyeri yeşil kalır",
+   "Dipte siyah çökelti oluşur"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Swarming + laktoz negatif (şeffaf koloni) = **Proteus** (slayt 5, 9). Slayt 24'te üre besiyerinde **bakterilerin üreyi hidrolize etme yetenekleri araştırılır**; Proteus pozitif örnektir, amonyak nedeniyle besiyeri sarıdan pembeye döner.",
+  "x": {
+   "A": "Proteus slaytta üre pozitif örneğidir.",
+   "B": "Mavi renk sitrat testine aittir.",
+   "D": "Yeşil sitrat besiyerinin nötr rengidir.",
+   "E": "Siyahlık TSİ'de H2S göstergesidir."
+  },
+  "p": 24,
+  "hl": "Bakterilerin üreyi hidrolize etme yetenekleri araştırılır.",
+  "akilda": "Proteus: swarming + laktoz (-) + üre (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Pseudomonas aeruginosa'nın TSİ besiyerinde renk değişikliği yapmamasının nedeni slayta göre nedir?",
+  "o": [
+   "H2S oluşturması",
+   "Non-fermentatif gram negatif bir bakteri olması",
+   "Laktozu fermente etmesi",
+   "Hareketsiz olması",
+   "Oksidaz negatif olması"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 25: P. aeruginosa **non-fermentatif gram negatif bir bakteri olduğu için TSİ besiyerinin renginde değişiklik yapmaz.** Slayt 18'deki karşılığı üst alkali / dip alkali reaksiyonudur.",
+  "x": {
+   "A": "H2S siyahlık yapar, renk değişikliği demektir.",
+   "C": "Laktoz fermentasyonu üst kısmı asit yapar.",
+   "D": "P. aeruginosa hareketlidir.",
+   "E": "P. aeruginosa oksidaz pozitiftir."
+  },
+  "p": 25,
+  "hl": "TSİ\nbesiyerinin renginde değişiklik yapmaz.",
+  "akilda": "P. aeruginosa: non-fermentatif → TSİ değişmez (K/K)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Pseudomonas aeruginosa kolonilerine mavi-yeşil rengi veren pigmentler slayta göre hangileridir?",
+  "o": [
+   "Eosin ve metilen mavisi",
+   "Nötral kırmızısı",
+   "Bromtimol mavisi",
+   "Kristal viyole",
+   "Piyosiyanin ve piyoverdin"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 25: P. aeruginosa **piyosiyanin, piyoverdin pigmentleri ile mavi-yeşil renkli koloni** oluşturur. Ayrıca meyvemsi kokusu, oksidaz pozitifliği ve hareketliliği ile tanınır.",
+  "x": {
+   "A": "EMB agarın boyalarıdır.",
+   "B": "MacConkey/TSİ indikatörüdür.",
+   "C": "Sitrat besiyerinin indikatörüdür.",
+   "D": "MacConkey'nin inhibitörüdür."
+  },
+  "p": 25,
+  "hl": "Piyosiyanin, piyoverdin pigmentleri",
+  "akilda": "P. aeruginosa: piyosiyanin + piyoverdin → mavi-yeşil koloni."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Besiyerinde ürediğinde özel (meyvemsi) kokusu ile ayırt edilen bakteri slayta göre hangisidir?",
+  "o": [
+   "Proteus",
+   "Klebsiella",
+   "Pseudomonas aeruginosa",
+   "Escherichia coli",
+   "Moraxella"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 25: P. aeruginosa **besiyerinde ürediğinde özel (meyvemsi) kokusu ile ayırt edilir.** Diğer ayırt edici özellikleri: mavi-yeşil pigment, oksidaz pozitifliği, hareketlilik ve TSİ'de değişiklik yapmaması.",
+  "x": {
+   "A": "Swarming ile tanınır.",
+   "B": "Mukoid koloni ile tanınır.",
+   "D": "EMB'de metalik röfle ile tanınır.",
+   "E": "Hockey puck ile tanınır."
+  },
+  "p": 25,
+  "hl": "özel (meyvemsi) kokusu",
+  "akilda": "Meyvemsi koku = P. aeruginosa."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Pseudomonas aeruginosa için slayttaki ifadelerden hangisi yanlıştır?",
+  "o": [
+   "Oksidaz negatiftir",
+   "Non-fermentatif gram negatif bakteridir",
+   "Hareketlidir",
+   "Meyvemsi kokusu ile ayırt edilir",
+   "Mavi-yeşil renkli koloni oluşturur"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 25'e göre P. aeruginosa **oksidaz pozitiftir**; non-fermentatif, hareketli, meyvemsi kokulu ve mavi-yeşil pigmentlidir. Dolayısıyla 'oksidaz negatiftir' ifadesi yanlıştır.",
+  "x": {
+   "B": "Doğrudur (slayt 25).",
+   "C": "Doğrudur (slayt 25).",
+   "D": "Doğrudur.",
+   "E": "Doğrudur; piyosiyanin ve piyoverdin nedeniyle."
+  },
+  "p": 25,
+  "hl": "Oksidaz pozitiftir.",
+  "akilda": "P. aeruginosa: oksidaz (+), hareketli, non-fermentatif, mavi-yeşil, meyvemsi.",
+  "trap": "Enterobacterales'in çoğu oksidaz negatiftir; non-fermentatif P. aeruginosa ise oksidaz pozitiftir. Bu fark ilk ayrım testidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Oksidaz pozitif, TSİ'de renk değişikliği yapmayan ve mavi-yeşil koloni oluşturan bir izolatın hareket özelliği slayta göre nasıldır?",
+  "o": [
+   "Hareketsizdir",
+   "Yalnızca swarming ile hareket eder",
+   "Sadece 25°C'de hareketlidir",
+   "Hareketlidir",
+   "Kayma (hockey puck) hareketi yapar"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Tanımlanan izolat **P. aeruginosa**'dır (oksidaz +, non-fermentatif, mavi-yeşil pigment). Slayt 25'e göre **hareketlidir.** SİM/MİO'da besiyerini bulandırması beklenir.",
+  "x": {
+   "A": "Slayt 25'te P. aeruginosa hareketli olarak verilmiştir.",
+   "B": "Swarming Proteus'a aittir.",
+   "C": "Slaytta böyle bir bilgi yoktur.",
+   "E": "Bu Moraxella kolonilerinin öze ile kaymasıdır."
+  },
+  "p": 25,
+  "hl": "Hareketlidir.",
+  "akilda": "P. aeruginosa hareketlidir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Haemophilus influenzae slayta göre hangi besiyerinde ürer?",
+  "o": [
+   "Kanlı agar ve EMB agarda",
+   "MacConkey agarda",
+   "Sadece çikolatamsı agarda",
+   "Thayer-Martin besiyerinde",
+   "Kanlı ve çikolatamsı besiyerinde aerop koşullarda"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae **sadece çikolatamsı agarda ürer**; üremesi için X ve V faktörüne gereksinim vardır. Kanlı agarda ancak S. aureus kolonilerinin çevresinde üreyebilir (satellit fenomeni).",
+  "x": {
+   "A": "E. coli, Klebsiella ve Proteus için verilmiştir.",
+   "B": "Enterikler için seçicidir.",
+   "D": "Neisseria için selektif besiyeridir.",
+   "E": "Moraxella için verilmiştir."
+  },
+  "p": 26,
+  "hl": "Sadece çikolatamsı agarda ürerler.",
+  "akilda": "H. influenzae: sadece çikolatamsı agar; X + V faktörü.",
+  "trap": "Kanlı agarda 'hiç üremez' değil; S. aureus kolonisinin çevresinde satellit üreme gösterir. Tek başına üretim için çikolatamsı agar gerekir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Haemophilus influenzae'nin üremesi için slayta göre hangi faktörler gereklidir?",
+  "o": [
+   "X ve V faktörü",
+   "Yalnızca X faktörü",
+   "Yalnızca V faktörü",
+   "%5-10 CO2 ve Thayer-Martin",
+   "Safra tuzları ve kristal viyole"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae'nin **üremeleri için X ve V faktörüne** gerek vardır. Bu nedenle sadece çikolatamsı agarda ürer ve zor üreyen gram negatif basil olarak sınıflanır.",
+  "x": {
+   "B": "Slaytta her ikisi de gerekli olarak verilmiştir.",
+   "C": "Slaytta her ikisi de gerekli olarak verilmiştir.",
+   "D": "Neisseria'nın koşuludur.",
+   "E": "MacConkey'nin inhibitörleridir."
+  },
+  "p": 26,
+  "hl": "X ve V faktörüne",
+  "akilda": "H. influenzae: X + V faktörü şart."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Haemophilus influenzae'nin kanlı agarda S. aureus kolonilerinin çevresinde üremesi slayta göre nasıl adlandırılır?",
+  "o": [
+   "Swarming",
+   "Hockey puck",
+   "Metalik röfle",
+   "Satellit fenomeni",
+   "Mukoid koloni"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae **S. aureus'un kanlı agarda üreyen kolonilerinin çevresinde üreyebilir (Satellit Fenomeni).** Bu, H. influenzae'nin büyüme faktörü gereksinimini yansıtır.",
+  "x": {
+   "A": "Proteus'un yayılma hareketidir.",
+   "B": "Moraxella kolonilerinin kaymasıdır.",
+   "C": "E. coli'nin EMB görünümüdür.",
+   "E": "Klebsiella görünümüdür."
+  },
+  "p": 26,
+  "hl": "Satellit Fenomeni",
+  "akilda": "Satellit = H. influenzae, S. aureus kolonisi çevresinde (kanlı agar)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Haemophilus influenzae'nin mikroskopik görünümü slayta göre hangisidir?",
+  "o": [
+   "Kahve çekirdeği görünümünde gram negatif diplokok",
+   "Küçük kokobasil ya da pleomorfik çomak",
+   "Virgül şeklinde gram negatif basil",
+   "Gram negatif diplokok",
+   "Sporlu büyük basil"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae **hareketsiz, sporsuz, mikroskopide küçük kokobasil ya da pleomorfik çomak** görünümündedir.",
+  "x": {
+   "A": "Neisseria görünümüdür.",
+   "C": "Campylobacter için verilmiştir.",
+   "D": "Moraxella görünümüdür.",
+   "E": "H. influenzae sporsuzdur."
+  },
+  "p": 26,
+  "hl": "kokobasil ya da pleomorfik çomak",
+  "akilda": "H. influenzae: hareketsiz, sporsuz, kokobasil/pleomorfik."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Haemophilus influenzae için slaytta verilen bilgilerden hangisi yanlıştır?",
+  "o": [
+   "Oksidaz ve katalaz pozitiftir",
+   "Sadece çikolatamsı agarda ürer",
+   "Üremesi için X ve V faktörü gerekir",
+   "S. aureus kolonisi çevresinde üreyebilir",
+   "Hareketli ve sporludur"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae **hareketsiz, sporsuz**, küçük kokobasil/pleomorfik çomaktır; oksidaz ve katalaz pozitiftir; sadece çikolatamsı agarda ürer; X ve V faktörü gerektirir; satellit fenomeni gösterir.",
+  "x": {
+   "A": "Doğrudur (slayt 26).",
+   "B": "Doğrudur.",
+   "C": "Doğrudur.",
+   "D": "Doğrudur; satellit fenomeni."
+  },
+  "p": 26,
+  "hl": "Hareketsiz, sporsuz",
+  "akilda": "H. influenzae hareketsiz ve sporsuzdur."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre Haemophilus influenzae'nin oksidaz ve katalaz test sonuçları hangisidir?",
+  "o": [
+   "Oksidaz negatif, katalaz pozitif",
+   "Oksidaz pozitif, katalaz negatif",
+   "Oksidaz negatif, katalaz negatif",
+   "Oksidaz pozitif, katalaz pozitif",
+   "Testler değerlendirilemez"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 26: H. influenzae için **oksidaz ve katalaz pozitiftir.** Aynı ikili pozitiflik Neisseria (slayt 13) ve Moraxella'da (slayt 14) da vardır.",
+  "x": {
+   "A": "Bu Enterobacterales'in çoğu için geçerlidir.",
+   "B": "Slaytta katalaz pozitif olarak verilmiştir.",
+   "C": "Uyumsuzdur.",
+   "E": "Slaytta sonuçlar açıkça verilmiştir."
+  },
+  "p": 26,
+  "hl": "Oksidaz ve katalaz pozitiftir.",
+  "akilda": "H. influenzae: oksidaz (+), katalaz (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "MacConkey agarda şeffaf koloni oluşturan, TSİ'de üst alkali / dip asit ve siyahlaşma gösteren bir izolat için slayta göre en olası cins hangisidir?",
+  "o": [
+   "Shigella",
+   "Salmonella",
+   "Escherichia coli",
+   "Klebsiella",
+   "Pseudomonas aeruginosa"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: **laktoz kullanmayanlar şeffaf koloni** oluşturur (Salmonella, Shigella, Proteus). Slayt 18: üst alkali / dip asit + siyah = laktozu fermente etmeyen, H2S oluşturan **Salmonella**, Citrobacter. Her iki bulgu birlikte Salmonella'yı gösterir.",
+  "x": {
+   "A": "TSİ'de H2S oluşturmaz, siyahlık beklenmez.",
+   "C": "Laktoz pozitiftir; MacConkey'de pembe, TSİ'de A/A.",
+   "D": "Laktoz pozitiftir.",
+   "E": "TSİ'de değişiklik yapmaz (K/K)."
+  },
+  "p": 5,
+  "hl": "Laktoz kullanmayanlar ise şeffaf koloni oluştururlar.",
+  "akilda": "Laktoz (-) + K/A + siyah = Salmonella.",
+  "trap": "Shigella da laktoz negatif ve K/A'dır; ayırt edici olan H2S'ye bağlı siyahlıktır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "MacConkey'de şeffaf koloni, TSİ'de siyahlık olmadan üst alkali / dip asit ve SİM'de yalnızca ekim çizgisinde üreme gösteren izolat slayta göre hangisidir?",
+  "o": [
+   "Salmonella",
+   "Proteus",
+   "Escherichia coli",
+   "Klebsiella",
+   "Shigella"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Laktoz negatif (slayt 5), TSİ'de H2S'siz K/A (slayt 18: **Shigella türleri gibi laktozu fermente etmeyen bakteriler**) ve hareketsizlik (slayt 23: Klebsiella, Shigella) birlikte **Shigella**'yı gösterir.",
+  "x": {
+   "A": "H2S oluşturur, TSİ'de siyahlık beklenir.",
+   "B": "Swarming yapar, hareketlidir.",
+   "C": "Laktoz pozitif ve hareketlidir.",
+   "D": "Laktoz pozitiftir."
+  },
+  "p": 18,
+  "hl": "Shigella türleri gibi laktozu fermante etmeyen",
+  "akilda": "Shigella: laktoz (-), K/A (H2S yok), hareketsiz."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "EMB'de metalik röfle veren, TSİ'de gaz oluşturan bir izolatın SİM/MİO besiyerindeki görünümü slayta göre nasıldır?",
+  "o": [
+   "Yalnız ekim çizgisi üzerinde ürer",
+   "Besiyerini maviye çevirir",
+   "Besiyerini bulanıklaştırır (hareketli)",
+   "Besiyerini pembeye çevirir",
+   "Hiç üremez"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Metalik röfle (slayt 5, 7) ve TSİ'de gaz (slayt 18) **E. coli**'yi gösterir. Slayt 23'e göre **besiyerinin bulanıklaşması bakterinin hareketli (örn. E. coli)** olduğunu gösterir.",
+  "x": {
+   "A": "Hareketsiz bakteriler (Klebsiella, Shigella) için geçerlidir.",
+   "B": "Sitrat besiyerine aittir.",
+   "D": "Üre besiyerine aittir.",
+   "E": "E. coli bu besiyerinde ürer."
+  },
+  "p": 23,
+  "hl": "Besiyerinin bulanıklaşması bakterinin hareketli",
+  "akilda": "E. coli: metalik röfle, gaz, hareketli, indol (+), MR (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "EMB'de mukoid koloni yapan, hareketsiz ve üre pozitif bir izolatın metil kırmızısı testinde beklenen sonucu slayta göre hangisidir?",
+  "o": [
+   "Sarı renk (negatif)",
+   "Kırmızı renk (pozitif)",
+   "Mor renk",
+   "Mavi renk",
+   "Parlak kırmızı halka"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Mukoid koloni (slayt 8), hareketsizlik (slayt 23) ve üre pozitifliği (slayt 24) **Klebsiella**'yı gösterir. Slayt 20'ye göre MR testinde **sarı renk negatiftir (örn. Klebsiella pneumoniae).**",
+  "x": {
+   "B": "E. coli için beklenen sonuçtur.",
+   "C": "Oksidaz pozitifliğidir.",
+   "D": "Sitrat pozitifliğidir.",
+   "E": "İndol pozitifliğidir."
+  },
+  "p": 20,
+  "hl": "Klebsiella pneumoniae",
+  "akilda": "Klebsiella pneumoniae: MR (-) sarı, VP (+), sitrat (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Mukoid koloni yapan ve sitrat besiyerini maviye çeviren bir izolatın Voges-Proskauer testinde beklenen sonucu slayta göre hangisidir?",
+  "o": [
+   "Renk değişikliği olmaz (negatif)",
+   "1-2 dakikada üstte kırmızı halka",
+   "5-30 saniyede mor renk",
+   "Sarı renk",
+   "2-5 dakika içinde pembe-kırmızı renk (pozitif)"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Mukoid koloni (slayt 8) ve sitrat pozitifliği (slayt 22, K. pneumoniae) Klebsiella'yı gösterir. Slayt 21: VP'de **2-5 dakika içinde pembe-kırmızı renk oluşması pozitiftir; örn. Klebsiella, Enterobacter, Serratia.**",
+  "x": {
+   "A": "Klebsiella VP pozitif örneğidir.",
+   "B": "İndol testi pozitifliğidir.",
+   "C": "Oksidaz pozitifliğidir.",
+   "D": "MR negatifliğidir."
+  },
+  "p": 21,
+  "hl": "pembe-kırmızı renk oluşması",
+  "akilda": "Klebsiella: VP (+) pembe-kırmızı."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Üretral akıntıda PNL içinde kahve çekirdeği görünümlü gram negatif diplokoklar görülüyor; kültürde izolatın yalnız glikozu fermente ettiği saptanıyor. Slayta göre etken hangisidir?",
+  "o": [
+   "Neisseria meningitidis",
+   "Moraxella spp.",
+   "Neisseria gonorrhoeae",
+   "Haemophilus influenzae",
+   "Escherichia coli"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Neisseria PNL içinde/dışında kahve çekirdeği görünümlü gram negatif diplokoktur; oksidaz ve katalaz pozitiftir. **N. gonorrhoeae glikozu fermente ederken N. meningitidis hem glikoz hem maltozu** fermente eder. Yalnız glikoz → N. gonorrhoeae.",
+  "x": {
+   "A": "Glikozla birlikte maltozu da fermente eder.",
+   "B": "DNaz pozitiftir; slaytta karbonhidrat ayrımı verilmemiştir.",
+   "D": "Kokobasildir, diplokok değildir.",
+   "E": "Basildir."
+  },
+  "p": 13,
+  "hl": "Oksidaz ve katalaz testi pozitiftir.",
+  "akilda": "Yalnız glikoz = gonokok; glikoz + maltoz = meningokok."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Neisseria türlerinin üretilmesinde Thayer-Martin besiyerine alternatif olarak slaytta belirtilen besiyeri hangisidir?",
+  "o": [
+   "Çikolatamsı besiyeri",
+   "MacConkey agar",
+   "EMB agar",
+   "Sitrat agar",
+   "SS agar"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Neisseria için **Thayer-Martin besiyeri veya çikolatamsı besiyeri** kullanılır; %5-10 CO2'li ortamda, 37°C'de 48 saat inkübe edilir.",
+  "x": {
+   "B": "Enterikler içindir.",
+   "C": "Enterikler içindir.",
+   "D": "Biyokimyasal test besiyeridir.",
+   "E": "Salmonella-Shigella içindir."
+  },
+  "p": 13,
+  "hl": "Çikolatalamsı besiyerinde",
+  "akilda": "Neisseria: Thayer-Martin VEYA çikolatamsı agar."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki algoritmaya göre Neisseria spp.'yi tanımlayan test sonuçları hangisidir?",
+  "o": [
+   "DNaz testi pozitif",
+   "Oksidaz negatif, katalaz pozitif",
+   "Glikozu fermente etmeyen, oksidaz pozitif",
+   "Oksidaz ve katalaz testi pozitif",
+   "X ve V faktörü gereksinimi"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11'deki algoritmada gram negatif koklar: **Neisseria spp. (oksidaz ve katalaz testi +)** ve Moraxella spp. (DNaz testi +). Slayt 13'te de Neisseria için oksidaz ve katalaz pozitif denir.",
+  "x": {
+   "A": "Algoritmada DNaz pozitif kol Moraxella'dır.",
+   "B": "Enterobacterales'in çoğuna uyar.",
+   "C": "Non-fermentatif basillere uyar.",
+   "E": "Haemophilus özelliğidir."
+  },
+  "p": 13,
+  "hl": "Oksidaz ve katalaz testi pozitiftir.",
+  "akilda": "Neisseria: oksidaz + katalaz (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre Enterobacterales'in eski adı hangisidir?",
+  "o": [
+   "Vibrionaceae",
+   "Enterobacteriaceae",
+   "Pseudomonadaceae",
+   "Neisseriaceae",
+   "Pasteurellaceae"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11, 15 ve 16: **Enterobacterales (eski adı Enterobacteriaceae).** Slayt 16 başlığı da 'Enterobacteriaceae'nın yeni isimlendirmesi' ifadesini kullanır.",
+  "x": {
+   "A": "Slaytta Vibrio ailesi ayrı koldadır.",
+   "C": "Non-fermentatif bir ailedir.",
+   "D": "Gram negatif koklardır.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 15,
+  "hl": "ENTEROBACTERİALES\n(eski adı\nENTEROBACTERİACEAE)",
+  "akilda": "Enterobacterales = Enterobacteriaceae'nın yeni adı."
+ }
+]

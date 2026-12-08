@@ -1,0 +1,646 @@
+[
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Laboratuvar tanı slaytında gram negatif bakteriler gruplandırılırken 'virgül şeklindeki gram negatif basiller' başlığı altında hangi cins verilmiştir?",
+  "o": [
+   "Campylobacter spp.",
+   "Vibrio spp.",
+   "Haemophilus spp.",
+   "Pseudomonas spp.",
+   "Proteus spp."
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 2'de gram negatif bakteriler beş grupta verilmiştir: enterikler, non-fermentatifler, **virgül şeklindeki gram negatif basiller (Campylobacter spp.)**, oksidaz-pozitif fermenterler (Vibrio) ve zor üreyen basiller (Haemophilus). Virgül şekli ifadesi bu slaytta Campylobacter için kullanılmıştır.",
+  "x": {
+   "B": "Vibrio slaytta 'oksidaz-pozitif fermenterler' başlığında yer alır.",
+   "C": "Haemophilus 'zor üreyen gram negatif basiller' grubundadır.",
+   "D": "Pseudomonas non-fermentatif bakteriler içinde sayılır.",
+   "E": "Proteus enterik bakteriler (Enterobacteriaceae) içindedir."
+  },
+  "p": 2,
+  "hl": "Virgül şeklindeki gram negatif basiller: Campylobacter spp.",
+  "akilda": "Virgül şekilli gram negatif basil = Campylobacter; oksidaz-pozitif fermenter = Vibrio; zor üreyen = Haemophilus.",
+  "trap": "Vibrio da kıvrık/virgül görünümlü bilinir; ancak slaytta Vibrio 'oksidaz-pozitif fermenter' başlığıyla verilmiştir. Slayt sınıflamasına göre cevap Campylobacter'dir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki gram negatif bakteri sınıflamasında 'oksidaz-pozitif fermenterler' olarak tanımlanan cins hangisidir?",
+  "o": [
+   "Escherichia spp.",
+   "Campylobacter spp.",
+   "Acinetobacter spp.",
+   "Vibrio spp.",
+   "Haemophilus spp."
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 2'de **Vibrio spp. oksidaz-pozitif fermenter** olarak sınıflanır. Slayt 11 ve 15'teki algoritmada da fermentatif gram negatif basiller oksidaz testine göre ayrılır: oksidaz negatif kol Enterobacterales, oksidaz pozitif kol Vibrio ailesidir.",
+  "x": {
+   "A": "Escherichia bir enterik bakteridir; Enterobacterales'in çoğu oksidaz negatiftir.",
+   "B": "Campylobacter 'virgül şeklindeki gram negatif basiller' başlığıyla verilmiştir.",
+   "C": "Acinetobacter non-fermentatiftir.",
+   "E": "Haemophilus zor üreyen gram negatif basildir."
+  },
+  "p": 2,
+  "hl": "Oksidaz-pozitif fermenterler: Vibrio spp.",
+  "akilda": "Fermentatif + oksidaz (+) = Vibrio ailesi; fermentatif + oksidaz (-) = Enterobacterales.",
+  "trap": "Hem Enterobacterales hem Vibrio glikozu fermente eder; ikisini ayıran oksidaz testidir. Fermentatif + oksidaz pozitif = Vibrio."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta 'zor üreyen gram negatif basiller' grubunun örneği olarak hangi cins gösterilmiştir?",
+  "o": [
+   "Klebsiella spp.",
+   "Haemophilus spp.",
+   "Pseudomonas spp.",
+   "Vibrio spp.",
+   "Proteus spp."
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 2 ve 26'da **Haemophilus spp. zor üreyen gram negatif basil** olarak verilmiştir. H. influenzae yalnızca çikolatamsı agarda ürer ve X ile V faktörüne gereksinim duyar; bu nedenle 'zor üreyen' grubundadır.",
+  "x": {
+   "A": "Klebsiella kanlı ve EMB agarda kolayca üreyen bir enterik bakteridir.",
+   "C": "Pseudomonas non-fermentatif olup rutin besiyerlerinde kolay ürer.",
+   "D": "Vibrio oksidaz-pozitif fermenter grubundadır.",
+   "E": "Proteus kanlı ve EMB'de ürer, swarming yapar."
+  },
+  "p": 2,
+  "hl": "Zor üreyen gram negatif basiller: Haemophilus spp.",
+  "akilda": "Zor üreyen gram negatif basil: Haemophilus — sadece çikolatamsı agar, X + V faktörü.",
+  "trap": "Slayt 11'deki 'yavaş üreyen' grup (Brucella, Bordetella, Legionella, Francisella) ile slayt 2'deki 'zor üreyen' başlığını karıştırma; slayt 2'de zor üreyen örnek Haemophilus'tur."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta besiyerleri sınıflandırılırken 'genel üretici besiyerleri' için verilen örnekler hangileridir?",
+  "o": [
+   "EMB ve MacConkey agar",
+   "SS agar ve TSİ agar",
+   "Sitrat agar ve üre agar",
+   "Thayer-Martin ve MacConkey agar",
+   "Kanlı agar ve çikolatamsı agar"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 3'e göre üç grup vardır: **genel üretici (kanlı agar, çikolatamsı agar)**, seçici (EMB, MacConkey) ve yüksek düzeyde seçici / seçici-ayırt edici (SS, TSİ, sitrat, üre agar). Genel üretici besiyerleri ayrım yapmadan pek çok bakterinin üremesine izin verir.",
+  "x": {
+   "A": "EMB ve MacConkey slaytta 'seçici besiyerleri' olarak verilmiştir.",
+   "B": "Bunlar 'yüksek düzeyde seçici (seçici-ayırt edici)' grupta sayılmıştır.",
+   "C": "Bunlar da yüksek düzeyde seçici-ayırt edici grupta yer alır.",
+   "D": "Thayer-Martin Neisseria için özel (selektif) besiyeridir; MacConkey seçicidir."
+  },
+  "p": 3,
+  "hl": "Kanlı agar, Çikolatamsı agar",
+  "akilda": "Genel üretici: kanlı + çikolatamsı; seçici: EMB + MacConkey; seçici-ayırt edici: SS, TSİ, sitrat, üre.",
+  "trap": "Çikolatamsı agar zor üreyen bakteriler için kullanıldığından 'özel' sanılabilir; slaytta genel üretici besiyeri olarak geçer."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki sınıflamaya göre aşağıdakilerden hangisi 'seçici besiyerleri' grubunda yer alır?",
+  "o": [
+   "Kanlı agar",
+   "Çikolatamsı agar",
+   "EMB agar",
+   "Üre agar",
+   "TSİ agar"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 3'te **seçici besiyerleri EMB ve MacConkey agar** olarak verilmiştir. Slayt 4'e göre bu besiyerleri gram negatif bakteriler için seçicidir; içerdikleri boyalar/safra tuzları gram pozitifleri ve mayaları baskılar.",
+  "x": {
+   "A": "Kanlı agar genel üretici besiyeridir.",
+   "B": "Çikolatamsı agar genel üretici besiyeridir.",
+   "D": "Üre agar 'yüksek düzeyde seçici (seçici-ayırt edici)' grupta yer alır.",
+   "E": "TSİ agar 'yüksek düzeyde seçici (seçici-ayırt edici)' grupta yer alır."
+  },
+  "p": 3,
+  "hl": "EMB, MacConkey agar",
+  "akilda": "Seçici besiyerleri: EMB ve MacConkey — gram negatifler için seçici."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta 'yüksek düzeyde seçici (seçici-ayırt edici) besiyerleri' arasında sayılan ilk besiyeri hangisidir?",
+  "o": [
+   "Kanlı agar",
+   "Salmonella-Shigella (SS) agar",
+   "MacConkey agar",
+   "Çikolatamsı agar",
+   "EMB agar"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 3'te yüksek düzeyde seçici (seçici-ayırt edici) besiyerleri şöyle sıralanır: **Salmonella-Shigella (SS) agar**, TSİ agar, sitrat agar, üre agar. Bu grup hem seçici hem ayırt edici özellik taşır.",
+  "x": {
+   "A": "Genel üretici besiyeridir.",
+   "C": "Seçici besiyeri grubundadır.",
+   "D": "Genel üretici besiyeridir.",
+   "E": "Seçici besiyeri grubundadır."
+  },
+  "p": 3,
+  "hl": "Salmonella-Shigella (SS) agar",
+  "akilda": "Yüksek düzeyde seçici-ayırt edici: SS agar, TSİ, sitrat, üre.",
+  "trap": "MacConkey ve EMB de 'seçici' olup laktoz ayrımı yapar; fakat slayt bunları 'seçici' başlığında, SS'yi 'yüksek düzeyde seçici' başlığında vermiştir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "MacConkey agarda gram pozitif bakterilerin ve mayaların üremesini engelleyen bileşenler slayta göre hangileridir?",
+  "o": [
+   "Eosin ve metilen mavisi",
+   "Nötral kırmızısı ve laktoz",
+   "Ferröz sülfat ve sukroz",
+   "Bromtimol mavisi ve sitrat",
+   "Kristal viyole ve safra tuzları"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 4: **MacConkey agarın içerisindeki kristal viyole ve safra tuzları** ile EMB agarın içerisindeki eosin ve metilen mavisi gram pozitif bakterilerin ve mayaların üremesine izin vermez. Bu sayede her iki besiyeri gram negatifler için seçicidir.",
+  "x": {
+   "A": "Bunlar EMB agarın içindeki inhibitör boyalardır.",
+   "B": "Nötral kırmızısı indikatör, laktoz substrattır; inhibitör değildir.",
+   "C": "Bunlar TSİ besiyerinin bileşenleridir.",
+   "D": "Bunlar sitrat besiyerinin bileşenleridir."
+  },
+  "p": 4,
+  "hl": "kristal viyole ve safra tuzları",
+  "akilda": "MacConkey = kristal viyole + safra tuzu (seçicilik) + nötral kırmızısı (indikatör).",
+  "trap": "MacConkey'de nötral kırmızısı da vardır ama görevi indikatörlüktür (laktoz pozitif koloniyi pembe yapar), inhibisyon değil."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "EMB agarın gram negatif bakteriler için seçici olmasını sağlayan bileşenler hangileridir?",
+  "o": [
+   "Kristal viyole ve safra tuzları",
+   "Tetrametil fenilendiamin",
+   "Eosin ve metilen mavisi",
+   "Kovaks ayıracı",
+   "Alfa naftol ve KOH"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "EMB = **Eosin Metilen Blue**. Slayt 4'e göre EMB agarın içerisindeki **eosin ve metilen mavisi** gram pozitif bakterilerin ve mayaların üremesine izin vermez; böylece besiyeri gram negatifler için seçici hâle gelir.",
+  "x": {
+   "A": "Bunlar MacConkey agarın inhibitörleridir.",
+   "B": "Bu oksidaz ayıracıdır.",
+   "D": "Kovaks ayıracı indol testinde kullanılır.",
+   "E": "Bunlar Voges-Proskauer testinin ayıraçlarıdır."
+  },
+  "p": 4,
+  "hl": "eosin ve metilen mavisi gram pozitif",
+  "akilda": "EMB: eosin + metilen mavisi → gram pozitif ve maya üremez.",
+  "trap": "Adı zaten cevabı veriyor: E-M-B = Eosin-Metilen-Blue (mavi)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "MacConkey ve EMB agardaki inhibitör maddeler slayta göre hangi mikroorganizmaların üremesine izin vermez?",
+  "o": [
+   "Gram pozitif bakteriler ve mayalar",
+   "Laktoz kullanan gram negatif çomaklar",
+   "Laktoz kullanmayan gram negatif çomaklar",
+   "Tüm gram negatif basiller",
+   "Yalnızca Proteus türleri"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 4: MacConkey'deki kristal viyole-safra tuzları ve EMB'deki eosin-metilen mavisi **gram pozitif bakterilerin ve mayaların** üremesine izin vermez. Bu nedenle her ikisi de gram negatif bakteriler için seçici besiyeridir.",
+  "x": {
+   "B": "Bunlar bu besiyerlerinde ürer ve renkli koloni verir.",
+   "C": "Bunlar da ürer, şeffaf koloni oluşturur.",
+   "D": "Besiyerleri gram negatifler için seçicidir; onları değil gram pozitifleri baskılar.",
+   "E": "Proteus EMB'de ürer (slayt 9)."
+  },
+  "p": 4,
+  "hl": "bakterilerin ve mayaların üremesine izin vermez",
+  "akilda": "MacConkey/EMB: gram negatif ürer; gram pozitif ve maya üremez.",
+  "trap": "'Seçici' kelimesi seçilen grubun ürediğini, diğerlerinin baskılandığını anlatır. Seçilen = gram negatif; baskılanan = gram pozitif + maya."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Laktoz kullanan gram negatif çomakların MacConkey agarda pembe koloni oluşturmasından sorumlu indikatör madde hangisidir?",
+  "o": [
+   "Bromtimol mavisi",
+   "Metil kırmızısı",
+   "Metilen mavisi",
+   "Nötral kırmızısı",
+   "Kristal viyole"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Laktoz kullanan gram negatif çomaklar **MacConkey besiyeri içerisindeki indikatör madde olan nötral kırmızısı nedeniyle pembe koloni** oluşturur. Laktoz fermentasyonu ile oluşan asit indikatörün rengini değiştirir. Aynı indikatör TSİ besiyerinde de bulunur (slayt 17).",
+  "x": {
+   "A": "Sitrat besiyerinin pH indikatörüdür.",
+   "B": "MR testinde tüpe eklenen ayıraçtır.",
+   "C": "EMB'nin inhibitör boyasıdır.",
+   "E": "MacConkey'nin inhibitör boyasıdır, indikatör değildir."
+  },
+  "p": 5,
+  "hl": "nötral kırmızısı nedeniyle",
+  "akilda": "MacConkey indikatörü = nötral kırmızısı → laktoz (+) pembe koloni.",
+  "trap": "Kristal viyole de MacConkey içindedir ama görevi gram pozitifleri baskılamaktır; renk indikatörü nötral kırmızısıdır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Laktoz kullanan gram negatif çomakların EMB besiyerindeki koloni görünümü slayta göre nasıldır?",
+  "o": [
+   "Pembe koloni",
+   "Şeffaf koloni",
+   "Yeşil-siyah metalik renkli koloni",
+   "Mavi-yeşil pigmentli koloni",
+   "Siyah merkezli koloni"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Laktoz kullanan gram negatif çomaklar MacConkey'de pembe, **EMB besiyerinde yeşil-siyah metalik renkli koloni** oluşturur (örn. Escherichia, Klebsiella, Enterobacter). Laktoz kullanmayanlar her iki besiyerinde şeffaf koloni yapar.",
+  "x": {
+   "A": "Pembe koloni MacConkey'de laktoz pozitif bakterilerin görünümüdür.",
+   "B": "Şeffaf koloni laktoz kullanmayanların görünümüdür.",
+   "D": "Bu P. aeruginosa'nın piyosiyanin-piyoverdin pigmentlerine bağlıdır.",
+   "E": "Slaytta EMB'de laktoz pozitifler için tanımlanan renk bu değildir."
+  },
+  "p": 5,
+  "hl": "EMB besiyerinde yeşil-siyah metalik renkli koloni",
+  "akilda": "Laktoz (+): MacConkey pembe, EMB yeşil-siyah metalik; laktoz (-): şeffaf.",
+  "trap": "MacConkey = pembe, EMB = yeşil-siyah metalik; ikisini karıştırma."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre aşağıdakilerden hangisi MacConkey/EMB agarda laktoz kullanan (renkli koloni yapan) gram negatif çomaklara örnektir?",
+  "o": [
+   "Klebsiella",
+   "Salmonella",
+   "Shigella",
+   "Proteus",
+   "Pseudomonas aeruginosa"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5'te laktoz kullanan gram negatif çomak örnekleri **Escherichia, Klebsiella, Enterobacter** olarak verilmiştir. Bunlar MacConkey'de pembe, EMB'de yeşil-siyah metalik koloni oluşturur. Laktoz kullanmayan örnekler ise Salmonella, Shigella ve Proteus'tur.",
+  "x": {
+   "B": "Salmonella laktoz kullanmaz, şeffaf koloni yapar.",
+   "C": "Shigella laktoz kullanmaz, şeffaf koloni yapar.",
+   "D": "Proteus laktoz kullanmaz, şeffaf koloni yapar.",
+   "E": "Non-fermentatiftir; laktozu fermente etmez."
+  },
+  "p": 5,
+  "hl": "Örn; Escherichia, Klebsiella, Enterobacter.",
+  "akilda": "Laktoz (+): Escherichia, Klebsiella, Enterobacter. Laktoz (-): Salmonella, Shigella, Proteus.",
+  "trap": "Proteus enterik olduğu hâlde laktoz negatiftir; 'enterik = laktoz pozitif' genellemesi yanlıştır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Gaita kültüründe MacConkey agarda şeffaf (renksiz) koloni oluşturan bir gram negatif çomak için slayta göre aşağıdakilerden hangisi en olasıdır?",
+  "o": [
+   "Escherichia coli",
+   "Klebsiella",
+   "Enterobacter",
+   "Shigella",
+   "Citrobacter"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: **Laktoz kullanmayanlar şeffaf koloni oluşturur; örn. Salmonella, Shigella, Proteus.** Laktozu fermente etmeyen bakteri asit oluşturmadığı için nötral kırmızısı rengini değiştirmez ve koloni renksiz kalır.",
+  "x": {
+   "A": "E. coli laktoz pozitif olup pembe koloni yapar.",
+   "B": "Klebsiella laktoz pozitiftir.",
+   "C": "Enterobacter laktoz pozitiftir.",
+   "E": "Slaytta MacConkey'de şeffaf koloni örneği olarak verilmemiştir."
+  },
+  "p": 5,
+  "hl": "Laktoz kullanmayanlar ise şeffaf koloni oluştururlar.",
+  "akilda": "Şeffaf koloni = laktoz (-) = Salmonella, Shigella, Proteus."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayta göre MacConkey/EMB besiyerlerinde yapılan laktoz ayrımı dışındaki 'diğer ayrım' hangi bakterinin tanımlanmasıdır?",
+  "o": [
+   "Klebsiella pneumoniae",
+   "Escherichia coli",
+   "Proteus mirabilis",
+   "Salmonella Typhi",
+   "Pseudomonas aeruginosa"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Bu besiyerlerinde yapılan bir diğer ayrım **E. coli tanımlamasıdır; E. coli metalik röfle veren koloniler oluşturur.** Slayt 7'de de E. coli'nin EMB'de metalik röfle verdiği gösterilmiştir.",
+  "x": {
+   "A": "Klebsiella mukoid koloniyle tanınır (slayt 8), metalik röfle ile değil.",
+   "C": "Proteus swarming hareketiyle tanınır (slayt 9).",
+   "D": "Salmonella şeffaf koloni yapar.",
+   "E": "Pigment ve meyvemsi koku ile tanınır."
+  },
+  "p": 5,
+  "hl": "E.coli metalik röfle veren koloniler oluşturur.",
+  "akilda": "EMB'de metalik röfle = E. coli.",
+  "trap": "Klebsiella ve Enterobacter de laktoz pozitif olup EMB'de renkli koloni yapar; fakat 'metalik röfle' tanımlayıcı olarak E. coli için verilmiştir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki besiyeri görselinde MacConkey/EMB için vurgulanan özellik hangisidir?",
+  "o": [
+   "Gram pozitif bakteriler için özeldir",
+   "Mayalar için özeldir",
+   "Anaerop bakteriler için özeldir",
+   "Mikobakteriler için özeldir",
+   "Gram negatif bakteriler için özeldir"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 6'da besiyeri görselinin altında **'Gram negatif bakteriler için özeldir'** ifadesi yer alır. Slayt 4'te de MacConkey/EMB'nin gram negatif bakteriler için seçici besiyerleri olduğu belirtilmiştir.",
+  "x": {
+   "A": "Bu besiyerleri gram pozitifleri baskılar.",
+   "B": "Mayaların üremesine izin vermez.",
+   "C": "Slaytta anaerop seçicilik söz konusu değildir.",
+   "D": "Slaytta yer almaz; besiyerleri gram negatiflere yöneliktir."
+  },
+  "p": 6,
+  "hl": "Gram negatif bakteriler için özeldir.",
+  "akilda": "MacConkey ve EMB gram negatif bakteriler için özeldir (seçicidir)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Kanlı agar ve EMB agarda üreyen, EMB'de metalik röfle veren bakteri slayta göre hangisidir?",
+  "o": [
+   "Klebsiella",
+   "Proteus",
+   "Haemophilus influenzae",
+   "Escherichia coli",
+   "Neisseria gonorrhoeae"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 7: **E. coli kanlı ve EMB'de ürer, EMB'de metalik röfle** verir. Slayt 8 Klebsiella'yı (mukoid koloni), slayt 9 Proteus'u (swarming) gösterir; üç bakteri de kanlı ve EMB'de ürer ama ayırt edici görünümleri farklıdır.",
+  "x": {
+   "A": "Klebsiella kanlı ve EMB'de ürer ama mukoid koloni ile tanınır.",
+   "B": "Proteus kanlı ve EMB'de ürer, swarming yapar.",
+   "C": "Sadece çikolatamsı agarda ürer.",
+   "E": "Thayer-Martin veya çikolatamsı besiyeri gerektirir."
+  },
+  "p": 7,
+  "hl": "E.coli kanlı ve EMB de ürer, EMB de metalik röfle;",
+  "akilda": "E. coli → EMB metalik röfle; Klebsiella → mukoid; Proteus → swarming.",
+  "trap": "Kanlı + EMB'de üreme üç bakteride de ortaktır; ayırt edici olan EMB'deki metalik röfledir."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Kanlı agar ve EMB'de üreyen, slaytta 'M koloni' örneğiyle gösterilen ve mukoid koloni yapan bakteri hangisidir?",
+  "o": [
+   "Escherichia coli",
+   "Klebsiella",
+   "Proteus",
+   "Salmonella",
+   "Moraxella"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 8: **Klebsiella kanlı ve EMB'de ürer, mukoid koloni yapar.** Slaytta koloni tipleri S (smooth), R (rough) ve M (mukoid) koloni olarak gösterilmiş; Klebsiella M koloni örneğidir.",
+  "x": {
+   "A": "E. coli EMB'de metalik röfle ile tanınır.",
+   "C": "Proteus swarming hareketi gösterir.",
+   "D": "Slaytta mukoid koloni örneği değildir.",
+   "E": "Moraxella 'hockey puck' koloni özelliğiyle tanınır."
+  },
+  "p": 8,
+  "hl": "Mukoid koloni yapar;",
+  "akilda": "Klebsiella = mukoid (M) koloni.",
+  "trap": "Neisseria kolonileri de 'bazen mukoid' olabilir (slayt 13), ancak kanlı + EMB'de üreyen mukoid enterik Klebsiella'dır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta Klebsiella görselinde gösterilen koloni tipleri aşağıdakilerden hangisinde doğru verilmiştir?",
+  "o": [
+   "Yalnızca S ve R koloni",
+   "Swarming, S ve R koloni",
+   "Metalik röfle ve M koloni",
+   "Hockey puck ve S koloni",
+   "S koloni, R koloni ve M koloni"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 8'de Klebsiella örneğinde üç koloni tipi gösterilmiştir: **S koloni, R koloni ve M koloni**. Klebsiella'nın tipik görünümü mukoid (M) kolonidir.",
+  "x": {
+   "A": "Slaytta ayrıca M (mukoid) koloni de gösterilmiştir.",
+   "B": "Swarming Proteus slaytında (slayt 9) verilmiştir.",
+   "C": "Metalik röfle E. coli'ye aittir.",
+   "D": "Hockey puck Moraxella'ya özgüdür."
+  },
+  "p": 8,
+  "hl": "S koloni R koloni",
+  "akilda": "Koloni tipleri: S (düzgün), R (pürüzlü), M (mukoid) — Klebsiella = M."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Kanlı agar ve EMB'de üreyen ve besiyeri yüzeyinde swarming hareketi gösteren bakteri hangisidir?",
+  "o": [
+   "Klebsiella",
+   "Escherichia coli",
+   "Proteus",
+   "Shigella",
+   "Moraxella"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 9: **Proteus kanlı ve EMB'de ürer, swarming hareketi** gösterir. Swarming, bakterinin besiyeri yüzeyinde dalga dalga yayılmasıdır. Proteus ayrıca laktoz negatif (slayt 5) ve üreyi hidrolize eden (slayt 24) bir bakteridir.",
+  "x": {
+   "A": "Klebsiella hareketsizdir ve mukoid koloni yapar.",
+   "B": "Metalik röfle ile tanınır.",
+   "D": "Slayt 23'e göre hareketsizdir.",
+   "E": "Kolonileri öze ile kayar (hockey puck); bu swarming değildir."
+  },
+  "p": 9,
+  "hl": "Swarming hareketi;",
+  "akilda": "Proteus = swarming + laktoz (-) + üre (+).",
+  "trap": "Moraxella'nın kolonilerinin öze ile kayması (hockey puck) bir koloni özelliğidir; aktif yayılma olan swarming ile karıştırılmamalıdır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta Escherichia coli, Klebsiella-Enterobacter-Serratia ve Citrobacter kolonilerinin farklı renklerle ayırt edildiği besiyeri hangisidir?",
+  "o": [
+   "Kromojenik agar",
+   "Kanlı agar",
+   "Thayer-Martin agar",
+   "Üre agar",
+   "Sitrat agar"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 10'da **kromojenik agar** üzerinde Escherichia coli, Klebsiella-Enterobacter-Serratia ve Citrobacter kolonileri ayrı ayrı gösterilmiştir. Kromojenik besiyerleri bakterilerin enzimlerine göre farklı renkte koloniler oluşturur.",
+  "x": {
+   "B": "Genel üretici besiyeridir; renkli ayrım sağlamaz.",
+   "C": "Neisseria için selektif besiyeridir.",
+   "D": "Üre hidrolizini gösterir; cins bazında renk ayrımı yapmaz.",
+   "E": "Sitrat kullanımını gösterir."
+  },
+  "p": 10,
+  "hl": "Kromojenik Agar",
+  "akilda": "Kromojenik agar: E. coli / Klebsiella-Enterobacter-Serratia / Citrobacter renkle ayrılır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki kromojenik agar örneğinde aynı grupta (benzer renkte) gösterilen bakteriler hangileridir?",
+  "o": [
+   "Salmonella, Shigella, Proteus",
+   "Brucella, Bordetella, Legionella",
+   "Neisseria, Moraxella, Haemophilus",
+   "Acinetobacter, Pseudomonas, Burkholderia",
+   "Klebsiella, Enterobacter, Serratia"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 10'da kromojenik agar üzerinde üç grup gösterilmiştir: Escherichia coli, **Klebsiella-Enterobacter-Serratia** ve Citrobacter. İlginç biçimde aynı üçlü (Klebsiella, Enterobacter, Serratia) slayt 21'de VP pozitif örnekleri olarak da geçer.",
+  "x": {
+   "A": "Bu üçlü slayt 5'te laktoz negatifler olarak verilmiştir.",
+   "B": "Bunlar yavaş üreyen gram negatiflerdir.",
+   "C": "Kromojenik agar örneğinde yer almazlar.",
+   "D": "Bunlar non-fermentatiflerdir."
+  },
+  "p": 10,
+  "hl": "Klebsiella, Enterobacter, Serratia",
+  "akilda": "Klebsiella-Enterobacter-Serratia: kromojenikte aynı grup, VP (+) üçlüsü.",
+  "trap": "Bu üçlüyü VP pozitif üçlüsü olarak da hatırla; iki farklı slaytta aynı grup karşına çıkar."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slaytta 'yavaş üreyen gram negatif bakteriler' arasında sayılmayan hangisidir?",
+  "o": [
+   "Brucella",
+   "Bordetella",
+   "Proteus",
+   "Legionella",
+   "Francisella"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: **Yavaş üreyen gram negatif bakteriler: Brucella, Bordetella, Legionella, Francisella** ve HACEK grubu. Proteus ise kanlı ve EMB'de kolay ürer, hatta swarming ile yüzeyi kaplar; yavaş üreyen değildir.",
+  "x": {
+   "A": "Slaytta yavaş üreyen gram negatifler arasında sayılmıştır.",
+   "B": "Slaytta yavaş üreyenler arasındadır.",
+   "D": "Slaytta yavaş üreyenler arasındadır.",
+   "E": "Slaytta yavaş üreyenler arasındadır."
+  },
+  "p": 11,
+  "hl": "Bordetalla, Legionella",
+  "akilda": "Yavaş üreyen gr (-): Brucella, Bordetella, Legionella, Francisella + HACEK."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "HACEK grubunun açılımında slayta göre aşağıdaki bakterilerden hangisi yer almaz?",
+  "o": [
+   "Klebsiella",
+   "Haemophilus",
+   "Aggregatibacter",
+   "Cardiobacterium",
+   "Eikenella"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: **HACEK grubu = Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella.** K harfi Kingella'ya aittir, Klebsiella'ya değil. HACEK grubu slaytta yavaş üreyen gram negatifler arasında verilmiştir.",
+  "x": {
+   "B": "HACEK'in H harfidir.",
+   "C": "HACEK'in A harfidir.",
+   "D": "HACEK'in C harfidir.",
+   "E": "HACEK'in E harfidir."
+  },
+  "p": 11,
+  "hl": "HACEK grubu",
+  "akilda": "HACEK: Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella.",
+  "trap": "K = Kingella; Klebsiella hızlı üreyen bir enterik bakteridir. Baş harf benzerliği tuzaktır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "HACEK grubundaki 'K' harfi slayta göre hangi bakteriyi ifade eder?",
+  "o": [
+   "Klebsiella",
+   "Kluyvera",
+   "Kocuria",
+   "Kingella",
+   "Kurthia"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11'de HACEK grubu açık olarak yazılmıştır: Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, **Kingella**. Grup yavaş üreyen gram negatifler içinde değerlendirilir.",
+  "x": {
+   "A": "Klebsiella HACEK grubunda değildir.",
+   "B": "Slaytta geçmez.",
+   "C": "Gram pozitiftir, slaytta geçmez.",
+   "E": "Slaytta yer almaz."
+  },
+  "p": 11,
+  "hl": "Kingella)",
+  "akilda": "HACEK'in K'sı = Kingella.",
+  "trap": "En çok yapılan hata K'yı Klebsiella sanmaktır."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "full",
+  "stem": "Slayttaki algoritmada gram negatif koklardan DNaz testi pozitifliği ile ayrılan cins hangisidir?",
+  "o": [
+   "Neisseria spp.",
+   "Moraxella spp.",
+   "Haemophilus spp.",
+   "Acinetobacter spp.",
+   "Vibrio spp."
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11'deki algoritmada gram negatif koklar, oksidaz ve katalaz testi pozitif olan Neisseria spp. ile **DNaz testi pozitif olan Moraxella spp.** olarak ayrılır. Slayt 14'te de Moraxella için 'oksidaz, katalaz ve DNaz testi pozitiftir' denir.",
+  "x": {
+   "A": "Neisseria oksidaz-katalaz pozitif koktur; algoritmada DNaz pozitif kol Moraxella'dır.",
+   "C": "Gram negatif kokobasildir, kok algoritmasında yer almaz.",
+   "D": "Algoritmada non-fermentatif basiller arasındadır.",
+   "E": "Fermentatif, oksidaz pozitif basildir."
+  },
+  "p": 11,
+  "hl": "Moraxella\nspp.\nDnaz testi",
+  "akilda": "Gram negatif kok: Neisseria (oksidaz/katalaz +) vs Moraxella (DNaz +).",
+  "trap": "Moraxella da oksidaz-katalaz pozitiftir; Neisseria'dan ayıran DNaz'dır."
+ }
+]
