@@ -143,6 +143,42 @@ class Book:
             c.showPage()
         c.setPageSize((W, H)); self.off = n
 
+    # ---------------------------------------------------- kart bölümü (SORULAR)
+    CTAG = {"tus": "TUS", "fakulte": "Komite", "banka": "Banka", "slayt": "Slayt"}
+    def cards_section(self, title, items, start=1):
+        """items: [q]; iki sütun kart, doğru şık işaretsiz (cevaplar en sonda). -> [(no,q)]"""
+        c = self.c; out = []; TEAL = (0.16, 0.45, 0.45)
+        def page():
+            self.new_page(header=False); c.setFillColorRGB(*NAVY); c.rect(0, H - 62, W, 62, stroke=0, fill=1)
+            c.setFillColorRGB(1, 1, 1); x = draw(c, M, H - 40, f"SORULAR – {title}", "LSB", 15)
+            c.setFillColorRGB(0.55, 0.85, 0.9); draw(c, x + 8, H - 40, f"{len(items)} soru", "LSB", 8)
+            c.setFillColorRGB(*INK); draw(c, M, H - 78, "Her soruda tek doğru cevap vardır. Önce kendin çöz; cevaplar ve açıklamalar kitabın en sonundaki CEVAP ANAHTARI'nda.", "LS", 7.4)
+            self.col = 0; self.y = H - 92
+        page(); y = [self.y, self.y]; col = 0
+        for i, q in enumerate(items):
+            n = start + i; tg = self.CTAG.get(q.get("tag", "slayt"), "Slayt"); pw = tw(tg, "LSB", 7) + 10
+            stem = wrap(f"{n}. {q['stem']}", "LSB", 8.8, CW - 16 - pw - 4)
+            opts = [wrap(f"{'ABCDE'[k]}) {o}", "LS", 8.2, CW - 22) for k, o in enumerate(q["o"][:5])]
+            h = 10 + 11.5 * len(stem) + 3 + sum(10.4 * len(o) for o in opts) + 8
+            if y[col] - h < BOT:
+                if col == 0: col = 1
+                else: page(); y = [self.y, self.y]; col = 0
+                if y[col] - h < BOT: page(); y = [self.y, self.y]; col = 0
+            x = M + col * (CW + GAP); top = y[col]
+            c.setStrokeColorRGB(0.78, 0.80, 0.86); c.setLineWidth(0.7); c.setFillColorRGB(1, 1, 1)
+            c.roundRect(x, top - h, CW, h, 5, stroke=1, fill=1)
+            c.setFillColorRGB(*TEAL); c.roundRect(x + 8, top - 18, pw, 11, 2.5, stroke=0, fill=1)
+            c.setFillColorRGB(1, 1, 1); draw(c, x + 13, top - 15.6, tg, "LSB", 7)
+            yy = top - 15.6; c.setFillColorRGB(*INK)
+            for k, ln in enumerate(stem):
+                draw(c, x + 8 + (pw + 4 if k == 0 else 0), yy, ln, "LSB", 8.8); yy -= 11.5
+            yy -= 1.5
+            for o in opts:
+                for k, ln in enumerate(o):
+                    draw(c, x + 10 + (0 if k == 0 else 11), yy, ln, "LS", 8.2); yy -= 10.4
+            y[col] = top - h - 7; out.append((n, q))
+        return out
+
     # ---------------------------------------------------- bölüm açılışı
     def section(self, title, count, desc, motto, sub=None, force=False):
         self.full_width_break(110, force)
@@ -351,16 +387,10 @@ def build(code):
                   MOTTO[k % len(MOTTO)], sub="SS'li · açıklamalı", force=(n == 0))
         for q in full[d]:
             n += 1; b.question(n, q, full=True)
-    # bölüm 2 — deneme
-    items = []; m = 0
-    first = True
-    for k, d in enumerate(decks):
-        if not prac[d]: continue
-        b.section(("DENEME – " if first else "") + DECKS[d][1], len(prac[d]), "Önce kendin çöz! Cevaplar ve açıklamalar kitabın en sonundaki CEVAP ANAHTARI'nda.",
-                  MOTTO[(k + 2) % len(MOTTO)], sub="cevap anahtarı sonda", force=first)
-        first = False
-        for q in prac[d]:
-            m += 1; b.question(m, q, full=False); items.append((m, q))
+    # bölüm 2 — deneme (kart formatı, cevap anahtarı sonda)
+    items = []
+    for d in decks:
+        if prac[d]: items += b.cards_section(DECKS[d][1], prac[d], start=len(items) + 1)
     if items: b.answer_key(items)
     b.save()
     print(f"{out}: {nf} full + {npr} deneme, {b.page} sayfa, {os.path.getsize(out)/1e6:.1f} MB")
