@@ -57,6 +57,10 @@ BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, 
 for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC"), ("mb_neisseria", "mbN"), ("mb_sporlu", "mbS")):
     BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json"])
 
+for _k in DECKS:
+    if _k.startswith("mb_") and _k not in BOOKS:
+        BOOKS[_k] = (_k, DECKS[_k][1], [_k], ["_yok_.json"] if _k == "mb_nonferm" else [f"{_k}_part*.json"])
+
 MOTTO = ["Bugün anlamadığın bir konu, yarın tekrar baktığında yerine oturacak. Kendine o zamanı tanı.",
          "Her doğru cevap bir tuğla; sınav günü duvar kendiliğinden yükselir.",
          "Yanlışların, bir sonraki doğrunun haritasıdır.",
