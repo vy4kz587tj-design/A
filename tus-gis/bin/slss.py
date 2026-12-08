@@ -120,7 +120,7 @@ RCOL = {"ozne": (215, 20, 20), "nesne": (25, 95, 230), "yuklem": (10, 25, 105)}
 
 def _rolelines(d, im, ws, s, segs, pad, u):
     """özne=kırmızı, nesne/tümleç=mavi, yüklem=lacivert; slaytta renkli (vurgulu) kelimeye çift çizgi"""
-    wd = max(8, int(9 * u)); px = im.load()
+    wd = max(11, int(13 * u)); px = im.load()
     def inside(w):
         cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
         return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in segs)
@@ -181,7 +181,7 @@ SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 def slide_full(deck, p, dpi=170):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f1.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f2.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -193,7 +193,7 @@ def slide_full(deck, p, dpi=170):
     ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
     for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
     im = ImageChops.multiply(im, ov); d = ImageDraw.Draw(im)
-    wd = max(6, int(7 * u)); k = 0
+    wd = max(9, int(11 * u)); k = 0
     for b in segs:
         x, y = b[0] - pad, b[3] + pad + 1.5 * u; L = b[2] + pad - x
         n = max(1, int(L / (80 * u)) + 1); st = L / n
@@ -206,7 +206,7 @@ def shot(deck, p, hl, dpi=230):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v15".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v16".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
