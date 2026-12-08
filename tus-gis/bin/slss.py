@@ -88,7 +88,7 @@ def shot(deck, p, hl, dpi=170):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v4".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v7".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]
@@ -126,10 +126,16 @@ def shot(deck, p, hl, dpi=170):
         for da in (0.45, -0.45):
             d.line([tx, ty, tx - ah * math.cos(a + da), ty - ah * math.sin(a + da)], fill=NAVY, width=aw)
         # kırp: ifade çevresi, en az %60 genişlik
-        cw = min(IW, max(x1 - x0 + 160 * u, IW * 0.62)); ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
+        cw = IW; ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
         cx = (min(x0, sx) + x1) / 2; cy = (min(y0, sy) + y1) / 2
         L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - ch / 2), IH - ch)
         im = im.crop((int(L), int(T), int(L + cw), int(T + ch)))
+    # siyah letterbox şeritlerini kırp (sütunun %85'i koyuysa şerit)
+    bw = im.convert("L").point(lambda v: 255 if v < 60 else 0)
+    cnt = bw.resize((im.width, 1), Image.BOX).tobytes(); a, b = 0, im.width
+    while a < b - 10 and max(cnt[a:a + 6]) > 216: a += 1
+    while b > a + 10 and max(cnt[max(0, b - 6):b]) > 216: b -= 1
+    if a > 0 or b < im.width: im = im.crop((a, 0, b, im.height))
     # beyaz kenarları kırp
     g = im.convert("L").point(lambda v: 255 if v < 235 else 0)
     bb = g.getbbox()
