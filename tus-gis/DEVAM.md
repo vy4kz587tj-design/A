@@ -192,3 +192,14 @@ Rickettsia ve Nocardia→mb_rickettsia, Borrelia ve Leptospira→mb_borrelia.
 mb_kivrik (çalışıyor) → mb_kucuk → mb_nonferm (sil+yeniden) → mb_anaerop → an_pankreas →
 an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenme →
 mb_salmonella/mb_enterik takviye. Anatomi+fizyoloji destelerinde bank tohumu (44-49 soru) hazır.
+
+## KESİNTİ — 9 Aralık 2026, 5 saatlik limit (reset 01:50 UTC)
+Kaldığı yer: `mb_kivrik`. part1.json yazıldı (60 full, sorunlu 0, commit'li).
+Kalan: part2–part5 (toplam hedef 170 full + 120 practice), slayt 17-80 aralığı.
+Limit açılınca ajana SendMessage ile devam ettir (yeni ajan açma, agentId oturumda kayıtlı);
+ajan ölmüşse aynı istemle yeni ajan aç ve part2'den başlat.
+Sonra sıra: mb_kucuk → mb_nonferm (dosyalar silindi, sıfırdan) → mb_anaerop → an_pankreas →
+an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenme → mb_salmonella/mb_enterik takviye.
+
+Kurulanlar: caveman Claude Code eklentisi (user scope, /caveman modları yeni oturumda aktif);
+ui-ux-pro-max becerisi `.claude/skills_pasif/` içinde (pasif).
