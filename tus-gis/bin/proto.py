@@ -22,6 +22,19 @@ INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
 DECKS = {
+ "an_agiz": ("ANATOMİ", "Ağız ve Tükürük Bezleri Anatomisi"),
+ "an_dil": ("ANATOMİ", "Dil ve Diş Anatomisi"),
+ "an_pharynx": ("ANATOMİ", "Pharynx ve Oesophagus Anatomisi"),
+ "an_karin": ("ANATOMİ", "Karın Kasları ve İnguinal Kanal"),
+ "an_mide": ("ANATOMİ", "Mide Anatomisi"),
+ "an_karaciger": ("ANATOMİ", "Karaciğer ve Safra Kesesi Anatomisi"),
+ "an_bagirsak": ("ANATOMİ", "Bağırsaklar Anatomisi"),
+ "bk_karb": ("BİYOKİMYA", "Karbonhidrat Metabolizması"),
+ "hi_tukpank": ("HİSTOLOJİ", "Tükürük Bezleri ve Pankreas Histolojisi"),
+ "hi_sindirim": ("HİSTOLOJİ", "Sindirim Sistemi Histolojisi"),
+ "hi_ozmide": ("HİSTOLOJİ", "Özefagus ve Mide Histolojisi"),
+ "hi_kcsafra": ("HİSTOLOJİ", "Karaciğer ve Safra Kesesi Histolojisi"),
+ "hi_gelisim": ("HİSTOLOJİ", "Sindirim Sisteminin Gelişimi"),
  "fz_beslenme": ("FİZYOLOJİ", "Beslenmenin Düzenlenmesi"),
  "fz_salgi": ("FİZYOLOJİ", "Sindirim Kanalının Salgı İşlevleri"),
  "fz_yapi": ("FİZYOLOJİ", "Sindirim Sisteminin Yapısı ve Organizasyonu"),
