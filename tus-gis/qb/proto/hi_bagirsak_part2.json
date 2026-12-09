@@ -336,5 +336,1097 @@
 "p": 34,
 "hl": "Periton, kolonu tümüyle kuşatmaz",
 "akilda": "Periton, kolonu tümüyle kuşatmaz"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Appendiksin slaytta verilen boyutları hangisidir?",
+"o": [
+"2-4 cm uzunluk",
+"25 cm uzunluk",
+"0,5-1,5 mm uzunluk",
+"7-10 cm uzunluk, 5-8 mm genişlik",
+"180 cm uzunluk"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Appendiks **7-10 cm uzunluğunda ve 5-8 mm genişliğinde** bir tüptür.",
+"x": {
+"A": "Anal kanal uzunluğu.",
+"B": "Duodenum uzunluğu.",
+"C": "Villus uzunluğu.",
+"E": "Kalın bağırsak uzunluğu."
+},
+"trap": "Ölçüleri anal kanalla (2-4 cm) karıştırma.",
+"p": 35,
+"hl": "7-10 cm uzunluğunda ve 5-8 mm",
+"akilda": "7-10 cm uzunluğunda ve 5-8 mm"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi appendiksi kalın bağırsağın diğer bölümlerinden ayıran özelliklerden biri değildir?",
+"o": [
+"Bağırsak bezlerinin daha az olması",
+"Tenya kolinin bulunmaması",
+"Lenfoid dokunun hakim olması",
+"Lenf folliküllerinin submukozaya uzanabilmesi",
+"Villusların bulunması"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Appendiksin ayırt edici özellikleri: **bezlerin daha az olması, tenya koli bulunmaması, lenfoid dokunun hakim olması**. Villus yoktur.",
+"x": {
+"A": "Ayırt edici özellik.",
+"B": "Ayırt edici özellik.",
+"C": "Ayırt edici özellik.",
+"D": "Slaytta appendiks için belirtilir."
+},
+"trap": "Appendiks kalın bağırsak yapısındadır; villus içermez.",
+"p": 35,
+"hl": "tenya kolinin bulunmaması",
+"akilda": "tenya kolinin bulunmaması"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Appendiks hangi yapının divertikülüdür?",
+"o": [
+"Çekum",
+"İleum",
+"Sigmoid kolon",
+"Rektum",
+"Duodenum"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Appendiks **çekumun bir divertikülü**dür; genel yapısı kalın bağırsağa benzer.",
+"x": {
+"B": "Slaytta çekumun divertikülü.",
+"C": "Slaytta çekum.",
+"D": "Slaytta çekum.",
+"E": "Slaytta çekum."
+},
+"trap": "İleum ile çekum komşudur; divertikül çekuma aittir.",
+"p": 35,
+"hl": "Çekumun bir divertikülü olan",
+"akilda": "Çekumun bir divertikülü olan"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Appendikste lamina propriadaki lenf folliküllerinin özelliği hangisidir?",
+"o": [
+"Yalnız villus tepelerinde bulunurlar",
+"Muskularis mukozayı delerek submukozaya kadar uzanabilirler",
+"Muskularis eksternanın dışına taşar, serozayı oluştururlar",
+"Hiç bulunmazlar",
+"Yalnız M hücresi içerirler"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Appendikste lamina propriadaki **lenf follikülleri muskularis mukozayı delerek submukozaya** kadar uzanabilir.",
+"x": {
+"A": "Appendikste villus yoktur.",
+"C": "Slaytta submukozaya kadar.",
+"D": "Lenfoid doku hakimdir.",
+"E": "Slaytta verilmez."
+},
+"trap": "Lenfoid doku hakimiyeti appendiksin tanı ipucudur.",
+"p": 36,
+"hl": "Lamina propriada bulunan lenf follikülleri muskularis mukozayı",
+"akilda": "Lamina propriada bulunan lenf follikülleri muskularis mukozayı"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "En uzun bağırsak bezleri hangi bölümde bulunur?",
+"o": [
+"Duodenum",
+"Jejunum",
+"Rektum",
+"Appendiks",
+"İleum"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**En uzun bağırsak bezleri rektumdadır** ve hemen hemen tümüyle goblet hücreleriyle döşelidir.",
+"x": {
+"A": "Brunner bezleri submukozal; slaytta en uzun bez rektumda.",
+"B": "Slaytta rektum.",
+"D": "Bezler daha azdır.",
+"E": "Slaytta rektum."
+},
+"trap": "Kalın bağırsakta kriptalar uzundur; en uzunu rektumdadır.",
+"p": 37,
+"hl": "En uzun bağırsak bezleri rektumdadır",
+"akilda": "En uzun bağırsak bezleri rektumdadır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Rektum bezlerinin epitel özelliği hangisidir?",
+"o": [
+"Paneth hücreleri hakimdir",
+"Çok katlı yassı epitel ile döşelidir",
+"M hücreleriyle döşelidir",
+"Hemen hemen tümüyle goblet hücreleriyle döşelidir",
+"Enteroendokrin hücreler hakimdir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Rektum bezleri **daha uzundur** ve **hemen hemen tümüyle goblet hücreleriyle** döşelidir.",
+"x": {
+"A": "Kalın bağırsakta Paneth yoktur.",
+"B": "Bu anal kanalın squamöz zonudur.",
+"C": "M hücreleri Peyer plaklarını örter.",
+"E": "Slaytta goblet."
+},
+"trap": "Goblet sayısı distale doğru artar ve rektumda zirve yapar.",
+"p": 37,
+"hl": "hemen hemen tümüyle goblet hücreleriyle döşelidir",
+"akilda": "hemen hemen tümüyle goblet hücreleriyle döşelidir"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Rektumda üstten alta doğru dış tabakada görülen değişiklik hangisidir?",
+"o": [
+"Adventisyanın yerini seroza alır",
+"Seroza kalınlaşarak tenya koli yapar",
+"Dış tabaka iskelet kasına dönüşür",
+"Değişiklik olmaz",
+"Serozanın yerini adventisya alır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Rektumda **üst kısımdan alta doğru serozanın yerini adventisya** alır.",
+"x": {
+"A": "Tersi doğrudur.",
+"B": "Tenya koli kas yapısıdır.",
+"C": "Slaytta yok.",
+"D": "Seroza yerini adventisyaya bırakır."
+},
+"trap": "Peritonsuz alanlarda en dış tabaka adventisyadır.",
+"p": 37,
+"hl": "Üst kısımdan alta doğru gittikçe, serozanın yerini adventisya",
+"akilda": "Üst kısımdan alta doğru gittikçe, serozanın yerini adventisya"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Rektumun kolondan farklı özellikleri arasında aşağıdakilerden hangisi yer almaz?",
+"o": [
+"Lenfoid dokunun daha fazla olması",
+"Bezlerin daha uzun olması",
+"Bezlerin hemen tümüyle goblet hücreleriyle döşeli olması",
+"Aşağı doğru serozanın yerini adventisyanın alması",
+"İçte sirküler dışta longitudinal düz kas tabakası olması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Rektumda **lenfoid doku daha azdır**.",
+"x": {
+"B": "Rektum özelliği.",
+"C": "Rektum özelliği.",
+"D": "Rektum özelliği.",
+"E": "Rektum özelliği."
+},
+"trap": "Lenfoid doku hakimiyeti appendiksin özelliğidir, rektumun değil.",
+"p": 37,
+"hl": "Lenfoid doku daha azdır",
+"akilda": "Lenfoid doku daha azdır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Rektum, anal kanal ve appendikste dış longitudinal kas tabakasının özelliği hangisidir?",
+"o": [
+"Üç banda ayrılarak tenya koli oluşturur",
+"Tek yapılıdır ve oldukça kalındır",
+"Hiç bulunmaz",
+"İskelet kasından oluşur",
+"Çok incedir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Rektum, anal kanal ve appendikste longitudinal tabaka tek yapılıdır ve oldukça kalındır**.",
+"x": {
+"A": "Çekum ve kolonda.",
+"C": "Tek yapılı ve kalındır.",
+"D": "Düz kastır.",
+"E": "Oldukça kalındır."
+},
+"trap": "Tenya koli yalnız çekum ve kolonda.",
+"p": 34,
+"hl": "Rektum, anal kanal ve appendikste longitudinal tabaka tek yapılıdır",
+"akilda": "Rektum, anal kanal ve appendikste longitudinal tabaka tek yapılıdır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanalla ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"7-10 cm uzunluğundadır",
+"Lümeni sürekli açıktır",
+"2-4 cm uzunluğundadır ve lümeni defekasyon sırasında açılır",
+"Tenya koli içerir",
+"Tüm epiteli tek katlı prizmatiktir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Anal kanal **2-4 cm** uzunluğundadır; **lümeni kapalıdır, defekasyon sırasında açılır**.",
+"x": {
+"A": "Appendiks uzunluğu.",
+"B": "Lümeni kapalıdır.",
+"D": "Anal kanalda tenya koli yoktur.",
+"E": "Üç farklı epitel zonu vardır."
+},
+"trap": "Uzunluk sorularında anal kanal en kısa bölümdür.",
+"p": 38,
+"hl": "2-4 cm uzunluğunda bir bölümdür",
+"akilda": "2-4 cm uzunluğunda bir bölümdür"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanaldaki 7-8 adet longitudinal mukoza kıvrımına ne ad verilir?",
+"o": [
+"Plika sirkülaris",
+"Tenya koli",
+"Kerckring valvülleri",
+"Kolumna analis (Morgagni kolonları)",
+"Peyer plakları"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Anal kanalda **7-8 longitudinal mukoza kıvrımı** vardır; bunlara **kolumna analis (Morgagni kolonları)** denir.",
+"x": {
+"A": "İnce bağırsak katlantısı.",
+"B": "Kas bandı.",
+"C": "Plika sirkülarisin diğer adı.",
+"E": "İleum lenfoid dokusu."
+},
+"trap": "Kerckring = plika sirkülaris; Morgagni = kolumna analis.",
+"p": 38,
+"hl": "7-8 tane longitudinal mukoza kıvrımı",
+"akilda": "7-8 tane longitudinal mukoza kıvrımı"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanalın üst 1/3'ünü oluşturan kolorektal zonun epiteli hangisidir?",
+"o": [
+"Çok katlı prizmatik epitel",
+"Çok katlı yassı epitel",
+"Değişici epitel",
+"Çok katlı keratinize yassı epitel",
+"Basit tek katlı prizmatik epitel"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kolorektal zon**, anal kanalın **üst 1/3'ü**dür ve **basit tek katlı prizmatik epitel** içerir.",
+"x": {
+"A": "Transizyonel zon.",
+"B": "Squamöz zon.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+},
+"trap": "Üst-orta-alt = tek katlı prizmatik – çok katlı prizmatik – çok katlı yassı.",
+"p": 39,
+"hl": "Kolorektal zon, anal kanalın 1/3 üst kısmıdır",
+"akilda": "Kolorektal zon, anal kanalın 1/3 üst kısmıdır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanalın orta 1/3'ünü oluşturan transizyonel zonda hangi epitel bulunur?",
+"o": [
+"Çok katlı prizmatik epitel",
+"Basit tek katlı prizmatik epitel",
+"Çok katlı yassı epitel",
+"Psödostratifiye silyalı epitel",
+"Tek katlı yassı epitel"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Anal transizyonel zon** orta 1/3'tür; tek katlı prizmatikten çok katlı yassıya **geçiş** bölgesidir ve **çok katlı prizmatik epitel** vardır.",
+"x": {
+"B": "Kolorektal zon.",
+"C": "Squamöz zon.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+},
+"trap": "Geçiş zonu = çok katlı prizmatik.",
+"p": 39,
+"hl": "Anal transizyonel zon, anal kanalın 1/3 orta kısmıdır",
+"akilda": "Anal transizyonel zon, anal kanalın 1/3 orta kısmıdır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanalın alt üçte birini oluşturan zon ve epiteli hangisinde doğru verilmiştir?",
+"o": [
+"Kolorektal zon – tek katlı prizmatik epitel",
+"Squamöz zon – çok katlı yassı epitel",
+"Transizyonel zon – çok katlı prizmatik epitel",
+"Squamöz zon – tek katlı prizmatik epitel",
+"Kolorektal zon – çok katlı yassı epitel"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Üçüncü zon **squamöz zon**dur; alt üçte birlik kısmı içerir ve **çok katlı yassı epitel** ile örtülüdür.",
+"x": {
+"A": "Üst 1/3.",
+"C": "Orta 1/3.",
+"D": "Epitel yanlış.",
+"E": "Eşleşme yanlış."
+},
+"trap": "Perianal deriyle devam eden epitel çok katlı yassıdır.",
+"p": 39,
+"hl": "Üçüncü zon ise squamöz zondur",
+"akilda": "Üçüncü zon ise squamöz zondur"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanal epitel zonlarının yukarıdan aşağıya sıralaması hangisidir?",
+"o": [
+"Squamöz – transizyonel – kolorektal",
+"Transizyonel – kolorektal – squamöz",
+"Kolorektal – anal transizyonel – squamöz",
+"Kolorektal – squamöz – transizyonel",
+"Squamöz – kolorektal – transizyonel"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Anal kanal epiteli üç zona ayrılır: **kolorektal (üst 1/3), anal transizyonel (orta 1/3), squamöz (alt 1/3)**.",
+"x": {
+"A": "Ters sıra.",
+"B": "Sıra yanlış.",
+"D": "Sıra yanlış.",
+"E": "Sıra yanlış."
+},
+"trap": "Geçiş zonu her zaman ortadadır.",
+"p": 39,
+"hl": "Epitel üç zona ayrılır",
+"akilda": "Epitel üç zona ayrılır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Anal kanalda zengin kan damarı pleksusu hangi tabakada bulunur?",
+"o": [
+"Muskularis mukoza",
+"Lamina propria epiteli",
+"İç ve dış kas tabakası arası",
+"Submukoza",
+"Seroza"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Anal kanalda **submukozada kan damarları zengin bir pleksus** yapar.",
+"x": {
+"A": "Slaytta submukoza.",
+"B": "Slaytta submukoza.",
+"C": "Orada myenterik pleksus bulunur.",
+"E": "Slaytta submukoza."
+},
+"trap": "Myenterik pleksus sinirseldir, kas tabakaları arasındadır.",
+"p": 40,
+"hl": "Submukozada kan damarları zengin bir pleksus yapar",
+"akilda": "Submukozada kan damarları zengin bir pleksus yapar"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Pektinat çizgiye göre hemoroidal venlerin dağılımı hangisinde doğru verilmiştir?",
+"o": [
+"Üstte eksternal, altta internal hemoroidal venler",
+"Her ikisi de pektinat çizginin üstünde",
+"Her ikisi de pektinat çizginin altında",
+"Pektinat çizgi ile ilişkili değildir",
+"Üstte internal, altta eksternal hemoroidal venler"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pektinat çizginin üstündeki internal**, **altındaki eksternal hemoroidal venleri** oluşturur; genişlemeleriyle hemoroid oluşur.",
+"x": {
+"A": "Tersi doğrudur.",
+"B": "Eksternal altında.",
+"C": "İnternal üstünde.",
+"D": "Slaytta pektinat çizgiye göre ayrılır."
+},
+"trap": "İnternal = yukarı, eksternal = aşağı.",
+"p": 40,
+"hl": "Pektinat çizginin üstündeki internal hemoroidal",
+"akilda": "Pektinat çizginin üstündeki internal hemoroidal"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "İç anal sfinkter hangi yapının kalınlaşmasıyla oluşur?",
+"o": [
+"İç sirküler düz kas tabakası",
+"Dış longitudinal kas tabakası",
+"İskelet kası",
+"Muskularis mukoza",
+"Tenya koli"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İçteki sirküler kas tabakası kalınlaşarak iç anal sfinkteri** yapar; longitudinal tabaka sfinkterin üzerini örter.",
+"x": {
+"B": "Sfinkterin üzerini örter.",
+"C": "Dış anal sfinkteri yapar.",
+"D": "Slaytta yok.",
+"E": "Anal kanalda yok."
+},
+"trap": "İç sfinkter düz kas, dış sfinkter iskelet kası.",
+"p": 40,
+"hl": "İçteki sirküler kas tabakası kalınlaşarak iç anal sfinkteri",
+"akilda": "İçteki sirküler kas tabakası kalınlaşarak iç anal sfinkteri"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Dış anal sfinkterin kas tipi hangisidir?",
+"o": [
+"Düz kas",
+"İskelet kası",
+"Kalp kası",
+"Miyoepitel",
+"Muskularis mukoza düz kası"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Dış anal sfinkter iskelet kasından** oluşur.",
+"x": {
+"A": "İç anal sfinkter.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+},
+"trap": "İstemli kontrol dış sfinkterle.",
+"p": 40,
+"hl": "Dış anal sfinkter ise iskelet kasından oluşur",
+"akilda": "Dış anal sfinkter ise iskelet kasından oluşur"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Hemoroid oluşumunun slayttaki histolojik temeli hangisidir?",
+"o": [
+"Kolumna analislerin atrofisi",
+"İç anal sfinkterin hipertrofisi",
+"Anal kanal submukozasındaki hemoroidal venlerin genişlemesi",
+"Peyer plaklarının büyümesi",
+"Tenya kolinin kısalması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Submukozadaki internal ve eksternal **hemoroidal venlerin genişlemesiyle hemoroid** oluşur.",
+"x": {
+"A": "Slaytta yok.",
+"B": "Slaytta yok.",
+"D": "İleum yapısı.",
+"E": "Slaytta yok."
+},
+"trap": "Damar pleksusu submukozadadır.",
+"p": 40,
+"hl": "Bunların genişlemesiyle hemoroid oluşur",
+"akilda": "Bunların genişlemesiyle hemoroid oluşur"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsak epitelini oluşturan hücreler hangisinde doğru verilmiştir?",
+"o": [
+"Çok katlı yassı epitel",
+"Paneth ve M hücreleri",
+"Tek katlı kübik epitel",
+"Çizgili kenarlı prizmatik hücreler ve aralarında goblet hücreleri",
+"Silyalı prizmatik hücreler"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsak epiteli **çizgili kenarlı prizmatik hücreler ve aralarındaki goblet** hücrelerinden oluşur.",
+"x": {
+"A": "Anal kanal alt zonu.",
+"B": "Kalın bağırsakta Paneth yok.",
+"C": "Slaytta prizmatik.",
+"E": "Slaytta çizgili kenarlı."
+},
+"trap": "Çizgili kenar = mikrovillus.",
+"p": 31,
+"hl": "Epitel çizgili kenarlı prizmatik hücreler ve aralarındaki",
+"akilda": "Epitel çizgili kenarlı prizmatik hücreler ve aralarındaki"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsakla ilgili aşağıdakilerden hangisi yanlıştır?",
+"o": [
+"Lieberkühn kriptaları daha uzun ve çoktur",
+"Lenfatik nodüller daha büyük ve çoktur",
+"Bezlerde goblet hücreleri daha çoktur",
+"Paneth hücreleri bulunmaz",
+"Submukozası ince bağırsaktan tamamen farklıdır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsakta **submukoza ince bağırsaktaki gibidir**.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru."
+},
+"trap": "Farklar mukozada, benzerlik submukozada.",
+"p": 31,
+"hl": "Submukoza ince bağırsaktaki gibidir",
+"akilda": "Submukoza ince bağırsaktaki gibidir"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsak görevleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Su, tuz, mineral ve vitamin emilimi yapar ve feçesi depolar",
+"Sindirimin tamamlandığı yerdir",
+"Brunner bezleriyle alkalen salgı yapar",
+"Paneth hücreleriyle antibakteriyel savunma yapar",
+"Kerckring valvülleriyle yüzeyi 3 kat artırır"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsak **su, tuz, mineral ve vitaminleri** emer, **mukus salgılar** ve **feçesin depolanmasını** sağlar.",
+"x": {
+"B": "İnce bağırsağın özelliği.",
+"C": "Duodenum.",
+"D": "Kalın bağırsakta Paneth yok.",
+"E": "Kalın bağırsakta plika yok."
+},
+"trap": "Sindirim ince bağırsakta tamamlanır.",
+"p": 29,
+"hl": "Feçesin depolanmasını sağlar",
+"akilda": "Feçesin depolanmasını sağlar"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Slayta göre kalın bağırsakta ince bağırsaktaki gibi yapı özelleşmelerinin tekrar görüldüğü bölüm hangisidir?",
+"o": [
+"Çekum",
+"Rektum",
+"Transvers kolon",
+"Appendiks",
+"Sigmoid kolon"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **rektumda tekrar ince bağırsaktaki gibi** yapı özelleşmeleri görülür.",
+"x": {
+"A": "Slaytta rektum.",
+"C": "Slaytta rektum.",
+"D": "Slaytta rektum.",
+"E": "Slaytta rektum."
+},
+"trap": "Rektumda tenya koli de bulunmaz.",
+"p": 30,
+"hl": "Rektumda tekrar ince bağırsaktaki gibi yapı",
+"akilda": "Rektumda tekrar ince bağırsaktaki gibi yapı"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Jejunum ile ilgili aşağıdakilerden hangisi yanlıştır?",
+"o": [
+"Villusları parmak şeklindedir",
+"Goblet hücre sayısı artmıştır",
+"Villusları yaprak şeklinde ve dallıdır",
+"Salgılama ve emilim için en geniş luminal yüzeye sahiptir",
+"İleuma göre daha kalın duvar ve daha geniş lümen"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Jejunumda villuslar **parmak şeklindedir**; yaprak şekli **duodenuma** aittir.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"trap": "Duodenum dışında villuslar parmak şeklindedir.",
+"p": 25,
+"hl": "Goblet hücrelerinin sayısı artmıştır",
+"akilda": "Goblet hücrelerinin sayısı artmıştır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Duodenumla ilgili aşağıdakilerden hangisi yanlıştır?",
+"o": [
+"Villuslar yaprak şeklindedir",
+"Submukozada Brunner bezleri bulunur",
+"Brunner bezi salgısının pH'sı 8,8-9,3'tür",
+"Submukozasında Peyer plakları en belirgin özelliktir",
+"Safra kesesi ve pankreas kanalları açılır"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Peyer plakları **ileumun** en belirgin özelliğidir; duodenumda **Brunner bezleri** bulunur.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"C": "Doğru.",
+"E": "Doğru."
+},
+"trap": "Submukozal yapı: duodenum bez, ileum lenfoid.",
+"p": 24,
+"hl": "Villuslar yaprak şeklindedir",
+"akilda": "Villuslar yaprak şeklindedir"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "M hücrelerinin antijeni taşıdığı lenfoid hücreler sonrasında nereye göç eder?",
+"o": [
+"Bağırsak lümenine",
+"Brunner bezlerine",
+"Villus tepesindeki lakteallere",
+"Kalın bağırsak serozasına",
+"İmmünolojik cevabın başladığı lenfoid sistem nodüllerine"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Antijenler lenfoid hücrelere taşınır, sonra **yabancı antijenlere immünolojik cevapların başladığı lenfoid sistem nodüllerine** göç ederler.",
+"x": {
+"A": "Slaytta lenfoid sistem nodülleri.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+},
+"trap": "M hücresi kendisi antijen sunmaz, taşır.",
+"p": 22,
+"hl": "yabancı antijenlere immünolojik",
+"akilda": "yabancı antijenlere immünolojik"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Bağırsakların immünolojik sisteminde görev alan, Peyer plağı üzerindeki özelleşmiş epitel hücresi hangisidir?",
+"o": [
+"M hücresi",
+"Goblet hücresi",
+"Enteroendokrin hücre",
+"Enterosit",
+"İndiferensiye hücre"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**M hücreleri bağırsakların immünolojik sisteminde** görev alan önemli hücrelerdir.",
+"x": {
+"B": "Mukus salgılar.",
+"C": "Hormon salgılar.",
+"D": "Emilim yapar.",
+"E": "Öncül hücre."
+},
+"trap": "Paneth de savunmaya katılır ama Peyer plağını örten M hücresidir.",
+"p": 22,
+"hl": "bağırsakların immünolojik sisteminde görev",
+"akilda": "bağırsakların immünolojik sisteminde görev"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kript ve villus epitelinin yenilenmesini sağlayan hücre grubu hangisidir?",
+"o": [
+"Villus tepesindeki enterositler",
+"Kript tabanındaki indiferensiye hücreler",
+"Paneth hücreleri",
+"M hücreleri",
+"Lamina propria fibroblastları"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İndiferensiye hücreler** bezdeki ve villus yüzeyindeki **diğer hücreleri oluşturur**.",
+"x": {
+"A": "Yenilenen hücrelerdir.",
+"C": "20-30 gün yaşar; öncül değildir.",
+"D": "İmmün işlevli.",
+"E": "Epitel öncüsü değildir."
+},
+"trap": "Enterositlerin 5-6 günlük yenilenmesi bu hücrelerle olur.",
+"p": 21,
+"hl": "Bezdeki ve villus yüzeyindeki diğer hücreleri oluşturan",
+"akilda": "Bezdeki ve villus yüzeyindeki diğer hücreleri oluşturan"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Enteroendokrin hücreler lümen içeriğindeki değişiklikleri hangi yapı ile algılar?",
+"o": [
+"Silyaları",
+"Bazal çıkıntıları",
+"Mikrovillusları",
+"Musinogen granülleri",
+"Lakteal"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Enteroendokrin hücreler **mikrovillusları ile lümen içeriğindeki değişiklikleri algılar**.",
+"x": {
+"A": "Slaytta mikrovillus.",
+"B": "Salgı bazaldir, algılama mikrovillusla.",
+"D": "Goblet yapısı.",
+"E": "Lenf kapilleri."
+},
+"trap": "Algılama apikal mikrovillus; salgı bazal.",
+"p": 19,
+"hl": "Mikrovillusları ile lümen içeriğindeki değişiklikleri",
+"akilda": "Mikrovillusları ile lümen içeriğindeki değişiklikleri"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Paneth hücre granüllerinde bulunan iyon hangisidir?",
+"o": [
+"Demir",
+"Kalsiyum",
+"Bakır",
+"Çinko",
+"Magnezyum"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Paneth granülleri TNF-α, lizozim, α-defensin, arjininden zengin protein, glikoproteinler ve **çinko** içerir.",
+"x": {
+"A": "Slaytta çinko.",
+"B": "Slaytta çinko.",
+"C": "Slaytta çinko.",
+"E": "Slaytta çinko."
+},
+"trap": "Çinko Paneth granüllerine özgü içeriktir.",
+"p": 18,
+"hl": "arjininden zengin",
+"akilda": "arjininden zengin"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Goblet hücresinin apikal yüzeyindeki yapı hangisidir?",
+"o": [
+"3000 kadar mikrovillus",
+"Silyalar",
+"Piramidal granüller",
+"Stereosilya",
+"İnce kenarlı sitoplazma şeklinde az sayıda mikrovillus"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Goblet hücrelerinin apikalinde **ince kenarlı sitoplazma şeklinde az sayıda mikrovillus** bulunur.",
+"x": {
+"A": "Absorbtif hücre.",
+"B": "Slaytta yok.",
+"C": "Paneth.",
+"D": "Slaytta yok."
+},
+"trap": "Az mikrovillus goblet, çok mikrovillus enterosit.",
+"p": 14,
+"hl": "Bu hücrelerinde apikal yüzeyinde ince kenarlı sitoplazma",
+"akilda": "Bu hücrelerinde apikal yüzeyinde ince kenarlı sitoplazma"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "İnce bağırsakta goblet hücre mukusunun işlevi hangisidir?",
+"o": [
+"Mukozayı kayganlaştırıcı ve koruyucu bir yüzey oluşturmak",
+"Karbonhidrat sindirmek",
+"Antijen taşımak",
+"İnsülin salgısını uyarmak",
+"Lenfatik drenaj sağlamak"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Mukus bağırsak mukozasını **kayganlaştırıcı ve koruyucu** bir yüzey oluşturur.",
+"x": {
+"B": "Disakkaridaz enterosit enzimidir.",
+"C": "M hücresi.",
+"D": "GİP.",
+"E": "Villus kasılması."
+},
+"trap": "Mukus emilim yapmaz, korur.",
+"p": 12,
+"hl": "Mukus, bağırsak mukozasını kayganlaştırıcı ve",
+"akilda": "Mukus, bağırsak mukozasını kayganlaştırıcı ve"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Emilim hücresindeki mikrovillusların işlevi slayta göre nedir?",
+"o": [
+"Lümen içeriğini hareket ettirmek",
+"Hücrenin emilecek maddelerle temas yüzeyini artırmak",
+"Hormon salgılamak",
+"Antijen taşımak",
+"Lenf drenajı sağlamak"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Mikrovilluslar hücrenin **emilecek maddelerle olan temas yüzeyini artırır**.",
+"x": {
+"A": "Silya işlevi; mikrovillus değil.",
+"C": "Enteroendokrin.",
+"D": "M hücresi.",
+"E": "Villus kasılması."
+},
+"trap": "Mikrovillus hareketli değildir.",
+"p": 9,
+"hl": "hücrenin emilecek maddelerle olan temas yüzeyini artırır",
+"akilda": "hücrenin emilecek maddelerle olan temas yüzeyini artırır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Plika sirkülaris ile ilgili aşağıdakilerden hangisi yanlıştır?",
+"o": [
+"Mukoza ve submukozanın birlikte yaptığı katlanmalardır",
+"Dairesel ya da spiral şekildedir",
+"Yalnız epitel ve lamina propriadan oluşan geçici kıvrımlardır",
+"Duodenumun ilk yarımında bulunmaz",
+"Yüzey alanını yaklaşık 3 kat artırır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Plikalar mukoza ve submukozanın yaptığı **kalıcı** kıvrımlardır.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"trap": "Mide rugaları geçici, plikalar kalıcıdır.",
+"p": 6,
+"hl": "Bu kalıcı kıvrımlar, mukozanın yüzey",
+"akilda": "Bu kalıcı kıvrımlar, mukozanın yüzey"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "İnce bağırsak duvarı ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Üç tabakadan oluşur",
+"Yüzey özelleşmeleri yalnız muskularis eksternadadır",
+"Submukozası hiçbir bölümde bez içermez",
+"Sindirim kanalının dört tabakasına sahiptir, mukoza ve submukoza yüzey özelleşmeleri gösterir",
+"Yüzey özelleşmesi göstermez"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İnce bağırsak **dört tabakaya** sahiptir; **mukoza ve submukoza** yüzeyi artırmak için özelleşmeler gösterir.",
+"x": {
+"A": "Dört tabakaya sahiptir.",
+"B": "Mukoza ve submukozadadır.",
+"C": "Duodenumda Brunner bezleri vardır.",
+"E": "Plika, villus, mikrovillus vardır."
+},
+"trap": "Yüzey artışı mukoza+submukoza düzeyindedir.",
+"p": 5,
+"hl": "İnce bağırsak sindirim kanalının özelliği olan dört tabakaya",
+"akilda": "İnce bağırsak sindirim kanalının özelliği olan dört tabakaya"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Sindirim olayının tamamlandığı ve sindirilen maddelerin emildiği bölüm hangisidir?",
+"o": [
+"Mide",
+"Kalın bağırsak",
+"Rektum",
+"Anal kanal",
+"İnce bağırsak"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İnce bağırsak **sindirim olayının tamamlandığı ve sindirilen maddelerin emildiği** bölümdür.",
+"x": {
+"A": "Slaytta ince bağırsak.",
+"B": "Su, tuz emilimi ve feçes deposu.",
+"C": "Feçes deposu.",
+"D": "Defekasyon."
+},
+"trap": "Kalın bağırsak sindirim değil su-tuz emilimi yapar.",
+"p": 4,
+"hl": "tamamlandığı ve sindirilen maddelerin",
+"akilda": "tamamlandığı ve sindirilen maddelerin"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Hücre kompozisyonu açısından ileumun diğer ince bağırsak bölgelerinden farkı hangisidir?",
+"o": [
+"Daha az absorbtif hücre, oldukça fazla goblet hücresi",
+"Daha fazla absorbtif hücre, az goblet hücresi",
+"Paneth hücresi hiç yoktur",
+"Goblet hücresi yoktur",
+"Enteroendokrin hücre yoktur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İleumda **daha az absorbtif hücre**, fakat **goblet hücre sayısı oldukça fazladır**.",
+"x": {
+"B": "Tersi doğrudur.",
+"C": "İleumda Paneth çoktur.",
+"D": "Oldukça fazladır.",
+"E": "Slaytta yok denmez."
+},
+"trap": "Distale gittikçe goblet artar.",
+"p": 26,
+"hl": "Diğer bölgelere göre, daha az",
+"akilda": "Diğer bölgelere göre, daha az"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Villusu oluşturan doku bileşenleri hangileridir?",
+"o": [
+"Mukoza ve submukoza",
+"Epitel ve lamina propria",
+"Yalnız epitel hücre zarı",
+"Submukoza ve muskularis eksterna",
+"Lamina propria ve submukoza"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Villuslar **epitel ve lamina propria** çıkıntılarıdır.",
+"x": {
+"A": "Plika sirkülarisi oluşturur.",
+"C": "Mikrovillus.",
+"D": "Slaytta yok.",
+"E": "Submukoza villusa girmez."
+},
+"trap": "Plika–villus–mikrovillus bileşenlerini ayırt et.",
+"p": 7,
+"hl": "parmak ya da yaprak şeklinde epitel ve",
+"akilda": "parmak ya da yaprak şeklinde epitel ve"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Duodenuma geçen asidik mide içeriğinin nötralizasyonuna pankreastan katkı sağlayan mekanizma hangisidir?",
+"o": [
+"Kolesistokininin pankreatik enzim salgılatması",
+"GİP'in insülin salgılatması",
+"Sekretinin pankreastan yüksek bikarbonat ve su içeren sıvı salgılatması",
+"Motilinin motiliteyi başlatması",
+"Somatostatinin parakrin etkisi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Asidik içerik **sekretin** salgılatır; sekretin pankreastan **yüksek bikarbonat ve su** içeren sıvı salgılatır.",
+"x": {
+"A": "Enzim salgısıdır.",
+"B": "Nötralizasyonla ilgisiz.",
+"D": "Nötralizasyonla ilgisiz.",
+"E": "Slaytta bu mekanizma yok."
+},
+"trap": "Bikarbonat = sekretin.",
+"p": 20,
+"hl": "Ve salgılanan sekretin, pankreastan yüksek bikarbonat",
+"akilda": "Ve salgılanan sekretin, pankreastan yüksek bikarbonat"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Yağlı yemek sonrası safra kesesinin boşalmasından sorumlu enteroendokrin hormon hangisidir?",
+"o": [
+"Sekretin",
+"VIP",
+"GİP",
+"Kolesistokinin",
+"Bombesin"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kolesistokinin** safra kesesinde **kontraksiyon** yaparak kese içeriğini boşaltır.",
+"x": {
+"A": "Bikarbonat salgısı.",
+"B": "Düz kas gevşemesi.",
+"C": "İnsülin.",
+"E": "Gastrin."
+},
+"trap": "VIP gevşetir, CCK kasar.",
+"p": 20,
+"hl": "Ve safra kesesinde kontraksiyon yaparak kese içeriğini boşaltır",
+"akilda": "Ve safra kesesinde kontraksiyon yaparak kese içeriğini boşaltır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsakta haustra oluşumuna katkıda bulunan, longitudinal kasın üç bant şeklindeki kalınlaşmasına ne ad verilir?",
+"o": [
+"Plika sirkülaris",
+"Kolumna analis",
+"Muskularis mukoza",
+"İç anal sfinkter",
+"Tenya koli"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsakta longitudinal kasın kalınlaşmasıyla oluşan **üç banda tenya koli** denir.",
+"x": {
+"A": "Mukoza-submukoza kıvrımı.",
+"B": "Anal mukoza kıvrımı.",
+"C": "Mukozanın kası.",
+"D": "Sirküler kas kalınlaşması."
+},
+"trap": "Sirküler kalınlaşma = sfinkter; longitudinal kalınlaşma = tenya.",
+"p": 30,
+"hl": "Bunlar tenya koli adı verilen longitudinal",
+"akilda": "Bunlar tenya koli adı verilen longitudinal"
 }
 ]
