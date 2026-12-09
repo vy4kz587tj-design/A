@@ -4,13 +4,13 @@
   "sec": "full",
   "stem": "Vibrio cholerae'nın duyarlılığı ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
-   "Isı, dezenfektan, asit ve kuruluğa çok duyarlıdır",
+   "Kuru ortamda aylarca canlı kalır",
    "Spor yaparak ısıya dayanır",
    "Asidik ortamda uzun süre canlı kalır",
    "Dezenfektanlara dirençlidir",
-   "Kuru ortamda aylarca canlı kalır"
+   "Isı, dezenfektan, asit ve kuruluğa çok duyarlıdır"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "V. cholerae spor yapmaz; **ısı, dezenfektan, asit ve kuruluğa çok duyarlıdır**.",
@@ -18,7 +18,7 @@
    "B": "V. cholerae spor yapmaz.",
    "C": "Dışkıda normal ısıda ve asit ortamda yalnızca 1-2 gün canlı kalır.",
    "D": "Dezenfektanlara duyarlıdır.",
-   "E": "Lamda kuru halde yalnızca 3 saat canlı kalabilir."
+   "A": "Lamda kuru halde yalnızca 3 saat canlı kalabilir."
   },
   "p": 41,
   "hl": "Isı / dezenfektan / asit / kuruluğa çok duyarlıdır",
@@ -54,21 +54,21 @@
   "sec": "full",
   "stem": "Vibrio cholerae için kullanılan TCBS besiyerinin açılımı aşağıdakilerden hangisidir?",
   "o": [
-   "Thiosulfate Citrate Bile Salt Sucrose",
+   "Taurocholate Citrate Bile Salt Starch",
    "Tellurite Citrate Bile Salt Sorbitol",
    "Thiosulfate Chloride Bismuth Sucrose",
-   "Taurocholate Citrate Bile Salt Starch",
+   "Thiosulfate Citrate Bile Salt Sucrose",
    "Thiosulfate Cefsulodin Bile Salt Sucrose"
   ],
-  "a": "A",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "TCBS, **Thiosulfate Citrate Bile Salt Sucrose** besiyerinin kısaltmasıdır; V. cholerae safra, safra tuzları ve tellürite dirençli olduğu için bu besiyerlerinde seçici olarak üretilir.",
   "x": {
    "B": "Tellürit TTGA besiyerinde bulunur; TCBS'nin açılımı bu değildir.",
    "C": "Bizmut, Salmonella için kullanılan bizmut sülfit agarı hatırlatır.",
-   "D": "Taurokolat TTGA bileşenidir.",
-   "E": "Sefsulodin CIN agarın bileşenidir (Aeromonas/Yersinia)."
+   "E": "Sefsulodin CIN agarın bileşenidir (Aeromonas/Yersinia).",
+   "A": "Taurokolat TTGA bileşenidir."
   },
   "p": 42,
   "hl": "TCBS (Thiosulfate Citrate Bile Salt Sucrose)",
@@ -156,20 +156,20 @@
   "stem": "Vibrio cholerae O1 serogrubu serotiplerinin taşıdığı O antijenleri aşağıdakilerden hangisinde doğru verilmiştir?",
   "o": [
    "Ogawa: A, C — Inaba: A, B — Hikojima: B, C",
-   "Ogawa: A, B — Inaba: A, C — Hikojima: A, B, C",
-   "Ogawa: B, C — Inaba: A, B — Hikojima: A, C",
    "Ogawa: A — Inaba: B — Hikojima: C",
+   "Ogawa: B, C — Inaba: A, B — Hikojima: A, C",
+   "Ogawa: A, B — Inaba: A, C — Hikojima: A, B, C",
    "Üçü de yalnızca A antijenini taşır"
   ],
-  "a": "B",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "O1 serogrubu serotipleri: **Ogawa A, B**; **İnaba A, C**; **Hikojima A, B, C** antijenlerini taşır.",
   "x": {
    "A": "Ogawa ve Inaba'nın antijenleri ters verilmiştir.",
    "C": "Ogawa A ve B, Inaba A ve C taşır.",
-   "D": "Her serotip birden fazla determinant taşır.",
-   "E": "A antijeni ortaktır ancak B ve C determinantları serotipi belirler."
+   "E": "A antijeni ortaktır ancak B ve C determinantları serotipi belirler.",
+   "B": "Her serotip birden fazla determinant taşır."
   },
   "p": 48,
   "hl": "Ogawa A, B İnaba A, C Hikojima A,B,C",
@@ -181,12 +181,12 @@
   "stem": "Vibrio cholerae biyotiplerinin belirlenmesinde Voges-Proskauer (VP) testi sonucu nasıldır?",
   "o": [
    "Klasik biyotipte pozitif, El Tor'da negatif",
-   "Klasik biyotipte negatif, El Tor'da pozitif",
+   "Yalnızca klasik biyotipte yapılır",
    "Her ikisinde de pozitif",
    "Her ikisinde de negatif",
-   "Yalnızca klasik biyotipte yapılır"
+   "Klasik biyotipte negatif, El Tor'da pozitif"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**Voges-Proskauer testi klasik biyotipte negatif, El Tor biyotipinde pozitiftir**.",
@@ -194,7 +194,7 @@
    "A": "Sonuçlar ters verilmiştir.",
    "C": "Klasik biyotipte VP negatiftir.",
    "D": "El Tor biyotipinde VP pozitiftir.",
-   "E": "Test her iki biyotipte uygulanır ve ayırt edicidir."
+   "B": "Test her iki biyotipte uygulanır ve ayırt edicidir."
   },
   "p": 49,
   "hl": "Voges-Proskauer testi - +",
@@ -205,13 +205,13 @@
   "sec": "full",
   "stem": "Vibrio cholerae biyotiplerinde polimiksin B (50 Ü/disk) duyarlılığı nasıldır?",
   "o": [
-   "Klasik duyarlı, El Tor dirençli",
+   "Test biyotiplemede kullanılmaz",
    "Klasik dirençli, El Tor duyarlı",
    "Her ikisi de duyarlı",
    "Her ikisi de dirençli",
-   "Test biyotiplemede kullanılmaz"
+   "Klasik duyarlı, El Tor dirençli"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**Polimiksin B (50 Ü/disk) duyarlılığı klasik biyotipte pozitif (duyarlı), El Tor'da negatif (dirençli)** bulunur.",
@@ -219,7 +219,7 @@
    "B": "Sonuç ters verilmiştir; El Tor polimiksin B'ye dirençlidir.",
    "C": "El Tor biyotipi duyarlı değildir.",
    "D": "Klasik biyotip polimiksin B'ye duyarlıdır.",
-   "E": "Polimiksin B duyarlılığı biyotip belirlemede kullanılan testlerden biridir."
+   "A": "Polimiksin B duyarlılığı biyotip belirlemede kullanılan testlerden biridir."
   },
   "p": 49,
   "hl": "Polimiksin B (50 Ü/disk) + -",
@@ -305,13 +305,13 @@
   "sec": "full",
   "stem": "İçinde nitrat ve indol bulunan buyyon kültürüne H2SO4 ilave edildiğinde kırmızı renk oluşmasına verilen ad nedir?",
   "o": [
-   "Kolera kırmızısı reaksiyonu",
+   "String reaksiyonu",
    "Kolera grav/s reaksiyonu",
    "Kanagawa reaksiyonu",
    "Voges-Proskauer reaksiyonu",
-   "String reaksiyonu"
+   "Kolera kırmızısı reaksiyonu"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "İçinde nitrat ve indol bulunan buyyon **kültürüne H2SO4 ilave edilirse kırmızı renk oluşur**; buna **kolera kırmızısı reaksiyonu** denir.",
@@ -319,7 +319,7 @@
    "B": "Kolera gravis tipik ağır klinik kolera tablosudur, bir test değildir.",
    "C": "Kanagawa olayı V. parahaemolyticus'un hemolizi ile ilgilidir.",
    "D": "Voges-Proskauer testi biyotip ayrımında kullanılır.",
-   "E": "String testi koloninin deoksikolatta iplik gibi uzamasıdır."
+   "A": "String testi koloninin deoksikolatta iplik gibi uzamasıdır."
   },
   "p": 54,
   "hl": "kültürüne H2SO4 ilave edilirse kırmızı renk",
@@ -455,13 +455,13 @@
   "sec": "full",
   "stem": "Tedavi edilmeyen sağlıklı bir kişide kolera başladıktan sonra hipotansiyona bağlı ölüm ne kadar sürede gerçekleşebilir?",
   "o": [
-   "2-3 saatte",
+   "1 ayda",
    "18 saatte",
    "2-3 günde",
    "1 haftada",
-   "1 ayda"
+   "2-3 saatte"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Sağlıklı bir kişi hastalık başladıktan sonra **tedavi edilmezse 2-3 saatte hipotansiyona bağlı ölebilir**.",
@@ -469,7 +469,7 @@
    "B": "18 saat, ilk dışkılamadan sonra ölümün görüldüğü süredir.",
    "C": "2-3 gün slaytta bu bağlamda verilmemiştir.",
    "D": "1 hafta kolera için verilen ölüm süresi değildir.",
-   "E": "1 ay slaytta geçmez."
+   "A": "1 ay slaytta geçmez."
   },
   "p": 58,
   "hl": "tedavi edilmezse 2-3 saatte hipotansiyona",
@@ -506,12 +506,12 @@
   "stem": "Kolerada dışkının tipik görünümü aşağıdakilerden hangisidir?",
   "o": [
    "Kurşuni renkte",
-   "Pirinç suyu görünümünde",
+   "Kanlı ve pürülan",
    "Katran gibi siyah",
    "Yeşil mukoid",
-   "Kanlı ve pürülan"
+   "Pirinç suyu görünümünde"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Kolerada dışkı **tipik olarak pirinç suyu görünümündedir** ve deniz (balık) gibi kokar.",
@@ -519,7 +519,7 @@
    "A": "Kurşuni dışkı safra yolu tıkanıklığında görülür.",
    "C": "Katran gibi dışkı (melena) üst GİS kanamasını gösterir.",
    "D": "Yeşil mukoid dışkı kolera için tipik değildir.",
-   "E": "Kolera dışkısında lökosit ve eritrosit yoktur."
+   "B": "Kolera dışkısında lökosit ve eritrosit yoktur."
   },
   "p": 59,
   "hl": "Dışkı Tipik olarak PİRİNÇ SUYU",
@@ -555,13 +555,13 @@
   "sec": "full",
   "stem": "Kolerada aşırı sıvı kaybına bağlı ellerde görülen tipik bulgu aşağıdakilerden hangisidir?",
   "o": [
-   "Çamaşırcı eli görünümü",
+   "Dupuytren kontraktürü",
    "Saat cam deformitesi",
    "Çomak parmak",
    "Palmar eritem",
-   "Dupuytren kontraktürü"
+   "Çamaşırcı eli görünümü"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Kolerada ağır dehidratasyona bağlı **eller çamaşırcı eli gibi olur**; ayrıca gözler çöker, deri turgoru bozulur ve ses kısılır.",
@@ -569,7 +569,7 @@
    "B": "Saat cam deformitesi kronik hipoksiyle ilişkilidir.",
    "C": "Çomak parmak kronik akciğer/kalp hastalıklarında görülür.",
    "D": "Palmar eritem karaciğer hastalıklarında görülür.",
-   "E": "Dupuytren kontraktürü el fasyasının fibrozisidir."
+   "A": "Dupuytren kontraktürü el fasyasının fibrozisidir."
   },
   "p": 60,
   "hl": "Eller çamaşırcı eli gibi olur.",
@@ -581,20 +581,20 @@
   "stem": "Kolerada sıvı kaybına bağlı laboratuvar değişiklikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
    "Hct düşer, kan pH'sı yükselir",
-   "Hct yükselir, kan pH'sı düşer",
-   "Hct ve kan pH'sı değişmez",
    "Hct düşer, kan pH'sı değişmez",
+   "Hct ve kan pH'sı değişmez",
+   "Hct yükselir, kan pH'sı düşer",
    "Yalnızca kan pH'sı yükselir"
   ],
-  "a": "B",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Kolerada **sıvı kaybına bağlı Hct yükselir, kan yoğunlaşır**; metabolik asidoz nedeniyle **kan pH'sı düşer**.",
   "x": {
    "A": "Değişiklikler ters verilmiştir.",
    "C": "Belirgin hemokonsantrasyon ve asidoz gelişir.",
-   "D": "Hematokrit yükselir.",
-   "E": "Kan pH'sı düşer, yükselmez."
+   "E": "Kan pH'sı düşer, yükselmez.",
+   "B": "Hematokrit yükselir."
   },
   "p": 60,
   "hl": "Sıvı kaybına bağlı Hct yükselir. Kan",
@@ -756,12 +756,12 @@
   "stem": "Vibrio cholerae'nın ince barsak savunma mekanizması olan musin bariyerini kırmak için salgıladığı enzim aşağıdakilerden hangisidir?",
   "o": [
    "Nöraminidaz",
-   "Musinaz",
+   "Hyaluronidaz",
    "Üreaz",
    "Fosfolipaz A",
-   "Hyaluronidaz"
+   "Musinaz"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Bakteri ince barsağın savunma mekanizması olan musine **karşı musinaz salgılar ve bu bariyeri kırar**; böylece ince barsak epiteline tutunur.",
@@ -769,7 +769,7 @@
    "A": "Nöraminidaz N-asetil nöraminik asidi hidrolize eder ve enterobakterilerden ayrımda kullanılır.",
    "C": "Üreaz H. pylori'nin enzimidir.",
    "D": "Fosfolipaz A H. pylori virülans faktörüdür.",
-   "E": "Hyaluronidaz bu slaytta geçmez."
+   "B": "Hyaluronidaz bu slaytta geçmez."
   },
   "p": 65,
   "hl": "karşı musinaz salgılar, ve bu bariyeri kırar.",
@@ -881,13 +881,13 @@
   "sec": "full",
   "stem": "Kolera epidemiyolojisi ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
-   "Vektör ve arakonakçısı yoktur, rezervuarı insandır",
+   "Zoonoz olup evcil hayvanlardan bulaşır",
    "Keneler ile bulaşır",
    "Arakonakçısı tatlı su salyangozudur",
    "Rezervuarı kümes hayvanlarıdır",
-   "Zoonoz olup evcil hayvanlardan bulaşır"
+   "Vektör ve arakonakçısı yoktur, rezervuarı insandır"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Koleranın **rezervuarı insandır** ve **vektör ile arakonakçısı yoktur**; insandan insana fekal-oral yolla bulaşır.",
@@ -895,7 +895,7 @@
    "B": "Kene ile bulaş kolera için tanımlanmamıştır.",
    "C": "Arakonakçı yoktur.",
    "D": "Rezervuar insandır.",
-   "E": "Zoonoz olan Campylobacter infeksiyonudur."
+   "A": "Zoonoz olan Campylobacter infeksiyonudur."
   },
   "p": 69,
   "hl": "Vektör ve arakonakçısı yoktur.",
@@ -931,13 +931,13 @@
   "sec": "full",
   "stem": "Klasik kolera ve El Tor biyotiplerinin ayrımında civciv eritrositleri ile hemaglutinasyon sonucu nasıldır?",
   "o": [
-   "Klasik (+), El Tor (-)",
+   "Test yalnızca El Tor'da yapılır",
    "Klasik (-), El Tor (+)",
    "Her ikisi de (+)",
    "Her ikisi de (-)",
-   "Test yalnızca El Tor'da yapılır"
+   "Klasik (+), El Tor (-)"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**Civciv eritrositleri ile hemaglutinasyon klasik kolerada pozitif, El Tor'da negatiftir**; aynı şekilde klasik IV fajı ile erime klasikte (+), El Tor'da (-)'dir.",
@@ -945,7 +945,7 @@
    "B": "Sonuç ters verilmiştir.",
    "C": "El Tor negatif sonuç verir.",
    "D": "Klasik biyotip pozitif sonuç verir.",
-   "E": "Test her iki biyotipte uygulanır."
+   "A": "Test her iki biyotipte uygulanır."
   },
   "p": 70,
   "hl": "Civciv eritrositleri ile + -",
@@ -956,13 +956,13 @@
   "sec": "full",
   "stem": "Kolera tedavisinde temel yaklaşım ve kullanılan antibiyotikler aşağıdakilerden hangisinde doğru verilmiştir?",
   "o": [
-   "Rehidratasyon; tetrasiklin/doksisiklin, kinolon, ko-trimoksazol, furazolidon",
+   "Yalnızca proton pompa inhibitörü",
    "Yalnızca antibiyotik; penisilin ve vankomisin",
    "Rehidratasyon; yalnızca eritromisin",
    "Yalnızca antiasit tedavi",
-   "Yalnızca proton pompa inhibitörü"
+   "Rehidratasyon; tetrasiklin/doksisiklin, kinolon, ko-trimoksazol, furazolidon"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Kolera tedavisinin temeli **rehidratasyondur**; antibiyotik olarak **tetrasiklin/doksisiklin, kinolon, ko-trimoksazol ve furazolidon** kullanılır. Korunmada temiz su ve kişisel hijyen esastır.",
@@ -970,7 +970,7 @@
    "B": "Penisilin ve vankomisin kolera tedavisinde verilmemiştir.",
    "C": "Eritromisin Campylobacter enteritinde ilk tercihtir.",
    "D": "Antiasit tedavi kolera tedavisi değildir.",
-   "E": "PPI'lar H. pylori/ülser tedavisinde kullanılır."
+   "A": "PPI'lar H. pylori/ülser tedavisinde kullanılır."
   },
   "p": 72,
   "hl": "Tetrasiklin/Doksisiklin Kinolon Ko – trimoksazol",
@@ -1031,21 +1031,21 @@
   "sec": "full",
   "stem": "Vibrio parahaemolyticus ilk olarak nerede ve kim tarafından bulunmuştur?",
   "o": [
-   "Japonya'da Fujino tarafından",
+   "İngiltere'de Snow tarafından",
    "Hindistan'da Koch tarafından",
    "Avustralya'da Goodwin tarafından",
-   "İngiltere'de Snow tarafından",
+   "Japonya'da Fujino tarafından",
    "ABD'de Escherich tarafından"
   ],
-  "a": "A",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "V. parahaemolyticus **ilk Japonya'da deniz ürünlerinin yenmesiyle oluşan besin zehirlenmelerinde Fujino tarafından** bulunmuştur; Japonya ve Güneydoğu Asya'daki bakteriyel gastroenteritlerin en sık nedenidir.",
   "x": {
    "B": "Koch kolera basilini tanımlamıştır, bu slaytta adı geçmez.",
    "C": "Goodwin Helicobacter'i izole eden araştırmacıdır.",
-   "D": "Snow'un adı slaytta yer almaz.",
-   "E": "Escherich bu slaytta geçmez."
+   "E": "Escherich bu slaytta geçmez.",
+   "A": "Snow'un adı slaytta yer almaz."
   },
   "p": 75,
   "hl": "İlk Japonya’da deniz ürünlerinin yenmesiyle oluşan besin",
@@ -1081,13 +1081,13 @@
   "sec": "full",
   "stem": "Vibrio parahaemolyticus'un tanınması için hangi besiyerinde hemolizin saptanması gerekir?",
   "o": [
-   "%7 NaCl katılan ve insan kanıyla hazırlanan kanlı agar",
+   "Löwenstein-Jensen besiyeri",
    "TCBS besiyeri",
    "Alkali peptonlu su",
    "Çikolata agar",
-   "Löwenstein-Jensen besiyeri"
+   "%7 NaCl katılan ve insan kanıyla hazırlanan kanlı agar"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "V. parahaemolyticus'un tanınması, **%7 oranında NaCl katılan ve insan kanıyla hazırlanan kanlı agar** plaklarında hemolizin saptanması ile olur.",
@@ -1095,7 +1095,7 @@
    "B": "TCBS'de mavi-yeşil mukoid koloni yapar ancak hemoliz bu besiyerinde değerlendirilmez.",
    "C": "APS bir taşıma/çoğaltma besiyeridir.",
    "D": "Çikolata agar H. pylori ve Campylobacter için kullanılır.",
-   "E": "Löwenstein-Jensen mikobakteri besiyeridir."
+   "A": "Löwenstein-Jensen mikobakteri besiyeridir."
   },
   "p": 76,
   "hl": "%7 oranında NaCl katılan ve insan kanıyla",
@@ -1157,20 +1157,20 @@
   "stem": "Aeromonas türlerinin tanısında kullanılan ve açılımı Cefsulidin-Irgasan-Novobiocin olan besiyeri aşağıdakilerden hangisidir?",
   "o": [
    "TCBS agar",
-   "CIN agar",
-   "TTGA",
    "BSA",
+   "TTGA",
+   "CIN agar",
    "Mansur besiyeri"
   ],
-  "a": "B",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Aeromonas tanısında kanlı agara 10-30 mg/L ampisilin eklenmesi ve **CIN agar (Cefsulidin Irgasan Novobiocin)** kullanılır.",
   "x": {
    "A": "TCBS V. cholerae için selektif besiyeridir.",
    "C": "TTGA (Tellurite-Taurocholate-Gelatin Agar) V. cholerae besiyeridir.",
-   "D": "BSA (Bile Salt Agar) V. cholerae primer inokülasyonunda kullanılır.",
-   "E": "Mansur besiyeri V. cholerae kültüründe kullanılır."
+   "E": "Mansur besiyeri V. cholerae kültüründe kullanılır.",
+   "B": "BSA (Bile Salt Agar) V. cholerae primer inokülasyonunda kullanılır."
   },
   "p": 79,
   "hl": "CIN agar (Cefsulidin Irgasan Novobiocin)",
@@ -1182,12 +1182,12 @@
   "stem": "Plesiomonas shigelloides ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
    "Oksidaz negatiftir",
-   "Shigella ile ortak antijenleri vardır",
+   "Gram pozitif bir çomaktır",
    "Yalnızca deniz suyunda bulunur",
    "Gastroenterit yapmaz",
-   "Gram pozitif bir çomaktır"
+   "Shigella ile ortak antijenleri vardır"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "P. shigelloides oksidaz pozitif, su ve toprak bakterisidir; **Shigella ile ortak antijenleri** vardır ve gastroenterit yapar.",
@@ -1195,7 +1195,7 @@
    "A": "Oksidaz pozitiftir.",
    "C": "Su ve toprak bakterisi olarak tanımlanmıştır.",
    "D": "Gastroenterit yapar.",
-   "E": "Vibrionaceae ile ilişkili Gram negatif bir bakteridir."
+   "B": "Vibrionaceae ile ilişkili Gram negatif bir bakteridir."
   },
   "p": 80,
   "hl": "Shigella ile ortak antijenler",

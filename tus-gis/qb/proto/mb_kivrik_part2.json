@@ -4,21 +4,21 @@
   "sec": "full",
   "stem": "Helicobacter pylori'nin hızlı tanısında kullanılan ve mide asiditesinden kaçmasını sağlayan enzimi aşağıdakilerden hangisidir?",
   "o": [
-   "Üreaz",
+   "Nöraminidaz",
    "Katalaz",
    "Oksidaz",
-   "Nöraminidaz",
+   "Üreaz",
    "Musinaz"
   ],
-  "a": "A",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "H. pylori **kuvvetli üreaz üretir**; bu özellikten hızlı tanıda yararlanılır ve enzim bakterinin mide asiditesinde yaşamını sürdürmesini (asiditeden kaçmasını) sağlar.",
   "x": {
    "B": "Katalaz pozitiftir ancak asiditeden kaçmayı sağlayan enzim değildir.",
    "C": "Oksidaz pozitifliği tanımlayıcı bir özelliktir, asit direnci ile ilişkili değildir.",
-   "D": "Nöraminidaz Vibrio cholerae'nın enterobakterilerden ayrılan özelliğidir.",
-   "E": "Musinaz, V. cholerae'nın ince barsak musin bariyerini kırmak için salgıladığı enzimdir."
+   "E": "Musinaz, V. cholerae'nın ince barsak musin bariyerini kırmak için salgıladığı enzimdir.",
+   "A": "Nöraminidaz Vibrio cholerae'nın enterobakterilerden ayrılan özelliğidir."
   },
   "p": 17,
   "hl": "Kuvvetli üreaz üretir, bu özelliğinden hızlı tanıda yararlanılır",
@@ -230,21 +230,21 @@
   "sec": "full",
   "stem": "Helicobacter pylori infeksiyonunda kesin tanı yöntemi aşağıdakilerden hangisidir?",
   "o": [
-   "Kültür",
-   "Serolojik test",
    "Hızlı üreaz testi",
+   "Serolojik test",
+   "Kültür",
    "Üre nefes testi",
    "Gram boyama"
   ],
-  "a": "A",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "H. pylori'de **kültür kesin tanı yöntemidir**; selektif besiyerlerinde, mikroaerofil ortamda, 37°C'de 3-6 günde 1-2 mm saydam koloniler oluşur.",
   "x": {
    "B": "Serolojik test (EIA) serumda antikor gösterir, kesin tanı değildir.",
-   "C": "Hızlı üreaz testi erken ve ön tanı amaçlıdır.",
    "D": "Üre nefes testi dolaylı bir testtir.",
-   "E": "Gram boyama ön tanı sağlar, kesin tanı koymaz."
+   "E": "Gram boyama ön tanı sağlar, kesin tanı koymaz.",
+   "A": "Hızlı üreaz testi erken ve ön tanı amaçlıdır."
   },
   "p": 19,
   "hl": "Kültür: Kesin tanı yöntemidir. Selektif besiyerlerinde, mikroaerofil",
@@ -356,20 +356,20 @@
   "stem": "Üre (nefes) solunum testinde hastaya verilen işaretli madde aşağıdakilerden hangisidir?",
   "o": [
    "32P işaretli fosfat",
-   "13C veya 14C işaretli üre",
    "131I işaretli albumin",
+   "13C veya 14C işaretli üre",
    "99mTc işaretli kolloid",
    "35S işaretli metiyonin"
   ],
-  "a": "B",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Üre (nefes) solunum testinde **13C veya 14C işaretli üre** hastaya yedirilir; H. pylori varsa üreaz aktivitesi ile oluşan işaretli CO2 solunumla atılır ve ölçülür.",
   "x": {
    "A": "32P fosfat bu testte kullanılmaz.",
-   "C": "131I albumin nükleer tıpta başka amaçlarla kullanılır.",
    "D": "99mTc kolloid sintigrafi ajanıdır.",
-   "E": "35S metiyonin bu testte yer almaz."
+   "E": "35S metiyonin bu testte yer almaz.",
+   "B": "131I albumin nükleer tıpta başka amaçlarla kullanılır."
   },
   "p": 20,
   "hl": "Üre (nefes) solunum testi : 13C veya 14C işaretli",
@@ -505,13 +505,13 @@
   "sec": "full",
   "stem": "Helicobacter pylori kombine tedavisinde kullanılan β-laktam antibiyotiğe örnek aşağıdakilerden hangisidir?",
   "o": [
-   "Amoksisilin",
+   "Lansoprazol",
    "Klaritromisin",
    "Metronidazol",
    "Tetrasiklin",
-   "Lansoprazol"
+   "Amoksisilin"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Kombine tedavinin ilk basamağı **bir β-laktam antibiyotiktir (örn. amoksisilin)**.",
@@ -519,7 +519,7 @@
    "B": "Klaritromisin makrolid grubundandır.",
    "C": "Metronidazol dörtlü tedavide yer alan nitroimidazoldür.",
    "D": "Tetrasiklin dörtlü tedavide kullanılır.",
-   "E": "Lansoprazol proton pompa inhibitörüdür."
+   "A": "Lansoprazol proton pompa inhibitörüdür."
   },
   "p": 23,
   "hl": "Bir β laktam antibiyotik (örn.Amoksisilin)",
@@ -581,12 +581,12 @@
   "stem": "Helicobacter pylori dörtlü tedavisinde yer alan ve ülser tabanındaki proteinli eksuda ile birleşerek koruyucu tabaka oluşturan ilaç aşağıdakilerden hangisidir?",
   "o": [
    "Lansoprazol",
-   "Bizmut sitrat",
+   "Amoksisilin",
    "Tetrasiklin",
    "Metronidazol",
-   "Amoksisilin"
+   "Bizmut sitrat"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Dörtlü tedavideki **bizmut sitrat**, **ülser tabanındaki proteinli eksuda ile birleşerek koruyucu bir tabaka oluşturur**.",
@@ -594,7 +594,7 @@
    "A": "Lansoprazol proton pompa inhibitörüdür, asit salgısını azaltır.",
    "C": "Tetrasiklin antibakteriyel etkilidir.",
    "D": "Metronidazol antibakteriyel etkilidir.",
-   "E": "Amoksisilin üçlü tedavide kullanılan β-laktamdır."
+   "B": "Amoksisilin üçlü tedavide kullanılan β-laktamdır."
   },
   "p": 23,
   "hl": "Ülser tabanındaki proteinli eksuda ile birleşerek koruyucu bir tabaka oluşturur",
@@ -605,13 +605,13 @@
   "sec": "full",
   "stem": "Vibrionaceae ailesinde Vibrio ve Aeromonas cinslerindeki tür sayıları sırasıyla aşağıdakilerden hangisidir?",
   "o": [
-   ">35 ve 4",
+   ">90 ve 139",
    "4 ve >35",
    "1 ve 3",
    "3 ve 1",
-   ">90 ve 139"
+   ">35 ve 4"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Vibrionaceae ailesinde **Vibrio >35 tür**, **Aeromonas 4 tür** içerir.",
@@ -619,7 +619,7 @@
    "B": "Değerler ters verilmiştir.",
    "C": "1 ve 3 sırasıyla Plesiomonas ve Photobacterium tür sayılarıdır.",
    "D": "3 ve 1 değerleri Photobacterium ve Plesiomonas'a aittir.",
-   "E": "90 ve 139 Campylobacter serotipi ve V. cholerae serogrubu ile ilgili sayılardır."
+   "A": "90 ve 139 Campylobacter serotipi ve V. cholerae serogrubu ile ilgili sayılardır."
   },
   "p": 24,
   "hl": "Vibrio (>35 tür) Aeromonas (4 tür)",
@@ -680,21 +680,21 @@
   "sec": "full",
   "stem": "Vibrio cholerae ilk kez hangi yıl ve nerede salgın yapmıştır?",
   "o": [
-   "1817, Ganges Nehri Deltası",
+   "1961, Japonya",
    "1909, Avrupa",
    "1981, Avustralya",
-   "1961, Japonya",
+   "1817, Ganges Nehri Deltası",
    "1854, Londra"
   ],
-  "a": "A",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "V. cholerae **ilk kez 1817'de Ganges Nehri Deltasında** salgın yapmış; bu olaydan 5 yıl sonra Asya ve Orta Doğu'da pandemiler görülmüştür.",
   "x": {
    "B": "1909 Campylobacter'in ilk izolasyon yılıdır.",
    "C": "1981 Helicobacter'in izole edildiği yıldır.",
-   "D": "Japonya V. parahaemolyticus ile ilişkilidir.",
-   "E": "1854 Londra salgını slaytta geçmez."
+   "E": "1854 Londra salgını slaytta geçmez.",
+   "A": "Japonya V. parahaemolyticus ile ilişkilidir."
   },
   "p": 25,
   "hl": "İlk kez 1817 de Ganges Nehri Deltasında",
@@ -731,20 +731,20 @@
   "stem": "Vibriolar hangi ortamda en yaygın bulunan bakterilerdir?",
   "o": [
    "Toprakta",
-   "Yeryüzü sularında",
-   "Hayvan derisinde",
    "Bitki köklerinde",
+   "Hayvan derisinde",
+   "Yeryüzü sularında",
    "Havada"
   ],
-  "a": "B",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**Vibriolar yeryüzü sularında en yaygın olan bakterilerdir**.",
   "x": {
    "A": "Toprak bakterisi olarak Plesiomonas shigelloides verilmiştir.",
    "C": "Hayvan derisi vibriolar için tipik habitat olarak belirtilmemiştir.",
-   "D": "Bitki kökleri slaytta geçmez.",
-   "E": "Hava yolu ile yayılım vibriolar için tanımlanmamıştır."
+   "E": "Hava yolu ile yayılım vibriolar için tanımlanmamıştır.",
+   "B": "Bitki kökleri slaytta geçmez."
   },
   "p": 26,
   "hl": "Vibriolar yeryüzü sularında en yaygın olan",
@@ -955,13 +955,13 @@
   "sec": "full",
   "stem": "Kolera şüphesinde dışkı örneği ne zaman ve hangi koşulda alınmalıdır?",
   "o": [
-   "Hastalığın ilk 24 saatinde, antibiyotik verilmeden",
+   "Yalnızca ateş düştükten sonra",
    "Antibiyotik başlandıktan 24 saat sonra",
    "Hastalığın 5. gününde",
    "İyileşme döneminde",
-   "Yalnızca ateş düştükten sonra"
+   "Hastalığın ilk 24 saatinde, antibiyotik verilmeden"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Dışkı örneği **hastalığın ilk 24 saatinde, antibiyotik verilmeden alınmalıdır**; alınamıyorsa rektumdan sonda ile alınır.",
@@ -969,7 +969,7 @@
    "B": "Antibiyotik sonrası örnek alımı üremeyi engeller.",
    "C": "5. gün akut dönem dışıdır, verim düşer.",
    "D": "İyileşme döneminde etkenin saptanma şansı azalır.",
-   "E": "Ateşin düşmesi beklenmesi gereken bir koşul olarak verilmemiştir."
+   "A": "Ateşin düşmesi beklenmesi gereken bir koşul olarak verilmemiştir."
   },
   "p": 29,
   "hl": "hastalığın ilk 24 saatinde, atb verilmeden alınmalı",
@@ -1080,21 +1080,21 @@
   "sec": "full",
   "stem": "Kolera örneklerinin taşınmasında hazırlanması gereken örnek etiketinde aşağıdakilerden hangileri bulunmalıdır?",
   "o": [
-   "Numara, hasta adı, tarih",
-   "Yalnızca hasta adı",
    "Yalnızca tarih",
+   "Yalnızca hasta adı",
+   "Numara, hasta adı, tarih",
    "Yalnızca laboratuvar numarası",
    "Hekimin diploma numarası"
   ],
-  "a": "A",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Örnek etiketi **numara, hasta adı ve tarih** bilgilerini içerecek şekilde hazırlanmalıdır.",
   "x": {
    "B": "Yalnızca hasta adı yeterli değildir.",
-   "C": "Tarih tek başına yeterli bir etiket bilgisi değildir.",
    "D": "Numara tek başına yeterli değildir.",
-   "E": "Hekimin diploma numarası slaytta istenmemiştir."
+   "E": "Hekimin diploma numarası slaytta istenmemiştir.",
+   "A": "Tarih tek başına yeterli bir etiket bilgisi değildir."
   },
   "p": 30,
   "hl": "Örnek etiketi (numara, hasta adı, tarih) hazırlanmalı",
@@ -1330,13 +1330,13 @@
   "sec": "full",
   "stem": "İpliklenme (string) testinde bakteri kolonisi hangi solüsyon içinde süspanse edilir?",
   "o": [
-   "%0.5'lik sodium deoxycholate solüsyonu",
+   "%2'lik asetik asit",
    "%3'lük KOH solüsyonu",
    "%10'luk NaCl solüsyonu",
    "%0.9'luk serum fizyolojik",
-   "%2'lik asetik asit"
+   "%0.5'lik sodium deoxycholate solüsyonu"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "String testinde selektif olmayan besiyerinde üretilmiş koloni **%0.5'lik sodium deoxycholate solüsyonu içinde** süspanse edildiğinde iplik gibi uzar.",
@@ -1344,7 +1344,7 @@
    "B": "KOH, mantar incelemesinde kullanılan bir çözeltidir.",
    "C": "%10 NaCl halofilik bakteri üretiminde kullanılır, string testinde değil.",
    "D": "Serum fizyolojik yalnızca süspansiyon amaçlı kullanılır, test sonucu vermez.",
-   "E": "Asetik asit string testinde kullanılmaz."
+   "A": "Asetik asit string testinde kullanılmaz."
   },
   "p": 36,
   "hl": "%0.5’lik Sodium deoxycholate solüsyonu içinde",
@@ -1406,20 +1406,20 @@
   "stem": "Vibrio cholerae'yı Aeromonas ve diğer Vibrio türlerinden ayıran biyokimyasal özellik aşağıdakilerden hangisidir?",
   "o": [
    "Oksidaz pozitifliği",
-   "Arginin dihidrolaz negatifliği",
-   "Katalaz negatifliği",
    "İndol negatifliği",
+   "Katalaz negatifliği",
+   "Arginin dihidrolaz negatifliği",
    "H2S pozitifliği"
   ],
-  "a": "B",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "V. cholerae'nın Aeromonas ve diğer Vibrio türlerinden farkı **arginin dihidrolazın negatif** olmasıdır.",
   "x": {
    "A": "Oksidaz pozitifliği hem Vibrio hem Aeromonas için ortaktır; enterobakterilerden ayırır.",
    "C": "V. cholerae katalaz pozitiftir.",
-   "D": "V. cholerae indol pozitiftir.",
-   "E": "V. cholerae H2S negatiftir, ancak bu özellik Aeromonas ayrımı için verilmemiştir."
+   "E": "V. cholerae H2S negatiftir, ancak bu özellik Aeromonas ayrımı için verilmemiştir.",
+   "B": "V. cholerae indol pozitiftir."
   },
   "p": 38,
   "hl": "Aeromonas ve diğer Vibrio türlerinden farkı Arginin dihidrolaz negatiftir",
@@ -1455,21 +1455,21 @@
   "sec": "full",
   "stem": "Vibrio cholerae'nın toksijenik serogrupları aşağıdakilerden hangisidir?",
   "o": [
-   "O1 ve O139",
-   "O2 ve O138",
    "O37 ve O75",
+   "O2 ve O138",
+   "O1 ve O139",
    "O1 ve O2",
    "Yalnızca O139"
   ],
-  "a": "A",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**O1 ve O139 toksijenik serogruplardır** (epidemik ve pandemik kolera); O2-O138 ise toksijenik olmayan serogruplardır.",
   "x": {
    "B": "O2 ve O138 toksijenik olmayan grubun sınırlarıdır.",
-   "C": "O37 ve O75 toksijenik olmayan serogruplar içindedir.",
    "D": "O2 toksijenik değildir.",
-   "E": "O1 de toksijenik bir serogruptur."
+   "E": "O1 de toksijenik bir serogruptur.",
+   "A": "O37 ve O75 toksijenik olmayan serogruplar içindedir."
   },
   "p": 39,
   "hl": "O1 ve O139 toksijenik serogruplardır",

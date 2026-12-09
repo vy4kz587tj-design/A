@@ -54,21 +54,21 @@
   "sec": "full",
   "stem": "Campylobacter türlerinin oluşturduğu infeksiyona verilen ad aşağıdakilerden hangisidir?",
   "o": [
-   "Kampilobakteriyoz",
+   "Salmonelloz",
    "Bruselloz",
    "Listeriyoz",
-   "Salmonelloz",
+   "Kampilobakteriyoz",
    "Yersiniyoz"
   ],
-  "a": "A",
+  "a": "D",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Campylobacter'in yaptığı infeksiyona **kampilobakteriyoz** adı verilir.",
   "x": {
    "B": "Bruselloz Brucella türlerinin yaptığı infeksiyondur.",
    "C": "Listeriyoz Listeria monocytogenes infeksiyonudur.",
-   "D": "Salmonelloz Salmonella türlerinin yaptığı tablodur.",
-   "E": "Yersiniyoz Yersinia enterocolitica infeksiyonudur."
+   "E": "Yersiniyoz Yersinia enterocolitica infeksiyonudur.",
+   "A": "Salmonelloz Salmonella türlerinin yaptığı tablodur."
   },
   "p": 2,
   "hl": "Yaptığı infeksiyona kampilobakteriyoz adı",
@@ -154,13 +154,13 @@
   "sec": "full",
   "stem": "Campylobacter fetus hangi tip tablo ile ilişkilendirilmektedir?",
   "o": [
-   "Sistemik infeksiyon",
+   "Endokardit dışı hiçbir tablo",
    "Sadece gastrointestinal sistem infeksiyonu",
    "Üst solunum yolu infeksiyonu",
    "Üriner sistem infeksiyonu",
-   "Endokardit dışı hiçbir tablo"
+   "Sistemik infeksiyon"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**C. fetus** gastrointestinal tablodan çok **sistemik infeksiyon** ile ilişkilidir; bağışıklığı baskılanmış kişilerde bakteriyemi yapabilir.",
@@ -168,7 +168,7 @@
    "B": "Gastrointestinal sistem infeksiyonu C. jejuni ve C. coli ile ilişkilidir.",
    "C": "Campylobacter üst solunum yolu etkeni değildir.",
    "D": "Üriner sistem tutulumu Campylobacter için tipik değildir.",
-   "E": "C. fetus özellikle immünsüpresiflerde bakteriyemiye yol açabilir."
+   "A": "C. fetus özellikle immünsüpresiflerde bakteriyemiye yol açabilir."
   },
   "p": 3,
   "hl": "C.fetus : Sistemik infeksiyon",
@@ -305,13 +305,13 @@
   "sec": "full",
   "stem": "Campylobacter'in büyüklüğü slaytta hangi aralıkta verilmiştir?",
   "o": [
-   "0,5-5 µm",
+   "6-9 µm",
    "10-20 µm",
    "0,05-0,1 µm",
    "20-30 µm",
-   "6-9 µm"
+   "0,5-5 µm"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Campylobacter **0,5-5 µm büyüklüğünde**, oksidaz ve katalaz pozitif, üreaz negatif bir bakteridir.",
@@ -319,7 +319,7 @@
    "B": "10-20 µm bakteriler için çok büyük bir ölçüdür.",
    "C": "0,05-0,1 µm virüs boyutlarına yakındır.",
    "D": "20-30 µm bakteri boyutu değildir.",
-   "E": "6-9 µm slaytta verilen aralığın dışındadır."
+   "A": "6-9 µm slaytta verilen aralığın dışındadır."
   },
   "p": 4,
   "hl": "0,5-5µm büyüklüğünde, Oksidaz (+) , Katalaz (+)",
@@ -380,21 +380,21 @@
   "sec": "full",
   "stem": "C. jejuni'nin kirpik antijenlerine göre belirlenmiş serotip sayısı kaçtır?",
   "o": [
-   "50",
-   "90",
    "35",
+   "90",
+   "50",
    "139",
    "7"
   ],
-  "a": "A",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "C. jejuni'de **kirpik antijenlerine göre 50 serotipi** belirlenmiştir; O antijenlerine göre ise 90 serotip vardır.",
   "x": {
    "B": "90, O antijenlerine göre belirlenen serotip sayısıdır.",
-   "C": "35 sayısı Vibrio cinsindeki tür sayısı ile ilgilidir.",
    "D": "139 Vibrio cholerae O139 serogrubunu hatırlatır.",
-   "E": "7 slaytta serotip sayısı olarak verilmemiştir."
+   "E": "7 slaytta serotip sayısı olarak verilmemiştir.",
+   "A": "35 sayısı Vibrio cinsindeki tür sayısı ile ilgilidir."
   },
   "p": 5,
   "hl": "Kirpik antijenlerine göre 50 serotipi belirlenmiştir.",
@@ -431,12 +431,12 @@
   "stem": "Campylobacter'in fiziksel faktörlere direnci ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
    "Kuruluğa ve donmaya dirençlidir",
-   "Kuruluğa ve donmaya duyarlıdır",
+   "Mide asidine dirençlidir",
    "Spor yaparak kuruluğa dayanır",
    "Pastörizasyona dirençlidir",
-   "Mide asidine dirençlidir"
+   "Kuruluğa ve donmaya duyarlıdır"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Campylobacter **dış koşullara, özellikle kuruluğa ve donmaya duyarlıdır**; dayanıklı bir bakteri değildir.",
@@ -444,7 +444,7 @@
    "A": "Tam tersine kuruluk ve donma bakteriyi hızla etkisizleştirir.",
    "C": "Campylobacter sporsuzdur.",
    "D": "İyi pastörize olmamış süt bulaş kaynağıdır; pastörizasyon etkilidir.",
-   "E": "Mikroorganizma gastrik asit tarafından öldürülür."
+   "B": "Mikroorganizma gastrik asit tarafından öldürülür."
   },
   "p": 6,
   "hl": "kuruluğa ve donmaya muhafaza edilmiş",
@@ -506,12 +506,12 @@
   "stem": "Dışkının Gram boyamasında Campylobacter ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
    "Kalın oldukları için çok belirgin görünürler",
-   "Tipik martı kanadı görünümü verirler ancak çok ince olduklarından kolay görünmezler",
+   "Kapsülleri ile kolay ayırt edilirler",
    "Gram pozitif boyanırlar",
    "Spor yapıları ile tanınırlar",
-   "Kapsülleri ile kolay ayırt edilirler"
+   "Tipik martı kanadı görünümü verirler ancak çok ince olduklarından kolay görünmezler"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Dışkının Gram boyasında **tipik martı kanadı görünümü** izlenir; ancak bakteriler **çok ince olduklarından kolay görünmezler**.",
@@ -519,7 +519,7 @@
    "A": "Çok ince olmaları nedeniyle zor görülürler.",
    "C": "Campylobacter Gram negatif boyanır.",
    "D": "Sporsuz bir bakteridir.",
-   "E": "Kapsülsüzdür."
+   "B": "Kapsülsüzdür."
   },
   "p": 7,
   "hl": "Dışkının Gram boyasında tipik “martı kanadı” görünümü",
@@ -631,12 +631,12 @@
   "stem": "Campylobacter izolasyonunda kullanılan ve kısaltması CCDA olan besiyeri aşağıdakilerden hangisidir?",
   "o": [
    "Cystine Casein Dextrose Agar",
-   "Charcoal Cefoperazone Deoxycholate agar",
+   "Charcoal Colistin Desoxycholate agar",
    "Citrate Chloride Deoxycholate agar",
    "Casein Cefoxitin Dextrose agar",
-   "Charcoal Colistin Desoxycholate agar"
+   "Charcoal Cefoperazone Deoxycholate agar"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "CCDA, **Charcoal Cefoperazone Deoxycholate agar** kısaltmasıdır ve Campylobacter izolasyonunda kullanılır (Skirröw, Butzler, Campy-Bap ile birlikte).",
@@ -644,7 +644,7 @@
    "A": "Cystine Casein Dextrose Agar Campylobacter besiyeri olarak verilmemiştir.",
    "C": "Citrate Chloride Deoxycholate agar diye bir besiyeri slaytta yoktur.",
    "D": "Casein Cefoxitin Dextrose agar slaytta geçmez.",
-   "E": "Kısaltmanın açılımında kolistin değil sefoperazon yer alır."
+   "B": "Kısaltmanın açılımında kolistin değil sefoperazon yer alır."
   },
   "p": 8,
   "hl": "Charcoal Cefoperazone Deoxycholate agar (CCDA)",
@@ -857,20 +857,20 @@
   "stem": "Akut enterit tablosuna yol açan Campylobacter türleri aşağıdakilerden hangisinde doğru verilmiştir?",
   "o": [
    "Yalnızca C. fetus",
-   "C. jejuni, C. coli ve C. upsaliensis",
    "Yalnızca C. mustealae",
+   "C. jejuni, C. coli ve C. upsaliensis",
    "C. fetus ve C. mimicus",
    "Yalnızca C. coli"
   ],
-  "a": "B",
+  "a": "C",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "**C. jejuni, C. coli ve C. upsaliensis** akut enterit tablosuna yol açar; diyare, ateş ve kramp tarzı ciddi abdominal ağrı görülür.",
   "x": {
    "A": "C. fetus daha çok sistemik infeksiyon ve bakteriyemi ile ilişkilidir.",
-   "C": "H. mustealae bir Helicobacter türüdür.",
    "D": "V. mimicus bir Vibrio türüdür.",
-   "E": "C. coli tek başına değil, C. jejuni ve C. upsaliensis ile birlikte sayılmıştır."
+   "E": "C. coli tek başına değil, C. jejuni ve C. upsaliensis ile birlikte sayılmıştır.",
+   "B": "H. mustealae bir Helicobacter türüdür."
   },
   "p": 11,
   "hl": "C.coli ve C.upsaliensis akut enterit tablosuna yol açarlar",
@@ -982,12 +982,12 @@
   "stem": "Campylobacter enteriti hangi mevsimlerde daha fazla görülür?",
   "o": [
    "Kış ve ilkbahar",
-   "Yaz ayları ve sonbahar",
+   "Mevsimsel farklılık göstermez",
    "Yalnızca kış",
    "Yalnızca ilkbahar",
-   "Mevsimsel farklılık göstermez"
+   "Yaz ayları ve sonbahar"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Campylobacter enteriti **yaz aylarında ve sonbaharda daha fazla** görülür.",
@@ -995,7 +995,7 @@
    "A": "Kış ve ilkbahar artışı slaytta belirtilmemiştir.",
    "C": "Kış aylarına özgü bir artış tanımlanmamıştır.",
    "D": "İlkbahara özgü bir artış verilmemiştir.",
-   "E": "Belirgin mevsimsel artış vardır."
+   "B": "Belirgin mevsimsel artış vardır."
   },
   "p": 11,
   "hl": "Yaz aylarında ve sonbaharda daha fazla görülür",
@@ -1131,13 +1131,13 @@
   "sec": "full",
   "stem": "Tıbbi önemi olan Helicobacter türleri aşağıdakilerden hangisinde doğru verilmiştir?",
   "o": [
-   "H. pylori ve H. mustealae",
+   "H. coli ve H. fetus",
    "H. pylori ve C. jejuni",
    "H. mustealae ve V. mimicus",
    "H. pylori ve P. shigelloides",
-   "H. coli ve H. fetus"
+   "H. pylori ve H. mustealae"
   ],
-  "a": "A",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Helicobacter cinsinde **tıbbi önemi olan iki tür H. pylori ve H. mustealae**'dir.",
@@ -1145,7 +1145,7 @@
    "B": "C. jejuni bir Campylobacter türüdür.",
    "C": "V. mimicus Vibrio cinsindendir.",
    "D": "Plesiomonas shigelloides Vibrionaceae ile ilişkili ayrı bir cinstir.",
-   "E": "H. coli ve H. fetus diye türler slaytta yer almaz; coli ve fetus Campylobacter türleridir."
+   "A": "H. coli ve H. fetus diye türler slaytta yer almaz; coli ve fetus Campylobacter türleridir."
   },
   "p": 13,
   "hl": "H. pylori ve H. mustealae olmak üzere tıbbi",
@@ -1157,12 +1157,12 @@
   "stem": "Helicobacter'in morfolojisi ile ilgili aşağıdakilerden hangisi doğrudur?",
   "o": [
    "Yalnızca kok şeklindedir",
-   "Düz, eğri veya heliks şeklinde olabilir",
+   "Küme yapan diplokoktur",
    "Dallanan filamentler oluşturur",
    "Mantar benzeri hifler yapar",
-   "Küme yapan diplokoktur"
+   "Düz, eğri veya heliks şeklinde olabilir"
   ],
-  "a": "B",
+  "a": "E",
   "src": "Komite slaytı",
   "tag": "slayt",
   "why": "Helicobacter **düz, eğri veya heliks şeklinde** olabilen, kirpikli ve hareketli bir bakteridir.",
@@ -1170,7 +1170,7 @@
    "A": "Kok şekli yalnızca eski kültürlerde görülür; temel morfoloji heliks/eğridir.",
    "C": "Dallanan filamentler Actinomyces/Nocardia için tipiktir.",
    "D": "Hif yapısı mantarlara aittir.",
-   "E": "Diplokok morfolojisi Neisseria için tipiktir."
+   "B": "Diplokok morfolojisi Neisseria için tipiktir."
   },
   "p": 13,
   "hl": "Düz, eğri veya heliks şeklinde",
