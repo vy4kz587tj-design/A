@@ -158,7 +158,7 @@ class Book:
         """önce tüm ders slaytları: baştan sona sarı fosfor + 4 renk altçizgi (slayt no = PDF sayfa no)"""
         n = len(slss.words(deck)); c = self.c
         for p in range(1, n + 1):
-            path, pw, ph = slss.slide_full(deck, p)
+            path, pw, ph = slss.slide_full(deck, p, 125 if len(slss.words(deck)) > 150 else 170)
             c.setPageSize((pw, ph)); c.drawImage(ImageReader(path), 0, 0, pw, ph)
             c.showPage()
         c.setPageSize((W, H)); self.off = n
