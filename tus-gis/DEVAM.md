@@ -213,3 +213,10 @@ ui-ux-pro-max becerisi `.claude/skills_pasif/` içinde (pasif).
 - Sıra: mb_kucuk → mb_nonferm (sıfırdan) → mb_anaerop → an_pankreas → an_periton → an_arter →
   bk_protein → fz_salgi → fz_emilim → fz_beslenme → mb_salmonella/mb_enterik takviye.
 - PDF'ler SONDA hep birlikte gönderilecek ("hepsini yap öyle at").
+
+## 9 Aralık 2026 ~05:30 — 5 paralel ajan (kullanıcı istedi)
+Drive klasörü 1uoi-2mAL2keljzY45xvFBFYFmJxGb2Qh: tüm slaytlar orada (UNLISTED, curl drive.usercontent.google.com ile iner; ortam "TUS GİS (Drive indirme)").
+13 yeni deste eklendi (an_agiz/dil/pharynx/karin/mide/karaciger/bagirsak, bk_karb, hi_tukpank/sindirim/ozmide/kcsafra/gelisim) + slaytı gelen fz_yapi, fz_motilite, mb_lab, mb_sporlu, bk_lipit(yeni 245 s).
+Ajan talimatı: bin/AJAN.md. Gruplar: [mb_kucuk,mb_nonferm,mb_anaerop] [bk_protein,bk_lipit,mbB,mbC,mbA] [an_pankreas..an_bagirsak] [fz_*] [hi_*].
+Hedef her deste ≥170 full + ≥120 practice. Kesilirse: aynı gruplarla yeni ajan, AJAN.md'yi uygulasın (mevcutları sayıp eksiği yazar).
+Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrelia, mb_kivrik. Diğerleri derleniyor/ajan bekliyor.
