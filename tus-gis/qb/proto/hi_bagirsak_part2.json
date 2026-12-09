@@ -1,0 +1,340 @@
+[
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Slayta göre kalın bağırsağın bölümleri hangisinde doğru verilmiştir?",
+"o": [
+"Çekum, kolon, appendiks, rektum",
+"Duodenum, jejunum, ileum",
+"Çekum, ileum, kolon, rektum",
+"Kolon, rektum, jejunum",
+"Yalnız kolon ve rektum"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsaklar **çekum, kolon (çıkan, transvers, inen, sigmoid), appendiks ve rektumdan** oluşur.",
+"x": {
+"B": "İnce bağırsak bölümleri.",
+"C": "İleum ince bağırsaktır.",
+"D": "Jejunum ince bağırsaktır.",
+"E": "Çekum ve appendiks de dahildir."
+},
+"trap": "Appendiks kalın bağırsak bölümü olarak sayılır.",
+"p": 28,
+"hl": "Kalın bağırsaklar çekum, kolon (çıkan, transvers, inen ve sigmoid",
+"akilda": "Kalın bağırsaklar çekum, kolon (çıkan, transvers, inen ve sigmoid"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsağın slaytta verilen yaklaşık uzunluğu hangisidir?",
+"o": [
+"6 m",
+"180 cm",
+"3,5 m",
+"25 cm",
+"2-4 cm"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsaklar **yaklaşık 180 cm** uzunluğundadır.",
+"x": {
+"A": "İnce bağırsak.",
+"C": "İleum.",
+"D": "Duodenum.",
+"E": "Anal kanal."
+},
+"trap": "İnce bağırsak 6 m, kalın 180 cm.",
+"p": 29,
+"hl": "Yaklaşık 180 cm uzunluğunda olan kalın",
+"akilda": "Yaklaşık 180 cm uzunluğunda olan kalın"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi slaytta kalın bağırsağın başlıca görevleri arasında yer almaz?",
+"o": [
+"Su, tuz, mineral ve vitamin emilimi",
+"Mukus sekresyonu",
+"Protein ve disakkaritlerin enzimatik sindirimi",
+"Feçesin depolanması",
+"Emilmeyen artıkların şekillenmesinin sağlanması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsağın görevleri: **absorbsiyon (su, tuz, mineral, vitamin), mukus sekresyonu ve feçes depolanması**.",
+"x": {
+"A": "Görevleri arasında.",
+"B": "Görevleri arasında.",
+"D": "Görevleri arasında.",
+"E": "Mukusun işlevi olarak sayılır."
+},
+"trap": "Peptidaz/disakkaridaz enterosit (ince bağırsak) özelliğidir.",
+"p": 29,
+"hl": "Absorbsiyon: Su, tuz, mineral ve vitaminler kalın",
+"akilda": "Absorbsiyon: Su, tuz, mineral ve vitaminler kalın"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsakta goblet hücrelerinin salgıladığı mukusun slaytta belirtilen işlevleri hangisidir?",
+"o": [
+"Antibakteriyel lizozim içerir",
+"pH'yı 8,8-9,3'e yükseltir",
+"Bikarbonat ve su salgısını uyarır",
+"Mukozayı kayganlaştırır ve emilmeyen gıda artıklarını yapıştırarak şekillenmesini sağlar",
+"Su emilimini sağlar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Goblet hücrelerinden salgılanan **nötral mukus**, mukozayı **kayganlaştırır**, gıda artıklarını yapıştırarak **şekillenmesini** sağlar.",
+"x": {
+"A": "Paneth hücresi ürünü.",
+"B": "Brunner bezi salgısı.",
+"C": "Sekretin etkisi.",
+"E": "Absorpsiyon mukozanın görevidir, mukusun değil."
+},
+"trap": "Kalın bağırsak mukusu slaytta \"nötral\" diye geçer.",
+"p": 29,
+"hl": "salgılanan nötral mukus, mukozayı kayganlaştırır",
+"akilda": "salgılanan nötral mukus, mukozayı kayganlaştırır"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsağı ince bağırsaktan ayıran özellik hangisidir?",
+"o": [
+"Goblet hücresi bulunmaması",
+"Lieberkühn kriptası bulunmaması",
+"Submukozanın farklı olması",
+"Mikrovillus bulunmaması",
+"Villus ve plika sirkülaris bulunmaması"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İnce bağırsaktan farklı olarak kalın bağırsakta **villus ve plika sirkülaris yoktur**.",
+"x": {
+"A": "Goblet daha çoktur.",
+"B": "Kriptalar daha uzun ve çoktur.",
+"C": "Submukoza ince bağırsaktaki gibidir.",
+"D": "Epitel çizgili kenarlıdır."
+},
+"trap": "Kript vardır; villus yoktur.",
+"p": 30,
+"hl": "İnce bağırsaklardan farklı olarak villus ve plika sirkülaris",
+"akilda": "İnce bağırsaklardan farklı olarak villus ve plika sirkülaris"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Tenya koli ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Longitudinal kas tabakasının kalınlaşmasıyla oluşan üç banttır",
+"Sirküler kas tabakasının kalınlaşmasıdır",
+"Rektum ve appendikste de bulunur",
+"Mukoza ve submukozanın katlanmasıdır",
+"İki banttan oluşur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tenya koli**, longitudinal kas tabakalarının kalınlaşmasıyla oluşan **üç bant**tır (libera, mesocolica, omentalis).",
+"x": {
+"B": "Longitudinal tabaka kalınlaşmasıdır.",
+"C": "Rektum, anal kanal ve appendikste bulunmaz.",
+"D": "Bu plika sirkülaristir.",
+"E": "Üç bant vardır."
+},
+"trap": "İç sirküler tabaka kalınlaşırsa iç anal sfinkter olur.",
+"p": 30,
+"hl": "longitudinal kas tabakalarının",
+"akilda": "longitudinal kas tabakalarının"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Aşağıdaki bölümlerin hangisinde tenya koli bulunur?",
+"o": [
+"Rektum",
+"Transvers kolon",
+"Anal kanal",
+"Appendiks",
+"İleum"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tenya koli **rektum, anal kanal ve appendikste bulunmaz**; çekum ve kolonda bulunur.",
+"x": {
+"A": "Tenya koli bulunmaz.",
+"C": "Tenya koli bulunmaz.",
+"D": "Tenya koli bulunmaz.",
+"E": "İnce bağırsakta tenya koli yok."
+},
+"trap": "Appendiks kalın bağırsağa benzer ama tenya kolisi yoktur.",
+"p": 30,
+"hl": "bulundurur. (rektum, anal kanal ve appendikste",
+"akilda": "bulundurur. (rektum, anal kanal ve appendikste"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Tenya kolinin üç bandı hangisinde doğru verilmiştir?",
+"o": [
+"Libera, analis, omentalis",
+"Mesocolica, sirkülaris, libera",
+"Libera, mesocolica, omentalis",
+"Omentalis, mezenterika, pektinata",
+"Libera, mesocolica, transversalis"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tenya koli üç banttır: **libera, mesocolica, omentalis**.",
+"x": {
+"A": "Analis kolumna analise aittir.",
+"B": "Sirkülaris plikaya aittir.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+},
+"trap": "Bant adlarını ezberle.",
+"p": 30,
+"hl": "(libera, mesocolica",
+"akilda": "(libera, mesocolica"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsak lamina propriası ince bağırsakla karşılaştırıldığında hangisi doğrudur?",
+"o": [
+"Kriptalar daha kısa ve seyrektir",
+"Lenfatik nodüller daha küçük ve azdır",
+"Paneth hücreleri daha çoktur",
+"Lieberkühn kriptaları daha uzun ve daha çok sayıdadır",
+"Goblet hücreleri daha azdır"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsakta **Lieberkühn kriptaları daha uzun ve daha çok** sayıdadır; **lenfatik nodüller daha büyük ve çoktur**.",
+"x": {
+"A": "Tersi doğrudur.",
+"B": "Daha büyük ve çoktur.",
+"C": "Kalın bağırsakta Paneth yoktur.",
+"E": "Daha çoktur."
+},
+"trap": "Kalın bağırsak: kript↑, goblet↑, nodül↑, Paneth yok.",
+"p": 31,
+"hl": "Lieberkühn kriptaları daha uzun ve daha",
+"akilda": "Lieberkühn kriptaları daha uzun ve daha"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsak bezlerinde bulunmayan hücre tipi hangisidir?",
+"o": [
+"Goblet hücresi",
+"Çizgili kenarlı prizmatik hücre",
+"Absorbtif hücre",
+"Kök (indiferensiye) hücre",
+"Paneth hücresi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kalın bağırsak bezlerinde goblet hücreleri daha çoktur, **Paneth hücreleri bulunmaz**.",
+"x": {
+"A": "Daha çoktur.",
+"B": "Epiteli oluşturur.",
+"C": "Su ve tuz emilimi.",
+"D": "Slaytta yok denmez."
+},
+"trap": "Appendiks istisna: Paneth hücresi bulunur.",
+"p": 31,
+"hl": "Paneth hücreleri bulunmaz",
+"akilda": "Paneth hücreleri bulunmaz"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kolonun tunika muskularisi ile ilgili hangisi doğrudur?",
+"o": [
+"İç sirküler tabaka incedir, dış longitudinal tabaka tenya koli bantları yapar",
+"İç sirküler tabaka çok kalındır",
+"Dış longitudinal tabaka tek yapılı ve kalındır",
+"İki tabaka arasında submukozal pleksus bulunur",
+"Tamamen iskelet kasıdır"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İç sirküler tabaka kolonda incedir**; çekum ve kolonda dış longitudinal tabaka **tenya kolileri** oluşturur.",
+"x": {
+"B": "Kolonda incedir.",
+"C": "Bu rektum/anal kanal/appendiks özelliği.",
+"D": "İki tabaka arasında myenterik pleksus bulunur.",
+"E": "Düz kastır; iskelet kası dış anal sfinkterdedir."
+},
+"trap": "Rektumda longitudinal tabaka tek parça ve kalındır.",
+"p": 34,
+"hl": "Tunika Muskularis: İç sirküler tabaka kolonda incedir",
+"akilda": "Tunika Muskularis: İç sirküler tabaka kolonda incedir"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kalın bağırsakta tunika muskularisin iki kas tabakası arasında bulunan yapı hangisidir?",
+"o": [
+"Brunner bezleri",
+"Myenterik pleksus",
+"Peyer plakları",
+"Hemoroidal venöz pleksus",
+"Lakteal"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İki kas tabakası arasında myenterik pleksus** bulunur.",
+"x": {
+"A": "Duodenum submukozası.",
+"C": "İleum submukozası.",
+"D": "Anal kanal submukozası.",
+"E": "Villus içindedir."
+},
+"trap": "Anal kanalda damar pleksusu submukozadadır.",
+"p": 34,
+"hl": "İki kas tabakası arasında, myenterik pleksus bulunur",
+"akilda": "İki kas tabakası arasında, myenterik pleksus bulunur"
+},
+{
+"deck": "hi_bagirsak",
+"sec": "full",
+"stem": "Kolonun en dış tabakası ile ilgili hangisi doğrudur?",
+"o": [
+"Kolon tümüyle seroza ile örtülüdür",
+"En dış tabaka her yerde adventisyadır",
+"Periton kolonu tümüyle kuşatmaz; peritonun olmadığı yerde en dış tabaka adventisyadır",
+"En dış tabaka tenya kolidir",
+"Kolonda en dış tabaka iskelet kasıdır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Periton kolonu tümüyle kuşatmaz**; peritonun bulunmadığı alanlarda **en dış tabaka adventisya**dır.",
+"x": {
+"A": "Periton tümüyle kuşatmaz.",
+"B": "Peritonlu alanlarda serozadır.",
+"D": "Tenya koli kas tabakasıdır.",
+"E": "Slaytta yok."
+},
+"trap": "Seroza = mezotel + bağ doku; adventisya = gevşek bağ doku.",
+"p": 34,
+"hl": "Periton, kolonu tümüyle kuşatmaz",
+"akilda": "Periton, kolonu tümüyle kuşatmaz"
+}
+]
