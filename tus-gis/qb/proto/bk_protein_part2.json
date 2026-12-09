@@ -1,0 +1,1452 @@
+[
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Periferik dokulardan karaciğere azot taşınmasında başlıca kullanılan amino asitler hangileridir?",
+"o": [
+"Lösin ve lizin",
+"Alanin ve glutamin",
+"Glisin ve serin",
+"Tirozin ve triptofan",
+"Aspartat ve asparagin"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Periferden azot karaciğere özellikle **alanin ve glutamin** yapısında taşınır.",
+"x": {
+"A": "Tamamen ketojenik amino asitlerdir.",
+"C": "Slaytta taşıyıcı olarak geçmez.",
+"D": "Slaytta taşıyıcı olarak geçmez.",
+"E": "Slaytta taşıyıcı olarak geçmez."
+},
+"p": 37,
+"hl": "periferik dokulardan azot karaciğere özellikle alanin ve glutamin yapısında taşınır",
+"akilda": "periferik dokulardan azot karaciğere özellikle alanin ve glutamin yapısında taşınır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Merkezi sinir sisteminin en önemli inhibitör nörotransmitteri GABA hangi amino asitten sentezlenir?",
+"o": [
+"Glisin",
+"Triptofan",
+"Glutamat",
+"Tirozin",
+"Histidin"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**GABA**, MSS'nin en önemli inhibitör nörotransmitteridir ve **glutamattan** sentezlenir.",
+"x": {
+"A": "Hem, kreatin, glutatyon öncülüdür.",
+"B": "Serotonin ve melatonin öncülüdür.",
+"D": "Dopamin öncülüdür.",
+"E": "Histamin öncülüdür."
+},
+"p": 37,
+"hl": "Glutamat amino asidinden sentezlenir",
+"akilda": "Glutamat amino asidinden sentezlenir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Çoğu amino asidin katabolizmasında ilk adım aşağıdakilerden hangisidir?",
+"o": [
+"α-amino grubunun α-ketoglutarata transferi",
+"Oksidatif deaminasyon",
+"Dekarboksilasyon",
+"Karbamoil fosfat oluşumu",
+"Doğrudan üreye dönüşüm"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Çoğu amino asit katabolizmasında ilk adım **α-amino grubunun α-ketoglutarata transferidir** (transaminasyon); α-keto asit ve glutamat oluşur.",
+"x": {
+"B": "Transaminasyonla oluşan glutamata uygulanır.",
+"C": "Slaytta ilk adım olarak verilmemiştir.",
+"D": "Üre siklüsünün ilk basamağıdır.",
+"E": "Azot önce glutamat üzerinden toplanır."
+},
+"p": 38,
+"hl": "Çoğu amino asit katabolizmasında ilk adım α-amino grubunun α-ketoglutarata transferidir",
+"akilda": "Çoğu amino asit katabolizmasında ilk adım α-amino grubunun α-ketoglutarata transferidir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aminotransferaz reaksiyonlarıyla ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Koenzim olarak piridoksal fosfat kullanılır",
+"Amino grubu alıcısı α-ketoglutarattır",
+"Endojen amino asit sentezinde de kullanılabilir",
+"Reaksiyonlar geri dönüşümsüzdür",
+"Her biri bir veya birkaç amino grup vericisine spesifiktir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Transaminaz reaksiyonları **geri dönüşümlüdür** (denge sabitleri 1'e yakın).",
+"x": {
+"A": "Doğru; PLP (B6 türevi) koenzimdir.",
+"B": "Doğru.",
+"C": "Doğru; glutamattan keto aside amino grubu aktarılabilir.",
+"E": "Doğru."
+},
+"p": 39,
+"hl": "Amino grubu alıcısı daima α",
+"akilda": "Amino grubu alıcısı daima α"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Transaminazların koenzimi hangi vitaminin türevidir?",
+"o": [
+"B12",
+"B1",
+"B3",
+"Folik asit",
+"B6"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Aminotransferazlarda **piridoksal fosfat (B6 türevi)** koenzim olarak görev yapar.",
+"x": {
+"A": "Metiyonin sentaz ve metilmalonil-KoA mutazda görevlidir.",
+"B": "BCKD kompleksinde (tiamin) görev alır.",
+"C": "Triptofandan sentezlenen vitamindir.",
+"D": "THF ile tek karbon transferi yapar."
+},
+"p": 39,
+"hl": "Piridoksal fosfat (PLP: B6 vitamini türevi) koenzim olarak görev yapar",
+"akilda": "Piridoksal fosfat (PLP: B6 vitamini türevi) koenzim olarak görev yapar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "AST'nin amino asit katabolizmasındaki rolü ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Alaninden α-ketoglutarata amino grup aktarır",
+"Glutamatı oksidatif deamine eder",
+"Glutamini glutamata çevirir",
+"Glutamattan oksalasetata amino grup aktararak aspartat oluşturur",
+"Argininden üre oluşturur"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "AST genelde tersine çalışır: **glutamattan oksalasetata amino grup transferiyle aspartat** oluşturur; aspartat üre siklüsünde azot vericisidir.",
+"x": {
+"A": "ALT'nin reaksiyonudur.",
+"B": "Glutamat dehidrogenazın işidir.",
+"C": "Glutaminazın işidir.",
+"E": "Arginazın işidir."
+},
+"p": 40,
+"hl": "Aspartat üre siklüsünde azot vericisidir",
+"akilda": "Aspartat üre siklüsünde azot vericisidir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "ALT'nin katalizlediği reaksiyon aşağıdakilerden hangisidir?",
+"o": [
+"Glutamattan oksalasetata amino grubu transferi",
+"Glutamatın oksidatif deaminasyonu",
+"Alaninden α-ketoglutarata amino grubu transferi",
+"Argininosuksinatın yıkımı",
+"Serinin pirüvata dehidrasyonu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**ALT**, alaninden amino grubunu α-ketoglutarata transfer ederek glutamat oluşturur.",
+"x": {
+"A": "AST'nin reaksiyonudur.",
+"B": "GDH reaksiyonudur.",
+"D": "Argininosuksinat liyaz reaksiyonudur.",
+"E": "Serin dehidrataz reaksiyonudur."
+},
+"p": 40,
+"hl": "ALT : alanin amino asidinden amino grubunu α",
+"akilda": "ALT : alanin amino asidinden amino grubunu α"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karaciğer hasarına en özgül aminotransferaz aşağıdakilerden hangisidir?",
+"o": [
+"AST",
+"Glutamat dehidrogenaz",
+"Arginaz",
+"D-amino asit oksidaz",
+"ALT"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**ALT** hepatositlerde yoğundur ve karaciğer hasarına en özgül enzimdir.",
+"x": {
+"A": "Kalp, kas, böbrekte de bulunur.",
+"B": "Slaytta hasar belirteci olarak verilmemiştir.",
+"C": "Slaytta belirteç olarak geçmez.",
+"D": "Peroksizomal enzimdir."
+},
+"p": 42,
+"hl": "Karaciğer hasarına en özgül enzimdir",
+"akilda": "Karaciğer hasarına en özgül enzimdir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aminotransferazların hücre içi yerleşimiyle ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"ALT tamamen mitokondriyaldir",
+"ALT tamamen sitozolik, AST hem sitozolik hem mitokondriyaldir",
+"AST tamamen sitozoliktir",
+"İkisi de peroksizomaldir",
+"İkisi de hücre dışı enzimdir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**ALT tamamen sitozolik**, **AST hem sitozolik hem mitokondriyal** izoformlara sahiptir.",
+"x": {
+"A": "ALT sitozoliktir.",
+"C": "AST'nin mitokondriyal izoformu da vardır.",
+"D": "Peroksizomal enzim DAO'dur.",
+"E": "Hücre içi enzimlerdir."
+},
+"p": 42,
+"hl": "ALT enzimi tamamen sitozolik yerleşimlidir",
+"akilda": "ALT enzimi tamamen sitozolik yerleşimlidir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Kas hasarında aminotransferazlar için aşağıdakilerden hangisi beklenir?",
+"o": [
+"AST ve az da olsa ALT yükselebilir",
+"Sadece ALT yükselir",
+"İkisi de düşer",
+"Sadece GDH yükselir",
+"Aminotransferazlar etkilenmez"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "AST kalp, kas, böbrekte de bulunur; **kas hasarında AST ve az da olsa ALT yükselebilir**.",
+"x": {
+"B": "ALT karaciğere özgüldür; kas hasarında esas artan AST'dir.",
+"C": "Hasar plazma düzeyini artırır.",
+"D": "Slaytta yoktur.",
+"E": "Kas hasarında AST yükselebilir."
+},
+"p": 42,
+"hl": "dokularda da bulunur. Kas hasarında da AST ve az",
+"akilda": "dokularda da bulunur. Kas hasarında da AST ve az"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Glutamat dehidrogenaz ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Reaksiyonu geri dönüşümlüdür",
+"Oksidatif deaminasyonda NAD⁺ kullanır",
+"Redüktif aminasyonda NADPH kullanır",
+"Fizyolojik koşullarda yalnızca L-amino asitlere etkilidir",
+"Sitozolde yerleşimlidir"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "GDH **mitokondride** (özellikle karaciğer ve böbrek) yerleşimlidir.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru."
+},
+"p": 43,
+"hl": "Enzim: Glutamat dehidrogenaz (GDH) (katalizlediği",
+"akilda": "Enzim: Glutamat dehidrogenaz (GDH) (katalizlediği"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Hücrede NADPH ve amonyak fazlası olduğunda glutamat dehidrogenaz hangi reaksiyonu katalizler?",
+"o": [
+"Redüktif aminasyon",
+"Oksidatif deaminasyon",
+"Transaminasyon",
+"Dekarboksilasyon",
+"Transsülfürasyon"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "NADPH ve amonyak fazlasında GDH **redüktif aminasyonu** katalizler.",
+"x": {
+"B": "NAD⁺ ile yürür; amonyak serbestleştirir.",
+"C": "Aminotransferazların işidir.",
+"D": "Slaytta yoktur.",
+"E": "Homosisteinden sistein yoludur."
+},
+"p": 44,
+"hl": "Hücrede NADPH ve amonyak fazlası olduğunda; Glutamat dehidrojenaz redüktif",
+"akilda": "Hücrede NADPH ve amonyak fazlası olduğunda; Glutamat dehidrojenaz redüktif"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amino asit azotunun serbest amonyağa çevrilmesinde glutamatın merkezi rolünün nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Glutamatın doğrudan üre olması",
+"Glutamatın tamamen ketojenik olması",
+"Amino grupları transaminasyonla glutamatta toplanıp oksidatif deaminasyona uğrar",
+"Glutamatın D-amino asit olması",
+"Glutamatın böbrekte depolanması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Amino asitler amino grubunu **transaminasyonla α-ketoglutarata** aktarır, glutamat oluşur; glutamat **oksidatif deaminasyonla** serbest amonyağa çevrilir.",
+"x": {
+"A": "Glutamat üre değildir.",
+"B": "Glutamat glukojeniktir.",
+"D": "L-amino asittir.",
+"E": "Slaytta yoktur."
+},
+"p": 44,
+"hl": "Amino asitlerin çoğu önce transaminasyon yoluyla amino grubunu α-keto glutarata",
+"akilda": "Amino asitlerin çoğu önce transaminasyon yoluyla amino grubunu α-keto glutarata"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "D-amino asit oksidaz (DAO) ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"NAD⁺ bağımlı mitokondriyal enzimdir",
+"L-amino asitleri transamine eder",
+"Sadece eritrositlerde bulunur",
+"FAD bağımlıdır ve peroksizomlarda bulunur",
+"PLP bağımlı sitozolik enzimdir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "DAO, D-amino asitlerin oksidatif deaminasyonunu yapan **FAD bağımlı**, **peroksizomal** enzimdir (böbrek, karaciğer).",
+"x": {
+"A": "GDH'nin özelliğidir.",
+"B": "Transaminazların özelliğidir.",
+"C": "Böbrek, karaciğer ve beyinde bulunur.",
+"E": "Transaminazların özelliğidir."
+},
+"p": 45,
+"hl": "D-amino asitlerin oksidatif deaminasyonunu katalizleyen bir FAD bağımlı enzimdir",
+"akilda": "D-amino asitlerin oksidatif deaminasyonunu katalizleyen bir FAD bağımlı enzimdir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "NMDA reseptörünün kofaktörü olan ve düzeyi beyinde DAO tarafından düzenlenen D-amino asit hangisidir?",
+"o": [
+"D-alanin",
+"D-serin",
+"D-glutamat",
+"D-lösin",
+"D-aspartat"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**D-serin**, NMDA reseptörlerinin kofaktörüdür; DAO beyinde düzeyini regüle eder.",
+"x": {
+"A": "Slaytta verilmemiştir.",
+"C": "Slaytta verilmemiştir.",
+"D": "Slaytta verilmemiştir.",
+"E": "Slaytta kofaktör olarak verilmemiştir."
+},
+"p": 46,
+"hl": "D-serin, N- metil-D-aspartat (NMDA) reseptörlerinin kofaktörüdür",
+"akilda": "D-serin, N- metil-D-aspartat (NMDA) reseptörlerinin kofaktörüdür"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "DAO inhibitörlerinin tedavi potansiyeli taşıdığı belirtilen hastalık aşağıdakilerden hangisidir?",
+"o": [
+"Parkinson",
+"Epilepsi",
+"Alzheimer",
+"Şizofreni",
+"Multipl skleroz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "NMDA reseptörlerinin yeterince çalışamadığı **şizofrenide** DAO inhibitörleri (veya D-serin) tedavi potansiyeli taşır.",
+"x": {
+"A": "Slaytta verilmemiştir.",
+"B": "Slaytta verilmemiştir.",
+"C": "Slaytta verilmemiştir.",
+"E": "Slaytta verilmemiştir."
+},
+"p": 46,
+"hl": "yeterince çalışamadığı şizofreni hastalığında DAO inhibitörleri",
+"akilda": "yeterince çalışamadığı şizofreni hastalığında DAO inhibitörleri"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Beyindeki D-serinin kaynağı ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Bağırsakta oluşan D-serin beyne taşınır",
+"Diyetle alınan D-serin doğrudan kullanılır",
+"DAO ile sentezlenir",
+"Glisinden SHMT ile oluşur",
+"L-serinden rasemaz kataliziyle türetilir"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Beyinde D-serin **L-serinden rasemaz** kataliziyle türetilir; bağırsakta oluşan D-serin beyinde kullanılmaz.",
+"x": {
+"A": "Slayta göre kullanılmaz.",
+"B": "Slaytta verilmemiştir.",
+"C": "DAO D-amino asitleri yıkar.",
+"D": "SHMT serin-glisin dönüşümü yapar."
+},
+"p": 46,
+"hl": "Bağırsakta oluşan D-serin beyinde kullanılmaz",
+"akilda": "Bağırsakta oluşan D-serin beyinde kullanılmaz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Hepatik ensefalopatide astrosit şişmesi ve beyin ödemine katkıda bulunan mekanizma aşağıdakilerden hangisidir?",
+"o": [
+"Glutamin birikiminin hücre içine su çekmesi",
+"Üre birikimi",
+"Laktat birikimi",
+"Sistin kristalleri",
+"Homosistein endotel hasarı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Astrositlerde glutamin sentezi artar; **glutamin birikimi hücre içine su çekerek astrosit şişmesine** ve beyin ödemine yol açar.",
+"x": {
+"B": "Karaciğer yetmezliğinde üre sentezi azalır.",
+"C": "Slaytta mekanizma olarak verilmemiştir.",
+"D": "Sistinüride görülür.",
+"E": "Homosistinüride görülür."
+},
+"p": 49,
+"hl": "Astrositlerde glutamin sentezi artar",
+"akilda": "Astrositlerde glutamin sentezi artar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Hiperamonyemide nöronlarda enerji üretiminin düşmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Glikolizin hızlanması",
+"Laktat dehidrogenazın inhibisyonu",
+"TCA döngüsünde α-ketoglutaratın tükenmesi",
+"Yağ asidi oksidasyonunun artması",
+"Ketonların birikmesi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Amonyak fazlasında **α-ketoglutarat tükenir**, TCA yavaşlar → enerji üretimi düşer, özellikle nöronlar etkilenir.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 49,
+"hl": "TCA (Krebs) döngüsünde α-ketoglutarat tükenir",
+"akilda": "TCA (Krebs) döngüsünde α-ketoglutarat tükenir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Hiperamonyemide görülen asit-baz bozukluğu ve nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Metabolik asidoz; laktat birikimi",
+"Respiratuvar alkaloz; amonyağın solunum merkezini uyarması",
+"Respiratuvar asidoz; solunum depresyonu",
+"Metabolik alkaloz; kusma",
+"Metabolik asidoz; keton birikimi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Amonyak **medulladaki solunum merkezini doğrudan uyarır → respiratuvar alkaloz**.",
+"x": {
+"A": "Laktat normaldir.",
+"C": "Solunum uyarılır.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 49,
+"hl": "Amonyak medulladaki solunum merkezini doğrudan uyarır → respiratuvar alkaloz",
+"akilda": "Amonyak medulladaki solunum merkezini doğrudan uyarır → respiratuvar alkaloz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre döngüsünün tam olarak gerçekleştiği organ aşağıdakilerden hangisidir?",
+"o": [
+"Karaciğer",
+"Böbrek",
+"İskelet kası",
+"Beyin",
+"İnce bağırsak"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Üre döngüsü sadece karaciğerde** gerçekleşir; üre kana verilip böbrekle atılır.",
+"x": {
+"B": "Böbrek NH₄⁺ olarak atar; tam döngü yoktur.",
+"C": "Kas azotu glutamin/alanin ile karaciğere gönderir.",
+"D": "Beyin glutamin ile taşır.",
+"E": "Bağırsakta sadece bazı enzimler bulunur."
+},
+"p": 50,
+"hl": "Üre döngüsü sadece karaciğerde gerçekleşir",
+"akilda": "Üre döngüsü sadece karaciğerde gerçekleşir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Kasta glutamatın amino grubunu pirüvata aktarmasıyla başlayan ve azotun karaciğere taşınmasını sağlayan döngü hangisidir?",
+"o": [
+"Üre döngüsü",
+"Metil döngüsü",
+"Cori döngüsü",
+"γ-glutamil döngüsü",
+"Glukoz-alanin döngüsü"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kasta glutamat amino grubunu pirüvata aktarır (**ALT**), alanin oluşur ve kana verilir (**glukoz-alanin döngüsü**).",
+"x": {
+"A": "Karaciğerde amonyağı üreye çevirir.",
+"B": "Metiyonin-homosistein döngüsüdür.",
+"C": "Slaytta geçmez.",
+"D": "Slaytta geçmez."
+},
+"p": 52,
+"hl": "Alanin oluşur ve kana verilir (glukoz-alanin döngüsü)",
+"akilda": "Alanin oluşur ve kana verilir (glukoz-alanin döngüsü)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Beyinde amonyağın glutamine dönüştürülmesini katalizleyen enzim ve hücre aşağıdakilerden hangisidir?",
+"o": [
+"Glutaminaz – nöron",
+"Glutamat dehidrogenaz – mikroglia",
+"Glutamin sentetaz – astrosit",
+"Arginaz – oligodendrosit",
+"CPS I – astrosit"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Glutamat + NH₄⁺ + ATP → glutamin reaksiyonunu **glutamin sentetaz**, özellikle **astrositlerde** katalizler.",
+"x": {
+"A": "Glutaminaz glutamini yıkar.",
+"B": "Slaytta yoktur.",
+"D": "Arginaz sadece karaciğerdedir.",
+"E": "CPS I karaciğer mitokondrisindedir."
+},
+"p": 52,
+"hl": "Bu reaksiyonu glutamin sentetaz katalizler (özellikle",
+"akilda": "Bu reaksiyonu glutamin sentetaz katalizler (özellikle"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karaciğerde glutaminden amonyak serbestleştiren enzim aşağıdakilerden hangisidir?",
+"o": [
+"Glutamin sentetaz",
+"Arginaz",
+"ALT",
+"Glutaminaz",
+"Ornitin transkarbamoilaz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Karaciğerde **glutaminaz**: glutamin → glutamat + NH₃.",
+"x": {
+"A": "Ters yönde glutamin sentezler.",
+"B": "Arginini ornitin ve üreye yıkar.",
+"C": "Transaminazdır.",
+"E": "Karbamoil grubunu ornitine aktarır."
+},
+"p": 53,
+"hl": "Glutamin → Glutamat + NH₃ (glutaminaz)",
+"akilda": "Glutamin → Glutamat + NH₃ (glutaminaz)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karaciğerde serbestleşen amonyağı mitokondride üre döngüsüne sokan enzim aşağıdakilerden hangisidir?",
+"o": [
+"Karbamoil fosfat sentetaz II",
+"Karbamoil fosfat sentetaz I",
+"Argininosuksinat sentetaz",
+"Arginaz",
+"Glutaminaz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Serbestleşen NH₃ mitokondride **CPS I** tarafından kullanılır ve üre döngüsüne girer.",
+"x": {
+"A": "Pirimidin sentezinde görevlidir.",
+"C": "Sitoplazmada sitrulin ve aspartatı birleştirir.",
+"D": "Son basamak enzimidir.",
+"E": "NH₃ serbestleştirir; kullanmaz."
+},
+"p": 53,
+"hl": "Serbestleşen NH₃:Mitokondride karbamoil fosfat sentetaz I",
+"akilda": "Serbestleşen NH₃:Mitokondride karbamoil fosfat sentetaz I"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Böbrekte glutaminden amonyak oluşturulmasının özellikle önemli olduğu durum aşağıdakilerden hangisidir?",
+"o": [
+"Metabolik alkaloz",
+"Respiratuvar alkaloz",
+"Hiperglisemi",
+"Tokluk",
+"Metabolik asidoz"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Böbrekte NH₃ lümene difüze olup H⁺'i tamponlar (NH₄⁺); bu **özellikle metabolik asidozda** önemlidir.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Hiperamonyemide görülür; böbrek mekanizmasıyla ilişkilendirilmemiştir.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur."
+},
+"p": 55,
+"hl": "Bu mekanizma özellikle metabolik asidozda çok önemlidir",
+"akilda": "Bu mekanizma özellikle metabolik asidozda çok önemlidir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amonyağın karaciğer ve böbrekteki akıbetiyle ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Böbrek üreye çevirir, karaciğer NH₄⁺ olarak atar",
+"Her ikisi de glutamin olarak depolar",
+"Her ikisi de üre sentezler",
+"Karaciğer üreye çevirir, böbrek NH₄⁺ olarak idrarla atar",
+"Karaciğer amonyağı alanin olarak atar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Özet: **karaciğer amonyağı üreye çevirir; böbrek amonyum (NH₄⁺) olarak** idrarla uzaklaştırır.",
+"x": {
+"A": "Ters verilmiştir.",
+"B": "Depolama yoktur.",
+"C": "Böbrekte tam üre döngüsü yoktur.",
+"E": "Alanin taşıma formudur."
+},
+"p": 55,
+"hl": "Böbrek amonyağı",
+"akilda": "Böbrek amonyağı"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Kas dokusundan karaciğere azot taşınmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Yalnızca alanin ile taşınır",
+"Alanin taşınımı tokluk döneminde artar",
+"Glutamin taşınımı baskındır (%60-70)",
+"Serbest amonyak olarak taşınır",
+"Üre olarak taşınır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kas amonyağı hem glutamin hem alanin formunda taşır; **glutamin taşınımı baskındır (%60-70)**.",
+"x": {
+"A": "Glutamin de kullanılır.",
+"B": "Alanin açlık ve kas yıkımında artar.",
+"D": "Taşıma glutamin/alanin iledir.",
+"E": "Üre sadece karaciğerde oluşur."
+},
+"p": 56,
+"hl": "ancak glutamin taşınımı baskındır (%60–70 civarı)",
+"akilda": "ancak glutamin taşınımı baskındır (%60–70 civarı)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Neredeyse yalnızca glutamin formunda azot taşıyan dokular hangileridir?",
+"o": [
+"Beyin ve bağırsak",
+"Kas ve karaciğer",
+"Böbrek ve kas",
+"Kalp ve akciğer",
+"Yağ dokusu ve kas"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Beyin ve bağırsak** neredeyse yalnızca glutamin formunda taşır.",
+"x": {
+"B": "Kas glutamin ve alanin kullanır; karaciğer üre yapar.",
+"C": "Kas her iki formu kullanır.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 56,
+"hl": "Beyin ve bağırsak, neredeyse yalnızca glutamin formunda taşır",
+"akilda": "Beyin ve bağırsak, neredeyse yalnızca glutamin formunda taşır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre molekülündeki atomların kaynağı ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Her iki azot da glutaminden gelir",
+"Bir azot serbest NH₃'den, diğeri aspartattan; karbon HCO₃⁻'dan gelir",
+"Karbon aspartattan gelir",
+"Bir azot ornitinden gelir",
+"Her iki azot da argininden gelir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Üredeki **bir azot serbest NH₃'den, diğeri aspartattan**; **karbon ve oksijen HCO₃⁻ (CO₂)'dan** gelir.",
+"x": {
+"A": "Glutamat her iki azotun öncüsüdür; doğrudan kaynaklar NH₃ ve aspartattır.",
+"C": "Karbon HCO₃⁻'dan gelir.",
+"D": "Ornitin taşıyıcıdır, azot vermez.",
+"E": "Arginin ara üründür."
+},
+"p": 57,
+"hl": "Üre idrarda azot içeren bileşiklerin %90’ını",
+"akilda": "Üre idrarda azot içeren bileşiklerin %90’ını"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre siklüsünün basamaklarının hücre içi yerleşimi için aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Tüm adımlar sitoplazmada",
+"Tüm adımlar mitokondride",
+"İlk 3 adım mitokondride",
+"Son 2 adım mitokondride",
+"İlk 2 adım mitokondride, diğer 3 adım sitoplazmada"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Toplam 5 basamak vardır; **ilk 2 adım mitokondride**, diğerleri sitoplazmada gerçekleşir.",
+"x": {
+"A": "Slayta uymaz.",
+"B": "Slayta uymaz.",
+"C": "Slayta uymaz.",
+"D": "Arginaz sitoplazmiktir."
+},
+"p": 57,
+"hl": "İlk 2 adım mitokondride, diğerleri sitoplazmada gerçekleşir",
+"akilda": "İlk 2 adım mitokondride, diğerleri sitoplazmada gerçekleşir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre idrardaki azot içeren bileşiklerin yaklaşık yüzde kaçını oluşturur?",
+"o": [
+"%10",
+"%90",
+"%30",
+"%50",
+"%70"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Üre idrarda azot içeren bileşiklerin **%90'ını** oluşturur.",
+"x": {
+"A": "Slayt değeri değildir.",
+"C": "Slayt değeri değildir.",
+"D": "Slayt değeri değildir.",
+"E": "Slayt değeri değildir."
+},
+"p": 57,
+"hl": "Üre idrarda azot içeren bileşiklerin %90’ını",
+"akilda": "Üre idrarda azot içeren bileşiklerin %90’ını"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karbamoil fosfat sentetaz I'in zorunlu pozitif allosterik aktivatörü aşağıdakilerden hangisidir?",
+"o": [
+"Arginin",
+"Fumarat",
+"Sitrulin",
+"N-asetilglutamat",
+"Ornitin"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "CPS I düzenleyici enzimdir; pozitif allosterik aktivatörü **N-asetilglutamat (NAG)**'dır.",
+"x": {
+"A": "Slaytta aktivatör olarak verilmemiştir.",
+"B": "TCA ile bağlantı ürünüdür.",
+"C": "OTC ürünüdür.",
+"E": "OTC substratıdır."
+},
+"p": 58,
+"hl": "Asetilglutamat (NAG). 2 ATP harcanır",
+"akilda": "Asetilglutamat (NAG). 2 ATP harcanır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "En sık görülen üre siklüsü bozukluğu aşağıdaki enzimlerden hangisinin eksikliğidir?",
+"o": [
+"Arginaz I",
+"Argininosuksinat liyaz",
+"Ornitin transkarbamoilaz",
+"CPS I",
+"Argininosuksinat sentetaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**OTC eksikliği**, en sık görülen üre siklüsü bozukluğudur.",
+"x": {
+"A": "Daha nadirdir.",
+"B": "Slaytta en sık olarak verilmemiştir.",
+"D": "Slaytta en sık olarak verilmemiştir.",
+"E": "Slaytta en sık olarak verilmemiştir."
+},
+"p": 58,
+"hl": "OTC eksikliği → en sık görülen üre siklüs bozukluğu",
+"akilda": "OTC eksikliği → en sık görülen üre siklüs bozukluğu"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre siklüsünde mitokondri iç zarından antiporter ile taşınan moleküller aşağıdakilerden hangisidir?",
+"o": [
+"Sitrulin dışarı, ornitin içeri",
+"Arginin dışarı, fumarat içeri",
+"Aspartat dışarı, üre içeri",
+"Karbamoil fosfat dışarı, ornitin içeri",
+"Argininosuksinat dışarı, sitrulin içeri"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Oluşan **sitrülin sitoplazmaya** taşınırken **ornitin mitokondriye** taşınır (antiporter).",
+"x": {
+"B": "Sitoplazmik ürünlerdir.",
+"C": "Slayta uymaz.",
+"D": "Karbamoil fosfat mitokondride kullanılır.",
+"E": "Argininosuksinat sitoplazmada oluşur."
+},
+"p": 58,
+"hl": "Oluşan sitrülin sitoplazmaya taşınırken",
+"akilda": "Oluşan sitrülin sitoplazmaya taşınırken"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karbamoil fosfat sentetaz II hangi yolda görevlidir?",
+"o": [
+"Üre siklüsü",
+"Purin yıkımı",
+"Hem sentezi",
+"Pirimidin sentezi",
+"Glukoneogenez"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**CPS II pirimidin sentezinde** görevlidir; CPS I üre siklüsünün düzenleyici enzimidir.",
+"x": {
+"A": "CPS I'in görevidir.",
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 58,
+"hl": "görevli). Pozitif allosterik aktivatörü: N",
+"akilda": "görevli). Pozitif allosterik aktivatörü: N"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre molekülünün ikinci azotunun girdiği basamağı katalizleyen enzim aşağıdakilerden hangisidir?",
+"o": [
+"Argininosuksinat sentetaz",
+"CPS I",
+"OTC",
+"Argininosuksinat liyaz",
+"Arginaz I"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Argininosuksinat sentetaz**: sitrulin + aspartat → argininosuksinat; üredeki 2. azot aspartattan gelir.",
+"x": {
+"B": "Birinci azotu (NH₃) alır.",
+"C": "Karbamoil grubunu ornitine aktarır.",
+"D": "Arginin ve fumarat oluşturur.",
+"E": "Üreyi serbestleştirir."
+},
+"p": 59,
+"hl": "Sitrulin aspartat ile birleşip argininosuksinat oluşur",
+"akilda": "Sitrulin aspartat ile birleşip argininosuksinat oluşur"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Üre ve TCA siklüsleri arasındaki bağlantıyı sağlayan, argininosuksinat liyaz reaksiyonunda oluşan ürün hangisidir?",
+"o": [
+"Sitrulin",
+"Karbamoil fosfat",
+"Ornitin",
+"Süksinil-KoA",
+"Fumarat"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Argininosuksinat liyaz ile **arginin ve fumarat** oluşur; fumarat TCA'ya katılır (oksalasetat → aspartat).",
+"x": {
+"A": "Argininosuksinat sentetaz substratıdır.",
+"B": "CPS I ürünüdür.",
+"C": "Arginaz ürünüdür.",
+"D": "Slaytta bu bağlantıyla geçmez."
+},
+"p": 59,
+"hl": "Argininosuksinat → arginin ve fumarat oluşur",
+"akilda": "Argininosuksinat → arginin ve fumarat oluşur"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Arginaz I ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Mitokondride çalışır ve NAG ile aktive olur",
+"Sitrulini argininosuksinata çevirir",
+"Arginini ornitin ve üreye hidroliz eder, yalnız karaciğerde bulunur",
+"Böbrekte arginin sentezler",
+"Fumarat oluşturur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Arginaz I**, arginini **ornitin ve üreye** hidroliz eder; **yalnız karaciğerde** bulunur.",
+"x": {
+"A": "CPS I'in özelliğidir.",
+"B": "Argininosuksinat sentetazın işidir.",
+"D": "Böbrekte ASS ve ASL arginin sentezler.",
+"E": "Argininosuksinat liyazın ürünüdür."
+},
+"p": 59,
+"hl": "Arginini ornitin ve üre oluşturmak üzere hidroliz",
+"akilda": "Arginini ornitin ve üre oluşturmak üzere hidroliz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Argininosuksinat sentetaz basamağında 2 ATP harcanmış kabul edilmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"İki ayrı ATP'nin ADP'ye yıkılması",
+"ATP'nin AMP + PPi'ye hidrolizi ve PPi'nin 2Pi'ye yıkılması",
+"GTP kullanılması",
+"NADH harcanması",
+"Karbamoil fosfatın yıkılması"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "1 ATP → **AMP + PPi**; PPi → 2Pi. Bu nedenle **2 ATP harcanmış** kabul edilir.",
+"x": {
+"A": "CPS I basamağıdır.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 59,
+"hl": "1ATP → AMP + PPi şeklinde hidroliz olur",
+"akilda": "1ATP → AMP + PPi şeklinde hidroliz olur"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Bir molekül üre sentezi için kaç ATP'nin hidroliz enerjisi kullanılır?",
+"o": [
+"1",
+"2",
+"4",
+"3",
+"6"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Enerji bilançosu: 1 molekül üre için **4 ATP**'nin hidroliz enerjisi kullanılır (CPS I'de 2 + ASS'de 2).",
+"x": {
+"A": "Slayt değeri değildir.",
+"B": "Sadece CPS I basamağıdır.",
+"D": "Slayt değeri değildir.",
+"E": "Slayt değeri değildir."
+},
+"p": 60,
+"hl": "Enerji bilançosu: 1 molekül üre oluşumu için 4",
+"akilda": "Enerji bilançosu: 1 molekül üre oluşumu için 4"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amonyağın vücuttan atılımında en büyük kısmı oluşturan yol aşağıdakilerden hangisidir?",
+"o": [
+"İdrarla NH₄⁺ olarak",
+"Dışkı ile",
+"Solunumla",
+"İdrarla üre olarak",
+"Ter ile"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Amonyağın **en büyük kısmı üre olarak idrarla** atılır.",
+"x": {
+"A": "Özellikle asit-baz dengelemesi içindir.",
+"B": "Bir kısmı (bakteriyel üretim, epitel kaybı).",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 63,
+"hl": "Üre olarak idrarla En büyük kısmı bu şekilde",
+"akilda": "Üre olarak idrarla En büyük kısmı bu şekilde"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi slaytta hiperamonyemi nedeni olarak sayılmamıştır?",
+"o": [
+"Siroz",
+"OTC eksikliği",
+"Propiyonik asidemi",
+"GİS kanama",
+"Sistinüri"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Hiperamonyemi nedenleri: **karaciğer yetmezliği, üre siklüsü enzim eksiklikleri, organik asidemiler, GİS kanama, kabızlık, yüksek protein, bakteriyel aşırı üreme**.",
+"x": {
+"A": "Karaciğer yetmezliği nedenidir.",
+"B": "Üre siklüsü enzim eksikliğidir.",
+"C": "Organik asidemidir.",
+"D": "Bakteriler kan proteinlerinden amonyak üretir."
+},
+"p": 64,
+"hl": "Hiperammonemi (Amonyak Yüksekliği) Nedenleri (normal değer: 5-35 µmol/L)",
+"akilda": "Hiperammonemi (Amonyak Yüksekliği) Nedenleri (normal değer: 5-35 µmol/L)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Propiyonik ve metilmalonik asidemide hiperamonyemi gelişmesinin mekanizması aşağıdakilerden hangisidir?",
+"o": [
+"Biriken organik asitlerin NAG sentezini inhibe etmesi",
+"Arginazın doğrudan inhibisyonu",
+"OTC geninin mutasyonu",
+"Böbrekte NH₄⁺ atılımının artması",
+"Glutamin sentetazın aktivasyonu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Biriken toksik organik asitler **N-asetilglutamat (NAG) sentezini inhibe eder**; NAG, hız sınırlayıcı CPS-1'in zorunlu aktivatörüdür.",
+"x": {
+"B": "Slaytta yoktur.",
+"C": "Organik asidemi enzim defekti değildir.",
+"D": "Amonyağı düşürür.",
+"E": "Slaytta yoktur."
+},
+"p": 64,
+"hl": "sentezini inhibe eder. NAG; Üre siklusunun hız sınırlayıcı enzimi olan CPS-1",
+"akilda": "sentezini inhibe eder. NAG; Üre siklusunun hız sınırlayıcı enzimi olan CPS-1"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "GİS kanamada hiperamonyemi gelişmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Kanın CPS I'i inhibe etmesi",
+"Bağırsak bakterilerinin kan proteinlerini parçalayarak amonyak üretmesi",
+"Hemoglobinin üreye dönüşmesi",
+"Kanamanın böbrek atılımını artırması",
+"Arginaz kaybı"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kan bakteriler için zengin besiyeridir; **bağırsak bakterileri kandaki proteinleri parçalayarak amonyak** üretir.",
+"x": {
+"A": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 64,
+"hl": "Kan = bakteriler için zengin besiyeridir",
+"akilda": "Kan = bakteriler için zengin besiyeridir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amonyak toksisitesinin ağır evresinde görülen bulgu aşağıdakilerden hangisidir?",
+"o": [
+"Dikkat azalması",
+"Unutkanlık",
+"Uyku düzeninde bozulma",
+"Davranış değişikliği",
+"Beyin ödemi ve nöbetler"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ağır toksisitede beyin ödemi, kafa içi basınç artışı, nöbetler** görülür.",
+"x": {
+"A": "Erken evre bulgusudur.",
+"B": "Erken evre bulgusudur.",
+"C": "Erken evre bulgusudur.",
+"D": "Orta evre bulgusudur."
+},
+"p": 65,
+"hl": "Erken Dikkat azalması, unutkanlık, uyku düzeninde bozulma",
+"akilda": "Erken Dikkat azalması, unutkanlık, uyku düzeninde bozulma"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amonyak toksisitesinde sodyum benzoat / sodyum fenilasetat kullanılmasının amacı aşağıdakilerden hangisidir?",
+"o": [
+"Üre siklüsü enzimlerini aktive etmek",
+"Bağırsak bakterilerini öldürmek",
+"Protein sentezini artırmak",
+"Alternatif azot atım yolları sağlamak",
+"Karaciğeri rejenere etmek"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Na-benzoat / Na-fenilasetat** alternatif azot atım yolları sağlar.",
+"x": {
+"A": "Arginin/sitrülin üre siklüsünü destekler.",
+"B": "Antibiyotiklerin amacıdır.",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 66,
+"hl": "Na-benzoat / Na-fenilasetat (alternatif azot atım yolları)",
+"akilda": "Na-benzoat / Na-fenilasetat (alternatif azot atım yolları)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amonyak toksisitesinin tedavi yaklaşımları arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Antibiyotikler",
+"Arginin/sitrülin takviyesi",
+"Yüksek proteinli diyet",
+"Na-benzoat",
+"Karaciğer nakli"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tedavide **düşük proteinli diyet** uygulanır; yüksek protein hiperamonyemi nedenidir.",
+"x": {
+"A": "Tedavi yaklaşımıdır.",
+"B": "Üre siklüsüne destektir.",
+"D": "Alternatif azot atımıdır.",
+"E": "Son aşamadır."
+},
+"p": 66,
+"hl": "Arginin / sitrülin takviyesi (üre siklüsüne destek)",
+"akilda": "Arginin / sitrülin takviyesi (üre siklüsüne destek)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "3 günlük, 48. saatten sonra emmeyi bırakan, kusan, letarjik erkek bebekte amonyak >400 µmol/L, respiratuvar alkaloz, normal glukoz ve laktat ile düşük üre saptanıyor. En olası tanı aşağıdakilerden hangisidir?",
+"o": [
+"Fenilketonüri",
+"OTC eksikliği",
+"Alkaptonüri",
+"Sistinüri",
+"Hartnup hastalığı"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Ön tanı **üre siklüsü bozukluğu (özellikle OTC eksikliği)**: ağır hiperamonyemi, respiratuvar alkaloz, düşük üre.",
+"x": {
+"A": "Hiperamonyemi yapmaz; zihinsel gerilik tablosudur.",
+"C": "İdrarda siyah renk, okronozis.",
+"D": "Sistin taşları.",
+"E": "Pellegra benzeri tablo."
+},
+"p": 68,
+"hl": "Düşük üre düzeyi → üre sentezi yok → destekleyici",
+"akilda": "Düşük üre düzeyi → üre sentezi yok → destekleyici"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Hiperamonyemik yenidoğanda diğer metabolik hastalıkları dışlamaya yardımcı olan bulgular aşağıdakilerden hangisidir?",
+"o": [
+"Hipoglisemi olmaması ve laktatın normal olması",
+"Ürenin düşük olması",
+"Respiratuvar alkaloz",
+"Hepatomegali",
+"Kas tonusunun azalması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hipoglisemi olmaması, laktatın normal olması** diğer metabolik hastalıkları dışlar.",
+"x": {
+"B": "Üre sentezi olmadığını destekler.",
+"C": "Amonyağın solunum merkezini uyarmasıdır.",
+"D": "Fizik muayene bulgusudur.",
+"E": "Fizik muayene bulgusudur."
+},
+"p": 68,
+"hl": "Hipoglisemi olmaması, laktatın normal olması → diğer metabolik hastalıkları dışlar",
+"akilda": "Hipoglisemi olmaması, laktatın normal olması → diğer metabolik hastalıkları dışlar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "OTC eksikliğinin erkek bebeklerde daha şiddetli seyretmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Otozomal dominant olması",
+"Mitokondriyal kalıtım",
+"Erkeklerde arginaz yokluğu",
+"X'e bağlı kalıtılması",
+"Erkeklerde protein alımının fazla olması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "OTC eksikliği **X'e bağlıdır → erkek bebeklerde şiddetli**.",
+"x": {
+"A": "Slayta uymaz.",
+"B": "Slayta uymaz.",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 69,
+"hl": "Özellikle OTC eksikliği, X'e bağlıdır → erkek bebeklerde şiddetli",
+"akilda": "Özellikle OTC eksikliği, X'e bağlıdır → erkek bebeklerde şiddetli"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Amino asitlerin karbon iskeletlerinin yıkımı sonucu oluşan 7 ara ürün arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Oksalasetat",
+"Laktat",
+"Fumarat",
+"Süksinil KoA",
+"Asetoasetat"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "7 ara ürün: **oksalasetat, piruvat, α-ketoglutarat, fumarat, süksinil KoA, asetil KoA, asetoasetat**.",
+"x": {
+"A": "7 ara üründendir.",
+"C": "7 ara üründendir.",
+"D": "7 ara üründendir.",
+"E": "7 ara üründendir."
+},
+"p": 70,
+"hl": "ve asetoasetat",
+"akilda": "ve asetoasetat"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karbon iskeleti fumarata dönüşen bir amino asit hangi gruptadır?",
+"o": [
+"Glikojenik",
+"Ketojenik",
+"Esansiyel olmak zorunda",
+"Sadece nörotransmitter öncüsü",
+"Sınıflandırılmaz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Piruvat, oksalasetat, α-ketoglutarat, **fumarat**, süksinil KoA'ya dönüşenler **glikojeniktir**.",
+"x": {
+"B": "Asetil KoA ve asetoasetata dönüşenlerdir.",
+"C": "Slaytta böyle bir kural yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Glikojenik olarak sınıflanır."
+},
+"p": 71,
+"hl": "Asetil KoA ve asetoasetata dönüşen amino asitler KETOJENİK",
+"akilda": "Asetil KoA ve asetoasetata dönüşen amino asitler KETOJENİK"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Asla glukoza dönüşemeyen, tamamen ketojenik amino asitler hangileridir?",
+"o": [
+"İzolösin ve valin",
+"Fenilalanin ve tirozin",
+"Triptofan ve treonin",
+"Glisin ve serin",
+"Lösin ve lizin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lösin ve lizin** tamamen ketojeniktir; asla glukoza dönüşemez.",
+"x": {
+"A": "İzolösin gluko-ketojenik, valin glukojeniktir.",
+"B": "Gluko-ketojeniktir.",
+"C": "Triptofan gluko-ketojenik, treonin glukojeniktir.",
+"D": "Glukojeniktir."
+},
+"p": 72,
+"hl": "Bu iki amino asit asla glukoza dönüşemez",
+"akilda": "Bu iki amino asit asla glukoza dönüşemez"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi gluko-ketojenik amino asit DEĞİLDİR?",
+"o": [
+"İzolösin",
+"Fenilalanin",
+"Valin",
+"Tirozin",
+"Triptofan"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Gluko-ketojenikler: **izolösin, fenilalanin, tirozin, triptofan**. Valin tamamen glukojeniktir.",
+"x": {
+"A": "Asetil-CoA + süksinil-CoA.",
+"B": "Asetoasetat + fumarat.",
+"D": "Asetoasetat + fumarat.",
+"E": "Alanin + asetoasetat."
+},
+"p": 72,
+"hl": "İzolösin → Asetil-CoA + Succinil-CoA",
+"akilda": "İzolösin → Asetil-CoA + Succinil-CoA"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Asparaginazın akut lenfoblastik lösemi tedavisinde kullanılmasının nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Asparaginazın DNA'yı kesmesi",
+"Kanser hücrelerinin dışarıdan asparagine bağımlı olması",
+"Aspartatın toksik olması",
+"Asparaginazın folatı inhibe etmesi",
+"Kanser hücrelerinin oksaloasetat üretememesi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Asparaginaz ALL'de kullanılır çünkü **kanser hücreleri dışarıdan asparagine bağımlıdır**.",
+"x": {
+"A": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 74,
+"hl": "Asparaginaz, lösemilerde (özellikle akut lenfoblastik lösemi) kemoterapi ajanı olarak kullanılır",
+"akilda": "Asparaginaz, lösemilerde (özellikle akut lenfoblastik lösemi) kemoterapi ajanı olarak kullanılır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Oksaloasetat oluşturan amino asitler aşağıdakilerden hangisidir?",
+"o": [
+"Aspartat ve asparagin",
+"Glutamat ve glutamin",
+"Alanin ve serin",
+"Valin ve metiyonin",
+"Lösin ve lizin"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Aspartat** (AST ile) ve **asparagin** (asparaginaz → AST) oksaloasetat oluşturur.",
+"x": {
+"B": "α-ketoglutarata dönüşür.",
+"C": "Pirüvata dönüşür.",
+"D": "Süksinil-CoA'ya dönüşür.",
+"E": "Ketojeniktir."
+},
+"p": 74,
+"hl": "Aspartat Transaminasyon AST Oksaloasetat",
+"akilda": "Aspartat Transaminasyon AST Oksaloasetat"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "α-Ketoglutarata dolaylı yoldan dönüşen ve bu dönüşümde THF gerektiren amino asit aşağıdakilerden hangisidir?",
+"o": [
+"Glutamat",
+"Prolin",
+"Histidin",
+"Arginin",
+"Glutamin"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Histidin → FIGLU → glutamat → α-ketoglutarat**; THF gerekir.",
+"x": {
+"A": "Doğrudan dönüşür.",
+"B": "Prolin semialdehit üzerinden; THF gerekmez.",
+"D": "Ornitin ve glutamat semialdehit üzerinden.",
+"E": "Glutamat üzerinden; THF gerekmez."
+},
+"p": 75,
+"hl": "Histidin FIGLU → Glutamat α-Ketoglutarat Dolaylı (THF gerekir)",
+"akilda": "Histidin FIGLU → Glutamat α-Ketoglutarat Dolaylı (THF gerekir)"
+}
+]
