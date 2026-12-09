@@ -203,3 +203,13 @@ an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenm
 
 Kurulanlar: caveman Claude Code eklentisi (user scope, /caveman modları yeni oturumda aktif);
 ui-ux-pro-max becerisi `.claude/skills_pasif/` içinde (pasif).
+
+## GÜNCEL — 9 Aralık 2026 (model: opus-4.8)
+- mb_kivrik BİTTİ: 290 soru (170 full + 120 practice), sorunlu 0, PDF 39.4 MB.
+- mb_kucuk ajanı ÇALIŞIYOR (sıfırdan, 47 slayt, banka bölümü yok).
+- Token tasarrufu: slayt-soru-pdf-meditus (25KB) + github-beceri-kutuphanesi (49KB) skilleri
+  pasife taşındı → her oturum 74KB prompt tasarrufu. tus-gis/.claude/settings.json izin listesi (prompt yok).
+- Biten kitaplar out/: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrelia, mb_kivrik.
+- Sıra: mb_kucuk → mb_nonferm (sıfırdan) → mb_anaerop → an_pankreas → an_periton → an_arter →
+  bk_protein → fz_salgi → fz_emilim → fz_beslenme → mb_salmonella/mb_enterik takviye.
+- PDF'ler SONDA hep birlikte gönderilecek ("hepsini yap öyle at").
