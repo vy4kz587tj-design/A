@@ -1,0 +1,723 @@
+[
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 2'ye göre Shigella'nın ayırt edici özellikleri hangileridir?",
+"o": [
+"Laktoz negatif, H2S negatif, hareketsiz",
+"Laktoz negatif, H2S pozitif, hareketli",
+"Laktoz pozitif, metalik refle",
+"Üreaz pozitif, swarming",
+"Kırmızı pigment"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Shigella (laktoz negatif ,H,S (-), hareketsiz)**.",
+"x": {
+"B": "Bu Salmonella özelliğidir.",
+"C": "Bu E. coli özelliğidir.",
+"D": "Bu Proteus özelliğidir.",
+"E": "Bu Serratia özelliğidir."
+},
+"p": 2,
+"hl": "Shigella (laktoz negatif ,H,S (-), hareketsiz)",
+"akilda": "Shigella: laktoz-, H2S-, hareketsiz."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 2'ye göre Salmonella'nın ayırt edici özellikleri hangileridir?",
+"o": [
+"Laktoz negatif, H2S negatif, hareketsiz",
+"Laktoz negatif, H2S pozitif, hareketli",
+"Laktoz pozitif, metalik refle",
+"Üreaz pozitif, swarming",
+"Kapsüllü, hareketsiz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Salmenolla (Laktoz negatif ,H,S (4), hareketli)**.",
+"x": {
+"A": "Bu Shigella özelliğidir.",
+"C": "Bu E. coli özelliğidir.",
+"D": "Bu Proteus özelliğidir.",
+"E": "Bu Klebsiella özelliğidir."
+},
+"trap": "Salmonella ve Shigella laktoz-; H2S ve hareket ile ayrılır.",
+"p": 2,
+"hl": "Salmenolla (Laktoz negatif ,H,S",
+"akilda": "Salmonella: laktoz-, H2S+, hareketli."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 17'ye göre Moraxella'nın karbonhidrat kullanımı nasıldır?",
+"o": [
+"Tüm şekerleri fermente eder",
+"Yalnız glukozu fermente eder",
+"Asakkarolitik (karbonhidratları kullanmaz)",
+"Yalnız laktozu fermente eder",
+"Sükroz fermente eder"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Moraxella **Asakkarolitik**.",
+"x": {
+"A": "Slaytta Moraxella asakkarolitiktir.",
+"B": "Slaytta asakkarolitiktir.",
+"D": "Slaytta karbonhidrat kullanmaz.",
+"E": "Slaytta asakkarolitiktir."
+},
+"p": 17,
+"hl": "Asakkarolitik",
+"akilda": "Moraxella: asakkarolitik."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 19'a göre Haemophilus hangi klinik numunelerde (örn. BOS) gözlenebilir?",
+"o": [
+"Yalnız idrarda",
+"Yalnız dışkıda",
+"Hiçbir numunede görülmez",
+"BOS gibi klinik numunelerde farklı şekillerde",
+"Yalnız kan kültüründe üremez"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Klinik numunelerde farklı şekillerde gözlenebilir** örneğin BOS.",
+"x": {
+"A": "Slaytta BOS dahil farklı numunelerde gözlenir.",
+"B": "Slaytta BOS gibi numunelerde görülür.",
+"C": "Slaytta klinik numunelerde gözlenebilir.",
+"E": "Slaytta kanlı agarda ürer, BOS'ta gözlenir."
+},
+"p": 19,
+"hl": "Klinik numunelerde farklı şekillerde gözlenebilir",
+"akilda": "Haemophilus: BOS dahil numunelerde gözlenir."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 32'ye göre oksidaz pozitif non-fermenter kıvrık olmayan etken hangisidir?",
+"o": [
+"Acinetobacter",
+"E. coli",
+"Salmonella",
+"Helicobacter",
+"Pseudomonas aeruginosa"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **NON FERMENTER** grupta oksidaz (+) P. aeruginosa, oksidaz (-) Acinetobacter/S. maltophilia/B. cepacia.",
+"x": {
+"A": "Acinetobacter oksidaz negatif non-fermenterdir.",
+"B": "E. coli fermentatiftir.",
+"C": "Salmonella fermentatiftir.",
+"D": "Helicobacter kıvrık bakteridir."
+},
+"p": 32,
+"hl": "NON FERMENTER",
+"akilda": "Nonfermenter oksidaz(+): P. aeruginosa; oksidaz(-): Acinetobacter."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 32'ye göre oksidaz negatif non-fermenterlerden biri hangisidir?",
+"o": [
+"Burkholderia cepacia",
+"Pseudomonas aeruginosa",
+"E. coli",
+"Campylobacter",
+"Vibrio"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt 32: oksidaz (-) non-fermenter: Acinetobacter, S. maltophilia, **B.CEPHACIAME** (B. cepacia).",
+"x": {
+"B": "P. aeruginosa oksidaz pozitiftir.",
+"C": "E. coli fermentatif, oksidaz negatiftir ama non-fermenter değildir.",
+"D": "Campylobacter kıvrık bakteridir.",
+"E": "Vibrio kıvrık bakteridir."
+},
+"p": 32,
+"hl": "B.CEPHACIAME",
+"akilda": "Oksidaz(-) nonfermenter: Acinetobacter, S. maltophilia, B. cepacia."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre E. coli'nin ayırt edici özellikleri hangileridir?",
+"o": [
+"Laktoz negatif, H2S pozitif",
+"Laktoz pozitif, indol pozitif, metalik refle",
+"Üreaz pozitif, swarming",
+"Mavi-yeşil pigment",
+"Kapsüllü, hareketsiz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **E. coli (Laktoz,indol (*),Metalik refle)**.",
+"p": 2,
+"hl": "E. coli (Laktoz,indol",
+"akilda": "E. coli: laktoz+, indol+, metalik refle."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 32'ye göre oksidaz negatif non-fermenterlerden biri hangisidir?",
+"o": [
+"Pseudomonas aeruginosa",
+"E. coli",
+"Stenotrophomonas maltophilia",
+"Salmonella",
+"Shigella"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt 32 oksidaz (-) non-fermenter: Acinetobacter, **S.MALTOPMILIA**, B. cepacia.",
+"p": 32,
+"hl": "S.MALTOPMILIA",
+"akilda": "Oksidaz(-) nonfermenter: S. maltophilia."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 13'e göre laktoz pozitif enterik bakterilerden biri hangisidir?",
+"o": [
+"Salmonella",
+"Shigella",
+"Yersinia",
+"E. coli",
+"Proteus"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt laktoz (+): **E.COLİ**, Klebsiella, Enterobacter.",
+"p": 13,
+"hl": "E.COLİ",
+"akilda": "Laktoz(+): E. coli, Klebsiella, Enterobacter."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 13'e göre laktoz negatif enterik bakterilerden biri hangisidir?",
+"o": [
+"E. coli",
+"Klebsiella",
+"Enterobacter",
+"Citrobacter (hızlı)",
+"Salmonella"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt laktoz (-): **SALMONELLA**, Shigella, Yersinia.",
+"p": 13,
+"hl": "SALMONELLA",
+"akilda": "Laktoz(-): Salmonella, Shigella, Yersinia."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 32'ye göre oksidaz negatif non-fermenter etken hangisidir?",
+"o": [
+"Acinetobacter",
+"P. aeruginosa",
+"Helicobacter",
+"Campylobacter",
+"Vibrio"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt oksidaz (-) non-fermenter: **ACINETOBACTER**, S. maltophilia, B. cepacia.",
+"p": 32,
+"hl": "ACINETOBACTER",
+"akilda": "Oksidaz(-) nonfermenter: Acinetobacter."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 16'ya göre başın öne eğilmeye direnci hangi bulgudur?",
+"o": [
+"Kernig",
+"Ense sertliği",
+"Brudzinski",
+"Babinski",
+"Romberg"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Ense sertliği** başın öne eğilmeye direncidir.",
+"p": 16,
+"hl": "Ense sertliği",
+"akilda": "Ense sertliği: fleksiyona direnç."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 17'ye göre Moraxella'nın hemoliz özelliği nasıldır?",
+"o": [
+"Her zaman beta hemolitik",
+"Her zaman hemoliz yapmaz",
+"Değişkendir",
+"Her zaman alfa hemolitik",
+"Çift zon hemoliz yapar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Moraxella **Hemolitik özelliği değişkendir**.",
+"p": 17,
+"hl": "Hemolitik özelliği değişkendir",
+"akilda": "Moraxella: hemoliz değişken."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 18'e göre M. catarrhalis kolonileri nasıl görünür?",
+"o": [
+"Mukoid kapsüllü",
+"Metalik yeşil",
+"Kırmızı pigmentli",
+"Düzgün (smooth), opak, gri-beyaz",
+"Siyah pigmentli"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: M. catarrhalis **The colonies are smooth, opague, gray to white**.",
+"p": 18,
+"hl": "The colonies are smooth, opague, gray to white",
+"akilda": "M. catarrhalis: düzgün opak gri-beyaz koloni."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 20'ye göre H. haemolyticus hangi enfeksiyonlarla ilişkilidir?",
+"o": [
+"Menenjit",
+"Üriner enfeksiyon",
+"Gazlı gangren",
+"Konjonktivit",
+"Nadir solunum yolu enfeksiyonları"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **H. haemolyticus nadir solunum yolu enf.**",
+"p": 20,
+"hl": "H. haemolyticus nadir solunum yolu enf",
+"akilda": "H. haemolyticus: nadir solunum yolu enf."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 21'e göre Lejyoner hastalığının toplum kaynaklı enfeksiyonda mortalitesi nasıldır?",
+"o": [
+"Yaklaşık %10-20",
+"Sıfır",
+"%100",
+"Mortalite yok, kendiliğinden geçer",
+"Yalnız hastane kaynaklıda görülür"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Lejyoner **Mortalitesi toplum kaynaklı** enfeksiyonda %10-20.",
+"p": 21,
+"hl": "Mortalitesi toplum kaynaklı",
+"akilda": "Lejyoner: toplum kaynaklı mortalite %10-20."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 23'e göre Pasteurella Gram boyama ve oksidaz açısından nasıldır?",
+"o": [
+"Gram pozitif kok, oksidaz negatif",
+"Gram negatif kokobasil, oksidaz pozitif",
+"Gram negatif basil, katalaz negatif",
+"Aside dirençli basil",
+"Gram pozitif basil"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Pasteurella **Gram negatif, kokobasil, oksidaz (*)**.",
+"p": 23,
+"hl": "Gram negatif, kokobasil, oksidaz",
+"akilda": "Pasteurella: Gr(-) kokobasil, oksidaz (+)."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 24'e göre bakteriyel vajinozda Gardnerella ile birlikte nasıl bakteriler görülür?",
+"o": [
+"Yalnız Gram pozitif koklar",
+"Yalnız sporlu basiller",
+"Gram negatif ve Gram labil basil ve koklar",
+"Yalnız aside dirençli basiller",
+"Yalnız maya hücreleri"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Laktobasiller kaybolup **Gram negatif ve Gram labil basil** ve koklar görülür.",
+"p": 24,
+"hl": "Gram negatif ve Gram labil basil",
+"akilda": "Bakteriyel vajinoz: Gram labil basil/kok."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 33'e göre P. aeruginosa oksidaz ve hareket açısından nasıldır?",
+"o": [
+"Oksidaz negatif, hareketsiz",
+"Oksidaz pozitif, hareketsiz",
+"Oksidaz negatif, hareketli",
+"Oksidaz pozitif ve hareketli",
+"Sporlu, hareketsiz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: P. aeruginosa **Oksidaz (*) ve Hareketli**.",
+"p": 33,
+"hl": "Oksidaz (*) ve Hareketli",
+"akilda": "P. aeruginosa: oksidaz (+), hareketli."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 34'e göre nöraminidazın (nörominidaz) işlevi nedir?",
+"o": [
+"Protein sentezini durdurma",
+"Biyofilm oluşturma",
+"Demir bağlama",
+"Mukus artışı",
+"Sialik asidin uzaklaştırılması ve pililerin işini kolaylaştırma"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Nerominidaz: sialik asidin uzaklaştırılması** ve pililerin işini kolaylaştırma.",
+"p": 34,
+"hl": "Nerominidaz: sialik asidin uzaklaştırılması",
+"akilda": "Nöraminidaz: sialik asidi uzaklaştırır."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 35'e göre malign otitis eksterna nasıl bir tablodur?",
+"o": [
+"Diyabetiklerde hızla ilerleyen, kemiği etkileyen ciddi tablo",
+"Hafif, kendiliğinden geçen",
+"Yalnız çocuklarda görülen",
+"Yalnız viral bir tablo",
+"Kemiği hiç etkilemeyen yüzeyel enfeksiyon"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Malign otitis eksterna diyabetiklerde hızla ilerleyen, **kemik yapıyı etkileyen ciddi klinik tablo**.",
+"p": 35,
+"hl": "kemik yapıyı etkileyen ciddi klinik tablo",
+"akilda": "Malign otitis eksterna: diyabetik, kemik tutulumu."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 36'ya göre kistik fibrozda P. aeruginosa kolonizasyonunda önemli olan yapı nedir?",
+"o": [
+"Kamçı",
+"Mukoid yapı (aljinat / kapsül benzeri polisakkarit)",
+"Spor",
+"Mikolik asit",
+"Vi antijeni"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: KF'te kolonizasyonda önemli etken **mukoid yapızaljinat** (aljinat).",
+"p": 36,
+"hl": "mukoid yapızaljinat",
+"akilda": "KF'te P. aeruginosa: aljinat (mukoid)."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 27'ye göre Brucella hangi hayvanlara yerleşir?",
+"o": [
+"Yalnız kemiriciler",
+"Yalnız kümes hayvanları",
+"Sığır, koyun, keçi, domuz, köpek",
+"Yalnız balıklar",
+"Yalnız atlar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Brucella **sığır, koyun, keçi, domuz, köpek** gibi hayvanların üreme bezlerine yerleşir.",
+"p": 27,
+"hl": "sığır, koyun, keçi, domuz, köpek",
+"akilda": "Brucella: sığır/koyun/keçi/domuz/köpek."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 29'a göre brusellozda standart serolojik test hangisidir?",
+"o": [
+"Rose Bengal",
+"Gruber-Widal",
+"Weil-Felix",
+"Wright deneyi (tüpte aglütinasyon)",
+"Sereny"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: 2-Tüpte aglütinasyon: **Wright deneyi**.",
+"p": 29,
+"hl": "Wright deneyi",
+"akilda": "Bruselloz standart: Wright deneyi."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 12'ye göre Widal testinde hangi antikorlar araştırılır?",
+"o": [
+"Yalnız Vi antikoru",
+"Yalnız K antikoru",
+"Yalnız M antikoru",
+"Kapsül antikoru",
+"O ve H antikorları"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Widal'da **O ve H antijenlerine karşı oluşan antikorlar** araştırılır.",
+"p": 12,
+"hl": "Kanda oluşan antikorlar",
+"akilda": "Widal: O ve H antikorları."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 6'ya göre E. coli hangi durumda toplum kaynaklı sepsiste en sık etkendir?",
+"o": [
+"Kaynak üriner sistem olduğunda",
+"Kaynak solunum olduğunda",
+"Kaynak deri olduğunda",
+"Kaynak eklem olduğunda",
+"Hiçbir durumda"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Toplum kaynaklı sepsis olgularında özellikle kaynak** üriner sistem ise en sık E. coli.",
+"p": 6,
+"hl": "Toplum kaynaklı sepsis olgularında özellikle kaynak",
+"akilda": "Üriner kaynaklı toplum sepsisi: E. coli."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 4'e göre laktozu geç (24 saatte) fermente edenlerden biri hangisidir?",
+"o": [
+"E. coli",
+"Citrobacter",
+"Klebsiella",
+"Salmonella",
+"Shigella"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Geç fermentasyon 24 sa** Citrobacter, Serratia, Hafnia, Providencia.",
+"p": 4,
+"hl": "Geç fermentasyon 24 sa",
+"akilda": "Geç laktoz: Citrobacter, Serratia, Hafnia, Providencia."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 5'e göre H2S pozitif enterik bakterilerden biri hangisidir?",
+"o": [
+"E. coli",
+"Klebsiella",
+"Edwardsiella tarda",
+"Shigella",
+"Enterobacter"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt H2S (+): Salmonella, Proteus, Citrobacter, **Edwardsiella tarda**.",
+"p": 5,
+"hl": "Edwardsiella tarda",
+"akilda": "H2S(+): Edwardsiella tarda dahil."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre mikroaerofil, 42 °C'de üreyen, Guillain-Barré ile ilişkili etken hangisidir?",
+"o": [
+"Pseudomonas aeruginosa",
+"Helicobacter",
+"Vibrio",
+"Campylobacter",
+"E. coli"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **CAMPYLOBACTER** mikroaerofil, 42 °C, martı kanadı, Guillain-Barré.",
+"p": 2,
+"hl": "CAMPYLOBACTER",
+"akilda": "Campylobacter: mikroaerofil 42 °C, Guillain-Barré."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre üreaz ile öne çıkan kıvrık etken hangisidir?",
+"o": [
+"Campylobacter",
+"Vibrio",
+"P. aeruginosa",
+"Acinetobacter",
+"Helicobacter"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **HELİCOBACTER (üreaz)**.",
+"p": 2,
+"hl": "HELİCOBACTER (üreaz)",
+"akilda": "Helicobacter: üreaz (+)."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 31'e göre boğmacada serolojik tanı için hangisi doğrudur?",
+"o": [
+"Tek başına tanı koyduran bir serolojik yöntem yoktur",
+"Tek bir serolojik test kesin tanı koydurur",
+"Serolojiye hiç gerek yoktur",
+"Yalnız Widal ile tanı konur",
+"Yalnız Wright ile tanı konur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Boğmaca tanısı koyduran tek bir serolojik yöntem yoktur**.",
+"p": 31,
+"hl": "Boğmaca tanısı koyduran tek bir serolojik yöntem yoktur",
+"akilda": "Boğmaca: tek serolojik yöntem yetmez."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 30'a göre Bordetella pertussis oksijen açısından nasıldır?",
+"o": [
+"Zorunlu anaerobik",
+"Zorunlu aerobik",
+"Fakültatif anaerop",
+"Mikroaerofil",
+"Kapnofilik"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: B. pertussis **zorunlu aerobik**, hareketsiz.",
+"p": 30,
+"hl": "zorunlu aerobik",
+"akilda": "B. pertussis: zorunlu aerobik."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 34'e göre lenfositlerde sialik asit hangi süreçlerde rol oynar?",
+"o": [
+"Protein sentezi",
+"Spor oluşumu",
+"Hücre yapışma ve tanıma süreçleri",
+"Kapsül yapımı",
+"Kamçı sentezi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Lenfositlerde sialik asit, hücre yapışma ve tanıma** süreçlerinde rol oynar.",
+"p": 34,
+"hl": "Lenfositlerde sialik asit, hücre yapışma ve tanıma",
+"akilda": "Sialik asit: hücre yapışma/tanıma."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre halofil (tuz sever) olan etken hangisidir?",
+"o": [
+"Campylobacter",
+"Helicobacter",
+"P. aeruginosa",
+"Vibrio",
+"E. coli"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Vibrio Halofil**.",
+"p": 2,
+"hl": "Vibrio Halofil",
+"akilda": "Vibrio: halofil."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 13'e göre Gram negatif diplokoklardan (kok) biri hangisidir?",
+"o": [
+"E. coli",
+"Klebsiella",
+"Acinetobacter",
+"Campylobacter",
+"Gonokok (Neisseria gonorrhoeae)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Gram negatif koklar: meningokok, **GONOKOK**, Moraxella.",
+"p": 13,
+"hl": "GONOKOK",
+"akilda": "Gram(-) kok: meningokok, gonokok, Moraxella."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 13'e göre Gram negatif koklardan biri hangisidir?",
+"o": [
+"Meningokok (Neisseria meningitidis)",
+"Shigella",
+"Yersinia",
+"Proteus",
+"Serratia"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Gram negatif koklar: **MENİNSOKOK** (meningokok), gonokok, Moraxella.",
+"p": 13,
+"hl": "MENİNSOKOK",
+"akilda": "Gram(-) kok: meningokok dahil."
+}
+]
