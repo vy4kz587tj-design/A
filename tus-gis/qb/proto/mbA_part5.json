@@ -1,0 +1,952 @@
+[
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 2'ye göre tedavisinde SAM (sulbaktam-ampisilin) kullanılan, hareketsiz kokobasil etken hangi grupta ele alınır?",
+"o": [
+"Acinetobacter (non-fermentatif, hareketsiz kokobasil)",
+"P. aeruginosa (hareketli)",
+"Campylobacter (spiral)",
+"Vibrio (halofil)",
+"E. coli (laktoz +)"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Non-fermentatif, hareketsiz, kokobasil, tedavide SAM** (Acinetobacter).",
+"x": {
+"B": "P. aeruginosa hareketlidir; hareketsiz kokobasil Acinetobacter'dir.",
+"C": "Campylobacter spiral/martı kanadıdır.",
+"D": "Vibrio halofil kıvrık çomaktır.",
+"E": "E. coli laktoz pozitif basildir."
+},
+"p": 2,
+"hl": "Non-fermentatif, hareketsiz, kokobasil, tedavide SAM",
+"akilda": "Acinetobacter: nonfermenter, hareketsiz kokobasil, SAM."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 2'ye göre S. maltophilia antibiyotik direnci ve tedavisi nasıldır?",
+"o": [
+"İmipeneme duyarlı",
+"İmipeneme dirençli, TMP-SMX ile tedavi",
+"Penisiline duyarlı, tedavi penisilin",
+"Vankomisinle tedavi",
+"Metronidazolle tedavi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: non-fermentatif, hareketli, **imipeneme dirençli**, TMP-SXT tedavisi (S. maltophilia).",
+"x": {
+"A": "Slaytta S. maltophilia imipeneme dirençlidir.",
+"C": "Slaytta tedavi TMP-SMX'tir.",
+"D": "Vankomisin Gram pozitiflere yöneliktir.",
+"E": "Slaytta tedavi TMP-SMX'tir."
+},
+"p": 2,
+"hl": "imipeneme dirençli",
+"akilda": "S. maltophilia: imipeneme dirençli, TMP-SMX."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 27'ye göre Brucella nasıl tanımlanır?",
+"o": [
+"Yalnız insan patojeni",
+"Toprak saprofiti",
+"İnsan ve hayvan patojeni, zoonoz",
+"Yalnız bitki patojeni",
+"İnsandan insana damlacık etkeni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Brucella **İnsan ve hayvan patojeni - zoonoz**.",
+"x": {
+"A": "Slaytta Brucella zoonozdur.",
+"B": "Slaytta insan-hayvan patojeni zoonozdur.",
+"D": "Bu B. cepacia özelliğidir.",
+"E": "Damlacık bulaşı Bordetella özelliğidir."
+},
+"p": 27,
+"hl": "İnsan ve hayvan patojeni - zoonoz",
+"akilda": "Brucella: zoonoz."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 27'ye göre Brucella hayvanlarda özellikle nereye yerleşir?",
+"o": [
+"Solunum yollarına",
+"Merkezi sinir sistemine",
+"Deriye",
+"Genital organ ve üreme bezlerine",
+"Kemik iliğine yalnızca"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Brucella sığır, koyun, keçi gibi hayvanların **genital organ ve üreme bezlerine yerleşir**.",
+"x": {
+"A": "Slaytta Brucella genital/üreme bezlerine yerleşir.",
+"B": "Slaytta genital organ ve üreme bezleri vurgulanır.",
+"C": "Slaytta üreme bezlerine yerleşir.",
+"E": "Slaytta genital organ ve üreme bezleri belirtilir."
+},
+"p": 27,
+"hl": "genital organ ve üreme bezlerine yerleşir",
+"akilda": "Brucella: genital/üreme bezlerine yerleşir."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 28'e göre brusellozun çabuk tanısında kullanılan test hangisidir?",
+"o": [
+"Tüpte Wright aglütinasyonu",
+"Gruber-Widal testi",
+"Weil-Felix testi",
+"Sereny testi",
+"Lam aglütinasyon testi (Rose Bengal)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Brusella enfeksiyonlarının çabuk tanısında lam aglütinasyon testi**.",
+"x": {
+"A": "Wright standart tüp testidir, çabuk tanı lam testidir.",
+"B": "Widal Salmonella testidir.",
+"C": "Weil-Felix Proteus-riketsiya testidir.",
+"D": "Sereny invazyon testidir."
+},
+"p": 28,
+"hl": "Brusella enfeksiyonlarının çabuk tanısında lam aglütinasyon testi",
+"akilda": "Bruselloz çabuk tanı: lam aglütinasyon (Rose Bengal)."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 29'a göre bruselloz tanısında standart serolojik test hangisidir?",
+"o": [
+"Tüpte aglütinasyon (Wright deneyi)",
+"Rose Bengal lam testi",
+"Gruber-Widal",
+"Coombs testi",
+"ELISA tek başına"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Wright deneyi **Bruselloz tanısında kullanılan standart serolojik test**.",
+"x": {
+"B": "Rose Bengal çabuk tanı lam testidir, standart tüp testi değildir.",
+"C": "Widal Salmonella testidir.",
+"D": "Slaytta standart test Wright tüp aglütinasyonudur.",
+"E": "Slaytta standart test Wright deneyidir."
+},
+"p": 29,
+"hl": "Bruselloz tanısında kullanılan standart serolojik test",
+"akilda": "Bruselloz standart: Wright tüp aglütinasyonu."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 29'a göre Wright deneyinde kullanılan antijen hangisidir?",
+"o": [
+"B. melitensis Rev-1",
+"B. abortus S99 veya B. abortus 1119",
+"B. canis M-",
+"S. typhi O antijeni",
+"B. suis 1330"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Wright deneyi **Antijen: B. abortus 599 veya B. abortus 1119**.",
+"x": {
+"A": "Slaytta Wright antijeni B. abortus suşlarıdır.",
+"C": "Slaytta antijen B. abortus S99/1119'dur.",
+"D": "Bu Widal antijenidir.",
+"E": "Slaytta antijen B. abortus S99/1119'dur."
+},
+"p": 29,
+"hl": "Antijen: B. abortus 599 veya B. abortus 1119",
+"akilda": "Wright antijeni: B. abortus S99/1119."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 30'a göre Bordetella pertussis'in özellikleri için hangisi YANLIŞTIR?",
+"o": [
+"Gram negatif kokobasildir",
+"Son derece küçüktür",
+"Zorunlu anaerobik ve hareketlidir",
+"Zorunlu aerobiktir",
+"Hareketsizdir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Bordetella pertussis **Son derece küçük, zorunlu aerobik, hareketsiz**.",
+"x": {
+"A": "Slaytta Gram negatif kokobasildir.",
+"B": "Slaytta son derece küçüktür.",
+"D": "Slaytta zorunlu aerobiktir.",
+"E": "Slaytta hareketsizdir."
+},
+"p": 30,
+"hl": "Son derece küçük, zorunlu aerobik, hareketsiz",
+"akilda": "B. pertussis: Gr(-) kokobasil, zorunlu aerobik, hareketsiz."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 31'e göre boğmacada kesin tanı neyle konur?",
+"o": [
+"Tek bir serolojik testle",
+"Yalnız fizik muayeneyle",
+"Yalnız kan sayımıyla",
+"Kültür ile bakterinin üretilmesi",
+"Deri testiyle"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Boğmacada **Kesin tanı konması için kültür gereklidir**.",
+"x": {
+"A": "Slaytta boğmaca tanısı koyduran tek serolojik yöntem yoktur.",
+"B": "Slaytta kesin tanı kültürledir.",
+"C": "Slaytta kesin tanı kültürle konur.",
+"E": "Slaytta kesin tanı kültürledir."
+},
+"p": 31,
+"hl": "Kesin tanı konması için kültür gereklidir",
+"akilda": "Boğmaca kesin tanı: kültür."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 31'e göre boğmacada antijen araması hangi testle yapılır?",
+"o": [
+"Weil-Felix",
+"Gruber-Widal",
+"Wright",
+"Sereny",
+"Floresan antikor (IFA) testi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Boğmacada **Floresan antikor (IFA) testiyle antijen araması** yapılır.",
+"x": {
+"A": "Weil-Felix Proteus-riketsiya testidir.",
+"B": "Widal Salmonella testidir.",
+"C": "Wright bruselloz testidir.",
+"D": "Sereny invazyon testidir."
+},
+"p": 31,
+"hl": "Floresan antikor (IFA) testiyle antijen araması",
+"akilda": "Boğmaca: IFA ile antijen araması."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 33'e göre P. aeruginosa'nın oksidaz ve hareket özellikleri nasıldır?",
+"o": [
+"Oksidaz pozitif ve hareketli",
+"Oksidaz negatif, hareketsiz",
+"Oksidaz pozitif, hareketsiz",
+"Oksidaz negatif, hareketli",
+"Spor oluşturan, hareketsiz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: P. aeruginosa **Oksidaz (*) ve Hareketli**.",
+"x": {
+"B": "Slaytta P. aeruginosa oksidaz pozitif ve hareketlidir.",
+"C": "Slaytta P. aeruginosa hareketlidir.",
+"D": "Slaytta oksidaz pozitiftir.",
+"E": "P. aeruginosa sporsuzdur."
+},
+"p": 33,
+"hl": "Oksidaz (*) ve Hareketli",
+"akilda": "P. aeruginosa: oksidaz (+), hareketli, beta hemolitik."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 33'e göre P. aeruginosa kanlı agarda hemoliz açısından nasıldır?",
+"o": [
+"Hemoliz yapmaz",
+"Beta hemolitik",
+"Alfa hemolitik",
+"Çift zon hemoliz",
+"Gama hemoliz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: P. aeruginosa **Beta hemolitik**.",
+"x": {
+"A": "Slaytta P. aeruginosa beta hemolitiktir.",
+"C": "Slaytta beta hemoliz vardır.",
+"D": "Çift zon C. perfringens özelliğidir.",
+"E": "Slaytta beta hemolitiktir."
+},
+"p": 33,
+"hl": "Beta hemolitik",
+"akilda": "P. aeruginosa: beta hemolitik."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 34'e göre P. aeruginosa'nın ekzotoksin A'sının etkisi nedir?",
+"o": [
+"Siklik AMP artışı ile mukus",
+"Nöromüsküler blok",
+"Protein sentezi inhibisyonu, doku hasarı, makrofaj bozulması",
+"Kas spazmı",
+"Eritrosit lizisi tek başına"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Ekzotoksin A: protein sentezi inhibisyonu**, doku hasarı, makrofaj bozulması.",
+"x": {
+"A": "Bu pertussis toksini etkisidir.",
+"B": "Bu botulinum toksini etkisidir.",
+"D": "Bu tetanospazmin etkisidir.",
+"E": "Slaytta ekzotoksin A protein sentezini inhibe eder."
+},
+"p": 34,
+"hl": "Ekzotoksin A: protein sentezi inhibisyonu",
+"akilda": "P. aeruginosa ekzotoksin A: protein sentezi inhibisyonu."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 34'e göre P. aeruginosa'nın LPS'i hangi tablolarda rol alır?",
+"o": [
+"Kas spazmı ve tetanoz",
+"Nöromüsküler paralizi",
+"Mukus artışı ve öksürük",
+"Sepsis, ateş, şok, oligüri, lökopeni/lökositoz",
+"Hiçbir sistemik etki"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **LPS: endotoksin üretmek(sepsis, ateş, şok**, oligüri, lökopeni/lökositoz).",
+"x": {
+"A": "Bu tetanospazmin etkisidir.",
+"B": "Bu botulinum etkisidir.",
+"C": "Bu pertussis toksini etkisidir.",
+"E": "Slaytta LPS sepsis/şok yapar."
+},
+"p": 34,
+"hl": "LPS: endotoksin üretmek(sepsis, ateş, şok",
+"akilda": "P. aeruginosa LPS: sepsis, ateş, şok."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 35'e göre diyabetiklerde hızla ilerleyen, kemik yapıyı etkileyen P. aeruginosa tablosu nedir?",
+"o": [
+"Yüzücü kulağı (basit otitis eksterna)",
+"Friedlander pnömonisi",
+"Lemierre sendromu",
+"Lejyoner hastalığı",
+"Malign otitis eksterna"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Diyabetiklerde hızla ilerleyen, kemik yapıyı etkileyen **Malign otitis externa**.",
+"x": {
+"A": "Slaytta ağır form malign otitis eksternadır.",
+"B": "Bu Klebsiella tablosudur.",
+"C": "Bu Fusobacterium tablosudur.",
+"D": "Bu Legionella tablosudur."
+},
+"p": 35,
+"hl": "Malign otitis externa",
+"akilda": "P. aeruginosa diyabetikte: malign otitis eksterna."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 36'ya göre kistik fibrozda en önemli patojen hangisidir?",
+"o": [
+"Pseudomonas aeruginosa",
+"Klebsiella pneumoniae",
+"Staphylococcus aureus tek başına",
+"Escherichia coli",
+"Haemophilus influenzae"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **KF'te en önemli patojen Pseudomonas aeruginosa** (hastaların %80'i).",
+"x": {
+"B": "Slaytta KF'te en önemli patojen P. aeruginosa'dır.",
+"C": "Slaytta en önemli patojen P. aeruginosa'dır.",
+"D": "Slaytta KF patojeni P. aeruginosa'dır.",
+"E": "Slaytta KF'te en önemli patojen P. aeruginosa'dır."
+},
+"p": 36,
+"hl": "KF'te en önemli patojen Pseudomonas aeruginosa",
+"akilda": "Kistik fibroz: en önemli patojen P. aeruginosa."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 36'ya göre kistik fibrozun kalıtım şekli nedir?",
+"o": [
+"Otozomal dominant",
+"Otozomal resesif",
+"X'e bağlı resesif",
+"Mitokondriyal",
+"Kazanılmış (kalıtsal değil)"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Kistik fibroz **otozomal resesif kalıtımlı bir gen hastalığıdır**.",
+"x": {
+"A": "Slaytta kistik fibroz otozomal resesiftir.",
+"C": "Slaytta otozomal resesiftir.",
+"D": "Slaytta otozomal resesif kalıtımlıdır.",
+"E": "Slaytta otozomal resesif gen hastalığıdır."
+},
+"p": 36,
+"hl": "otozomal resesif kalıtımlı bir gen hastalığıdır",
+"akilda": "Kistik fibroz: otozomal resesif."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 6'ya göre E. coli'nin yenidoğan menenjitiyle ilişkili antijeni hangisidir?",
+"o": [
+"Vi antijeni",
+"O157 antijeni",
+"K1 antijeni",
+"H7 antijeni",
+"M antijeni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: yenidoğan menenjiti en sık etkenlerden (**K1 antijeni**).",
+"x": {
+"A": "Vi antijeni S. typhi kapsülüdür.",
+"B": "O157 EHEC serotipidir.",
+"D": "Slaytta menenjit K1 antijeniyle ilişkilidir.",
+"E": "M antijeni Salmonella mukoid antijenidir."
+},
+"p": 6,
+"hl": "K1 antijeni",
+"akilda": "E. coli K1: yenidoğan menenjiti."
+},
+{
+"deck": "mb_ozet",
+"sec": "full",
+"stem": "Slayt 10'a göre EHEC toksini hangi reseptöre bağlanır?",
+"o": [
+"GM1 gangliozid",
+"Asetilkolin reseptörü",
+"Fibronektin",
+"Gb3 (globotriasilseramid)",
+"LPS reseptörü"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: EHEC **globotriasilserami reseptörlerine bağlanır** (barsak, böbrek).",
+"x": {
+"A": "GM1 kolera toksini reseptörüdür.",
+"B": "Slaytta EHEC Gb3'e bağlanır.",
+"C": "Slaytta reseptör Gb3'tür.",
+"E": "Slaytta EHEC Gb3 reseptörüne bağlanır."
+},
+"p": 10,
+"hl": "globotriasilserami reseptörlerine bağlanır",
+"akilda": "EHEC: Gb3 reseptörü."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Campylobacter üreme için nasıl bir ortam ister?",
+"o": [
+"Zorunlu aerop 25 °C",
+"Zorunlu anaerop 37 °C",
+"Fakültatif anaerop 4 °C",
+"Kapnofilik 55 °C",
+"Mikroaerofil, 42 °C"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Campylobacter **Mikroaerofil, 42*C de üreme**.",
+"p": 2,
+"hl": "Mikroaerofil, 42*C de üreme",
+"akilda": "Campylobacter: mikroaerofil, 42 °C."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Campylobacter tanısında kullanılan yöntem nedir?",
+"o": [
+"Bakteri filtresi",
+"Üreaz testi",
+"Sereny testi",
+"Weil-Felix",
+"Koagülaz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Campylobacter **bakteri filtresi ile tanı**.",
+"p": 2,
+"hl": "bakteri filtresi ile tanı",
+"akilda": "Campylobacter tanı: bakteri filtresi."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Campylobacter hangi nörolojik tabloyla ilişkilidir?",
+"o": [
+"Alzheimer",
+"Guillain-Barré sendromu",
+"Parkinson",
+"Multipl skleroz",
+"Epilepsi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Campylobacter martı kanadı, tavuk, ishal, **gullian-barre**.",
+"p": 2,
+"hl": "gullian-barre",
+"akilda": "Campylobacter: Guillain-Barré."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Aeromonas hangi kaynakla ilişkilidir?",
+"o": [
+"Tavuk eti",
+"Pastörize süt",
+"Deniz ürünleri",
+"Toprak sporu",
+"Kene ısırığı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Aeromonas deniz ürünleri**.",
+"p": 2,
+"hl": "Aeromonas deniz ürünleri",
+"akilda": "Aeromonas: deniz ürünü."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 27'ye göre Brucella insana nasıl bulaşır?",
+"o": [
+"Damlacık yoluyla",
+"Kene ısırığıyla",
+"Cinsel yolla",
+"İnfekte hayvan ve ürünleriyle yakın temas",
+"Toprak sporuyla"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Yakın temas sonucu infekte hayvan ve hayvan ürünlerinden** insana bulaşır.",
+"p": 27,
+"hl": "Yakın temas sonucu infekte hayvan ve hayvan ürünlerinden",
+"akilda": "Brucella: hayvan/ürün teması."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 28'e göre kitle taramalarında parmaktan alınan tam kanla yapılan test hangisidir?",
+"o": [
+"Wright tüp testi",
+"Gruber-Widal",
+"Coombs",
+"Sereny",
+"Spot test"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **B-Spot Test** tam kanla yapılan lam aglütinasyon testidir.",
+"p": 28,
+"hl": "B-Spot Test",
+"akilda": "Bruselloz Spot test: kitle taraması, parmak kanı."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 28'e göre Rose Bengal lam aglütinasyon testiyle titre belirtilebilir mi?",
+"o": [
+"Hayır, pozitif/negatif saptanır ama titre belirtilemez",
+"Evet, kesin titre verir",
+"Yalnız IgM titresi verir",
+"Yalnız IgG titresi verir",
+"Her zaman dört kat artış gösterir"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Brusella antikoru pozitif/negatif saptanır, ancak **titre belirtilemez**.",
+"p": 28,
+"hl": "titre belirtilemez",
+"akilda": "Rose Bengal: nitel (titre vermez)."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 30'a göre Bordetella pertussis Gram boyamada nasıldır?",
+"o": [
+"Gram pozitif basil",
+"Gram negatif kokobasil",
+"Gram negatif basil",
+"Gram pozitif kok",
+"Aside dirençli basil"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: B. pertussis **Gram negatif kokobasil**.",
+"p": 30,
+"hl": "Gram negatif kokobasil",
+"akilda": "B. pertussis: Gr (-) kokobasil."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 31'e göre boğmacada hangi klinik bulgu tanıda önemlidir?",
+"o": [
+"Kanlı ishal",
+"Deri döküntüsü",
+"Tipik öksürük",
+"Sarılık",
+"Eklem şişliği"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Tipik öksürük tanı koymada önemlidir**.",
+"p": 31,
+"hl": "Tipik öksürük tanı koymada önemlidir",
+"akilda": "Boğmaca: tipik öksürük tanıda önemli."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 33'e göre P. aeruginosa hangi ortamda daha iyi ürer?",
+"o": [
+"Kuru ortamda",
+"Yüksek tuzlu ortamda",
+"Asidik ortamda",
+"Suda ve nemli ortamda",
+"Soğuk kuru yüzeyde"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: P. aeruginosa **Suda ve nemli ortamda daha iyi ürerler**.",
+"p": 33,
+"hl": "Suda ve nemli ortamda daha iyi ürerler",
+"akilda": "P. aeruginosa: su/nemli ortam."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 34'e göre P. aeruginosa enterotoksininin etkisi nedir?",
+"o": [
+"Kas spazmı",
+"Mukus artışı ve öksürük",
+"Nöromüsküler blok",
+"Eritrosit yıkımı",
+"Normal GİS aktivitesini bozup diyare yapmak"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Enterotoksin: normal Gl aktivitenin bozulması,diyare**.",
+"p": 34,
+"hl": "Enterotoksin: normal Gl aktivitenin bozulması,diyare",
+"akilda": "P. aeruginosa enterotoksin: diyare."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 34'e göre aljinatın (mukoid yapı) işlevi nedir?",
+"o": [
+"Biyofilm oluşturup antibiyotik ve immün sistemden korunma",
+"Protein sentezini durdurma",
+"Demir bağlama",
+"Kamçı hareketi",
+"Spor yapımı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: aljinat **biyofilm oluşturarak antibiyotik ve immun sistemden korunma** sağlar.",
+"p": 34,
+"hl": "biyofilm oluşturarak antibiyotik ve immun sistemden korunma",
+"akilda": "Aljinat: biyofilm → antibiyotik/immün korunma."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 35'e göre P. aeruginosa'nın kulağa su kaçması sonucu yaptığı tablo nedir?",
+"o": [
+"Otitis media",
+"Otitis eksterna (yüzücü kulağı)",
+"Mastoidit",
+"Lejyoner hastalığı",
+"Sinüzit"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Otitis eksterna (yüzücü kulağı)** kulağa su kaçması sonucu.",
+"p": 35,
+"hl": "Otitis eksterna (yüzücü kulağı)",
+"akilda": "P. aeruginosa: yüzücü kulağı (otitis eksterna)."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 36'ya göre kistik fibrozlu hastaların yaklaşık yüzde kaçı zamanla P. aeruginosa ile enfekte olur?",
+"o": [
+"%10",
+"%30",
+"Yaklaşık %80",
+"%50",
+"%100"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: KF'te P. aeruginosa **tüm hastaların 80'i zamanla** enfekte eder.",
+"p": 36,
+"hl": "tüm hastaların 80'i zamanla",
+"akilda": "Kistik fibroz: ~%80 P. aeruginosa."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 13'e göre oksidaz negatif, non-fermenter etkenlerden biri hangisidir?",
+"o": [
+"P. aeruginosa",
+"Campylobacter",
+"Helicobacter",
+"Acinetobacter",
+"Vibrio"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: oksidaz (-) non-fermenter: **ACINETOBACTER**, S. maltophilia, B. cepacia.",
+"p": 13,
+"hl": "ACINETOBACTER",
+"akilda": "Oksidaz(-) nonfermenter: Acinetobacter."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 32'ye göre oksidaz pozitif non-fermenter etken hangisidir?",
+"o": [
+"Acinetobacter",
+"S. maltophilia",
+"E. coli",
+"Klebsiella",
+"Pseudomonas aeruginosa"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: oksidaz (+) non-fermenter: **P.MERUGINOSA** (P. aeruginosa).",
+"p": 32,
+"hl": "P.MERUGINOSA",
+"akilda": "Oksidaz(+) nonfermenter: P. aeruginosa."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 2'ye göre kıvrık bakterilerden biri hangisidir?",
+"o": [
+"Helicobacter",
+"Klebsiella",
+"Shigella",
+"Acinetobacter",
+"Moraxella"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt 2 kıvrık bakteriler: Vibrio, Campylobacter, **HELİCOBACTER**.",
+"p": 2,
+"hl": "HELİCOBACTER",
+"akilda": "Kıvrık bakteriler: Vibrio, Campylobacter, Helicobacter."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 19'a göre Haemophilus üst solunum yolunda nasıl bulunur?",
+"o": [
+"Yalnız hastalıkta",
+"Üst solunum yolları florasında",
+"Hiç bulunmaz",
+"Yalnız bağırsakta",
+"Yalnız deride"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Haemophilus **Üst solunum yolları florasında bulunur**.",
+"p": 19,
+"hl": "Üst solunum yolları florasında bulunur",
+"akilda": "Haemophilus: ÜSY florası."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 20'ye göre H. aegyptius (Koch-Weeks) hangi tabloyla ilişkilidir?",
+"o": [
+"Menenjit",
+"Gazlı gangren",
+"Konjonktivit",
+"Tifo",
+"Boğmaca"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: H. (aegyptius) **Konjunktüvit** ile ilişkilidir.",
+"p": 20,
+"hl": "Konjunktüvit",
+"akilda": "Koch-Weeks basili: konjonktivit."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 29'a göre Wright deneyi hangi Brucella türlerine karşı antikorları saptar?",
+"o": [
+"Yalnız B. canis",
+"Yalnız B. ovis",
+"Yalnız S. typhi",
+"B. abortus, B. suis, B. melitensis",
+"Yalnız F. tularensis"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **B.abortus, B. suis ve B. melitensis'e karşı oluşmuş antikorlar** aglütine edilir.",
+"p": 29,
+"hl": "B.abortus, B. suis ve B. melitensis'e karşı oluşmuş antikorlar",
+"akilda": "Wright: abortus/suis/melitensis antikorları."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 12'ye göre Widal testinde tanıyı destekleyen bulgu nedir?",
+"o": [
+"Tek testte düşük titre",
+"Titrenin değişmemesi",
+"Titrenin düşmesi",
+"Yalnız O negatifliği",
+"10 gün arayla iki testte iki kat titre artışı"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **10 gün arayla yapılan iki test arasındaki iki kat artış** tanıyı destekler.",
+"p": 12,
+"hl": "10 gün arayla yapılan iki test arasındaki iki kat artış",
+"akilda": "Widal: titre artışı tanısal."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 9'a göre EPEC ishal süresi açısından nasıl olabilir?",
+"o": [
+"Uzun süreli sulu ishal",
+"Yalnız 1 günlük akut",
+"Kanlı dizanteri",
+"Kabızlık",
+"Yağlı ishal"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: EPEC **Uzun süreli sulu ishallere neden olabilmekte**.",
+"p": 9,
+"hl": "Uzun süreli sulu ishallere neden olabilmekte",
+"akilda": "EPEC: uzun süreli sulu ishal."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 10'a göre EHEC salgınları hangi gıdayla ilişkilidir?",
+"o": [
+"Pastörize süt",
+"İyi pişmemiş et",
+"Taze meyve",
+"Klorlu su",
+"Pişmiş pirinç"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: EHEC **İyi pişmemiş etlerle** oluşan olgular ve salgınlar sık.",
+"p": 10,
+"hl": "İyi pişmemiş etlerle",
+"akilda": "EHEC: az pişmiş et."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 7'ye göre ETEC hangi barsak bölümünü tutar?",
+"o": [
+"Kolon",
+"Mide",
+"İnce barsak",
+"Rektum",
+"Özofagus"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: ETEC **İnce barsak**.",
+"p": 7,
+"hl": "İnce barsak",
+"akilda": "ETEC: ince barsak."
+},
+{
+"deck": "mb_ozet",
+"sec": "practice",
+"stem": "Slayt 8'e göre Sereny testinde adezyon varsa tavşan gözünde ne gelişir?",
+"o": [
+"Katarakt",
+"Glokom",
+"Retina dekolmanı",
+"Keratokonjonktivit",
+"Hiçbir bulgu"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Sereny testinde adezyon varsa **keratokonjonktivit oluşur**.",
+"p": 8,
+"hl": "keratokonjonktivit oluşur",
+"akilda": "Sereny (+): keratokonjonktivit."
+}
+]
