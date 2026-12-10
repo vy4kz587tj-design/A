@@ -1,0 +1,262 @@
+[
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Borrelia'da beslenme öncesi kenenin orta bağırsağında hangi dış yüzey proteini eksprese olur?",
+    "o": [
+      "A) OspC",
+      "B) OspF",
+      "C) OspA",
+      "D) OspB",
+      "E) OspD"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Beslenme öncesi kenenin orta bağırsağında dinlenme halindeyken spiroket OspA eksprese eder. OspA, kene bağırsak reseptörüne (trospa) spesifik bağlanır. OspC ise beslenme sonrası keneden memeliye geçişte eksprese olur.",
+    "trap": "OspC ile OspA'yı karıştırmak kolay; hangisinin beslenme öncesi/sonrası eksprese olduğuna dikkat.",
+    "p": 7,
+    "hl": "OspA, spesifik olarak kenedeki bağırsak reseptörüne",
+    "akilda": "OspA = kene bağırsağı (önce); OspC = memeliye geçiş (sonra)"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Borrelia'da OspC proteini hangi aşamada eksprese olur ve hangi proteine bağlanır?",
+    "o": [
+      "A) Beslenme öncesi; trospa reseptörüne",
+      "B) Beslenme öncesi; Salp 15 proteine",
+      "C) Beslenme sonrası; trospa reseptörüne",
+      "D) Beslenme sonrası; Salp 15 proteine",
+      "E) Her iki dönemde de; OspA reseptörüne"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "OspC beslenme sonrası keneden memeliye geçişte eksprese olur ve kene tükürük bezindeki Salp 15 proteine bağlanır. Salp 15, spiroketi memelinin immün hücrelerinden (CD4+ ve kompleman) korur.",
+    "trap": "OspA trospa'ya, OspC Salp 15'e bağlanır; bunları karıştırmamak gerekir.",
+    "p": 7,
+    "hl": "OspC proteini eksprese olur",
+    "akilda": "OspC → Salp 15 → immün koruma"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "ABD ve Avrupa'da Lyme hastalığına neden olan Borrelia türü hangisidir?",
+    "o": [
+      "A) B. hermsii",
+      "B) B. garinii",
+      "C) B. afzelii",
+      "D) B. burgdorferi",
+      "E) B. recurrentis"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "B. burgdorferi hem ABD hem Avrupa'da Lyme hastalığı etkenidir. B. garinii ve B. afzelii ise Avrupa ve Japonya'da etkendir. B. recurrentis epidemik tekrarlayan ateş etkenidir.",
+    "trap": "B. garinii ve B. afzelii Avrupa ile sınırlıdır; ABD + Avrupa için B. burgdorferi seçilmelidir.",
+    "p": 8,
+    "hl": "B.burgdorferi, ABD ve Avrupa",
+    "akilda": "B. burgdorferi = ABD + Avrupa; B. garinii/afzelii = Avrupa + Japonya"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Tekrarlayan ateşte periyodik ateşli dönemlerin mekanizması nedir?",
+    "o": [
+      "A) Bakterinin hızlı çoğalma periyotları",
+      "B) Konağın ateş regulasyon bozukluğu",
+      "C) OspC gen ailesi switching ile yeni lipoprotein kılıfı oluşumu",
+      "D) Vektör kenenin tekrarlayan ısırığı",
+      "E) Kompleman aktivasyonunun periyodik artışı"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Spiroketler OspC geninin homoloğu çok sayıda gen taşır; belirli bir anda tek gen eksprese olur. Her jenerasyonda 10⁻³-10⁻⁴ sıklıkla gen ekspresyonunda switching olur ve yeni lipoprotein kılıfa sahip popülasyon kanda belirir. Bu da yeni ateşli dalgalanmaya neden olur.",
+    "trap": "Vektörün tekrar ısırması DEĞİL; bakterinin kendi antijenik varyasyon mekanizması.",
+    "p": 9,
+    "hl": "spiroketler OspC geninin homoloğu çok sayıda gen",
+    "akilda": "Switching → yeni lipoprotein kılıf → yeni ateş"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Lyme hastalığında insanda hangi kene gelişim döneminin ısırığı en sık etkendir?",
+    "o": [
+      "A) Larva",
+      "B) Nimf",
+      "C) Erişkin dişi",
+      "D) Erişkin erkek",
+      "E) Yumurta döneminden direkt"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Vakaların %90'ından fazlasında nimf dönemi etkendir. Nimfler hacimce küçük olduğundan çoğu kişi ısırığı fark etmez. Fareler nimf ve larvalara primer konak olup insanda asıl rezervuar farelerdir.",
+    "trap": "Erişkin kene de bulaştırabilir ama asıl etken nimftir.",
+    "p": 11,
+    "hl": "Vakaların ˃%90'ında nimf dönemi etken",
+    "akilda": "Nimf küçük = fark edilmez = %90 vaka"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Lyme hastalığında insanda asıl rezervuar hangisidir?",
+    "o": [
+      "A) Geyik",
+      "B) Ixodes kenesi",
+      "C) Fare",
+      "D) Kuş",
+      "E) Köpek"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Fareler sert kenelerin larva ve nimf şekillerine primer konaktır. İnsanda asıl rezervuar faredir. Geyikler erişkin kene için konak olmakla birlikte geçici kan emer ve rezervuar değildir.",
+    "trap": "Geyik vektör konağı gibi görünür ama rezervuar fare; geyik geçici dış parazit konumundadır.",
+    "p": 11,
+    "hl": "insanda asıl rezervuar fare",
+    "akilda": "Fare = rezervuar; geyik = geçici konak"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Epidemik tekrarlayan ateşte (B. recurrentis) tek rezervuar hangisidir?",
+    "o": [
+      "A) Kemirici",
+      "B) Yumuşak kene",
+      "C) Geyik",
+      "D) İnsan",
+      "E) Evcil hayvan"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "B. recurrentis'in vektörü insan vücut biti (Pediculus humanus) olup TEK rezervuar insandır. Bu özellik epidemik formu endemik tekrarlayan ateşten ayırır; endemik formda rezervuar kemirici ve küçük memelilerdir.",
+    "trap": "Endemik tekrarlayan ateşte kemiriciler rezervuar; epidemik formda yalnızca insan.",
+    "p": 16,
+    "hl": "TEK rezervuar insan",
+    "akilda": "Epidemik: B. recurrentis, bit vektörü, insan tek rezervuar"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Epidemik tekrarlayan ateşin insana bulaş mekanizması nedir?",
+    "o": [
+      "A) Bitin ısırığı ile direkt",
+      "B) Bitin dışkısının deriye teması",
+      "C) Bitin tükürüğü ile",
+      "D) Beslenme sırasında bitlerin ezilmesi",
+      "E) Enfekte bitlerin yutulması"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "İnsanda hastalık, beslenme sırasında bitlerin ezilmesi sonucudur. Bitlerde hastalık oluşmaz (vektör hasta olmaz). Kötü hijyen koşullarında enfekte bitlerle sık temas epidemiyi sürdürür.",
+    "trap": "Isırık DEĞİL; ezilme ile içerik deriye bulaşır.",
+    "p": 17,
+    "hl": "İnsanda hastalık beslenme sırasında bitlerin ezilmesi",
+    "akilda": "Bit ısırmaz bulaştırmaz; ezilince bulaşır"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Endemik tekrarlayan ateşte kenelerin rezervuardaki sürekliliği nasıl sağlanır?",
+    "o": [
+      "A) Transovaryan aktarım ile",
+      "B) Mevsimsel göç ile",
+      "C) Sadece kemirici rezervuar yoluyla",
+      "D) Rezervuarların bağışıklık kaybıyla",
+      "E) Sürekli kene ısırığı döngüsüyle"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Keneler borelyaları TRANSOVARİAN aktararak endemik rezervuarın sürekliliğini sağlar. Bu özellik endemik tekrarlayan ateşi epidemik formdan ayırır; epidemik formda yalnızca insan-bit-insan döngüsü vardır.",
+    "trap": "Epidemik ateşte transovarian aktarım yoktur; bu özellik endemik forma özgüdür.",
+    "p": 19,
+    "hl": "Keneler borelyaları TRANSOVARİAN aktararak endemik",
+    "akilda": "Endemik = transovarian → kalıcı kene rezervuarı"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Lyme hastalığında eritema migrans lezyonunun tipik çap aralığı nedir?",
+    "o": [
+      "A) 1-5 cm",
+      "B) 2-10 cm",
+      "C) 5-50 cm",
+      "D) 10-100 cm",
+      "E) 20-80 cm"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Eritema migrans lezyonu küçük makül/papül olarak başlar ve birkaç haftada 5 cm'den 50 cm'e genişler. Bu lezyon Lyme'ın karakteristik bulgusudur ve CDC tanı kriterlerinde yer alır.",
+    "trap": "CDC vakasında ~5 cm eşik değer; lezyon üst sınırı 50 cm'e ulaşabilir.",
+    "p": 22,
+    "hl": "Birkaç hf.da çapı 5 cm'den 50 cm'e genişler",
+    "akilda": "EM = 5-50 cm, birkaç haftada genişler"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Lyme hastalığında yaygın eritema migrans lezyonlarının görülmediği yerler hangileridir?",
+    "o": [
+      "A) Kollar ve bacaklar",
+      "B) Gövde ve sırt",
+      "C) Avuç içi ve ayak tabanı",
+      "D) Boyun ve yüz",
+      "E) Kasık ve koltuk altı"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Erken yaygın Lyme döneminde deride çıkan 2-100 adet lezyon avuç içi ve ayak tabanında görülmez. Bu özellik tanıya yardımcı olup diğer döküntülü hastalıklardan ayırt ettirir.",
+    "trap": "Sifilizde palmar/plantar tutulum olabilir; Lyme'da bu bölgeler korunur.",
+    "p": 23,
+    "hl": "avuç içi ve ayakta YOK",
+    "akilda": "Lyme yaygın: avuç içi + ayak tabanı tutulmaz"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Acrodermatitis chronica atrophicans (ACA) için hangisi doğrudur?",
+    "o": [
+      "A) Primer etkeni B. burgdorferi, genç erkeklerde sık",
+      "B) Fleksör yüzeylerde mavimsi-kırmızı ödem",
+      "C) Primer etkeni B. afzelii, >40 yaş kadınlarda sık, ekstansör yüz",
+      "D) Hastalıktan 1-2 ay sonra görülür",
+      "E) Yalnız ABD'de tanımlanmıştır"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "ACA'nın primer sorumlusu B. afzelii'dir ve >40 yaş kadınlarda sık görülür. Tipik olarak el ve ayak ekstansör yüzlerinde mavimsi-kırmızı ödem ve plaklar oluşur. Batı Avrupa'da kronik Lyme'ın sık deri bulgusudur.",
+    "trap": "Fleksör DEĞİL ekstansör yüzey; genç erkek DEĞİL >40 yaş kadın.",
+    "p": 25,
+    "hl": "Primer sorumlu B.afzelii",
+    "akilda": "ACA: B. afzelii, >40 kadın, ekstansör yüz, Batı Avrupa"
+  },
+  {
+    "deck": "mb_borrelia",
+    "sec": "practice",
+    "stem": "Lyme hastalığında IgM antikorlarının kinetikleri nasıldır?",
+    "o": [
+      "A) Hastalık başlangıcında hemen çıkar, 2-3 ay sonra kaybolur",
+      "B) 2-4 hafta sonra çıkar, 6-8 haftada pik yapar, 4-6 ay sonra normale döner",
+      "C) 4-6 haftada çıkar, 4-6. aylarda pik yapar ve kalır",
+      "D) Yalnız geç dönemde pozitifleşir",
+      "E) Tedaviyle hızla kaybolur, kronik dönemde saptanamaz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tedavisiz hastalarda IgM eritema migrans başlangıcından 2-4 hafta sonra çıkar, 6-8. haftada pik yapar ve 4-6 ay sonra normale döner. Ardından IgG'ler yükselir ve 4-6. aylarda pik yaparak geç belirtiler döneminde kalır.",
+    "trap": "IgG'nin 4-6. aylarda pik yapmasıyla IgM'in 6-8. haftada pik yapmasını karıştırmamak gerekir.",
+    "p": 34,
+    "hl": "IgM eritema migrans başlangıcından 2-4 hf. sonra çıkar",
+    "akilda": "IgM: 2-4 hf çıkar, 6-8 hf pik, 4-6 ay normale döner"
+  }
+]
