@@ -9,7 +9,16 @@ import os, sys, json, glob, re, random, time, textwrap, subprocess, argparse
 import urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-API_KEY = os.environ.get("GEMINI_API_KEY", "")
+def _load_key():
+    k = os.environ.get("GEMINI_API_KEY", "")
+    if not k:
+        env_file = os.path.join(ROOT, ".env")
+        if os.path.exists(env_file):
+            for line in open(env_file):
+                if line.startswith("GEMINI_API_KEY="):
+                    k = line.split("=",1)[1].strip()
+    return k
+API_KEY = _load_key()
 MODEL   = "gemini-3.8-flash"
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
 
@@ -62,12 +71,13 @@ def slide_text(deck: str) -> dict[int, str]:
             pages[i] = t
     return pages
 
-def existing_stems(deck: str) -> set[str]:
+def existing_stems(deck: str, sec: str = "full") -> set[str]:
     stems = set()
     for f in glob.glob(os.path.join(ROOT, "qb", "proto", f"{deck}_part*.json")):
         try:
             for q in json.load(open(f, encoding="utf-8")):
-                stems.add(q.get("stem","")[:60].lower())
+                if q.get("sec", "full") == sec:
+                    stems.add(q.get("stem","")[:60].lower())
         except Exception:
             pass
     return stems
@@ -232,10 +242,11 @@ def main():
         sys.exit(1)
     print(f"   📄 {len(pages)} sayfa okundu")
 
-    done_stems = existing_stems(deck)
+    done_full = existing_stems(deck, "full")
+    done_prac = existing_stems(deck, "practice")
     part_no = next_part_no(deck)
     total_full = sum(1 for f in glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_part*.json"))
-                     for q in json.load(open(f,encoding="utf-8")) if q.get("sec") != "practice")
+                     for q in json.load(open(f,encoding="utf-8")) if q.get("sec","full") != "practice")
     total_prac = sum(1 for f in glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_part*.json"))
                      for q in json.load(open(f,encoding="utf-8")) if q.get("sec") == "practice")
 
@@ -248,7 +259,7 @@ def main():
     while need_full > 0:
         n = min(args.batch, need_full)
         print(f"   🔄 Full batch {n} soru...")
-        new_qs = gen_batch(deck, pages, "full", n, done_stems)
+        new_qs = gen_batch(deck, pages, "full", n, done_full)
         batch_qs.extend(new_qs)
         need_full -= len(new_qs)
         if len(batch_qs) >= args.batch:
@@ -268,7 +279,7 @@ def main():
     while need_prac > 0:
         n = min(args.batch, need_prac)
         print(f"   🔄 Practice batch {n} soru...")
-        new_qs = gen_batch(deck, pages, "practice", n, done_stems)
+        new_qs = gen_batch(deck, pages, "practice", n, done_prac)
         batch_qs.extend(new_qs)
         need_prac -= len(new_qs)
         if len(batch_qs) >= args.batch:
