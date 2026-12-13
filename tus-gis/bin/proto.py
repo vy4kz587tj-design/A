@@ -22,6 +22,19 @@ INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
 DECKS = {
+ "an_agiz": ("ANATOMİ", "Ağız ve Tükürük Bezleri Anatomisi"),
+ "an_dil": ("ANATOMİ", "Dil ve Diş Anatomisi"),
+ "an_pharynx": ("ANATOMİ", "Pharynx ve Oesophagus Anatomisi"),
+ "an_karin": ("ANATOMİ", "Karın Kasları ve İnguinal Kanal"),
+ "an_mide": ("ANATOMİ", "Mide Anatomisi"),
+ "an_karaciger": ("ANATOMİ", "Karaciğer ve Safra Kesesi Anatomisi"),
+ "an_bagirsak": ("ANATOMİ", "Bağırsaklar Anatomisi"),
+ "bk_karb": ("BİYOKİMYA", "Karbonhidrat Metabolizması"),
+ "hi_tukpank": ("HİSTOLOJİ", "Tükürük Bezleri ve Pankreas Histolojisi"),
+ "hi_sindirim": ("HİSTOLOJİ", "Sindirim Sistemi Histolojisi"),
+ "hi_ozmide": ("HİSTOLOJİ", "Özefagus ve Mide Histolojisi"),
+ "hi_kcsafra": ("HİSTOLOJİ", "Karaciğer ve Safra Kesesi Histolojisi"),
+ "hi_gelisim": ("HİSTOLOJİ", "Sindirim Sisteminin Gelişimi"),
  "fz_beslenme": ("FİZYOLOJİ", "Beslenmenin Düzenlenmesi"),
  "fz_salgi": ("FİZYOLOJİ", "Sindirim Kanalının Salgı İşlevleri"),
  "fz_yapi": ("FİZYOLOJİ", "Sindirim Sisteminin Yapısı ve Organizasyonu"),
@@ -52,15 +65,15 @@ DECKS = {
 MB_ORDER = ["mb_ozet", "mb_enterik", "mb_salmonella", "mb_lab", "mb_anaerob_gn", "mb_kivrik", "mb_kucuk",
             "mb_nonferm", "mb_neisseria", "mb_anaerop", "mb_sporlu", "mb_chlamydia", "mb_rickettsia", "mb_borrelia"]
 # kitap kodu -> (dosya adı, başlık, desteler, json glob'ları)
-BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json"]) for k in DECKS if not k.startswith("mb_")}
+BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json", f"{k}_bank*.json"]) for k in DECKS if not k.startswith("mb_")}
 BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json", "mb4a_part*.json", "mb4b_part*.json", "mb4c_part*.json", "mbA_part*.json", "mbB_part*.json", "mbC_part*.json"])
 
 for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC"), ("mb_neisseria", "mbN"), ("mb_sporlu", "mbS")):
-    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json"])
+    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_bank*.json"])
 
 for _k in DECKS:
     if _k.startswith("mb_") and _k not in BOOKS:
-        BOOKS[_k] = (_k, DECKS[_k][1], [_k], ["_yok_.json"] if _k == "mb_nonferm" else [f"{_k}_part*.json"])
+        BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_k}_part*.json", f"{_k}_bank*.json"])
 
 MOTTO = ["Bugün anlamadığın bir konu, yarın tekrar baktığında yerine oturacak. Kendine o zamanı tanı.",
          "Her doğru cevap bir tuğla; sınav günü duvar kendiliğinden yükselir.",
@@ -145,7 +158,8 @@ class Book:
         """önce tüm ders slaytları: baştan sona sarı fosfor + 4 renk altçizgi (slayt no = PDF sayfa no)"""
         n = len(slss.words(deck)); c = self.c
         for p in range(1, n + 1):
-            path, pw, ph = slss.slide_full(deck, p)
+            _npg = len(slss.words(deck)); _dpi = 100 if _npg > 85 else (125 if _npg > 60 else 170)
+            path, pw, ph = slss.slide_full(deck, p, _dpi)
             c.setPageSize((pw, ph)); c.drawImage(ImageReader(path), 0, 0, pw, ph)
             c.showPage()
         c.setPageSize((W, H)); self.off = n

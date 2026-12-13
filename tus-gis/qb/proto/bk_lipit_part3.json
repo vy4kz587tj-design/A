@@ -1,0 +1,1377 @@
+[
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "MCAD eksikliği ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Otozomal resesiftir",
+"İdrarda orta uzunlukta açil karnitin ve dikarboksilik asitler artar",
+"Hipoketotik hipoglisemi görülür",
+"Ketoasidoz ile seyreder",
+"Tedavide açlıktan kaçınma ve karnitin desteği önerilir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "MCAD eksikliğinde **hipoketotik** hipoglisemi görülür; keton oluşmaz.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"C": "Doğru.",
+"E": "Doğru."
+},
+"p": 139,
+"hl": "En yaygın yeni doğan hastalığı (1/14000)",
+"akilda": "En yaygın yeni doğan hastalığı (1/14000)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Palmitoil KoA'nın aktivasyonu için harcanan ATP hesaba katıldığında palmitatın tam oksidasyonundan elde edilen net ATP aşağıdakilerden hangisidir?",
+"o": [
+"108",
+"129",
+"80",
+"28",
+"106"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Toplam 108 ATP; aktivasyon için **2 ATP** harcandığından **net 106 ATP**.",
+"x": {
+"A": "Aktivasyon düşülmemiş değerdir.",
+"B": "Slayt değeri değildir.",
+"C": "Sadece asetil-KoA'ların TCA'daki verimidir.",
+"D": "Sadece β-oksidasyon döngülerinin verimidir."
+},
+"p": 143,
+"hl": "Toplam net kazanç 106 ATP olur",
+"akilda": "Toplam net kazanç 106 ATP olur"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Bir asetil KoA'nın sitrik asit siklusunda oksidasyonu sonucu kaç ATP oluşur?",
+"o": [
+"12",
+"10",
+"8",
+"4",
+"15"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Bir asetil KoA'dan 3 NADH (7.5) + 1 FADH₂ (1.5) + 1 ATP/GTP = **10 ATP** oluşur.",
+"x": {
+"A": "Eski hesaplama değeridir.",
+"C": "Slayta uymaz.",
+"D": "Bir β-oksidasyon döngüsünün verimidir.",
+"E": "Slayta uymaz."
+},
+"p": 142,
+"hl": "(1 ATP) = 10 ATP oluşur.",
+"akilda": "(1 ATP) = 10 ATP oluşur."
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Doymamış yağ asitlerinin oksidasyonunda β-oksidasyon enzimlerine ek olarak gereken enzimler aşağıdakilerden hangisidir?",
+"o": [
+"Enoyl-CoA izomeraz ve 2,4-dienoyl-CoA redüktaz",
+"Propiyonil-KoA karboksilaz ve mutaz",
+"Fitanoil-KoA hidroksilaz",
+"HMG-KoA sentaz ve liyaz",
+"Desatürazlar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Doymamış yağ asidi oksidasyonunda **enoyl-CoA izomeraz ve 2,4-dienoyl-CoA redüktaz** gerekir.",
+"x": {
+"B": "Tek karbonlu yağ asitleri içindir.",
+"C": "α-oksidasyon enzimidir.",
+"D": "Ketojenez enzimleridir.",
+"E": "Çift bağ katılmasında görevlidir."
+},
+"p": 144,
+"hl": "ek olarak enoyl-CoA izomeraz ve 2,4-dienoyl-CoA redüktaz",
+"akilda": "ek olarak enoyl-CoA izomeraz ve 2,4-dienoyl-CoA redüktaz"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Toklukta β-oksidasyonun azalmasının temel mekanizması aşağıdakilerden hangisidir?",
+"o": [
+"AMPK'nın ACC'yi aktive etmesi",
+"Sitratın CPT-I'i aktive etmesi",
+"Malonil-CoA'nın CPT-I'i inhibe etmesi",
+"Glukagonun malonil-CoA'yı artırması",
+"Karnitin sentezinin durması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İnsülin → ACC aktivasyonu → **malonil-CoA artışı → CPT-I inhibisyonu** → yağ asitleri mitokondriye giremez.",
+"x": {
+"A": "AMPK ACC'yi inhibe eder.",
+"B": "Slaytta yoktur.",
+"D": "Glukagon malonil-CoA'yı azaltır.",
+"E": "Slaytta yoktur."
+},
+"p": 145,
+"hl": "Malonil-CoA → CPT-I (karnitin acil transferaz –I) inhibisyonu",
+"akilda": "Malonil-CoA → CPT-I (karnitin acil transferaz –I) inhibisyonu"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Açlıkta yağ asidi oksidasyonunun artışına yol açan olaylar dizisi aşağıdakilerden hangisidir?",
+"o": [
+"İnsülin → ACC ↑ → malonil-CoA ↑",
+"AMPK → ACC fosforilasyonu/inhibisyonu → malonil-CoA ↓ → CPT-I inhibisyonu kalkar",
+"Sitrat → ACC polimerizasyonu",
+"LKB1 inhibisyonu → ACC aktivasyonu",
+"Palmitoil-CoA ↓ → ACC ↑"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Açlıkta **AMPK aktivasyonu / ACC fosforilasyonu → malonil-CoA azalır → CPT-I inhibisyonu kalkar** → β-oksidasyon artar.",
+"x": {
+"A": "Tokluk mekanizmasıdır.",
+"C": "Toklukta ACC aktivasyonudur.",
+"D": "LKB1 enerji azalınca aktifleşir.",
+"E": "Slayta uymaz."
+},
+"p": 146,
+"hl": "AMPK aktivasyonu / ACC fosforilasyonu → ACC inhibisyonu",
+"akilda": "AMPK aktivasyonu / ACC fosforilasyonu → ACC inhibisyonu"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Tek karbon sayılı yağ asitleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Vücutta de novo sentezlenir",
+"Oksidasyonla sadece asetil-KoA oluşur",
+"Peroksizomda α-oksidasyonla yıkılmak zorundadır",
+"Oksidasyonlarından propiyonil-KoA oluşur ve geviş getiren hayvan ürünleriyle alınır",
+"Propiyonil-KoA malonil-KoA'ya dönüşür"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "C15, C17 yağ asitlerinden **propiyonil-KoA** oluşur; vücutta üretilmez, **geviş getiren hayvanların süt, et ve yağlarıyla** alınır.",
+"x": {
+"A": "Vücutta üretilmez.",
+"B": "Son ürün propiyonil-KoA'dır.",
+"C": "Fitanik asidin özelliğidir.",
+"E": "Süksinil-KoA'ya dönüşür."
+},
+"p": 147,
+"hl": "Tek karbon sayılı yağ (C15, C17) asitlerinin oksidasyonundan propyonil- KoA oluşur",
+"akilda": "Tek karbon sayılı yağ (C15, C17) asitlerinin oksidasyonundan propyonil- KoA oluşur"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Fitanik asidin doğrudan β-oksidasyona giremeyip önce α-oksidasyona uğramasının nedeni aşağıdakilerden hangisidir?",
+"o": [
+"β-karbonunda metil grubu bulunması",
+"Çok kısa zincirli olması",
+"Tek karbon sayılı olması",
+"Karnitine bağlanamaması",
+"Çift bağ içermesi"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Fitanik asidin **β-karbonu üzerinde metil grubu** bulunduğundan β-oksidasyonla doğrudan metabolize olamaz.",
+"x": {
+"B": "Uzun zincirlidir.",
+"C": "Slaytta neden olarak verilmemiştir.",
+"D": "Slaytta yoktur.",
+"E": "Neden metil grubudur."
+},
+"p": 149,
+"hl": "β-karbonu üzerinde metil grubu bulunduğundan βoksidasyonla direkt metabolize olamaz",
+"akilda": "β-karbonu üzerinde metil grubu bulunduğundan βoksidasyonla direkt metabolize olamaz"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Fitanik asidin kaynağı aşağıdakilerden hangisidir?",
+"o": [
+"Karaciğerde de novo sentez",
+"Kolesterol yıkımı",
+"Araşidonik asit",
+"Süt şekeri",
+"Bitkilerdeki klorofilde bulunan fitol"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Fitanik asit de novo sentezlenmez; kaynağı **bitki klorofilindeki fitol**dür.",
+"x": {
+"A": "Sentezlenmez.",
+"B": "Slaytta yoktur.",
+"C": "Eikozanoid öncüsüdür.",
+"D": "Slaytta yoktur."
+},
+"p": 149,
+"hl": "Kaynağı, bitkilerdeki klorofil yapısında bulunan fitol adlı uzun zincirli",
+"akilda": "Kaynağı, bitkilerdeki klorofil yapısında bulunan fitol adlı uzun zincirli"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "ω-oksidasyonla ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Ana ve en önemli oksidasyon yoludur",
+"Mitokondri matriksinde olur",
+"Endoplazmik retikulumda gerçekleşir ve dikarboksilik asitler oluşturur",
+"MCAD eksikliğinde azalır",
+"Fitanik asidin yıkım yoludur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "ω-oksidasyon **ER'de** (karaciğer, böbrek) olur, **dikarboksilik asitler** oluşur; β-oksidasyon engellendiğinde artar.",
+"x": {
+"A": "β-oksidasyondur.",
+"B": "ER'de olur.",
+"D": "MCAD eksikliğinde artar.",
+"E": "Fitanik asit α-oksidasyonla yıkılır."
+},
+"p": 151,
+"hl": "Oluşan ürün: Dikarboksilik asitler →",
+"akilda": "Oluşan ürün: Dikarboksilik asitler →"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Peroksizomlarda gerçekleşen metabolik olaylar arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"VLCFA β-oksidasyonu",
+"Fitanik asidin α-oksidasyonu",
+"Safra asidi sentezi",
+"Keton cismi sentezi",
+"H₂O₂ detoksifikasyonu"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Peroksizomal olaylar: **VLCFA β-oksidasyonu, H₂O₂ detoksifikasyonu, fitanik asit α-oksidasyonu, dikarboksilik asit β-oksidasyonu, safra asidi sentezi**. Keton sentezi KC mitokondrisinde olur.",
+"x": {
+"A": "Peroksizomaldir.",
+"B": "Peroksizomaldir.",
+"C": "Peroksizomaldir.",
+"E": "Katalaz ile peroksizomaldir."
+},
+"p": 152,
+"hl": "H2O2 detoksifikasyonu (Katalaz)",
+"akilda": "H2O2 detoksifikasyonu (Katalaz)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Peroksizomal β-oksidasyonun mitokondriyal β-oksidasyondan farkı aşağıdakilerden hangisidir?",
+"o": [
+"Orta zincirli yağ asitlerini yıkar",
+"ETZ'ye FADH₂ vererek ATP üretir",
+"Ürünü sadece CO₂'dir",
+"Karnitinden bağımsız olarak keton üretir",
+"İlk basamakta O₂ elektron alıcısıdır, H₂O₂ oluşur ve direkt ATP üretmez"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Peroksizomda **O₂ → H₂O₂** oluşur; **direkt ATP üretmez**, çok uzun zincirleri kısaltan \"ön işleme\" organelidir.",
+"x": {
+"A": "Mitokondrinin işidir.",
+"B": "Mitokondride olur.",
+"C": "Asetil-KoA ve C8 açil-KoA oluşur.",
+"D": "Slaytta yoktur."
+},
+"p": 153,
+"hl": "Peroksizomda NADH’nin direkt ATP üretimine katkısı yoktur; mitokondriyel ETZ",
+"akilda": "Peroksizomda NADH’nin direkt ATP üretimine katkısı yoktur; mitokondriyel ETZ"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Peroksizomun yapı ve fonksiyonlarında genel bozuklukla karakterize, çoğu bebeğin ilk yıl içinde kaybedildiği hastalık aşağıdakilerden hangisidir?",
+"o": [
+"Zellweger sendromu",
+"Refsum hastalığı",
+"X-bağımlı adrenolökodistrofi",
+"MCAD eksikliği",
+"Tangier hastalığı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Zellweger sendromu** peroksizomun yapı ve fonksiyon bozukluğudur; çoğu bebek ilk yılda kaybedilir.",
+"x": {
+"B": "Fitanoil-KoA hidroksilaz eksikliğidir.",
+"C": "ABCD1 mutasyonudur.",
+"D": "Mitokondriyal β-oksidasyon defektidir.",
+"E": "ABCA1 mutasyonudur."
+},
+"p": 155,
+"hl": "Zellweger sendromu = Peroksizomun yapı ve fonksiyonlarında",
+"akilda": "Zellweger sendromu = Peroksizomun yapı ve fonksiyonlarında"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "X-bağımlı adrenolökodistrofi ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"ABCD1 gen mutasyonu vardır",
+"Otozomal resesif kalıtılır",
+"VLCFA'lar peroksizoma taşınamayıp birikir",
+"Adrenokortikal yetmezlik görülür",
+"Çocuklukta başlayan lökoensefalopati görülür"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "X-ALD **X kromozomuna bağlı resesif** kalıtılır (~1:17.000 erkek doğum).",
+"x": {
+"A": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru; Addison benzeri bulgular.",
+"E": "Doğru."
+},
+"p": 156,
+"hl": "ABCD1 gen mutasyonu → VLCFA’lar peroksizoma taşınamaz→",
+"akilda": "ABCD1 gen mutasyonu → VLCFA’lar peroksizoma taşınamaz→"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Ergenlikte başlayan kas güçsüzlüğü, görme ve işitme kaybı olan hastada dokularda fitanik asit birikimi saptanıyor. En olası tanı aşağıdakilerden hangisidir?",
+"o": [
+"Zellweger sendromu",
+"X-ALD",
+"Refsum hastalığı",
+"MCAD eksikliği",
+"Smith-Lemli-Opitz sendromu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Refsum hastalığı** peroksizomal α-oksidasyon bozukluğudur; fitanik asit sinir, retina, kalp, deride birikir.",
+"x": {
+"A": "Genel peroksizom bozukluğudur; çoğu bebek kaybedilir.",
+"B": "VLCFA birikir.",
+"D": "Orta zincir açil karnitin artar.",
+"E": "Kolesterol sentez defektidir."
+},
+"p": 157,
+"hl": "Refsum hastalığı, peroksizomal α-oksidasyon bozukluğu sonucu",
+"akilda": "Refsum hastalığı, peroksizomal α-oksidasyon bozukluğu sonucu"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Karaciğerin keton cisimlerini kullanamamasının nedeni aşağıdakilerden hangisidir?",
+"o": [
+"HMG-KoA sentaz eksikliği",
+"Tiyoforaz enziminin bulunmaması",
+"β-hidroksibutirat dehidrogenaz yokluğu",
+"Mitokondri bulunmaması",
+"Karnitin eksikliği"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tiyoforaz (süksinil KoA asetoasetat KoA transferaz) karaciğerde bulunmadığından** KC keton cisimlerini kullanamaz.",
+"x": {
+"A": "KC keton sentezler; HMG-KoA sentaz vardır.",
+"C": "Slaytta yoktur.",
+"D": "KC mitokondrisi vardır.",
+"E": "Slaytta yoktur."
+},
+"p": 158,
+"hl": "Tiyoforaz (süksinil KoA asetoasetat KoA transferaz) enzimi",
+"akilda": "Tiyoforaz (süksinil KoA asetoasetat KoA transferaz) enzimi"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Keton cisimlerini enerji için kullanamayan dokular aşağıdakilerden hangisidir?",
+"o": [
+"Beyin ve kas",
+"Kalp ve böbrek",
+"İskelet kası ve beyin",
+"Böbrek ve beyin",
+"Eritrosit ve karaciğer"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Keton cisimleri **eritrosit ve karaciğer hariç** tüm dokularda enerji için kullanılır.",
+"x": {
+"A": "Beyin ileri açlıkta kullanır.",
+"B": "Kullanırlar.",
+"C": "Kullanırlar.",
+"D": "Kullanırlar."
+},
+"p": 158,
+"hl": "KC’de sentezlenir, eritrosit ve karaciğer hariç tüm dokularda",
+"akilda": "KC’de sentezlenir, eritrosit ve karaciğer hariç tüm dokularda"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Keton cisimleri ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Asetoasetat, β-hidroksibutirat ve asetondur",
+"KC'de sentezlenir",
+"Glikoneogenezin arttığı koşullarda oluşur",
+"Kanda çözünmezler, albüminle taşınırlar",
+"Ketoasidoza yol açabilir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Keton cisimleri **kanda çözünebilen** kısa yağ asidi türevleridir.",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"C": "Doğru.",
+"E": "Doğru."
+},
+"p": 158,
+"hl": "Asetoasetat, β-hidroksibutirat ve asetondur",
+"akilda": "Asetoasetat, β-hidroksibutirat ve asetondur"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kontrolsüz tip I diyabetle ilgili slayttaki bilgilerden hangisi YANLIŞTIR?",
+"o": [
+"Keton cisimleri normalde 90 mg/dL'nin altında, diyabette 300 mg/dL'yi aşar",
+"Kan keton düzeyi 90 mg/dL'ye kadar yükselebilir",
+"Normal keton düzeyi <3 mg/dL'dir",
+"Günde 5 g'a kadar keton idrarla atılabilir",
+"Glikoz ve keton atılımı dehidratasyona yol açar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Ketonemi **90 mg/dL'ye kadar** yükselebilir; **normal <3 mg/dL**.",
+"x": {
+"B": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 165,
+"hl": "Kan düzeyi 90 mg/dL",
+"akilda": "Kan düzeyi 90 mg/dL"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Diyabet dışında ketoasidozun görülebildiği durumlar aşağıdakilerden hangisidir?",
+"o": [
+"Tokluk",
+"Yüksek karbonhidratlı diyet",
+"Uzun süreli açlık ve yoğun alkol tüketimi",
+"Hipotiroidi",
+"Statin kullanımı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ketoasidoz uzun süreli açlıkta ve yoğun alkol tüketiminde** de görülür.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 165,
+"hl": "Ketoasidoz uzun süreli açlıkta ve yoğun alkol tüketilmesi",
+"akilda": "Ketoasidoz uzun süreli açlıkta ve yoğun alkol tüketilmesi"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "24 yıllık tip I diyabetli, dehidrate, derin hızlı nefes alan, meyvemsi nefes kokulu, glikoz 414 mg/dL, β-hidroksibutirat 350 mg/dL ve pH 7.1 olan hastanın tanısı aşağıdakilerden hangisidir?",
+"o": [
+"Alkolik ketoasidoz",
+"MCAD eksikliği",
+"Laktik asidoz",
+"Diyabetik ketoasidoz",
+"Hiperosmolar hipoglisemi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tablo **diyabetik ketoasidozdur**; tedavi rehidratasyon ve insülin.",
+"x": {
+"A": "Glikoz düşüktür ve alkol öyküsü vardır.",
+"B": "Hipoketotik hipoglisemi yapar.",
+"C": "Ketonlar yüksektir.",
+"E": "Glikoz yüksektir."
+},
+"p": 166,
+"hl": "TANI : Diyabetik ketoasidoz",
+"akilda": "TANI : Diyabetik ketoasidoz"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kronik alkolik, son günlerde yemeden içen, glikozu 58 mg/dL, β-hidroksibutiratı 50 mg/dL ve makrositik anemisi olan hastanın tedavisi aşağıdakilerden hangisidir?",
+"o": [
+"Yalnızca insülin",
+"Statin",
+"Tiyamin, folat, B12 ve glikoz",
+"Ketojenik diyet",
+"Yüksek yağlı diyet"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tanı alkolizm; **tedavi tiyamin, folat, B12 ve glikoz**.",
+"x": {
+"A": "Hipoglisemi vardır; DKA değildir.",
+"B": "İlgisizdir.",
+"D": "Ketoz artar.",
+"E": "Slaytta yoktur."
+},
+"p": 167,
+"hl": "TEDAVİ= Tiyamin, folat ve B12 ve glikoz",
+"akilda": "TEDAVİ= Tiyamin, folat ve B12 ve glikoz"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Total kolesterolü 300 mg/dL, HDL-kolesterolü 25 mg/dL ve trigliseridi 150 mg/dL olan hastada LDL-kolesterol kaç mg/dL'dir?",
+"o": [
+"275",
+"245",
+"125",
+"225",
+"150"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "LDL = total kolesterol − HDL − **TG/5 (VLDL-kolesterol)** = 300 − 25 − 30 = **245 mg/dL**.",
+"x": {
+"A": "VLDL çıkarılmamıştır.",
+"C": "Hatalı hesaplamadır.",
+"D": "Hatalı hesaplamadır.",
+"E": "Hatalı hesaplamadır."
+},
+"p": 170,
+"hl": "(ipucu : TG/5 = VLDL-kolesterol)",
+"akilda": "(ipucu : TG/5 = VLDL-kolesterol)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağ asidi biyosentezi ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Yağ dokusu başlıca sentez yeridir",
+"Başlıca karaciğer ve laktasyonda meme bezinde sentezlenir",
+"Sitozolde gerçekleşir",
+"ATP ve NADPH gerektirir",
+"Mitokondrideki asetil-KoA'ların sitozole taşınması gerekir"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Yağ dokusunda sentez **ihmal edilebilir** düzeydedir; başlıca KC ve laktasyondaki meme bezinde olur.",
+"x": {
+"B": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 171,
+"hl": "Yağ asitleri başlıca KC ve laktasyon döneminde",
+"akilda": "Yağ asitleri başlıca KC ve laktasyon döneminde"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Asetil KoA karboksilazın allosterik düzenlenmesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Palmitoil-KoA aktive eder",
+"Sitrat inhibe eder",
+"Malonil-KoA aktive eder",
+"AMP aktive eder",
+"Sitrat aktive eder, palmitoil-KoA inhibe eder"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Aktivatör: sitrat** (polimerleştirir); **inhibitör: uzun zincirli açil-KoA (palmitoil-KoA)** (monomere ayırır).",
+"x": {
+"A": "İnhibitördür.",
+"B": "Aktivatördür.",
+"C": "Slaytta yoktur.",
+"D": "AMP-AMPK yolu inhibe eder."
+},
+"p": 174,
+"hl": "Aktivatör: Sitrat",
+"akilda": "Aktivatör: Sitrat"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "İnsülinin asetil KoA karboksilaz üzerine etkisi aşağıdakilerden hangisidir?",
+"o": [
+"Enzimi fosforilleyip inhibe eder",
+"Enzimi monomerlere ayırır",
+"Etkisi yoktur",
+"Enzimin sentezini artırır",
+"Enzimi yıkar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İnsülin asetil KoA karboksilaz enziminin sentezini artırır** ve aktive eder.",
+"x": {
+"A": "AMPK'nın etkisidir.",
+"B": "Palmitoil-KoA'nın etkisidir.",
+"C": "İnsülin aktive eder.",
+"E": "Slaytta yoktur."
+},
+"p": 175,
+"hl": "İnsulin Asetil KoA",
+"akilda": "İnsulin Asetil KoA"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağ asidi sentazın (FAS) ürünü ve indirgeyici güç kaynağı aşağıdakilerden hangisidir?",
+"o": [
+"Stearik asit; NADH",
+"Oleik asit; FADH₂",
+"Araşidonik asit; NADPH",
+"Malonil-KoA; ATP",
+"Palmitik asit (C16:0); NADPH"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "FAS asetil-CoA ve malonil-CoA kullanarak **palmitik asit (C16:0)** sentezler; **NADPH** indirgeyici güçtür.",
+"x": {
+"A": "NADH kullanılmaz.",
+"B": "Desatürasyon ürünüdür.",
+"C": "Esansiyel yağ asidinden türer.",
+"D": "FAS substratıdır."
+},
+"p": 178,
+"hl": "NADPH’yi indirgeyici güç olarak kullanır",
+"akilda": "NADPH’yi indirgeyici güç olarak kullanır"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağ asidi sentazda büyüyen zinciri taşıyan ACP'nin fonksiyonel grubu aşağıdakilerden hangisidir?",
+"o": [
+"Ketoasil sentazın sistein –SH grubu",
+"Biotin",
+"4-fosfopantoteinin –SH grubu",
+"Lipoik asit",
+"PLP"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**ACP, 4-fosfopantoteinin –SH grubu** aracılığıyla zinciri taşır; KS üzerindeki sistein –SH ise uzamış zinciri geçici taşır.",
+"x": {
+"A": "KS'nin grubudur.",
+"B": "ACC kofaktörüdür.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 178,
+"hl": "Bunlardan biri ACP (Acil Taşıyıcı Protein); 4 fosfo pantoteinin–SH",
+"akilda": "Bunlardan biri ACP (Acil Taşıyıcı Protein); 4 fosfo pantoteinin–SH"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağ asidi sentazda zinciri serbest bırakarak palmitik asidi oluşturan katalitik bölge aşağıdakilerden hangisidir?",
+"o": [
+"Tiyoesteraz",
+"Ketoasil sentaz",
+"Ketoasil redüktaz",
+"Dehidrataz",
+"Enoyl redüktaz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tiyoesteraz** zinciri serbest bırakır (palmitik asit oluşumu).",
+"x": {
+"B": "Zincir uzamasını başlatır.",
+"C": "Keto grubunu hidroksile indirger.",
+"D": "Su çıkararak çift bağ oluşturur.",
+"E": "Çift bağı NADPH ile indirger."
+},
+"p": 179,
+"hl": "Tiyoesteraz – Zinciri serbest bırakır (palmitik asit oluşumu)",
+"akilda": "Tiyoesteraz – Zinciri serbest bırakır (palmitik asit oluşumu)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağ asidi zincirinin palmitattan sonra uzatılması (elongasyon) ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Sadece mitokondride olur",
+"Ana yol düz ER'dedir ve malonil-CoA ile iki karbon eklenir",
+"FAS kompleksinin kendisiyle yapılır",
+"NADH kullanılır",
+"Beyinde gerçekleşmez"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Elongasyonun ana yolu **düz ER**'dir; **malonil-CoA** ile 2 karbon eklenir, NADPH kullanılır; beyinde C22-C24 sentezi için zorunludur.",
+"x": {
+"A": "Ana yol ER'dir.",
+"C": "Ayrı enzimlerle yapılır.",
+"D": "NADPH kullanılır.",
+"E": "Beyinde de olur."
+},
+"p": 181,
+"hl": "Endoplazmik Retikulumda Elongasyon (Ana yol)",
+"akilda": "Endoplazmik Retikulumda Elongasyon (Ana yol)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Desatürasyonla ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"İnsan desatürazları C12 ve C15'e çift bağ katabilir",
+"Mitokondride gerçekleşir",
+"Trans konumda çift bağ oluşturur",
+"O₂ gerektirmez",
+"Doymuş yağ asidine ilk çift bağ 9-10. karbonlar arasına katılır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İlk çift bağ **9 ve 10. karbonlar** arasına katılır; insanda C9, C6, C5 ve C4'e **cis** çift bağ katan desatürazlar vardır.",
+"x": {
+"A": "İnsan C9'dan sonra metil ucuna çift bağ katamaz (esansiyel yağ asitleri bu yüzden).",
+"B": "Düz ER'dedir.",
+"C": "Cis konumdadır.",
+"D": "O₂ ve NADH gerektirir."
+},
+"p": 182,
+"hl": "Doymuş bir yağ asidine ilk çift bağ 9 ve 10. karbonlar arasına katılır",
+"akilda": "Doymuş bir yağ asidine ilk çift bağ 9 ve 10. karbonlar arasına katılır"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Esansiyel yağ asitlerinin yapısal özelliği aşağıdakilerden hangisidir?",
+"o": [
+"Sadece doymuş olmaları",
+"ω karbondan itibaren 7. karbona kadar olan bölgede en az bir çift bağ içermeleri",
+"Tek karbon sayılı olmaları",
+"Dallanmış zincirli olmaları",
+"12 karbondan kısa olmaları"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Esansiyel yağ asitleri **ω karbondan 7. karbona kadar** olan bölgede en az bir çift bağ içerir (çoğunlukla ω-3 veya ω-6).",
+"x": {
+"A": "Doymamıştır.",
+"C": "Slaytta yoktur.",
+"D": "Fitanik asit dallanmıştır.",
+"E": "Slaytta yoktur."
+},
+"p": 184,
+"hl": "olan bölgelerinde en az bir çift bağ içerir",
+"akilda": "olan bölgelerinde en az bir çift bağ içerir"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Yağlı karaciğer oluşumunun temel nedeni slayta göre aşağıdakilerden hangisidir?",
+"o": [
+"Keton cisimlerinin kullanılamaması",
+"Kolesterolün safraya atılması",
+"Karnitin fazlası",
+"Karaciğerde TG sentezi ile taşınımı arasındaki dengesizlik",
+"HDL artışı"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Karaciğerde TG sentezi ve taşınımı arasındaki dengesizlik** yağlı karaciğere yol açar.",
+"x": {
+"A": "Slaytta neden olarak verilmemiştir.",
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 187,
+"hl": "NOT: Karaciğerde TG sentezi ve taşınımı arasındaki dengesizlik yağlı",
+"akilda": "NOT: Karaciğerde TG sentezi ve taşınımı arasındaki dengesizlik yağlı"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterolün fonksiyonları arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Safra asitlerinin öncüsü olmak",
+"Steroid hormon öncüsü olmak",
+"Membran akışkanlığını ve geçirgenliğini artırmak",
+"D vitamini öncüsü olmak",
+"Miyelin kılıfında yer almak"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kolesterol **membran akışkanlığını ve geçirgenliğini azaltır**.",
+"x": {
+"A": "Fonksiyonudur.",
+"B": "Fonksiyonudur.",
+"D": "7-dehidrokolesterol üzerinden.",
+"E": "İmpuls yalıtımında rol alır."
+},
+"p": 190,
+"hl": "D vitamini öncüsüdür (7-dehidrokolesterol)",
+"akilda": "D vitamini öncüsüdür (7-dehidrokolesterol)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterol sentezi ara ürünlerinden sentezlenen moleküller arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Sfingozin",
+"Dolikol",
+"Koenzim Q",
+"Hem A",
+"Farnezil grubu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kolesterol sentez ara ürünlerinden **dolikol, koenzim Q, hem A** sentezlenir; farnezil prenilasyonda kullanılır.",
+"x": {
+"B": "Ara üründen türer.",
+"C": "Ara üründen türer.",
+"D": "Ara üründen türer.",
+"E": "Ara üründür."
+},
+"p": 190,
+"hl": "dolikol, koenzim Q, hem A sentezlenir",
+"akilda": "dolikol, koenzim Q, hem A sentezlenir"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterol sentezi ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Sadece karaciğerde sentezlenir",
+"İndirgeyici güç NADH'tır",
+"Sadece mitokondride olur",
+"Tüm dokular sentezleyebilir; indirgeyici güç NADPH'tır",
+"Enerji kaynağı GTP'dir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İnsanda **tüm dokular** kolesterol sentezleyebilir (başlıca KC, bağırsak, adrenal, gonad, plasenta); **indirgeyici güç NADPH**.",
+"x": {
+"A": "Tüm dokular sentezleyebilir.",
+"B": "NADPH'tır.",
+"C": "Sitozol, düz ER, peroksizomda olur.",
+"E": "Asetil-KoA tiyoester ve ATP."
+},
+"p": 194,
+"hl": "İnsanda tüm dokular kolesterol sentezleyebilir (başlıca",
+"akilda": "İnsanda tüm dokular kolesterol sentezleyebilir (başlıca"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterol sentezinde HMG-KoA'yı mevalonata çeviren enzim ve kullandığı koenzim aşağıdakilerden hangisidir?",
+"o": [
+"HMG-KoA sentaz; NADH",
+"HMG-KoA liyaz; FAD",
+"Mevalonat kinaz; ATP",
+"7-dehidrokolesterol redüktaz; NADH",
+"HMG-KoA redüktaz; 2 NADPH"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**HMG-KoA redüktaz**, 2 NADPH kullanarak HMG-KoA'yı **mevalonata** (6 karbon) indirger.",
+"x": {
+"A": "HMG-KoA sentezler.",
+"B": "Ketojenez enzimidir.",
+"C": "Slaytta yoktur.",
+"D": "Son basamak enzimidir."
+},
+"p": 195,
+"hl": "HMG-KoA redüktaz",
+"akilda": "HMG-KoA redüktaz"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Prenilasyonla membrana tutunan ve aktifleşen proteinler aşağıdakilerden hangisidir?",
+"o": [
+"Lipoprotein lipaz",
+"Ras, Rho, Rab gibi GTP bağlayan sinyal proteinleri",
+"Albümin",
+"LDL reseptörü",
+"ApoB-100"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Prenilasyona uğrayan önemli proteinler **Ras, Rho, Rab** gibi GTP bağlayan sinyal proteinleridir; FTI'lar kanserde araştırılmaktadır.",
+"x": {
+"A": "GPI kancasıyla bağlanır.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 199,
+"hl": "Prenilasyona uğrayıp aktifleşen önemli proteinler: Ras, Rho, Rab gibi GTP",
+"akilda": "Prenilasyona uğrayıp aktifleşen önemli proteinler: Ras, Rho, Rab gibi GTP"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterol sentezinde lanosterolün kolesterole dönüşümüyle ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"30 karbonlu lanosterol 27 karbonlu kolesterole dönüşür",
+"Lanosterol 27 karbonludur",
+"Kolesterol 30 karbonludur",
+"Lanosterol mevalonattan önce oluşur",
+"Bu dönüşümde karbon kaybı olmaz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lanosterol (30 C) → kolesterol (27 C)**; dekarboksilasyonlarla 3 karbon kaybedilir.",
+"x": {
+"B": "30 karbonludur.",
+"C": "27 karbonludur.",
+"D": "Mevalonattan sonra oluşur.",
+"E": "3 karbon kaybedilir."
+},
+"p": 200,
+"hl": "Lanosterol (30 karbon)",
+"akilda": "Lanosterol (30 karbon)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Smith-Lemli-Opitz sendromunda eksik olan enzim aşağıdakilerden hangisidir?",
+"o": [
+"HMG-KoA redüktaz",
+"7α-hidroksilaz",
+"7-dehidrokolesterol redüktaz",
+"LCAT",
+"Squalen sentaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "SLOS, kolesterol sentezinin son adımını katalizleyen **7-dehidrokolesterol redüktazın** genetik eksikliğidir; otozomal resesif.",
+"x": {
+"A": "Statinlerin hedefidir.",
+"B": "Safra asidi sentezinin hız sınırlayıcısıdır.",
+"D": "HDL olgunlaşması.",
+"E": "Slaytta yoktur."
+},
+"p": 201,
+"hl": "Kolesterol sentezinde son adımı katalizleyen 7dehidrokolesterol redüktazın genetik eksikliği",
+"akilda": "Kolesterol sentezinde son adımı katalizleyen 7dehidrokolesterol redüktazın genetik eksikliği"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "HMG-KoA redüktazın düzenlenmesiyle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Gen ekspresyonu SREBP-2 ile düzenlenir",
+"AMPK ile fosforillenmiş form aktiftir",
+"Enzimin yıkılım hızı düzenlenir",
+"İlk iki mekanizmada kolesterolün kendisi düzenleyicidir",
+"Kovalent modifikasyonla düzenlenir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**AMPK ile fosforillenmiş HMG-KoA redüktaz inaktiftir.**",
+"x": {
+"A": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 202,
+"hl": "Kovalant modifikasyon (AMPK ile fosforillenmiş HMG-KoA",
+"akilda": "Kovalant modifikasyon (AMPK ile fosforillenmiş HMG-KoA"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Hücre kolesterolü azaldığında SREBP-2'nin aktifleşme süreci aşağıdakilerden hangisidir?",
+"o": [
+"SCAP ile ER'den Golgi'ye taşınıp proteolitik kesimle aktifleşir",
+"Fosforillenerek çekirdeğe girer",
+"Lizozomda yıkılır",
+"Mitokondriye taşınır",
+"Kolesterole bağlanarak aktifleşir"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "SREBP-2, **SCAP ile Golgi'ye** taşınır, **proteolitik kesimle** aktifleşir, çekirdekte SRE'ye bağlanır.",
+"x": {
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Düşük kolesterolde aktifleşir."
+},
+"p": 203,
+"hl": "SREBP-2, SCAP adlı taşıyıcı protein aracılığıyla Golgi’ye taşınır",
+"akilda": "SREBP-2, SCAP adlı taşıyıcı protein aracılığıyla Golgi’ye taşınır"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Aktif SREBP-2'nin transkripsiyonunu artırdığı genler aşağıdakilerden hangisidir?",
+"o": [
+"PCSK9 ve ApoE",
+"LPL ve ApoC-II",
+"7α-hidroksilaz ve ABCA1",
+"HMG-KoA redüktaz ve LDL reseptörü",
+"FAS ve ACC"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Aktif SREBP-2 **HMG-KoA redüktaz ve LDL reseptör** genlerinin SRE dizisine bağlanır.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 204,
+"hl": "reseptör geninin promotor bölgesindeki SRE (Sterol Regulatory Element)",
+"akilda": "reseptör geninin promotor bölgesindeki SRE (Sterol Regulatory Element)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Tiroid hormonlarının plazma kolesterolünü düşürme mekanizması aşağıdakilerden hangisidir?",
+"o": [
+"HMG-KoA redüktazı inhibe etmesi",
+"NPC1L1'i bloke etmesi",
+"PCSK9'u artırması",
+"CETP'yi aktive etmesi",
+"Kolesterolün safra asitlerine dönüşümünü hızlandırıp LDL reseptörlerini artırması"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tiroid hormonları **safra asidi sentezini hızlandırır**; KC kolesterol açığını kapatmak için **LDL reseptör sayısını artırır** → plazma LDL düşer.",
+"x": {
+"A": "Statin mekanizmasıdır.",
+"B": "Ezetimib mekanizmasıdır.",
+"C": "PCSK9 LDL'yi artırır.",
+"D": "Slaytta yoktur."
+},
+"p": 206,
+"hl": "LDL reseptör sayısını artırır → kandan daha fazla LDL alır",
+"akilda": "LDL reseptör sayısını artırır → kandan daha fazla LDL alır"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Statinlerin LDL düşürücü etkisinin büyük kısmından sorumlu mekanizma aşağıdakilerden hangisidir?",
+"o": [
+"LDL'nin plazmada doğrudan yıkılması",
+"Bağırsakta kolesterol emiliminin engellenmesi",
+"Hücre içi kolesterolün düşmesiyle SREBP-2 aktivasyonu ve LDL reseptör artışı",
+"Safra asidi geri emiliminin engellenmesi",
+"HDL'nin artırılması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Statinler HMG-KoA redüktazın **yarışmalı inhibitörleridir**; hücre içi kolesterol düşer → **SREBP-2 → LDL reseptörleri artar** → kan LDL'si düşer.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Ezetimibin etkisidir.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 207,
+"hl": "Statin denilen bir grup ilaç HMG KoA redüktazın yarışmalı",
+"akilda": "Statin denilen bir grup ilaç HMG KoA redüktazın yarışmalı"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolesterolden safra asidi sentezi ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"OH grupları 7 ve 12. pozisyonlara yerleşir",
+"Kolesteroldeki çift bağ indirgenir",
+"Safra asitleri 27 karbonludur",
+"Yan zincir 3 karbon kısalır",
+"Zincir sonu peroksizomda karboksil grubuna oksitlenir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Safra asitleri **24 karbonludur** (yan zincir 3 karbon kısalır).",
+"x": {
+"A": "Doğru.",
+"B": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 210,
+"hl": "Kolesterolün yan zinciri 3 karbon kısalır ve zincirin",
+"akilda": "Kolesterolün yan zinciri 3 karbon kısalır ve zincirin"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Safra asidi sentezinin hız sınırlayıcı enzimi 7α-hidroksilaz ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Kolik asit ile baskılanır, T3 sentezini artırır",
+"Mitokondride bulunur",
+"Kolesterolle inhibe edilir",
+"Statinlerin hedefidir",
+"Bağırsakta bulunur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "7α-hidroksilaz düz ER'dedir; **kolik asit ile baskılanır, T3 enzimin sentezini artırır** (kolesterol düşürücü etki).",
+"x": {
+"B": "Düz ER'de bulunur.",
+"C": "Slaytta yoktur.",
+"D": "Statinler HMG-KoA redüktazı inhibe eder.",
+"E": "Karaciğerdedir."
+},
+"p": 211,
+"hl": "katalizleyen 7α-hidroksilaz hız",
+"akilda": "katalizleyen 7α-hidroksilaz hız"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Primer safra asitlerinin konjugasyonu ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Kolonda bakterilerle konjuge olurlar",
+"Glukuronik asitle konjuge olurlar",
+"Konjugasyon deterjan etkisini azaltır",
+"Karaciğerde glisin ve taurin ile konjuge olurlar",
+"Sülfatla konjuge olurlar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Primer safra asitleri **KC'de glisin ve taurin ile** konjuge olur; konjuge safra asitleri tam iyonize olup **daha iyi deterjan** etkilidir.",
+"x": {
+"A": "Bakteriler dekonjugasyon yapar.",
+"B": "Slaytta yoktur.",
+"C": "Deterjan etkisi artar.",
+"E": "Slaytta yoktur."
+},
+"p": 212,
+"hl": "kenodeoksikolik asit) glisin ve taurin ile konjuge olur",
+"akilda": "kenodeoksikolik asit) glisin ve taurin ile konjuge olur"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Sekonder safra asitlerinin oluşumu ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Karaciğerde kolesterolden doğrudan sentezlenir",
+"Glisin ile konjugasyonla oluşur",
+"Terminal ileumda sentezlenir",
+"Safra kesesinde oluşur",
+"Kolonda bakteriler tarafından dekonjugasyon ve dehidroksilasyonla oluşur"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Safra tuzlarının bir kısmı kolonda **bakterilerce dekonjugasyon ve dehidroksilasyon** ile sekonder safra asitlerine dönüşür.",
+"x": {
+"A": "Primer safra asitleri KC'de sentezlenir.",
+"B": "Konjugasyon KC'de olur.",
+"C": "İleumda emilir.",
+"D": "Slaytta yoktur."
+},
+"p": 214,
+"hl": "modifiye olur (dekonjugasyon,",
+"akilda": "modifiye olur (dekonjugasyon,"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "İnsan safrasında en fazla bulunan safra asidi aşağıdakilerden hangisidir?",
+"o": [
+"Kolik asit",
+"Kenodeoksikolik asit",
+"Deoksikolik asit",
+"Litokolik asit",
+"Glikokolik asit"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İnsan safrasında en fazla kenodeoksikolik asit** bulunur.",
+"x": {
+"A": "Diğer primer safra asididir.",
+"C": "Slaytta en fazla olarak verilmemiştir.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta en fazla olarak verilmemiştir."
+},
+"p": 215,
+"hl": "İnsan safrasında en fazla kenodeoksikolik asit",
+"akilda": "İnsan safrasında en fazla kenodeoksikolik asit"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Enterohepatik dolaşımla ilgili slayttaki sayısal bilgi aşağıdakilerden hangisidir?",
+"o": [
+"Günde 0.5 g dolaşır, 15 g atılır",
+"Günde 15-30 g dolaşır, ~0.5 g dışkıyla atılır",
+"Tamamı dışkıyla atılır",
+"Günde 1 g dolaşır",
+"Hiç atılmaz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**15-30 g/gün** safra asidi KC ve bağırsak arasında dolaşır; **~0.5 g/gün** dışkıyla atılır.",
+"x": {
+"A": "Ters verilmiştir.",
+"C": "Büyük kısmı ileumdan emilir.",
+"D": "Slayta uymaz.",
+"E": "Atılan kadarı yeniden sentezlenir."
+},
+"p": 215,
+"hl": "15-30 g/gün safra asidi KC ve bağırsak arasında",
+"akilda": "15-30 g/gün safra asidi KC ve bağırsak arasında"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "Kolelitiazis nedenleri arasında slaytta sayılmayan hangisidir?",
+"o": [
+"Safra asidi sentezinin artması",
+"İleum fonksiyon bozuklukları",
+"Safra kanalı tıkanmaları",
+"Ciddi karaciğer hastalıkları",
+"Safraya fazla kolesterol atılması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kolelitiazis **safra asitlerinin azalması** veya safraya fazla kolesterol atılmasıyla gelişir.",
+"x": {
+"B": "Nedendir.",
+"C": "Nedendir.",
+"D": "Nedendir.",
+"E": "Nedendir."
+},
+"p": 218,
+"hl": "TEDAVİ: - Kolesistektomi (safra kesesinin alınması)",
+"akilda": "TEDAVİ: - Kolesistektomi (safra kesesinin alınması)"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "12 saatlik açlık sonrası bilinç bulanıklığı gelişen 5 yaşında çocukta kan şekeri 34 mg/dL, idrarda keton negatif ve açlık kanında orta zincirli açil-karnitinler yüksek bulunuyor. En olası tanı aşağıdakilerden hangisidir?",
+"o": [
+"Klasik galaktozemi",
+"Tip 1 diyabet",
+"Glikojen depolama hastalığı tip I",
+"HMG-CoA liyaz eksikliği",
+"MCAD eksikliği"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Hipoketotik hipoglisemi ve **orta zincirli açil-karnitin artışı** → **MCAD eksikliği**.",
+"x": {
+"A": "Slayttaki vaka seçeneğidir; uymaz.",
+"B": "Ketoz ve hiperglisemi yapar.",
+"C": "Hepatomegali beklenir; yoktur.",
+"D": "Açil-karnitin artışı beklenmez."
+},
+"p": 221,
+"hl": "Açlık kanında orta-zincir acil-karnitinler ↑",
+"akilda": "Açlık kanında orta-zincir acil-karnitinler ↑"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "MCAD eksikliğinde keton cisimlerinin oluşmamasının temel nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Asetil-CoA karboksilazın aşırı aktivitesi",
+"Üre döngüsünün yavaşlaması",
+"Yağ asitlerinin mitokondriye girememesi",
+"β-oksidasyonla yeterli asetil-CoA üretilememesi",
+"HMG-CoA sentaz eksikliği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Ketojenez için gereken asetil-CoA **β-oksidasyonla yeterli üretilemez**.",
+"x": {
+"A": "Slayttaki çeldiricidir.",
+"B": "Slayttaki çeldiricidir.",
+"C": "Karnitin döngüsü bozukluğudur.",
+"E": "Farklı bir enzim defektidir."
+},
+"p": 222,
+"hl": "D) β-oksidasyonla yeterli asetil-CoA üretilememesi",
+"akilda": "D) β-oksidasyonla yeterli asetil-CoA üretilememesi"
+},
+{
+"deck": "bk_lipit",
+"sec": "full",
+"stem": "MCAD eksikliği olan çocuğun akut hipoglisemi atağında en önemli tedavi yaklaşımı aşağıdakilerden hangisidir?",
+"o": [
+"Yağdan zengin diyet",
+"Ketojenik diyet",
+"Hızlı IV glukoz verilmesi",
+"Statin",
+"Glukagon enjeksiyonu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Akut tedavide **hızlı IV glukoz** verilir.",
+"x": {
+"A": "Yağ oksidasyonu bozuktur.",
+"B": "Yağ oksidasyonu bozuktur.",
+"D": "İlgisizdir.",
+"E": "Glikojen kısıtlıdır; esas tedavi glukozdur."
+},
+"p": 223,
+"hl": "B) Hızlı IV glukoz verilmesi",
+"akilda": "B) Hızlı IV glukoz verilmesi"
+}
+]

@@ -1,0 +1,979 @@
+[
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella insanda hangi hastalığa yol açar?",
+"o": [
+"Bruselloz (malta humması, dalgalı ateş)",
+"Tularemi (tavşan ateşi)",
+"Boğmaca",
+"Lejyoner hastalığı",
+"Kedi tırmığı hastalığı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: insanlarda **bruselloz (malta humması, dalgalı ateş)** yapar.",
+"x": {
+"B": "Tularemi Francisella tularensis hastalığıdır.",
+"C": "Boğmaca Bordetella pertussis etkenidir.",
+"D": "Slaytta Brucella için böyle bir hastalık geçmez.",
+"E": "Slaytta geçmez."
+},
+"p": 16,
+"hl": "İnsanlarda bruselloz (malta humması, dalgalı ateş)",
+"akilda": "Brucella = bruselloz = malta humması = dalgalı ateş."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slaytta Brucella nasıl tanımlanır?",
+"o": [
+"Yalnız insan patojeni",
+"İnsan ve hayvan patojeni, zoonoz",
+"Yalnız hayvanlarda hastalık yapan, insana bulaşmayan etken",
+"Toprak kaynaklı saprofit",
+"İnsandan insana damlacıkla bulaşan etken"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İnsan ve hayvan patojeni - zoonoz**.",
+"x": {
+"A": "Slayt onu hem insan hem hayvan patojeni, zoonoz olarak verir.",
+"C": "Slaytta zoonoz olduğu, insana bulaştığı belirtilir.",
+"D": "Slaytta geçmez.",
+"E": "Damlacık bulaşı Bordetella için verilir."
+},
+"p": 16,
+"hl": "İnsan ve hayvan patojeni - zoonoz",
+"akilda": "Brucella: zoonoz."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella melitensis'in başlıca enfeksiyon kaynağı hangisidir?",
+"o": [
+"Sığır",
+"Köpek",
+"Koyun ve keçi",
+"Domuz",
+"Koç"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Brucella melitensis …koyun ve keçi**.",
+"x": {
+"A": "Sığır B. abortus kaynağıdır.",
+"B": "Köpek B. canis kaynağıdır.",
+"D": "Domuz B. suis kaynağıdır.",
+"E": "Koç B. ovis kaynağıdır."
+},
+"p": 17,
+"hl": "Brucella melitensis …koyun ve keçi",
+"akilda": "melitensis = koyun/keçi."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella abortus'un enfeksiyon kaynağı hangisidir?",
+"o": [
+"Koyun ve keçi",
+"Köpek",
+"Domuz",
+"Sığır",
+"Koç"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Brucella abortus….. sığır**.",
+"x": {
+"A": "Koyun-keçi B. melitensis kaynağıdır.",
+"B": "Köpek B. canis kaynağıdır.",
+"C": "Domuz B. suis kaynağıdır.",
+"E": "Koç B. ovis kaynağıdır."
+},
+"p": 17,
+"hl": "Brucella abortus….. sığır",
+"akilda": "abortus = sığır."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella türlerinin virülansı için hangisi doğrudur?",
+"o": [
+"B. canis en virülan türdür",
+"B. abortus en virülan türdür",
+"B. suis en virülan türdür",
+"Tüm türlerin virülansı eşittir",
+"B. melitensis en virülan, B. canis virülansı en düşüktür"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **B. melitensis en virülan, B. canis virülansı en düşük**.",
+"x": {
+"A": "Slaytta B. canis virülansı en düşük olarak verilir.",
+"B": "Slaytta en virülan tür B. melitensis'tir.",
+"C": "Slaytta en virülan tür B. melitensis olarak verilir.",
+"D": "Slaytta türler arasında virülans farkı belirtilir."
+},
+"p": 17,
+"hl": "B. melitensis en virülan, B. canis virülansı en düşük",
+"akilda": "En virülan: melitensis; en düşük: canis."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Türkiye'de brusellozun başlıca etkeni hangi türdür?",
+"o": [
+"B. melitensis",
+"B. abortus",
+"B. suis",
+"B. ovis",
+"B. canis"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Türkiye'de hastalık etkeni B. melitensis** B. canis birkaç olgu.",
+"x": {
+"B": "Slaytta Türkiye'deki başlıca etken B. melitensis'tir.",
+"C": "Slaytta B. suis'e bağlı olguya rastlanmadığı belirtilir.",
+"D": "Slaytta Türkiye etkeni olarak verilmez.",
+"E": "Slaytta B. canis birkaç olgu olarak geçer, başlıca etken değildir."
+},
+"p": 17,
+"hl": "Türkiye'de hastalık etkeni B. melitensis",
+"akilda": "Türkiye brusellozu: B. melitensis."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Brucella'nın slayttaki morfolojisi için hangisi YANLIŞTIR?",
+"o": [
+"Kok veya kokobasil şeklindedir",
+"Hareketli, sporlu bir basildir",
+"Hareketsizdir",
+"Sporsuzdur",
+"Gram negatiftir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Brucella'yı **kok veya kokobasil şeklinde**, hareketsiz, sporsuz, Gram negatif tanımlar.",
+"x": {
+"A": "Slaytta kok/kokobasil olarak verilir.",
+"C": "Slaytta hareketsiz yazılıdır.",
+"D": "Slaytta sporsuz yazılıdır.",
+"E": "Slaytta Gram negatif olarak verilir."
+},
+"p": 18,
+"hl": "Kok veya kokobasil şeklinde",
+"akilda": "Brucella: kokobasil, hareketsiz, sporsuz, Gr(-)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın konak hücreyle ilişkisi nasıldır?",
+"o": [
+"Yalnız hücre dışında çoğalır",
+"Hücre duvarı yoktur",
+"İntrasellüler (hücre içi) yerleşir",
+"Sadece epitel yüzeyine tutunur",
+"Eritrositleri parçalar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İntrasellüler (hücre içi)**.",
+"x": {
+"A": "Slaytta intrasellüler (hücre içi) olduğu belirtilir.",
+"B": "Slaytta Gram negatif, hücre duvarlı olarak verilir.",
+"D": "Epitele tutunma Bordetella için anlatılır.",
+"E": "Slaytta geçmez."
+},
+"p": 18,
+"hl": "İntrasellüler (hücre içi)",
+"akilda": "Brucella: hücre içi yerleşen."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın kapsül durumu nasıldır?",
+"o": [
+"Belirgin kalın polisakkarit kapsülleri vardır",
+"Kapsül virülansın tek belirleyicisidir",
+"Kapsül kaybı virülans artışı sağlar",
+"Hücre etrafında ince tabaka olsa da gerçek kapsülleri yoktur",
+"Kapsülü sporla çevrilidir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Hücre etrafında ince bir tabaka bulunmasına rağmen gerçek kapsülleri yok**.",
+"x": {
+"A": "Slaytta gerçek kapsülü olmadığı belirtilir.",
+"B": "Slaytta böyle bir ifade yoktur.",
+"C": "Slaytta böyle bir bilgi geçmez.",
+"E": "Brucella sporsuzdur."
+},
+"p": 18,
+"hl": "Hücre etrafında ince bir tabaka bulunmasına rağmen gerçek kapsülleri yok",
+"akilda": "Brucella: gerçek kapsül yok."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella vücuda tipik olarak nereden girer?",
+"o": [
+"Yalnız sivrisinek ısırığıyla",
+"Yalnız cinsel yolla",
+"Yalnız plasenta yoluyla anneden bebeğe",
+"Sağlam deriden aktif penetrasyonla",
+"Derideki kesik ve sıyrıklardan ya da GİS yoluyla"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Brucella vücuda tipik olarak derideki kesik ve sıyrıklardan** ya da GİS yoluyla girer.",
+"x": {
+"A": "Slaytta vektör ısırığı değil, deri ve GİS yolu verilir.",
+"B": "Slaytta böyle bir giriş yolu geçmez.",
+"C": "Slaytta ana giriş deri ve GİS'tir.",
+"D": "Slaytta kesik ve sıyrıklar vurgulanır."
+},
+"p": 19,
+"hl": "Brucella vücuda tipik olarak derideki kesik ve sıyrıklardan",
+"akilda": "Brucella girişi: deri kesikleri + GİS."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella insanda neden hayvanlardaki gibi düşüğe yol açmaz?",
+"o": [
+"İnsan plasentasında eritritol bulunmadığı için",
+"İnsan bağışıklığı bakteriyi tümüyle yok ettiği için",
+"İnsanda bakteri hiç plasentaya ulaşmadığı için",
+"İnsan plasentasında eritritol çok yüksek olduğu için",
+"Gebelikte antibiyotik verildiği için"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İnsan plasentasında eritritol yoktur bu nedenle Brucella enfeksiyonu** insanlarda düşüğe neden olmaz.",
+"x": {
+"B": "Slaytta neden eritritol yokluğudur.",
+"C": "Slaytta neden eritritol eksikliğidir.",
+"D": "Slaytta insan plasentasında eritritol olmadığı belirtilir.",
+"E": "Slaytta böyle bir açıklama yoktur."
+},
+"trap": "Hayvanlarda plasentada eritritol var, düşük olur; insanda yok.",
+"p": 20,
+"hl": "İnsan plasentasında eritritol yoktur bu nedenle Brucella enfeksiyonu",
+"akilda": "Eritritol üreme faktörü; insan plasentasında yok → düşük yok."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre bruselloz semptomları nasıldır?",
+"o": [
+"Tamamen asemptomatik, hiçbir belirti vermez",
+"Non spesifik, grip benzeri (ondülan ateş, terleme, iştahsızlık)",
+"Yalnız deri döküntüsüyle sınırlı",
+"Ani yüksek ateş ve tipik öksürük nöbetleri",
+"Yalnız ishal ile seyreder"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Semptomlar non spesifik ve grip benzeri** (ondülan ateş, terleme).",
+"x": {
+"A": "Slaytta grip benzeri semptomlar sayılır.",
+"C": "Slaytta sistemik grip benzeri tablo verilir.",
+"D": "Öksürük nöbeti boğmaca için verilir.",
+"E": "Slaytta geniş sistemik belirti tablosu verilir."
+},
+"p": 21,
+"hl": "Semptomlar non spesifik ve grip benzeri",
+"akilda": "Bruselloz: non spesifik, grip benzeri, ondülan ateş."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozun en ölümcül komplikasyonu hangisidir?",
+"o": [
+"Osteomiyelit",
+"Menenjit",
+"Endokardit",
+"Pnömoni",
+"Hepatit"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **En ölümcül komplikasyon endokardit**!",
+"x": {
+"A": "Osteomiyelit en sık komplikasyondur, en ölümcül değildir.",
+"B": "Slaytta en ölümcül olarak endokardit verilir.",
+"D": "Slaytta en ölümcül komplikasyon endokardittir.",
+"E": "Slaytta en ölümcül komplikasyon endokardit olarak verilir."
+},
+"trap": "En sık komplikasyon osteomiyelit; en ölümcül endokardit.",
+"p": 22,
+"hl": "En ölümcül komplikasyon endokardit",
+"akilda": "Bruselloz en ölümcül komplikasyon: endokardit."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozun en sık komplikasyonu hangisidir?",
+"o": [
+"Endokardit",
+"Pnömoni",
+"Nefrit",
+"Osteomiyelit (vertebralarda ağrı)",
+"Artrit dışı miyozit"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **En sık komplikasyon osteomiyelit**- Vertebralarda derin ağrı.",
+"x": {
+"A": "Endokardit en ölümcül komplikasyondur, en sık değildir.",
+"B": "Slaytta en sık komplikasyon osteomiyelittir.",
+"C": "Slaytta en sık komplikasyon osteomiyelit olarak verilir.",
+"E": "Slaytta en sık osteomiyelit verilir."
+},
+"p": 22,
+"hl": "En sık komplikasyon osteomiyelit",
+"akilda": "Bruselloz en sık komplikasyon: osteomiyelit."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda tanı için en sık incelenen örnek hangisidir?",
+"o": [
+"Balgam",
+"İdrar",
+"Beyin omurilik sıvısı",
+"Dışkı",
+"Kan (hemokültür)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Örnek infeksiyon bölgesine göre alınır; **En sık incelenen kandır** (hemokültür).",
+"x": {
+"A": "Slaytta en sık incelenen örnek kandır.",
+"B": "Slaytta en sık incelenen örnek kandır.",
+"C": "Slaytta en sık incelenen örnek kandır.",
+"D": "Slaytta en sık incelenen örnek kandır."
+},
+"p": 27,
+"hl": "En sık incelenen kandır",
+"akilda": "Bruselloz örneği: en sık kan (hemokültür)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozun indirekt (serolojik) tanısında hangi test yapılır?",
+"o": [
+"Wright aglütinasyon testi",
+"Rose Bengal yerine ELISA zorunludur",
+"Coombs antiglobulin tek testtir",
+"Katalaz testi",
+"Oksidaz testi"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İndirekt tanıda Wright aglütinasyon testi yapılır**.",
+"x": {
+"B": "Slaytta indirekt tanı için Wright verilir.",
+"C": "Slaytta indirekt tanı Wright aglütinasyonudur.",
+"D": "Katalaz identifikasyon testidir, serolojik değildir.",
+"E": "Oksidaz identifikasyon testidir, serolojik tanı değildir."
+},
+"p": 27,
+"hl": "İndirekt tanıda Wright aglütinasyon testi yapılır",
+"akilda": "Bruselloz indirekt tanı: Wright aglütinasyonu."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın laboratuvar tanısında enzim profili nasıldır?",
+"o": [
+"Katalaz (-), oksidaz (-)",
+"Katalaz (+), oksidaz (+), üreaz (+)",
+"Yalnız üreaz (+), diğerleri (-)",
+"Katalaz (+), oksidaz (-)",
+"Üçü de negatiftir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Katalaz (+)**, Oksidaz (+), Üreaz (+).",
+"x": {
+"A": "Slaytta üçü de pozitiftir.",
+"C": "Slaytta katalaz ve oksidaz da pozitiftir.",
+"D": "Slaytta oksidaz da pozitiftir.",
+"E": "Slaytta üç enzim de pozitiftir."
+},
+"p": 28,
+"hl": "Katalaz (+) Oksidaz (+) Üreaz (+)",
+"akilda": "Brucella: katalaz/oksidaz/üreaz hepsi (+)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kültüründe besiyerleri ne kadar inkübe edilmelidir?",
+"o": [
+"En fazla 24 saat",
+"48 saat yeterli",
+"4 haftaya kadar",
+"1 hafta ile sınırlı",
+"En fazla 72 saat"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmeli**.",
+"x": {
+"A": "Slaytta ilk izolasyonu güç, 4 haftaya kadar inkübasyon verilir.",
+"B": "Slaytta 4 haftaya kadar inkübasyon gerekir.",
+"D": "Slaytta 4 haftaya kadar inkübe edilmesi önerilir.",
+"E": "Slaytta 4 haftaya kadar inkübasyon gerektiği belirtilir."
+},
+"p": 29,
+"hl": "Ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmeli",
+"akilda": "Brucella kültürü: 4 haftaya kadar inkübasyon."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre bruselloz tanısında kullanılan standart serolojik test hangisidir?",
+"o": [
+"Rose Bengal lam testi",
+"Spot test",
+"Katalaz testi",
+"Tüpte aglütinasyon (Wright deneyi)",
+"Floresan antikor testi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Wright deneyi **Bruselloz tanısında kullanılan standart serolojik test**.",
+"x": {
+"A": "Rose Bengal çabuk tanı lam testidir, standart tüp testi değildir.",
+"B": "Spot test kitle taramasında kullanılan lam testidir.",
+"C": "Katalaz serolojik test değildir.",
+"E": "Slaytta standart serolojik test Wright tüp aglütinasyonudur."
+},
+"p": 31,
+"hl": "Bruselloz tanısında kullanılan standart serolojik test",
+"akilda": "Bruselloz standart serolojisi: Wright tüp aglütinasyonu."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre insanlar için brusellozun en bilinen kaynağı hangisidir?",
+"o": [
+"İyi pişmiş kırmızı et",
+"Klorlanmış içme suyu",
+"Sivrisinek ısırığı",
+"Damlacık yoluyla solunum",
+"Pastörize edilmemiş süt ve süt ürünleri"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: en bilinen kaynak **pastörize edilmemiş süt ve süt ürünleri**.",
+"x": {
+"A": "Slaytta kaynak pastörize edilmemiş süt ürünleridir.",
+"B": "Slaytta kaynak pastörize edilmemiş süt ürünleridir.",
+"C": "Slaytta vektör değil, süt ürünleri vurgulanır.",
+"D": "Damlacık bulaşı boğmaca için verilir."
+},
+"p": 32,
+"hl": "pastörize edilmemiş süt ve süt ürünleri",
+"akilda": "Bruselloz kaynağı: pastörize edilmemiş süt ürünleri."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Bordetella pertussis hangi hastalığın etkenidir?",
+"o": [
+"Boğmaca",
+"Bruselloz",
+"Tularemi",
+"Difteri",
+"Kızamık"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Bordetella pertussis **Boğmaca etkeni**.",
+"x": {
+"B": "Bruselloz Brucella etkenidir.",
+"C": "Tularemi Francisella tularensis etkenidir.",
+"D": "Slaytta B. pertussis boğmaca etkeni olarak verilir.",
+"E": "Kızamık viral bir hastalıktır, slaytta geçmez."
+},
+"p": 33,
+"hl": "Boğmaca etkeni",
+"akilda": "B. pertussis = boğmaca."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Bordetella pertussis'in özellikleri için hangisi YANLIŞTIR?",
+"o": [
+"Gram negatif kokobasildir",
+"Zorunlu anaerobik ve sporludur",
+"Son derece küçüktür",
+"Zorunlu aerobiktir",
+"Hareketsizdir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Gram negatif kokobasil, son derece küçük, **zorunlu aerobik**, hareketsiz.",
+"x": {
+"A": "Slaytta Gram negatif kokobasil olarak verilir.",
+"C": "Slaytta son derece küçük olduğu belirtilir.",
+"D": "Slaytta zorunlu aerobik olarak verilir.",
+"E": "Slaytta hareketsiz olarak verilir."
+},
+"p": 33,
+"hl": "zorunlu aerobik",
+"akilda": "B. pertussis: Gr(-) kokobasil, zorunlu aerobik, hareketsiz."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca nasıl bulaşır?",
+"o": [
+"Pastörize edilmemiş sütle",
+"Kene ısırığıyla",
+"Damlacık enfeksiyonu ile (solunum yolu)",
+"Kontamine su ile fekal-oral",
+"Cinsel temasla"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Damlacık enfeksiyonu ile bulaşır**.",
+"x": {
+"A": "Süt ürünleri bulaşı bruselloz için verilir.",
+"B": "Kene bulaşı slaytta boğmaca için geçmez.",
+"D": "Slaytta bulaş damlacık yoluyladır.",
+"E": "Slaytta boğmaca damlacıkla bulaşır."
+},
+"p": 34,
+"hl": "Damlacık enfeksiyonu ile bulaşır",
+"akilda": "Boğmaca: damlacık (solunum) bulaşı."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre pertussis toksini (PT) hangi kan bulgusundan sorumludur?",
+"o": [
+"Nötropeni",
+"Eozinofili",
+"Trombositoz",
+"Lenfositoz",
+"Bazofili"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Pertussis toksini **Boğmacada görülen lenfositozdan sorumludur**.",
+"x": {
+"A": "Slaytta PT lenfositozdan sorumludur.",
+"B": "Slaytta PT lenfositoza yol açar.",
+"C": "Slaytta PT lenfositozdan sorumludur.",
+"E": "Slaytta PT lenfositoza neden olur."
+},
+"p": 37,
+"hl": "Boğmacada görülen lenfositozdan sorumludur",
+"akilda": "PT → lenfositoz."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada kataral dönemin bulguları hangileridir?",
+"o": [
+"Patlar tarzda yoğun öksürük nöbetleri",
+"Tiz çığlık (whoop) ve siyanoz",
+"Tam iyileşme ve öksürüğün kesilmesi",
+"Yalnız yüksek ateş ve döküntü",
+"Burun akıntısı, hapşırma, düşük ateş, hafif öksürük (soğuk algınlığı benzeri)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt kataral dönemi **Burun akıntısı, hapşırma, düşük dereceli ateş ve hafif öksürük** ile tanımlar.",
+"x": {
+"A": "Bu bulgular paroksismal döneme aittir.",
+"B": "Bunlar paroksismal dönem bulgularıdır.",
+"C": "Bu konvelesan dönemdir.",
+"D": "Slaytta kataral dönem soğuk algınlığı benzeri verilir."
+},
+"p": 40,
+"hl": "Burun akıntısı, hapşırma, düşük dereceli ateş ve hafif öksürük",
+"akilda": "Kataral dönem: soğuk algınlığı benzeri."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacanın paroksismal döneminin karakteristik bulgusu nedir?",
+"o": [
+"Patlar tarzda, yoğun ve hızlı öksürük nöbetleri",
+"Hafif burun akıntısı ve hapşırma",
+"Öksürüğün tamamen geçmesi",
+"Yalnız düşük dereceli ateş",
+"Sessiz, belirtisiz dönem"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Karakteristik bulgu **patlar tarzda ,yoğun ve hızlı öksürük nöbetleridir**.",
+"x": {
+"B": "Bunlar kataral dönem bulgularıdır.",
+"C": "Bu konvelesan dönemdir.",
+"D": "Düşük ateş kataral dönemde görülür.",
+"E": "Paroksismal dönem şiddetli öksürük nöbetleriyle seyreder."
+},
+"p": 41,
+"hl": "patlar tarzda ,yoğun ve hızlı öksürük nöbetleridir",
+"akilda": "Paroksismal dönem: patlayıcı öksürük nöbetleri."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca kültüründe kullanılan özel besiyeri hangisidir?",
+"o": [
+"Francis besiyeri",
+"Bordet-Gengou (patates-gliserol-kanlı agar)",
+"Thayer-Martin agar",
+"Triptikaz soy agar",
+"MacConkey agar"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: nazofaringeal örnek **Bordet-Gengou (patates-gliserol-kanlı agar)** besiyerine ekilir.",
+"x": {
+"A": "Francis besiyeri Francisella için kullanılır.",
+"C": "Thayer-Martin boğmaca için standart değildir.",
+"D": "Bu besiyeri Brucella için verilir.",
+"E": "Slaytta boğmaca için Bordet-Gengou verilir."
+},
+"p": 43,
+"hl": "Bordet-Gengou (patates-gliserol-kanlı agar)",
+"akilda": "Boğmaca besiyeri: Bordet-Gengou (ve Regan-Lowe)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca örneği hangi besiyerlerine ekilmelidir?",
+"o": [
+"Yalnız MacConkey agar",
+"Yalnız çikolatamsı agar",
+"Regan-Lowe veya Bordet-Gengou",
+"Sabouraud agar",
+"Löwenstein-Jensen"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Regan-Low veya Bordet gengou besiyerine** ekilmelidir.",
+"x": {
+"A": "Slaytta Regan-Lowe veya Bordet-Gengou verilir.",
+"B": "Slaytta Regan-Lowe veya Bordet-Gengou önerilir.",
+"D": "Sabouraud mantar besiyeridir.",
+"E": "Bu tüberküloz besiyeridir."
+},
+"p": 44,
+"hl": "Regan-Low veya Bordet gengou besiyerine",
+"akilda": "Boğmaca: Regan-Lowe / Bordet-Gengou."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca kültürü alınırken eküvyon için hangisi doğrudur?",
+"o": [
+"Pamuk eküvyon tercih edilmelidir",
+"Eküvyon tipi önemsizdir",
+"Tahta çubuk eküvyon zorunludur",
+"Pamuk üremeyi inhibe eder; dakron veya kalsiyum alginat eküvyon kullanılmalıdır",
+"Metal eküvyon kullanılmalıdır"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Pamuk, B.pertussis'in üremesini inhibe etmektedir**; dakron/alginat kullanılmalı.",
+"x": {
+"A": "Slaytta pamuğun üremeyi inhibe ettiği belirtilir.",
+"B": "Slaytta pamuk inhibe ettiği için dakron/alginat önerilir.",
+"C": "Slaytta dakron veya kalsiyum alginat önerilir.",
+"E": "Slaytta dakron/alginat eküvyon verilir."
+},
+"p": 44,
+"hl": "Pamuk, B.pertussis'in üremesini inhibe etmektedir",
+"akilda": "Boğmaca: pamuk inhibe eder → dakron/alginat eküvyon."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca tedavisinde seçilecek ilk antibiyotik hangisidir?",
+"o": [
+"Penisilin",
+"Gentamisin",
+"Streptomisin",
+"Sefalosporin",
+"Eritromisin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Seçilecek ilk antibiyotik ERİTROMİSİN'dir**.",
+"x": {
+"A": "Slaytta ilk seçenek eritromisindir.",
+"B": "Gentamisin tularemi tedavisinde verilir.",
+"C": "Streptomisin tularemide kullanılır.",
+"D": "Slaytta ilk seçenek eritromisindir."
+},
+"p": 45,
+"hl": "Seçilecek ilk antibiyotik ERİTROMİSİN'dir",
+"akilda": "Boğmaca ilk tedavi: eritromisin."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca aşısının tipi nedir?",
+"o": [
+"İnaktive (ölü) aşı",
+"Canlı atenüe aşı",
+"mRNA aşısı",
+"Toksoid dışı saf polisakkarit aşı",
+"Canlı viral vektör aşısı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Boğmaca aşısı var; **İnaktive (ölü)aşıdır**.",
+"x": {
+"B": "Slaytta boğmaca aşısı inaktive (ölü) aşıdır.",
+"C": "Slaytta aşı inaktive ölü aşı olarak verilir.",
+"D": "Slaytta aşı inaktive ölü aşı olarak tanımlanır.",
+"E": "Slaytta aşı inaktive (ölü) aşıdır."
+},
+"p": 46,
+"hl": "İnaktive (ölü)aşıdır",
+"akilda": "Boğmaca aşısı: inaktive (ölü)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca (DaBT) aşısı hangi aylarda primer uygulanır?",
+"o": [
+"Yalnız doğumda tek doz",
+"2., 4. ve 6. aylarda",
+"9. ve 12. aylarda",
+"Yalnız 18. ayda",
+"12. ve 24. aylarda"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Boğmaca aşısı DaBT olarak 2.,4.,6.aylarda** üç kez primer, 18. ay rapel.",
+"x": {
+"A": "Slaytta primer 3 doz 2.,4.,6. aylarda verilir.",
+"C": "Slaytta primer aşılama 2.,4.,6. aylardadır.",
+"D": "18. ay rapel dozdur, primer değildir.",
+"E": "Slaytta primer 2.,4.,6. aylarda yapılır."
+},
+"p": 46,
+"hl": "Boğmaca aşısı DaBT olarak 2.,4.,6.aylarda",
+"akilda": "DaBT primer: 2-4-6. ay, rapel 18. ay."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella insana nasıl bulaşır?",
+"o": [
+"İnsandan insana damlacıkla",
+"Yalnız kan transfüzyonuyla",
+"İnfekte hayvan ve hayvan ürünleriyle yakın temas sonucu",
+"Toprakta spor yoluyla",
+"Kene ısırığıyla"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Yakın temas sonucu infekte hayvan ve hayvan ürünlerinden insanlara bulaşır**.",
+"x": {
+"A": "-",
+"B": "-",
+"D": "-",
+"E": "-"
+},
+"p": 16,
+"hl": "Yakın temas sonucu infekte hayvan ve hayvan ürünlerinden insanlara bulaşır",
+"akilda": "Brucella bulaşı: infekte hayvan/ürün teması."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella kültüründe nasıl besiyerleri kullanılır?",
+"o": [
+"Sadece basit nütrient agar",
+"Selektif antibiyotikli minimal besiyeri",
+"Sabouraud agar",
+"Kanlı jeloz gibi zengin besiyerleri",
+"Löwenstein-Jensen"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Kültür: Kanlı jeloz gibi zengin besiyerleri**.",
+"x": {
+"A": "-",
+"B": "-",
+"C": "-",
+"E": "-"
+},
+"p": 29,
+"hl": "Kültür: Kanlı jeloz gibi zengin besiyerleri",
+"akilda": "Brucella kültürü: zengin besiyeri (kanlı jeloz)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre brusellozun çabuk tanısında kullanılan lam aglütinasyon testi hangisidir?",
+"o": [
+"Wright tüp testi",
+"Coombs testi",
+"ELISA",
+"Katalaz testi",
+"Rose Bengal testi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: lam aglütinasyon testi A-**Rose Bengal** Testi çabuk tanıda kullanılır.",
+"x": {
+"A": "-",
+"B": "-",
+"C": "-",
+"D": "-"
+},
+"p": 30,
+"hl": "Brusella enfeksiyonlarının çabuk tanısında lam aglütinasyon testi",
+"akilda": "Bruselloz çabuk tanı: Rose Bengal lam testi."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacanın kuluçka dönemi ne kadardır?",
+"o": [
+"5-10 gün",
+"1-2 gün",
+"3-5 hafta",
+"2-3 ay",
+"24 saat"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Kuluçka dönemi 5-10 gün arasında değişir**.",
+"x": {
+"B": "-",
+"C": "-",
+"D": "-",
+"E": "-"
+},
+"p": 34,
+"hl": "Kuluçka dönemi 5-10 gün arasında değişir",
+"akilda": "Boğmaca kuluçka: 5-10 gün."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre semptomatik boğmaca genellikle ne kadar sürer?",
+"o": [
+"1-2 gün",
+"6-8 hafta",
+"24 saat",
+"6 ay",
+"1 yıl"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Semptomatik hastalık (genellikle 6-8 hafta sürer)**.",
+"x": {
+"A": "-",
+"C": "-",
+"D": "-",
+"E": "-"
+},
+"p": 38,
+"hl": "Semptomatik hastalık (genellikle 6-8 hafta sürer)",
+"akilda": "Boğmaca semptomatik dönem: 6-8 hafta."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre 2 yaş altı çocukta boğmacada öksürük nöbeti sonrası görülen tipik ses nedir?",
+"o": [
+"Hırıltılı ekspiryum (wheezing)",
+"Stridor",
+"Tiz çığlık (whoop)",
+"Hıçkırık",
+"Sessiz nefes"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Sıkıntılı nefes alıcı bir çırpınma (çığlık) (whoop: çığlık)**.",
+"x": {
+"A": "-",
+"B": "-",
+"D": "-",
+"E": "-"
+},
+"p": 39,
+"hl": "Sıkıntılı nefes alıcı bir çırpınma (çığlık) (whoop: çığlık)",
+"akilda": "Boğmaca: whoop (tiz çığlık)."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada eritromisin tedavisi ne kadar sürer?",
+"o": [
+"3 gün",
+"24 saat",
+"6 hafta",
+"14 gün",
+"3 ay"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Eritromisin **14 gün kullanılır**.",
+"x": {
+"A": "-",
+"B": "-",
+"C": "-",
+"E": "-"
+},
+"p": 45,
+"hl": "14 gün kullanılır",
+"akilda": "Boğmaca eritromisin: 14 gün."
+}
+]

@@ -1,0 +1,1327 @@
+[
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "FIGLU testi hangi durumu saptamak için kullanılır?",
+"o": [
+"B6 eksikliği",
+"Fenilketonüri",
+"Sistinüri",
+"Folat eksikliği",
+"OTC eksikliği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Histidin yıkımında THF gerekir; **FIGLU testi folat eksikliğini saptamak** için kullanılır.",
+"x": {
+"A": "Transsülfürasyonu bozar; FIGLU ile ilişkilendirilmemiştir.",
+"B": "Guthrie/tandem MS ile taranır.",
+"C": "Nitroprussid testi kullanılır.",
+"E": "Amonyak ve üre ile değerlendirilir."
+},
+"p": 76,
+"hl": "FIGLU testi, folat eksikliğini saptamak için kullanılır",
+"akilda": "FIGLU testi, folat eksikliğini saptamak için kullanılır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Serinin pirüvata dönüşümünü katalizleyen enzim aşağıdakilerden hangisidir?",
+"o": [
+"Serin hidroksimetil transferaz",
+"Serin dehidrataz",
+"ALT",
+"Sistatyonin β-sentaz",
+"Asparaginaz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Serin **serin dehidrataz** ile dehidrasyona uğrayarak pirüvata dönüşür.",
+"x": {
+"A": "Serin-glisin dönüşümünü yapar.",
+"C": "Alanin-pirüvat transaminasyonu yapar.",
+"D": "Homosistein + serin → sistatyonin.",
+"E": "Asparagini aspartata çevirir."
+},
+"p": 77,
+"hl": "Serin Dehidrasyon → Pirüvat Serin dehidrataz",
+"akilda": "Serin Dehidrasyon → Pirüvat Serin dehidrataz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Transaminasyona uğramadan deaminasyonla pirüvata dönüşebilen amino asit aşağıdakilerden hangisidir?",
+"o": [
+"Alanin",
+"Aspartat",
+"Serin",
+"Glutamat",
+"Lösin"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Serin**, transaminasyona uğramadan serin dehidrataz (serin deaminaz) ile pirüvata dönüşebilir.",
+"x": {
+"A": "Transaminasyonla pirüvata dönüşür.",
+"B": "Transaminasyonla oksaloasetata dönüşür.",
+"D": "Oksidatif deaminasyona uğrar ama ürünü α-KG'dir.",
+"E": "Ketojeniktir."
+},
+"p": 78,
+"hl": "Serin, transaminasyona uğramadan serin dehidrataz",
+"akilda": "Serin, transaminasyona uğramadan serin dehidrataz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Pirüvata dönüşen amino asitler arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Valin",
+"Alanin",
+"Serin",
+"Glisin",
+"Sistein"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Pirüvata dönüşenler: **alanin, serin, glisin, sistein, triptofan (kısmen)**. Valin süksinil-CoA'ya dönüşür.",
+"x": {
+"B": "Transaminasyonla.",
+"C": "Serin dehidrataz ile.",
+"D": "Serin üzerinden.",
+"E": "Sülfür ayrılarak."
+},
+"p": 77,
+"hl": "Glisin Glisin → Serin → Pirüvat",
+"akilda": "Glisin Glisin → Serin → Pirüvat"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Süksinil-CoA'ya dönüşen amino asitler hangi seçenekte doğru verilmiştir?",
+"o": [
+"Lösin, lizin",
+"Fenilalanin, tirozin",
+"Alanin, serin, glisin",
+"Glutamat, prolin, arginin",
+"Valin, izolösin, treonin, metiyonin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Valin, izolösin, treonin, metiyonin** propiyonil-CoA üzerinden süksinil-CoA'ya dönüşür.",
+"x": {
+"A": "Ketojeniktir.",
+"B": "Fumarat + asetoasetat oluşturur.",
+"C": "Pirüvata dönüşür.",
+"D": "α-ketoglutarata dönüşür."
+},
+"p": 80,
+"hl": "Valin Propiyonil-CoA Süksinil-CoA",
+"akilda": "Valin Propiyonil-CoA Süksinil-CoA"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Fumarata dönüşen amino asitler arasında aşağıdakilerden hangisi vardır?",
+"o": [
+"Valin",
+"Lösin",
+"Glisin",
+"Histidin",
+"Tirozin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Fenilalanin, tirozin** (homogentizat üzerinden) ve aspartat (üre döngüsü) fumarata dönüşür.",
+"x": {
+"A": "Süksinil-CoA'ya dönüşür.",
+"B": "Ketojeniktir.",
+"C": "Pirüvata dönüşür.",
+"D": "α-ketoglutarata dönüşür."
+},
+"p": 81,
+"hl": "Fumarata Dönüşen Amino Asitler",
+"akilda": "Fumarata Dönüşen Amino Asitler"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Vücuttaki ana metil donörü aşağıdakilerden hangisidir?",
+"o": [
+"S-adenozilmetiyonin",
+"S-adenozilhomosistein",
+"Homosistein",
+"Sistatyonin",
+"Tetrahidrofolat"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**SAM, vücuttaki ana metil donörüdür**; metil grubu metil transferazlarla DNA, protein, fosfolipide aktarılır.",
+"x": {
+"B": "SAM'ın metil verdikten sonraki ürünüdür.",
+"C": "SAH hidrolazla oluşur.",
+"D": "Transsülfürasyon ara ürünüdür.",
+"E": "Tek karbon taşıyıcısıdır; ana metil donörü SAM'dır."
+},
+"p": 82,
+"hl": "Not: SAM, vücuttaki ana metil donörüdür",
+"akilda": "Not: SAM, vücuttaki ana metil donörüdür"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Metiyoninden S-adenozilmetiyonin oluşumunu katalizleyen enzim aşağıdakilerden hangisidir?",
+"o": [
+"Metiyonin sentaz",
+"SAH hidrolaz",
+"Metiyonin adenoziltransferaz",
+"Sistatyonin γ-liyaz",
+"Metil transferaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Metiyonin → SAM: **metiyonin adenoziltransferaz**.",
+"x": {
+"A": "Homosisteinden metiyonin sentezler.",
+"B": "SAH → homosistein.",
+"D": "Transsülfürasyon enzimidir.",
+"E": "SAM'dan metil grubunu aktarır."
+},
+"p": 82,
+"hl": "Enzim: Metiyonin Adenoziltransferaz",
+"akilda": "Enzim: Metiyonin Adenoziltransferaz"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Homosisteinin metabolik akıbetleri hangi seçenekte doğru verilmiştir?",
+"o": [
+"Yalnızca üreye dönüşür",
+"Remetilasyonla metiyonine veya transsülfürasyonla sisteine dönüşür",
+"Fumarata dönüşür",
+"Tirozine dönüşür",
+"Doğrudan glukoza dönüşür"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Homosistein **remetilasyonla metiyonine** ya da **transsülfürasyonla sisteine** dönüşebilir.",
+"x": {
+"A": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Fenilalaninden oluşur.",
+"E": "Slaytta yoktur."
+},
+"p": 82,
+"hl": "Homosistein 2 yola sapabilir",
+"akilda": "Homosistein 2 yola sapabilir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Metiyonin sentaz reaksiyonunda gereken kofaktörler aşağıdakilerden hangisidir?",
+"o": [
+"PLP (B6)",
+"Tiamin",
+"FAD",
+"N⁵-metil-THF ve metilkobalamin (B12)",
+"NAD⁺"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Homosistein + **N⁵-metil-THF** → metiyonin + THF; kofaktör **vitamin B12 (metilkobalamin)**.",
+"x": {
+"A": "Transsülfürasyon enzimlerinin koenzimidir.",
+"B": "BCKD kofaktörüdür.",
+"C": "DAO kofaktörüdür.",
+"E": "GDH koenzimidir."
+},
+"p": 83,
+"hl": "Kofaktör: Vitamin B₁₂ (Metilkobalamin)",
+"akilda": "Kofaktör: Vitamin B₁₂ (Metilkobalamin)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Transsülfürasyon yolunda sistatyonin β-sentaz ve sistatyonin γ-liyazın ortak koenzimi aşağıdakilerden hangisidir?",
+"o": [
+"Metilkobalamin (B12)",
+"N⁵-metil-THF",
+"Adenozilkobalamin",
+"Piridoksal fosfat (B6)",
+"Tiamin pirofosfat"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Vitamin B6 (PLP)** her iki enzimin de koenzimidir.",
+"x": {
+"A": "Metiyonin sentaz kofaktörüdür.",
+"B": "Metiyonin sentaz substratıdır.",
+"C": "Metilmalonil-CoA mutaz kofaktörüdür.",
+"E": "Slaytta bu yolda geçmez."
+},
+"p": 83,
+"hl": "Vitamin B₆ (piridoksal fosfat) her iki enzimin de",
+"akilda": "Vitamin B₆ (piridoksal fosfat) her iki enzimin de"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Transsülfürasyon yolunda homosisteinle birleşerek sisteini oluşturan amino asit hangisidir?",
+"o": [
+"Glisin",
+"Alanin",
+"Serin",
+"Metiyonin",
+"Treonin"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Homosistein + **serin** → (sistatyonin) → sistein + α-ketobutirat + NH₃.",
+"x": {
+"A": "Serinden oluşur ama bu reaksiyonda yer almaz.",
+"B": "Slaytta yoktur.",
+"D": "Homosisteinin kaynağıdır.",
+"E": "Slaytta yoktur."
+},
+"p": 83,
+"hl": "Homosistein + Serin → Sistein + α-Ketobutirat + NH₃",
+"akilda": "Homosistein + Serin → Sistein + α-Ketobutirat + NH₃"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi homosistein yüksekliğine yol açmaz?",
+"o": [
+"CBS eksikliği",
+"B6 eksikliği",
+"B12 eksikliği",
+"Folat eksikliği",
+"Fenilalanin hidroksilaz eksikliği"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Homosistein yüksekliği nedenleri: **CBS, B6, B12, folat eksikliği**. PAH eksikliği PKU yapar.",
+"x": {
+"A": "Homosistinüri yapar.",
+"B": "Transsülfürasyon durur.",
+"C": "Metiyonine dönüşüm durur.",
+"D": "Metiyonine dönüşüm durur."
+},
+"p": 84,
+"hl": "B6 eksikliği Transsülfürasyon durur → ↑ Homosistein",
+"akilda": "B6 eksikliği Transsülfürasyon durur → ↑ Homosistein"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Homosistein yüksekliğinin klinik sonucu aşağıdakilerden hangisidir?",
+"o": [
+"Endotel hasarı ve tromboz riski artışı",
+"Hipoglisemi",
+"Pellegra",
+"Albinizm",
+"Sistin taşları"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Homosistein yüksekliği endotel hasarı, tromboz riski** yaratır.",
+"x": {
+"B": "Slaytta homosisteinle ilişkili değildir.",
+"C": "Hartnup hastalığında.",
+"D": "Tirozinaz eksikliğinde.",
+"E": "Sistinüride."
+},
+"p": 84,
+"hl": "Homosistein yüksekliği Endotel hasarı, tromboz riski artar",
+"akilda": "Homosistein yüksekliği Endotel hasarı, tromboz riski artar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Folik asidin aktif formu ve işlevi aşağıdakilerden hangisidir?",
+"o": [
+"DHF; metil donörü",
+"THF; tek karbon grubu taşıyıcısı",
+"SAM; amino grubu taşıyıcısı",
+"PLP; transaminasyon koenzimi",
+"FAD; oksidasyon koenzimi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Folik asit DHF ve ardından **THF**'ye indirgenir; THF türevleri **tek karbon (1C) taşıyıcısıdır**.",
+"x": {
+"A": "DHF ara formdur.",
+"C": "SAM ana metil donörüdür; folat değildir.",
+"D": "B6 türevidir.",
+"E": "Riboflavin türevidir."
+},
+"p": 85,
+"hl": "Folik asit, hücrede dihidrofolat (DHF) ve ardından tetrahidrofolat (THF) formuna indirgenir",
+"akilda": "Folik asit, hücrede dihidrofolat (DHF) ve ardından tetrahidrofolat (THF) formuna indirgenir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Folik asidin amino asit metabolizmasındaki en önemli görevi aşağıdakilerden hangisidir?",
+"o": [
+"Fenilalanin → tirozin",
+"Glutamat → GABA",
+"Arginin → NO",
+"Serin ↔ glisin dönüşümü",
+"Lösin yıkımı"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Serin ↔ glisin dönüşümü** (serin hidroksimetil transferaz, THF) en önemli görevdir.",
+"x": {
+"A": "BH₄ gerektirir.",
+"B": "Slaytta folatla ilişkili değildir.",
+"C": "Slaytta folatla ilişkili değildir.",
+"E": "BCKD kompleksiyle olur."
+},
+"p": 87,
+"hl": "Serin ↔ Glisin dönüşümü (en önemli görev)",
+"akilda": "Serin ↔ Glisin dönüşümü (en önemli görev)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Serin-glisin dönüşümünde oluşan N⁵,N¹⁰-metilen THF'nin önemi aşağıdakilerden hangisidir?",
+"o": [
+"Timidilat sentezinde (DNA sentezi) kullanılması",
+"Üre sentezinde kullanılması",
+"Hem sentezini inhibe etmesi",
+"Melanin sentezi",
+"Keton cismi oluşumu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Oluşan **N⁵,N¹⁰-metilen THF, DNA sentezinde (timidilat sentezi)** kullanılır.",
+"x": {
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 87,
+"hl": "Oluşan N⁵,N¹⁰-metilen THF, DNA sentezinde (timidilat sentezi) kullanılır",
+"akilda": "Oluşan N⁵,N¹⁰-metilen THF, DNA sentezinde (timidilat sentezi) kullanılır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Folat eksikliğinde idrarda FIGLU atılımının artmasının nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Histidin sentezinin artması",
+"Glutamatın fazla üretilmesi",
+"FIGLU'nun böbrekte sentezlenmesi",
+"B12'nin FIGLU'yu yıkamaması",
+"Formimino grubunu alacak THF'nin yetersiz olması"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "FIGLU'nun formimino grubu THF'ye aktarılır; **folat eksikliğinde THF yetersiz olduğu için FIGLU** idrarla atılır.",
+"x": {
+"A": "Slaytta yoktur.",
+"B": "Glutamat ürün olup birikmez.",
+"C": "Slaytta yoktur.",
+"D": "FIGLU yıkımı THF'ye bağlıdır."
+},
+"p": 87,
+"hl": "FIGLU testi, folat eksikliğinin klasik göstergelerinden biridir",
+"akilda": "FIGLU testi, folat eksikliğinin klasik göstergelerinden biridir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Folat eksikliğinde aşağıdaki değişikliklerden hangisi beklenmez?",
+"o": [
+"Homosistein artışı",
+"FIGLU artışı",
+"SAM oluşumunun artması",
+"Metiyonin sentezinin azalması",
+"DNA sentezinde azalma"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Folat eksikliğinde **↑ homosistein, ↑ FIGLU, ↓ metiyonin, ↓ SAM**, DNA sentezinde azalma görülür.",
+"x": {
+"A": "Beklenen değişikliktir.",
+"B": "Beklenen değişikliktir.",
+"D": "Beklenen değişikliktir.",
+"E": "Megaloblastik anemi gelişir."
+},
+"p": 88,
+"hl": "Folat eksikliğinde amino asit metabolizmasında görülen değişiklikler",
+"akilda": "Folat eksikliğinde amino asit metabolizmasında görülen değişiklikler"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "\"Metilfolat tuzağı\" hipotezinin temelini oluşturan durum aşağıdakilerden hangisidir?",
+"o": [
+"B6 yokluğunda sistatyonin oluşamaması",
+"B12 yokluğunda N⁵-metil THF'nin THF'ye dönüşememesi",
+"Folat fazlasında B12'nin yıkılması",
+"SAM'ın THF'yi inhibe etmesi",
+"DHF redüktazın aşırı aktivitesi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**B12 yoksa N⁵-metil THF → THF dönüşemez**; folat fonksiyonel olarak kullanılamaz, megaloblastik anemi gelişir.",
+"x": {
+"A": "Transsülfürasyonla ilgilidir.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 89,
+"hl": "B12 yoksa N⁵-Metil THF → THF dönüşemez",
+"akilda": "B12 yoksa N⁵-Metil THF → THF dönüşemez"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Folat ve B12 eksikliğini klinik olarak ayırmada temel fark aşağıdakilerden hangisidir?",
+"o": [
+"Anemi yalnızca folat eksikliğinde görülür",
+"Homosistein yalnızca folat eksikliğinde artar",
+"Makrositoz yalnızca B12 eksikliğinde olur",
+"FIGLU yalnızca B12 eksikliğinde artar",
+"Nöropatinin B12 eksikliğinde bulunması"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Folat eksik → anemi (+), nöropati (-); **B12 eksik → anemi (+), nöropati (+)**.",
+"x": {
+"A": "Her ikisinde anemi vardır.",
+"B": "Her ikisinde homosistein artar.",
+"C": "Slayta uymaz.",
+"D": "FIGLU folat eksikliği göstergesidir."
+},
+"p": 91,
+"hl": "B12 eksik → ANEMİ (+) NÖROPATİ (+)",
+"akilda": "B12 eksik → ANEMİ (+) NÖROPATİ (+)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "B12 eksikliği olan hastaya yalnızca folat verilmesiyle anemi düzelirken nörolojik bulguların ilerlemesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Metilmalonik asit birikiminin devam edip miyelini bozması",
+"Folatın miyelin sentezini inhibe etmesi",
+"Homosisteinin tamamen normale dönmesi",
+"Purin sentezinin tamamen durması",
+"THF sentezinin baskılanması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Folat anemiyi düzeltir; ancak **metilmalonik asit birikimi miyelin ve akson bütünlüğünü bozar**, periferik nöropati ilerler.",
+"x": {
+"B": "Slaytta yoktur.",
+"C": "Slayttaki sorunun çeldiricisidir.",
+"D": "Slayttaki sorunun çeldiricisidir.",
+"E": "Slayttaki sorunun çeldiricisidir."
+},
+"p": 91,
+"hl": "Metilmalonik asit birikimi miyelin ve akson bütünlüğünü bozar",
+"akilda": "Metilmalonik asit birikimi miyelin ve akson bütünlüğünü bozar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "65 yaşında vejetaryen kadında makrositik anemi, atrofik glossit, uyuşma ve denge kaybı var; folat yüksek-normal, B12 düşük. Tanıyı doğrulayan laboratuvar bulgusu aşağıdakilerden hangisidir?",
+"o": [
+"FIGLU yüksekliği",
+"İdrarda altıgen kristaller",
+"Fenilalanin yüksekliği",
+"Metilmalonik asit ve homosistein yüksekliği",
+"Amonyak yüksekliği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Metilmalonik asit ve homosistein yüksekliği B12 eksikliğini doğrular.**",
+"x": {
+"A": "Folat eksikliği göstergesidir.",
+"B": "Sistinüri bulgusudur.",
+"C": "PKU bulgusudur.",
+"E": "Üre siklüsü bozukluğu bulgusudur."
+},
+"p": 90,
+"hl": "Hastanın vejetaryen olduğu, uzun",
+"akilda": "Hastanın vejetaryen olduğu, uzun"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Marfanoid görünüm, lens subluksasyonu, mental retardasyon, tromboz eğilimi; plazmada homosistein ve metiyonin yüksek, sistein düşük olan çocukta eksik enzim hangisidir?",
+"o": [
+"Metiyonin sentaz",
+"Fenilalanin hidroksilaz",
+"Sistatyonin β-sentaz",
+"Metilmalonil-CoA mutaz",
+"Homogentisik asit oksidaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tanı **klasik homosistinüri**; nedeni **CBS eksikliği**.",
+"x": {
+"A": "Eksikliğinde metiyonin düşer.",
+"B": "PKU.",
+"D": "Metilmalonik asidemi.",
+"E": "Alkaptonüri."
+},
+"p": 94,
+"hl": "Nedeni: Cystationin β-sentaz (CBS) eksikliği",
+"akilda": "Nedeni: Cystationin β-sentaz (CBS) eksikliği"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "CBS eksikliğinde lens dislokasyonu ve iskelet bulgularının mekanizması aşağıdakilerden hangisidir?",
+"o": [
+"Sistein fazlası",
+"Homosisteinin lizil oksidazı inhibe ederek çapraz bağları bozması",
+"Metiyonin eksikliği",
+"Melanin eksikliği",
+"Amonyak birikimi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Bağ dokusu hasarı **homosistein artışına bağlı çapraz bağ bozukluğundan (lizil oksidaz inhibisyonu)** kaynaklanır.",
+"x": {
+"A": "Sistein düşüktür.",
+"C": "Metiyonin yüksektir.",
+"D": "Albinizmle ilgilidir.",
+"E": "Hiperamonyemiyle ilgilidir."
+},
+"p": 94,
+"hl": "olarak homosistein artışına bağlı çapraz bağ bozukluğundan (Lizil oksidaz inhibisyonu), kaynaklanır",
+"akilda": "olarak homosistein artışına bağlı çapraz bağ bozukluğundan (Lizil oksidaz inhibisyonu), kaynaklanır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "CBS eksikliğinin sıklığıyla ilgili slayttaki bilgi aşağıdakilerden hangisidir?",
+"o": [
+"Batıda ~1/100.000-1/300.000; Katar'da ~1/1.800",
+"Tüm toplumlarda 1/7000",
+"Türkiye'de 1/2600",
+"Batıda 1/1.800",
+"Katar'da 1/300.000"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "CBS eksikliği batıda **~1/100.000-1/300.000**, **Katar'da ~1/1.800**.",
+"x": {
+"B": "Sistinüri sıklığıdır.",
+"C": "PKU sıklığıdır.",
+"D": "Ters verilmiştir.",
+"E": "Ters verilmiştir."
+},
+"p": 94,
+"hl": "yaklaşık 1/1.800 gibi",
+"akilda": "yaklaşık 1/1.800 gibi"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Propiyonil KoA'nın süksinil KoA'ya dönüşümünde görev alan B12 koenzim formu aşağıdakilerden hangisidir?",
+"o": [
+"Metilkobalamin",
+"5'-deoksiadenozilkobalamin",
+"Siyanokobalamin",
+"Hidroksikobalamin",
+"Piridoksal fosfat"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Bu yolda **5'-deoksiadenozilkobalamin** B12'nin koenzim formudur.",
+"x": {
+"A": "Metiyonin sentaz kofaktörüdür.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "B6 türevidir."
+},
+"p": 95,
+"hl": "B12 vitamininin koenzim formu",
+"akilda": "B12 vitamininin koenzim formu"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Metilmalonik asidemide bozuk olan enzim aşağıdakilerden hangisidir?",
+"o": [
+"Propiyonil-CoA karboksilaz",
+"Metiyonin sentaz",
+"Metilmalonil-CoA mutaz",
+"CBS",
+"BCKD"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Bozuk enzim **metilmalonil-CoA mutaz (MCM)**; metilmalonil-CoA'yı süksinil-CoA'ya çevirir.",
+"x": {
+"A": "Slaytta MMA nedeni olarak verilmemiştir.",
+"B": "Homosistein remetilasyon enzimidir.",
+"D": "Homosistinüri.",
+"E": "MSUD."
+},
+"p": 96,
+"hl": "Metilmalonil-CoA mutaz (MCM)",
+"akilda": "Metilmalonil-CoA mutaz (MCM)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Tedavi edilmemiş metilmalonik asidemide aşağıdaki bulgulardan hangisi beklenmez?",
+"o": [
+"Hipoglisemi",
+"Konvülsiyon",
+"Ensefalopati",
+"Metabolik alkaloz",
+"Gelişim geriliği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "MMA'da **metabolik asidoz**, hipoglisemi, nörolojik bulgular (gelişim geriliği, konvülsiyon, ensefalopati) görülür.",
+"x": {
+"A": "Beklenen bulgudur.",
+"B": "Beklenen bulgudur.",
+"C": "Beklenen bulgudur.",
+"E": "Beklenen bulgudur."
+},
+"p": 96,
+"hl": "siklüsü azalır +KC de asit birikimi mitokondride toksisite)",
+"akilda": "siklüsü azalır +KC de asit birikimi mitokondride toksisite)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Metilmalonik asidemili hastada B12 tedavisine yanıt alınmaması neyi düşündürür?",
+"o": [
+"B12 vitamin eksikliği",
+"Adenozilkobalamin sentez defekti",
+"Folat eksikliği",
+"CBS eksikliği",
+"Doğrudan enzim (MCM) eksikliği"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**B12 tedavisine yanıt yoksa doğrudan enzim eksikliği**; yanıt varsa vitamin eksikliği veya adenozilkobalamin sentez defekti düşünülür.",
+"x": {
+"A": "B12'ye yanıt verir.",
+"B": "B12'ye yanıt verir.",
+"C": "MMA nedeni değildir.",
+"D": "Homosistinüri yapar."
+},
+"p": 97,
+"hl": "B₁₂ tedavisine yanıt yoksa;",
+"akilda": "B₁₂ tedavisine yanıt yoksa;"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Dallı zincirli amino asitlerin yıkımı nerede başlar?",
+"o": [
+"Karaciğer",
+"İskelet kası",
+"Böbrek",
+"Beyin",
+"İnce bağırsak"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lösin, izolösin ve valinin** yıkımı **iskelet kasında** başlar (BCAA aminotransferaz).",
+"x": {
+"A": "Slayta göre başlangıç yeri değildir.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 98,
+"hl": "Lösin, izolösin ve valin amino asitlerinin (branched chain AA) yıkımı iskelet kasında başlar",
+"akilda": "Lösin, izolösin ve valin amino asitlerinin (branched chain AA) yıkımı iskelet kasında başlar"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Dallı zincirli α-keto asit dehidrojenaz kompleksi (BCKD) ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Sitozolik tek bir enzimdir",
+"Transaminasyon reaksiyonu yapar",
+"Eksikliği PKU'ya neden olur",
+"Pirüvat dehidrojenaz ve α-KG dehidrojenaza benzer (3 enzim, 5 koenzim)",
+"PLP tek koenzimidir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "BCKD **mitokondriyal multienzim kompleksidir**; **PDH ve α-KGDH'ye benzer (3 enzim, 5 koenzim)**.",
+"x": {
+"A": "Mitokondriyal komplekstir.",
+"B": "Transaminasyonu BCAA aminotransferaz yapar.",
+"C": "Eksikliği MSUD'dir.",
+"E": "5 koenzim kullanır."
+},
+"p": 98,
+"hl": "pirüvat dehidrojenaz ve α-ketoglutarat dehidrojenaz komplekslerine çok benzer",
+"akilda": "pirüvat dehidrojenaz ve α-ketoglutarat dehidrojenaz komplekslerine çok benzer"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Letarji, kusma ve idrarında tatlı şurup kokusu olan bebekte eksik olan enzim kompleksi aşağıdakilerden hangisidir?",
+"o": [
+"Fenilalanin hidroksilaz",
+"Fumaril asetoasetat hidrolaz",
+"Dallı zincirli α-keto asit dehidrojenaz",
+"Homogentisik asit oksidaz",
+"Tirozinaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**MSUD**: BCKD kompleksinin genetik eksikliği; idrarda tatlı şurup kokusu.",
+"x": {
+"A": "PKU; küf kokusu.",
+"B": "Tirozinemi tip 1; lahana kokusu.",
+"D": "Alkaptonüri.",
+"E": "Albinizm."
+},
+"p": 100,
+"hl": "Semptomlar: Bebekte letarji, kusma, idrarda tatlı şurup kokusu",
+"akilda": "Semptomlar: Bebekte letarji, kusma, idrarda tatlı şurup kokusu"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Akçaağaç şurubu idrar hastalığının tedavisi aşağıdakilerden hangisidir?",
+"o": [
+"Fenilalanin kısıtlaması ve BH₄",
+"Niasin desteği",
+"Na-benzoat",
+"B12 enjeksiyonu",
+"BCAA kısıtlaması ve tiamin desteği"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "MSUD tedavisi: **protein (BCAA) kısıtlaması + tiamin desteği** (yanıta göre).",
+"x": {
+"A": "PKU tedavisidir.",
+"B": "Hartnup tedavisidir.",
+"C": "Hiperamonyemi tedavisidir.",
+"D": "B12 yanıtlı MMA yaklaşımıdır."
+},
+"p": 100,
+"hl": "Tedavi: Protein (BCAA) kısıtlaması + Tiamin desteği",
+"akilda": "Tedavi: Protein (BCAA) kısıtlaması + Tiamin desteği"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Fenilketonüri ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"PAH eksikliği; otozomal resesif",
+"X'e bağlı kalıtılır",
+"Tirozin birikir",
+"Homogentisik asit oksidaz eksiktir",
+"Melanin artışı görülür"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "PKU: **fenilalanin hidroksilaz (PAH) eksikliği, otozomal resesif**; fenilalanin tirozine dönüşemez.",
+"x": {
+"B": "OTC eksikliği X'e bağlıdır.",
+"C": "Fenilalanin birikir; tirozin eksilir.",
+"D": "Alkaptonüri.",
+"E": "Melanin azalır."
+},
+"p": 101,
+"hl": "Fenilalanin hidroksilaz (PAH) enziminin eksikliği (otozomal resessif geçişli)",
+"akilda": "Fenilalanin hidroksilaz (PAH) enziminin eksikliği (otozomal resessif geçişli)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "PKU'nun nadir alternatif nedeni aşağıdakilerden hangisidir?",
+"o": [
+"B12 eksikliği",
+"BH₄ kofaktör eksikliği",
+"Folat eksikliği",
+"Tiamin eksikliği",
+"Bakır eksikliği"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Alternatif (nadir) neden: **BH₄ (tetrahidrobiopterin) kofaktörü eksikliği**.",
+"x": {
+"A": "MMA ve homosistein yüksekliği yapar.",
+"C": "FIGLU artışı yapar.",
+"D": "MSUD tedavisinde verilir.",
+"E": "Tirozinaz kofaktörüdür."
+},
+"p": 101,
+"hl": "BH₄ (tetrahidrobiopterin) kofaktörü eksikliği",
+"akilda": "BH₄ (tetrahidrobiopterin) kofaktörü eksikliği"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Tedavi edilmeyen PKU'da idrar ve terdeki \"küf gibi\" kokudan sorumlu metabolit aşağıdakilerden hangisidir?",
+"o": [
+"Homogentisat",
+"Fumaril asetoasetat",
+"Metilmalonat",
+"Dallı zincirli ketoasitler",
+"Fenilasetat"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İdrar ve terde küf kokusu **fenilasetat** nedeniyledir.",
+"x": {
+"A": "Alkaptonüride birikir.",
+"B": "Tirozinemi tip 1.",
+"C": "MMA.",
+"D": "MSUD; tatlı şurup kokusu."
+},
+"p": 102,
+"hl": "İdrarda ve terde “küf gibi” koku (fenilasetat nedeniyle)",
+"akilda": "İdrarda ve terde “küf gibi” koku (fenilasetat nedeniyle)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "PKU'da açık ten ve saç renginin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Tirozin eksikliğiyle melanin sentezinin azalması",
+"Tirozinaz geninin mutasyonu",
+"Melanosit sayısının azalması",
+"Homogentisatın deride birikmesi",
+"Fenilalaninin deriyi ağartması"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "PKU'da **tirozin eksikliği gelişir → melanin sentezi azalır**.",
+"x": {
+"B": "Albinizmin nedenidir.",
+"C": "Albinizmde bile melanosit sayısı normaldir.",
+"D": "Alkaptonüride koyu pigmentasyon olur.",
+"E": "Slaytta yoktur."
+},
+"p": 102,
+"hl": "Açık ten ve saç rengi (melanin azalması)",
+"akilda": "Açık ten ve saç rengi (melanin azalması)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "PKU taraması ilk 24 saatte yapılırsa yanlış negatif çıkabilmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Guthrie testinin bakteriye bağlı olması",
+"Bebeğin PAH'ı ilk gün çok aktif olması",
+"Anne sütünde fenilalanin bulunmaması",
+"Fetal dönemde fenilalanin metabolizmasının anne karaciğeriyle sağlanması",
+"Tandem MS'nin duyarsız olması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Fetal dönemde fenilalanin metabolizması **annenin karaciğer enzimleriyle** sağlanır; birikim beslenme başladıktan sonra başlar. Test **48-72. saatte** yapılmalıdır.",
+"x": {
+"A": "Erken test sorununun nedeni değildir.",
+"B": "Bebekte PAH eksiktir.",
+"C": "Slaytta yoktur.",
+"E": "Tandem MS çok duyarlıdır."
+},
+"p": 103,
+"hl": "Doğumdan sonraki 48–72 saatte test yapılmalı",
+"akilda": "Doğumdan sonraki 48–72 saatte test yapılmalı"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Türkiye'de PKU ile ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Sıklık ~1/100.000",
+"Taşıyıcılık ~%20",
+"Sıklık ~1/2.600-1/4.000; taşıyıcılık ~%2-3",
+"Dünyada en düşük sıklıklardan biridir",
+"Akraba evliliğiyle ilişkisi yoktur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Türkiye'de PKU **~1/2.600-1/4.000** canlı doğum; **taşıyıcılık ~%2-3**; akraba evliliğiyle ilişkili.",
+"x": {
+"A": "CBS eksikliği batı sıklığına yakındır.",
+"B": "Slayt değeri değildir.",
+"D": "En yüksek sıklıklardandır.",
+"E": "Yüksek oran akraba evliliğiyle ilişkilidir."
+},
+"p": 103,
+"hl": "Taşıyıcılık oranı ≈ %2–3",
+"akilda": "Taşıyıcılık oranı ≈ %2–3"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "PKU tedavisiyle ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+"o": [
+"Fenilalanin kısıtlı diyet uygulanır",
+"Diyet ilk 6 yıldan sonra bırakılabilir",
+"Tirozin içeren özel mamalar kullanılır",
+"Anne sütü sınırlı verilir",
+"BH₄-duyarlı hastalarda sapropterin kullanılır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Diyet **yaşam boyu sürdürülmelidir** (özellikle ilk 6 yıl çok kritik).",
+"x": {
+"A": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 104,
+"hl": "Yaşam boyu sürdürülmelidir (özellikle ilk 6 yıl çok kritik)",
+"akilda": "Yaşam boyu sürdürülmelidir (özellikle ilk 6 yıl çok kritik)"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "İdrarı hava ile temas sonrası siyaha dönen, kulak kıkırdağında siyah-mavi pigmentasyonu olan hastada eksik enzim aşağıdakilerden hangisidir?",
+"o": [
+"Fenilalanin hidroksilaz",
+"Tirozinaz",
+"Fumaril asetoasetat hidrolaz",
+"CBS",
+"Homogentisik asit oksidaz"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Alkaptonüri**: homogentisik asit oksidaz eksikliği; idrar siyahlaşır, okronoz gelişir.",
+"x": {
+"A": "PKU.",
+"B": "Albinizm.",
+"C": "Tirozinemi tip 1.",
+"D": "Homosistinüri."
+},
+"p": 105,
+"hl": "Homogentisik asit oksidaz eksikliği → Alkaptonüri",
+"akilda": "Homogentisik asit oksidaz eksikliği → Alkaptonüri"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Okronozis bulguları arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Erken osteoartrit",
+"Sklerada koyu halka",
+"Lens subluksasyonu",
+"Aort stenozu",
+"Kulak kıkırdağında pigmentasyon"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Okronozis: deri/kulak pigmentasyonu, idrar siyahlaşması, **erken osteoartrit, sklerada koyu halka, kalp kapağı kalsifikasyonu**. Lens subluksasyonu homosistinüride görülür.",
+"x": {
+"A": "Bel ve dizlerde.",
+"B": "Okronotik sklerozis.",
+"D": "Kapak kalsifikasyonu.",
+"E": "Siyah-mavi pigmentasyon."
+},
+"p": 106,
+"hl": "Kalp kapağı Kalp kapaklarında kalsifikasyon, aort stenozu",
+"akilda": "Kalp kapağı Kalp kapaklarında kalsifikasyon, aort stenozu"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Tirozinemi tip 1'de eksik olan enzim aşağıdakilerden hangisidir?",
+"o": [
+"Homogentisik asit oksidaz",
+"Tirozinaz",
+"PAH",
+"Fumaril asetoasetat hidrolaz",
+"BCKD"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tirozinemi tip 1: **fumaril asetoasetat hidrolaz (FAH) eksikliği**.",
+"x": {
+"A": "Alkaptonüri.",
+"B": "Albinizm.",
+"C": "PKU.",
+"E": "MSUD."
+},
+"p": 107,
+"hl": "Enzim Eksikliği: Fumaril asetoasetat hidrolaz (FAH) eksikliği",
+"akilda": "Enzim Eksikliği: Fumaril asetoasetat hidrolaz (FAH) eksikliği"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Tirozinemi tip 1'de biriken toksik metabolitlerin yol açtığı tablolar arasında aşağıdakilerden hangisi yoktur?",
+"o": [
+"Sistin taşları",
+"Karaciğer nekrozu ve siroz",
+"Renal tübüler asidoz",
+"Hepatoselüler karsinom riski",
+"Lahana kokusu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tirozinemi tip 1: **karaciğer nekrozu/siroz, renal tübüler asidoz, HCC riski**, lahana/çürük balık kokusu. Sistin taşı sistinüride görülür.",
+"x": {
+"B": "Hepatotoksisitedir.",
+"C": "Böbrek toksisitesidir.",
+"D": "DNA hasarıyla.",
+"E": "Vücut kokusudur."
+},
+"p": 107,
+"hl": "DNA hasarı yapabilir → hepatoselüler",
+"akilda": "DNA hasarı yapabilir → hepatoselüler"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Albinizmle ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Melanosit sayısı azalmıştır",
+"Fenilalanin birikir",
+"Bakır gerektiren tirozinaz defektiftir, melanosit sayısı normaldir",
+"Deri kanseri riski azalmıştır",
+"İdrar siyaha döner"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Albinizmde **Cu gerektiren tirozinaz** eksiktir; **melanin üretimi bozuk, melanosit sayısı normaldir**.",
+"x": {
+"A": "Melanosit sayısı normaldir.",
+"B": "PKU'da birikir.",
+"D": "Deri kanseri riski artmıştır.",
+"E": "Alkaptonüri."
+},
+"p": 108,
+"hl": "Anahtar enzim: Cu gerektiren Tirozinaz eksik veya defektif",
+"akilda": "Anahtar enzim: Cu gerektiren Tirozinaz eksik veya defektif"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Kalıtımsal amino asit metabolizma bozukluklarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+"o": [
+"Çoğu X'e bağlıdır",
+"Toplamda çok nadirdir",
+"Erken tanıyla tedavi edilemezler",
+"Tarama tanıya katkı sağlamaz",
+"Çoğu otozomal resesiftir ve yenidoğan taramasıyla subklinik dönemde tanı mümkündür"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Çoğu **otozomal resesif**; bireysel nadir ama toplamda yaygın; erken tanıyla tedavi edilebilenler çoğunlukta; **yenidoğan taramasıyla subklinik tanı** mümkün.",
+"x": {
+"A": "Çoğu otozomal resesiftir.",
+"B": "Toplamda oldukça yaygındır.",
+"C": "Tedavi edilebilenler çoğunluktadır.",
+"D": "Subklinik tanı sağlar."
+},
+"p": 109,
+"hl": "metabolism) grubuna girer ve çoğu otozomal resesif",
+"akilda": "metabolism) grubuna girer ve çoğu otozomal resesif"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Serinin karbon iskeleti kaynağı aşağıdakilerden hangisidir?",
+"o": [
+"3-fosfogliserat",
+"Oksaloasetat",
+"Pirüvat",
+"α-ketoglutarat",
+"Fumarat"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Serin, glikoliz ara ürünü **3-fosfogliserattan** (3-fosfohidroksipiruvat üzerinden) sentezlenir.",
+"x": {
+"B": "Aspartat kaynağıdır.",
+"C": "Alanin kaynağıdır.",
+"D": "Glutamat kaynağıdır.",
+"E": "Slaytta sentez kaynağı değildir."
+},
+"p": 110,
+"hl": "Serin 3-fosfogliserat (glikoliz ara ürünü) 3-PG → 3-fosfohidroksipiruvat → Serin",
+"akilda": "Serin 3-fosfogliserat (glikoliz ara ürünü) 3-PG → 3-fosfohidroksipiruvat → Serin"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Aşağıdaki esansiyel olmayan amino asit–öncül eşleştirmelerinden hangisi YANLIŞTIR?",
+"o": [
+"Alanin – pirüvat",
+"Prolin – serin",
+"Aspartat – oksaloasetat",
+"Glisin – serin",
+"Tirozin – fenilalanin"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Prolin **glutamattan** (glutamat semialdehit üzerinden) sentezlenir.",
+"x": {
+"A": "Doğru.",
+"C": "Doğru.",
+"D": "Doğru.",
+"E": "Doğru."
+},
+"p": 110,
+"hl": "Asparagin Aspartat Aspartat + Glutamin → Asparagin",
+"akilda": "Asparagin Aspartat Aspartat + Glutamin → Asparagin"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Sisteinin yarı-esansiyel kabul edilmesinin nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Sentezi için fenilalaninin gerekmesi",
+"Sadece bağırsakta sentezlenmesi",
+"Diyetle alınamaması",
+"Sentezi için metiyoninin gerekmesi",
+"Ketojenik olması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Sistein sentezi için metiyonin esansiyeldir** → yarı-esansiyel.",
+"x": {
+"A": "Tirozinin durumudur.",
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"E": "Glukojeniktir."
+},
+"p": 111,
+"hl": "Sistein sentezi için metiyonin esansiyeldir → bu yüzden yarı-esansiyel",
+"akilda": "Sistein sentezi için metiyonin esansiyeldir → bu yüzden yarı-esansiyel"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Vücutta arginin sentezinin başlıca gerçekleştiği eksen aşağıdakilerden hangisidir?",
+"o": [
+"Karaciğer–kas",
+"Beyin–karaciğer",
+"Kas–böbrek",
+"Pankreas–bağırsak",
+"İnce bağırsak–böbrek"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Arginin başlıca **ince bağırsak–böbrek ekseninde** sentezlenir: bağırsakta sitrülin, böbrekte ASS ve ASL ile arginin.",
+"x": {
+"A": "Karaciğerde arginin hemen ürene parçalanır.",
+"B": "Slaytta yoktur.",
+"C": "Slaytta yoktur.",
+"D": "Slaytta yoktur."
+},
+"p": 111,
+"hl": "İnce bağırsakda Glutaminden CPS-I ve OTC ile sitrülin sentezlenir",
+"akilda": "İnce bağırsakda Glutaminden CPS-I ve OTC ile sitrülin sentezlenir"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "Karaciğerin net arginin kaynağı olamamasının nedeni aşağıdakilerden hangisidir?",
+"o": [
+"Karaciğerde ASS bulunmaması",
+"Oluşan argininin hemen arginazla üre ve ornitine parçalanması",
+"Karaciğerde OTC bulunmaması",
+"Argininin karaciğerden çıkamaması",
+"Karaciğerin sitrulin üretememesi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Karaciğerde üre döngüsünde arginin oluşur ancak **hemen arginaz ile üre ve ornitine** parçalanır.",
+"x": {
+"A": "Tam üre döngüsü karaciğerdedir.",
+"C": "OTC karaciğerdedir.",
+"D": "Slaytta yoktur.",
+"E": "Slaytta yoktur."
+},
+"p": 111,
+"hl": "Karaciğerde ise üre döngüsünde arginin oluşur, ancak hemen arginaz ile üre ve ornitine parçalanır",
+"akilda": "Karaciğerde ise üre döngüsünde arginin oluşur, ancak hemen arginaz ile üre ve ornitine parçalanır"
+},
+{
+"deck": "bk_protein",
+"sec": "full",
+"stem": "PKU'da tirozin eksikliğine bağlı olarak sentezi azalan maddeler arasında aşağıdakilerden hangisi yoktur?",
+"o": [
+"Dopamin",
+"Norepinefrin",
+"Serotonin",
+"Melanin",
+"Hiçbiri; hepsi azalır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Tirozin eksikliğinde **dopamin, norepinefrin, melanin** sentezi azalır; serotonin triptofandan sentezlenir.",
+"x": {
+"A": "Tirozin türevidir.",
+"B": "Tirozin türevidir.",
+"D": "Tirozin türevidir.",
+"E": "Serotonin tirozin türevi değildir."
+},
+"p": 102,
+"hl": "Tirozin eksikliği gelişir → dopamin, norepinefrin, melanin sentezi azalır",
+"akilda": "Tirozin eksikliği gelişir → dopamin, norepinefrin, melanin sentezi azalır"
+}
+]

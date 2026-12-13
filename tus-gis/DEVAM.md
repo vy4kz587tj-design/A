@@ -1,0 +1,222 @@
+# DEVAM — GİS soru kitabı (Arel Tıp Dönem II, 3. Ders Kurulu)
+
+Son güncelleme: 2026-12-08
+
+## Kullanıcı tercihleri (değişmez)
+- Türkçe konuş; izin isteme, direkt yap (bypassPermissions); they/them.
+- Dosyaları SendUserFile ile gönder; **her deste AYRI PDF**; PDF ≤ 60 MB (telefonda açılsın).
+- **Soru çok olsun** — hedef deste başına en az 150 full + 100 practice, mümkünse daha fazla.
+- Maksimum soru, kaliteli render, baştan savma yok. Sahte/şablon soru yok, cevap dağılımı A–E dengeli, slayt dışı bilgi yok.
+- Kredi kısıtı: aynı anda TEK ajan; her ajan çıktısını doğrula.
+- Bitince hepsini gönder (her biri ayrı PDF).
+- **Limit biterse / oturum kesilirse: bu dosyadan kaldığın yerden devam et.**
+
+## Repo / dal
+- Repo: `vy4kz587tj-design/A`, dal: `claude/setup-claude-environment-1jh61r`, klasör: `tus-gis/`
+- Slayt PDF'leri git'te DEĞİL (sadece `slides/txt/` commit'li). Yeni oturumda kullanıcıdan slaytları istemek gerekebilir.
+
+## Komutlar
+```bash
+cd /home/user/a/tus-gis
+python3 -I bin/chk_proto.py qb/proto/<dosya>.json     # "sorunlu 0" olana kadar
+python3 -I bin/proto.py <deste>                        # out/SORU_<deste>.pdf
+```
+Gerekli paketler: reportlab, pdfplumber, pypdf, Pillow, numpy, scipy, fonttools + poppler-utils.
+
+## Soru şeması (qb/proto/SPEC.md)
+`deck, sec(full|practice), stem, o[5], a, src, tag, why, x{}, trap, p, hl, akilda`
+- `hl` **slides/txt/<deste>.txt içinden BİREBİR** alınmalı (OCR bozuklukları dahil); `chk_proto.py` `slss.locate()` ile doğruluyor, eşik 0.60 ve en iyi sayfa `p` olmalı.
+- Metni olmayan (sadece görsel) slayt sayfaları `hl` için kullanılamaz.
+- `mb_neisseria` için dosya adı **`mbN_part*.json`** olmalı (bin/proto.py BOOKS takma adı).
+
+## Durum tablosu
+| deste | full | practice | not |
+|---|---|---|---|
+| mb_lab | 150 | 100 | BİTTİ (commit 9b0b41d), PDF gönderilmedi — slides/mb_lab.pdf yok |
+| mb_neisseria | **177** | **123** | BİTTİ, PDF gönderildi (41,9 MB, 79 s.) |
+| mb_ozet (mbA) | 112 | 40 | "sorunlu 0" doğrulanamadı (slayt yok); s.2-36 kapsar, cevap dağılımı dengeli |
+| mb_enterik (mbB) | 90 | 30 | **sorunlu 0** ✔ s.2-88 (71 farklı sayfa), cevaplar dengeli; 170+120'ye tamamlanacak |
+| mb_salmonella (mbC) | 70 | 25 | **sorunlu 0** ✔ s.2-60 (52 farklı), cevaplar dengeli; 170+120'ye tamamlanacak |
+| mb_sporlu (mbS) | 150 | 78 | slayt yok, doğrulanamaz; practice 120'ye tamamlanacak |
+| mb_chlamydia | 115 | 0 | **sorunlu 0** ✔ ama yalnızca s.4-35; **Mycoplasma s.36-48 hiç kapsanmamış** + 120 practice eksik |
+| mb_nonferm | 42 | 100 | **ÇÖP — SİL, SIFIRDAN YAZ**: 142 sorunun 54'ü doğrulamayı geçmiyor, part3'te aynı soru tekrarlıyor, cevap dağılımı bozuk (C:83, B:46, A:1) |
+| bk_lipit | 60 | 0 | slayt yok; 330 slayt → 60 MB için İKİ PARÇA |
+| fz_sindirim | 12 | 0 | **sorunlu 0** ✔ ama yalnızca s.3-10 (8 sayfa / 36 metinli) — pratikte sıfırdan yazılacak |
+| diğerleri | 0 | 0 | |
+
+## Kullanıcı talebi: "Hepsini yap devam et"
+Slaytı mevcut 15 destenin HEPSİ yapılacak. İş sırası (tek tek, sırayla):
+
+1. mb_anaerob_gn (57s) — **ajan çalışıyor**
+2. mb_kivrik (80s)
+3. mb_kucuk (47s)
+4. mb_nonferm (47s) — eski 42 full soruyu SİL, sıfırdan yaz; `bin/proto.py` BOOKS girdisini `_yok_.json` → `mb_nonferm_part*.json` yap
+5. mb_anaerop (66s)
+6. an_pankreas (79s)
+7. an_periton (49s)
+8. an_arter (61s)
+9. bk_protein (114s) — büyük deste, PDF 60 MB'ı aşarsa iki parça
+10. fz_salgi (43s)
+11. fz_emilim (45s)
+12. fz_sindirim (43s) — mevcut 12 full soru korunur, üstüne eklenir
+13. fz_beslenme (33s)
+14. mb_chlamydia (50s) — 115 full var, Mycoplasma slayt 35–48 eksiği + 120 practice eklenecek
+15. mb_salmonella (60s) — 70 full + 25 practice var, 170+120'ye tamamlanacak
+16. mb_enterik (88s) — slayt 2026-12-08'de geldi; mevcut 90 full + 30 practice "sorunlu 0" doğrulandı, 170+120'ye tamamlanacak
+17. mb_rickettsia (49s) — slayt 2026-12-08'de geldi, sıfırdan
+18. mb_borrelia (61s) — slayt 2026-12-08'de geldi, sıfırdan
+
+### Her deste için döngü
+1. Tek ajan başlat (şablon aşağıda), bitmesini bekle.
+2. `python3 -I bin/chk_proto.py qb/proto/<deste>_part*.json` → "sorunlu 0" doğrula (ajana güvenme, kendin çalıştır).
+3. Soru sayılarını ve cevap harfi dağılımını kontrol et (her harf ~%20).
+4. `python3 -I bin/proto.py <deste>` → `out/SORU_<deste>.pdf`, boyut ≤60 MB.
+5. PDF'i GÖNDERME — kullanıcı "hepsini yap öyle at" dedi: tüm desteler bitince topluca SendUserFile.
+6. DEVAM.md durum tablosunu güncelle → `git add` → commit → push (her deste bitince, kaybı önlemek için).
+
+### Metinli sayfa sayıları (hl için kullanılabilir sayfalar) ve hedefler
+`hl` yalnızca metinli sayfalardan alınabilir. Hedef: **full ≈ 5 × metinli sayfa (üst sınır 170)**,
+**practice ≈ 3,5 × metinli sayfa (üst sınır 120)**. Alt sınır sayfa başına 4 full + 3 practice.
+Kaliteyi korumak için bu sayıların altına düşmek serbest; **şablon/tekrar soru üretmek yasak**.
+
+| deste | sayfa | metinli | full hedef | practice hedef |
+|---|---|---|---|---|
+| mb_kivrik | 80 | 70 | 170 | 120 |
+| mb_kucuk | 47 | 43 | 170 | 120 |
+| mb_nonferm | 47 | 33 | 165 | 115 |
+| mb_anaerop | 66 | 62 | 170 | 120 |
+| an_pankreas | 79 | 64 | 170 | 120 |
+| an_periton | 49 | 32 | 160 | 112 |
+| an_arter | 61 | 51 | 170 | 120 |
+| bk_protein | 114 | 102 | 170 | 120 |
+| fz_salgi | 43 | 40 | 170 | 120 |
+| fz_emilim | 45 | 36 | 170 | 120 |
+| fz_sindirim | 42 | 36 | 170 | 120 |
+| fz_beslenme | 33 | 31 | 155 | 108 |
+| mb_chlamydia | 50 | 48 | 170 | 120 |
+| mb_salmonella | 60 | 54 | 170 | 120 |
+| mb_enterik | 88 | 72 | 170 | 120 |
+| mb_rickettsia | 49 | 40 | 170 | 120 |
+| mb_borrelia | 61 | 57 | 170 | 120 |
+
+Slayt kelime önbellekleri (`idx/slwords/`) 17 deste için hazırlandı — doğrulama hızlı çalışır.
+
+### Ek kaynaklar — her ajana VERİLECEK
+Depoda `src/proto_*.txt` altında, önceki kitabın metni olarak ~2000 adet **cevaplı, slayt sayfasına eşlenmiş**
+ÖSYM TUS / fakülte sorusu duruyor ("Doğru cevap: X" ve "Akılda kalsın (slayttan)" satırlarıyla).
+İlgili olanların HEPSİ taranıp slaytla doğrulanarak kullanılmalı (`tag:"tus"` veya `tag:"fakulte"`).
+Deste → kaynak eşleşmesi:
+
+| deste | kaynak dosya(lar) | soru |
+|---|---|---|
+| an_periton | `proto_peri_ton_99_soru.txt` | 95 |
+| an_pankreas | `proto_pankreas_ve_dalak_58_soru.txt` | 57 |
+| an_arter | `proto_arterler_ve_portal_si_stem_107_soru.txt` | 106 |
+| fz_salgi / fz_emilim / fz_sindirim / fz_beslenme | `proto_gi_s_fi_zyoloji_si_152_soru.txt`, `proto_gi_s_bi_yoki_myasi_si_ndi_ri_m_emi_li_m_.txt` | 147 + 7 |
+| bk_protein | `proto_protei_n_ve_ami_noasi_t_metaboli_zmasi_b.txt` | 18 |
+| mikrobiyoloji desteleri | `proto_genel_mi_krobi_yoloji_bakteri_vi_rus_par.txt`, `proto_i_mmunoloji_mi_krobi_yoloji_11_soru.txt`, `qb/mb_final.json` | 31 + 10 |
+| hepsi | `qb/all_tt.json` (1273 ÖSYM TUS), `qb/bank_cand.json` | — |
+
+Kural: kaynaktan alınan sorunun cevabı **slaytta doğrulanamıyorsa KULLANILMAZ**. Alınan soru şık metni ve
+sırası değiştirilmeden eklenir, `src` alanına yıl/kaynak yazılır.
+
+### Google Drive — fakülte çıkmış sınavları (indirilecek)
+Kullanıcının "Çıkmış Sorular" arşivi (`1-3QM--mfy42xXK6NJrS9bNcjWXhZA7yO`) haritalandı; her yılın **3. kurulu GİS**:
+- 24/25 `Kurul 3 - 20.12.24.pdf` → `1tbmENH_OJux5zfcD-0gyZYRd4s2qsxXp`
+- 23/24 `3-Sindirim Sistemi.pdf` → `1nMExkUySxMipIcWcG-asWo9QzX0EQmBO`
+- 22/23 `Kurul-3 GİS.docx` → `1THtnxtrBG1EM_aEA8ikX_uRcPEja98ID`
+- 21/22 `GİS.pdf` → `1qFen0PB1D_cERCYUqQZ-d9KxIj9Xpnfv`
+İkincil (GİS içeren final/bütünleme): 23/24 Final `1fT_pw-g1d8lUA8gNFhCvzkAXAXMm_ATw`, Bütünleme `1hGcBJPJGBsaLmEEX_SoIoHrbGAcAD5l4`;
+22/23 Final `1XFZfT7uEuarwxsA7BuvOmcEDWuHclMGx`, Bütünleme `18x2j6Q50_cOOV2fbCa4bUhZxxvkxVa8B`, cevap anahtarı `1BCar9JLgK4rSIXQJqeRTEl4d5dMK5OLi`;
+21/22 FİNAL `1l6jhlnyYS7kGIQ9oKoN7ZBauenQ-TPJg`, BÜTÜNLEME `1ISm_bYe-XZHGXlIQ_BsTWp0Sd2HRg04M`.
+Not: PDF'ler büyük; `download_file_content` base64 döndürdüğü için bağlamı şişirir —
+`mcp__Google_Drive__read_file_content` ile metin alınıp alt ajan içinde `src/fak_*.txt` olarak diske yazılmalı.
+
+### Ajan prompt şablonu
+`qb/proto/mbN_part1.json` (full) ve `mbN_part4.json` (practice) biçim/kalite referansı olarak verilir.
+Hedef: **≥170 full (part1–3, dosya başına ≤60) + ≥120 practice (part4–5)**.
+Mutlak kurallar: `hl` slayt metninden BİREBİR (OCR hataları dahil); metni olmayan sayfa `hl` için kullanılmaz;
+cevaplar A–E dengeli; aynı bilgiden en fazla 2 soru; metni olan tüm sayfalar kapsanır; artan `p` sırası;
+olumsuz kökler büyük harf (YANLIŞTIR/DEĞİLDİR/YER ALMAZ); slayt dışı bilgi yok; her dosya "sorunlu 0" olana kadar düzeltilir.
+Ajan PDF üretmez, git işlemi yapmaz.
+
+## Sonraki (slayt bekleyen) işler
+- Eski desteleri 170+120'ye tamamla: mb_ozet (112/40), mb_enterik (90/30), mb_sporlu (150/78), mb_lab (150/100 tamam).
+- Slaytı eksik desteler için kullanıcıdan PDF iste: fz_yapi, fz_motilite, bk_lipit, hi_bagirsak, mb_ozet, mb_enterik, mb_lab, mb_sporlu, mb_rickettsia, mb_borrelia.
+
+## Mevcut slaytlar (slides/, 16 adet)
+an_arter 61s, an_pankreas 79s, an_periton 49s, bk_protein 114s, fz_beslenme 33s, fz_emilim 45s,
+fz_salgi 43s, fz_sindirim 42s, mb_anaerob_gn 57s, mb_anaerop 66s, mb_chlamydia 50s, mb_kivrik 80s,
+mb_kucuk 47s, mb_neisseria 56s, mb_nonferm 47s, mb_salmonella 60s
+
+## GÜNCEL DURUM — 8 Aralık 2026, 22:20
+
+### Bitmiş kitaplar (out/)
+| deste | full | deneme | sayfa | boyut |
+|---|---|---|---|---|
+| mb_neisseria | 177 | 123 | 79 | 41.9 MB (gönderildi) |
+| mb_anaerob_gn | 174 | 120 | 76 | 33.7 MB |
+| mb_chlamydia | 170 | 172 | 80 | 44.0 MB |
+| mb_rickettsia | 170 | 101 | 59 | 30.5 MB |
+| mb_borrelia | 170 | 107 | 59 | 37.3 MB |
+
+### Hazır soru bankası aktarımı (YENİ — en verimli yol)
+Kullanıcı 2836 soruluk hazır Meditus tarzı bankayı yükledi → `src/bank_meditus.md`
+(slayt metinleri: `src/bank_slayt_metinleri.md`).
+Aktarım: `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm adı>"`
+Script her soru için slides/txt içinden birebir `hl` + doğru `p` bulur, `slss.locate` ile
+doğrular, doğrulanmayanı atar. Çıktı `qb/proto/<deste>_bank*.json`. 1009 soru aktarıldı, sorunlu 0.
+Bölüm→deste eşlemesi: Peritoneum→an_periton, Karın Arterleri ve Portal Dolaşım→an_arter,
+Pankreas ve Dalak→an_pankreas, Salgı İşlevleri→fz_salgi, GİS'te Emilim→fz_emilim,
+Beslenmenin Düzenlenmesi ve Kusma→fz_beslenme, Chlamydia ve Mycoplasma→mb_chlamydia,
+Rickettsia ve Nocardia→mb_rickettsia, Borrelia ve Leptospira→mb_borrelia.
+
+### Tespitler
+- `slides/fz_sindirim.pdf` = salgı işlevleri destesinin KOPYASI. Gerçek "GİS'te Sindirim"
+  slaytı yok; fz_sindirim_part1.json'daki 12 soru yanlış desteye yazılmış.
+- Bankanın şu bölümleri için slayt PDF'i YOK (≈1800 soru beklemede): Ağız ve Tükürük Bezleri,
+  Ağız, Tükürük Bezleri ve Tonsilla, Dil ve Diş, Dişler, Pharynx ve Oesophagus, Pharynx,
+  Oesophagus, Karın Kasları ve İnguinal Kanal, Mide, Karaciğer ve Safra Yolları, Bağırsaklar,
+  Histoloji (2 bölüm), GİS Yapı ve Organizasyon, GİS Motilitesi, GİS'te Sindirim,
+  Karbonhidrat Metabolizması. PDF yüklenirse bank2proto ile dakikalar içinde girer.
+- Yüklenen Meditus Fizyoloji-Histoloji kitabı PDF'i OCR'ı bozuk + iki sütun karışık;
+  otomatik soru çıkarımı güvenilir değil, kullanılmadı.
+- Diğer repolar (tus-gis-sorular, tus-notlar, tus-tools, portfolio) boş — sadece README.
+
+### Token tasarrufu
+- `a/.claude/skills_pasif/`: 25 kullanılmayan beceri oraya taşındı (sistem promptu küçüldü).
+- `tus-gis/CLAUDE.md`: kısa kurallar, DEVAM.md okumaya gerek bırakmaz.
+- `bin/durum.py`: tüm destelerin durumu tek komut.
+
+### Sıra (tek ajan)
+mb_kivrik (çalışıyor) → mb_kucuk → mb_nonferm (sil+yeniden) → mb_anaerop → an_pankreas →
+an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenme →
+mb_salmonella/mb_enterik takviye. Anatomi+fizyoloji destelerinde bank tohumu (44-49 soru) hazır.
+
+## KESİNTİ — 9 Aralık 2026, 5 saatlik limit (reset 01:50 UTC)
+Kaldığı yer: `mb_kivrik`. part1.json yazıldı (60 full, sorunlu 0, commit'li).
+Kalan: part2–part5 (toplam hedef 170 full + 120 practice), slayt 17-80 aralığı.
+Limit açılınca ajana SendMessage ile devam ettir (yeni ajan açma, agentId oturumda kayıtlı);
+ajan ölmüşse aynı istemle yeni ajan aç ve part2'den başlat.
+Sonra sıra: mb_kucuk → mb_nonferm (dosyalar silindi, sıfırdan) → mb_anaerop → an_pankreas →
+an_periton → an_arter → bk_protein → fz_salgi → fz_emilim → fz_beslenme → mb_salmonella/mb_enterik takviye.
+
+Kurulanlar: caveman Claude Code eklentisi (user scope, /caveman modları yeni oturumda aktif);
+ui-ux-pro-max becerisi `.claude/skills_pasif/` içinde (pasif).
+
+## GÜNCEL — 9 Aralık 2026 (model: opus-4.8)
+- mb_kivrik BİTTİ: 290 soru (170 full + 120 practice), sorunlu 0, PDF 39.4 MB.
+- mb_kucuk ajanı ÇALIŞIYOR (sıfırdan, 47 slayt, banka bölümü yok).
+- Token tasarrufu: slayt-soru-pdf-meditus (25KB) + github-beceri-kutuphanesi (49KB) skilleri
+  pasife taşındı → her oturum 74KB prompt tasarrufu. tus-gis/.claude/settings.json izin listesi (prompt yok).
+- Biten kitaplar out/: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrelia, mb_kivrik.
+- Sıra: mb_kucuk → mb_nonferm (sıfırdan) → mb_anaerop → an_pankreas → an_periton → an_arter →
+  bk_protein → fz_salgi → fz_emilim → fz_beslenme → mb_salmonella/mb_enterik takviye.
+- PDF'ler SONDA hep birlikte gönderilecek ("hepsini yap öyle at").
+
+## 9 Aralık 2026 ~05:30 — 5 paralel ajan (kullanıcı istedi)
+Drive klasörü 1uoi-2mAL2keljzY45xvFBFYFmJxGb2Qh: tüm slaytlar orada (UNLISTED, curl drive.usercontent.google.com ile iner; ortam "TUS GİS (Drive indirme)").
+13 yeni deste eklendi (an_agiz/dil/pharynx/karin/mide/karaciger/bagirsak, bk_karb, hi_tukpank/sindirim/ozmide/kcsafra/gelisim) + slaytı gelen fz_yapi, fz_motilite, mb_lab, mb_sporlu, bk_lipit(yeni 245 s).
+Ajan talimatı: bin/AJAN.md. Gruplar: [mb_kucuk,mb_nonferm,mb_anaerop] [bk_protein,bk_lipit,mbB,mbC,mbA] [an_pankreas..an_bagirsak] [fz_*] [hi_*].
+Hedef her deste ≥170 full + ≥120 practice. Kesilirse: aynı gruplarla yeni ajan, AJAN.md'yi uygulasın (mevcutları sayıp eksiği yazar).
+Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrelia, mb_kivrik. Diğerleri derleniyor/ajan bekliyor.

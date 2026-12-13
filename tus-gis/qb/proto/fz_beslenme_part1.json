@@ -1,640 +1,1177 @@
 [
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Beslenmenin düzenlenmesi slaytında 'yiyeceklere karşı duyulan bilinçli istek, yemek arzusu' olarak tanımlanan kavram hangisidir?",
-  "o": [
-   "İştah",
-   "Açlık",
-   "Hedonik ödül",
-   "Gastrointestinal dolgunluk",
-   "Tokluk"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 3'te **iştah**, yiyeceklere karşı duyulan bilinçli bir istek olarak tanımlanır ve 'yemek arzusu' olarak da kabul edilebileceği belirtilir. Açlık ise midedeki ritmik kasılmalar, huzursuzluk gibi fizyolojik etkilerle ilişkili, kişiyi besin aramaya yönelten bir durumdur. Yani açlık daha çok fizyolojik bir dürtü, iştah ise bilinçli bir istektir.",
-  "x": {
-   "B": "Açlık; mide ritmik kasılmaları ve huzursuzlukla ilişkili fizyolojik durumdur, 'bilinçli istek' tanımı iştaha aittir.",
-   "C": "Hedonik mekanizmalar ödülle yönetilen besin alımı düzenleyicisidir; bir tanım olarak 'bilinçli istek' değildir.",
-   "D": "GİS dolgunluğu kısa süreli düzenlemede beslenmeyi baskılayan bir sinyaldir.",
-   "E": "Tokluk; besin isteği karşılandıktan sonra doğan duygudur, istek değil isteğin sonlanmasıdır."
-  },
-  "p": 3,
-  "hl": "İştah, yiyeceklere karşı duyulan bilinçli bir istek olarak",
-  "akilda": "Açlık = fizyolojik dürtü (mide kasılmaları, huzursuzluk, besin arama). İştah = bilinçli istek / yemek arzusu. Tokluk = istek karşılanınca doğan his.",
-  "trap": "Açlık ve iştah günlük dilde eş anlamlı kullanılır; slayt ikisini ayırır. 'Bilinçli' kelimesi iştahı gösterir."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Midedeki ritmik kasılmalar ve huzursuzluk gibi fizyolojik etkilerle ilişkili olup kişiyi uygun bir besin kaynağı aramaya yönelten durum aşağıdakilerden hangisidir?",
-  "o": [
-   "Açlık hissi",
-   "İştah",
-   "Bulantı",
-   "Öğürme",
-   "Tokluk duygusu"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 3'e göre **açlık hissi**, midedeki ritmik kasılmalar ve huzursuzluk gibi birçok fizyolojik etki ile ilişkilidir ve kişiyi uygun bir besin kaynağı aramaya yöneltir. Açlık ve tokluk, günlük beslenme alışkanlıklarını belirleyen iki temel durumdur.",
-  "x": {
-   "B": "İştah bilinçli bir istek/yemek arzusudur; mide kasılmalarıyla tanımlanmaz.",
-   "C": "Bulantı slaytta bu tanım için kullanılmamıştır; besin aramaya değil kaçınmaya yöneltir.",
-   "D": "Öğürme kusmanın başlangıç hareketidir; besin aramayla ilgisi yoktur.",
-   "E": "Tokluk besin isteği karşılandıktan sonra doğar; besin aramaya yöneltmez."
-  },
-  "p": 3,
-  "hl": "huzursuzluk gibi birçok fizyolojik etkiler ile ilişkilidir",
-  "akilda": "Açlık: mide ritmik kasılmaları + huzursuzluk → besin arama davranışı.",
-  "trap": "Mide kasılmasını gören öğrenci motiliteyle ilgili bir refleks (öğürme) seçebilir; buradaki kasılmalar açlık kasılmalarıdır."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Besin isteğinin karşılanmasından sonra ortaya çıkan duygu hangisidir?",
-  "o": [
-   "Açlık",
-   "Hedonik istek",
-   "Tokluk duygusu",
-   "İştah",
-   "Huzursuzluk"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 3'ün son maddesi: 'Besin isteğinin karşılanmasından sonra, **tokluk duygusu** doğar.' Açlık ve tokluk günlük beslenme alışkanlıklarını belirleyen karşıt durumlardır.",
-  "x": {
-   "A": "Açlık, besin isteğinin karşılanmasından önce görülür.",
-   "B": "Hedonik mekanizmalar ödül temellidir; isteğin karşılanmasıyla doğan his değildir.",
-   "D": "İştah, istek aşamasıdır; karşılanınca sona erer.",
-   "E": "Huzursuzluk açlığa eşlik eden fizyolojik bulgudur."
-  },
-  "p": 3,
-  "hl": "Besin isteğinin karşılanmasından sonra, tokluk duygusu doğar.",
-  "akilda": "Açlık → iştah/besin arama → yeme → tokluk."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Besin alımının düzenlenmesinde homeostatik kontrolde hangi mekanizma rol alır?",
-  "o": [
-   "Pozitif geribildirim",
-   "Öğrenilmiş davranış",
-   "Ödül sistemi",
-   "Negatif geribildirim",
-   "İleri besleme (feed-forward) refleksi"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 4'e göre besin alımı **homeostatik** ve **hedonik** mekanizmalarla düzenlenir. Homeostatik kontrolde **negatif geribildirim** kontrol mekanizması rol alır: enerji depoları/besin düzeyi azaldıkça yeme artar, arttıkça azalır. Hedonik mekanizmalar ise **ödülle** yönetilir.",
-  "x": {
-   "A": "Pozitif geribildirim değişimi büyütür; besin alımını dengeye getirmez.",
-   "B": "Öğrenilmiş davranışlar yemek yemenin başlatılmasında rol alan etmenlerdendir, homeostatik kontrol mekanizması değildir.",
-   "C": "Ödül, hedonik mekanizmanın temelidir.",
-   "E": "Slaytta homeostatik kontrol için ileri besleme ifadesi geçmez."
-  },
-  "p": 4,
-  "hl": "1. Homeostatik kontrol ; negatif geribildirim kontrol mekanizması rol alır.",
-  "akilda": "Homeostatik = negatif geribildirim; Hedonik = ödül.",
-  "trap": "'Ödül' ve 'geribildirim' eşleşmesini ters çeviren şıklara dikkat."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Besin alımını düzenleyen hedonik mekanizmalar slaytta neyle yönetilir olarak tanımlanmıştır?",
-  "o": [
-   "Ödülle",
-   "Kan glikoz düzeyiyle",
-   "Leptin düzeyiyle",
-   "Negatif geribildirimle",
-   "Vagal gerilme sinyalleriyle"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 4: Besin alımının düzenlenmesi homeostatik ve hedonik mekanizmalarla ilgilidir; **hedonik mekanizmalar ödülle yönetilir**. Lezzetli bir yiyeceği tokken bile yemek hedonik kontrolün örneğidir.",
-  "x": {
-   "B": "Kan glikozu glikostatik teori ile uzun süreli homeostatik düzenlemeye aittir.",
-   "C": "Leptin yağ dokusundan gelen uzun süreli homeostatik sinyaldir.",
-   "D": "Negatif geribildirim homeostatik kontrolün mekanizmasıdır.",
-   "E": "Vagal gerilme sinyalleri GİS dolgunluğunun kısa süreli homeostatik sinyalidir."
-  },
-  "p": 4,
-  "hl": "2. Hedonik mekanizmalar ; ödülle yönetilir.",
-  "akilda": "Hedonik = haz/ödül; homeostatik = enerji dengesi + negatif geribildirim."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Slaytta yemek yemenin başlatılmasında rol oynayan etmenler arasında sayılmayan hangisidir?",
-  "o": [
-   "Öğrenilmiş davranışlar",
-   "Sosyal ortam ve çevre değişiklikleri",
-   "Vücut sıcaklığının artması",
-   "Besinlerin görünümü, kokusu, lezzeti",
-   "Psikolojik etkiler"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 4'te yemek yemenin başlatılmasında rol oynayan etmenler: öğrenilmiş davranışlar, vücuttan gelen uyarılar, besinlerin görünümü/kokusu/lezzeti, psikolojik etkiler, sosyal ortam ve çevre değişiklikleri. **Vücut sıcaklığının artması** ise slayt 19'a göre tersine **daha az yeme eğilimi** yaratır; başlatıcı etmen değildir.",
-  "x": {
-   "A": "Öğrenilmiş davranışlar listenin ilk maddesidir.",
-   "B": "Sosyal ortam ve çevre değişiklikleri listenin son maddesidir.",
-   "D": "Görünüm, koku ve lezzet listede birlikte verilmiştir.",
-   "E": "Psikolojik etkiler listede yer alır."
-  },
-  "p": 4,
-  "hl": "- besinlerin görünümü, kokusu, lezzeti",
-  "akilda": "Yemeyi başlatanlar: öğrenme, vücut uyarıları, duyusal özellikler, psikoloji, sosyal ortam. Sıcak → az yeme; soğuk → çok yeme.",
-  "trap": "Olumsuz kök: 'sayılmayan'. Vücut sıcaklığı uzun süreli düzenlemede geçer ama sıcağa maruz kalma yemeyi azaltır."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Hipotalamusta açlık merkezi hangi bölgede bulunur?",
-  "o": [
-   "Supraoptik çekirdek",
-   "Ventromedyal çekirdek",
-   "Area postrema",
-   "Lateral çekirdek bölgesi",
-   "Suprakiazmatik çekirdek"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 5: İştahın düzenlenmesi ve enerji homeostazında rol oynayan temel yapı hipotalamustur. **Açlık merkezi lateral çekirdek bölgesinde**, tokluk merkezi ventromedyal çekirdek bölgesinde bulunur.",
-  "x": {
-   "A": "Supraoptik çekirdek vazopressin (ADH) salgılar.",
-   "B": "Ventromedyal çekirdek tokluk merkezidir.",
-   "C": "Area postrema kusma refleksinin başlatılmasında görev alan beyin sapı bölgesidir.",
-   "E": "Suprakiazmatik çekirdek sirkadiyen ritmi düzenler."
-  },
-  "p": 5,
-  "hl": "Açlık merkezi; lateral çekirdek bölgesinde",
-  "akilda": "Lateral = Lokanta (açlık); VentroMedyal = tokluk (VMN hasarı → obezite).",
-  "trap": "Lateral ve ventromedyal yerleri sıkça ters sorulur."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Tokluk merkezinin yerleştiği hipotalamik bölge aşağıdakilerden hangisidir?",
-  "o": [
-   "Lateral çekirdek bölgesi",
-   "Paraventriküler çekirdek",
-   "Nükleus traktus solitarius",
-   "Mamiller cisim",
-   "Ventromedyal çekirdek bölgesi"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 5'e göre **tokluk merkezi ventromedyal çekirdek bölgesinde** bulunur; açlık merkezi ise lateral çekirdek bölgesindedir.",
-  "x": {
-   "A": "Lateral çekirdek açlık merkezidir.",
-   "B": "Paraventriküler çekirdek slaytta tokluk merkezi olarak verilmemiştir.",
-   "C": "NTS beyin sapındadır; kusma refleksinin başlatılmasında görev alır.",
-   "D": "Mamiller cisim beslenme refleksleri (yalama, yutma) ile ilişkilidir; tokluk merkezi değildir."
-  },
-  "p": 5,
-  "hl": "Tokluk merkezi; ventromedyal çekirdek bölgesinde",
-  "akilda": "VMN = tokluk; hasarı aşırı yeme ve obezite yapar.",
-  "trap": "NTS vagal duyusal sinyallerin ulaştığı yerdir ama 'merkez' olarak slayt hipotalamusu gösterir."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "İştahın düzenlenmesi ve enerji homeostazında rol oynayan temel yapı hangisidir?",
-  "o": [
-   "Serebellum",
-   "Hipokampus",
-   "Medulla oblongata",
-   "Talamus",
-   "Hipotalamus"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 5: İştahın düzenlenmesi ve enerji homeostazında rol oynayan temel yapı **hipotalamustur**. Açlık merkezi lateral, tokluk merkezi ventromedyal çekirdek bölgesindedir.",
-  "x": {
-   "A": "Serebellum motor koordinasyondan sorumludur.",
-   "B": "Hipokampus bellekle ilişkilidir.",
-   "C": "Medulla (ventrolateral) kusma merkezini barındırır; iştahın temel merkezi değildir.",
-   "D": "Talamus duyusal aktarım istasyonudur."
-  },
-  "p": 5,
-  "hl": "homeostazında rol oynayan temel",
-  "akilda": "İştah/enerji dengesi = hipotalamus; kusma = medulla.",
-  "trap": "Medulla kusma ile karıştırılabilir."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Aşırı miktarda ve hızlı yemek yiyen aç bir kişinin yeterli miktarda yedikten sonra yemeyi durdurmasını sağlayan düzenleme hangisidir?",
-  "o": [
-   "Beslenmenin kısa süreli düzenlenmesi",
-   "Vücut sıcaklığına bağlı düzenleme",
-   "Hedonik ödül düzenlemesi",
-   "Lipostatik düzenleme",
-   "Beslenmenin uzun süreli düzenlenmesi"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 6'da bu soru sorulur, slayt 7-8 cevaplar: **kısa süreli düzenleme**, öğünlerde aşırı yemeyi önlemekle ilgilidir ve hızlı geribildirim sinyalleri (GİS dolgunluğu, GİS hormonları, ağızdaki reseptörler) ile çalışır.",
-  "x": {
-   "B": "Vücut sıcaklığı uzun süreli düzenleme faktörüdür.",
-   "C": "Hedonik mekanizma ödülle yönetilir; yemeyi durdurmaktan çok sürdürmeyi destekler.",
-   "D": "Lipostatik teori uzun süreli düzenlemenin bir parçasıdır.",
-   "E": "Uzun süreli düzenleme enerji depolarını uzun süre korumakla ilgilidir; tek öğünü durdurmaz."
-  },
-  "p": 6,
-  "hl": "aç bir insanda, yeterli miktarda yedikten",
-  "akilda": "Öğünü durduran = kısa süreli (dolgunluk, CCK, PYY, GLP-1, ağız reseptörleri)."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Beslenmenin kısa süreli düzenlenmesi temel olarak neyle ilgilidir?",
-  "o": [
-   "Öğünlerde aşırı yemeyi önlemek",
-   "Vücut enerji depolarının normal miktarını uzun süre korumak",
-   "Yağ dokusundan leptin salınımını artırmak",
-   "Kan aminoasit düzeyini normale döndürmek",
-   "Soğukta metabolizma hızını artırmak"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 7: Beslenme miktarı iki şekilde düzenlenir. **Kısa süreli düzenleme öğünlerde aşırı yemeyi önlemekle** ilgilidir; uzun süreli düzenleme ise vücut enerji depolarının normal miktarını uzun süre korumakla ilgilidir.",
-  "x": {
-   "B": "Bu uzun süreli düzenlemenin tanımıdır.",
-   "C": "Leptin uzun süreli düzenlemedeki yağ dokusu sinyalidir.",
-   "D": "Aminostatik teori uzun süreli düzenlemededir.",
-   "E": "Soğukta beslenme artışı uzun süreli düzenlemede vücut sıcaklığı etkisidir."
-  },
-  "p": 7,
-  "hl": "Öğünlerde aşırı yemeyi",
-  "akilda": "Kısa = öğün; uzun = depo.",
-  "trap": "İki tanım yan yana verildiği için yer değiştirilerek sorulur."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Vücut enerji depolarının normal miktarını uzun süre korumakla ilgili düzenleme hangisidir?",
-  "o": [
-   "Gastrointestinal dolgunluk",
-   "CCK aracılı tokluk",
-   "Ağız reseptörleriyle ölçüm",
-   "Uzun süreli düzenleme",
-   "Kısa süreli düzenleme"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 7'ye göre **uzun süreli düzenleme**, vücut enerji depolarının normal miktarını uzun süre korumakla ilgilidir. Bileşenleri (slayt 17): glikoz-aminoasit-lipit etkisi, vücut sıcaklığı ve yağ dokusundan kaynaklanan geribildirim sinyalleri (leptin).",
-  "x": {
-   "A": "GİS dolgunluğu kısa süreli düzenlemede vagal sinyaldir.",
-   "B": "CCK'nın etkisi kısa sürelidir, yemek esnasında aşırı yemeyi önler.",
-   "C": "Ağız reseptörleri kısa süreli düzenleme sinyalidir ve etkisi çok kısadır.",
-   "E": "Kısa süreli düzenleme öğünlerde aşırı yemeyi önler."
-  },
-  "p": 7,
-  "hl": "miktarını uzun süre korumakla ilgilidir.",
-  "akilda": "Depoyu koruyan = uzun süreli (besin düzeyleri, sıcaklık, leptin)."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Kişinin aşırı miktarda yememesi için işlev gören hızlı geribildirim sinyalleri arasında slaytta sayılan hangisidir?",
-  "o": [
-   "Lipostatik sinyaller",
-   "Kan aminoasit yoğunluğu",
-   "Ağızdaki reseptörler",
-   "Vücut sıcaklığı",
-   "Leptin"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 8: Kısa süreli düzenlemede hızlı geribildirim sinyalleri: (1) gastrointestinal dolgunluk, (2) gastrointestinal hormonal faktörler, (3) **ağızdaki reseptörler**. Diğer şıklar uzun süreli düzenlemeye aittir.",
-  "x": {
-   "A": "Lipostatik teori uzun süreli düzenlemededir.",
-   "B": "Aminostatik teori uzun süreli düzenlemededir.",
-   "D": "Vücut sıcaklığı uzun süreli düzenleme faktörüdür.",
-   "E": "Leptin yağ dokusundan kaynaklanan uzun süreli geribildirim sinyalidir."
-  },
-  "p": 8,
-  "hl": "3. Ağızdaki reseptörler",
-  "akilda": "Kısa süreli 3'lü: Dolgunluk – Hormon – Ağız."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Beslenmenin kısa süreli düzenlenmesinde hızlı geribildirim sinyali olarak sayılmayan hangisidir?",
-  "o": [
-   "Gastrointestinal hormonal faktörler",
-   "Yağ dokusu geribildirim sinyalleri",
-   "Mide ve duodenum gerilmesi",
-   "Gastrointestinal dolgunluk",
-   "Ağızdaki reseptörler"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 8'de kısa süreli düzenlemenin üç hızlı sinyali: GİS dolgunluğu, GİS hormonal faktörleri ve ağızdaki reseptörler. **Yağ dokusundan kaynaklanan geribildirim sinyalleri** (leptin) slayt 17'de uzun süreli düzenlemede yer alır.",
-  "x": {
-   "A": "GİS hormonal faktörler (CCK, PYY, GLP-1) 2. maddedir.",
-   "C": "Mide-duodenum gerilmesi GİS dolgunluğunun mekanizmasıdır (vagal sinyal).",
-   "D": "GİS dolgunluğu listenin 1. maddesidir.",
-   "E": "Ağızdaki reseptörler 3. maddedir."
-  },
-  "p": 8,
-  "hl": "1. Gastrointestinal dolgunluk",
-  "akilda": "Leptin = uzun süreli; diğerleri kısa süreli.",
-  "trap": "Olumsuz kök; 'mide gerilmesi' şıkkı dolgunluğun kendisidir, doğru kabul edilir."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Mide ve duodenum gerildiğinde beslenme merkezini geçici olarak baskılayan sinyaller hangi yolla iletilir?",
-  "o": [
-   "Splanknik sempatik lifler",
-   "Frenik sinir",
-   "Glossofaringeal sinir",
-   "Kan yoluyla leptin",
-   "Vagus siniri"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 9: GİS dolgunluğu beslenmeyi baskılar. Mide ve duodenum gerildiği zaman **vagus yoluyla** gerilme sinyalleri beslenme merkezini geçici olarak baskılar, böylece yeme isteği azalır.",
-  "x": {
-   "A": "Sempatik splanknik lifler slaytta gerilme sinyalinin yolu olarak verilmez.",
-   "B": "Frenik sinir diyaframı innerve eder.",
-   "C": "Glossofaringeal sinir orofaringeal duyuyu taşır.",
-   "D": "Leptin yağ dokusundan kana verilen uzun süreli sinyaldir."
-  },
-  "p": 9,
-  "hl": "Mide ve duodenum gerildiği zaman, vagus yoluyla",
-  "akilda": "Gerilme → vagus → beslenme merkezi geçici baskılanır."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Gastrointestinal dolgunluğun beslenme merkezi üzerindeki etkisi slayta göre nasıldır?",
-  "o": [
-   "Etkisizdir",
-   "Uyarır",
-   "Kalıcı olarak baskılar",
-   "Önce uyarır sonra baskılar",
-   "Geçici olarak baskılar"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 9'a göre gerilme sinyalleri vagus yoluyla beslenme merkezini **geçici olarak baskılar**, böylece yeme isteği azalır. Bu nedenle kısa süreli düzenleme mekanizmasıdır.",
-  "x": {
-   "A": "Dolgunluk beslenmeyi baskılayan etkin bir sinyaldir.",
-   "B": "Dolgunluk beslenmeyi uyarmaz, baskılar.",
-   "C": "'Kalıcı' ifadesi yanlıştır; etki geçicidir.",
-   "D": "Slaytta iki fazlı bir etki tanımlanmaz."
-  },
-  "p": 9,
-  "hl": "baskılar, böylece yeme isteği azalır.",
-  "akilda": "Dolgunluk = geçici baskı (kısa süreli düzenleme).",
-  "trap": "'Geçici' kelimesi kısa süreli düzenlemenin anahtarıdır."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Mide-bağırsak kanalı hiç dolmadığı halde ağızdan önemli miktarda besin geçince açlığın azalması hangi mekanizmayla açıklanır?",
-  "o": [
-   "Leptin artışı",
-   "Glikostatik etki",
-   "Ağızdaki reseptörlerin besin miktarını ölçmesi",
-   "CCK salınımı",
-   "Mide gerilmesi"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 16: Ağızdan önemli miktarda besin geçtikten sonra açlık derecesi azalır; bu etki **GİS hiç dolmadığı halde** ortaya çıkar. Çiğneme, tükürük, yutma ve tat gibi oral etkenler besinin miktarını ölçer ve belirli miktar geçtikten sonra hipotalamustaki beslenme merkezini baskılar.",
-  "x": {
-   "A": "Leptin yağ depolarına bağlı uzun süreli sinyaldir.",
-   "B": "Glikostatik etki kan glikozuna bağlı uzun süreli düzenlemedir.",
-   "D": "CCK duodenuma giren yağlı içeriğe yanıt olarak salınır; GİS dolmamışsa söz konusu değildir.",
-   "E": "Mide gerilmesi GİS dolgunluğu demektir; burada GİS dolmamıştır."
-  },
-  "p": 16,
-  "hl": "• Ağızdan önemli miktarda besin geçtikten sonra açlık",
-  "akilda": "GİS boşken bile açlık azalıyorsa → ağız reseptörleri (çiğneme, tükürük, yutma, tat).",
-  "trap": "'GİS dolmadığı halde' ifadesi mide gerilmesini ve CCK'yı eler."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Ağızdaki reseptörlerin ölçme mekanizmasının etkinlik süresi hangi mekanizmaya göre oldukça kısadır?",
-  "o": [
-   "Lipostatik etki",
-   "Soğuğa bağlı yeme artışı",
-   "Grelin etkisi",
-   "Gastrointestinal dolgunluk (20-40 dk)",
-   "Leptin etkisi"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 16'nın son maddesi: Bu ölçme mekanizmasının etkinliğinin süresi **gastrointestinal dolgunluğa (20-40 dk)** göre oldukça azdır. Yani ağız reseptörleri en kısa etkili kısa süreli sinyaldir.",
-  "x": {
-   "A": "Lipostatik etki uzun süreli düzenlemededir.",
-   "B": "Soğuk vücut sıcaklığı etkisidir; karşılaştırmada yer almaz.",
-   "C": "Grelin ile süre karşılaştırması slaytta yapılmamıştır.",
-   "E": "Leptin uzun süreli düzenleme sinyalidir; slaytta karşılaştırma yapılmaz."
-  },
-  "p": 16,
-  "hl": "gastrointestinal dolgunluğa (20 - 40 dk) göre oldukça azdır.",
-  "akilda": "Ağız reseptörü etkisi < GİS dolgunluğu (20-40 dk)."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Slayta göre besin ağızdan geçerken miktarını ölçen oral etkenler arasında sayılmayan hangisidir?",
-  "o": [
-   "Çiğneme",
-   "Mide asit salgısı",
-   "Tükürük salgısı",
-   "Tat",
-   "Yutma"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 16: Çiğneme, tükürük salgısı, yutma ve tat gibi oral etkenler besinin ağızdan geçerken miktarını ölçer ve belirli miktar geçince hipotalamik beslenme merkezini baskılar. **Mide asit salgısı** oral bir etken değildir.",
-  "x": {
-   "A": "Çiğneme sayılan oral etkendir.",
-   "C": "Tükürük salgısı sayılan oral etkendir.",
-   "D": "Tat sayılan oral etkendir.",
-   "E": "Yutma sayılan oral etkendir."
-  },
-  "p": 16,
-  "hl": "• Bu nedenle çiğneme, tükürük salgısı, yutma ve tat gibi",
-  "akilda": "Oral ölçüm: çiğneme–tükürük–yutma–tat.",
-  "trap": "Olumsuz kök."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Ağızdaki reseptörler belirli miktar besin geçtikten sonra hangi yapıyı baskılar?",
-  "o": [
-   "Yağ hücrelerinden leptin salınımını",
-   "Hipotalamustaki beslenme merkezini",
-   "Area postremayı",
-   "Mide oksintik hücrelerini",
-   "Medulladaki kusma merkezini"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 16: Oral etkenler besin miktarını ölçer ve belirli bir miktar besin geçtikten sonra **hipotalamustaki beslenme merkezini** baskılar.",
-  "x": {
-   "A": "Leptin salınımı yağ dokusu miktarına bağlıdır.",
-   "C": "Area postrema kusma refleksini başlatan kemoreseptör bölgedir.",
-   "D": "Oksintik hücreler grelin salgılar; ağız reseptörlerinin hedefi değildir.",
-   "E": "Kusma merkezi ventrolateral medulladadır ve beslenmeyle ölçüm ilişkisi yoktur."
-  },
-  "p": 16,
-  "hl": "geçtikten sonra hipotalamustaki beslenme merkezini",
-  "akilda": "Tüm kısa süreli sinyallerin ortak hedefi: hipotalamik beslenme merkezi."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Lezzetli bir tatlıyı tok olduğu halde yemeye devam eden bir kişide besin alımı ağırlıklı olarak hangi mekanizma ile yönetilmektedir?",
-  "o": [
-   "Gastrointestinal dolgunluk",
-   "Homeostatik negatif geribildirim",
-   "Lipostatik mekanizma",
-   "Glikostatik mekanizma",
-   "Hedonik mekanizma"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 4'e göre besin alımı homeostatik ve hedonik mekanizmalarla düzenlenir. Enerji ihtiyacı yokken (tokken) lezzet nedeniyle yemeyi sürdürmek **ödülle yönetilen hedonik mekanizmanın** örneğidir.",
-  "x": {
-   "A": "GİS dolgunluğu yemeyi baskılar, sürdürmez.",
-   "B": "Homeostatik negatif geribildirim tokken yemeyi durdurur.",
-   "C": "Lipostatik teori lipit ürünleri azalınca acıkmayı açıklar.",
-   "D": "Glikostatik teori kan glikozu düşünce acıkmayı açıklar; tok kişide glikoz düşük değildir."
-  },
-  "p": 4,
-  "hl": "homeostatik ve hedonik düzenleyici mekanizmalarla ilgilidir.",
-  "akilda": "Tokken yemek = hedonik (ödül); ihtiyaçtan yemek = homeostatik.",
-  "trap": "Klinik vaka şeklinde sorulur; 'tok olduğu halde' ifadesi homeostatik sinyalleri dışlar."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Hızla büyük miktarda su içerek midesini dolduran bir kişide yeme isteğinin kısa süre azalmasından birincil olarak sorumlu kısa süreli sinyal hangisidir?",
-  "o": [
-   "Leptin",
-   "Gastrointestinal dolgunluk",
-   "Soğuğa maruz kalma",
-   "Aminostatik sinyal",
-   "Grelin artışı"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 9: **Gastrointestinal dolgunluk beslenmeyi baskılar.** Mide gerilince vagus yoluyla gerilme sinyalleri beslenme merkezini geçici olarak baskılar. Su besin içermediği için hormon ve kan düzeyi sinyallerinden çok gerilme ön plandadır.",
-  "x": {
-   "A": "Leptin yağ dokusu miktarına bağlı uzun süreli sinyaldir.",
-   "C": "Soğuk yeme eğilimini artırır.",
-   "D": "Aminostatik sinyal kan aminoasidine bağlıdır; su ile değişmez.",
-   "E": "Grelin iştahı açar ve mide doluyken düşer; artış beklenmez."
-  },
-  "p": 9,
-  "hl": "1. Gastrointestinal dolgunluk beslenmeyi baskılar.",
-  "akilda": "Mekanik gerilme → vagus → geçici tokluk."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Beslenme miktarının düzenlenmesi slayta göre kaç şekilde gerçekleşir?",
-  "o": [
-   "4: oral, gastrik, intestinal ve adipoz",
-   "2: sinirsel ve hormonal",
-   "2: kısa süreli ve uzun süreli",
-   "1: yalnızca hipotalamik",
-   "3: kısa, orta ve uzun süreli"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 7: 'Beslenme miktarının düzenlenmesi **2 şekildedir**': kısa süreli düzenleme (öğünlerde aşırı yemeyi önleme) ve uzun süreli düzenleme (enerji depolarını koruma).",
-  "x": {
-   "A": "Böyle dörtlü bir sınıflama slaytta yoktur.",
-   "B": "Sinirsel/hormonal ayrımı slaytın sınıflandırması değildir.",
-   "D": "Hipotalamus merkezdir ama düzenleme iki zaman ölçeğinde verilir.",
-   "E": "Orta süreli bir düzenleme slaytta yoktur."
-  },
-  "p": 7,
-  "hl": "Beslenme miktarının düzenlenmesi 2 şekildedir;",
-  "akilda": "2 düzenleme: kısa (öğün) + uzun (depo)."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Slayta göre günlük beslenme alışkanlıklarını belirleyen iki durum hangisidir?",
-  "o": [
-   "İştah ve bulantı",
-   "Açlık ve tokluk",
-   "Çiğneme ve yutma",
-   "Glikoz ve insülin",
-   "Leptin ve grelin"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 3'ün ilk maddesi: **Açlık ve tokluk**, günlük beslenme alışkanlıklarını belirleyen durumlardır.",
-  "x": {
-   "A": "Bulantı beslenme alışkanlığını belirleyen durum olarak verilmez.",
-   "C": "Çiğneme/yutma ağızdaki ölçüm etkenleridir.",
-   "D": "Glikoz/insülin metabolik sinyallerdir, 'durum' olarak sunulmaz.",
-   "E": "Leptin/grelin hormonlardır; slaytta bu cümlede geçmez."
-  },
-  "p": 3,
-  "hl": "• Açlık ve tokluk, günlük beslenme alışkanlıklarını",
-  "akilda": "Açlık ↔ tokluk = günlük beslenme döngüsü."
- },
- {
-  "deck": "fz_beslenme",
-  "sec": "full",
-  "stem": "Kısa süreli düzenlemede kişinin aşırı miktarda yememesi için işlev yapan sinyallerin ortak özelliği nedir?",
-  "o": [
-   "Kan besin düzeyine bağlı olmaları",
-   "Yalnızca hormonal olmaları",
-   "Pozitif geribildirimle çalışmaları",
-   "Hızlı geri bildirim sinyalleri olmaları",
-   "Yağ dokusu kaynaklı olmaları"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt 8: Kişinin aşırı miktarda yememesi için işlev yapan **hızlı geri bildirim sinyal çeşitleri**: GİS dolgunluğu, GİS hormonal faktörleri ve ağızdaki reseptörler.",
-  "x": {
-   "A": "Kan besin düzeyleri (glikostatik vb.) uzun süreli düzenlemededir.",
-   "B": "Dolgunluk (vagal) ve ağız reseptörleri hormonal değildir.",
-   "C": "Sinyaller yemeyi baskılayan geribildirimlerdir; pozitif değildir.",
-   "E": "Yağ dokusu sinyali uzun süreli düzenlemededir."
-  },
-  "p": 8,
-  "hl": "hızlı geri bildirim sinyal çeşitleri;",
-  "akilda": "Kısa süreli = hızlı geri bildirim."
- }
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Açlık hissi ile ilişkili fizyolojik etkiler slayta göre hangisidir?",
+"o": [
+"Midedeki ritmik kasılmalar ve huzursuzluk",
+"Bradikardi ve uyku hali",
+"Mide boşalmasının durması",
+"Tükürüğün kesilmesi",
+"Hipertermi"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Açlık hissi **midedeki ritmik kasılmalar ve huzursuzluk** ile ilişkilidir; besin aramaya yöneltir.",
+"p": 3,
+"hl": "midedeki ritmik kasılmalar",
+"akilda": "midedeki ritmik kasılmalar",
+"x": {
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Tokluk duygusunun ortaya çıkış zamanı slayta göre hangisidir?",
+"o": [
+"Yemekten önce",
+"Açlık kasılmaları sırasında",
+"Uyku sırasında",
+"Besin isteğinin karşılanmasından sonra",
+"Kusma sonrası"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Besin isteğinin karşılanmasından sonra tokluk duygusu doğar.**",
+"p": 3,
+"hl": "tokluk duygusu doğar",
+"akilda": "tokluk duygusu doğar",
+"x": {
+"A": "Slaytta yok.",
+"B": "Açlık.",
+"C": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Açlık ile iştah arasındaki fark hangisidir?",
+"o": [
+"İkisi aynıdır",
+"Açlık fizyolojik bir durum; iştah yiyeceklere bilinçli istek (yemek arzusu)",
+"İştah midenin kasılmasıdır",
+"Açlık bilinçli istektir",
+"İştah tokluk hissidir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İştah** yiyeceklere **bilinçli istek** (yemek arzusu); **açlık** mide kasılmaları vb. ile ilişkili fizyolojik durum.",
+"p": 3,
+"hl": "Yemek arzusu",
+"akilda": "Yemek arzusu",
+"x": {
+"A": "Farklı.",
+"C": "Açlık.",
+"D": "İştah.",
+"E": "Tokluk."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Yemek yemenin başlatılmasında rolü olan etmenler arasında slaytta hangisi yoktur?",
+"o": [
+"Öğrenilmiş davranışlar",
+"Besinlerin görünümü, kokusu, lezzeti",
+"Psikolojik etkiler",
+"Sosyal ortam",
+"Uyku süresi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Etmenler: **öğrenilmiş davranış, vücut uyarıları, görünüm/koku/lezzet, psikolojik, sosyal ortam**.",
+"p": 4,
+"hl": "öğrenilmiş davranışlar",
+"akilda": "öğrenilmiş davranışlar",
+"x": {
+"A": "Sayılır.",
+"B": "Sayılır.",
+"C": "Sayılır.",
+"D": "Sayılır."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Besin alımının homeostatik kontrolünde rol alan mekanizma hangisidir?",
+"o": [
+"Pozitif geribildirim",
+"Ödül sistemi",
+"Negatif geribildirim",
+"Öğrenme",
+"Koşullanma"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Homeostatik kontrol: negatif geribildirim**; hedonik: ödül.",
+"p": 4,
+"hl": "negatif geribildirim",
+"akilda": "negatif geribildirim",
+"x": {
+"A": "Slaytta yok.",
+"B": "Hedonik.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Tok olmasına rağmen tatlıyı görünce yemeye devam eden kişide baskın düzenleme mekanizması hangisidir?",
+"o": [
+"Homeostatik negatif geribildirim",
+"Hedonik (ödülle yönetilen) mekanizma",
+"Glikostatik",
+"Lipostatik",
+"Aminostatik"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hedonik mekanizmalar ödülle yönetilir.**",
+"p": 4,
+"hl": "Hedonik mekanizmalar ; ödülle",
+"akilda": "Hedonik mekanizmalar ; ödülle",
+"x": {
+"A": "Tokken baskılar.",
+"C": "Homeostatik.",
+"D": "Homeostatik.",
+"E": "Homeostatik."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Hipotalamustaki açlık merkezinin yeri hangisidir?",
+"o": [
+"Ventromedyal çekirdek",
+"Arkuat çekirdek değil, area postrema",
+"Suprakiazmatik",
+"Paraventriküler değil, NTS",
+"Lateral çekirdek bölgesi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Açlık merkezi lateral çekirdek** bölgesindedir.",
+"p": 5,
+"hl": "lateral çekirdek",
+"akilda": "lateral çekirdek",
+"x": {
+"A": "Tokluk.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Hipotalamustaki tokluk merkezinin yeri hangisidir?",
+"o": [
+"Lateral çekirdek",
+"Area postrema",
+"Ventromedyal çekirdek",
+"NTS",
+"Medulla"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tokluk merkezi ventromedyal çekirdek** bölgesindedir.",
+"p": 5,
+"hl": "ventromedyal çekirdek",
+"akilda": "ventromedyal çekirdek",
+"x": {
+"A": "Açlık.",
+"B": "Kusma.",
+"D": "Kusma.",
+"E": "Kusma."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "İştahın düzenlenmesi ve enerji homeostazında temel yapı hangisidir?",
+"o": [
+"Hipotalamus",
+"Serebellum",
+"Talamus",
+"Bazal gangliyonlar",
+"Hipokampus"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "İştah ve enerji homeostazında temel yapı **hipotalamustur**.",
+"p": 5,
+"hl": "homeostazında rol oynayan temel",
+"akilda": "homeostazında rol oynayan temel",
+"x": {
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmenin kısa süreli düzenlenmesinin amacı hangisidir?",
+"o": [
+"Enerji depolarını uzun süre korumak",
+"Vücut sıcaklığını düzenlemek",
+"Kusmayı önlemek",
+"Öğünlerde aşırı yemeyi önlemek",
+"Leptin üretmek"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kısa süreli düzenleme **öğünlerde aşırı yemeyi önlemekle** ilgilidir.",
+"p": 7,
+"hl": "Öğünlerde aşırı yemeyi",
+"akilda": "Öğünlerde aşırı yemeyi",
+"x": {
+"A": "Uzun süreli.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"E": "Uzun süreli."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmenin uzun süreli düzenlenmesinin amacı hangisidir?",
+"o": [
+"Öğünde aşırı yemeyi önlemek",
+"Mide boşalmasını hızlandırmak",
+"Vücut enerji depolarının normal miktarını uzun süre korumak",
+"Kusmayı başlatmak",
+"Tükürüğü artırmak"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Uzun süreli düzenleme **vücut enerji depolarının normal miktarını uzun süre korumakla** ilgilidir.",
+"p": 7,
+"hl": "Vücut enerji depolarının normal",
+"akilda": "Vücut enerji depolarının normal",
+"x": {
+"A": "Kısa süreli.",
+"B": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmenin kısa süreli düzenlenmesindeki hızlı geri bildirim sinyalleri hangileridir? I. GI dolgunluk II. GI hormonal faktörler III. Ağızdaki reseptörler",
+"o": [
+"Yalnız I",
+"Yalnız II",
+"I ve II",
+"I ve III",
+"I, II ve III"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Hızlı sinyaller: **GI dolgunluk, GI hormonlar, ağızdaki reseptörler**.",
+"p": 8,
+"hl": "Gastrointestinal dolgunluk",
+"akilda": "Gastrointestinal dolgunluk",
+"x": {
+"A": "Hepsi.",
+"B": "Hepsi.",
+"C": "Ağız da.",
+"D": "Hormon da."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Mide ve duodenum gerildiğinde beslenme merkezinin baskılanma yolu hangisidir?",
+"o": [
+"Sempatik zincir",
+"Leptin",
+"Spinal sakral yol",
+"Vagus yoluyla gerilme sinyalleri",
+"Trigeminal sinir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Gerilme sinyalleri **vagus yoluyla** beslenme merkezini **geçici olarak** baskılar.",
+"p": 9,
+"hl": "vagus yoluyla",
+"akilda": "vagus yoluyla",
+"x": {
+"A": "Slaytta yok.",
+"B": "Uzun süreli.",
+"C": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Slayta göre beslenmeyi baskılayan GI hormonlar başlığında sayılanlar arasında hangisi yoktur?",
+"o": [
+"CCK",
+"Leptin",
+"PYY",
+"GLP-1",
+"Grelin"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Başlıkta: **CCK, PYY, GLP-1, grelin**; leptin yağ dokusu hormonudur.",
+"p": 10,
+"hl": "Peptid YY (PYY)",
+"akilda": "Peptid YY (PYY)",
+"x": {
+"A": "Sayılır.",
+"C": "Sayılır.",
+"D": "Sayılır.",
+"E": "Sayılır (başlıkta)."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "CCK'nın beslenmeyle ilgili özellikleri hangisidir?",
+"o": [
+"Mideden açlıkta salgılanır, iştahı artırır",
+"Yağ dokusundan salgılanır",
+"İleum ve kolondan salgılanır",
+"Etkisi uzun sürelidir",
+"Duodenuma giren yağlı içerikle salgılanır, vagus yoluyla doyma hissi oluşturur"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "CCK **yağlı içeriğe** yanıt salgılanır; **vagus aracılığıyla** doyma hissi; **kısa süreli**.",
+"p": 11,
+"hl": "yağlı içeriğe cevap olarak",
+"akilda": "yağlı içeriğe cevap olarak",
+"x": {
+"A": "Grelin.",
+"B": "Leptin.",
+"C": "PYY.",
+"D": "Kısa süreli."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "CCK'nın tokluk etkisinin süresi ve işlevi hangisidir?",
+"o": [
+"Uzun sürelidir; enerji deposunu korur",
+"Kalıcıdır",
+"Yalnızca uykuda etkilidir",
+"Kısa sürelidir; yemek esnasında aşırı yemeyi önler",
+"Açlıkta artar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "CCK'nın **etkisi kısa süreli**; **yemek esnasında aşırı yemeyi** önler.",
+"p": 11,
+"hl": "Etkisi kısa sürelidir",
+"akilda": "Etkisi kısa sürelidir",
+"x": {
+"A": "Leptin.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"E": "Grelin."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "PYY'nin salgılandığı yer hangisidir?",
+"o": [
+"Mide oksintik hücreleri",
+"İleum ve kolon",
+"Duodenum I hücreleri",
+"Yağ dokusu",
+"Pankreas"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "PYY **özellikle ileum ve kolondan** salgılanır.",
+"p": 12,
+"hl": "ileum ve kolondan",
+"akilda": "ileum ve kolondan",
+"x": {
+"A": "Grelin.",
+"C": "CCK.",
+"D": "Leptin.",
+"E": "İnsülin."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "PYY'nin kandaki yoğunluğu ne zaman en yüksektir?",
+"o": [
+"Yemekten hemen önce",
+"Açlığın 24. saatinde",
+"Uyku sırasında",
+"Yemekten 10 dakika önce",
+"Yemeğin sindiriminden 1-2 saat sonra"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Yemeğin sindirilmesinden **1-2 saat sonra** en yüksek düzeye ulaşır.",
+"p": 12,
+"hl": "1 - 2 saat",
+"akilda": "1 - 2 saat",
+"x": {
+"A": "Grelin.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "PYY düzeyleri hangi yemeklerden sonra daha yüksektir?",
+"o": [
+"Saf karbonhidrat",
+"Su",
+"Yağ içeriği yüksek",
+"Lif",
+"Protein içermeyen sıvı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Yağ içeriği yüksek** yemeklerden sonra PYY daha yüksek.",
+"p": 12,
+"hl": "Yağ içeriği yüksek yemeklerden",
+"akilda": "Yağ içeriği yüksek yemeklerden",
+"x": {
+"A": "Slaytta yok.",
+"B": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "İnce bağırsakta besin bulunmasının GLP-1 aracılı sonucu hangisidir?",
+"o": [
+"GLP-1 salgısı ve onu izleyen insülin artışı; iştah baskılanır",
+"Grelin artışı; iştah artar",
+"Leptin düşüşü",
+"NPY artışı",
+"Kusma"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Besin → **GLP-1** → **insülin artışı**; ikisi de **iştahı baskılar**.",
+"p": 13,
+"hl": "pankreastan insülin artışı",
+"akilda": "pankreastan insülin artışı",
+"x": {
+"B": "Açlık.",
+"C": "Slaytta yok.",
+"D": "Oreksijenik.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Grelinin başlıca kaynağı hangisidir?",
+"o": [
+"Yağ dokusu",
+"İleum ve kolon",
+"Duodenum I hücreleri",
+"Pankreas beta hücreleri",
+"Midenin oksintik hücreleri"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Grelin **başlıca midenin oksintik hücreleri** tarafından salgılanır.",
+"p": 14,
+"hl": "oksintik hücreleri",
+"akilda": "oksintik hücreleri",
+"x": {
+"A": "Leptin.",
+"B": "PYY.",
+"C": "CCK.",
+"D": "İnsülin."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Plazma grelin düzeyinin değişimi hangisidir?",
+"o": [
+"Yemekten sonra artar",
+"Açlıkta düşer",
+"Açlıkta artar, yemekten hemen sonra hızla düşer",
+"Sabittir",
+"Yalnızca uykuda artar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Grelin **açlıkta artar**, **yemekten hemen sonra hızla düşer**.",
+"p": 14,
+"hl": "yemekten hemen sonra hızla düşer",
+"akilda": "yemekten hemen sonra hızla düşer",
+"x": {
+"A": "Ters.",
+"B": "Ters.",
+"D": "Değişir.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Grelinin iştah üzerindeki etkisi hangisidir?",
+"o": [
+"İştah açar (oreksijenik)",
+"İştah kapar",
+"Etkisizdir",
+"Kusma yapar",
+"Yalnızca enerji tüketimini artırır"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Grelinin etkisi iştah açma yönündedir.**",
+"p": 14,
+"hl": "iştah açma yönündedir",
+"akilda": "iştah açma yönündedir",
+"x": {
+"B": "Anoreksijenik değil.",
+"C": "Etkilidir.",
+"D": "Slaytta yok.",
+"E": "Leptin."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmeyi artıran (oreksijenik) maddeler hangisidir?",
+"o": [
+"Leptin ve insülin",
+"CCK ve PYY",
+"GLP-1 ve CCK",
+"Nöropeptid Y ve grelin",
+"Leptin ve PYY"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Oreksijenik: **nöropeptid Y, grelin**.",
+"p": 15,
+"hl": "Nöropeptid Y",
+"akilda": "Nöropeptid Y",
+"x": {
+"A": "Anoreksijenik.",
+"B": "Anoreksijenik.",
+"C": "Anoreksijenik.",
+"E": "Anoreksijenik."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmeyi azaltan (anoreksijenik) maddeler arasında hangisi yoktur?",
+"o": [
+"Leptin",
+"Nöropeptid Y",
+"İnsülin",
+"CCK",
+"PYY"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Anoreksijenik: **leptin, insülin, CCK, GLP-1, PYY**; NPY oreksijeniktir.",
+"p": 15,
+"hl": "İnsülin",
+"akilda": "İnsülin",
+"x": {
+"A": "Anoreksijenik.",
+"C": "Anoreksijenik.",
+"D": "Anoreksijenik.",
+"E": "Anoreksijenik."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Özofagus fistülü olan ve yediği besin dışarı çıkan bir hayvanda bile açlığın azalmasını açıklayan mekanizma hangisidir?",
+"o": [
+"Ağızdaki reseptörlerin besin miktarını ölçmesi",
+"GI dolgunluk",
+"Leptin",
+"PYY",
+"Grelin artışı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Açlık, **GI kanal hiç dolmadığı hâlde** ağızdan besin geçince azalır: **ağızdaki reseptörler**.",
+"p": 16,
+"hl": "mide - bağırsak kanalı hiç dolmadığı",
+"akilda": "mide - bağırsak kanalı hiç dolmadığı",
+"x": {
+"B": "Mide dolmaz.",
+"C": "Uzun süreli.",
+"D": "İleumdan.",
+"E": "İştah açar."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Ağız reseptörlerinin ölçme mekanizmasının etki süresi GI dolgunluğa göre nasıldır?",
+"o": [
+"Daha uzundur",
+"Eşittir",
+"Günlerce sürer",
+"Oldukça kısadır (GI dolgunluk 20-40 dk)",
+"Hiç etkisi yoktur"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Ağız ölçme etkisinin süresi **GI dolgunluğa (20-40 dk) göre oldukça azdır**.",
+"p": 16,
+"hl": "20 - 40 dk",
+"akilda": "20 - 40 dk",
+"x": {
+"A": "Kısa.",
+"B": "Kısa.",
+"C": "Slaytta yok.",
+"E": "Vardır."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Besin ağızdan geçerken miktarını ölçen oral etkenler hangisidir?",
+"o": [
+"Mide gerilmesi",
+"Çiğneme, tükürük salgısı, yutma ve tat",
+"Leptin",
+"Kan glikozu",
+"Vücut sıcaklığı"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Oral etkenler: **çiğneme, tükürük salgısı, yutma ve tat**.",
+"p": 16,
+"hl": "çiğneme, tükürük salgısı, yutma",
+"akilda": "çiğneme, tükürük salgısı, yutma",
+"x": {
+"A": "GI dolgunluk.",
+"C": "Uzun süreli.",
+"D": "Uzun süreli.",
+"E": "Uzun süreli."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Beslenmenin uzun süreli düzenlenmesinde rol alan faktörler arasında hangisi yoktur?",
+"o": [
+"Glikoz, amino asit, lipit etkisi",
+"Vücut sıcaklığı",
+"Yağ dokusu geribildirim sinyalleri",
+"Leptin",
+"Ağızdaki reseptörler"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Ağızdaki reseptörler **kısa süreli** düzenlemededir.",
+"p": 17,
+"hl": "Vücut sıcaklığı",
+"akilda": "Vücut sıcaklığı",
+"x": {
+"A": "Uzun süreli.",
+"B": "Uzun süreli.",
+"C": "Uzun süreli.",
+"D": "Yağ dokusu sinyali."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Kan glikozunun azalmasının acıkmaya yol açmasını açıklayan teori hangisidir?",
+"o": [
+"Aminostatik teori",
+"Lipostatik teori",
+"Glikostatik teori",
+"Termostatik teori",
+"Hedonik teori"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kan glikoz derişimindeki azalmanın acıkmaya neden olması: **glikostatik teori**.",
+"p": 18,
+"hl": "Glikostatik teori",
+"akilda": "Glikostatik teori",
+"x": {
+"A": "Amino asit.",
+"B": "Lipit.",
+"D": "Slaytta yok.",
+"E": "Ödül."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Kan amino asit yoğunluğu azalınca acıkma görülmesi hangi teoriyle açıklanır?",
+"o": [
+"Glikostatik",
+"Aminostatik teori",
+"Lipostatik",
+"Hedonik",
+"Termostatik"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Aminostatik teori**.",
+"p": 18,
+"hl": "Aminostatik teori",
+"akilda": "Aminostatik teori",
+"x": {
+"A": "Glikoz.",
+"C": "Lipit.",
+"D": "Ödül.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Keto asitler ve bazı yağ asitlerinin derişimi azalınca acıkmayı açıklayan teori hangisidir?",
+"o": [
+"Glikostatik",
+"Aminostatik",
+"Hedonik",
+"Homeostatik değil",
+"Lipostatik teori"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lipostatik teori**.",
+"p": 18,
+"hl": "Lipostatik teori",
+"akilda": "Lipostatik teori",
+"x": {
+"A": "Glikoz.",
+"B": "Amino asit.",
+"C": "Ödül.",
+"D": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Üç ana besinden biri kanda azaldığında beklenen yanıt hangisidir?",
+"o": [
+"Tüm besinlere iştahın azalması",
+"Kusma",
+"O besine karşı daha fazla yeme isteği ve kan düzeyinin normale dönmesi",
+"Uyku hâli",
+"Leptin artışı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Bir besin azaldığında **o besine karşı daha fazla yeme isteği** duyulur, kan düzeyi normale döner.",
+"p": 18,
+"hl": "3 ana besinden herhangi biri",
+"akilda": "3 ana besinden herhangi biri",
+"x": {
+"A": "Ters.",
+"B": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Vücut sıcaklığının beslenmeye etkisi hangisidir?",
+"o": [
+"Soğuk yeme eğilimini artırır, sıcak azaltır",
+"Soğuk azaltır, sıcak artırır",
+"İkisi de artırır",
+"İkisi de azaltır",
+"Etkisi yoktur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Soğuk → aşırı yeme eğilimi**, **sıcak → daha az yeme**.",
+"p": 19,
+"hl": "Soğuğa maruz kalma",
+"akilda": "Soğuğa maruz kalma",
+"x": {
+"B": "Ters.",
+"C": "Sıcak azaltır.",
+"D": "Soğuk artırır.",
+"E": "Vardır."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Soğukta besin alımının artmasının yararları hangisidir?",
+"o": [
+"Terlemeyi artırması",
+"Kusmayı önlemesi",
+"Grelini azaltması",
+"Metabolizma hızını yükseltmesi ve yalıtım için yağ artışı",
+"Leptini artırması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Soğukta besin alımı **metabolizma hızını yükseltir**, **yalıtkanlık için yağ** artırır.",
+"p": 19,
+"hl": "yalıtkanlık için yağ artışı",
+"akilda": "yalıtkanlık için yağ artışı",
+"x": {
+"A": "Slaytta yok.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Hipotalamusun vücut enerji deposunu algılamasını sağlayan hormon hangisidir?",
+"o": [
+"Grelin",
+"CCK",
+"Leptin",
+"PYY",
+"GLP-1"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Hipotalamus **yağ hücrelerinden salgılanan leptin** ile enerji deposunu algılar.",
+"p": 20,
+"hl": "Leptin hormonu ile enerji deposunu",
+"akilda": "Leptin hormonu ile enerji deposunu",
+"x": {
+"A": "Mide.",
+"B": "Duodenum.",
+"D": "İleum.",
+"E": "İnce bağırsak."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Vücutta depolanan enerjinin büyük kısmı hangi formdadır?",
+"o": [
+"Yağ",
+"Glikojen",
+"Protein",
+"Glikoz",
+"Amino asit"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Depolanan enerjinin büyük kısmı **yağ** şeklindedir.",
+"p": 20,
+"hl": "yağ şeklinde",
+"akilda": "yağ şeklinde",
+"x": {
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Leptinin metabolik etkileri hangisidir?",
+"o": [
+"Besin alımını artırır, enerji tüketimini azaltır",
+"İkisini de artırır",
+"İkisini de azaltır",
+"Besin alımını azaltır, enerji tüketimini artırır",
+"Etkisizdir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Leptin **besin alımını azaltır, enerji tüketimini artırır**.",
+"p": 21,
+"hl": "enerji tüketimini ise artırır",
+"akilda": "enerji tüketimini ise artırır",
+"x": {
+"A": "Ters.",
+"B": "Alım azalır.",
+"C": "Tüketim artar.",
+"E": "Etkilidir."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Leptin ile grelin arasındaki ilişki slayta göre hangisidir?",
+"o": [
+"Grelin leptini artırır",
+"Grelin, leptinin anoreksijenik etkisini hipotalamik reseptörler yoluyla antagonize eder",
+"Leptin greline dönüşür",
+"İkisi de anoreksijeniktir",
+"İkisi de yağ dokusundan salgılanır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Grelin leptinin etkisini hipotalamusta **antagonize eder (metabolik antagonizma)**.",
+"p": 21,
+"hl": "metabolik antagonizma",
+"akilda": "metabolik antagonizma",
+"x": {
+"A": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Grelin oreksijenik.",
+"E": "Grelin mide."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Leptinin bağlandığı reseptörlerin bulunduğu hipotalamik çekirdek hangisidir?",
+"o": [
+"Lateral çekirdek",
+"Suprakiazmatik",
+"Area postrema",
+"NTS",
+"Arkuat çekirdek"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Leptin **arkuat çekirdekteki** nöronların reseptörlerine bağlanır.",
+"p": 22,
+"hl": "arkuat çekirdekte",
+"akilda": "arkuat çekirdekte",
+"x": {
+"A": "Açlık merkezi.",
+"B": "Slaytta yok.",
+"C": "Kusma.",
+"D": "Kusma."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Leptin reseptörleri uyarıldığında ne olur?",
+"o": [
+"Yağ depolanması artar",
+"İştah artar",
+"Grelin artar",
+"Yağ depolanmasını azaltan etkiler başlar",
+"Kusma başlar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Leptin reseptörleri uyarılınca **yağ depolanmasını azaltan** etkiler başlar.",
+"p": 22,
+"hl": "yağ depolanmasını azaltan",
+"akilda": "yağ depolanmasını azaltan",
+"x": {
+"A": "Ters.",
+"B": "Azalır.",
+"C": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Yağ dokusu miktarı arttığında leptin düzeyi nasıl değişir?",
+"o": [
+"Azalır",
+"Artar",
+"Değişmez",
+"Sıfırlanır",
+"Önce azalır sonra kaybolur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Yağ dokusu artınca **yağ hücreleri leptin yapımını artırır**.",
+"p": 22,
+"hl": "Yağ hücreleri leptin yapımını artırır",
+"akilda": "Yağ hücreleri leptin yapımını artırır",
+"x": {
+"A": "Artar.",
+"C": "Artar.",
+"D": "Artar.",
+"E": "Artar."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Kusma merkezinin yeri hangisidir?",
+"o": [
+"Hipotalamus lateral çekirdek",
+"Serebral korteks",
+"Talamus",
+"Spinal kord",
+"Beyin sapında ventrolateral medulla"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kusma **beyin sapında ventrolateral medullada** bulunan kusma merkezi tarafından düzenlenir.",
+"p": 25,
+"hl": "ventrolateral medullada",
+"akilda": "ventrolateral medullada",
+"x": {
+"A": "Açlık.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Kusma refleksinin başlatılmasında görev alan beyin bölgeleri hangileridir? I. Area postrema II. Nükleus traktus solitarius III. Ventromedyal hipotalamus",
+"o": [
+"Yalnız I",
+"Yalnız II",
+"I ve II",
+"I ve III",
+"I, II ve III"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kusma refleksini başlatan 2 bölge: **area postrema** ve **NTS**.",
+"p": 25,
+"hl": "Area postrema",
+"akilda": "Area postrema",
+"x": {
+"A": "II de.",
+"B": "I de.",
+"D": "III tokluk merkezi.",
+"E": "III tokluk."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Area postrema ve NTS'deki kemoreseptörlerin işlevi hangisidir?",
+"o": [
+"Emetik kimyasallarla uyarılınca kusma merkezini aktive etmek",
+"Leptini algılamak",
+"Grelin salgılamak",
+"Mide boşalmasını hızlandırmak",
+"Tükürük salgılamak"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Kemoreseptörler **emetik kimyasallarla uyarıldıklarında kusma merkezini** aktive eder.",
+"p": 25,
+"hl": "emetik",
+"akilda": "emetik",
+"x": {
+"B": "Arkuat.",
+"C": "Mide.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Ondansetronun antiemetik etki mekanizması hangisidir?",
+"o": [
+"D2 antagonisti",
+"H1 antagonisti",
+"Muskarinik antagonist",
+"NK1 agonisti",
+"5-HT3 reseptör antagonisti"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**5-HT3 antagonisti: ondansetron**.",
+"p": 26,
+"hl": "Ondansetron",
+"akilda": "Ondansetron",
+"x": {
+"A": "Haloperidol.",
+"B": "Slaytta yok.",
+"C": "Slaytta yok.",
+"D": "Slaytta yok."
+}
+},
+{
+"deck": "fz_beslenme",
+"sec": "full",
+"stem": "Slaytta D2 antagonisti antiemetik olarak verilen ilaç hangisidir?",
+"o": [
+"Ondansetron",
+"Morfin",
+"Haloperidol",
+"Metoklopramid (slaytta yok)",
+"Atropin"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**D2 antagonisti: haloperidol**.",
+"p": 26,
+"hl": "Haloperidol",
+"akilda": "Haloperidol",
+"x": {
+"A": "5-HT3.",
+"B": "Emetik.",
+"D": "Slaytta yok.",
+"E": "Slaytta yok."
+}
+}
 ]

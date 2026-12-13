@@ -1,0 +1,1562 @@
+[
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium cinsinin karakteristik özelliklerinden hangisi doğrudur?",
+    "o": [
+      "A) Gram-negatif hücre duvarı",
+      "B) Spor oluşturmaz",
+      "C) Sülfatı sülfite indirgeme yeteneği",
+      "D) Zorunlu aerop metabolizma",
+      "E) Kapsül bulundurmaz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Clostridium spp.** sülfatı sülfite indirgeme yeteneği, Gram-pozitif hücre duvar yapısı ve endospor varlığı ile karakterizedir.",
+    "trap": "Gram-pozitif anaeroptur; Gram-negatif değil.",
+    "p": 5,
+    "hl": "Sülfatı sülfite indirgeme yeteneği",
+    "akilda": "Clostridium: Gram+ anaerop sporlu",
+    "x": {
+      "A": "Gram-pozitif hücre duvarına sahiptir.",
+      "B": "Bütün türler spor oluşturur.",
+      "D": "Çok sıkı anaerobik metabolizmaya sahiptir.",
+      "E": "C.perfringens kapsüllüdür."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium spor formları doğada nerede bulunur?",
+    "o": [
+      "A) Yalnızca insan bağırsağında",
+      "B) Yalnızca hayvanlarda",
+      "C) Toprak, su ve kanalizasyonda",
+      "D) Yalnızca hastane ortamında",
+      "E) Yalnızca bitkilerde"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Clostridium spor formları toprak, su ve kanalizasyonda bulunur.** İnsan ve hayvan GİS'de ise vejetatif basil formları mikrobiyota üyesidir.",
+    "trap": "Vejetatif ve spor formlarının habitatları karıştırılabilir.",
+    "p": 5,
+    "hl": "Toprak, su ve kanalizasyonda (doğada) spor formları bulunur",
+    "akilda": "Spor: toprak/su. Vejetatif: GİS mikrobiyota",
+    "x": {
+      "A": "Bağırsakta vejetatif form bulunur, spor değil.",
+      "B": "Hayvan bağırsağında da vejetatif form vardır.",
+      "D": "Hastane spesifik habitat değildir.",
+      "E": "Bitkilerde bulunmaz."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium cinsi içinde hareketsiz olan tür hangisidir?",
+    "o": [
+      "A) C. tetani",
+      "B) C. botulinum",
+      "C) C. difficile",
+      "D) C. perfringens",
+      "E) C. septicum"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens** Clostridium türleri içinde hareketsiz olmasıyla dikkat çeker. Çoğu Clostridium türü peritrik flagella ile hareketlidir.",
+    "trap": "Clostridium türlerinin çoğu hareketlidir; C. perfringens istisnasıdır.",
+    "p": 6,
+    "hl": "Çoğunlukla hareketli (peritrik flagella), C.perfringens hareketsiz",
+    "akilda": "C. perfringens hareketsiz; diğerleri hareketli",
+    "x": {
+      "A": "C. tetani hareketlidir.",
+      "B": "C. botulinum hareketlidir.",
+      "C": "C. difficile hareketlidir.",
+      "E": "C. septicum hareketlidir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium sporları hangi koşullarda germinasyona uğrar?",
+    "o": [
+      "A) Aerop koşullarda",
+      "B) Nötral pH'da",
+      "C) Anaerop koşullarda",
+      "D) Yüksek ısıda",
+      "E) Yüksek tuz ortamında"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Sporlar anaerop koşullarda germinasyona (spor → vejetatif) uğrar.** Bu özellik Clostridium patogenezinin temelini oluşturur.",
+    "trap": "Germinasyon için anaerop ortam şarttır.",
+    "p": 6,
+    "hl": "Sporlar anaerop koşullarda germinasyona (spor vejetatif) uğrar",
+    "akilda": "Spor → vejetatif: anaerop ortam gerekli",
+    "x": {
+      "A": "Aerop koşullar germinasyonu engelleyebilir.",
+      "B": "pH tek başına belirleyici değildir.",
+      "D": "Yüksek ısı sporları inaktive eder.",
+      "E": "Yüksek tuz spor gelişimini engeller."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium türlerinin çoğu enfeksiyonuna hangi mekanizma neden olur?",
+    "o": [
+      "A) Doğrudan doku invazyonu",
+      "B) Ekzotoksin salgılama",
+      "C) Endotoksin salınımı",
+      "D) Kompleman aktivasyonu",
+      "E) Hücre içi parazitizm"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Çoğu Clostridium enfeksiyonuna salgılanan ekzotoksinler neden olur.** Nörotoksin, enterotoksin ve histolitik toksin olarak sınıflandırılır.",
+    "trap": "Ekzotoksin vs endotoksin ayrımı önemlidir.",
+    "p": 8,
+    "hl": "Çoğu enfeksiyona salgılamış oldukları ekzotoksinler neden olur",
+    "akilda": "Clostridium virülans = ekzotoksinler",
+    "x": {
+      "A": "Doku invazyonu bazı türlerde olur ancak ekzotoksin temel mekanizmadır.",
+      "C": "Clostridium ekzotoksin üretir; endotoksin Gram-negatif bakterilerin özelliğidir.",
+      "D": "Kompleman aktivasyonu temel mekanizma değildir.",
+      "E": "Hücre içi parazitizm Clostridium için tipik değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. tetani sporları nasıl yerleşim gösterir?",
+    "o": [
+      "A) Santral yerleşimli",
+      "B) Terminal yerleşimli",
+      "C) Subterminal yerleşimli",
+      "D) Dağınık yerleşimli",
+      "E) Spor oluşturmaz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. tetani sporları terminal yerleşimlidir ve davul tokmağı görünümü verir.** Bu özellik C. tetani'yi tanımada önemli bir ipucudur.",
+    "trap": "Terminal spor C. tetani; subterminal spor C. perfringens.",
+    "p": 11,
+    "hl": "Spor terminal yerleşimlidir (davul tokmağı)",
+    "akilda": "C. tetani: terminal spor → davul tokmağı",
+    "x": {
+      "A": "Santral spor bazı diğer Clostridium türlerinde görülür.",
+      "C": "Subterminal spor C. botulinum ve C. perfringens'te görülür.",
+      "D": "Dağınık yerleşim Clostridium'da görülmez.",
+      "E": "C. tetani spor oluşturan bir türdür."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. tetani kanlı agarda hangi hemoliz tipini oluşturur?",
+    "o": [
+      "A) Beta hemoliz",
+      "B) Alfa hemoliz",
+      "C) Gamma hemoliz",
+      "D) Çift hemoliz zon",
+      "E) Hemoliz oluşturmaz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. tetani kanlı agarda alfa hemoliz oluşturur.** Bakterinin oksijen toksisitesine aşırı duyarlı olduğu da önemli bir özelliktir.",
+    "trap": "C. tetani alfa hemoliz; C. perfringens çift hemoliz zon oluşturur.",
+    "p": 11,
+    "hl": "Kanlı agarda alfa hemoliz oluşturur",
+    "akilda": "C. tetani → alfa hemoliz",
+    "x": {
+      "A": "Beta hemoliz C. perfringens bileşeni.",
+      "C": "Gamma hemoliz C. tetani için değil.",
+      "D": "Çift hemoliz zon C. perfringens için karakteristik.",
+      "E": "Alfa hemoliz oluşturur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin geni nerede taşınır?",
+    "o": [
+      "A) Kromozomda",
+      "B) Faj DNA'sında",
+      "C) Plazmitte",
+      "D) Transpozonda",
+      "E) rRNA'da"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanospazmin geni plazmitte taşınır.** Konjugasyon özelliği yoktur ve toksik olmayan C. tetani suşlarına geçmez.",
+    "trap": "Tetanospazmin plazmit → botulinum toksini faj ile taşınır.",
+    "p": 13,
+    "hl": "Tetanospazmin geni plazmitte taşınır",
+    "akilda": "Tetanospazmin geni → plazmit; botulinum → faj",
+    "x": {
+      "A": "Kromozomal taşınma değildir.",
+      "B": "Faj ile taşınan toksin botulinum toksindir.",
+      "D": "Transpozon ile taşınma değildir.",
+      "E": "rRNA yapısal RNA'dır, toksin geni taşımaz."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin hangi üreme fazında üretilir?",
+    "o": [
+      "A) Logaritmik büyüme fazında",
+      "B) Lag fazında",
+      "C) Durgun (stasyoner) fazında",
+      "D) Ölüm fazında",
+      "E) Spor oluşum öncesinde"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanospazmin üremenin durgun fazında üretilir** ve hücrenin lizisi ile salınır.",
+    "trap": "Tetanospazmin durgun fazda üretilir; enterotoksin sporülasyonda.",
+    "p": 13,
+    "hl": "Üremenin durgun fazında üretilir ve hc.nin lizisi ile salınır",
+    "akilda": "Tetanospazmin → durgun faz → lizis ile salınır",
+    "x": {
+      "A": "Logaritmik fazda değil, durgun fazda üretilir.",
+      "B": "Lag fazında toksin üretimi yoktur.",
+      "D": "Ölüm fazından önce üretim gerçekleşir.",
+      "E": "Sporülasyon ile ilişkili bir toksin değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin'in etki mekanizması nedir?",
+    "o": [
+      "A) Asetilkolin salınımını geri dönüşümsüz inhibe eder",
+      "B) GABA ve glisin salınımını önleyen proteinleri inaktive eder",
+      "C) Kolinerjik reseptörlere geri dönüşümlü bağlanır",
+      "D) Kas hücrelerini doğrudan yıkar",
+      "E) Noradrenalin salınımını artırır"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanospazmin glisin ve GABA gibi inhibitör nörotransmitterlerin salınımını düzenleyen proteinleri inaktive eder.** Bu inhibitör kontrolün kalkması spastik felce yol açar.",
+    "trap": "Tetanospazmin GABA/glisin inhibisyonu; botulinum ACh inhibisyonu yapar.",
+    "p": 13,
+    "hl": "inhibitör nörotransmitterların salınımını düzenleyen proteinleri inaktive eder",
+    "akilda": "Tetanospazmin: GABA/glisin inhibisyonu → spastik felç",
+    "x": {
+      "A": "Asetilkolin inhibisyonu botulinum toksini etkisidir.",
+      "C": "Tetanospazmin proteinlere geri dönüşümsüz bağlanır.",
+      "D": "Kas hücrelerini doğrudan yıkmaz; sinaptik iletimi bozar.",
+      "E": "Noradrenalin ile ilgisi yoktur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazminle oluşan felcin tipi nedir?",
+    "o": [
+      "A) Flask (gevşek) felç",
+      "B) Spastik felç",
+      "C) Duyusal felç",
+      "D) Otonom felç",
+      "E) Periferik nöropati"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanospazmin motor nöronlarda sinaptik aktivite regülasyonunu bozar ve spastik felç oluşturur.** İnhibitör kontrol kalktığında kaslar sürekli kasılır.",
+    "trap": "Tetanoz → spastik felç; botulizm → flask felç.",
+    "p": 13,
+    "hl": "spastik felç oluşturur",
+    "akilda": "Tetanoz → spastik felç; botulizm → flask felç",
+    "x": {
+      "A": "Flask felç botulinum toksini etkisidir.",
+      "C": "Duyusal etki yoktur.",
+      "D": "Otonom etki görülse de temel etki spastik felçtir.",
+      "E": "Periferik nöropati bu tablonun karşılığı değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin iyileşme sonrası fonksiyon geri kazanımı neye bağlıdır?",
+    "o": [
+      "A) Antitoksin üretimine",
+      "B) Yeni aksonal uçların oluşmasına",
+      "C) Lökosit aktivasyonuna",
+      "D) Sitokin salınımına",
+      "E) Kas rejenerasyonuna"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanozdan iyileşme, yeni aksonal uçların oluşup oluşmamasına bağlıdır.** Toksin proteinlere geri dönüşümsüz bağlandığından antitoksin etkisi sınırlıdır.",
+    "trap": "İyileşme akson rejenerasyonuna bağlıdır; toksin geri dönüşümsüz bağlanır.",
+    "p": 13,
+    "hl": "İyileşme, yeni aksonal uçların oluşup oluşmamasına bağlı",
+    "akilda": "Tetanoz iyileşme = yeni aksonal uç rejenerasyonu",
+    "x": {
+      "A": "Antitoksin bağlı toksin etkisiz; serbest toksin için etkili.",
+      "C": "Lökosit aktivasyonu motor nöron iyileşmesini sağlamaz.",
+      "D": "Sitokin direkt belirleyici değildir.",
+      "E": "Kas rejenerasyonu akson rejenerasyonundan farklıdır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanoz hastalığı bağışıklık oluşturur mu?",
+    "o": [
+      "A) Güçlü uzun süreli immünite oluşturur",
+      "B) Hafif kısa süreli immünite oluşturur",
+      "C) Hastalık immüniteyi uyarmaz",
+      "D) Yalnızca hücresel immünite oluşturur",
+      "E) Pasif immünite aktarılır"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanoz hastalığı immüniteyi uyarmaz.** Bu nedenle hastalığı geçirenler bile tekrar enfeksiyona açıktır ve aşılanmaları gerekir.",
+    "trap": "Hastalığı geçirmek bağışıklık bırakmaz → her 10 yılda aşı şart.",
+    "p": 15,
+    "hl": "Hastalık immüniteyi UYARMAZ",
+    "akilda": "Tetanoz → immünite oluşturmaz",
+    "x": {
+      "A": "Tetanoz geçirilmesi bağışıklık sağlamaz.",
+      "B": "Hafif immünite de oluşmaz.",
+      "D": "Hücresel immünite de yeterli değildir.",
+      "E": "Pasif immünite (THIG) dışarıdan verilir; hastalık tetiklemez."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Generalize tetanozda en sık görülen, ilk ortaya çıkan ve en son kaybolan bulgu hangisidir?",
+    "o": [
+      "A) Opistotonus",
+      "B) Risus sardonicus",
+      "C) Trismus",
+      "D) Kardiyak aritmi",
+      "E) Aspirasyon pnömonisi"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Trismus (çene kasların felci) generalize tetanozda ilk ortaya çıkan, en uzun süren ve en son kaybolan en sık görülen bulgudur.**",
+    "trap": "Trismus en erken ve en sık bulgudur; opistotonus ile karıştırılabilir.",
+    "p": 16,
+    "hl": "Trismus (çene kasların felci)",
+    "akilda": "Trismus = ilk + en sık + en uzun + en son",
+    "x": {
+      "A": "Opistotonus boyun ve sırt kaslarının kasılmasıdır, trismus'tan sonra görülür.",
+      "B": "Risus sardonicus yüz kaslarının kasılmasıdır.",
+      "D": "Kardiyak aritmi ilerleyen hastalıkta görülen otonom semptomlar arasındadır.",
+      "E": "Aspirasyon pnömonisi önemli bir komplikasyondur ama ilk bulgu değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Risus sardonicus nasıl tanımlanır?",
+    "o": [
+      "A) Boyun ve sırt kaslarının kasılması",
+      "B) Çene kaslarının felci",
+      "C) Yüz kaslarının sürekli kasılması (alaycı gülümseme)",
+      "D) Sırt kaslarının spazması",
+      "E) Diyafram felci"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Risus sardonicus yüz kaslarının sürekli kasılması sonucu oluşan alaycı gülümseme görünümüdür.** Tetanozun karakteristik bulgularından biridir.",
+    "trap": "Risus sardonicus = yüz; trismus = çene; opistotonus = boyun+sırt.",
+    "p": 16,
+    "hl": "Risus sardonicus; yüz kasların sürekli kasılması (alaycı gülümseme)",
+    "akilda": "Risus sardonicus = yüz kasları + alaycı gülümseme",
+    "x": {
+      "A": "Boyun ve sırt kaslarının kasılması opistotonus'tur.",
+      "B": "Çene kaslarının felci trismus'tur.",
+      "D": "Sırt kaslarının spazması opistotonus bileşenidir.",
+      "E": "Diyafram felci tetanozda spesifik değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Opistotonus tetanozda neyi tanımlar?",
+    "o": [
+      "A) Çene kaslarının spazmi",
+      "B) Yüz kaslarının kasılması",
+      "C) Boyun ve sırt kaslarının kasılması",
+      "D) Karın kaslarının kasılması",
+      "E) El kaslarının kasılması"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Opistotonus boyun ve sırt kaslarının kasılması ile karakterizedir** ve hastanın geriye doğru yay şeklinde bükülmesine neden olur.",
+    "trap": "Opistotonus = boyun+sırt kasları.",
+    "p": 16,
+    "hl": "Opistotonus; boyun ve sırt kaslarının kasılması ile karakterizedir",
+    "akilda": "Opistotonus = boyun + sırt kasları",
+    "x": {
+      "A": "Çene kaslarının spazmi trismus'tur.",
+      "B": "Yüz kaslarının kasılması risus sardonicus'tur.",
+      "D": "Karın kasları etkilenebilir ama opistotonus boyun/sırt kaslarını tanımlar.",
+      "E": "El kaslarının kasılması opistotonus değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Neonatal tetanozda primer enfeksiyon nereden başlar?",
+    "o": [
+      "A) Kulaktan",
+      "B) Ağız boşluğundan",
+      "C) Göbek bağı kesim yerinden",
+      "D) Derideki kesiklerden",
+      "E) Solunum yolundan"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Neonatal tetanozda primer enfeksiyon göbek bağı kesim yerinden başlar** ve ilerleyerek generalize hale gelir. Mortalite tedavisiz %90'dır.",
+    "trap": "Neonatal tetanoz → göbek bağı → gelişmekte olan ülkeler → mortalite %90.",
+    "p": 18,
+    "hl": "Neonatal tetanoz (yedinci gün hastalığı)",
+    "akilda": "Neonatal tetanoz: göbek bağı giriş, mortalite %90",
+    "x": {
+      "A": "Sefalik tetanoz kulaktan başlayabilir.",
+      "B": "Ağız boşluğu giriş yolu değildir.",
+      "D": "Deri kesikleri diğer tetanoz tipleri için giriş yoludur.",
+      "E": "Solunum yolu tetanoz için giriş yolu değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Lokalize tetanozun prognozu nasıldır?",
+    "o": [
+      "A) Çok kötüdür",
+      "B) Orta derecede kötüdür",
+      "C) Oldukça iyidir",
+      "D) Ölümcüldür",
+      "E) Prognoz yoktur"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Lokalize tetanozda prognoz oldukça iyidir.** Primer enfeksiyon bakterinin yerleştiği yaralanma bölgesi ile sınırlı kalır.",
+    "trap": "Lokalize tetanoz iyi prognozlu; sefalik tetanoz zayıf prognozludur.",
+    "p": 18,
+    "hl": "Prognozu oldukça iyidir",
+    "akilda": "Lokalize tetanoz: iyi prognoz",
+    "x": {
+      "A": "Lokalize tetanoz prognoz kötü değildir.",
+      "B": "Orta değil, oldukça iyidir.",
+      "D": "Ölümcüllük sefalik ve neonatal tetanoz için geçerlidir.",
+      "E": "Prognoz değerlendirilebilir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. tetani enfeksiyonunda tanı nasıl konulur?",
+    "o": [
+      "A) Kültür ile",
+      "B) Antikor testi ile",
+      "C) Klinik görünüm ile",
+      "D) PCR ile",
+      "E) Dışkı toksini ile"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanozda KLİNİK görünüm tanı koydurur; laboratuvar testleri yapılmaz.** Kültür %30 pozitiflik gösterir, hastada toksin ve antikor saptanamaz.",
+    "trap": "Laboratuvar testleri yetersizdir; klinik tanı esastır.",
+    "p": 19,
+    "hl": "KLİNİK görünüm tanı koydurur. Laboratuvar testleri YAPILMAZ",
+    "akilda": "Tetanoz tanısı: klinik; LAB testleri YAPILMAZ",
+    "x": {
+      "A": "Kültür %30 pozitiftir; kesin tanı için güvenilir değildir.",
+      "B": "Hastada toksin motor nöronlara bağlandığından antikor saptanamaz.",
+      "D": "PCR rutin tanıda kullanılmaz.",
+      "E": "Dışkı toksin testi C. difficile tanısında kullanılır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Erişkinlere tetanoz rapel dozu ne sıklıkla uygulanır?",
+    "o": [
+      "A) Her 3 yılda bir",
+      "B) Her 5 yılda bir",
+      "C) Her 10 yılda bir",
+      "D) Her 15 yılda bir",
+      "E) Yalnızca travma durumunda"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Erişkine her 10 yılda bir rapel doz uygulanır;** ancak travma öyküsü varsa bu süre 5 yıla indirilir.",
+    "trap": "Normal aralık 10 yıl; travmada 5 yıla iner.",
+    "p": 20,
+    "hl": "Erişkine her 10 yılda bir rapel doz uyg (travma öyküsü varsa 5 yıl)",
+    "akilda": "Rapel: 10 yılda bir (travmada 5 yıl)",
+    "x": {
+      "A": "3 yıllık aralık gerekmez.",
+      "B": "5 yıllık aralık yalnızca travma öyküsünde uygulanır.",
+      "D": "15 yıl çok uzundur.",
+      "E": "Travma olmasa bile 10 yılda bir rapel uygulanır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanoz tedavisinde aşağıdakilerden hangisi KULLANILMAZ?",
+    "o": [
+      "A) Yaranın debridmanı",
+      "B) Pasif immünizasyon (THIG)",
+      "C) Metronidazol",
+      "D) Toksoid aşı",
+      "E) Kortikosteroid"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Kortikosteroid tetanoz tedavisinde kullanılmaz.** Tedavi yaranın debridmanı, THIG, antibiyotik (metronidazol) ve toksoid aşıyı kapsar.",
+    "trap": "Kortikosteroid tetanoz tedavisinde yer almaz.",
+    "p": 20,
+    "hl": "Antibiyotik kullanımı (metronidazol)",
+    "akilda": "Tetanoz tedavi: debridman + THIG + metronidazol + aşı",
+    "x": {
+      "A": "Yara debridmanı standart tedavidir.",
+      "B": "THIG pasif immünizasyon için kullanılır.",
+      "C": "Metronidazol antibiyotik tedavisinde kullanılır.",
+      "D": "Toksoid aşı aktif immünizasyon için kullanılır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens kültürde nasıl ürer?",
+    "o": [
+      "A) Çok yavaş ürer",
+      "B) Yavaş ürer",
+      "C) Hızla yayılarak ürer",
+      "D) Üremez",
+      "E) Orta hızda ürer"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens laboratuvar kültüründe hızla yayılarak ürer.** Bu özellik C. tetani'den en belirgin farklarından biridir.",
+    "trap": "C. perfringens hızlı; C. tetani yavaş ve zor ürer.",
+    "p": 22,
+    "hl": "Laboratuvar kültüründe hızla yayılarak ürer",
+    "akilda": "C. perfringens: hızlı üreme",
+    "x": {
+      "A": "Hızla yayılarak ürer; yavaş değil.",
+      "B": "Yavaş üreme C. tetani için geçerlidir.",
+      "D": "C. perfringens kültürde ürer.",
+      "E": "Orta hız değil, hızlı bir üremedir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens sporlarının tipi nedir?",
+    "o": [
+      "A) Terminal sporlu",
+      "B) Santral sporlu",
+      "C) Subterminal sporlu",
+      "D) Dağınık sporlu",
+      "E) Sporsuz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens subterminal sporludur** ve sporlar anaerop ve asidik ortamda açılarak vejetatif forma geçer.",
+    "trap": "Terminal spor C. tetani; subterminal spor C. perfringens.",
+    "p": 22,
+    "hl": "Subterminal sporlar anaerop ve asidik ortamda",
+    "akilda": "C. perfringens → subterminal spor",
+    "x": {
+      "A": "Terminal spor C. tetani'nin özelliğidir.",
+      "B": "Santral spor bazı diğer türlerde görülür.",
+      "D": "Dağınık spor Clostridium'da görülmez.",
+      "E": "C. perfringens spor oluşturur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens kanlı agarda hangi özelliği gösterir?",
+    "o": [
+      "A) Tek hemoliz zon",
+      "B) Çift hemoliz zon",
+      "C) Hemoliz oluşturmaz",
+      "D) Alfa hemoliz",
+      "E) Gamma hemoliz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens kanlı agarda çift hemoliz zon oluşturur.** Bu özellik tanıda yardımcıdır.",
+    "trap": "C. perfringens çift hemoliz zon oluşturur; C. tetani alfa hemoliz.",
+    "p": 23,
+    "hl": "Kanlı agarda çift hemoliz zon oluşumu",
+    "akilda": "C. perfringens: çift hemoliz zon",
+    "x": {
+      "A": "Tek hemoliz zon C. perfringens için karakteristik değildir.",
+      "C": "Hemoliz önemli bir özelliğidir.",
+      "D": "Sadece alfa hemoliz değil, çift zon oluşturur.",
+      "E": "Gamma (non-hemoliz) geçerli değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens'in sütü pıhtılaştırma özelliğinin adı nedir?",
+    "o": [
+      "A) CAMP testi",
+      "B) Nagler reaksiyonu",
+      "C) Stormy fermentasyon",
+      "D) Lesitinaz testi",
+      "E) Turnusol testi"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens sütü pıhtılaştırma etkisi stormy fermentasyon veya fırtına etkisi** olarak adlandırılır.",
+    "trap": "Stormy fermentasyon C. perfringens'e özgü.",
+    "p": 23,
+    "hl": "Sütü pıhtılaştırma etkisi (stormy fermentasyon, fırtına etkisi)",
+    "akilda": "C. perfringens: stormy fermentasyon",
+    "x": {
+      "A": "CAMP testi S. agalactiae için kullanılır.",
+      "B": "Nagler reaksiyonu alfa toksin için kullanılır.",
+      "D": "Lesitinaz testi ayrı biyokimyasal testtir.",
+      "E": "Turnusol testi genel biyokimyasal testtir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens için ters CAMP testi sonucu nedir?",
+    "o": [
+      "A) Negatif",
+      "B) Şüpheli",
+      "C) Pozitif",
+      "D) Değişken",
+      "E) Uygulanamaz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens ters CAMP testi pozitiftir.** Bu özellik tanımlamada kullanılan biyokimyasal özelliklerden biridir.",
+    "trap": "Ters CAMP testi C. perfringens için POZİTİF.",
+    "p": 23,
+    "hl": "Ters CAMP testi pozitif",
+    "akilda": "C. perfringens: ters CAMP POZİTİF",
+    "x": {
+      "A": "Ters CAMP testi negatif değil, pozitiftir.",
+      "B": "Şüpheli değil, pozitif sonuç verir.",
+      "D": "Değişken değil; sabit pozitif sonuç.",
+      "E": "Ters CAMP testi C. perfringens için uygulanabilir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens alfa toksininin enzimatik aktivitesi nedir?",
+    "o": [
+      "A) Proteaz",
+      "B) Nöraminidaz",
+      "C) Lesitinaz (fosfolipaz C)",
+      "D) Hiyaluronidaz",
+      "E) Kollajenaz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Alfa toksin lesitinaz (fosfolipaz C) aktivitesine sahiptir** ve eritrosit, trombosit, lökosit ve endotel hücrelerini parçalar. Gazlı gangren patogenezinde en önemli toksindir.",
+    "trap": "Alfa toksin = lesitinaz = fosfolipaz C.",
+    "p": 26,
+    "hl": "Lesitinaz (fosfolipaz C, lesitinaz) aktivitesi ile pek çok hücre için toksiktir",
+    "akilda": "Alfa toksin = lesitinaz (fosfolipaz C)",
+    "x": {
+      "A": "Proteaz aktivitesi yoktur.",
+      "B": "Nöraminidaz farklı bir enzimdir.",
+      "D": "Hiyaluronidaz C. perfringens'in başka bir faktörüdür.",
+      "E": "Kollajenaz doku yıkımında rol oynar ama alfa toksin değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens alfa toksinini tespit etmek için kullanılan test hangisidir?",
+    "o": [
+      "A) CAMP testi",
+      "B) Spot indol testi",
+      "C) Nagler reaksiyonu",
+      "D) Oxidase testi",
+      "E) Turnusol testi"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Nagler reaksiyonu alfa toksin aktivitesini belirlemek için kullanılır.** Yumurta sarısı agarındaki lesitini parçalayarak çözünmeyen digliseritlere dönüştürür.",
+    "trap": "Nagler reaksiyonu = alfa toksin (lesitinaz) aktivitesi.",
+    "p": 26,
+    "hl": "Nagler reaksiyonu ile belirlenir",
+    "akilda": "Nagler reaksiyonu = alfa toksin tespiti",
+    "x": {
+      "A": "CAMP testi S. agalactiae tanısında kullanılır.",
+      "B": "Spot indol testi biyokimyasal tanımlama içindir.",
+      "D": "Oxidase testi Gram-negatif bakteriler için kullanılır.",
+      "E": "Turnusol testi genel biyokimyasal test."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens alfa toksini hangi klinik tablonun başlıca nedenidir?",
+    "o": [
+      "A) Nekrotizan enterit",
+      "B) Besin zehirlenmesi",
+      "C) Antibiyotik ilişkili diyare",
+      "D) Gazlı gangren (klostridial miyonekroz)",
+      "E) Neonatal enfeksiyon"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Alfa toksin özellikle gazlı gangren kliniğinden sorumludur.** Ağır hemoliz, vasküler geçirgenlik artışı, doku yıkımı ve miyokardiyal fonksiyon bozukluklarına yol açar.",
+    "trap": "Alfa toksin → gazlı gangren; enterotoksin → besin zehirlenmesi.",
+    "p": 26,
+    "hl": "Özellikle gazlı gangren kliniğinden sorumlu",
+    "akilda": "Alfa toksin → gazlı gangren (miyonekroz)",
+    "x": {
+      "A": "Nekrotizan enterit tip C'nin beta toksiniyle oluşur.",
+      "B": "Besin zehirlenmesi enterotoksin ile oluşur.",
+      "C": "Antibiyotik ilişkili diyare C. difficile ile ilgilidir.",
+      "E": "Neonatal enfeksiyon C. tetani ile ilgilidir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens beta toksini hangi klinik tabloya yol açar?",
+    "o": [
+      "A) Hemoliz",
+      "B) Spastik felç",
+      "C) Nekrotizan enterit",
+      "D) Gazlı gangren",
+      "E) Pseudomembranöz kolit"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Beta toksin bağırsak hareketinin yavaşlaması ve nekrotik lezyon oluşumu ile mukoza kaybına yol açar → nekrotizan enterit yapar.** Tip C suşları tarafından üretilir.",
+    "trap": "Beta toksin → nekrotizan enterit; alfa toksin → gazlı gangren.",
+    "p": 27,
+    "hl": "Nekrotizan enterit yapar",
+    "akilda": "Beta toksin → nekrotizan enterit",
+    "x": {
+      "A": "Hemoliz alfa toksin etkisidir.",
+      "B": "Spastik felç tetanospazmin etkisidir.",
+      "D": "Gazlı gangren alfa toksin ile oluşur.",
+      "E": "Pseudomembranöz kolit C. difficile ile oluşur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens epsilon toksini nasıl etki eder?",
+    "o": [
+      "A) Eritrosit yıkımı",
+      "B) Spastik felç",
+      "C) Tripsini aktive ederek GİS mukoza geçirgenliğini artırır",
+      "D) Asetilkolin inhibisyonu",
+      "E) Nörotransmitter blokajı"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Epsilon toksin tripsini aktive ederek GİS mukoza geçirgenliğini artırır.** Bu etki bağırsak bariyerinin bozulmasına katkı sağlar.",
+    "trap": "Epsilon toksin tripsin aktivasyonu ile mukoza geçirgenliğini artırır.",
+    "p": 27,
+    "hl": "Tripsini aktive ederek Gİ mukoza geçirgenliğini arttırır",
+    "akilda": "Epsilon toksin → tripsin aktivasyonu → mukoza geçirgenliği",
+    "x": {
+      "A": "Eritrosit yıkımı alfa toksin etkisidir.",
+      "B": "Spastik felç tetanospazmin etkisidir.",
+      "D": "Asetilkolin inhibisyonu botulinum toksini etkisidir.",
+      "E": "Nörotransmitter blokajı tetanospazmin etkisidir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens enterotoksini ne zaman üretilir?",
+    "o": [
+      "A) Logaritmik büyüme fazında",
+      "B) Lag fazında",
+      "C) Sporülasyon sırasında",
+      "D) Kapsül oluşumu sırasında",
+      "E) Bakteriyemi sırasında"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin vejetatiften spor forma geçerken (sporülasyon) üretilir.** İnce bağırsağın alkali ortamı sporülasyonu teşvik eder.",
+    "trap": "Enterotoksin sporülasyon sırasında üretilir; tetanospazmin durgun fazda.",
+    "p": 28,
+    "hl": "Vejetatiften spor forma geçerken üretilir (SPORÜLASYON)",
+    "akilda": "Enterotoksin → sporülasyon sırasında üretilir",
+    "x": {
+      "A": "Logaritmik fazda değil, sporülasyon sırasında üretilir.",
+      "B": "Lag fazında toksin üretimi yoktur.",
+      "D": "Kapsül oluşumu ile ilişkili değil.",
+      "E": "Bakteriyemi ile ilgisi yoktur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens enterotoksini hangi bağırsak bölümüne bağlanır?",
+    "o": [
+      "A) Mide",
+      "B) Duodenum",
+      "C) İleum ve jejunum",
+      "D) Kolon",
+      "E) Rektum"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin ileum ve jejunum epitel membran reseptörüne bağlanır; duodenumda bağlanmaz.** Bu bağlanma sıvı ve iyon kaybı ile sulu ishal tablosuna yol açar.",
+    "trap": "Enterotoksin ileum/jejunuma bağlanır; duodenuma değil.",
+    "p": 28,
+    "hl": "Toksin ileum ve jejunum epitel membran reseptörüne bağlanır",
+    "akilda": "Enterotoksin: ileum+jejunum; duodenum değil",
+    "x": {
+      "A": "Midede bağlanma olmaz.",
+      "B": "Duodenumda enterotoksin bağlanmaz.",
+      "D": "Kolona özgü bağlanma yoktur.",
+      "E": "Rektuma özgü bağlanma yoktur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens enterotoksini hangi rolü de üstlenir?",
+    "o": [
+      "A) Hemolizin",
+      "B) Nörotoksin",
+      "C) Süperantijen",
+      "D) Lipopolisakkarit",
+      "E) Pilor toksini"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin T lenfosit aktivitesini uyaran süperantijen rolü üstlenir.** Bu özellik immün sistem üzerindeki etkilerini anlamak açısından önemlidir.",
+    "trap": "Enterotoksin hem ishal hem süperantijen etkisi gösterir.",
+    "p": 28,
+    "hl": "SÜPERANTİJEN rolü var",
+    "akilda": "Enterotoksin = süperantijen + ishal",
+    "x": {
+      "A": "Hemolizin alfa toksin etkisidir.",
+      "B": "Nörotoksin tetanospazmin ve botulinum toksini için geçerlidir.",
+      "D": "LPS Gram-negatif bakteri özelliğidir.",
+      "E": "Pilor toksini farklı bir mekanizma."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens'in gazlı gangrendeki (klostridial miyonekroz) en sık etkeni olma oranı nedir?",
+    "o": [
+      "A) %20",
+      "B) %40",
+      "C) %60",
+      "D) %80",
+      "E) %95"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens gazlı gangrenin en sık etkenidir (%60).** Travma, cerrahi girişim veya travmasız olarak da ortaya çıkabilir.",
+    "trap": "Gazlı gangren etkenliği: %60.",
+    "p": 31,
+    "hl": "En sık etkeni (%60)",
+    "akilda": "C. perfringens → gazlı gangren %60",
+    "x": {
+      "A": "%20 oranı yanlıştır.",
+      "B": "%40 oranı yanlıştır.",
+      "D": "%80 oranı aşırı yüksektir.",
+      "E": "%95 oranı gerçekçi değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Gazlı gangren mikroskobik incelemesinde ne gözlenir?",
+    "o": [
+      "A) Bol lökosit ve bakteri",
+      "B) Yalnızca lökosit",
+      "C) Bol dikdörtgen bakteriler ve enflamatuvar hücre yokluğu",
+      "D) Yuvarlak sporlar",
+      "E) Sadece eritrositler"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Gazlı gangren mikroskobisinde bol miktarda dikdörtgen biçiminde bakteriler gözlenir; enflamatuvar hücrelere rastlanmaz.** Toksin ortamdaki lökositleri tahrip eder.",
+    "trap": "Gazlı gangren ayırt edici özelliği: lökosit yokluğu + dikdörtgen bakteriler.",
+    "p": 32,
+    "hl": "enflamatuvar hc.lere rastlanmaz",
+    "akilda": "Gazlı gangren mikros: dikdörtgen bakteri + lökosit yok",
+    "x": {
+      "A": "Lökositler toksin etkisiyle yoktur.",
+      "B": "Lökosit yokluğu karakteristiktir.",
+      "D": "Dikdörtgen bakteriler görülür, yuvarlak spor değil.",
+      "E": "Eritrositler hemoliz nedeniyle parçalanır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Gazlı gangrende sistemik yayılım mortalitesi ne kadardır?",
+    "o": [
+      "A) %10",
+      "B) %20",
+      "C) %30",
+      "D) %50",
+      "E) %70"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Gazlı gangrenin sistemik yayılımı %50 mortalite nedenidir.** Hızla ilerleyen doku nekrozu, şok ve renal yetmezlik hayatı tehdit eder.",
+    "trap": "Gazlı gangren mortalite %50; neonatal tetanoz %90.",
+    "p": 32,
+    "hl": "sistemik yayılımı yüksek mortalite nedeni (%50)",
+    "akilda": "Gazlı gangren mortalite: %50 (sistemik)",
+    "x": {
+      "A": "%10 oranı çok düşüktür.",
+      "B": "%20 oranı yanlıştır.",
+      "C": "%30 oranı yanlıştır.",
+      "E": "%70 oranı aşırı yüksektir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens besin zehirlenmesinde klinik belirtiler kaç saat içinde başlar?",
+    "o": [
+      "A) 1-2 saat",
+      "B) 2-6 saat",
+      "C) 8-24 saat",
+      "D) 24-48 saat",
+      "E) 48-72 saat"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens besin zehirlenmesinde klinik belirtiler 8-24 saat içinde başlar.** Abdominal kramp ve ateşsiz sulu diyare hızla gelişir.",
+    "trap": "C. perfringens 8-24 saat; S. aureus 2-6 saat.",
+    "p": 34,
+    "hl": "Klinik belirtiler 8-24 saat içinde başlar",
+    "akilda": "C. perfringens gıda zehir.: 8-24 saat",
+    "x": {
+      "A": "1-2 saat S. aureus toksin zehirlenmesi sürecidir.",
+      "B": "2-6 saat S. aureus için tipiktir.",
+      "D": "24-48 saat C. perfringens için geç.",
+      "E": "48-72 saat C. perfringens için değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens besin zehirlenmesinde antibiyotik önerilir mi?",
+    "o": [
+      "A) Evet, her durumda önerilir",
+      "B) Yalnızca ağır vakalarda önerilir",
+      "C) Önerilmez; kendiliğinden iyileşir",
+      "D) Yalnızca çocuklarda önerilir",
+      "E) Yalnızca yetişkinlerde önerilir"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Gıda zehirlenmesinde semptomatik tedavi uygulanır; antibiyotik önerilmez** çünkü bu tür gıda zehirlenmeleri kendiliğinden iyileşir.",
+    "trap": "C. perfringens besin zehirlenmesi kendiliğinden iyileşir → antibiyotik gerekmez.",
+    "p": 39,
+    "hl": "antibiyotik önerilmez çünkü bu tür gıda zehirlenmeleri kendiliğinden iyileşir",
+    "akilda": "C. perfringens gıda zehir.: antibiyotik YOK",
+    "x": {
+      "A": "Antibiyotik önerilmez.",
+      "B": "Ağır vakalarda da antibiyotik rutin değil.",
+      "D": "Çocuklar için de aynı kural.",
+      "E": "Yetişkinler için de aynı kural."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Nekrotizan enterit (pig-bel) hangi C. perfringens tipi tarafından oluşturulur?",
+    "o": [
+      "A) Tip A",
+      "B) Tip B",
+      "C) Tip C",
+      "D) Tip D",
+      "E) Tip E"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Nekrotizan enterit Tip C tarafından oluşturulur** ve hastalığa beta-toksin neden olur.",
+    "trap": "Nekrotizan enterit = Tip C + beta toksin.",
+    "p": 36,
+    "hl": "Tip C oluşturur. Hastalığa beta-toksin neden olur",
+    "akilda": "Nekrotizan enterit: Tip C + beta toksin",
+    "x": {
+      "A": "Tip A yumuşak doku enfeksiyonları ve besin zehirlenmesinden sorumludur.",
+      "B": "Tip B hayvanlarda hastalığa yol açar.",
+      "D": "Tip D hayvanlarda görülür.",
+      "E": "Tip E hayvanlarda görülür."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Nekrotizan enteritin risk faktörlerinden hangisi doğrudur?",
+    "o": [
+      "A) Protein açısından zengin beslenen kişiler",
+      "B) Protein yoksunluğu olanlar",
+      "C) Meyve çok tüketenler",
+      "D) Aşırı aşılanan bireyler",
+      "E) Sağlıklı yetişkinler"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Protein yoksunluğu tripsin proteaz enzim sentezinin yetersizliğine yol açar** ve beta toksinini parçalayacak tripsin olmadığından nekrotizan enterit için risk faktörüdür.",
+    "trap": "Protein yoksunluğu → az tripsin → beta toksin parçalanamaz → hastalık.",
+    "p": 36,
+    "hl": "Protein yoksunluğu (tripsin proteaz enzim sentezinin yetersizliğine yol açar)",
+    "akilda": "Nekrotizan enterit risk: protein yoksunluğu → az tripsin",
+    "x": {
+      "A": "Protein zengin beslenme koruyucudur.",
+      "C": "Meyve tüketimi risk faktörü değildir.",
+      "D": "Aşılanma risk azaltır.",
+      "E": "Sağlıklı yetişkinler düşük risk grubundadır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. perfringens kültür tanısında katalaz sonucu nedir?",
+    "o": [
+      "A) Pozitif",
+      "B) Değişken",
+      "C) Negatif",
+      "D) Zayıf pozitif",
+      "E) Uygulanamaz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens kültür tanısında katalaz negatiftir.** Tanısal biyokimyasal profil: katalaz negatif, spot indol pozitif, lesitinaz pozitif, lipaz negatif.",
+    "trap": "C. perfringens katalaz NEGATİF.",
+    "p": 37,
+    "hl": "Katalaz: Negatif, Spot indol: Pozitif, Lesitinaz: Pozitif, Lipaz: Negatif",
+    "akilda": "C. perfringens: Katalaz(-), İndol(+), Lesitinaz(+), Lipaz(-)",
+    "x": {
+      "A": "Katalaz pozitif değil, negatiftir.",
+      "B": "Değişken değil; sabit negatif sonuç.",
+      "D": "Zayıf pozitif değil; negatiftir.",
+      "E": "Katalaz testi C. perfringens için uygulanabilir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. botulinum kaç farklı botulinum toksini üretir?",
+    "o": [
+      "A) 3",
+      "B) 5",
+      "C) 7",
+      "D) 9",
+      "E) 12"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Antijenik olarak yedi ayrı botulinum toksini (A-G) tanımlanmıştır.** İnsan hastalıkları tip A, B, E ve F ile ilişkilidir.",
+    "trap": "7 farklı botulinum toksini (A-G); insan hastalığı: A, B, E, F.",
+    "p": 41,
+    "hl": "Antijenik olarak yedi ayrı botulinum toksini (A-G) tanımlı",
+    "akilda": "Botulinum: 7 toksin (A-G); insan: A,B,E,F",
+    "x": {
+      "A": "3 toksin yanlıştır.",
+      "B": "5 toksin yanlıştır.",
+      "D": "9 toksin yanlıştır.",
+      "E": "12 toksin yanlıştır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Botulinum toksini hangi kontrol ve yapıda üretilir?",
+    "o": [
+      "A) Plazmit kontrolünde, A-B yapısında",
+      "B) Kromozyom kontrolünde, tek zincirli",
+      "C) Faj kontrolünde, A-B yapısında",
+      "D) Transpozonda kodlu, polimerik",
+      "E) Mitokondride kodlu"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Botulinum toksini faj kontrolünde üretilir ve protein A-B yapısındadır.** Toksin bağırsaktan emilerek periferik sinirlere ulaşır.",
+    "trap": "Botulinum toksini → faj kontrolünde; tetanospazmin → plazmit.",
+    "p": 42,
+    "hl": "Botulinum toksini faj kontrolünde ve protein A-B yapısındadır",
+    "akilda": "Botulinum toksini: faj kontrolünde + A-B yapısı",
+    "x": {
+      "A": "Plazmit kontrolü tetanospazmin için geçerlidir.",
+      "B": "Tek zincirli değil; A-B yapılıdır.",
+      "D": "Transpozonda kodlu değildir.",
+      "E": "Mitokondride gen kodlaması olmaz."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Botulinum toksini sinir sisteminde nasıl etki eder?",
+    "o": [
+      "A) GABA salınımını inhibe eder",
+      "B) Asetilkolin salınımını geri dönüşümsüz inhibe eder",
+      "C) Noradrenalin salınımını artırır",
+      "D) Dopamin reseptörlerine bağlanır",
+      "E) Serotonin uptake'i engeller"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Botulinum toksini dönüşümsüz asetilkolin salınımını inhibe eder.** Nöromusküler bileşkedeki kolinerjik reseptörlere bağlanarak flask paraliziye yol açar.",
+    "trap": "Botulinum: ACh inhibisyonu → flask felç; tetanoz: GABA/glisin → spastik felç.",
+    "p": 42,
+    "hl": "dönüşümsüz asetil kolin salınımını inhibe eder",
+    "akilda": "Botulinum: ACh inhibisyonu → flask (gevşek) felç",
+    "x": {
+      "A": "GABA inhibisyonu tetanospazmin etkisidir.",
+      "C": "Noradrenalin ile ilgisi yoktur.",
+      "D": "Dopamin reseptörleri hedef değildir.",
+      "E": "Serotonin mekanizması ile ilgisi yoktur."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. botulinum sporları hangi koşulda ölür?",
+    "o": [
+      "A) Kaynatma ile",
+      "B) Yüksek tuz yoğunluğunda",
+      "C) Alkali pH'da",
+      "D) Soğuk ortamda",
+      "E) Asidik ortamda"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Botulinum sporları yüksek tuz yoğunluğunda ölür.** Ancak önceden oluşmuş toksin kaynatma ile 10 dakikada etkisini kaybeder.",
+    "trap": "Yüksek tuz sporu öldürür; kaynatma toksini inaktive eder.",
+    "p": 44,
+    "hl": "Sporlar yüksek tuz yoğunluğunda ölür. Toksin ise kaynatma ile 10 dakikada etkisini kaybeder",
+    "akilda": "Spor: yüksek tuz öldürür; toksin: kaynatma 10 dk",
+    "x": {
+      "A": "Kaynatma toksini inaktive eder; sporu değil.",
+      "C": "Alkali pH sporu doğrudan öldürmez.",
+      "D": "Soğuk ortam sporu konserve eder.",
+      "E": "Asidik pH sporu öldürmez."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Bebek botulizminde en önemli kontamine kaynak hangisidir?",
+    "o": [
+      "A) Konserve yiyecekler",
+      "B) Bal",
+      "C) Et ürünleri",
+      "D) Süt ürünleri",
+      "E) Meyve suyu"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Bebek botulizminde sporlar kontamine BAL tüketimi ile ilişkilendirildiği için 1 yaşından küçük çocuğa bal yedirilmemelidir.**",
+    "trap": "Bebek botulizmi → 1 yaş altı → BAL vermeme.",
+    "p": 50,
+    "hl": "1 yaşından küçük çocuğa bal yedirilmemeli",
+    "akilda": "Bebek botulizmi: bal vermeme (1 yaş altı)",
+    "x": {
+      "A": "Konserve yiyecek yetişkin botulizmi için tipik.",
+      "C": "Et ürünleri yetişkin botulizmi için tipik.",
+      "D": "Süt ürünleri bebek botulizmi için birincil risk değil.",
+      "E": "Meyve suyu birincil risk değil."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Botulizm tedavisinde trivalan antitoksin hangi toksin tiplerine karşı kullanılır?",
+    "o": [
+      "A) A, B ve C",
+      "B) A, B ve D",
+      "C) A, B ve E",
+      "D) B, D ve F",
+      "E) C, D ve G"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Toksin A, B ve E'ye karşı trivalan botulinum antitoksin kullanılır.** Kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir.",
+    "trap": "Trivalan antitoksin: A, B ve E tiplerine karşı.",
+    "p": 49,
+    "hl": "Toksin A, B ve E'ye karşı trivalan botulinum antitoksin kullanımı",
+    "akilda": "Botulizm antitoksin: A, B, E (trivalan)",
+    "x": {
+      "A": "Tip C insan hastalığı için önemli değildir.",
+      "B": "Tip D insan hastalığı için önemli değildir.",
+      "D": "Bu kombinasyon doğru değildir.",
+      "E": "Bu kombinasyon doğru değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. difficile iki toksini nelerdir?",
+    "o": [
+      "A) Alfa toksin ve beta toksin",
+      "B) Tetanospazmin ve tetanolizin",
+      "C) Enterotoksin (Toksin A) ve sitotoksin (Toksin B)",
+      "D) Nörotoksin ve hemolizin",
+      "E) Epsilon toksin ve iota toksin"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. difficile enterotoksin (toksin A) ve sitotoksin (toksin B) olmak üzere iki toksin üretir.** Toksin A nötrofiller için kemotaktiktir; Toksin B intestinal geçirgenliği artırarak diyare yapar.",
+    "trap": "C. difficile: Toksin A (enterotoksin) + Toksin B (sitotoksin).",
+    "p": 52,
+    "hl": "Enterotoksin (toksin A): Nötrofiller için kemotaktik",
+    "akilda": "C. difficile: Toksin A (enterotoksin) + Toksin B (sitotoksin)",
+    "x": {
+      "A": "Alfa ve beta toksin C. perfringens'e aittir.",
+      "B": "Tetanospazmin ve tetanolizin C. tetani'ye aittir.",
+      "D": "Nörotoksin ve hemolizin C. difficile toksini değil.",
+      "E": "Epsilon ve iota toksin C. perfringens tiplerine aittir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. difficile Toksin B nasıl etki eder?",
+    "o": [
+      "A) Nötrofiller için kemotaktik",
+      "B) İntestinal geçirgenliği artırarak diyare yapar",
+      "C) Eritrosit hemolizi",
+      "D) Spastik felç",
+      "E) Nörotransmitter blokajı"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Sitotoksin (Toksin B) intestinal geçirgenliği artırarak diyare yapar.** Toksin A ise nötrofiller için kemotaktik özellikte olup ileuma PNL infiltrasyonunu uyarır.",
+    "trap": "Toksin A: kemotaksi; Toksin B: geçirgenlik artışı ve diyare.",
+    "p": 52,
+    "hl": "Sitotoksin (toksin B): İntestinal geçirgenliği arttırarak diyare yp",
+    "akilda": "Toksin B = sitotoksin = geçirgenlik artışı",
+    "x": {
+      "A": "Nötrofil kemotaksisi Toksin A özelliğidir.",
+      "C": "Eritrosit hemolizi C. difficile toksini değil.",
+      "D": "Spastik felç tetanospazmin etkisidir.",
+      "E": "Nörotransmitter blokajı botulinum/tetanospazmin etkisidir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. difficile'ye bağlı hastalık riskini artıran antibiyotikler hangileridir?",
+    "o": [
+      "A) Metronidazol ve vankomisin",
+      "B) Penisilin ve ampisilin",
+      "C) Klindamisin, sefalosporinler ve florokinolonlar",
+      "D) Tetrasiklinler ve kloramfenikol",
+      "E) Aminoglikozidler ve polimiksinler"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Klindamisin, sefalosporinler ve florokinolon antibiyotiklerine direnç bakterinin bağırsak florasında daha çok üremesine yol açar.** Bu antibiyotikler hastalık riskini artırır.",
+    "trap": "Risk AB: klindamisin, sefalosporin, florokinolon. Tedavi AB: metronidazol, vankomisin.",
+    "p": 53,
+    "hl": "Klindamisin, sefalosporinler ve florokinolon antibiyotiklerine direnç",
+    "akilda": "C. difficile risk AB: klindamisin, sefalosporin, florokinolon",
+    "x": {
+      "A": "Metronidazol ve vankomisin C. difficile TEDAVİSİNDE kullanılır.",
+      "B": "Penisilin ve ampisilin birincil risk faktörü değil.",
+      "D": "Tetrasiklinler ve kloramfenikol birincil risk değil.",
+      "E": "Aminoglikozidler ve polimiksinler birincil risk değil."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Pseudomembranöz kolitte kolonoskopide ne görülür?",
+    "o": [
+      "A) Normal mukoza",
+      "B) Eritematöz ülserler",
+      "C) Beyazımsı plaklar (pseudomembranlar)",
+      "D) Polip oluşumları",
+      "E) Hemoraji odakları"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Pseudomembranöz kolitte kolonoskopi ile bütünlüğü bozulmamış kolon dokusunun üzerini kaplayan beyazımsı plaklar (pseudomembranlar) görülür.**",
+    "trap": "Pseudomembranöz kolit: kolonoskopi → beyazımsı plaklar.",
+    "p": 56,
+    "hl": "beyazımsı plaklar (pseudomembranlar) görülür",
+    "akilda": "Pseudomembranöz kolit: kolonoskopi → beyazımsı plaklar",
+    "x": {
+      "A": "Normal mukoza değil; pseudomembranlar görülür.",
+      "B": "Eritematöz ülserler bu tablonun tanımı değil.",
+      "D": "Polip oluşumu C. difficile tablosu değil.",
+      "E": "Hemoraji odakları pseudomembranöz kolitin karakteristiği değil."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. difficile tanısında hangi kültür besiyeri kullanılır?",
+    "o": [
+      "A) Kanlı agar",
+      "B) CCFA (sikloserin-sefoksitin-fruktoz agar)",
+      "C) MacConkey agar",
+      "D) Çikolata agar",
+      "E) Thayer-Martin agar"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. difficile CCFA (sikloserin-sefoksitin-fruktoz agar) besiyerinde tipik koloniler yaparak ürer.** UV altında koloniler floresan verir ve sarı, buzlu cam koloni morfolojisi gösterir.",
+    "trap": "C. difficile kültür besiyeri: CCFA (sikloserin-sefoksitin-fruktoz agar).",
+    "p": 57,
+    "hl": "CCFA (sikloserin-sefoksitin-fruktoz agar)",
+    "akilda": "C. difficile besiyeri: CCFA",
+    "x": {
+      "A": "Kanlı agar C. difficile için selektif değildir.",
+      "C": "MacConkey agar Gram-negatif bakteriler için kullanılır.",
+      "D": "Çikolata agar Haemophilus/Neisseria için kullanılır.",
+      "E": "Thayer-Martin agar gonore tanısında kullanılır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. difficile tedavisinde neden relaps sıktır?",
+    "o": [
+      "A) Antibiyotikler etkisizdir",
+      "B) Toksin üretimi durmaz",
+      "C) Antibiyotikler spor formlarını öldürmez",
+      "D) Hastalar immünite geliştirir",
+      "E) Tedavi süresi kısadır"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Antibiyotikler spor formları öldürmediği için relaps sıktır.** Spor formları bağırsakta kalarak tekrar vejetatif forma dönebilir.",
+    "trap": "C. difficile relapsu: antibiyotikler sporu öldüremez.",
+    "p": 58,
+    "hl": "Antibiyotikler spor formları öldürmediği için relaps sıktır",
+    "akilda": "C. difficile relaps: antibiyotik sporu öldürmez",
+    "x": {
+      "A": "Antibiyotikler etkili ancak sporları öldürmez.",
+      "B": "Toksin üretimi durur ama sporlar hayatta kalır.",
+      "D": "İmmünite gelişmesi relapsa katkı sağlamaz.",
+      "E": "Tedavi süresi relapsa tek neden değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. septicum hangi hasta gruplarında sık görülür?",
+    "o": [
+      "A) Genç ve sağlıklı bireyler",
+      "B) Gizli kolon kanseri, akut lösemi ve diyabeti olan hastalar",
+      "C) Yalnızca çocuklar",
+      "D) Hamile kadınlar",
+      "E) Aşırı kilolu bireyler"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. septicum gizli kolon kanseri, akut lösemi ve diyabeti olan hastalarda sık görülür.** Travmatik olmayan miyonekroz nedeni önemli bir patojendir.",
+    "trap": "C. septicum risk grubu: kolon kanseri + lösemi + diyabet.",
+    "p": 59,
+    "hl": "Gizli kolon kanseri, akut lösemi ve diyabeti olan hastalarda sıktır",
+    "akilda": "C. septicum: kolon kanseri+lösemi+diyabet",
+    "x": {
+      "A": "Genç ve sağlıklı bireylerde nadir görülür.",
+      "C": "Yalnızca çocuklarda değil; özellikle belirtilen risk gruplarında.",
+      "D": "Hamilelik birincil risk faktörü değildir.",
+      "E": "Obezite birincil risk faktörü değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "C. tertium neden tanısal sorunlara yol açar?",
+    "o": [
+      "A) Spor oluşturmadığı için",
+      "B) Hızla ölür",
+      "C) AEROBİK üreyebilmesi nedeniyle",
+      "D) Toksin üretmediği için",
+      "E) Çok nadir görüldüğü için"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. tertium aerobik üreyebilmesi nedeniyle tanısal sorunlar yaratır.** Doğru identifikasyon: sporların gözlenmesi ve organizmanın anaerobik olarak daha iyi üremesinin belirlenmesi ile yapılır.",
+    "trap": "C. tertium aerobik üreyen anaerop → tanısal zorluk.",
+    "p": 60,
+    "hl": "Bu organizma, AEROBİK üreyebilmesi nedeni ile tanısal sorunlar olabilmekte",
+    "akilda": "C. tertium: aerobik üreme → tanısal sorun",
+    "x": {
+      "A": "Spor oluşturur; bu tanısal araç olarak kullanılır.",
+      "B": "Hızla ölmez; aerobik üreyebilir.",
+      "D": "Toksin üretimi tanısal sorun nedeni değildir.",
+      "E": "Nadir olması değil; aerobik üreme sorun yaratır."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium türlerinin patojenisite kapasitesinde spor oluşumunun önemi nedir?",
+    "o": [
+      "A) Hızlı üreme sağlar",
+      "B) Toksin üretimini artırır",
+      "C) Olumsuz ortam şartlarında canlı kalabilme yeteneği sağlar",
+      "D) Antibiyotiklere direnç sağlar",
+      "E) Konağın immün sistemini baskılar"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Spor oluşturabilmelerinden dolayı olumsuz ortam şartlarında canlı kalabilme yetenekleri** Clostridium patojenisite kapasitesinin temel mekanizmalarından biridir.",
+    "trap": "Spor → olumsuz ortamda kalma; vejetatif form → toksin üretimi.",
+    "p": 7,
+    "hl": "Spor oluşturabilmelerinden dolayı olumsuz ortam şartlarında",
+    "akilda": "C. perfringens: spor → olumsuz ortamda yaşama",
+    "x": {
+      "A": "Hızlı üreme spor ile değil, vejetatif formla ilgilidir.",
+      "B": "Toksin üretimi vejetatif formda olur.",
+      "D": "Antibiyotik direnci spor ile dolaylı olarak ilgilidir.",
+      "E": "İmmün baskılama birincil mekanizma değildir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanolizin hangi özelliğe sahiptir?",
+    "o": [
+      "A) Isıya duyarlı nörotoksin",
+      "B) Spastik felç yapan toksin",
+      "C) Oksijene duyarlı hemolizin",
+      "D) Plazmit kodlu toksin",
+      "E) Enterotoksin"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanolizin oksijene duyarlı bir hemolizindir** ve hemoliz ile yara çevresindeki hücre parçalanmasına yol açar. Hastalık tablosunu yaratan tetanospazmindir.",
+    "trap": "Tetanolizin hemolizin; tetanospazmin nörotoksin.",
+    "p": 12,
+    "hl": "Oksijene duyarlı tetanolizin (hemolizin)",
+    "akilda": "Tetanolizin: hemolizin, oksijene duyarlı",
+    "x": {
+      "A": "Isıya duyarlı nörotoksin tetanospazmindir.",
+      "B": "Spastik felç tetanospazmin etkisidir.",
+      "D": "Tetanospazmin geni plazmitte taşınır, tetanolizin değil.",
+      "E": "Enterotoksin C. perfringens özelliğidir."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin sinir sistemine hangi yolla ulaşır?",
+    "o": [
+      "A) Kan yoluyla",
+      "B) Lenfatik yolla",
+      "C) Aksonlar yoluyla MSS'ne ulaşır",
+      "D) Hava yoluyla",
+      "E) Spor formunda"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Tetanospazmin aksonlar yoluyla MSS'ne ulaşır** ve glisin ve GABA gibi inhibitör nörotransmitterların salınımını düzenleyen proteinleri inaktive eder.",
+    "trap": "Tetanospazmin: akson yolu → MSS; botulinum: kan yolu → periferik sinir.",
+    "p": 13,
+    "hl": "Tetanospazmin aksonlar yoluyla MSS'ne ulaşır",
+    "akilda": "Tetanospazmin: akson yolu → MSS",
+    "x": {
+      "A": "Kan yoluyla ulaşım botulinum toksininde görülür.",
+      "B": "Lenfatik yol tetanospazmin için değildir.",
+      "D": "Hava yolu sinir toksini için değildir.",
+      "E": "Spor formunda değil, protein olarak."
+    }
+  },
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens kapsülü hangi öneme sahiptir?",
+    "o": [
+      "A) Spor oluşumunu sağlar",
+      "B) Anaerobiyi destekler",
+      "C) Dış ortamdan koruma sağlar ve bakteriyi diğer Clostridium türlerinden ayırır",
+      "D) Toksin üretimini artırır",
+      "E) Faj direnci sağlar"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens kapsüllüdür** ve bu özellik Clostridium cinsi içinde onu farklı kılar. Kapsül patogenezde fagositoza karşı direnç sağlar.",
+    "trap": "C. perfringens kapsüllü + hareketsiz olmak üzere iki özelliğiyle öne çıkar.",
+    "p": 6,
+    "hl": "Birkaçı kapsüllü (C.perfringens)",
+    "akilda": "C. perfringens kapsüllü → fagositoza direnç",
+    "x": {
+      "A": "Spor oluşumu kapsülle ilgili değildir.",
+      "B": "Anaerobik metabolizma kapsüle bağlı değildir.",
+      "C": "Dış ortam koruması sporlar tarafından sağlanır.",
+      "E": "Faj direnci kapsülle doğrudan ilgili değildir."
+    }
+  }
+]

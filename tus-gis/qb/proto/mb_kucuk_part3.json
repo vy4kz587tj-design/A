@@ -1,0 +1,1538 @@
+[
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Francisella cinsinin insanda infeksiyon yapan tek türü hangisidir?",
+"o": [
+"A) F. philomiragia",
+"B) F. tularensis",
+"C) F. novicida",
+"D) F. hispaniensis",
+"E) F. opportunistica"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**F. tularensis insanda infeksiyon yaptığı bilinen tek türdür.** F. philomiragia ise tuzlu sularla karşılaşan immün yetmezlikli hastalarda nadir granülomatöz hastalığa yol açar.",
+"x": {
+"A": "F. philomiragia immün yetmezlikli hastalarda hastalık yapar ama insanda infeksiyon yapan tek tür değildir.",
+"C": "F. novicida slayta göre bu cins içinde belirtilmemektedir.",
+"D": "F. hispaniensis slayta göre bu cins içinde belirtilmemektedir.",
+"E": "F. opportunistica slayta göre bu cins içinde belirtilmemektedir."
+},
+"trap": "Francisella cinsinin iki türü olduğu belirtilir; sadece biri insanda hastalık yapar.",
+"p": 3,
+"hl": "F. tularensis insanda infeksiyon yaptığı bilinen tek türdür",
+"akilda": "Sadece F. tularensis insanda"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Francisella philomiragia hangi hastalara ve hangi koşulda granülomatöz hastalık yapar?",
+"o": [
+"A) Sağlıklı bireylerde tuzlu su temasıyla",
+"B) İmmün yetmezlikli hastalarda tuzlu sularla karşılaşma sonucu",
+"C) Çocuklarda kene ısırmasıyla",
+"D) Veterinerlerde aerosol maruziyetiyle",
+"E) Hamilelerde oral yolla"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**F. philomiragia tuzlu su ile karşılaşan immün yetmezlikli hastalarda kronik granülomatöz hastalığa yol açar; çok nadirdir.**",
+"x": {
+"A": "Sağlıklı bireyler için risk belirtilmemiştir.",
+"C": "Kene ısırması F. tularensis bulaşında yer alır, F. philomiragia için slayta göre belirtilmemiştir.",
+"D": "Aerosol maruziyeti F. tularensis için risk; F. philomiragia için slayta göre belirtilmemiştir.",
+"E": "Hamileler için risk grubu slayta göre belirtilmemiştir."
+},
+"trap": "F. philomiragia nadirliği nedeniyle sık atlanır; immün yetmezlik ve tuzlu su teması koşulunu birlikte hatırlamak gerekir.",
+"p": 4,
+"hl": "F. philomiragia tuzlu sular ile karşılaşan immün yetmezlikli hastalarda kr. granülomatöz hastalık",
+"akilda": "F. philomiragia = immün yetmezlik + tuzlu su"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Francisella tularensis'in morfolojik özellikleri için hangisi DOĞRUDUR?",
+"o": [
+"A) Gram pozitif kok, hareketsiz, sporlu",
+"B) Gram negatif kokobasil, hareketsiz, sporsuz, aerop",
+"C) Gram negatif çomak, hareketli, sporsuz",
+"D) Gram pozitif kokobasil, hareketsiz, aerop",
+"E) Gram negatif kok, hareketli, sporlu"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**F. tularensis Gram negatif kokobasil, hareketsiz, sporsuz ve aeroptur; hücre içinde yaşayabilir.**",
+"x": {
+"A": "Gram pozitif değil, Gram negatiftir; sporlu da değildir.",
+"C": "Hareketli değil, hareketsizdir.",
+"D": "Gram negatiftir, Gram pozitif değil.",
+"E": "Gram negatif kokobasil olup hareketli ve sporlu değildir."
+},
+"trap": "Hücre içi yaşama özelliği var diye 'hareketli' sanılabilir; hareketsizdir.",
+"p": 5,
+"hl": "Gr (-) kokobasil",
+"akilda": "GN kokobasil, hareketsiz, sporsuz, aerop, hücre içi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis'in kapsülüyle virulansı arasındaki ilişki nasıldır?",
+"o": [
+"A) Kapsül bulunması virulansı azaltır",
+"B) Kapsülünü kaybeden bakteri virulansını da kaybeder",
+"C) Kapsül virulansla ilişkili değildir",
+"D) Kapsül sadece kemiricilerde virulans sağlar",
+"E) Kapsül yalnızca laboratuvar koşullarında bulunur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İlk izole edildiğinde etrafında lipitten zengin ince bir kapsül bulunur; kapsülünü kaybeden bakteri virulansını da kaybeder.**",
+"x": {
+"A": "Tersine, kapsül virulansı destekler.",
+"C": "Slayta göre kapsül doğrudan virulansla ilişkilidir.",
+"D": "Slayt böyle bir sınırlama belirtmemektedir.",
+"E": "Kapsül ilk izolasyonda bulunur; slayt laboratuvar-spesifik dememiştir."
+},
+"trap": "'İlk izole edildiğinde' vurgusu önemli; kültür pasajlarında kapsül kaybedilebilir.",
+"p": 5,
+"hl": "Kapsülünü kaybeden bakteri virulansını da kaybeder",
+"akilda": "Kapsül kaybı = virulan kayıp"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Francisella tularensis örnek alınması neden özellikle tehlikelidir?",
+"o": [
+"A) Bakteri yalnızca kanda bulunur",
+"B) Biyolojik tehlike oluşturur; tüm işlemler güvenlik kabininde yapılmalıdır",
+"C) Bakteri çok büyük olduğu için eküvyon ile alınamaz",
+"D) Örnek sadece steril koşulda ürer",
+"E) Bakteri soğuğa dayanıksız olduğu için hızla bozulur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Örnek alınması biyolojik tehlikedir; tüm işlemler güvenlik kabininde yapılmalı ve eldiven giyilmelidir.**",
+"x": {
+"A": "Bakteri kandan izolasyonu nadirdir, sadece kanda bulunmaz.",
+"C": "Boyut ile ilgili böyle bir kısıtlama slayta göre yoktur.",
+"D": "Örnek kültür koşulunu değil, işlem güvenliğini etkiler.",
+"E": "Dayanıksızlık değil, laboratuvar enfeksiyonu riski önemlidir."
+},
+"trap": "Laboratuvar enfeksiyonu riski yüksek olan bakteri olarak bilinir; biyolojik silahlar listesindedir.",
+"p": 6,
+"hl": "Tüm işlemler güvenlik kabininde yapılmalı ve eldiven giyilmelidir",
+"akilda": "BSL-3, güvenlik kabini zorunlu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis kültüründe hangi besiyeri kullanılır?",
+"o": [
+"A) MacConkey agar",
+"B) Thayer-Martin agar standart formunda",
+"C) Sistein-glukoz içeren kanlı agar (Francis besiyeri)",
+"D) Çikolatalı agar standart formunda",
+"E) Brucella agar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Sistein, yumurta sarısı, kan gibi zenginleştirici maddeler içeren besiyerleri gerekir; Francis besiyeri sistein-glukoz içeren kanlı agardır.**",
+"x": {
+"A": "MacConkey seçici besiyeridir; Francisella için zengin besiyeri gerekir.",
+"B": "Thayer-Martin modifiye formu kullanılabilir ama Francis besiyeri daha spesifiktir.",
+"D": "Çikolatamsı agar kullanılabilir ama sistein katılmış olmalıdır; standart form yetmez.",
+"E": "Brucella agar Brucella için özgüldür."
+},
+"trap": "'Çikolatamsı agar kullanılabilir' ifadesinin 'sistein katılmış' olmasını gerektirdiğini unutmayın.",
+"p": 7,
+"hl": "Sistein-glukoz içeren kanlı agar (Francis besiyeri)",
+"akilda": "Francis besiyeri = sistein + glukoz + kan"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis'in ilk izolasyonunda CO2 gereksinimi nasıldır?",
+"o": [
+"A) Hiç CO2 gerekmez",
+"B) %20 CO2 gerekir",
+"C) %5-10 CO2 gereksinimi var",
+"D) %1 CO2 yeterlidir",
+"E) Zorunlu anaeroptir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İlk izolasyonda %5-10 CO2'ye gereksinimi vardır; koloniler 2-3 günde küçük, saydam damlacıklar şeklinde görülür.**",
+"x": {
+"A": "CO2 gereksinimi vardır; slayta göre belirtilmektedir.",
+"B": "%20 CO2 çok yüksektir; slayt %5-10 demektedir.",
+"D": "%1 CO2 yetersizdir.",
+"E": "Zorunlu aeroptur, anaerob değildir."
+},
+"trap": "CO2 gereksinimi Brucella ile karıştırılabilir; her iki bakteri de %5-10 CO2 ister.",
+"p": 7,
+"hl": "İlk izolasyonda %5-10 CO2'ye gereksinimi var",
+"akilda": "İlk izolasyon: %5-10 CO2"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi serolojisinde tanı koydurucuda eşik titre kaçtır?",
+"o": [
+"A) 1:40",
+"B) 1:80",
+"C) 1:320",
+"D) 1:160 ve üzeri",
+"E) 1:640"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**1:160 ve üzeri titre tanı koydurur; fizik bulgular ve hikaye de önemlidir.**",
+"x": {
+"A": "1:40 yetersiz titre, tanı koydurabilir değildir.",
+"B": "1:80 de yetersizdir.",
+"C": "1:320 Wright deneyinde endemik bölge eşiğidir; tularemide 1:160 eşiğidir.",
+"E": "1:640 yanlış değildir ama eşik değeri olarak belirtilen 1:160'tır."
+},
+"trap": "Brucella Wright testinde endemik bölge için 1:320 eşiği; tularemide 1:160 eşiği karışabilir.",
+"p": 8,
+"hl": "1:160 ve üzeri titre tanı koydurur",
+"akilda": "Tularemi titre eşiği: 1:160"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi serolojisinde hangi bakteriyle çapraz reaksiyon görülebilir?",
+"o": [
+"A) Bordetella",
+"B) Pasteurella",
+"C) Brucella",
+"D) Legionella",
+"E) Yersinia"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella ile çapraz reaksiyon alınabilir; bu nedenle tularemide tek başına serolojik tanı uygulanmamalıdır.**",
+"x": {
+"A": "Bordetella ile çapraz reaksiyon slayta göre belirtilmemektedir.",
+"B": "Pasteurella ile çapraz reaksiyon slayta göre belirtilmemektedir.",
+"D": "Legionella ile çapraz reaksiyon slayta göre belirtilmemektedir.",
+"E": "Yersinia ile çapraz reaksiyon slayta göre belirtilmemektedir."
+},
+"trap": "Bu çapraz reaksiyon serolojik tanıyı tek başına güvenilmez kılmaktadır.",
+"p": 8,
+"hl": "Brucella ile çapraz reaksiyon alınabilir",
+"akilda": "Tularemi-Brucella çapraz reaksiyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Türkiye'de tulareminin ana bulaş yolu hangisidir?",
+"o": [
+"A) Kene ısırması",
+"B) Aerosol solunması",
+"C) Oral yol",
+"D) Konjonktiva teması",
+"E) Cinsel temas"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Oral yol ülkemizdeki ana bulaş yoludur; hayvan dokusu veya çıkartıları ile kontamine sular ve iyi pişirilmemiş etler bu yolla bulaşır.**",
+"x": {
+"A": "Kene ısırması Kuzey Amerika ve Kuzey Avrupa'da önde gelen yoldur, Türkiye için değil.",
+"B": "Aerosol solunması laboratuvar çalışanları ve kırsal kesim hasat işçileri için risktir.",
+"D": "Konjonktiva teması oküloglanduler form için giriş yoludur ama ana bulaş değil.",
+"E": "Cinsel temas slayta göre belirtilmemiştir."
+},
+"trap": "Kuzey Amerika'da kene öne çıkar; Türkiye'de oral yol ana bulaş.",
+"p": 9,
+"hl": "ülkemizdeki ana bulaş yolu",
+"akilda": "Türkiye: oral yol ana bulaş"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis'in enfektivitesi için hangisi doğrudur?",
+"o": [
+"A) 1000 bakteri enfeksiyon için gereklidir",
+"B) Yalnızca çocuklarda hastalık yapar",
+"C) Enfektivitesi yüksektir; 10 bakteri yeterlidir",
+"D) Biyolojik silahlar listesinde yer almaz",
+"E) İnsandan insana geçiş sık görülür"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Enfektivitesi yüksektir; 10 bakteri yeterlidir ve biyolojik silahlar içinde yer alır. Hastalık insandan insana geçmez.**",
+"x": {
+"A": "10 bakteri yeterlidir, 1000 değil.",
+"B": "Çocuklar değil, tüm yaş grupları etkilenebilir; risk grubu özellikle avcılar, tarımla uğraşanlar, veterinerler.",
+"D": "Biyolojik silahlar içinde yer alır.",
+"E": "Hastalık insandan insana geçmez."
+},
+"trap": "Çok düşük enfektivite dozu (10 bakteri) ve biyolojik silah niteliği önemlidir.",
+"p": 10,
+"hl": "Enfektivitesi yüksektir (10 bakteri yeterli) ve biyolojik silahlar içinde yer alır",
+"akilda": "10 bakteri = yeterli; biyolojik silah"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Türkiye'de tulareminin en büyük salgını nerede, ne zaman ve nasıl olmuştur?",
+"o": [
+"A) 1960 İstanbul, kanalizasyon suyu ile",
+"B) 1970 Ankara, kene ısırmasıyla",
+"C) 1953 Antalya Bademağacı Köyü, köy çeşmesinin kontaminasyonuyla",
+"D) 1990 Bursa, et tüketimi ile",
+"E) 2005 İzmir, aerosol maruziyetiyle"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**1953 Antalya Bademağacı Köyü'nde köy çeşmesine gelen suyun kontamine olmasıyla 200'den fazla olgu görüldü.**",
+"x": {
+"A": "Slayta göre 1953 Antalya'dır; İstanbul değil.",
+"B": "Ankara/kene değil; Antalya/su kontaminasyonudur.",
+"D": "1990 Bursa ve et tüketimi slayta göre belirtilmemiştir.",
+"E": "2005 İzmir ve aerosol slayta göre belirtilmemiştir."
+},
+"trap": "Türkiye'de en büyük salgın detayları (yer, yıl, kaynak) sınav favorisidir.",
+"p": 10,
+"hl": "1953 Antalya, Bademağacı Köyü – köy çeşmesine gelen suyun kontamine olmasıyla >200 olgu",
+"akilda": "1953, Antalya, su kontaminasyonu, >200 olgu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Türkiye'de Francisella tularensis hangi bölgelerde endemiktir?",
+"o": [
+"A) Ege ve Akdeniz Bölgesi",
+"B) İç Anadolu ve Doğu Anadolu Bölgesi",
+"C) Marmara ve Karadeniz Bölgesi",
+"D) Güneydoğu Anadolu Bölgesi",
+"E) Yalnızca Karadeniz kıyıları"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Marmara ve Karadeniz Bölgesi ağırlıklı olmak üzere Türkiye'de Francisella tularensis endemiktir.**",
+"x": {
+"A": "Ege ve Akdeniz slayta göre ön plana çıkmamaktadır.",
+"B": "İç Anadolu ve Doğu Anadolu belirtilmemiştir.",
+"D": "Güneydoğu Anadolu belirtilmemiştir.",
+"E": "Sadece Karadeniz kıyıları değil, Marmara da dahildir."
+},
+"trap": "Türkiye'deki endemik bölge sorusu sıkça gelir; Marmara + Karadeniz birlikte.",
+"p": 10,
+"hl": "Marmara ve Karadeniz Bölgesi ağırlıklı olmak üzere Türkiye'de Francisella tularensis endemiktir",
+"akilda": "Endemik: Marmara + Karadeniz"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi hangi yılda bildirimi zorunlu hastalıklar listesine alınmıştır?",
+"o": [
+"A) 1990",
+"B) 1999",
+"C) 2001",
+"D) 2005",
+"E) 2010"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tularemi 2005 yılında bildirimi zorunlu hastalıklar listesine alınmıştır.**",
+"x": {
+"A": "1990 slayta göre belirtilmemiştir.",
+"B": "1999 slayta göre belirtilmemiştir.",
+"C": "2001 slayta göre belirtilmemiştir.",
+"E": "2010 slayta göre belirtilmemiştir."
+},
+"trap": "Bildirimi zorunlu hastalık olma yılı sınav sorusu olabilir.",
+"p": 10,
+"hl": "Tularemi 2005 yılında bildirimi zorunlu hastalıklar listesine alınmıştır",
+"akilda": "2005: bildirimi zorunlu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre kutanöz inokülasyon sonrası F. tularensis'in patogenezinde ilk ne kadar sürede çoğalma başlar?",
+"o": [
+"A) 12-24 saat",
+"B) 48 saat",
+"C) 3-5 gün",
+"D) 1-2 hafta",
+"E) 1 ay"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kutanöz inokülasyon durumunda bakteri bulunduğu yerde 3-5 gün içinde çoğalır; birkaç gün sonra ülserleşen tipik papül oluşur.**",
+"x": {
+"A": "12-24 saat slayta göre belirtilmemiştir.",
+"B": "48 saat slayta göre belirtilmemiştir.",
+"D": "1-2 hafta papül sürecini değil, kataral dönemi hatırlatır (Bordetella).",
+"E": "1 ay çok geçtir."
+},
+"trap": "Papül haftalar veya daha uzun süre kalabilir; başlangıç çoğalması 3-5 gündedir.",
+"p": 11,
+"hl": "bakteri bulunduğu yerde 3-5 gün içinde çoğalır",
+"akilda": "Kutanöz: 3-5 gün çoğalma, papül"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemide bakterinin primer yerleşim yeri olan lenf düğümlerinden hangi organlara yayılım olur?",
+"o": [
+"A) Yalnızca karaciğere",
+"B) Yalnızca akciğerlere",
+"C) Akciğer, karaciğer, dalak, böbrek ve MSS",
+"D) Yalnızca böbrek ve dalağa",
+"E) Yalnızca MSS'ye"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lenf düğümlerinden lenf sistemi yoluyla akciğer, karaciğer, dalak, böbrek ve MSS gibi çeşitli organ ve dokulara yayılırlar.**",
+"x": {
+"A": "Yalnızca karaciğer slayta göre eksik bir yanıttır.",
+"B": "Yalnızca akciğer eksiktir.",
+"D": "Böbrek ve dalak doğrudur ama diğerleri atlanmıştır.",
+"E": "MSS yalnız değil, diğer organlarla birlikte belirtilmiştir."
+},
+"trap": "Hematojen yayılım, lenf sistemi yoluyla çeşitli organlara; sınav için listeyi bilmek gerekir.",
+"p": 11,
+"hl": "lenf sistemi yoluyla akciğer, karaciğer, dalak, böbrek ve MSS gibi çeşitli organ ve dokulara yayılırlar",
+"akilda": "Lenf → akciğer, KC, dalak, böbrek, MSS"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemide klinik tablonun başlangıcı nasıl tanımlanmıştır?",
+"o": [
+"A) Her zaman sinsi ve yavaş",
+"B) Her zaman ani",
+"C) Genellikle anidir",
+"D) Her zaman paroksismal öksürükle",
+"E) Her zaman sarılıkla"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Semptomların başlangıcı genellikle anidir; en sık semptomlar gribe benzer (bitkinlik, ateş, başağrısı, titreme vb.).**",
+"x": {
+"A": "Ani başlangıç tipik olmakla birlikte 'her zaman sinsi' değildir.",
+"B": "'Her zaman' ifadesi çok kuvvetlidir; slayt 'genellikle' demektedir.",
+"D": "Paroksismal öksürük Bordetella için tipiktir, tularemi için değil.",
+"E": "Sarılık tularemide tipik değildir."
+},
+"trap": "Brucellozda başlangıç ani veya sinsi olabilir; tularemide genellikle ani.",
+"p": 12,
+"hl": "Semptomların başlangıcı genellikle anidir",
+"akilda": "Tularemi: genellikle ani başlangıç"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tulareminin en sık görülen klinik formu hangisidir?",
+"o": [
+"A) Pnömonik tularemi",
+"B) Oküloglanduler tularemi",
+"C) Farinks tularemi",
+"D) Ülseroglanduler tularemi",
+"E) Glanduler tularemi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ülseroglanduler tularemi, tulareminin en sık görülen şeklidir; infekte hayvan ürünleriyle temas veya böcek ısırmasıyla oluşan ülserler ve lenfadenopati karakteristiktir.**",
+"x": {
+"A": "Pnömonik form en sık değildir.",
+"B": "Oküloglanduler form nadir bir formdur.",
+"C": "Farinks tularemi nadir görülür.",
+"E": "Glanduler form ülserasyon olmaksızın lenfadenopatiye dayanır; ülseroglanduler en sıktır."
+},
+"trap": "'Ülser + lenfadenopati' kombinasyonu ülseroglanduler; sadece lenfadenopati ise glanduler.",
+"p": 13,
+"hl": "Tulareminin en sık görülen şekli",
+"akilda": "En sık: ülseroglanduler tularemi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre oküloglanduler tularemide bakteri vücuda hangi yoldan girer?",
+"o": [
+"A) Deri kesiklerinden",
+"B) Solunum yolundan",
+"C) Konjunktivadan",
+"D) Oral yoldan",
+"E) Üriner yoldan"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Oküloglanduler tularemide bakteri konağa konjunktivadan girer ve konjunktivada inflamasyon gelişir.**",
+"x": {
+"A": "Deri kesikleri ülseroglanduler form için giriş yoludur.",
+"B": "Solunum yolu pnömonik form için giriş yoludur.",
+"D": "Oral yol farinks tularemi veya gastrointestinal formla ilişkilidir.",
+"E": "Üriner yol slayta göre belirtilmemiştir."
+},
+"trap": "Her klinik form farklı giriş yolu ile tanımlanır; bu formlara özgü giriş yollarını bilmek gerekir.",
+"p": 14,
+"hl": "Bakteri konağa konjunktivadan girer ve konjunktivada inflamasyon gelişir",
+"akilda": "Oküloglanduler: konjunktivadan giriş"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi tedavisinde hangi antibiyotikler kullanılır?",
+"o": [
+"A) Penisilin ve sefalosporin",
+"B) Eritromisin ve azitromisin",
+"C) Gentamisin veya streptomisin",
+"D) Metronidazol ve kloramfenikol",
+"E) Trimetoprim-sulfametaksazol"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tularemi penisilin ve sefalosporinlere dirençlidir; tedavide gentamisin veya streptomisin kullanılır.**",
+"x": {
+"A": "Penisilin ve sefalosporinlere direnç vardır; kullanılamaz.",
+"B": "Eritromisin Bordetella tedavisinde kullanılır; tularemi için slayta göre belirtilmemiştir.",
+"D": "Metronidazol ve kloramfenikol slayta göre belirtilmemiştir.",
+"E": "TMP/SMX Burkholderia cepacia ve S. maltophilia için kullanılır."
+},
+"trap": "Penisiline dirençli olduğunu hatırlamak önemlidir; aminoglikozidler tercih edilir.",
+"p": 15,
+"hl": "Penisilin ve sefalosporinlere dirençlidir",
+"akilda": "Tularemi: penisiline dirençli, gentamisin/streptomisin"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi aşısının özellikleri için hangisi doğrudur?",
+"o": [
+"A) İnaktive aşı olup hastalığı tamamen önler",
+"B) Canlı aşı olup hastalığı tamamen önler",
+"C) Canlı aşı olup hastalığı önlemese de şiddetini azaltabilir",
+"D) İnaktive aşı olup şiddeti azaltır",
+"E) Aşı bulunmamaktadır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Canlı aşılar hastalığı önlemese de şiddetini azaltabilir; aşı risk gruplarına (avcılar, veterinerler, laboratuvar çalışanları) önerilir.**",
+"x": {
+"A": "Canlı aşıdır, inaktive değil; hastalığı tamamen önlemez.",
+"B": "Canlı aşı doğru ama hastalığı tamamen önlediği söylenemez; slayt 'önlemese de' demektedir.",
+"D": "İnaktive değil, canlı aşıdır.",
+"E": "Canlı aşı mevcuttur."
+},
+"trap": "Boğmaca aşısı inaktive iken tularemi aşısı canlıdır; karıştırmayın.",
+"p": 15,
+"hl": "Canlı aşılar hastalığı önlemese de, şiddetini azaltabilir",
+"akilda": "Tularemi: canlı aşı, önlemez ama hafifletir"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemide risk grubuna dahil olanlar kimlerdir?",
+"o": [
+"A) Çocuklar ve hamileler",
+"B) Mezbaha çalışanları ve süt üreticileri",
+"C) Avcılar, tarımla uğraşanlar, veterinerler, doğa tutkunları",
+"D) Yalnızca laboratuvar çalışanları",
+"E) Hastane temizlik personeli"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Risk grubu: avcılar, tarımla uğraşanlar, veterinerler, doğa tutkunları; ayrıca laboratuvar çalışanları da risk altındadır.**",
+"x": {
+"A": "Çocuklar ve hamileler özel risk grubu olarak slayta göre belirtilmemiştir.",
+"B": "Mezbaha çalışanları Brucella için ön plandadır; tularemide de risk var ama birincil liste değil.",
+"D": "Laboratuvar çalışanları da riskte ama tek başına değil.",
+"E": "Hastane personeli slayta göre belirtilmemiştir."
+},
+"trap": "Brucella ile risk grupları çakışabilir; tularemide avcılar ve doğa tutkunları özellikle vurgulanır.",
+"p": 10,
+"hl": "avcılar, tarımla uğraşanlar, veterinerler, doğa tutkunları",
+"akilda": "Tularemi risk grubu: avcı, tarım, veteriner, doğa tutkunu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis kültüründe koloniler kaç günde görülür ve nasıl görünür?",
+"o": [
+"A) 1 günde büyük, opak koloniler",
+"B) 2-3 günde küçük, saydam damlacıklar",
+"C) 5-7 günde büyük, pürüzlü koloniler",
+"D) 10 günde kanlı agar üzerinde hemoliz zonlu koloniler",
+"E) 24 saatte parlak sarı koloniler"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Koloniler 2-3 günde küçük, saydam damlacıklar şeklinde gözle görülür.**",
+"x": {
+"A": "1 günde büyük opak koloniler slayta göre yoktur.",
+"C": "5-7 gün ve büyük/pürüzlü slayta göre belirtilmemiştir.",
+"D": "Hemoliz zonu F. tularensis için slayta göre belirtilmemiştir.",
+"E": "Sarı koloni Flavobacterium için tipiktir."
+},
+"trap": "Üretilmesi güç, küçük ve saydam damlacık görünümü ayırt edicidir.",
+"p": 7,
+"hl": "Koloniler 2-3 günde küçük, saydam damlacıklar şeklinde gözle görülür",
+"akilda": "F. tularensis kolonisi: 2-3 gün, küçük, saydam"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi serolojisinde antikorların kalıcılığı ile ilgili hangisi doğrudur?",
+"o": [
+"A) Antikorlar yalnızca IgM sınıfındandır ve 2 ayda kaybolur",
+"B) Antikorlar 1 yıl içinde kaybolur",
+"C) IgG, IgM ve IgA antikorları yıllarca pozitif kalır",
+"D) Yalnızca IgA yıllarca kalır",
+"E) Antikorlar 6 ayda tamamen kaybolur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**IgG, IgM ve IgA antikorları yıllarca (+) kalır; bu nedenle eski ve yeni enfeksiyonu ayırt etmek zordur.**",
+"x": {
+"A": "IgM sınıfında değil; üç Ig sınıfı da belirlenir.",
+"B": "1 yıl içinde kaybolmaz; yıllarca kalır.",
+"D": "Yalnızca IgA değil; üç sınıf da kalır.",
+"E": "6 ayda kaybolmaz."
+},
+"trap": "Yıllarca kalıcı antikor eski-yeni infeksiyonu ayırt etmeyi güçleştirir; bu yüzden tek başına seroloji yeterli değildir.",
+"p": 8,
+"hl": "Antikorlar (IgG, IgM ve IgA) yıllarca (+) kalır, eski/yeni infeksiyonu ayırmak zordur",
+"akilda": "Tularemi antikorları (IgG/M/A): yıllarca kalır"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella fiziksel/kimyasal faktörlere direnci için hangisi doğrudur?",
+"o": [
+"A) Pastörizasyona dirençlidir",
+"B) Hayvan ürünlerindeki bakteriler pastörizasyonla canlılığını yitirir",
+"C) Dezenfektanlara tamamen dirençlidir",
+"D) Dış koşullara çok dayanıklıdır",
+"E) Soğuk işleme karşı çok dayanıklıdır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hayvan ürünlerinde bulunan mikroorganizmalar pastörizasyon yoluyla canlılığını yitirir; süt ürünlerinde ve nemli ortamda bir süre canlı kalırlar.**",
+"x": {
+"A": "Pastörizasyona dirençli değildir; tam tersine pastörizasyonla ölür.",
+"C": "Dezenfektanlara dirençli slayta göre belirtilmemiştir.",
+"D": "Isı duyarlıdır; dış koşullara dayanıklı değildir.",
+"E": "Soğuğa özel dayanıklılık slayta göre belirtilmemiştir."
+},
+"trap": "Pastörizasyon Brucella kontrolünde kritik öneme sahiptir; bunu slayt da vurgular.",
+"p": 26,
+"hl": "Hayvan ürünlerinde bulunan mikroorganizmalar pastörizasyon yolu ile canlılığını yitirir",
+"akilda": "Brucella: pastörizasyonla ölür"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kültüründe koloniler hangi pH aralığında ve kaç günde S tipi oluşturur?",
+"o": [
+"A) pH 7.8-8.2'de 3-5 günde",
+"B) pH 5.0-6.0'da 7-10 günde",
+"C) pH 6.6-7.4'te 1-7 günde",
+"D) pH 6.6-7.4'te 10-14 günde",
+"E) pH 7.4-8.0'da 2-3 günde"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**pH 6.6-7.4'te 1-7 günde S tipi koloniler oluştururlar; ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmelidir.**",
+"x": {
+"A": "pH 7.8-8.2 ve 3-5 gün slayta göre belirtilmemiştir.",
+"B": "pH 5.0-6.0 asidik ortam; Brucella için uygun değil.",
+"D": "pH doğru ama 10-14 gün değil; 1-7 gün.",
+"E": "pH 7.4-8.0 ve 2-3 gün slayta göre belirtilmemiştir."
+},
+"trap": "S tipi koloni ve uzun inkübasyon süresi Brucella özellikleri olarak önemlidir.",
+"p": 29,
+"hl": "Ph 6.6-7.4'te 1-7 günde S tipi koloniler oluştururlar",
+"akilda": "Brucella: pH 6.6-7.4, S tipi, 1-7 gün"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kültüründe hangi maddeler üremeyi hızlandırır?",
+"o": [
+"A) Eritritol ve glikoz",
+"B) Kolesterol ve yağ asitleri",
+"C) Aminoasit, tiamin nikotinamid ve magnezyum iyonları",
+"D) Sistein ve yumurta sarısı",
+"E) Hemoglobin ve demir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Aminoasit, tiamin nikotinamid ve magnezyum iyonları üremeyi hızlandırır.**",
+"x": {
+"A": "Eritritol Brucella patogenezinde plasenta faktörü olarak rol oynar; üreme hızlandırıcı değil.",
+"B": "Kolesterol ve yağ asitleri slayta göre belirtilmemiştir.",
+"D": "Sistein ve yumurta sarısı Francisella kültürü için besiyeri zenginleştiricidir.",
+"E": "Hemoglobin ve demir slayta göre belirtilmemiştir."
+},
+"trap": "Eritritol önemli bir Brucella faktörüdür ama üreme hızlandırıcı değil; aminoasitler + tiamin + Mg hızlandırır.",
+"p": 29,
+"hl": "Aminoasit, tiamin nikotinamid ve magnezyum iyonları üremeyi hızlandırır",
+"akilda": "Brucella üreme hızlandırıcı: aa + tiamin + Mg"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Rose Bengal testinin özelliği için hangisi doğrudur?",
+"o": [
+"A) Tüp aglütinasyon testidir ve titre verebilir",
+"B) Brucella enfeksiyonlarının çabuk tanısında lam aglütinasyon testidir",
+"C) Yalnızca B. melitensis antikorlarını saptar",
+"D) Pozitif ya da negatif sonuç verir ve titre belirtilebilir",
+"E) Hemoglobin tabanlı immunoassay testidir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Rose Bengal testi brusella enfeksiyonlarının çabuk tanısında kullanılan lam aglütinasyon testidir; B. abortus, B. melitensis ve B. suis için spesifik antikorları saptar.**",
+"x": {
+"A": "Lam aglütinasyon testidir, tüp değil.",
+"C": "Üç Brucella türüne karşı antikorları saptar; sadece B. melitensis değil.",
+"D": "Antikor varlığını pozitif/negatif olarak saptar; titre belirtilemez.",
+"E": "Immunoassay değil; lam aglütinasyon testidir."
+},
+"trap": "Rose Bengal titre veremez (sadece pozitif/negatif); titre için Wright testi gerekir.",
+"p": 30,
+"hl": "Brusella enfeksiyonlarının çabuk tanısında lam aglütinasyon testi",
+"akilda": "Rose Bengal: lam aglütinasyon, hızlı, titre yok"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Spot testi ile Rose Bengal testinin farkı nedir?",
+"o": [
+"A) Spot testi kanda titre verir, Rose Bengal vermez",
+"B) Spot testi serum ile çalışır, Rose Bengal tam kanla",
+"C) Spot testi tam kan kullanır ve kitle taramalarında parmaktan alınan kanla çalışılır",
+"D) Spot testi daha spesifiktir ve yanlış pozitif vermez",
+"E) Spot testi sadece B. melitensis içindir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Spot testi tam kan kullanılarak yapılan lam aglütinasyon testidir; özellikle kitle taramalarında parmaktan alınan kan ile çalışılır.**",
+"x": {
+"A": "Spot testi titre vermez; lam aglütinasyon testi olup pozitif/negatif sonuç verir.",
+"B": "Tersine; Spot testi tam kan, Rose Bengal serum kullanır.",
+"D": "Spesifisite karşılaştırması slayta göre yapılmamıştır.",
+"E": "Sadece B. melitensis değil; benzer antikorlar için çalışır."
+},
+"trap": "Spot testi kitle taramaları için kullanışlıdır; parmaktan tam kan alınarak yapılır.",
+"p": 30,
+"hl": "Tam kan kullanılarak yapılan lam aglutinasyon testidir",
+"akilda": "Spot test: tam kan, kitle taraması"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Wright deneyinde endemik bölgeler ile diğer bölgeler için eşik titre kaçtır?",
+"o": [
+"A) Endemik: 1/80, diğer: 1/40",
+"B) Endemik: 1/160, diğer: 1/80",
+"C) Endemik: 1/320, diğer: 1/160",
+"D) Endemik: 1/640, diğer: 1/320",
+"E) Endemik: 1/160, diğer: 1/40"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Wright deneyinde endemik bölgelerde 1/320, diğer bölgelerde 1/160 titre eşiği kullanılır.**",
+"x": {
+"A": "1/80 ve 1/40 çok düşük eşiklerdir.",
+"B": "Tersine; endemik bölgede daha yüksek (1/320), diğerinde 1/160.",
+"D": "1/640 ve 1/320 slayta göre belirtilmemiştir.",
+"E": "1/160 endemik değil, diğer bölgeler içindir."
+},
+"trap": "Tularemide 1:160 tanı eşiği; Brucella Wright testinde endemik/non-endemik farkı karıştırılabilir.",
+"p": 31,
+"hl": "Endemik bölgelerde 1/ 320",
+"akilda": "Wright endemik: 1/320, diğer: 1/160"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre F. tularensis kültüründe kullanılan besiyerleri için hangisi yanlıştır?",
+"o": [
+"A) Francis besiyeri",
+"B) Sistein katılmış çikolatamsı agar",
+"C) Modifiye Thayer-Martin agar",
+"D) Tamponlu odun kömürlü maya özütlü besiyeri",
+"E) Salisbury agar"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Salisbury agar slayta göre F. tularensis için belirtilmemiştir; diğerleri kültür besiyerleri arasındadır.**",
+"p": 7,
+"hl": "Sistein katılmış çikolatamsı agar veya modifiye Thayer-Martin agar",
+"akilda": "Tularemi besiyeri: Francis, sistein+çikolata, MT agar"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Francisella tularensis'in başlıca özellikleri için hangisi YANLIŞTIR?",
+"o": [
+"A) Sporsuz",
+"B) Hücre içinde yaşayabilir",
+"C) Aerop",
+"D) Hareketlidir",
+"E) Gram negatif kokobasil"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hareketsizdir; slayta göre 'hareketsiz' özelliği açıkça belirtilmektedir.**",
+"p": 5,
+"hl": "Hareketsiz",
+"akilda": "F. tularensis: hareketsiz"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre tularemide tek başına serolojik tanı neden uygulanmamalıdır?",
+"o": [
+"A) Antikorlar çok erken kaybolur",
+"B) Serolojik testler çok pahalıdır",
+"C) Brucella ile çapraz reaksiyon ve yıllarca pozitif kalan antikorlar tanıyı karıştırır",
+"D) Sadece IFA yöntemi güvenilirdir",
+"E) Serolojik test salaşan antijeni saptayamaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella ile çapraz reaksiyon alınabilir ve antikorlar yıllarca kalır; bu nedenle eski-yeni infeksiyonu ayırt etmek zordur.**",
+"p": 8,
+"hl": "Tularemide tek başına serolojik tanı uygulanmamalıdır",
+"akilda": "Tularemi: tek başına seroloji yetmez"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre tulareminin biyolojik silah niteliği taşımasının temel nedeni hangisidir?",
+"o": [
+"A) İnsandan insana geçmesi",
+"B) Penisiline yanıt vermesi",
+"C) Yüksek enfektivite (10 bakteri yeterli) ve aerosol bulaş potansiyeli",
+"D) Çok yavaş çoğalması",
+"E) Aşı ile önlenememesi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Enfektivitesi yüksektir (10 bakteri yeterlidir) ve biyolojik silahlar içinde yer alır; aerosol yoluyla bulaşma da mümkündür.**",
+"p": 10,
+"hl": "Enfektivitesi yüksektir (10 bakteri yeterli) ve biyolojik silahlar içinde yer alır",
+"akilda": "Biyolojik silah: 10 bakteri = enfektif"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre pnömonik tularemi nasıl gelişebilir?",
+"o": [
+"A) Yalnızca sekonder, hematojen yayılımla",
+"B) Primer aerosol solunumla ya da sekonder hematojen yayılımla",
+"C) Yalnızca primer, aerosol ile",
+"D) Kene ısırması sonrası doğrudan",
+"E) Sadece oral yoldan kontamine besinle"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pnömoni primer olabilir ve bakteri içeren aerosollerin solunmasıyla ya da sekonder olarak primer yerleşim yerinden hematojen yolla yayılarak gelişir.**",
+"p": 14,
+"hl": "Pnömoni primer olabilir ve bakteri içeren aerosollerin solunmasıyla gelişir veya sekonder olarak",
+"akilda": "Pnömonik: primer(aerosol) veya sekonder(hematojen)"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella'nın süt ürünlerindeki canlılığı ile ilgili hangisi doğrudur?",
+"o": [
+"A) Süt ürünlerinde hiç canlı kalmaz",
+"B) Süt ürünlerinde ve nemli ortamda bir süre canlı kalır",
+"C) Yalnızca pastörizasyon sonrası ürünlerde canlı kalır",
+"D) Kuru ortamda uzun süre canlı kalır",
+"E) Yalnızca dondurulmuş ürünlerde canlı kalır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Süt ürünlerinde ve nemli ortamda bir süre canlı kalırlar; ısı uygulanmamış hayvan ürünleri bulaşmada önemli rol oynar.**",
+"p": 26,
+"hl": "Süt ürünlerinde ve nemli ortamda bir süre canlı kalırlar",
+"akilda": "Brucella: süt ürünleri + nemli ortam = canlı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada ev içinde temas edenlerde bulaşma oranı kaçtır?",
+"o": [
+"A) %20",
+"B) %50",
+"C) %70",
+"D) %90",
+"E) %100"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ev içinde temas edenlerde %90 bulaşma oluşur; duyarlı kişilerde %80-100 oranında hastalık gelişir.**",
+"p": 34,
+"hl": "Ev içinde temas edenlerde % 90 bulaşma oluşur",
+"akilda": "Boğmaca ev içi bulaşma: %90"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada maternal antikorlar yenidoğanı korur mu?",
+"o": [
+"A) Evet, 6 aya kadar korur",
+"B) Evet, 1 yıla kadar korur",
+"C) Hayır, maternal antikorların transplasental geçişi yenidoğanı korumaz",
+"D) Yalnızca IgG sınıfı antikor korur",
+"E) IgA ile kolostrum aracılığıyla koruma olur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Maternal antikorların transplasental yolla geçişi yenidoğanı korumaz; bu nedenle çok küçük bebekler risklidir.**",
+"p": 36,
+"hl": "Maternal antikorların transplasental yolla geçisi yenidoğanı korumaz",
+"akilda": "Boğmaca: maternal antikor korumaz"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada eritrosit sedimentasyon hızı ve lökosit sayısı nasıl seyreder?",
+"o": [
+"A) Lökosit normal, sedimentasyon yüksek",
+"B) Lökosit düşük, sedimentasyon normal",
+"C) Lökosit yüksek, sedimentasyon değişmez",
+"D) Her ikisi de yüksek",
+"E) Her ikisi de değişmez"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lökosit sayısının artmış olması ve eritrosit sedimentasyon hızında değişiklik olmaması boğmaca tanısına kolaylık sağlar.**",
+"p": 43,
+"hl": "Lökosit sayısının artmış olması, eritrosit sedimentasyon hızında değişiklik olmaması",
+"akilda": "Boğmaca: lökositoz + normal sedimentasyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca kültüründe pamuk eküvyon yerine ne kullanılmalıdır?",
+"o": [
+"A) Pamuk eküvyon standart kullanılır",
+"B) Alüminyum eküvyon",
+"C) Dakron veya kalsiyum alginat eküvyon",
+"D) Poliester eküvyon",
+"E) Keten eküvyon"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pamuk B. pertussis'in üremesini inhibe etmektedir; bu nedenle dakron veya kalsiyum alginat eküvyon kullanılmalıdır.**",
+"p": 44,
+"hl": "Pamuk, B.pertussis'in üremesini inhibe etmektedir. Bu nedenle dakron veya kalsiyum alginat eküvyon ile kültür alınmalıdır",
+"akilda": "Boğmaca kültürü: dakron/kalsiyum alginat eküvyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada 4 haftadan sonra kültür için hangisi doğrudur?",
+"o": [
+"A) Kültür hala güvenilir yöntemdir",
+"B) Pozitif kültür sayısı artar",
+"C) 4 haftadan sonra nadiren üreme sağlanır",
+"D) Yalnızca serumda antijen aranır",
+"E) 4 haftadan sonra PCR zorunludur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Mikroorganizma en çok kataral ve paroksismal dönemde üretilebilir; 4 haftadan sonra nadiren üreme sağlanır.**",
+"p": 44,
+"hl": "4 haftadan sonra nadiren üreme sağlanır",
+"akilda": "Boğmaca kültür: en iyi kataral+paroksismal, 4 hf sonra nadir"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada eritromisin tedavisi başlandıktan kaç gün içinde nazofarinksten etken elimine olur?",
+"o": [
+"A) 1-2 gün",
+"B) 3-4 gün",
+"C) 5-7 gün",
+"D) 10-14 gün",
+"E) 3 hafta"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Eritromisin başlandıktan 3-4 gün içinde nazofarinksten etken elimine olmaktadır; tedavi 14 gün uygulanır.**",
+"p": 45,
+"hl": "Başlandıktan 3-4 gün içine nazofarinksten etken elimine olmaktadır",
+"akilda": "Eritromisin: 3-4 gün → nazofarinkste eliminasyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca hastalarına hangi izolasyon uygulanır?",
+"o": [
+"A) Kontakt izolasyon",
+"B) Solunum izolasyonu",
+"C) Ters izolasyon",
+"D) Damlacık izolasyonu",
+"E) İzolasyon gerekmez"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hastalara solunum izolasyonu uygulanır.**",
+"p": 47,
+"hl": "Hastalara solunum izolasyonu uygulanır",
+"akilda": "Boğmaca: solunum izolasyonu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca sonrası temas eden kişiler ne kadar süre takip edilmelidir?",
+"o": [
+"A) Son temasta bulunmalarından 7 gün sonrasına kadar",
+"B) Son temasta bulunmalarından 14 gün sonrasına kadar",
+"C) Son temasta bulunmalarından 20 gün sonrasına kadar",
+"D) Son temasta bulunmalarından 30 gün sonrasına kadar",
+"E) Takip gerekmez"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Temasta bulunanların son temasta bulunmalarından 20 gün sonrasına kadar solunum sistemi hastalığı yönünden takip edilmelidir.**",
+"p": 47,
+"hl": "Temasta bulunanların son temasta bulunmalarından 20 gün sonrasına kadar solunum sistemi hastalığı yönünden takip edlimelidir",
+"akilda": "Boğmaca temas takibi: 20 gün"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca aşısı DaBT uygulaması için hangisi doğrudur?",
+"o": [
+"A) Deri altına uygulanır",
+"B) Oral yoldan verilir",
+"C) Kas içine uygulanır",
+"D) İntradermal verilir",
+"E) İntravenöz verilir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**DaBT kas içine uygulanır; 2., 4., 6. aylarda primer ve 18. ay sonunda rapel olarak uygulanır.**",
+"p": 46,
+"hl": "DaBT kas içine uygulanır",
+"akilda": "DaBT: kas içi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca pertussis toksininin (PT) lenfositoz dışında yol açtığı metabolik etki hangisidir?",
+"o": [
+"A) Hiperglisemi",
+"B) Hipoglisemi",
+"C) Hiperkalsemi",
+"D) Hipokalsemi",
+"E) Hiperkalemi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pertussis toksin hipoglisemiye neden olur; ayrıca cAMP artışıyla mukus salgısını artırır.**",
+"p": 37,
+"hl": "Hipoglisemiye neden olur",
+"akilda": "PT: hipoglisemi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre B. pertussis'in solunum epiteline bağlanmasını sağlayan başlıca yapılar hangileridir?",
+"o": [
+"A) Fimbriyalar ve kapsül",
+"B) Filamentöz hemaglütininler (Fha) ve pililer",
+"C) LPS ve peptidoglikan",
+"D) Ekzotoksin A ve elastaz",
+"E) Aljinat ve biyofilm"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Birçok değişik tipte adhesin üretilmektedir; filamentous haemagglutininler (Fha) ve pililer solunum sisteminin silialı epiteline bakteriyel bağlanmayı sağlar.**",
+"p": 37,
+"hl": "filamentous haemagglutininler (Fha) ve pililer",
+"akilda": "Bordetella adhesinler: Fha + pililer"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre pertussis toksinin cAMP ile ilişkisi nasıldır?",
+"o": [
+"A) cAMP düzeyini azaltır",
+"B) cAMP ile ilgisi yoktur",
+"C) Hücre içerisinde cAMP artışına yol açar",
+"D) cAMP'yi yıkar",
+"E) cGMP'yi artırır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pertussis toksin hücre içerisinde cAMP artışına yol açar; cAMP birikmesiyle mukus salgılanmasında artış ve birçok hücresel fonksiyon engellenir.**",
+"p": 37,
+"hl": "Hücre içerisinde cAMP (Siklik adenozin monofosfat) artışına yol açar",
+"akilda": "PT → ↑cAMP → ↑mukus + hücresel disfonksiyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre konvelesan dönemde hasta tekrar solunum yolu hastalığına yakalanırsa ne olur?",
+"o": [
+"A) İyileşme hızlanır",
+"B) Öksürük nöbetleri tekrarlar",
+"C) Kalıcı bağışıklık gelişir",
+"D) Semptomlar değişmez",
+"E) Hastane yatışı gerekir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tekrar bir solunum yolu hastalığına yakalanmak öksürük nöbetlerinin tekrarlanmasına neden olur.**",
+"p": 42,
+"hl": "Tekrar bir solunum yolu hastalığına yakalanmak öksürük nöbetlerinin tekrarlanmasına neden olur",
+"akilda": "Konvelesan: yeni SY hastalığı → nöbet tekrarı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre yetişkinlerde boğmacada tipik belirti nedir?",
+"o": [
+"A) Paroksismal öksürük atakları",
+"B) Yüksek ateş",
+"C) İnatçı öksürük",
+"D) Pnömoni",
+"E) Boğmacaya özgü whoop sesi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Yetişkinlerde hastalık hafif seyrettiğinden süresi de daha kısadır; bu kişilerde tipik belirti inatçı öksürüktür.**",
+"p": 42,
+"hl": "Bu kişilerde tipik belirtisi inatçı öksürüktür",
+"akilda": "Yetişkin boğmaca: inatçı öksürük"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada floresan antikor testi ile ne araştırılır?",
+"o": [
+"A) Antikor",
+"B) Antijen",
+"C) Nükleik asit",
+"D) Toksin",
+"E) Hücre kültürü"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Floresan antikor (IFA) testiyle antijen araması yapılır; kesin tanı için kültür gereklidir.**",
+"p": 43,
+"hl": "Floresan antikor (IFA) testiyle antijen araması yapılır",
+"akilda": "Boğmaca IFA: antijen araması"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre negatif boğmaca kültürü ne anlama gelir?",
+"o": [
+"A) Hastalığı kesin olarak ekarte eder",
+"B) Hastalığı ekarte etmez",
+"C) Yalnızca paroksismal dönemde anlamlıdır",
+"D) Eritromisine direnç olduğunu gösterir",
+"E) Seroloji ile teyit gerektirir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pozitif kültür tanı koydurucudur ancak negatif kültür hastalığı ekarte etmez.**",
+"p": 44,
+"hl": "Pozitif kültür tanı koydurucudur ancak negatif kültür hastalığı ekarte etmez",
+"akilda": "Negatif kültür boğmacayı dışlamaz"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre glanduler tulareminin tanımı hangisidir?",
+"o": [
+"A) Deride ülser + ağrılı lenfadenopati",
+"B) Ülserasyon olmaksızın lenfadenopatiye dayanır",
+"C) Farenks ağrısı ve ateş ile seyreder",
+"D) Konjunktivada inflamasyon ve lenfadenopatisiyle",
+"E) Birincil akciğer tutulumu ile"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Glanduler tularemi, ülserasyon olmaksızın lenfadenopatiye dayanır; ülseroglanduler formdan ülser bulunmamasıyla ayrılır.**",
+"x": {
+"A": "Deride ülser + lenfadenopati ülseroglanduler formdur.",
+"C": "Farinks ağrısı farinks tularemi formuna aittir.",
+"D": "Konjunktivadan giriş oküloglanduler formdur.",
+"E": "Primer akciğer tutulumu pnömonik formdur."
+},
+"trap": "Ülseroglanduler (ülser+LAP) vs glanduler (sadece LAP) ayrımı önemlidir.",
+"p": 14,
+"hl": "Ulserasyon olmaksızın lenfedenopatiyle karakterize",
+"akilda": "Glanduler: ülser yok, sadece LAP"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca kaç haftaya kadar devam edebilir?",
+"o": [
+"A) Genellikle 2-4 hafta",
+"B) Genellikle 6-8 hafta",
+"C) Genellikle 10-12 hafta",
+"D) Genellikle 4-6 ay",
+"E) 1 yıla kadar uzayabilir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Semptomatik hastalık genellikle 6-8 hafta sürer; kataral (1-2 h) + paroksismal (2-4 h) + konvelesan (1-2 h) dönemlerden oluşur.**",
+"x": {
+"A": "2-4 hafta yetersiz; genellikle 6-8 haftadır.",
+"C": "10-12 hafta slayta göre belirtilmemiş; 6-8 hafta tipiktir.",
+"D": "4-6 ay çok uzundur.",
+"E": "1 yıl çok uzun; kronik vaka için atipik."
+},
+"trap": "Toplam süre 6-8 hafta; dönem dönem süreleri ayrı ayrı bilmek gerekir.",
+"p": 38,
+"hl": "Semptomatik hastalık (genellikle 6-8 hafta sürer)",
+"akilda": "Boğmaca toplam: 6-8 hafta"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada 1950'li yıllarda hangi gelişme sıklık ve mortalitede azalmaya yol açmıştır?",
+"o": [
+"A) Eritromisin kullanımının yaygınlaşması",
+"B) Tam hücre aşılarının geliştirilmesi",
+"C) Hastane hijyen önlemlerinin iyileşmesi",
+"D) Pasif immunizasyon programları",
+"E) Beslenme koşullarının düzelmesi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**1950'li yıllarda formalinle inaktive edilmiş tam hücre aşılarının geliştirilmesiyle boğmaca sıklığında ciddi azalma ve mortalitede düşme saptandı.**",
+"x": {
+"A": "Eritromisin tedaviye katkı sağlar ama 1950'lerde sıklıktaki düşüşün ana nedeni değildir.",
+"C": "Hastane hijyeni slayta göre bu düşüşün nedeni olarak belirtilmemiştir.",
+"D": "Pasif immünizasyon slayta göre bu dönemde ana etken değildir.",
+"E": "Beslenme iyileşmesi slayta göre belirtilmemiştir."
+},
+"trap": "Tam hücre aşı (formalinle inaktive); bugün kullanılan DaBT aselüler formdur.",
+"p": 35,
+"hl": "1950'li yıllarda tam hücre aşılarını geliştirilmesi",
+"akilda": "1950'ler: tam hücre aşı → boğmaca ↓"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca her yıl dünyada kaç çocuğu etkilemektedir?",
+"o": [
+"A) 50.000",
+"B) 100.000",
+"C) 200.000",
+"D) 340.000",
+"E) 1.000.000"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca hala dünyada endemik bir hastalık olup her yıl 340.000 çocuk hasta olmaktadır.**",
+"x": {
+"A": "50.000 çok düşük.",
+"B": "100.000 slayta göre belirtilmemiştir.",
+"C": "200.000 slayta göre belirtilmemiştir.",
+"E": "1.000.000 çok yüksek."
+},
+"trap": "Sayısal değerler sınavda sorulabilir; 340.000 çocuk yılda.",
+"p": 35,
+"hl": "her yıl 340.000 çocuk hasta olmaktadır",
+"akilda": "Boğmaca: yılda 340.000 çocuk"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre 2 yaş altı çocukta boğmacada hangi ek semptomlar paroksismal öksürüğe eşlik eder?",
+"o": [
+"A) Yalnızca ateş ve yorgunluk",
+"B) Hipoksi ve konvülsiyonlar",
+"C) Sarılık ve hepatomegali",
+"D) Artrit ve deri döküntüsü",
+"E) Lenfadenopati ve splenomegali"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**2 yaş altındaki çocuklarda paroksismal öksürük, sıkıntılı nefes alıcı çırpınma (whoop), kusma, hipoksi ve konvülsiyonlar görülebilir.**",
+"x": {
+"A": "Ateş ve yorgunluk kataral dönem belirtisi; paroksismal dönemde hipoksi/konvülsiyon önemlidir.",
+"C": "Sarılık ve hepatomegali slayta göre belirtilmemiştir.",
+"D": "Artrit ve döküntü slayta göre belirtilmemiştir.",
+"E": "Lenfadenopati ve splenomegali slayta göre belirtilmemiştir."
+},
+"trap": "2 yaş altı çocuklar için öksürük nöbetinin ardından hipoksi ve konvülsiyon gelişebilir.",
+"p": 39,
+"hl": "Hipoksi",
+"akilda": "2 yaş altı: paroksismal + hipoksi + konvülsiyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada paroksismal dönemin karakteristik bulgusu nedir?",
+"o": [
+"A) Düşük dereceli ateş ve burun akıntısı",
+"B) Hafif öksürük ve yorgunluk",
+"C) Patlar tarzda yoğun ve hızlı öksürük nöbetleri, derin nefeste tiz ses",
+"D) İnatçı öksürük yalnızca geceleri",
+"E) Pnömoni ve akciğer infiltrasyonu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Paroksismal dönemde karakteristik bulgular patlar tarzda yoğun ve hızlı öksürük nöbetleridir; nöbet sonunda derin nefeste tipik tiz ses çıkar.**",
+"x": {
+"A": "Düşük ateş ve burun akıntısı kataral dönem bulgusudur.",
+"B": "Hafif öksürük ve yorgunluk da kataral dönemdir.",
+"D": "Yalnızca geceleri değil; günde 20 kez öksürük atağı olabilir.",
+"E": "Pnömoni komplikasyon olarak gelişebilir ama paroksismal dönemin karakteristik bulgusu değildir."
+},
+"trap": "Kataral dönem grip benzeri, paroksismal dönem ise karakteristik öksürük nöbetiyle tanınır.",
+"p": 41,
+"hl": "Karakteristik bulguları patlar tarzda ,yoğun ve hızlı öksürük nöbetleridir",
+"akilda": "Paroksismal: patlar tarzda öksürük + tiz ses"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre kataral dönemde hangi belirtiler görülür?",
+"o": [
+"A) Paroksismal öksürük ve morarma",
+"B) Yüksek ateş ve derin öksürük",
+"C) Burun akıntısı, hapşırma, düşük dereceli ateş ve hafif öksürük",
+"D) İnatçı kuru öksürük tek belirti",
+"E) Pnömoni bulguları"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kataral dönem 1-2 hafta sürer; burun akıntısı, hapşırma, düşük dereceli ateş ve hafif öksürük görülür — soğuk algınlığına benzer.**",
+"x": {
+"A": "Paroksismal öksürük ve morarma paroksismal döneme aittir.",
+"B": "Yüksek ateş slayta göre kataral dönemde belirtilmemiştir.",
+"D": "Yalnızca kuru öksürük eksik tanımdır.",
+"E": "Pnömoni komplikasyondur; kataral dönem belirtisi değil."
+},
+"trap": "Kataral dönem en bulaştırıcı dönemdir; ama belirtiler soğuk algınlığına benzer olduğu için tanı konulamayabilir.",
+"p": 40,
+"hl": "Burun akıntısı, hapşırma, düşük dereceli ateş ve hafif öksürük",
+"akilda": "Kataral: burun akıntısı + düşük ateş + hafif öksürük"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada paroksismal dönem en fazla ne kadar sürer?",
+"o": [
+"A) 2 hafta",
+"B) 4 hafta",
+"C) 6 hafta",
+"D) 8 hafta",
+"E) 10 hafta"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Paroksismal dönem genellikle 1-6 hafta sürer ancak 10 haftaya kadar devam edebilir.**",
+"x": {
+"A": "2 hafta minimum süre civarında; slayta göre 10 haftaya kadar uzayabilir.",
+"B": "4 hafta tipik ama maksimum değildir.",
+"C": "6 hafta tipik maksimum süre ama slayt 10 haftaya kadar uzayabilir diyor.",
+"D": "8 hafta belirtilmemiştir."
+},
+"trap": "Toplam süre 6-8 hafta; paroksismal dönem tek başına 10 haftaya kadar uzayabilir.",
+"p": 41,
+"hl": "Genellikle 1-6 hafta sürer ancak 10 haftaya kadar devam edebilir",
+"akilda": "Paroksismal dönem maks: 10 hafta"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada en sık görülen aylara ilişkin hangisi doğrudur?",
+"o": [
+"A) Ocak-Şubat",
+"B) Mart-Haziran",
+"C) Temmuz-Ekim",
+"D) Yalnızca kış aylarında",
+"E) Yıl boyunca eşit dağılım"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca en sık temmuz-ekim ayları arasında görülür.**",
+"x": {
+"A": "Ocak-Şubat kış ayları; slayta göre temmuz-ekim en sık.",
+"B": "Mart-Haziran slayta göre belirtilmemiştir.",
+"D": "Yalnızca kış ayları değil; slayt yaz-sonbahar vurgular.",
+"E": "Mevsimsel bir dağılım vardır."
+},
+"trap": "Mevsimsel dağılım temmuz-ekim (yaz-sonbahar).",
+"p": 34,
+"hl": "En sık temmuz-ekim ayları arasında görülür",
+"akilda": "Boğmaca mevsimi: temmuz-ekim"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada eritromisine ek olarak kullanılabilecek alternatif antibiyotikler hangileridir?",
+"o": [
+"A) Penisilin ve amoksisilin",
+"B) Tetrasiklin ve doksisiklin",
+"C) Gentamisin ve tobramisin",
+"D) Azitromisin ve klaritromisin",
+"E) Vankomisin ve linezolid"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün) ve klaritromisin (15-20 mg/kg/gün, 2 eşit dozda, 5-7 gün) ile trimetoprim-sulfametaksazol diğer seçeneklerdir.**",
+"x": {
+"A": "Penisilin ve amoksisilin slayta göre belirtilmemiştir; B. pertussis ampisiline doğal dirençli.",
+"B": "Tetrasiklin ve doksisiklin slayta göre boğmaca alternatifi olarak belirtilmemiştir.",
+"C": "Gentamisin ve tobramisin aminoglikozidler; boğmaca için slayta göre belirtilmemiştir.",
+"E": "Vankomisin ve linezolid Gram pozitif bakteriler için kullanılır."
+},
+"trap": "Eritromisin seçilecek ilk ilaçtır; azitro ve klaritromisin makrolid alternatifler.",
+"p": 45,
+"hl": "Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün)",
+"akilda": "Boğmaca alternatif: azitromisin, klaritromisin, TMP/SMX"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada büyüklerde şiddetli öksürüğün potansiyel bir komplikasyonu nedir?",
+"o": [
+"A) Pnömotoraks",
+"B) Karın fıtığı",
+"C) Rektum prolapsusu",
+"D) Subdural hematom",
+"E) Plevral effüzyon"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Büyüklerde şiddetli öksürük karın fıtığına neden olabileceğinden dikkatli olunup karın sargısı kullanılabilir.**",
+"x": {
+"A": "Pnömotoraks slayta göre bu bağlamda belirtilmemiştir.",
+"C": "Rektum prolapsusu özellikle küçük çocuklar için bir komplikasyondur ama slayta göre belirtilmemiştir.",
+"D": "Subdural hematom slayta göre belirtilmemiştir.",
+"E": "Plevral effüzyon slayta göre belirtilmemiştir."
+},
+"trap": "Karın sargısı ile önlem alınan bu komplikasyon sınavda sürpriz çıkabilir.",
+"p": 47,
+"hl": "Büyüklerde şiddetli öksürük karın fıtığına neden olabileceğinden",
+"akilda": "Büyükte şiddetli öksürük → karın fıtığı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada erişkinler ve ergenler neden bulaşma açısından önemli kaynaklardır?",
+"o": [
+"A) Çünkü bağışıklıkları hiç yoktur",
+"B) Bebekler ve küçük çocuklar hastalığı asemptomatik olan büyük kardeşler veya yetişkinlerden alır",
+"C) Yalnızca bağışıklanmamış yetişkinler bulaştırır",
+"D) Erişkinler de Brucella ile ko-enfekte olabilir",
+"E) Yetişkinler daha çok bakteri üretir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bebekler ve küçük çocuklar hastalığı çoğu zaman asemptomatik olan büyük kardeşleri veya yetişkinlerden alır; ergenler ve erişkinler önemli bulaşma kaynağıdır.**",
+"x": {
+"A": "Bağışıklıkları hiç yok değil; zamanla azalmış bağışıklık var.",
+"C": "Bağışıklanmış yetişkinlerde de bağışıklık azalabilir; slayt yalnızca bağışıklanmamış dememiştir.",
+"D": "Ko-enfeksiyon slayta göre belirtilmemiştir.",
+"E": "Bakteri üretim miktarı slayta göre belirtilmemiştir."
+},
+"trap": "Asemptomatik taşıyıcılık olabilmesi nedeniyle yetişkinler ve ergenler önemli kaynak.",
+"p": 36,
+"hl": "Bebekler ve küçük çocuklar hastalığı çoğu zaman asemptomatik olan büyük kardeşleri veya yetişkinlerden alır",
+"akilda": "Asemptomatik yetişkin/ergen → bebek bulaşı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada bulaştırıcılık öksürük başladıktan sonra ne kadar devam eder?",
+"o": [
+"A) 1 hafta",
+"B) 2 hafta",
+"C) 3 hafta veya daha fazla",
+"D) 1 ay kesin",
+"E) Sadece paroksismal dönemde"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bulaştırıcılık öksürük başladıktan sonraki 3 hafta veya daha fazla devam eder; en bulaştırıcı dönem kataral dönemdir.**",
+"x": {
+"A": "1 hafta yetersiz; 3 hafta veya daha fazla.",
+"B": "2 hafta da yetersiz.",
+"D": "1 ay kesin değil; slayt '3 hafta veya daha fazla' demektedir.",
+"E": "Sadece paroksismal dönem değil; kataral dönemde de bulaştırıcıdır."
+},
+"trap": "En bulaştırıcı dönem kataral dönemdir ama bulaştırıcılık öksürük başladıktan 3+ hafta sürer.",
+"p": 36,
+"hl": "Bulaştırıcılık öksürük başladıktan sonraki 3 hafta veya daha fazla devam eder",
+"akilda": "Bulaştırıcılık: öksürük başlangıcından ≥3 hafta"
+}
+]

@@ -1,0 +1,1562 @@
+[
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Balgam Gram preparatında bol lökosit görülürken bakteri görülmemesi slayta göre hangi hastalığı düşündürür?",
+"o": [
+"Lejyoner hastalığı",
+"Pnömokok pnömonisi",
+"Hib pnömonisi",
+"Pasteurella pnömonisi",
+"Stafilokok pnömonisi"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **balgam örneğinde lökositler varken bakteri görülmemesi ya da umulandan az lökosit görülmesinin Lejyoner hastalığını düşündürmesi** gerektiği yazılıdır; Legionella Gram ile zor boyanır.",
+"x": {
+"B": "Pnömokok Gram preparatında bol Gram pozitif diplokok olarak görülür; doğru cevap değildir.",
+"C": "H. influenzae Gram preparatında pembe kokobasil olarak görülebilir; doğru cevap değildir.",
+"D": "Pasteurella Gram preparatında kokobasil olarak görülür; doğru cevap değildir.",
+"E": "Stafilokok Gram pozitif küme yapan kok olarak görülür; doğru cevap değildir."
+},
+"trap": "Lökosit var, bakteri yok tablosu 'zor boyanan' bakteriyi akla getirmelidir.",
+"p": 36,
+"hl": "Balgam örneğinde lökositler varken bakteri görülmemesi",
+"akilda": "Lökosit var, bakteri yok: Lejyoner hastalığı."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella kültüründe kullanılan özel besiyeri hangisidir?",
+"o": [
+"Çikolata agar",
+"Thayer Martin agar",
+"BCYE agar",
+"MacConkey agar",
+"Löwenstein-Jensen besiyeri"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Legionella tanısında özel besiyeri olarak **BCYE agar** verilmiştir; adi besiyerinde üremez.",
+"x": {
+"A": "Çikolata agar H. influenzae için kullanılır; doğru cevap değildir.",
+"B": "Thayer Martin gonokok selektif besiyeridir; doğru cevap değildir.",
+"D": "MacConkey enterik bakteri besiyeridir; doğru cevap değildir.",
+"E": "Löwenstein-Jensen mikobakteri besiyeridir; doğru cevap değildir."
+},
+"trap": "Her güç üreyen bakteri çikolata agarda üremez; Legionella BCYE ister.",
+"p": 36,
+"hl": "Tanıda özel besiyerleri (BCYE agar)",
+"akilda": "Legionella: BCYE agar."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "BCYE agarın açık adı slayta göre hangisidir?",
+"o": [
+"Buffered charcoal yeast extract agar",
+"Bacterial culture yeast enriched agar",
+"Blood cystine yeast enzyme agar",
+"Basic charcoal yeast enrichment agar",
+"Buffered cysteine yolk extract agar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta BCYE agarın açık adı **buffered charcoal yeast extract agar** olarak verilmiştir.",
+"x": {
+"B": "Bu açılım slaytta geçmez; doğru cevap değildir.",
+"C": "Bu açılım slaytta geçmez; doğru cevap değildir.",
+"D": "Bu açılım slaytta geçmez; doğru cevap değildir.",
+"E": "Bu açılım slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Kısaltmanın açılımı doğrudan sorulabilir; 'charcoal' (kömür) anahtar kelimedir.",
+"p": 36,
+"hl": "Buffered charcoal yeast extract agar",
+"akilda": "BCYE: buffered charcoal yeast extract agar."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "BCYE agarın slaytta belirtilen temel bileşenleri hangileridir?",
+"o": [
+"Aktif kömür ve sistein",
+"Safra ve eskülin",
+"Hemin ve NAD",
+"Yüksek tuz ve mannitol",
+"Kristal viyole ve safra tuzu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta BCYE'nin **aktif kömür ve sistein içeren besiyeri** olduğu yazılıdır.",
+"x": {
+"B": "Safra-eskülin enterokok testindedir; doğru cevap değildir.",
+"C": "Hemin ve NAD Haemophilus'un X ve V faktörleridir; doğru cevap değildir.",
+"D": "Yüksek tuz ve mannitol stafilokok besiyeri bileşenleridir; doğru cevap değildir.",
+"E": "Kristal viyole ve safra tuzu selektif enterik besiyeri bileşenleridir; doğru cevap değildir."
+},
+"trap": "Sistein gereksinimi Legionella için ayırt edicidir.",
+"p": 36,
+"hl": "Aktif kömür ve sistein içeren besiyeri",
+"akilda": "BCYE: aktif kömür + sistein."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Legionella tanısında slaytta sayılan boyama/antijen yöntemleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"DFA ile boyama",
+"İdrarda antijen tayini",
+"Gram boyama ile değerlendirme",
+"Kültür (BCYE agar)",
+"Dışkıda toksin arama"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta tanı yöntemleri **Gram boyama, kültür (BCYE), DFA ile boyama ve idrarda antijen tayini** olarak verilmiştir; dışkıda toksin arama yoktur.",
+"x": {
+"A": "DFA slaytta sayılmıştır; doğru cevap değildir.",
+"B": "İdrarda antijen tayini slaytta sayılmıştır; doğru cevap değildir.",
+"C": "Gram boyama tanıda yönlendirici olarak sayılmıştır; doğru cevap değildir.",
+"D": "BCYE agarda kültür slaytta sayılmıştır; doğru cevap değildir."
+},
+"trap": "Dışkıda toksin arama C. difficile gibi etkenler içindir.",
+"p": 37,
+"hl": "DFA ile boyama,",
+"akilda": "Tanı: Gram, kültür, DFA, idrar antijeni."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığı tanısında idrarda antijen tayininin slaytta belirtilen özelliği hangisidir?",
+"o": [
+"Hızlı ve spesifik",
+"Yavaş ama duyarlı",
+"Yalnızca retrospektif değerli",
+"Yalnızca salgın araştırmalarında kullanılır",
+"Tanıda yeri yoktur"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **idrarda antijen tayini (hızlı, spesifik)** olarak tanımlanmıştır; ayaktan tanıda öne çıkar.",
+"x": {
+"B": "Yöntem hızlıdır; doğru cevap değildir.",
+"C": "Akut tanıda kullanılır; doğru cevap değildir.",
+"D": "Rutin klinik tanıda kullanılır; doğru cevap değildir.",
+"E": "Tanıda önemli yeri vardır; doğru cevap değildir."
+},
+"trap": "Kültürün güçlüğü nedeniyle idrar antijeni pratikte öne geçer.",
+"p": 37,
+"hl": "İdrarda antijen tayini (hızlı, spesifik)",
+"akilda": "İdrar antijeni: hızlı ve spesifik."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "İdrarda antijen tayini L. pneumophila'nın hangi serogrubunu ne oranda saptar?",
+"o": [
+"Serogrup 1'i %80-90",
+"Serogrup 1'i %10-20",
+"Tüm serogrupları %100",
+"Serogrup 6'yı %50",
+"Serogrup 1'i %40-50"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta idrarda antijen tayininin **L. pneumophila serogrup 1** için **%80-90** oranında geçerli olduğu belirtilmiştir.",
+"x": {
+"B": "%10-20 oranı Lejyoner hastalığının toplum kaynaklı mortalitesidir; doğru cevap değildir.",
+"C": "Test tüm serogruplar için %100 duyarlı değildir; doğru cevap değildir.",
+"D": "Serogrup 6 slaytta geçmez; doğru cevap değildir.",
+"E": "%40-50 oranı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Test serogrup 1 dışındaki suşlarda yanlış negatif verebilir.",
+"p": 37,
+"hl": "L.pneuphilia serogrup 1 ………. %80-90",
+"akilda": "İdrar antijeni: serogrup 1, %80-90."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığında seçkin (ilk tercih) tedavi slayta göre hangisidir?",
+"o": [
+"Ampisilin",
+"Seftriakson",
+"Metronidazol",
+"Eritromisin (+rifampisin)",
+"Penisilin G"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta makrolid grubundan **eritromisin (+rifampisin)** seçkin tedavi olarak verilmiştir.",
+"x": {
+"A": "Ampisilin H. influenzae tedavisinde geçer; doğru cevap değildir.",
+"B": "Seftriakson bir beta laktamdır; Legionella beta laktamlara yanıtsızdır; doğru cevap değildir.",
+"C": "Metronidazol anaerob etkinliği olan bir ilaçtır; doğru cevap değildir.",
+"E": "Penisilin G beta laktamdır ve etkisizdir; doğru cevap değildir."
+},
+"trap": "Hücre içi yaşayan bakteride hücre içine giren antibiyotikler (makrolid, kinolon) seçilir.",
+"p": 38,
+"hl": "Eritromisin (+rifampisin) seçkin tedavi",
+"akilda": "Seçkin tedavi: eritromisin (+rifampisin)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Lejyoner hastalığı tedavisinde makrolidler dışında slaytta belirtilen ilaç grubu hangisidir?",
+"o": [
+"Kinolonlar",
+"Aminoglikozidler",
+"Glikopeptitler",
+"Karbapenemler",
+"Nitrofuranlar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **kinolonların tedavide kullanılabileceği** belirtilmiştir.",
+"x": {
+"B": "Aminoglikozidler slaytta geçmez; doğru cevap değildir.",
+"C": "Glikopeptitler Gram pozitif etkinlik gösterir; doğru cevap değildir.",
+"D": "Karbapenemler beta laktam grubundandır ve slaytta yer almaz; doğru cevap değildir.",
+"E": "Nitrofuranlar idrar yolu enfeksiyonunda kullanılır; doğru cevap değildir."
+},
+"trap": "Makrolid ve kinolon: hücre içine geçebilen iki grup.",
+"p": 38,
+"hl": "Kinolonlar tedavide kullanılabilir",
+"akilda": "Alternatif: kinolonlar."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın morfolojik ve enzimatik özellikleri slayta göre hangisidir?",
+"o": [
+"Gram negatif kokobasil, oksidaz (+)",
+"Gram pozitif kok, katalaz (+)",
+"Gram negatif çomak, oksidaz (-)",
+"Gram pozitif basil, oksidaz (+)",
+"Gram negatif diplokok, oksidaz (-)"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida **Gram negatif, kokobasil, oksidaz (+)** olarak verilmiştir.",
+"x": {
+"B": "Gram pozitif kok tanımı uygun değildir; doğru cevap değildir.",
+"C": "Oksidaz pozitiftir; doğru cevap değildir.",
+"D": "Gram negatiftir; doğru cevap değildir.",
+"E": "Diplokok morfolojisi Neisseria'ya aittir; doğru cevap değildir."
+},
+"trap": "Oksidaz pozitifliği onu Enterobacteriaceae'dan ayırır.",
+"p": 39,
+"hl": "Gram negatif, kokobasil, oksidaz (+)",
+"akilda": "P. multocida: GN kokobasil, oksidaz (+)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın besiyerlerinde üreme özelliği slayta göre hangisidir?",
+"o": [
+"Kanlı besiyerinde ürer, MacConkey'de üremez",
+"Hem kanlı agarda hem MacConkey'de ürer",
+"Kanlı agarda üremez, MacConkey'de ürer",
+"Hiçbir katı besiyerinde üremez",
+"Yalnızca BCYE agarda ürer"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **kanlı besiyerinde üreyip MacConkey'de üremediği** yazılıdır.",
+"x": {
+"B": "MacConkey'de üremez; doğru cevap değildir.",
+"C": "Kanlı agarda ürer; doğru cevap değildir.",
+"D": "Kanlı agarda tipik koloniler oluşturur; doğru cevap değildir.",
+"E": "BCYE Legionella besiyeridir; doğru cevap değildir."
+},
+"trap": "MacConkey'de üremeyen oksidaz pozitif GN kokobasil: Pasteurella (HACEK grubu da benzer davranır).",
+"p": 39,
+"hl": "Kanlı by’ de ürer, Mac Conkey de üremez",
+"akilda": "Kanlı agarda ürer, MacConkey'de üremez."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida ile ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+"o": [
+"Fakültatif anaerobdur",
+"Hareketsizdir",
+"Kokobasil morfolojisindedir",
+"Oksidaz pozitiftir",
+"Kutupsal kirpikleri ile hareketlidir"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida **fakültatif anaerob, hareketsiz, kokobasil** olarak verilmiştir; kirpik ve hareket yoktur.",
+"x": {
+"A": "Fakültatif anaeroblık slaytta yazılıdır; doğru cevap değildir.",
+"B": "Hareketsizlik slaytta yazılıdır; doğru cevap değildir.",
+"C": "Kokobasil morfolojisi slaytta yazılıdır; doğru cevap değildir.",
+"D": "Oksidaz pozitiflik slaytta yazılıdır; doğru cevap değildir."
+},
+"trap": "Kutupsal kirpik Legionella'ya aittir; Pasteurella hareketsizdir.",
+"p": 39,
+"hl": "Fakültatif anaerob, hareketsiz, kokobasil",
+"akilda": "Fakültatif anaerob, hareketsiz kokobasil."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kedi tarafından ısırılan bir hastada ısırık yerinde hızla gelişen selülit saptanmıştır. Slayta göre en olası etken hangisidir?",
+"o": [
+"Pasteurella multocida",
+"Streptobacillus moniliformis",
+"Eikenella corrodens",
+"Legionella pneumophila",
+"Gardnerella vaginalis"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida'nın **kedi, köpek ısırıkları sonrası gelişen infeksiyonlarda** önemli etkenlerden olduğu yazılıdır.",
+"x": {
+"B": "S. moniliformis fare ısırığı hastalığı etkenidir; doğru cevap değildir.",
+"C": "E. corrodens insan ısırığı enfeksiyonlarında bulunur; doğru cevap değildir.",
+"D": "Legionella aerosolle bulaşır ve pnömoni yapar; doğru cevap değildir.",
+"E": "G. vaginalis vajinal flora üyesidir; doğru cevap değildir."
+},
+"trap": "Isırık türüne göre etken değişir: kedi-köpek Pasteurella, insan Eikenella, fare Streptobacillus.",
+"p": 39,
+"hl": "Kedi, köpek ısırıkları sonrası gelişen",
+"akilda": "Kedi-köpek ısırığı: P. multocida."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın kanlı agardaki koloni özellikleri slayta göre hangisidir?",
+"o": [
+"Su damlası görünümünde koloniler",
+"Yeşil metalik parlak koloniler",
+"Küf kokulu, tereyağı görünümünde koloniler",
+"Kuru, buruşuk koloniler",
+"Siyah pigmentli koloniler"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin kanlı agarda **küf kokulu, tereyağı görünümünde koloniler** yaptığı yazılıdır.",
+"x": {
+"A": "Su damlası görünümü H. influenzae kolonisidir; doğru cevap değildir.",
+"B": "Metalik parlaklık slaytta geçmez; doğru cevap değildir.",
+"D": "Kuru buruşuk koloni tanımı slaytta yoktur; doğru cevap değildir.",
+"E": "Siyah pigment slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Koloni benzetmeleri karışır: su damlası = Haemophilus, tereyağı = Pasteurella.",
+"p": 40,
+"hl": "Kanlı agarda küf kokulu , tereyağı görünümünde",
+"akilda": "Küf kokulu, tereyağı görünümünde koloni."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın slaytta verilen biyokimyasal özelliği hangisidir?",
+"o": [
+"İndol negatiftir",
+"Katalaz negatiftir",
+"İndol pozitiftir",
+"Üreaz pozitiftir",
+"Oksidaz negatiftir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida'nın **indol pozitif** olduğu belirtilmiştir.",
+"x": {
+"A": "İndol pozitiftir; doğru cevap değildir.",
+"B": "Katalaz durumu bu slaytta negatif olarak verilmemiştir; doğru cevap değildir.",
+"D": "Üreaz slaytta geçmez; doğru cevap değildir.",
+"E": "Oksidaz pozitiftir; doğru cevap değildir."
+},
+"trap": "İndol pozitifliği, oksidaz pozitifliği ile birlikte kimliklemeyi destekler.",
+"p": 40,
+"hl": "koloniler yapar • İndol pozitiftir",
+"akilda": "İndol (+)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın slaytta sayılan üç tip hastalığı arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Selülit ve lenfadenit",
+"KOAH hastalarında akut alevlenme",
+"İmmün yetmezliklilerde sistemik enfeksiyon",
+"Menenjit salgınları",
+"Nadiren sistemik infeksiyon"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta üç tip hastalık **selülit ve lenfadenit, KOAH'ta akut alevlenme, immün yetmezliklilerde sistemik enfeksiyon** olarak verilmiştir; menenjit salgını yoktur.",
+"x": {
+"A": "Selülit ve lenfadenit slaytta sayılmıştır; doğru cevap değildir.",
+"B": "KOAH alevlenmesi slaytta sayılmıştır; doğru cevap değildir.",
+"C": "İmmün yetmezlikte sistemik enfeksiyon slaytta sayılmıştır; doğru cevap değildir.",
+"E": "Nadiren sistemik infeksiyon slaytta yazılıdır; doğru cevap değildir."
+},
+"trap": "Menenjit salgınları Hib (aşı öncesi) ile ilişkilidir, Pasteurella ile değil.",
+"p": 41,
+"hl": "Üç tip hastalık yapar",
+"akilda": "Üç tablo: selülit-lenfadenit, KOAH alevlenmesi, sistemik enfeksiyon."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida ile ilgili slaytta belirtilen solunumsal tablo hangisidir?",
+"o": [
+"Atipik pnömoni",
+"Epiglottit",
+"KOAH'ta akut alevlenme",
+"Plevral ampiyem",
+"Kronik bronşektazi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida'nın **KOAH hastalarında akut alevlenmeye yol açabildiği** yazılıdır.",
+"x": {
+"A": "Atipik pnömoni Legionella ile ilişkilidir; doğru cevap değildir.",
+"B": "Epiglottit Hib ile ilişkilidir; doğru cevap değildir.",
+"D": "Ampiyem slaytta geçmez; doğru cevap değildir.",
+"E": "Bronşektazi slaytta geçmez; doğru cevap değildir."
+},
+"trap": "KOAH alevlenmesi hem kapsülsüz H. influenzae hem P. multocida için sayılır.",
+"p": 41,
+"hl": "KOAH hastalarında akut alevlenmeye yol açabilir",
+"akilda": "P. multocida: KOAH akut alevlenmesi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Pasteurella multocida'nın antibiyotik duyarlılığı ile ilgili slayta göre doğru ifade hangisidir?",
+"o": [
+"Penisiline dirençli",
+"Yalnızca metronidazole duyarlı",
+"Penisiline duyarlı",
+"Tüm beta laktamlara dirençli",
+"Yalnızca aminoglikozide duyarlı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta P. multocida **penisiline duyarlı Gram negatif basil** olarak tanımlanmıştır.",
+"x": {
+"A": "Penisiline duyarlıdır; doğru cevap değildir.",
+"B": "Metronidazol duyarlılığı slaytta verilmemiştir; doğru cevap değildir.",
+"D": "Beta laktamlara dirençli değildir; doğru cevap değildir.",
+"E": "Aminoglikozid duyarlılığı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Gram negatif olmasına rağmen penisiline duyarlıdır; bu ayırt edici bir ayrıntıdır.",
+"p": 41,
+"hl": "Penisiline duyarlı Gram negatif basil",
+"akilda": "Penisiline duyarlı GN basil."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis'in genel özellikleri slayta göre hangisidir?",
+"o": [
+"Sporlu, kapsüllü, zorunlu aerob",
+"Sporlu, kapsülsüz, fakültatif anaerob",
+"Sporsuz, kapsüllü, zorunlu anaerob",
+"Sporsuz, kapsülsüz, fakültatif anaerob",
+"Sporsuz, kapsülsüz, zorunlu aerob"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta G. vaginalis **sporsuz, kapsülsüz, fakültatif anaerob** olarak verilmiştir.",
+"x": {
+"A": "Spor ve kapsül yoktur; doğru cevap değildir.",
+"B": "Sporsuzdur; doğru cevap değildir.",
+"C": "Kapsülsüzdür ve fakültatif anaerobdur; doğru cevap değildir.",
+"E": "Zorunlu aerob değildir; doğru cevap değildir."
+},
+"trap": "Zorunlu anaerob olan Mobiluncus ile fakültatif anaerob Gardnerella karıştırılmamalı.",
+"p": 42,
+"hl": "Sporsuz, kapsülsüz, fakültatif anaerob",
+"akilda": "Sporsuz, kapsülsüz, fakültatif anaerob."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis'in Gram boyamada labil (+/-) boyanmasının yapısal nedeni slayta göre hangisidir?",
+"o": [
+"Kalın bir kapsülü olması",
+"Hücre duvarı olmaması",
+"Mikolik asit içermesi",
+"Gram pozitiflere benzeyen ince bir peptidoglikan tabakası bulunması",
+"Spor kılıfı taşıması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakteride **Gram pozitiflere benzeyen ince bir peptidoglikan tabaka** bulunduğu, ancak Gram yöntemiyle labil boyandığı yazılıdır.",
+"x": {
+"A": "Kapsülsüzdür; doğru cevap değildir.",
+"B": "Hücre duvarı vardır; doğru cevap değildir.",
+"C": "Mikolik asit mikobakterilere özgüdür; doğru cevap değildir.",
+"E": "Sporsuzdur; doğru cevap değildir."
+},
+"trap": "Yapı Gram pozitife benzer ama boyanma Gram değişkendir (+/-).",
+"p": 42,
+"hl": "Gram pozitiflere benzeyen ince bir peptidoglikan",
+"akilda": "İnce peptidoglikan → Gram labil boyanma."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis'in morfolojisi ve katalaz durumu slayta göre hangisidir?",
+"o": [
+"Kokobasil, katalaz (-)",
+"Kokobasil, katalaz (+)",
+"Çomak, katalaz (+)",
+"Diplokok, katalaz (-)",
+"Spiral, katalaz (-)"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta G. vaginalis **kokobasil** ve **katalaz (-)** olarak verilmiştir.",
+"x": {
+"B": "Katalaz negatiftir; doğru cevap değildir.",
+"C": "Morfoloji kokobasildir ve katalaz negatiftir; doğru cevap değildir.",
+"D": "Diplokok morfolojisi Neisseria'ya aittir; doğru cevap değildir.",
+"E": "Spiral morfoloji slaytta geçmez; doğru cevap değildir."
+},
+"trap": "H. influenzae katalaz (+), Gardnerella katalaz (-)'dir.",
+"p": 42,
+"hl": "Kokobasil • Katalaz (-)",
+"akilda": "Kokobasil, katalaz (-)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis'in konaktaki yerleşimi slayta göre hangisidir?",
+"o": [
+"Ağız florasında",
+"Bağırsak florasında",
+"Normal vajinal florada",
+"Deri florasında",
+"Nazofarinks florasında"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta G. vaginalis'in **normal vajinal florada** bulunduğu yazılıdır.",
+"x": {
+"A": "Ağız florası HACEK grubunun yerleşim yeridir; doğru cevap değildir.",
+"B": "Bağırsak florası Eikenella için de sayılır ama Gardnerella için verilmemiştir; doğru cevap değildir.",
+"D": "Deri florası slaytta geçmez; doğru cevap değildir.",
+"E": "Nazofarinks H. influenzae kolonizasyon yeridir; doğru cevap değildir."
+},
+"trap": "Flora üyesi olması, izolasyonun tek başına hastalık göstermemesi anlamına gelir.",
+"p": 43,
+"hl": "Normal vaginal florada bulunurlar",
+"akilda": "Normal vajinal flora üyesi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis mukozalara nasıl tutunur?",
+"o": [
+"Kapsülü ile",
+"Spor kılıfı ile",
+"Kutupsal kirpiği ile",
+"Fibrilleri ve pilileri ile",
+"Mikolik asidi ile"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **fibrilleri ve pilileri vasıtasıyla mukozalara tutunduğu** yazılıdır.",
+"x": {
+"A": "Kapsülsüzdür; doğru cevap değildir.",
+"B": "Sporsuzdur; doğru cevap değildir.",
+"C": "Kutupsal kirpik Legionella'ya aittir; doğru cevap değildir.",
+"E": "Mikolik asit mikobakterilere özgüdür; doğru cevap değildir."
+},
+"trap": "Tutunma yapıları (fibril, pili) kolonizasyonun ilk adımıdır.",
+"p": 43,
+"hl": "Fibrilleri ve pilileri vasıtasıyla mukozalara tutunur",
+"akilda": "Tutunma: fibril ve pili."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Gardnerella vaginalis'in kanlı agarda tanımlanmasını kolaylaştıran özelliği slayta göre hangisidir?",
+"o": [
+"Pigment yapması",
+"Katalaz pozitifliği",
+"Safrada erimesi",
+"Sitolizinleri (hemolizinleri) sayesinde hemoliz yapması",
+"Swarming yapması"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakterinin **sitolizinleri (hemolizinleri) olduğu** ve **kanlı agarda hemolizlerinin tanımda faydalı olduğu** yazılıdır.",
+"x": {
+"A": "Pigment yapımı slaytta geçmez; doğru cevap değildir.",
+"B": "Katalaz negatiftir; doğru cevap değildir.",
+"C": "Safrada erime pnömokok özelliğidir; doğru cevap değildir.",
+"E": "Swarming Proteus özelliğidir; doğru cevap değildir."
+},
+"trap": "Hemoliz, kanlı agarda kimliklemeye yardımcı bir ipucudur.",
+"p": 43,
+"hl": "Sitolizinleri (hemoliznleri) var",
+"akilda": "Sitolizin (hemolizin) → kanlı agarda hemoliz."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Normal vajen florasında baskın olan tür slayta göre hangisidir?",
+"o": [
+"Gardnerella vaginalis",
+"Mobiluncus",
+"Laktobasillus spp.",
+"Escherichia coli",
+"Streptococcus agalactiae"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta normal vajen florasında **Laktobasillus spp.'nin baskın tür** olduğu yazılıdır.",
+"x": {
+"A": "Gardnerella florada bulunur ama baskın tür değildir; doğru cevap değildir.",
+"B": "Mobiluncus normal florada bulunur, baskın değildir; doğru cevap değildir.",
+"D": "E. coli bu slaytta vajen florası için verilmemiştir; doğru cevap değildir.",
+"E": "S. agalactiae slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Laktobasil baskınlığının kaybı bakteriyel vaginozun temelidir.",
+"p": 44,
+"hl": "Laktobasillus spp. ise baskın olan türdür.",
+"akilda": "Baskın tür: Laktobasillus spp."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Laktobasil türlerinin normal vajen florasının devamını sağlayan ürünleri slayta göre hangileridir?",
+"o": [
+"Laktik asit, hidrojen peroksit, bakteriosin",
+"Katalaz, oksidaz, üreaz",
+"Sitolizin ve hemolizin",
+"Beta laktamaz ve sefalosporinaz",
+"Trimetilamin ve amonyak"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta laktobasillerin oluşturdukları **laktik asit, hidrojen peroksit ve bakteriosinin** normal vajen florasının devamını sağladığı yazılıdır.",
+"x": {
+"B": "Bunlar bakteri enzimleridir, koruyucu ürünler olarak verilmemiştir; doğru cevap değildir.",
+"C": "Sitolizin/hemolizin Gardnerella'ya aittir; doğru cevap değildir.",
+"D": "Beta laktamaz direnç enzimidir; doğru cevap değildir.",
+"E": "Trimetilamin bakteriyel vaginozun balıksı kokusundan sorumludur; doğru cevap değildir."
+},
+"trap": "Laktik asit ortam pH'sını düşürerek korur; H2O2 ve bakteriosin antimikrobiyaldir.",
+"p": 44,
+"hl": "laktik asit, hidrojen peroksit,",
+"akilda": "Laktik asit, H2O2, bakteriosin."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Vajen florasında laktobasil konsantrasyonunun azalmasının slayta göre sonucu nedir?",
+"o": [
+"Flora tamamen sterilleşir",
+"Flora değişmez",
+"Yalnızca mantar üremesi olur",
+"Başta anaerob bakteriler olmak üzere diğer flora üyeleri çoğalır",
+"Laktik asit üretimi artar"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta laktobasil azalmasına bağlı olarak **başta anaerob bakteriler olmak üzere diğer vajen flora üyelerinin çoğaldığı** yazılıdır.",
+"x": {
+"A": "Flora sterilleşmez, aksine diğer bakteriler çoğalır; doğru cevap değildir.",
+"B": "Flora dengesi bozulur; doğru cevap değildir.",
+"C": "Slaytta mantar üremesi belirtilmemiştir; doğru cevap değildir.",
+"E": "Laktobasil azalınca laktik asit üretimi azalır; doğru cevap değildir."
+},
+"trap": "Bakteriyel vaginozda florada anaerob kayması olur.",
+"p": 44,
+"hl": "Laktobasillus türlerinin konsantrasyonlarında azalmaya bağlı",
+"akilda": "Laktobasil azalır → anaeroblar çoğalır."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Bakteriyel vaginozis tanısında akıntının Gram boyamasında görülen tanısal bulgu slayta göre hangisidir?",
+"o": [
+"Bol nötrofil ve Gram pozitif diplokok",
+"Balık sürüsü görünümünde bakteri kümeleri",
+"Çengelli iğne şeklinde bakteriler",
+"Epitel hücrelerine yapışmış bol miktarda Gr (+/-) kokobasil (clue cells)",
+"Hiç bakteri görülmemesi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta akıntının Gram boyamasında **epitel hücrelerine yapışmış bol miktarda Gr (+/-) kokobasilin tanısal değere sahip olduğu (clue cells)** yazılıdır.",
+"x": {
+"A": "Gram pozitif diplokok pnömokoku düşündürür; doğru cevap değildir.",
+"B": "Balık sürüsü görünümü H. ducreyi lezyonundadır; doğru cevap değildir.",
+"C": "Çengelli iğne görünümü Donovan cisimciklerine aittir; doğru cevap değildir.",
+"E": "Bakteri görülmemesi Lejyoner hastalığının ipucudur; doğru cevap değildir."
+},
+"trap": "Clue cell = epitel hücresine yapışmış kokobasiller; lökosit bolluğu beklenmez.",
+"p": 46,
+"hl": "Akıntının gram boyamasında epitel hücrelerine yapışmış",
+"akilda": "Clue cells: epitele yapışmış Gr(+/-) kokobasil."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Bakteriyel vaginozisin Gram boyamadaki tanısal hücresine verilen ad nedir?",
+"o": [
+"Donovan cisimciği",
+"Owl-eye hücresi",
+"Tombul hücre",
+"Clue cell",
+"Negri cisimciği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta epitel hücrelerine yapışmış kokobasillerin oluşturduğu görünüm **clue cells** olarak adlandırılmıştır.",
+"x": {
+"A": "Donovan cisimciği granüloma inguinalede görülür; doğru cevap değildir.",
+"B": "Owl-eye hücresi viral inklüzyonları tanımlar ve slaytta yoktur; doğru cevap değildir.",
+"C": "Tombul hücre tanımı slaytta geçmez; doğru cevap değildir.",
+"E": "Negri cisimciği kuduzda görülür; doğru cevap değildir."
+},
+"trap": "Aynı derste iki hücresel bulgu var: clue cell (BV) ve Donovan cisimciği (granüloma inguinale).",
+"p": 46,
+"hl": "kokobasil tanısal değere sahip (Clue",
+"akilda": "Tanısal hücre: clue cell."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Bakteriyel vaginosisin Gram boyama tablosunda slayta göre ne görülür?",
+"o": [
+"Laktobasillerin artması",
+"Yalnızca maya hücreleri",
+"Yalnızca Gram pozitif kokların görülmesi",
+"Laktobasillerin kaybolup Gram negatif ve Gram labil basil ve kokların görülmesi",
+"Hiçbir hücresel öğe"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakteriyel vaginosiste **laktobasillerin kaybolup Gram negatif ve Gram labil basil ve kokların** görüldüğü yazılıdır.",
+"x": {
+"A": "Laktobasiller azalır ya da kaybolur; doğru cevap değildir.",
+"B": "Maya hücreleri kandidiyazisi düşündürür; doğru cevap değildir.",
+"C": "Tabloda Gram labil ve Gram negatif öğeler öne çıkar; doğru cevap değildir.",
+"E": "Clue cells ve bakteriler görülür; doğru cevap değildir."
+},
+"trap": "Laktobasil kaybı bakteriyel vaginozun mikroskobik işaretidir.",
+"p": 47,
+"hl": "Laktobasiller in kaybolup, Gram negatif ve Gram labil basil",
+"akilda": "Laktobasil kaybı + GN/Gram labil basil ve koklar."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Bakteriyel vaginozis tanısında akıntıya %10 KOH eklenmesiyle ortaya çıkan koku ve sorumlu madde slayta göre hangisidir?",
+"o": [
+"Küf kokusu – dallanmış yağ asidi",
+"Kokusuzluk – laktik asit",
+"Amonyak kokusu – üreaz",
+"Tereyağı kokusu – bakteriosin",
+"Balıksı koku – trimetilamin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **balıksı koku (%10 KOH-trimetilamin kokusu)** bakteriyel vaginozisin bulgusu olarak verilmiştir.",
+"x": {
+"A": "Küf kokusu Pasteurella kolonisine aittir; doğru cevap değildir.",
+"B": "Test pozitifliğinde belirgin koku oluşur; doğru cevap değildir.",
+"C": "Üreaz slaytta bu testle ilişkilendirilmemiştir; doğru cevap değildir.",
+"D": "Tereyağı görünümü Pasteurella kolonisi içindir; doğru cevap değildir."
+},
+"trap": "Whiff (koku) testinin kimyasal temeli trimetilamindir.",
+"p": 47,
+"hl": "Balıksı koku (%10 KOH-trimetilamin kokusu)",
+"akilda": "%10 KOH: balıksı (trimetilamin) koku."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Bakteriyel vaginosisin slaytta sayılan bulguları arasında aşağıdakilerden hangisi YER ALMAZ?",
+"o": [
+"Laktobasillerin kaybolması",
+"Gram labil basil ve koklar",
+"Balıksı koku",
+"Clue cells",
+"Bol polimorfonükleer lökosit"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bakteriyel vaginosis bulguları **laktobasillerin kaybolması, Gram negatif/labil basil ve koklar, balıksı koku ve clue cells** olarak verilmiştir; bol lökosit sayılmamıştır.",
+"x": {
+"A": "Laktobasil kaybı slaytta yazılıdır; doğru cevap değildir.",
+"B": "Gram labil basil ve koklar slaytta yazılıdır; doğru cevap değildir.",
+"C": "Balıksı koku slaytta yazılıdır; doğru cevap değildir.",
+"D": "Clue cells slaytta yazılıdır; doğru cevap değildir."
+},
+"trap": "Bakteriyel vaginoz bir 'vaginit' değildir; iltihap hücresi bulgusu ön planda değildir.",
+"p": 47,
+"hl": "ve koklar • Balıksı koku",
+"akilda": "BV: laktobasil kaybı, balıksı koku, clue cells."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubunda 'H' ve 'A' harfleri hangi bakterileri karşılar?",
+"o": [
+"Haemophilus influenzae – Acinetobacter baumannii",
+"Hafnia alvei – Alcaligenes faecalis",
+"Helicobacter pylori – Aeromonas hydrophila",
+"Haemophilus ducreyi – Actinomyces israelii",
+"Haemophilus aphrophilus – Actinobacillus actinomycetemcomitans"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubunun ilk iki üyesi **Haemophilus aphrophilus** ve **Actinobacillus actinomycetemcomitans** olarak verilmiştir.",
+"x": {
+"A": "Acinetobacter HACEK grubunda yer almaz; doğru cevap değildir.",
+"B": "Hafnia ve Alcaligenes slaytta geçmez; doğru cevap değildir.",
+"C": "Helicobacter ve Aeromonas HACEK üyesi değildir; doğru cevap değildir.",
+"D": "H. ducreyi şankroid etkenidir, HACEK üyesi olarak verilmemiştir; doğru cevap değildir."
+},
+"trap": "HACEK bir kısaltmadır; her harf belirli bir türü karşılar.",
+"p": 48,
+"hl": "Haemophilus aphrophilus, • Actinobacillus actinomycetemocomitans,",
+"akilda": "H: H. aphrophilus, A: A. actinomycetemcomitans."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubunun 'C' ve 'E' üyeleri hangileridir?",
+"o": [
+"Campylobacter jejuni – Escherichia coli",
+"Citrobacter freundii – Enterobacter cloacae",
+"Cardiobacterium hominis – Eikenella corrodens",
+"Chromobacterium violaceum – Erysipelothrix",
+"Corynebacterium – Enterococcus"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK üyeleri arasında **Cardiobacterium hominis** ve **Eikenella corrodens** sayılmıştır.",
+"x": {
+"A": "Campylobacter ve E. coli HACEK üyesi değildir; doğru cevap değildir.",
+"B": "Citrobacter ve Enterobacter enterik bakterilerdir; doğru cevap değildir.",
+"D": "Chromobacterium bu derste ayrı bir başlıktır, HACEK üyesi değildir; doğru cevap değildir.",
+"E": "Corynebacterium ve Enterococcus Gram pozitiftir; doğru cevap değildir."
+},
+"trap": "Chromobacterium ile Cardiobacterium adları benzer ama grup farklıdır.",
+"p": 48,
+"hl": "Cardiobacterium hominis, • Eikenella corrodens,",
+"akilda": "C: Cardiobacterium hominis, E: Eikenella corrodens."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Aşağıdakilerden hangisi slaytta sayılan HACEK grubu bakterilerinden biri DEĞİLDİR?",
+"o": [
+"Haemophilus aphrophilus",
+"Actinobacillus actinomycetemcomitans",
+"Cardiobacterium hominis",
+"Kingella kingae",
+"Streptobacillus moniliformis"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubu **H. aphrophilus, A. actinomycetemcomitans, C. hominis, E. corrodens ve K. kingae** olarak sayılmıştır; S. moniliformis bu grupta yoktur.",
+"x": {
+"A": "HACEK üyesidir; doğru cevap değildir.",
+"B": "HACEK üyesidir; doğru cevap değildir.",
+"C": "HACEK üyesidir; doğru cevap değildir.",
+"D": "HACEK üyesidir; doğru cevap değildir."
+},
+"trap": "S. moniliformis fare ısırığı hastalığı etkenidir, HACEK üyesi değildir.",
+"p": 48,
+"hl": "Eikenella corrodens, • Kingella kingae.",
+"akilda": "HACEK: H, A, C, E, K beş üye."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubu bakterilerin en önemli klinik önemi slayta göre hangisidir?",
+"o": [
+"Menenjit etkeni olmaları",
+"Konjunktivit etkeni olmaları",
+"İshal etkeni olmaları",
+"İdrar yolu enfeksiyonu etkeni olmaları",
+"Endokardit etkeni olmaları"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubu **endokardit etkeni olarak saptanan** bakteriler olarak tanımlanmıştır.",
+"x": {
+"A": "Menenjit Hib ile ilişkilidir; doğru cevap değildir.",
+"B": "Konjunktivit H. aegyptius ve K. indologenes ile ilişkilidir; doğru cevap değildir.",
+"C": "İshal bu grupla ilişkilendirilmemiştir; doğru cevap değildir.",
+"D": "İdrar yolu enfeksiyonu Chromobacterium için verilmiştir; doğru cevap değildir."
+},
+"trap": "HACEK = endokardit; özellikle kültür negatif endokarditte düşünülür.",
+"p": 49,
+"hl": "Endokardit etkeni olarak saptanan",
+"akilda": "HACEK: endokardit etkeni."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubu bakterilerin besiyeri davranışı slayta göre hangisidir?",
+"o": [
+"Hem kanlı-çikolatamsı agarda hem MacConkey'de ürer",
+"Yalnızca BCYE agarda ürer",
+"Yalnızca MacConkey'de ürer",
+"Hiçbir besiyerinde üremez",
+"Kanlı-çikolatamsı agarda ürer, MacConkey besiyerinde üremez"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubunun **kanlı-çukulatamsı agarda üreyen, fakat MacConkey besiyerinde üremeyen** bakteriler olduğu yazılıdır.",
+"x": {
+"A": "MacConkey'de üremezler; doğru cevap değildir.",
+"B": "BCYE Legionella besiyeridir; doğru cevap değildir.",
+"C": "MacConkey'de üreme yoktur; doğru cevap değildir.",
+"D": "Zenginleştirilmiş besiyerlerinde ürerler; doğru cevap değildir."
+},
+"trap": "MacConkey'de üremeyen GN çomak: HACEK veya Pasteurella düşünülmelidir.",
+"p": 49,
+"hl": "Kanlı-çukulatamsı agarda üreyen",
+"akilda": "Kanlı-çikolatamsı agarda ürer, MacConkey'de üremez."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubu bakterilerin üremesi için gerekli olan gaz koşulu slayta göre hangisidir?",
+"o": [
+"Tam anaerobiyoz",
+"Hidrojen sülfür ortamı",
+"Yüksek O2 basıncı",
+"Azot ortamı",
+"CO2"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubunun **üremek için CO2'e ihtiyaç gösteren** Gram (-) çomaklar olduğu yazılıdır; kapnofiliktir.",
+"x": {
+"A": "Tam anaerobiyoz gerekmez; doğru cevap değildir.",
+"B": "H2S ortamı slaytta geçmez; doğru cevap değildir.",
+"C": "Yüksek O2 basıncı gereksinimi slaytta yoktur; doğru cevap değildir.",
+"D": "Azot ortamı slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Kapnofili (CO2 gereksinimi) kan kültürlerinin uzun inkübasyonunu gerektirir.",
+"p": 49,
+"hl": "Üremek için CO ’e ihtiyaç gösteren,",
+"akilda": "HACEK: CO2 ister (kapnofilik)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubu bakterilerin ortak yerleşim yeri slayta göre hangisidir?",
+"o": [
+"Bağırsak florası",
+"Çevresel su sistemleri",
+"Vajen florası",
+"Deri florası",
+"Ağız florası"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK üyelerinin **hepsinin ağız florasının elemanı** olduğu yazılıdır; bu nedenle diş girişimleri sonrası endokardit yaparlar.",
+"x": {
+"A": "Bağırsak florası Eikenella için ek olarak sayılır ama grubun ortak tanımı ağız florasıdır; doğru cevap değildir.",
+"B": "Su sistemleri Legionella için geçerlidir; doğru cevap değildir.",
+"C": "Vajen florası Gardnerella/Mobiluncus için geçerlidir; doğru cevap değildir.",
+"D": "Deri florası slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Ağız florası kökenli olmaları endokardit patogenezini açıklar.",
+"p": 50,
+"hl": "Hepsi ağız florasının elemanı",
+"akilda": "HACEK: hepsi ağız florası üyesi."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kan kültürleri negatif kalan bir endokardit olgusunda slayta göre öncelikle düşünülmesi gereken bakteri grubu hangisidir?",
+"o": [
+"Enterobacteriaceae",
+"Mobiluncus",
+"Legionella türleri",
+"Laktobasiller",
+"HACEK grubu"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK grubunun **kültür negatif endokarditin nedeni** olduğu belirtilmiştir; çok yavaş ürerler.",
+"x": {
+"A": "Enterobacteriaceae rutin besiyerlerinde kolay ürer; doğru cevap değildir.",
+"B": "Mobiluncus bakteriyel vaginozis etkenidir; doğru cevap değildir.",
+"C": "Legionella pnömoni etkenidir; doğru cevap değildir.",
+"D": "Laktobasiller vajen florasının koruyucu üyesidir; doğru cevap değildir."
+},
+"trap": "Yavaş üreme + CO2 gereksinimi, kültürün 'negatif' görünmesine yol açar.",
+"p": 50,
+"hl": "Kültür negatif endokarditin nedeni",
+"akilda": "Kültür negatif endokardit: HACEK."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "HACEK grubu bakterilerin üreme hızı ve ek özellikleri slayta göre hangisidir?",
+"o": [
+"Hızlı ürerler ve beta laktamaz yapmazlar",
+"Çok yavaş ürerler (%5-10 CO2) ve beta laktamaz enzimleri vardır",
+"Hızlı ürerler ve kapsül yaparlar",
+"Çok yavaş ürerler ve spor yaparlar",
+"Üremeleri için hücre kültürü gerekir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta HACEK üyelerinin **çok yavaş ürediği (%5-10 CO2)** ve **beta laktamaz enzimleri olduğu** yazılıdır.",
+"x": {
+"A": "Beta laktamaz enzimleri vardır; doğru cevap değildir.",
+"C": "Üremeleri yavaştır; doğru cevap değildir.",
+"D": "Spor yapma özelliği verilmemiştir; doğru cevap değildir.",
+"E": "Hücre kültürü zorunluluğu yoktur; doğru cevap değildir."
+},
+"trap": "Beta laktamaz varlığı tedavi seçiminde önemlidir; H. influenzae için de geçerlidir.",
+"p": 50,
+"hl": "Çok yavaş ürerler (5-10% CO )",
+"akilda": "Çok yavaş ürer (%5-10 CO2), beta laktamaz (+)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Fare ısırığı hastalığının slaytta verilen etkeni hangisidir?",
+"o": [
+"Pasteurella multocida",
+"Eikenella corrodens",
+"Streptobacillus moniliformis",
+"Calymmatobacterium granulomatis",
+"Chromobacterium"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **Streptobacillus moniliformis** fare ısırığı hastalığı etkeni olarak verilmiştir.",
+"x": {
+"A": "P. multocida kedi-köpek ısırığı ile ilişkilidir; doğru cevap değildir.",
+"B": "E. corrodens insan ısırığı enfeksiyonlarında bulunur; doğru cevap değildir.",
+"D": "C. granulomatis granüloma inguinale etkenidir; doğru cevap değildir.",
+"E": "Chromobacterium toprak-su kaynaklı fırsatçı patojendir; doğru cevap değildir."
+},
+"trap": "Isırık etkenleri: fare → Streptobacillus, kedi-köpek → Pasteurella, insan → Eikenella.",
+"p": 51,
+"hl": "Fare ısırığı hastalığı",
+"akilda": "Fare ısırığı hastalığı: S. moniliformis."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Streptobacillus moniliformis enfeksiyonunun slaytta verilen diğer adları hangileridir?",
+"o": [
+"Pontiac ateşi ve Lejyoner hastalığı",
+"Brezilya purpurik ateşi ve pink eye",
+"Haverhill humması ve eritema artriticum",
+"Granüloma inguinale ve ulcus molle",
+"Şankroid ve CYBH"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta hastalığın **Haverhill humması, eritema artriticum** adlarıyla da anıldığı yazılıdır.",
+"x": {
+"A": "Bu adlar Legionella tablolarına aittir; doğru cevap değildir.",
+"B": "Bu adlar H. aegyptius/H. influenzae biyotip III ile ilişkilidir; doğru cevap değildir.",
+"D": "Granüloma inguinale ve ulcus molle farklı etkenlere aittir; doğru cevap değildir.",
+"E": "Şankroid H. ducreyi hastalığıdır; doğru cevap değildir."
+},
+"trap": "Eş anlamlı hastalık adları farklı etkenlere dağılmıştır; eşleştirme dikkat gerektirir.",
+"p": 51,
+"hl": "Haverhill humması , eritema artriticum adıyla da anılır.",
+"akilda": "Haverhill humması = eritema artriticum."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Streptobacillus moniliformis'in boyanma ve üretilebilirlik özelliği slayta göre hangisidir?",
+"o": [
+"Gram pozitif ve üretilemez",
+"Gram negatif ve kültürlerde üretilebilir",
+"Gram negatif ve üretilememiştir",
+"Aside dirençli ve üretilebilir",
+"Gram pozitif ve üretilebilir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta S. moniliformis **Gram (-), kültürlerde üretilebilen bir çomak** olarak tanımlanmıştır.",
+"x": {
+"A": "Gram negatiftir ve üretilebilir; doğru cevap değildir.",
+"C": "Üretilememiş olan Calymmatobacterium granulomatis'tir; doğru cevap değildir.",
+"D": "Aside dirençlilik mikobakterilere özgüdür; doğru cevap değildir.",
+"E": "Gram negatiftir; doğru cevap değildir."
+},
+"trap": "Bu slaytta 'üretilememiştir' ifadesi Calymmatobacterium için kullanılır.",
+"p": 51,
+"hl": "Gram (-), kültürlerde üretilebilen bir çomaktır.",
+"akilda": "GN çomak, kültürde üretilebilir."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Granüloma inguinale'nin etkeni slayta göre hangisidir?",
+"o": [
+"Haemophilus ducreyi",
+"Calymmatobacterium granulomatis",
+"Gardnerella vaginalis",
+"Streptobacillus moniliformis",
+"Kingella kingae"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **Calymmatobacterium granulomatis granüloma inguinale'nin etkeni** olarak verilmiştir.",
+"x": {
+"A": "H. ducreyi şankroid (ulcus molle) etkenidir; doğru cevap değildir.",
+"C": "G. vaginalis bakteriyel vaginozla ilişkilidir; doğru cevap değildir.",
+"D": "S. moniliformis fare ısırığı hastalığı etkenidir; doğru cevap değildir.",
+"E": "K. kingae eklem-kemik enfeksiyonu yapar; doğru cevap değildir."
+},
+"trap": "Genital ülser etkenleri karışır: şankroid (H. ducreyi) ve granüloma inguinale (C. granulomatis).",
+"p": 52,
+"hl": "Granüloma inguinale’nin etkeni",
+"akilda": "Granüloma inguinale: C. granulomatis."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Donovan cisimcikleri slayta göre hangi boyama ile ve nerede gösterilir?",
+"o": [
+"Gram boyama ile epitel hücrelerinde",
+"Giemsa boyamada mononükleer hücrelerin sitoplazmasında",
+"Gümüş boyama ile alveollerde",
+"DFA ile nötrofillerde",
+"Ziehl-Neelsen ile makrofajlarda"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Donovan cisimciklerinin **Giemsa boyamada mononükleer hücrelerin sitoplazmasında** bipolar boyanan kromatin yoğunluğu şeklinde görüldüğü yazılıdır.",
+"x": {
+"A": "Gram boyamada epitele yapışmış kokobasil clue cells'i tanımlar; doğru cevap değildir.",
+"C": "Gümüş boyama Legionella içindir; doğru cevap değildir.",
+"D": "DFA Legionella tanısında kullanılır; doğru cevap değildir.",
+"E": "Ziehl-Neelsen aside dirençli bakteriler içindir; doğru cevap değildir."
+},
+"trap": "Donovan cisimciği hücre içi (sitoplazmik) bir bulgudur.",
+"p": 52,
+"hl": "• Donovan cisimcikleri – Giemsa boyamada mononükleer hücrelerin",
+"akilda": "Donovan cisimciği: Giemsa, mononükleer hücre sitoplazması."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Donovan cisimciklerinin mikroskobik görünümü slaytta hangi benzetmeyle tanımlanmıştır?",
+"o": [
+"Su damlası",
+"Tereyağı",
+"Çengelli iğne",
+"Balık sürüsü",
+"Kahve çekirdeği"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta bipolar boyanan kromatin yoğunluğunun **çengelli iğne şeklinde bakteri görünümü** verdiği yazılıdır.",
+"x": {
+"A": "Su damlası H. influenzae kolonisidir; doğru cevap değildir.",
+"B": "Tereyağı görünümü Pasteurella kolonisidir; doğru cevap değildir.",
+"D": "Balık sürüsü H. ducreyi lezyonundaki kümelerdir; doğru cevap değildir.",
+"E": "Kahve çekirdeği Neisseria morfolojisidir; doğru cevap değildir."
+},
+"trap": "'Çengelli iğne' (safety pin) görünümü bipolar boyanmanın sonucudur.",
+"p": 52,
+"hl": "çengelli iğne şeklinde bakteri görünümü",
+"akilda": "Çengelli iğne görünümü."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Chromobacterium'un enzim profili slayta göre hangisidir?",
+"o": [
+"Katalaz (-), oksidaz (-)",
+"Katalaz (+), oksidaz (-)",
+"Katalaz (-), oksidaz (+)",
+"Katalaz (+), oksidaz (+)",
+"Yalnızca üreaz (+)"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Chromobacterium **Gram negatif çomak, katalaz ve oksidaz pozitif** olarak verilmiştir.",
+"x": {
+"A": "Her ikisi de pozitiftir; doğru cevap değildir.",
+"B": "Oksidaz da pozitiftir; doğru cevap değildir.",
+"C": "Katalaz da pozitiftir; doğru cevap değildir.",
+"E": "Üreaz slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Kingella katalaz (-), Chromobacterium katalaz (+)'dir.",
+"p": 53,
+"hl": "Gram negatif çomak, katalaz ve oksidaz poz.",
+"akilda": "Chromobacterium: katalaz (+), oksidaz (+)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Chromobacterium'un üreme özellikleri slayta göre hangisidir?",
+"o": [
+"Zorunlu aerob, özel besiyeri ister",
+"Fakültatif anaerop, genel besiyerlerinde ürer",
+"Zorunlu anaerop, kanlı agarda ürer",
+"Fakültatif anaerop, yalnızca BCYE'de ürer",
+"Üretilememiştir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Chromobacterium **fakültatif anaerop** ve **genel besiyerlerinde üremekte** olarak verilmiştir.",
+"x": {
+"A": "Özel besiyeri gereksinimi Legionella içindir; doğru cevap değildir.",
+"C": "Zorunlu anaeroplık Mobiluncus için geçerlidir; doğru cevap değildir.",
+"D": "BCYE Legionella besiyeridir; doğru cevap değildir.",
+"E": "Üretilememiş olan C. granulomatis'tir; doğru cevap değildir."
+},
+"trap": "Legionella adi besiyerinde üremezken Chromobacterium genel besiyerinde ürer.",
+"p": 53,
+"hl": "Fakültatif anaerop • Genel besiyerlerinde üremekte",
+"akilda": "Fakültatif anaerop, genel besiyerinde ürer."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Chromobacterium'un doğadaki kaynağı ve yaptığı enfeksiyonlar slayta göre hangisidir?",
+"o": [
+"Ağız florası; endokardit",
+"Toprak ve su; idrar yolu enfeksiyonu ve apse",
+"Vajen florası; bakteriyel vaginozis",
+"Kedi ağzı; selülit",
+"Klima suyu; pnömoni"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Chromobacterium'un **toprakta ve suda bulunduğu**, **fırsatçı patojen** olarak **idrar yolu enfeksiyonu ve apse** yaptığı yazılıdır.",
+"x": {
+"A": "Ağız florası ve endokardit HACEK grubuna aittir; doğru cevap değildir.",
+"C": "Bakteriyel vaginozis Gardnerella/Mobiluncus ile ilişkilidir; doğru cevap değildir.",
+"D": "Kedi ağzı Pasteurella kaynağıdır; doğru cevap değildir.",
+"E": "Klima suyu ve pnömoni Legionella içindir; doğru cevap değildir."
+},
+"trap": "Çevresel kaynaklı fırsatçı patojenler immün yetmezlikte ön plana çıkar.",
+"p": 53,
+"hl": "Fırsatçı patojen • İdrar yolu enfeksiyonu • Apse",
+"akilda": "Toprak-su kaynaklı; İYE ve apse."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Mobiluncus'un boyanma ve oksijen gereksinimi slayta göre hangisidir?",
+"o": [
+"Gram pozitif çomak, aerob",
+"Gram negatif çomak, anaerop",
+"Gram negatif kokobasil, fakültatif anaerob",
+"Gram pozitif kok, anaerop",
+"Gram labil kokobasil, fakültatif anaerob"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Mobiluncus **Gram negatif çomak** ve **anaerop** olarak verilmiştir.",
+"x": {
+"A": "Gram negatiftir ve anaeroptur; doğru cevap değildir.",
+"C": "Fakültatif anaeroblık Gardnerella özelliğidir; doğru cevap değildir.",
+"D": "Morfoloji çomaktır; doğru cevap değildir.",
+"E": "Gram labil boyanma Gardnerella için tanımlanmıştır; doğru cevap değildir."
+},
+"trap": "Aynı tabloda rol alan Gardnerella fakültatif anaerob, Mobiluncus anaeroptur.",
+"p": 54,
+"hl": "Mobilincus • Gram neg çomak • Anaerop",
+"akilda": "Mobiluncus: GN çomak, anaerop."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Mobiluncus'un bakteriyel vaginozis ile ilişkisi slayta göre nasıl açıklanır?",
+"o": [
+"Dış kaynaktan cinsel yolla bulaşır",
+"Normal vajen florasında bulunur, denge bozulduğunda bakteriyel vaginozis gelişir",
+"Yalnızca antibiyotik kullanımıyla ortaya çıkar",
+"Florada hiç bulunmaz",
+"Yalnızca gebelikte florada bulunur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Mobiluncus'un **normal vajen florasında bulunduğu, denge bozulduğunda bakteriyel vaginozis** geliştiği yazılıdır.",
+"x": {
+"A": "Cinsel yolla bulaş tanımı slaytta yoktur; doğru cevap değildir.",
+"C": "Antibiyotik koşulu slaytta belirtilmemiştir; doğru cevap değildir.",
+"D": "Normal florada bulunur; doğru cevap değildir.",
+"E": "Gebelik sınırlaması slaytta yoktur; doğru cevap değildir."
+},
+"trap": "BV bir disbiyoz tablosudur; dışarıdan bulaşan tek bir patojen aranmaz.",
+"p": 54,
+"hl": "Normal vajen florasında var denge bozulduğunda----->bakteriyel vaginozis",
+"akilda": "Florada var; denge bozulunca BV."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Mobiluncus'un tedavi açısından slaytta belirtilen özelliği hangisidir?",
+"o": [
+"Metronidazole duyarlıdır",
+"Metronidazole dirençlidir",
+"Penisiline dirençlidir",
+"Eritromisine dirençlidir",
+"Tüm antibiyotiklere duyarlıdır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Mobiluncus'un **metronidazole dirençli** olduğu belirtilmiştir; bu, bakteriyel vaginoziste tedavi başarısızlığını açıklayabilir.",
+"x": {
+"A": "Dirençlidir; doğru cevap değildir.",
+"C": "Penisilin direnci slaytta belirtilmemiştir; doğru cevap değildir.",
+"D": "Eritromisin direnci slaytta belirtilmemiştir; doğru cevap değildir.",
+"E": "Metronidazole dirençlidir; doğru cevap değildir."
+},
+"trap": "Anaerob olmasına karşın metronidazole dirençli olması beklenmeyen bir ayrıntıdır.",
+"p": 54,
+"hl": "Bakteriyel vajinozis etkeni • Metronidazole dirençli",
+"akilda": "Mobiluncus: metronidazole dirençli."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kingella'nın biyokimyasal profili slayta göre hangisidir?",
+"o": [
+"Katalaz (+), oksidaz (-), glikoz fermente etmez",
+"Katalaz (-), oksidaz (+), glikozu fermente eder",
+"Katalaz (+), oksidaz (+), glikozu fermente eder",
+"Katalaz (-), oksidaz (-), glikoz fermente etmez",
+"Yalnızca üreaz (+)"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Kingella **katalaz negatif, oksidaz pozitif ve glikoz fermente eden** bir bakteri olarak verilmiştir.",
+"x": {
+"A": "Katalaz negatif, oksidaz pozitiftir; doğru cevap değildir.",
+"C": "Katalaz negatiftir; doğru cevap değildir.",
+"D": "Oksidaz pozitiftir ve glikozu fermente eder; doğru cevap değildir.",
+"E": "Üreaz slaytta geçmez; doğru cevap değildir."
+},
+"trap": "Katalaz negatifliği Kingella'yı Haemophilus ve Chromobacterium'dan ayırır.",
+"p": 55,
+"hl": "Kingella katalaz negatif, oksidaz pozitif ve glikoz",
+"akilda": "Kingella: katalaz (-), oksidaz (+), glikoz (+)."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kingella'nın morfolojisi slayta göre hangisidir?",
+"o": [
+"Gram pozitif kok",
+"Gram negatif çomakçık-kokobasil",
+"Gram negatif spiral",
+"Gram pozitif sporlu basil",
+"Gram labil kokobasil"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta Kingella **Gram negatif çomakçık-kokobasil** olarak tanımlanmıştır.",
+"x": {
+"A": "Gram pozitif kok tanımı uygun değildir; doğru cevap değildir.",
+"C": "Spiral morfoloji slaytta geçmez; doğru cevap değildir.",
+"D": "Sporlu basil tanımı yoktur; doğru cevap değildir.",
+"E": "Gram labil boyanma Gardnerella özelliğidir; doğru cevap değildir."
+},
+"trap": "Kingella HACEK grubunun 'K' harfidir ve GN kokobasil morfolojisindedir.",
+"p": 55,
+"hl": "Gram negatif çomakçık-kokobasildir",
+"akilda": "GN çomakçık-kokobasil."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kingella kingae slayta göre hangi enfeksiyonlardan sorumludur?",
+"o": [
+"Eklem ve kemik enfeksiyonları",
+"Konjonktivit",
+"İdrar yolu enfeksiyonu",
+"Bakteriyel vaginozis",
+"Atipik pnömoni"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta **K. kingae'nın fırsatçı patojen olarak eklem ve kemik infeksiyonu** yaptığı yazılıdır.",
+"x": {
+"B": "Konjonktivit K. indologenes ile ilişkilidir; doğru cevap değildir.",
+"C": "İdrar yolu enfeksiyonu Chromobacterium için verilmiştir; doğru cevap değildir.",
+"D": "Bakteriyel vaginozis Gardnerella/Mobiluncus ile ilişkilidir; doğru cevap değildir.",
+"E": "Atipik pnömoni Legionella'ya aittir; doğru cevap değildir."
+},
+"trap": "Kingella türleri arasında hastalık dağılımı farklıdır; kingae kemik-eklem tutar.",
+"p": 55,
+"hl": "K.kingae fırsatçı patojen olarak eklem ve kemik",
+"akilda": "K. kingae: eklem ve kemik enfeksiyonu."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Kingella türleri ile ilgili aşağıdaki eşleştirmelerden hangisi YANLIŞTIR?",
+"o": [
+"K. indologenes – konjonktivit",
+"K. denitrificans – kandan soyutlanmıştır",
+"K. indologenes – nazofarenks florasında bulunur",
+"K. kingae – eklem ve kemik enfeksiyonu",
+"K. kingae – granüloma inguinale etkeni"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta K. kingae **eklem ve kemik enfeksiyonu** ile ilişkilidir; granüloma inguinale etkeni Calymmatobacterium granulomatis'tir.",
+"x": {
+"A": "Slaytta böyle yazılıdır; doğru cevap değildir.",
+"B": "Slaytta böyle yazılıdır; doğru cevap değildir.",
+"C": "Slaytta nazofarenks florasında bulunduğu yazılıdır; doğru cevap değildir.",
+"D": "Slaytta böyle yazılıdır; doğru cevap değildir."
+},
+"trap": "Tür-hastalık eşleştirmelerinde yakın adlar (kingae, indologenes, denitrificans) karışır.",
+"p": 55,
+"hl": "K.indologenes, konjonktivit",
+"akilda": "K. indologenes: konjonktivit; K. denitrificans: kandan izole."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Eikenella corrodens insanların yüzde kaçında dişeti ve bağırsak florasının bir parçasıdır?",
+"o": [
+"%5-10",
+"%10-20",
+"%20-30",
+"%40-70",
+"%80-90"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta E. corrodens'in **insanların %40-70'inin dişeti ve bağırsak florasının** bir parçası olduğu yazılıdır.",
+"x": {
+"A": "%5-10 oranı slaytta geçmez; doğru cevap değildir.",
+"B": "%10-20 Lejyoner hastalığının toplum kaynaklı mortalitesidir; doğru cevap değildir.",
+"C": "%20-30 oranı slaytta geçmez; doğru cevap değildir.",
+"E": "%80-90 idrarda antijen testinin serogrup 1 duyarlılığıdır; doğru cevap değildir."
+},
+"trap": "Slayttaki yüzdeler farklı bakterilere dağılmıştır; hangi oranın kime ait olduğu önemlidir.",
+"p": 56,
+"hl": "İnsanların% 40-70'inin dişeti ve bağırsak",
+"akilda": "E. corrodens: %40-70 dişeti/bağırsak florası."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Eikenella corrodens'in özellikleri slayta göre hangisidir?",
+"o": [
+"Oksidaz negatif, hızlı üreyen, Gram pozitif basil",
+"Oksidaz pozitif, güç üreyen, kapnofilik Gram negatif basil",
+"Oksidaz pozitif, hızlı üreyen, zorunlu aerob kok",
+"Oksidaz negatif, güç üreyen, Gram labil kokobasil",
+"Oksidaz pozitif, güç üreyen, aside dirençli basil"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta E. corrodens **oksidaz pozitif, güç üreyen, kapnofilik Gram negatif bir basil** olarak tanımlanmıştır.",
+"x": {
+"A": "Oksidaz pozitif ve Gram negatiftir; doğru cevap değildir.",
+"C": "Güç üreyen ve kapnofiliktir; doğru cevap değildir.",
+"D": "Oksidaz pozitiftir; doğru cevap değildir.",
+"E": "Aside dirençlilik mikobakterilere özgüdür; doğru cevap değildir."
+},
+"trap": "Kapnofili HACEK grubunun ortak özelliğidir; E. corrodens de bu gruptandır.",
+"p": 56,
+"hl": "oksidaz pozitif, • güç üreyen,",
+"akilda": "Oksidaz (+), güç üreyen, kapnofilik GN basil."
+},
+{
+"deck": "mb_anaerob_gn",
+"sec": "full",
+"stem": "Yumruk atarken karşı tarafın dişlerine çarpan elinde enfeksiyon gelişen bir hastada slayta göre öncelikle düşünülmesi gereken etken hangisidir?",
+"o": [
+"Pasteurella multocida",
+"Streptobacillus moniliformis",
+"Eikenella corrodens",
+"Legionella pneumophila",
+"Chromobacterium"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slaytta E. corrodens'in **karışık enfeksiyonlarda ve insan ısırıklarının neden olduğu enfeksiyonlarda** bulunduğu yazılıdır.",
+"x": {
+"A": "P. multocida kedi-köpek ısırığı etkenidir; doğru cevap değildir.",
+"B": "S. moniliformis fare ısırığı hastalığı etkenidir; doğru cevap değildir.",
+"D": "Legionella pnömoni etkenidir; doğru cevap değildir.",
+"E": "Chromobacterium toprak-su kaynaklıdır; doğru cevap değildir."
+},
+"trap": "İnsan ısırığı (yumruk yaralanması dahil) ağız florası kökenli etkenleri düşündürür.",
+"p": 56,
+"hl": "insan ısırıklarının neden olduğu enfeksiyonlarda",
+"akilda": "İnsan ısırığı: E. corrodens."
+}
+]

@@ -1,0 +1,1342 @@
+[
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemide klinik tablonun oluşumunu belirleyen faktörler hangileridir?",
+"o": [
+"A) Yalnızca etken suşun virulansı",
+"B) İnfeksiyon dozu, kuluçka süresi, etken suşun virulansı, giriş yeri ve konağın bağışıklığı",
+"C) Yalnızca giriş yeri ve konağın yaşı",
+"D) Mevsim ve coğrafi konum",
+"E) Sadece infeksiyon dozu"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Klinik tablo, infeksiyon dozu ve kuluçka döneminin süresine, etken suşun virulansına, giriş yerine ve konağın bağışıklığına bağlıdır.**",
+"x": {
+"A": "Yalnızca virulanstan ibaret değil; çok faktörlüdür.",
+"C": "Sadece giriş yeri ve yaş yetersiz bir tanımdır.",
+"D": "Mevsim ve coğrafi konum slayta göre bu bağlamda belirtilmemiştir.",
+"E": "Sadece doz yetersiz; birden fazla faktör var."
+},
+"trap": "Klinik tablonun çok faktörlü belirleyicisi; sınavda birden fazlasını kapsayan seçenek doğrudur.",
+"p": 12,
+"hl": "Klinik tablo, infeksiyon dozu ve kuluçka döneminin süresine, etken suşun virulansına, giriş yerine ve konağın bağışıklığına bağlıdır",
+"akilda": "Klinik tablo: doz + süre + virulan + giriş + bağışıklık"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemide en sık görülen semptomlar ne şekilde tanımlanmıştır?",
+"o": [
+"A) Şiddetli pnömoni ve ateş",
+"B) Gribe benzer (bitkinlik, ateş, başağrısı, titreme, iştahsızlık)",
+"C) Sarılık ve hepatomegali",
+"D) Sadece deri ülseri",
+"E) Lenfadenopati olmaksızın ateş"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**En sık görülen semptomlar gribe benzer (bitkinlik, ateş, başağrısı, titreme, iştahsızlık ve tükenmişlik); solunum ve GIS semptomları da görülebilir.**",
+"x": {
+"A": "Şiddetli pnömoni en sık tablo değildir.",
+"C": "Sarılık ve hepatomegali tipik değildir.",
+"D": "Sadece deri ülseri yetersiz; sistemik bulgular da var.",
+"E": "Lenfadenopati çoğu formda eşlik eder."
+},
+"trap": "Gribe benzer tablo tularemi tanısını geciktirebilir; epidemiyolojik ipuçları önemli.",
+"p": 12,
+"hl": "En sık görülen semptomlar gribe benzer (bitkinlik, ateş, başağrısı, titreme, iştahsızlık ve tükenmişlik)",
+"akilda": "Tularemi: gribe benzer başlangıç semptomları"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Francisella tularensis'in hangi gruptaki hayvanlarda bulunduğu belirtilmiştir?",
+"o": [
+"A) Büyükbaş hayvanlar",
+"B) Kobay ve hamster gibi kemiriciler",
+"C) Kuşlar ve kümes hayvanları",
+"D) Sürüngenler",
+"E) Deniz memelileri"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Francisella cinsi kobay, hamster gibi kemiricilerde bulunan Gram negatif çomaklardır.**",
+"x": {
+"A": "Büyükbaş hayvanlar Brucella abortus için tipik rezervuardır.",
+"C": "Kuşlar slayta göre belirtilmemiştir.",
+"D": "Sürüngenler slayta göre belirtilmemiştir.",
+"E": "Deniz memelileri slayta göre belirtilmemiştir."
+},
+"trap": "Tularemi zoonoz; rezervuar kemiriciler (kobay, hamster vb.) — kene vektörle insana geçer.",
+"p": 3,
+"hl": "kobay, hamster gibi kemiricilerde bulunan Gram negatif çomaklardır",
+"akilda": "Francisella rezervuar: kemiriciler"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre F. tularensis kültüründe ilk izolasyondan sonra üreme nasıl tanımlanmaktadır?",
+"o": [
+"A) Çok kolay üretilir",
+"B) Üretilmesi güçtür; zenginleştirici maddeler içeren besiyerleri gerekir",
+"C) Rutin besiyerlerinde kolayca ürer",
+"D) Yalnızca sıvı besiyerinde ürer",
+"E) Anaerob besiyerlerinde ürer"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Üretilmesi güçtür; sistein, yumurta sarısı, kan gibi zenginleştirici maddelerin katıldığı besiyerlerinde ürer.**",
+"x": {
+"A": "Üretilmesi güç olduğu özellikle vurgulanmaktadır.",
+"C": "Rutin besiyerlerinde zenginleştirici olmadan yetmez.",
+"D": "Yalnızca sıvı değil; özel katı besiyerlerinde de ürer.",
+"E": "Zorunlu aeroptur; anaerobik besiyeri uygun değil."
+},
+"trap": "Sistein gereksinimi kritik; standart besiyerinde üremez.",
+"p": 7,
+"hl": "Üretilmesi güç",
+"akilda": "F. tularensis: üretilmesi güç, zenginleştirici gerekir"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi serolojisinde kullanılan yöntemler hangileridir?",
+"o": [
+"A) Yalnızca ELISA",
+"B) Tüp aglütinasyon, mikroaglütinasyon, hemaglütinasyon ve ELISA",
+"C) Yalnızca tüp aglütinasyon",
+"D) Wright ve Rose Bengal testleri",
+"E) Yalnızca PCR ve kültür"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**F. tularensise karşı oluşmuş antikorlar; tüp aglütinasyon (TA), mikroaglütinasyon (MA), hemaglütinasyon ve ELISA yöntemleriyle saptanabilir.**",
+"x": {
+"A": "ELISA tek başına değil; birden fazla yöntem kullanılır.",
+"C": "Yalnızca tüp aglütinasyon eksik bir tanımdır.",
+"D": "Wright ve Rose Bengal Brucella seroloji yöntemleridir.",
+"E": "PCR ve kültür serolojik yöntem değildir."
+},
+"trap": "Tularemi seroloji yöntemleri: TA, MA, hemaglütinasyon ve ELISA — Brucella testleriyle karıştırmayın.",
+"p": 8,
+"hl": "tüp aglütinasyon (TA), mikroaglütinasyon (MA), hemaglütinasyon ve ELISA yöntemleriyle saptanabilir",
+"akilda": "Tularemi seroloji: TA + MA + HA + ELISA"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre tularemi solunum yolu bulaşı açısından risk altında olan kişiler kimlerdir?",
+"o": [
+"A) Yalnızca veterinerler",
+"B) Yalnızca çocuklar",
+"C) Laboratuvar çalışanları ve kırsal kesimde hasat yapanlar",
+"D) Yalnızca balıkçılar",
+"E) Yalnızca hastane çalışanları"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Solunum yolu ile bulaş: aerosol şeklinde kontamine su veya toz partiküllerinin solunması; kırsal kesimde kemiricilerin çıkartılarıyla kontamine saman, ot ve tahılların hasatı sırasında ve laboratuvar çalışanları.**",
+"x": {
+"A": "Veterinerler risk grubu ama burada solunum yolu özelinde hasat işçileri + lab çalışanları önde.",
+"B": "Çocuklar özel bir solunum yolu risk grubu olarak belirtilmemiştir.",
+"D": "Balıkçılar slayta göre belirtilmemiştir.",
+"E": "Hastane çalışanları slayta göre bu bağlamda belirtilmemiştir."
+},
+"trap": "Solunum yolu özelinde: laboratuvar çalışanları + hasat işçileri.",
+"p": 9,
+"hl": "Laboratuvar çalışanları",
+"akilda": "Solunum bulaşı: lab çalışanı + hasat işçisi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın Gram boyama ve morfoloji özellikleri için hangisi doğrudur?",
+"o": [
+"A) Gram pozitif çomak, hareketli, sporlu",
+"B) Gram negatif kok veya kokobasil, hareketsiz, sporsuz, intrasellüler",
+"C) Gram pozitif kok, aerop, kapsüllü",
+"D) Gram negatif çomak, hareketli, kapsüllü",
+"E) Gram negatif kokobasil, hareketli, sporsuz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella: kok veya kokobasil şeklinde, hareketsiz, sporsuz, intrasellüler, Gram negatif, küçük, kirpiksiz, aerop; gerçek kapsülü yoktur.**",
+"x": {
+"A": "Gram pozitif değil; hareketli ve sporlu da değil.",
+"C": "Gram pozitif değil; Gram negatiftir.",
+"D": "Hareketli değil, hareketsizdir; gerçek kapsülü yoktur.",
+"E": "Hareketli değil, hareketsizdir."
+},
+"trap": "Hücre etrafında ince tabaka var ama gerçek kapsül yoktur; bu Francisella ile fark.",
+"p": 18,
+"hl": "Kok veya kokobasil şeklinde",
+"akilda": "Brucella: GN kok/kokobasil, hareketsiz, sporsuz, kapsülsüz"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın patogenezinde lenf düğümlerinden hangi organlara yayılım olur?",
+"o": [
+"A) Yalnızca karaciğer ve dalağa",
+"B) Yalnızca kemik iliğine",
+"C) Karaciğer, dalak, böbrekler, kemik iliği ve başka lenf nodüllerine",
+"D) Yalnızca böbrek ve kalbe",
+"E) Yalnızca MSS'ye"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bakteri vücuda girdikten sonra lenf sistemi yoluyla lenf düğümlerine ulaşır, daha sonra kan yoluyla karaciğer, dalak, böbrekler, kemik iliği gibi retiküloendotelyal sistem organlarına ve başka lenf nodüllerine ulaşır.**",
+"x": {
+"A": "Sadece KC + dalak eksik; böbrek, kemik iliği de dahil.",
+"B": "Yalnızca kemik iliği eksik bir tanımdır.",
+"D": "Böbrek doğru ama kalp belirtilmemiştir; yayılım daha geniş.",
+"E": "MSS tek başına yeterli değil; diğer organlar da var."
+},
+"trap": "Brucella retiküloendotelyal sisteme yayılır; karaciğer, dalak, böbrek ve kemik iliği.",
+"p": 19,
+"hl": "kan yoluyla karaciğer, dalak, böbrekler, kemik iliği gibi retikuloendoteliyal sistem organlarına",
+"akilda": "Brucella yayılım: KC, dalak, böbrek, kemik iliği"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda subklinik infeksiyonun görülüp görülmediği ve semptomların başlangıcı için hangisi doğrudur?",
+"o": [
+"A) Subklinik infeksiyona rastlanmaz; başlangıç her zaman anidir",
+"B) Subklinik infeksiyona rastlanır; semptomlar ani veya sinsi başlayabilir",
+"C) Subklinik infeksiyon var; başlangıç her zaman sinsidir",
+"D) Subklinik infeksiyona rastlanmaz; başlangıç her zaman sinsidir",
+"E) Subklinik infeksiyona çok nadir rastlanır; başlangıç ani"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Subklinik infeksiyona rastlanır; semptomlar ani veya sinsi başlayabilir; bruselloz birçok sistemi tutabilir.**",
+"x": {
+"A": "Subklinik infeksiyon gerçekten görülebilir.",
+"C": "Başlangıç hem ani hem sinsi olabilir.",
+"D": "Subklinik infeksiyon var; başlangıç her zaman sinsi değil.",
+"E": "Subklinik infeksiyon 'çok nadir' değil; sık görülür."
+},
+"trap": "Tularemide genellikle ani başlangıç; Brucellozda hem ani hem sinsi ve subklinik form mümkün.",
+"p": 21,
+"hl": "Subklinik infeksiyona rastlanır",
+"akilda": "Bruselloz: subklinik var, başlangıç ani veya sinsi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre bruselloz hangi sistemleri tutabilir?",
+"o": [
+"A) Yalnızca iskelet sistemi",
+"B) Yalnızca GIS ve sinir sistemi",
+"C) GIS, iskelet, sinir, kardiyovasküler ve solunum sistemi",
+"D) Yalnızca kardiyovasküler sistem",
+"E) Yalnızca üriner sistem"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bruselloz; GIS, iskelet sistemi, sinir sistemi, kardiyovasküler sistem ve solunum sistemi gibi çeşitli sistemleri tutabilir; lenf düğümleri büyür, hepatitle sarılık da görülebilir.**",
+"x": {
+"A": "Yalnızca iskelet sistemi eksik; multisistemiktir.",
+"B": "Yalnızca GIS ve sinir sistemi yetersiz.",
+"D": "Yalnızca kardiyovasküler eksik tanımdır.",
+"E": "Üriner sistem tek başına belirtilmemiştir."
+},
+"trap": "Bruselloz multisistemik; en önemli komplikasyon endokardit (ölümcül), en sık osteomiyelit.",
+"p": 21,
+"hl": "GI sistem, iskelet sistemi, sinir sistemi, kardiyovasküler sistem ve solunum sistemi gibi çeşitli sistemleri tutabilir",
+"akilda": "Bruselloz: multisistemik"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda lokal lezyonlar ve belirtilerin seyri nasıldır?",
+"o": [
+"A) Her zaman tam iyileşir",
+"B) Jeneralize belirtiler haftalar-aylar içinde geriler ama lokal lezyonlar devam edebilir",
+"C) Lokal lezyonlar jeneralize belirtilerden önce geriler",
+"D) Lokal lezyonlar hiç gerilemez",
+"E) Semptomlar 1-2 haftada tamamen geçer"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Jeneralize belirtiler haftalar veya aylar içinde geriler ancak lokal lezyonlar ve belirtiler devam edebilir.**",
+"x": {
+"A": "Lokal lezyonlar devam edebilir; tam iyileşme garantisi yok.",
+"C": "Lokal lezyonlar jeneralize belirtilerden daha uzun süre.",
+"D": "Lokal lezyonların hiç gerilemediği söylenemez; zaman zaman düzelir.",
+"E": "1-2 haftada geçmez; haftalar-aylar gerekebilir."
+},
+"trap": "Jeneralize belirtiler önce düzelir; lokal komplikasyonlar uzun sürebilir.",
+"p": 22,
+"hl": "Jeneralize belirtiler haftalar veya aylar içinde geriler ancak lokal lezyonlar ve belirtiler devam edebilir",
+"akilda": "Bruselloz: jeneralize önce düzelir, lokal devam eder"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozun tanısında dolaylı yöntem olarak hangi test kullanılır?",
+"o": [
+"A) PCR",
+"B) Brucella antijeni ile deri testi",
+"C) Wright aglütinasyon testi",
+"D) Kompleman fiksasyon testi",
+"E) Western Blot"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İndirekt tanıda Wright aglütinasyon testi yapılır; en sık incelenen örnek kandır (hemokültür).**",
+"x": {
+"A": "PCR direkt yöntemdir, indirekt değil.",
+"B": "Brucella deri testi slayta göre belirtilmemiştir.",
+"D": "Kompleman fiksasyon slayta göre bu bağlamda belirtilmemiştir.",
+"E": "Western Blot slayta göre belirtilmemiştir."
+},
+"trap": "İndirekt = serolojik tanı = Wright aglütinasyon; direkt = kültür.",
+"p": 27,
+"hl": "İndirekt tanıda Wright aglütinasyon testi yapılır",
+"akilda": "Brucella indirekt tanı: Wright aglütinasyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella laboratuvar çalışanlarına hangi bulaş yollarıyla geçebilir?",
+"o": [
+"A) Yalnızca kan temasıyla",
+"B) Deri, göz ve ağıza temas ve solunum yoluyla",
+"C) Yalnızca ağız yoluyla",
+"D) Yalnızca enjeksiyonla",
+"E) Yalnızca tüberküloz gibi damlacık yoluyla"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Laboratuvar çalışanları dikkat etmeli: deri, göz ve ağıza temas ile birlikte solunum yolundan da bulaşır.**",
+"x": {
+"A": "Yalnızca kan teması değil; deri, göz, ağız ve solunum yolları da.",
+"C": "Yalnızca ağız yolu eksik bir tanımdır.",
+"D": "Enjeksiyon yoluyla bulaş slayta göre belirtilmemiştir.",
+"E": "Damlacık yolu Bordetella için önemlidir; slayt Brucella için 'solunum' der ama damlacık ile değil aerosol."
+},
+"trap": "Brucella laboratuvar çalışanları için 4 yoldan geçebilir; tüberküloz ve şarbondan sonra en tehlikeli.",
+"p": 27,
+"hl": "Deri, göz ve ağıza temas ile birlikte solunum yolundan da bulaşır",
+"akilda": "Brucella lab çalışanı: deri + göz + ağız + solunum"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella örneği için en sık incelenen nedir?",
+"o": [
+"A) Balgam",
+"B) İdrar",
+"C) Kan (hemokültür)",
+"D) BOS",
+"E) Dışkı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Tanı direkt ve indirekt yöntemlerle yapılır; örnek infeksiyon bölgesine göre alınır, en sık incelenen kandır (hemokültür).**",
+"x": {
+"A": "Balgam Brucella tanısında birincil örnek değildir.",
+"B": "İdrar birincil örnek değildir.",
+"D": "BOS nadir durumlarda (nörobruselloz) alınır; rutin birincil örnek değildir.",
+"E": "Dışkı Brucella tanısında birincil örnek değildir."
+},
+"trap": "Tularemide kandan izolasyon nadirdir; Brucellada ise en sık kan (hemokültür) kullanılır.",
+"p": 27,
+"hl": "En sık incelenen kandır",
+"akilda": "Brucella örnek: kan (hemokültür)"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella korunmasında mesleki temas grupları için hangi önlemler belirtilmiştir?",
+"o": [
+"A) Sadece hayvan aşılaması",
+"B) Çiftçiler, veterinerler ve mezbaha çalışanlarının korunması",
+"C) Yalnızca pastörizasyon yeterlidir",
+"D) Halka açık toplu aşılama",
+"E) Antibiyotik profilaksisi tümü için"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Enfekte hayvanlarla mesleki temas (çiftçiler, veterinerler, mezbaha çalışanları) ve laboratuvar çalışanlarının korunması gereklidir.**",
+"x": {
+"A": "Hayvan aşılaması da yer alır ama tek önlem değil.",
+"C": "Pastörizasyon kritik ama tek başına yetmez.",
+"D": "Halka açık toplu aşılama slayta göre belirtilmemiştir.",
+"E": "Antibiyotik profilaksisi slayta göre belirtilmemiştir."
+},
+"trap": "Brucellozda insanlar için henüz lisanslı aşı yoktur; kontrol hayvan eradikasyonu + pastörizasyon + mesleki koruma ile.",
+"p": 32,
+"hl": "Enfekte hayvanlarla mesleki temas (çiftçiler, veterinerler, mezbaha çalışanları vb.)",
+"akilda": "Brucella korunma: pastörizasyon + mesleki temas önlemi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozun kuluçka dönemi tipik olarak ne kadardır?",
+"o": [
+"A) 1-3 gün",
+"B) 24-48 saat",
+"C) Birkaç hafta (5 günden birkaç aya kadar değişebilir)",
+"D) 3 ay",
+"E) 1 yıl"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bruselloz için kuluçka dönemi beş gün ile birkaç ay arasında değişirse de tipik olarak birkaç haftadır.**",
+"x": {
+"A": "1-3 gün çok kısa; minimum 5 gün belirtilmiştir.",
+"B": "24-48 saat çok kısa.",
+"D": "3 ay maksimum sürenin üst sınırına yakın ama 'tipik birkaç hafta' daha doğru.",
+"E": "1 yıl çok uzundur."
+},
+"trap": "Kuluçka geniş aralıkta değişir; sınav için 'tipik birkaç hafta' ifadesini bilmek yeterli.",
+"p": 21,
+"hl": "kuluçka dönemi beş gün ile birkaç ay arasında değişirse de tipik olarak birkaç haftadır",
+"akilda": "Bruselloz kuluçka: tipik birkaç hafta"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda depresyon görülüp görülmediği için hangisi doğrudur?",
+"o": [
+"A) Depresyon hiç görülmez",
+"B) Yalnızca çocuklarda görülür",
+"C) Depresyon da görülebilir",
+"D) Depresyon brusellozun tanısal kriteridir",
+"E) Depresyon yalnızca kronik formda görülür"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Semptomlar non-spesifik ve grip benzeridir (titreme, ondülan ateş, terleme, iştahsızlık, baş ağrısı, sırt ağrısı); depresyon da görülebilir.**",
+"x": {
+"A": "Depresyon slayta göre görülebilir denmektedir.",
+"B": "Yalnızca çocuklarda değil; slayt yetişkinleri de kapsar.",
+"D": "Tanısal kriter değil; eşlik eden semptom.",
+"E": "Yalnızca kronik form kısıtlaması slayta göre yoktur."
+},
+"trap": "Psikyatrik belirti (depresyon) brusellozda görülebilir; atlanabilir.",
+"p": 21,
+"hl": "depresyon da görülebilir",
+"akilda": "Bruselloz: depresyon da eşlik edebilir"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella'nın kültüründe polivalan brucella antiserumlarıyla ne yapılır?",
+"o": [
+"A) Sadece katalaz testi",
+"B) Üreaz testi doğrulanır",
+"C) Yüzey antijenleri aglütinasyon ile saptanır",
+"D) Oksidaz testi yapılır",
+"E) MIC belirlenir"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Polivalan brucella antiserumlarıyla aglütinasyon uygulayarak yüzey antijenleri saptanır.**",
+"x": {
+"A": "Katalaz testi ayrı bir biyokimyasal testtir; antiserum aglütinasyonu değil.",
+"B": "Üreaz testi biyokimyasal; antiserum ile değil.",
+"D": "Oksidaz testi biyokimyasal; antiserum ile değil.",
+"E": "MIC duyarlılık testi; bu bağlamda kullanılmaz."
+},
+"trap": "Tanımsal aglütinasyon = yüzey antijen tespiti; katalaz/oksidaz/üreaz biyokimyasal testlerdir.",
+"p": 29,
+"hl": "Polivalan brucella antiserumlarıyla aglütinasyon uygulayarak yüzey antijenleri saptanır",
+"akilda": "Brucella ID: antiserum aglütinasyonu = yüzey antijeni"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Wright deneyinde kullanılan antijen hangisidir?",
+"o": [
+"A) B. melitensis S16",
+"B) B. abortus S99 veya B. abortus 1119",
+"C) B. suis 1330",
+"D) B. canis RM6/66",
+"E) B. ovis REO198"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Wright deneyinde antijen: B. abortus S99 veya B. abortus 1119; bu antijen B. abortus, B. suis ve B. melitensis'e karşı oluşmuş antikorları aglütine eder.**",
+"x": {
+"A": "B. melitensis suşu Wright antijeni olarak belirtilmemiştir.",
+"C": "B. suis 1330 slayta göre belirtilmemiştir.",
+"D": "B. canis RM6/66 slayta göre belirtilmemiştir.",
+"E": "B. ovis REO198 slayta göre belirtilmemiştir."
+},
+"trap": "Wright testinde kullanılan antijen B. abortus suşuna aittir ama üç türün antikorunu da saptayabilir.",
+"p": 31,
+"hl": "Antijen: B. abortus S99 veya B. abortus 1119",
+"akilda": "Wright antijeni: B. abortus S99 veya 1119"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Bordetella pertussis için 'zorunlu aerobik' tanımı dışında hangi morfolojik özelliği de belirtilmiştir?",
+"o": [
+"A) Hareketli, Gram pozitif",
+"B) Gram negatif kokobasil, son derece küçük, hareketsiz",
+"C) Gram pozitif çomak, sporlu",
+"D) Gram negatif çomak, hareketli",
+"E) Gram pozitif kok, hareketsiz"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**B. pertussis: Gram negatif kokobasil, son derece küçük, zorunlu aerobik, hareketsiz; boğmaca etkenidir.**",
+"x": {
+"A": "Hareketli değil; Gram pozitif de değil.",
+"C": "Gram pozitif değil; sporlu da değil.",
+"D": "Hareketli değil.",
+"E": "Gram pozitif değil."
+},
+"trap": "B. pertussis çok küçük kokobasil — bazı tanımlamalar 'kok' sanabilir.",
+"p": 33,
+"hl": "Gram negatif kokobasil",
+"akilda": "B. pertussis: GN kokobasil, küçük, hareketsiz, aerob"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca bulaş yolu ve 'maksimum kuluçka süresi' için hangisi doğrudur?",
+"o": [
+"A) Su yoluyla bulaşır; maksimum 7 gün",
+"B) Damlacık yoluyla bulaşır; maksimum süre 21 gün",
+"C) Kontakt yoluyla bulaşır; maksimum süre 14 gün",
+"D) Vektörle bulaşır; maksimum süre 30 gün",
+"E) Damlacık yoluyla bulaşır; maksimum süre 10 gün"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Damlacık enfeksiyonu ile bulaşır; belirtilerin ortaya çıkması için maksimum süre 21 gündür; kuluçka dönemi 5-10 gün arasında değişir.**",
+"x": {
+"A": "Su yoluyla değil; damlacık yoluyla bulaşır.",
+"C": "Kontakt yolu değil; damlacık ile bulaşır.",
+"D": "Vektörle bulaşmaz; damlacıkla bulaşır.",
+"E": "Maksimum süre 10 gün değil; 21 gündür."
+},
+"trap": "Kuluçka 5-10 gün ama maksimum 21 gün; bu iki değeri birbirinden ayırt etmek gerekir.",
+"p": 34,
+"hl": "Belirtilerin ortaya çıkması için maksimum süre 21 gündür",
+"akilda": "Boğmaca: damlacık, kuluçka 5-10 gün, maks 21 gün"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca bugün dünyada nasıl bir durumda tanımlanmaktadır?",
+"o": [
+"A) Tamamen eradike edilmiştir",
+"B) Yalnızca aşısız ülkelerde görülür",
+"C) Hala dünyada endemik bir hastalık olarak kabul edilmektedir",
+"D) Yalnızca yenidoğanlarda görülen nadir bir hastalıktır",
+"E) Tüm dünyada salınımlar halinde görülür"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca hala dünyada endemik bir hastalık olarak kabul edilmektedir; her yıl 340.000 çocuk hasta olmaktadır.**",
+"x": {
+"A": "Eradike değil; endemiktir.",
+"B": "Aşılı ülkelerde de görülür; ergenler ve erişkinlerde bağışıklık zamanla azalır.",
+"D": "Yalnızca yenidoğan değil; tüm yaş gruplarını etkiler.",
+"E": "Endemik + epidemi potansiyeli var ama 'yalnızca salınımlar' ifadesi yanlış."
+},
+"trap": "Aşı programına rağmen boğmaca endemik kalmaya devam etmektedir.",
+"p": 35,
+"hl": "Boğmaca hala dünyada endemik bir hastalık olarak kabul edilmektedir",
+"akilda": "Boğmaca: hala dünyada endemik"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca ile ilgili 1950 öncesi durum için hangisi doğrudur?",
+"o": [
+"A) Çok nadirdi ve yalnızca immün yetmezliklilerde görülürdü",
+"B) Çocukluk çağının en sık hastalığıydı ve infant mortalitesinde major etkenlerden biriydi",
+"C) Yalnızca yetişkinlerde sorun oluştururdu",
+"D) Zoonoz bir hastalıktı",
+"E) 1900'lerde eradike edilmişti"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca aşılamanın başlamasından önce çocukluk çağının en sık hastalığıydı ve infant mortalitesinde major bir etkenlerden biriydi.**",
+"x": {
+"A": "Çok yaygındı; nadir değildi.",
+"C": "Çocukluk çağı hastalığıydı; yalnızca yetişkinler değil.",
+"D": "Zoonoz değil; insandan insana bulaşır.",
+"E": "Eradike edilmedi; aşıdan önce en sık hastalıklardandı."
+},
+"trap": "Tarihsel bağlam: aşı öncesi boğmaca çocuklarda önde gelen ölüm nedeniydi.",
+"p": 35,
+"hl": "Boğmaca aşılamanın başlamasından önce, çocukluk çağının en sık hastalığıydı ve infant mortalitesinde major bir etken idi",
+"akilda": "Aşı öncesi boğmaca: en sık çocuk hastalığı, yüksek infant mortalite"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmaca pertussis toksini (PT) lenfositozdan nasıl sorumludur?",
+"o": [
+"A) Nötrofilleri inhibe ederek lenfosit sayısı görece artar",
+"B) PT lenfosit çoğalmasını doğrudan uyarır",
+"C) PT lenfosit göçünü inhibe ederek kanda lenfositoz yapar",
+"D) PT sadece nötrofil artışına yol açar",
+"E) PT kompleman aktivasyonu ile lenfositoz oluşturur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pertussis toksin (PT) boğmacada görülen lenfositozdan sorumludur; lenfosit göçünü bozarak kanda birikmesine yol açar.**",
+"x": {
+"A": "Nötrofil inhibisyonu değil; lenfosit göç inhibisyonu mekanizması.",
+"B": "Doğrudan uyarı değil; göç inhibisyonu.",
+"D": "PT lenfositoza yol açar, nötrofil artışına değil.",
+"E": "Kompleman aktivasyonu PT mekanizması değildir."
+},
+"trap": "PT cAMP artışı yaparak lenfosit göçünü inhibe eder → lenfositoz.",
+"p": 37,
+"hl": "Boğmacada görülen lenfositozdan sorumludur",
+"akilda": "PT → lenfositoz (göç inhibisyonu)"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kültüründe kullanılan besiyerleri için hangisi doğrudur?",
+"o": [
+"A) Yalnızca MacConkey agar",
+"B) Kanlı jeloz, brusella agar, triptikaz soy agar, beyin kalp infüzyon agar, çikolatamsı agar",
+"C) Yalnızca brucella agar",
+"D) Yalnızca Bordet-Gengou besiyeri",
+"E) Yalnızca Lowenstein-Jensen"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kültür için kanlı jeloz gibi zengin besiyerleri, brucella agar, triptikaz soy agar (%5 koyun kanı), beyin kalp infüzyon agar, çikolatamsı agar kullanılır.**",
+"x": {
+"A": "MacConkey seçici besiyeri; Brucella için yeterli değil.",
+"C": "Brucella agar özgüldür ama tek seçenek değil.",
+"D": "Bordet-Gengou Bordetella için kullanılır.",
+"E": "Lowenstein-Jensen Mycobacterium için kullanılır."
+},
+"trap": "Brucella için zengin besiyerleri + özgül brucella agar; Bordet-Gengou Bordetella'ya aittir.",
+"p": 29,
+"hl": "Kanlı jeloz gibi zengin besiyerleri",
+"akilda": "Brucella besiyeri: kanlı jeloz, brucella agar, çikolata, BHI"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kültüründe örnek olarak ne kullanılabilir?",
+"o": [
+"A) Yalnızca kan",
+"B) Kan, kemik iliği veya biyopsi örneği",
+"C) Yalnızca balgam",
+"D) Yalnızca idrar",
+"E) Yalnızca kemik iliği"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella kültüründe örnek: kan, kemik iliği veya biyopsi örneği kullanılır.**",
+"x": {
+"A": "Yalnızca kan yeterli değil; kemik iliği ve biyopsi de belirtilmiştir.",
+"C": "Balgam birincil örnek değildir.",
+"D": "İdrar birincil örnek değildir.",
+"E": "Yalnızca kemik iliği eksik; kan ve biyopsi de dahil."
+},
+"trap": "Hemokültür sık kullanılan ama kemik iliği kültürü daha duyarlı olabilir.",
+"p": 29,
+"hl": "Kan, kemik iliği veya biyopsi örneği",
+"akilda": "Brucella örnek: kan, kemik iliği, biyopsi"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella ile korunmada süt ve süt ürünleri açısından en önemli önlem nedir?",
+"o": [
+"A) Süt tüketiminin tamamen bırakılması",
+"B) Yalnızca kaynatma",
+"C) Pastörizasyon",
+"D) Klor ile muamele",
+"E) UV ışık uygulaması"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kontrol; yayılmanın sınırlandırılması ve hayvan enfeksiyonunun eradike edilmesi, süt ve süt ürünlerinin pastörizasyonu ile sağlanır.**",
+"x": {
+"A": "Süt tüketimi yasaklanamaz; güvenli hale getirilmesi (pastörizasyon) esastır.",
+"B": "Kaynatma da etkili ama slayt pastörizasyonu vurgular.",
+"D": "Klor muamelesi süt ürünleri için uygun değil.",
+"E": "UV ışık süt için standart uygulama değil."
+},
+"trap": "Brucella korunmada pastörizasyon + hayvan eradikasyonu birlikte.",
+"p": 32,
+"hl": "süt ve süt ürünlerinin pastörizasyonu ile",
+"akilda": "Brucella korunma: pastörizasyon kritik"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Francisella tularensis'in kapsüle ilişkin bilgi için hangisi doğrudur?",
+"o": [
+"A) Her zaman tam bir kapsüle sahiptir",
+"B) İlk izole edildiğinde lipitten zengin ince bir kapsül bulunur",
+"C) Kapsülü yoktur",
+"D) Polisakkaritten oluşan kapsülü vardır",
+"E) Kapsül ince bir şeker tabakasıdır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İlk izole edildiğinde etraflarında lipitten zengin ince bir kapsül bulunur; kapsülünü kaybeden bakteri virulansını da kaybeder.**",
+"p": 5,
+"hl": "İlk izole edildiğinde etraflarında lipitten zengin ince bir kapsül bulunur",
+"akilda": "F. tularensis: lipitten zengin kapsül → virulans"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre tularemide kandan izolasyon nasıl tanımlanmıştır?",
+"o": [
+"A) En sık kullanılan yöntemdir",
+"B) Hiç yapılamaz",
+"C) Nadirdir",
+"D) Tercih edilen birinci yöntemdir",
+"E) Yalnızca akut dönemde başarılıdır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bakteri ülserasyonlardan, lenf düğümü biyopsi örneklerinden, mide yıkama suyundan, balgamdan izole edilebilir; kandan izolasyon nadirdir.**",
+"p": 6,
+"hl": "kandan izolasyon nadirdir",
+"akilda": "Tularemi: kandan izolasyon nadir"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella kültüründe inkübasyon koşulu nasıldır?",
+"o": [
+"A) 25°C, %0 CO2",
+"B) 42°C, aerobik",
+"C) 36°C, %5-10 CO2",
+"D) 37°C, anaerobik",
+"E) 30°C, %5 CO2"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**36°C'de %5-10 CO2 ile 2-3 gün inkübasyon; ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmelidir.**",
+"p": 29,
+"hl": "36 °C 'de 2-3 gün inkübasyon",
+"akilda": "Brucella: 36°C, %5-10 CO2, ≤4 hafta"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella kültür plakları kaç haftaya kadar inkübe edilmelidir?",
+"o": [
+"A) 1 hafta",
+"B) 2 hafta",
+"C) 3 hafta",
+"D) 4 hafta",
+"E) 6 hafta"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmelidir; ilk izolasyon güçtür.**",
+"p": 29,
+"hl": "Ekim yapılan besiyerleri 4 haftaya kadar inkübe edilmeli",
+"akilda": "Brucella kültür: 4 haftaya kadar inkübasyon"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella'nın eritritol ile ilişkisi nasıldır?",
+"o": [
+"A) Eritritol insan plasentasında bolca bulunur",
+"B) Eritritol Brucella'nın antibiyotiğe direncini artırır",
+"C) Sığır, domuz, koyun ve keçilerin plasenta ve fetal membranlarındaki eritritol Brucella için üreme faktörüdür",
+"D) Eritritol Brucella'nın kapsül bileşenidir",
+"E) Eritritol immün yanıtı baskılar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Sığır, domuz, koyun ve keçilerin plasenta ve fetal membranları Brucella için üreme faktörü olan eritritol içerir; insan plasentasında eritritol yoktur.**",
+"p": 20,
+"hl": "Sığır, domuz, koyun ve keçilerin plasenta ve fetal membranları Brucella için bir üreme faktörü olan eritritol içerir",
+"akilda": "Eritritol: hayvan plasenta → Brucella üreme faktörü"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre brusellozda hepatit ile birlikte ne görülebilir?",
+"o": [
+"A) Hemoptizi",
+"B) Sarılık",
+"C) Siyah dışkı",
+"D) Hematüri",
+"E) Ödem"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Lenf düğümleri büyür, hepatitle birlikte sarılık da görülebilir.**",
+"p": 21,
+"hl": "hepatitle birlikte sarılık da görülebilir",
+"akilda": "Bruselloz: hepatit + sarılık"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre brusellozda vertebralarda derin ağrı ve hareket bozukluğu hangi komplikasyona işaret eder?",
+"o": [
+"A) Endokardit",
+"B) Hepatit",
+"C) Osteomiyelit",
+"D) Pnömoni",
+"E) Menejit"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**En sık komplikasyon osteomiyelit: vertebralarda derin ağrı ve hareket bozuklukları ile ortaya çıkar.**",
+"p": 22,
+"hl": "En sık komplikasyon osteomiyelit- Vertebralarda derin ağrı ve hareket bozuklukları",
+"akilda": "Bruselloz en sık komplikasyon: osteomiyelit"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre bruselloz tedavisinde en önemli risk grubu olarak belirtilen laboratuvar çalışanları hangi tehlikeli bakterilerle karşılaştırılmıştır?",
+"o": [
+"A) Yalnızca tüberküloz",
+"B) Kolera ve tifo",
+"C) Tüberküloz ve şarbon",
+"D) Kuduz ve tularemi",
+"E) Sifiliz ve gonore"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella laboratuvar çalışanları için tüberküloz ve şarbondan sonra en tehlikeli bakteridir.**",
+"p": 32,
+"hl": "tbc, şarbondan sonra en tehlikeli",
+"akilda": "Brucella lab tehlikesi: tb + şarbondan sonra 3."
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Wright deneyinde hangi üç Brucella türünün antikorları saptanabilir?",
+"o": [
+"A) B. melitensis, B. canis, B. ovis",
+"B) B. abortus, B. suis ve B. melitensis",
+"C) B. abortus, B. canis ve B. ovis",
+"D) Yalnızca B. abortus",
+"E) Tüm Brucella türleri"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**B. abortus S99 veya B. abortus 1119 antijeni, B. abortus, B. suis ve B. melitensis'e karşı oluşmuş antikorlar tarafından aglütine edilir.**",
+"p": 31,
+"hl": "B.abortus, B. suis ve B. melitensis'e karşı oluşmuş antikorlar tarafından aglütine edilir",
+"akilda": "Wright: B. abortus + B. suis + B. melitensis antikorları"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella kültüründe koloniler nasıl bir tipte oluşur?",
+"o": [
+"A) R (rough) tipi",
+"B) M (muköz) tipi",
+"C) S (smooth) tipi",
+"D) D (düzensiz) tipi",
+"E) L tipi"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**pH 6.6-7.4'te 1-7 günde S (smooth) tipi koloniler oluştururlar.**",
+"p": 29,
+"hl": "S tipi koloniler oluştururlar",
+"akilda": "Brucella: S tipi koloni"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada Regan-Lowe veya Bordet-Gengou besiyerinde kaç gün beklenmeli?",
+"o": [
+"A) 3-5 gün",
+"B) 7-10 gün",
+"C) 10-14 gün",
+"D) 21 gün",
+"E) 4 hafta"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Regan-Low veya Bordet-Gengou besiyerine ekilmeli, 10-14 gün beklenmelidir.**",
+"p": 44,
+"hl": "10- 14 gün beklenmelidir",
+"akilda": "Boğmaca kültür süresi: 10-14 gün"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada hangi izolasyon önlemi uygulanır?",
+"o": [
+"A) Kontakt izolasyon",
+"B) Ters izolasyon",
+"C) Solunum izolasyonu",
+"D) Damlacık izolasyonu",
+"E) Hava izolasyonu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hastalara solunum izolasyonu uygulanır; öksürük uyaranlarından uzak tutulur.**",
+"p": 47,
+"hl": "solunum izolasyonu uygulanır",
+"akilda": "Boğmaca: solunum izolasyonu"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada eritromisin kaç gün kullanılır?",
+"o": [
+"A) 5 gün",
+"B) 7 gün",
+"C) 10 gün",
+"D) 14 gün",
+"E) 21 gün"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Seçilecek ilk antibiyotik eritromisindir; 14 gün kullanılır.**",
+"p": 45,
+"hl": "14 gün kullanılır",
+"akilda": "Eritromisin boğmaca: 14 gün"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca aşısı hangi aylarda primer uygulanır?",
+"o": [
+"A) 1., 3., 6. aylar",
+"B) 2., 4., 6. aylar",
+"C) 3., 6., 12. aylar",
+"D) 1., 2., 3. aylar",
+"E) 6., 12., 18. aylar"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca aşısı DaBT olarak 2., 4., 6. aylarda primer ve 18. ay sonunda rapel olarak toplam 4 kez uygulanır.**",
+"p": 46,
+"hl": "Boğmaca aşısı DaBT olarak 2.,4.,6.aylarda olmak üzere üç kez primer aşılama",
+"akilda": "DaBT primer: 2-4-6. ay, rapel 18. ay"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmaca aşısı inaktive mi yoksa canlı mı aşıdır?",
+"o": [
+"A) Canlı aşıdır",
+"B) Canlı aşıdır ama attenue edilmiştir",
+"C) İnaktive (ölü) aşıdır",
+"D) mRNA aşısıdır",
+"E) Polisakkaritten oluşan konjuge aşıdır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İnaktive (ölü) aşıdır; DaBT olarak uygulanır.**",
+"p": 46,
+"hl": "İnaktive (ölü)aşıdır",
+"akilda": "DaBT: inaktive aşı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella'nın tanımında 'intrasellüler' özelliği ne anlama gelir?",
+"o": [
+"A) Sadece dış ortamda yaşar",
+"B) Zorunlu anaeroptur",
+"C) Hücre içinde yaşayabilir",
+"D) Yalnızca eritrositlerde yaşar",
+"E) Yalnızca nöronlarda yaşar"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella intrasellüler özelliktedir; bu özellik ilaçların etkinliğini sınırlar ve uzun tedavi gerektirmesine yol açar.**",
+"p": 18,
+"hl": "İntrasellüler (hücre içi)",
+"akilda": "Brucella: intrasellüler patojen"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada tüm boğmaca formlarında hangi tek serolojik yöntem tanı koydurur?",
+"o": [
+"A) Wright aglütinasyon testi",
+"B) IgM ELISA",
+"C) Kompleman fiksasyon testi",
+"D) Boğmaca tanısı koyduran tek bir serolojik yöntem yoktur",
+"E) IgA tespiti"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Boğmaca tanısı koyduran tek bir serolojik yöntem yoktur; kesin tanı için kültür gerekmektedir.**",
+"p": 43,
+"hl": "Boğmaca tanısı koyduran tek bir serolojik yöntem yoktur",
+"akilda": "Boğmaca: tek serolojik yöntem yok"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella'nın kültüründe ilk izolasyonun zorluğu hakkında ne belirtilmiştir?",
+"o": [
+"A) İlk izolasyon çok kolaydır",
+"B) İlk izolasyonları güçtür",
+"C) Yalnızca kemik iliğinde üretilir",
+"D) Yalnızca zengin sıvı besiyerinde ürer",
+"E) İlk izolasyon 1 günde gerçekleşir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İlk izolasyonları güçtür; uzun inkübasyon (4 haftaya kadar) gerekebilir.**",
+"p": 29,
+"hl": "İlk izolasyonları güçtür",
+"akilda": "Brucella: ilk izolasyon güç"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre konvelesan dönemde öksürük ne kadar sürede geçer?",
+"o": [
+"A) 3-5 gün",
+"B) 1 hafta",
+"C) 2 hafta",
+"D) 1 ay içinde geçer",
+"E) 3 ayda geçer"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Konvelesan dönemde öksürük 1 ay içinde geçer; tedavi ve hastalık şiddeti bu sürenin belirlenmesinde önemlidir.**",
+"p": 42,
+"hl": "Öksürük 1 ay içinde geçer",
+"akilda": "Konvelesan dönem: öksürük 1 ayda geçer"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre Brucella'nın Gram boyama sonucu nasıldır?",
+"o": [
+"A) Gram pozitif",
+"B) Gram negatif",
+"C) Değişken boyama (Gram değişken)",
+"D) Aside dirençli",
+"E) Ziehl-Neelsen ile boyanan"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella Gram negatif bir organizmadır; kok veya kokobasil şeklindedir.**",
+"p": 18,
+"hl": "Gram negatif",
+"akilda": "Brucella: Gram negatif"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre brusellozda depresyon ile birlikte ek semptomlar nelerdir?",
+"o": [
+"A) Sadece ateş",
+"B) Titreme, ondülan ateş, terleme, iştahsızlık, baş ağrısı, sırt ağrısı",
+"C) Yalnızca sırt ağrısı",
+"D) Yalnızca terleme",
+"E) Yalnızca GIS belirtileri"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Semptomlar non spesifik ve grip benzeri: titreme, ondülan ateş, terleme, iştahsızlık, GIS belirtileri, baş ağrısı ve sırt ağrısı; depresyon da görülebilir.**",
+"p": 21,
+"hl": "titreme, ondülan ateş, terleme, iştahsızlık GI sistem belirtileri, baş ağrısı ve sırt ağrısı",
+"akilda": "Bruselloz semptomları: ondülan ateş + grip benzeri"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada 'günde 20 defa öksürük atağı' hangi döneme aittir?",
+"o": [
+"A) Kataral dönem",
+"B) Konvelesan dönem",
+"C) Paroksismal dönem",
+"D) Kuluçka dönemi",
+"E) Tanı yapılan herhangi bir dönem"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Paroksismal dönemde günde 20 defa öksürük atakları olabilir; yoğun ve hızlı öksürük nöbetleri karakteristiktir.**",
+"p": 41,
+"hl": "Günde 20 defa öksürük atakları olabilir",
+"akilda": "Paroksismal dönem: günde 20 öksürük atağı"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre 2 yaş altı çocuklarda boğmacada öksürük nöbetinin ardından tipik olarak ne görülür?",
+"o": [
+"A) Derin uykuya dalma",
+"B) Nöbet sonrası felç",
+"C) Oksijensiz kalma sonucu tipik tiz ses",
+"D) Yüksek ateş",
+"E) Ani düşme"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Nöbet sonunda hasta oksijensiz kaldığı için tipik tiz bir ses çıkmasına neden olan derin bir nefes alırlar (whoop).**",
+"p": 41,
+"hl": "Nöbet sonunda hasta oksijensiz kaldığı için tipik TİZ bir ses çıkmasına neden olan derin bir nefes alırlar",
+"akilda": "Paroksismal dönem: oksijensizlik → tiz ses (whoop)"
+},
+{
+"deck": "mb_kucuk",
+"sec": "practice",
+"stem": "Slayta göre boğmacada Bordet-Gengou besiyerinin bileşimi nedir?",
+"o": [
+"A) Sistein-glukoz-kanlı agar",
+"B) Patates-gliserol-kanlı agar",
+"C) MacConkey agar",
+"D) Çikolatalı agar",
+"E) Thayer-Martin agar"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Spesifik tanı için nazofaringeal sürüntü veya aspiratın Bordet-Gengou (patates-gliserol-kanlı agar) besiyerine ekilmesi ve etkenin üretilmesi ile konur.**",
+"p": 43,
+"hl": "Bordet-Gengou (patates-gliserol-kanlı agar)",
+"akilda": "Bordet-Gengou: patates + gliserol + kanlı agar"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda subklinik infeksiyon ile ilgili hangisi doğrudur ve brusellozun hangi sistemleri tuttuğu için hangisi doğrudur?",
+"o": [
+"A) Subklinik infeksiyon yoktur; yalnızca iskelet ve sinir sistemi tutulur",
+"B) Subklinik infeksiyona rastlanır; GIS, iskelet, sinir, kardiyovasküler ve solunum sistemi tutulur",
+"C) Subklinik infeksiyon çok nadir; yalnızca GIS ve KV sistem tutulur",
+"D) Subklinik infeksiyon yoktur; yalnızca solunum ve sinir sistemi tutulur",
+"E) Subklinik infeksiyona rastlanır; yalnızca iskelet sistemi tutulur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Subklinik infeksiyona rastlanır; bruselloz GIS, iskelet sistemi, sinir sistemi, kardiyovasküler sistem ve solunum sistemi gibi çeşitli sistemleri tutabilir.**",
+"x": {
+"A": "Subklinik infeksiyon var; multisistemiktir.",
+"C": "Subklinik infeksiyon nadir değil; sistem tutulumu daha geniştir.",
+"D": "Subklinik infeksiyon var; yalnızca solunum+sinir değil.",
+"E": "Yalnızca iskelet sistemi değil; multisistemiktir."
+},
+"trap": "Subklinik + multisistemik tutulum kombine soru formatı; iki özelliği birlikte bilmek gerekir.",
+"p": 21,
+"hl": "Bruselloz, GI sistem, iskelet sistemi, sinir sistemi, kardiyovasküler sistem ve solunum sistemi gibi çeşitli sistemleri tutabilir",
+"akilda": "Bruselloz: subklinik mümkün + multisistemik"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre hayvan ürünleri içindeki Brucella için hangisi doğrudur?",
+"o": [
+"A) Pastörizasyona dirençlidir",
+"B) Dondurma ile canlılığını yitirir",
+"C) Isı uygulanmamış hayvan ürünleri bulaşmada önemli rol oynar",
+"D) Güneş ışığında hemen ölür",
+"E) Sadece işlenmiş sütte canlı kalır"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Isı uygulanmamış hayvan ürünleri bulaşmada önemli rol oynar; pastörizasyon mikroorganizmayı etkisizleştirir.**",
+"x": {
+"A": "Pastörizasyona dirençli değil; tam tersine pastörizasyonla ölür.",
+"B": "Dondurma ile ilgili bir bilgi slayta göre belirtilmemiştir.",
+"D": "Güneş ışığından etkilenme slayta göre belirtilmemiştir.",
+"E": "İşlenmemiş ürünler riskli; sadece işlenmiş süt değil."
+},
+"trap": "Pastörize edilmemiş süt, peynir gibi çiğ hayvan ürünleri ana bulaş kaynağıdır.",
+"p": 26,
+"hl": "Isı uygulanmamış hayvan ürünleri bulaşmada önemli rol oynar",
+"akilda": "Brucella: ısı uygulanmamış hayvan ürünleri = risk"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda Brucella abortus'un enfeksiyon kaynağı nedir?",
+"o": [
+"A) Domuz",
+"B) Köpek",
+"C) Koyun ve keçi",
+"D) Sığır",
+"E) Koç"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Brucella abortus'un enfeksiyon kaynağı sığırdır; B. melitensis koyun ve keçi, B. suis domuz, B. canis köpek, B. ovis koçtur.**",
+"x": {
+"A": "Domuz B. suis'in kaynağıdır.",
+"B": "Köpek B. canis'in kaynağıdır.",
+"C": "Koyun ve keçi B. melitensis'in kaynağıdır.",
+"E": "Koç B. ovis'in kaynağıdır."
+},
+"trap": "Türlerin enfeksiyon kaynakları sıklıkla karıştırılır; B. abortus = sığır temel kural.",
+"p": 17,
+"hl": "Brucella abortus….. sığır",
+"akilda": "B. abortus → sığır"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella türleri arasında virulans sıralaması için hangisi doğrudur?",
+"o": [
+"A) B. canis en virülan, B. melitensis en az",
+"B) B. suis en virülan, B. canis ortada",
+"C) B. melitensis en virülan, B. canis virülansı en düşük",
+"D) B. abortus en virülan",
+"E) Tüm türler eşit virülansa sahip"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**B. melitensis en virülan, B. canis virülansı en düşüktür.**",
+"x": {
+"A": "Tersine; B. melitensis en virülan, B. canis en az virülan.",
+"B": "B. suis virülan ama en virülan B. melitensis'tir.",
+"D": "B. abortus virülan ama birinci B. melitensis'tir.",
+"E": "Türler arasında virulans farkı vardır."
+},
+"trap": "B. melitensis = en virülan + Türkiye'de hastalığın başlıca etkeni; B. canis = en az virülan.",
+"p": 17,
+"hl": "B. melitensis en virülan, B. canis virülansı en düşük",
+"akilda": "B. melitensis: en virülan; B. canis: en az virülan"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre Brucella kontamine aerosollerin solunması için özel risk grubu kimlerdir?",
+"o": [
+"A) Çocuklar",
+"B) Hamile kadınlar",
+"C) Mezbaha çalışanları",
+"D) Yüzücüler",
+"E) Hastane temizlik görevlileri"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Kontamine aerosollerin solunmasıyla bulaşma, mezbaha çalışanları için risk oluşturur.**",
+"x": {
+"A": "Çocuklar özel aerosol risk grubu olarak belirtilmemiştir.",
+"B": "Hamile kadınlar özellikle eritritol-plasenta ilişkisi ile gündeme gelir ama aerosol riski için belirtilmemiştir.",
+"D": "Yüzücüler slayta göre belirtilmemiştir.",
+"E": "Hastane temizlik görevlileri slayta göre bu bağlamda belirtilmemiştir."
+},
+"trap": "Aerosol bulaşı mezbaha çalışanları için özellikle vurgulanmaktadır.",
+"p": 19,
+"hl": "Kontamine aerosollerin solunmasıyla bulaşma, mezbaha çalışanları için risk oluşturur",
+"akilda": "Brucella aerosol: mezbaha çalışanları risk"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre brusellozda vertebralarda derin ağrı ile ortaya çıkan en sık komplikasyon ve en ölümcül komplikasyon çifti için hangisi doğrudur?",
+"o": [
+"A) En sık: endokardit, en ölümcül: osteomiyelit",
+"B) En sık: osteomiyelit, en ölümcül: endokardit",
+"C) En sık ve en ölümcül: osteomiyelit",
+"D) En sık: pnömoni, en ölümcül: osteomiyelit",
+"E) En sık: hepatit, en ölümcül: endokardit"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**En sık komplikasyon osteomiyelit (vertebralarda derin ağrı ve hareket bozuklukları); en ölümcül komplikasyon endokardittir.**",
+"x": {
+"A": "Tersine; slayta göre en sık osteomiyelit, en ölümcül endokardit.",
+"C": "En ölümcül endokardit; osteomiyelit değil.",
+"D": "Pnömoni başlıca komplikasyon olarak belirtilmemiştir.",
+"E": "Hepatit komplikasyon ama en sık değil; en sık osteomiyelit."
+},
+"trap": "İki farklı süperlatifleri karıştırmayın: en sık = osteomiyelit, en ölümcül = endokardit.",
+"p": 22,
+"hl": "En sık komplikasyon osteomiyelit- Vertebralarda derin ağrı ve hareket bozuklukları",
+"akilda": "Bruselloz: en sık komplikasyon = osteomiyelit, en ölümcül = endokardit"
+},
+{
+"deck": "mb_kucuk",
+"sec": "full",
+"stem": "Slayta göre boğmacada 'çok bulaşıcı' tanımı için hangi oranlar verilmiştir?",
+"o": [
+"A) Duyarlı kişilerde %20-30 hastalık, ev içi %40 bulaşma",
+"B) Duyarlı kişilerde %50-60 hastalık, ev içi %60 bulaşma",
+"C) Duyarlı kişilerde %80-100 hastalık, ev içi %90 bulaşma",
+"D) Duyarlı kişilerde %100 hastalık, ev içi %100 bulaşma",
+"E) Duyarlı kişilerde %40-50 hastalık, ev içi %70 bulaşma"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Çok bulaşıcıdır; duyarlı kişilerde %80-100 oranında hastalık oluşturur ve ev içinde temas edenlerde %90 bulaşma oluşur.**",
+"x": {
+"A": "%20-30 ve %40 çok düşük oranlar.",
+"B": "%50-60 ve %60 slayta göre belirtilmemiştir.",
+"D": "%100 kesin oran; slayt %80-100 aralığını verir.",
+"E": "%40-50 ve %70 slayta göre belirtilmemiştir."
+},
+"trap": "İki oranı birlikte hatırlamak önemli: duyarlı kişi %80-100, ev içi %90.",
+"p": 34,
+"hl": "Duyarlı kişilerde % 80-100 oranında hastalık oluşturur",
+"akilda": "Boğmaca bulaştırıcılık: %80-100 (genel), %90 ev içi"
+}
+]

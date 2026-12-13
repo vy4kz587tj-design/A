@@ -1,0 +1,958 @@
+[
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "EMB besiyerinde laktoz fermente eden gram negatif bakteri nasıl bir koloni oluşturur?",
+"o": [
+"A) Şeffaf, renksiz koloni",
+"B) Pembe koloni",
+"C) Yeşil-siyah metalik renkli koloni",
+"D) Sarı koloni",
+"E) Mavi koloni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**EMB besiyerinde laktoz fermente eden gram negatif çomaklar yeşil-siyah metalik renkli koloni oluşturur.** Laktoz kullanamayanlar ise şeffaf koloni oluşturur.",
+"x": {
+"A": "Şeffaf koloni laktoz fermente ETMEYENLERIN özelliğidir",
+"B": "Pembe koloni MacConkey besiyerinde laktoz kullananların özelliğidir",
+"D": "Sarı renk VP testi negatif veya üre hidrolizi ile ilişkilidir",
+"E": "Mavi renk sitrat besiyerinde pH değişiminin rengidir"
+},
+"p": 5,
+"hl": "EMB besiyerinde yeşil-siyah metalik renkli koloni oluştururlar",
+"akilda": "EMB laktoz+=(yeşil-siyah metalik renkli koloni)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "MacConkey besiyerinde laktoz fermente eden gram negatif bakteri nasıl bir koloni oluşturur?",
+"o": [
+"A) Mavi koloni",
+"B) Sarı koloni",
+"C) Pembe koloni",
+"D) Şeffaf, renksiz koloni",
+"E) Beyaz koloni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**MacConkey besiyerinde laktoz fermente eden gram negatif çomaklar, içerisindeki nötral kırmızısı indikatörü nedeniyle pembe koloni oluşturur.** Laktoz kullanmayanlar şeffaf koloni yapar.",
+"x": {
+"A": "Mavi sitrat besiyerinde pH değişimini gösterir",
+"B": "Sarı renk metil kırmızısı negatif veya üre besiyeri nötr ile ilgilidir",
+"D": "Şeffaf/renksiz koloni laktoz fermente ETMEYENLER içindir",
+"E": "Beyaz koloni bu bağlamda tanımlı değildir"
+},
+"p": 5,
+"hl": "Mac Conkey besiyeri içerisindeki indikatör madde olan nötral kırmızısı nedeniyle pembe koloni oluştururken",
+"akilda": "MacConkey laktoz+=(nötral kırmızısı→pembe koloni)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "EMB besiyerinde E.coli için karakteristik ayırt edici özellik nedir?",
+"o": [
+"A) Şeffaf koloni",
+"B) Mukoid koloni",
+"C) Metalik röfle veren koloni",
+"D) Siyah koloni",
+"E) Beyaz opak koloni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**E.coli EMB besiyerinde metalik röfle veren koloniler oluşturur.** Bu özellik E.coli'yi diğer laktoz fermente eden bakterilerden ayırt etmede kullanılır.",
+"x": {
+"A": "Şeffaf koloni laktoz fermente etmeyenlere özgüdür",
+"B": "Mukoid koloni Klebsiella'nın özelliğidir",
+"D": "Siyah renk H2S pozitif bakterilerde (TSI) görülür",
+"E": "Beyaz opak bu ortamda tanımlı değildir"
+},
+"p": 5,
+"hl": "E.coli metalik röfle veren koloniler oluşturur",
+"akilda": "E.coli EMB=metalik röfle veren koloni"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Klebsiella besiyerinde ürettiği karakteristik koloni tipi nedir?",
+"o": [
+"A) Metalik röfle",
+"B) Swarming hareketi",
+"C) Mukoid koloni",
+"D) Siyah pigmentli",
+"E) Şeffaf, renksiz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Klebsiella kanlı ve EMB besiyerinde mukoid koloni yapar.** Bu özellik yoğun kapsül üretimiyle ilişkilidir.",
+"x": {
+"A": "Metalik röfle E.coli'ye özgüdür",
+"B": "Swarming hareketi Proteus'un özelliğidir",
+"D": "Siyah pigment Porphyromonas ve Prevotella gibi anaeroplarda görülür",
+"E": "Şeffaf koloni laktoz fermente etmeyen bakterilere özgüdür"
+},
+"p": 8,
+"hl": "Klebsiella kanlı ve EMB de ürer, Mukoid koloni yapar",
+"akilda": "Klebsiella=mukoid koloni"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Proteus'un kanlı besiyerindeki karakteristik özelliği nedir?",
+"o": [
+"A) Mukoid koloni",
+"B) Metalik röfle",
+"C) Swarming hareketi",
+"D) Siyah koloni",
+"E) İğnebaşı koloni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Proteus kanlı ve EMB besiyerinde ürer ve swarming hareketi (hızlı yayılma) gösterir.** Bu karakteristik özellik tanımlamada kullanılır.",
+"x": {
+"A": "Mukoid koloni Klebsiella'nın özelliğidir",
+"B": "Metalik röfle E.coli'ye özgüdür",
+"D": "Siyah koloni/pigment Porphyromonas gibi anaeroplarda görülür",
+"E": "İğnebaşı koloni Clostridium türlerini anlatmak için kullanılır"
+},
+"p": 9,
+"hl": "Proteus, kanlı ve EMB de ürer Swarming hareketi",
+"akilda": "Proteus=swarming hareketi"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "TSI besiyerinde 'üst alkali / dip asit, siyah' reaksiyon hangi özelliklere işaret eder?",
+"o": [
+"A) Glikoz ve laktoz fermente, H2S yok",
+"B) Fermentasyon yok",
+"C) Glikoz fermente, laktoz fermente değil, H2S oluşmuş",
+"D) Glikoz ve laktoz fermente, H2S oluşmuş",
+"E) Laktoz fermente, glikoz fermente değil"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**TSI'de üst alkali/dip asit+siyah: glikoz fermente olmuş, laktoz fermente olmamış ve H2S oluşmuştur.** Bu Salmonella ve Citrobacter gibi bakterilerin özelliğidir.",
+"x": {
+"A": "Glikoz ve laktoz fermente olsa dip asit/üst asit görülür; siyah H2S gösterir",
+"B": "Fermentasyon yoksa hem üst hem dip alkali olur",
+"D": "Hem glikoz hem laktoz fermente edilen durumda siyah farklı yorumlanır",
+"E": "Bu durum TSI'de siyah değil, farklı renk gösterir"
+},
+"p": 18,
+"hl": "Glukozfermanteolmuş, laktoz fermanteolmamış, H S oluşmuş",
+"akilda": "TSI üst alkali/dip asit siyah=glikoz(+) laktoz(-) H2S(+)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "TSI besiyerinde 'üst asit / dip asit' reaksiyonu hangi bakterilerin özelliğidir?",
+"o": [
+"A) Pseudomonas aeruginosa",
+"B) Shigella türleri",
+"C) Salmonella türleri",
+"D) E.coli ve Klebsiella gibi laktoz fermente edenler",
+"E) Proteus türleri"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**TSI'de üst asit/dip asit: glikoz ve laktoz (veya sukroz) fermente olmuştur.** Bu E.coli ve Klebsiella-Enterobacter gibi laktoz fermente eden koliformların özelliğidir.",
+"x": {
+"A": "P.aeruginosa non-fermentatif; TSI'de değişiklik yapmaz (üst alkali/dip alkali)",
+"B": "Shigella laktoz fermente etmez; üst alkali/dip asit görülür",
+"C": "Salmonella laktoz fermente etmez; genellikle H2S üretir",
+"E": "Proteus laktoz fermente etmez; genellikle H2S üretir"
+},
+"p": 18,
+"hl": "E.coli ve Klebsiella- Enterobactergibi laktozu fermanteeden koliformlarınözelliği",
+"akilda": "TSI üst asit/dip asit=E.coli+Klebsiella (laktoz fermente)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "İMViC testlerinin açılımı nedir?",
+"o": [
+"A) İndol, Metil Kırmızısı, Voges-Proskauer, Sitrat",
+"B) İndol, Metil Mavi, Voges, Siyanür",
+"C) İzolasyon, Metil, Viyole, Siklik",
+"D) İmmün, Morfoloji, Virulan, Sitrat",
+"E) İndol, Metil Kırmızısı, Vankomisin, Sitrat"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İMViC testleri: İndol, Metil Kırmızısı, Voges-Proskauer ve Sitrat testlerinin baş harflerinden oluşur.** Bu dört test enterik bakterilerin biyokimyasal identifikasyonunda kullanılır.",
+"x": {
+"B": "Metil Mavi, Voges yanlış açılımdır; Metil Kırmızısı ve Voges-Proskauer doğrudur",
+"C": "İzolasyon, Morfoloji, Viyole, Siklik tanımlanmış bir test serisi değildir",
+"D": "İmmün, Morfoloji, Virulan IMViC'in açılımı değildir",
+"E": "Vankomisin IMViC testlerinin bileşeni değildir"
+},
+"p": 19,
+"hl": "İMVİC- İndol, Metil Kırmızısı, Voges – Proskauer (VP) ve Sitrat",
+"akilda": "İMViC=İndol+Metil Kırmızısı+VP+Sitrat"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "İndol testinin prensibi ve pozitif sonuç rengi nedir?",
+"o": [
+"A) Üre parçalanması; pembe renk",
+"B) Triptofanın parçalanarak indol oluşturması; parlak kırmızı halka",
+"C) Laktoz fermentasyonu; yeşil renk",
+"D) Sitrat kullanımı; mavi renk",
+"E) Glikoz fermentasyonu; sarı renk"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İndol testi: triptofanaz enzimiyle triptofanın parçalanarak indol oluşumunu gösterir. Pozitif sonuçta üst kısımda parlak kırmızı halka oluşur.** Örnek: E.coli.",
+"x": {
+"A": "Pembe renk üre besiyerinde amonyak açığa çıkmasında görülür",
+"C": "Yeşil renk sitrat besiyerinin nötr halidir",
+"D": "Mavi renk sitrat pozitif sonucunda görülür",
+"E": "Sarı renk metil kırmızısı negatif sonucunda görülür"
+},
+"p": 19,
+"hl": "parlak kırmızı bir halka oluşması",
+"akilda": "indol pozitif=üstte parlak kırmızı halka (Kovaks ayıracı)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Metil Kırmızısı testinde pozitif sonuç nasıl ortaya çıkar ve örnek bakteri nedir?",
+"o": [
+"A) Besiyeri mavi olur; Klebsiella",
+"B) Besiyeri kırmızı olur; E.coli",
+"C) Besiyeri sarı olur; Proteus",
+"D) Besiyeri yeşil olur; Pseudomonas",
+"E) Besiyeri mor olur; Shigella"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Metil Kırmızısı testi: glukozu fermente ederek pH'ı 4,4'ün altına düşüren bakterilerde besiyeri kırmızı olur (pozitif). E.coli pozitif örnektir.** Klebsiella negatif (sarı) örnektir.",
+"x": {
+"A": "Mavi sitrat besiyerinin rengi; Klebsiella MR değil VP pozitiftir",
+"C": "Sarı renk MR negatif örneği (Klebsiella) için geçerlidir",
+"D": "Yeşil renk bu testle ilgili değildir",
+"E": "Mor renk bu testin sonuç rengi değildir"
+},
+"p": 20,
+"hl": "Besiyerinde; kırmızı renk oluşması testin pozitif olduğunu",
+"akilda": "MR pozitif=kırmızı renk, örnek E.coli"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Voges-Proskauer testi sırasında hangi kimyasal bileşikler eklenerek pozitif sonuç elde edilir?",
+"o": [
+"A) Kovaks ayıracı ve asetik asit",
+"B) Metil kırmızısı ve NaOH",
+"C) %40'lık KOH ve %5'lik alfa naftol",
+"D) Nötral kırmızısı ve bromtimol mavisi",
+"E) Ferröz sülfat ve asetik asit"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**VP testinde %40'lık KOH ve %5'lik alfa naftol eklenerek karıştırılır; acetoin'in diasetile dönüşümü alfa naftol ile pembe-kırmızı renk oluşturur.** Klebsiella VP pozitiftir.",
+"x": {
+"A": "Kovaks ayıracı indol testinde kullanılır",
+"B": "Metil kırmızısı MR testinin ayıracıdır",
+"D": "Nötral kırmızısı MacConkey ve TSI indikatörüdür",
+"E": "Ferröz sülfat TSI besiyerinde H2S tespiti içindir"
+},
+"p": 21,
+"hl": "1 mL %40'lık KOH, daha sonra 3 mL %5'lik alfa naftol ilave edilir",
+"akilda": "VP testi=%40 KOH + %5 alfa naftol → pembe-kırmızı"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Sitrat besiyerinde pozitif sonuç nasıl görülür ve örnek bakteri nedir?",
+"o": [
+"A) Besiyeri kırmızı olur; E.coli",
+"B) Besiyeri sarı olur; Shigella",
+"C) Besiyeri maviye döner; Klebsiella pneumoniae",
+"D) Besiyeri beyaz olur; Proteus",
+"E) Besiyeri yeşil kalır; Pseudomonas"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Sitrat besiyerinde bakteri sitratı kullandığında bromtimol mavisi indikatörü nedeniyle besiyeri maviye döner; Klebsiella pneumoniae pozitif örnektir.** E.coli sitrat negatiftir.",
+"x": {
+"A": "Kırmızı renk MR pozitif sonucunu gösterir",
+"B": "Sarı renk MR negatif veya besiyeri nötrüdür",
+"D": "Beyaz bu testle ilgili değildir",
+"E": "Yeşil renk nötr pH'da bromtimol mavisinin rengidir; bakteri sitratı kullanmamıştır"
+},
+"p": 22,
+"hl": "Ekilen bakteri sitratı (citratase veya citrate demolase enzimleri ile) kullandığında besiyerinin rengi maviye döner",
+"akilda": "sitrat pozitif=besiyeri maviye döner; örnek Klebsiella"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "SIM (Sulfide Indole Motility) besiyerinde hareketli bir bakteri nasıl görünür?",
+"o": [
+"A) Sadece ekim çizgisinde üreme olur",
+"B) Besiyeri bulanıklaşır",
+"C) Siyah renkli çökelti oluşur",
+"D) Besiyeri pembeye döner",
+"E) Besiyeri tamamen şeffaf kalır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**SIM yarı-katı besiyerinde hareketli bakteriler çevreye yayıldıklarından besiyeri bulanıklaşır. E.coli hareketli örneğidir.** Hareketsiz Klebsiella ve Shigella ise yalnızca ekim çizgisinde ürer.",
+"x": {
+"A": "Sadece ekim çizgisinde üreme hareketsiz bakterinin özelliğidir",
+"C": "Siyah çökelti H2S pozitifliğini gösterir, hareketi değil",
+"D": "Pembe renk üre veya MR testi ile ilgilidir",
+"E": "Şeffaf kalma bu testle ilgili değildir"
+},
+"p": 23,
+"hl": "Besiyerinin bulanıklaşması bakterinin hareketli",
+"akilda": "SIM hareketli=besiyeri bulanıklaşır; hareketsiz=sadece ekim çizgisinde"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Üre besiyerinde üreyi hidrolize eden bakteri için hangi renk değişimi gözlenir?",
+"o": [
+"A) Besiyeri mavi olur",
+"B) Besiyeri kırmızı olur",
+"C) Besiyeri yeşil kalır",
+"D) Besiyeri pembeye döner",
+"E) Besiyeri sarı olur"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Üreyi hidrolize eden bakteri amonyak açığa çıkarır; bu alkali ortam besiyerini pembeye çevirir. Klebsiella ve Proteus pozitif örneklerdir.** Üreyi kullanamayan bakterilerde renk değişimi olmaz.",
+"x": {
+"A": "Mavi renk sitrat besiyerinin pozitif sonucudur",
+"B": "Kırmızı renk MR pozitif veya indol pozitif sonucunda görülür",
+"C": "Yeşil kalma sitrat besiyerinin nötr rengidir",
+"E": "Sarı renk pH nötr üre besiyerinin başlangıç rengidir"
+},
+"p": 24,
+"hl": "açığa çıkan amonyaktan dolayı besiyerinin rengi pembeye döner",
+"akilda": "üre hidrolizi pozitif=besiyeri pembeye döner (amonyak→alkali)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Pseudomonas aeruginosa TSI besiyerinde hangi reaksiyonu verir?",
+"o": [
+"A) Üst asit/dip asit",
+"B) Üst alkali/dip asit",
+"C) Üst alkali/dip alkali (renk değişimi yok)",
+"D) Siyah renk (H2S)",
+"E) Üst asit/dip alkali"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pseudomonas aeruginosa non-fermentatif olduğundan TSI besiyerinin renginde değişiklik yapmaz; üst alkali/dip alkali görülür.** Bu özellik fermentatif enterik bakterilerden ayırımda kullanılır.",
+"x": {
+"A": "Üst asit/dip asit laktoz fermente eden koliforrmların özelliğidir",
+"B": "Üst alkali/dip asit Shigella gibi sadece glikoz fermente edenlerde görülür",
+"D": "Siyah renk H2S üreten Salmonella ve Citrobacter'de görülür",
+"E": "Üst asit/dip alkali TSI'de tanımlı değildir"
+},
+"p": 18,
+"hl": "Fermantatifolmayan Pseudomonas aeruginosagibi bakterinin özelliği",
+"akilda": "P.aeruginosa TSI=renk değişimi yok (non-fermentatif)"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Pseudomonas aeruginosa'nın karakteristik pigmentleri ve koloni rengi nedir?",
+"o": [
+"A) Piyosiyanin ve piyoverdin; mavi-yeşil",
+"B) Porfirin; siyah-kahve",
+"C) Melanin; siyah",
+"D) Flavin; sarı",
+"E) Rubrisin; kırmızı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pseudomonas aeruginosa piyosiyanin ve piyoverdin pigmentleri üretir; bu mavi-yeşil renkli koloni oluşumuna neden olur.** Ayrıca meyvemsi kokusu ile de ayırt edilir.",
+"x": {
+"B": "Porfirin pigmentasyonu Porphyromonas gibi anaeroplarda görülür",
+"C": "Melanin siyah pigmentler için kullanılan genel terim; P.aeruginosa'ya özgü değil",
+"D": "Flavin sarı pigment; P.aeruginosa rengi değil",
+"E": "Rubrisin P.aeruginosa pigmenti değildir"
+},
+"p": 25,
+"hl": "Piyosiyanin, piyoverdin pigmentleri ile mavi-yeşil renkli koloni oluştururlar",
+"akilda": "P.aeruginosa=piyosiyanin+piyoverdin→mavi-yeşil koloni"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Haemophilus influenzae'nin çikolatamsı agarda üremesi için gerekli faktörler nelerdir?",
+"o": [
+"A) K ve L faktörü",
+"B) X ve V faktörü",
+"C) M ve N faktörü",
+"D) A ve B faktörü",
+"E) X ve Z faktörü"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Haemophilus influenzae üremesi için X (hemin) ve V (NAD) faktörüne gereksinim duyar.** Bu faktörler çikolatamsı agarda ısıyla parçalanmış eritrositlerden sağlanır.",
+"x": {
+"A": "K ve L faktörü Haemophilus faktörleri değildir",
+"C": "M ve N faktörü tanımlı bakteriyel büyüme faktörü değildir",
+"D": "A ve B faktörü Haemophilus faktörü olarak tanımlanmaz",
+"E": "X ve Z faktörü yanlıştır; Z faktörü tanımlanmış değildir"
+},
+"p": 26,
+"hl": "Üremeleri için X ve V faktörüne gerekir",
+"akilda": "H.influenzae=X faktörü+V faktörü"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Haemophilus influenzae'nin S.aureus kolonilerinin yanında üremesine ne ad verilir?",
+"o": [
+"A) Hemoliz fenomeni",
+"B) Satellit fenomeni",
+"C) Swarming fenomeni",
+"D) Hockey puck fenomeni",
+"E) Viridans fenomeni"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**H.influenzae kanlı agarda S.aureus kolonilerinin çevresinde üreyen küçük koloniler oluşturur; bu satellit fenomeni olarak adlandırılır.** S.aureus'un hemolizi ile açığa çıkan V faktörü H.influenzae büyümesini destekler.",
+"x": {
+"A": "Hemoliz fenomeni bu özel büyüme ilişkisini tanımlamaz",
+"C": "Swarming Proteus'un yüzey hareketi için kullanılır",
+"D": "Hockey puck Moraxella'nın besiyerinde kaymasını tanımlar",
+"E": "Viridans alfa-hemolizis gösteren streptokoklar için kullanılır"
+},
+"p": 26,
+"hl": "Satellit Fenomeni",
+"akilda": "H.influenzae+S.aureus kanlı agar=satellit fenomeni"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Neisseria meningitidis'in N.gonorrhoeae'den biyokimyasal olarak ayrıldığı nokta nedir?",
+"o": [
+"A) Oksidaz testi",
+"B) Katalaz testi",
+"C) Sadece glikoz fermentasyonu",
+"D) Hem glikoz hem maltoz fermentasyonu",
+"E) Sadece maltoz fermentasyonu"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**N.gonorrhoeae yalnızca glikozu fermente ederken, N.meningitidis hem glikoz hem de maltozu fermente eder.** Bu biyokimyasal fark iki türü birbirinden ayırır.",
+"x": {
+"A": "Her ikisi de oksidaz pozitiftir; bu ayrımı sağlamaz",
+"B": "Her ikisi de katalaz pozitiftir; ayrım için yeterli değil",
+"C": "Sadece glikoz fermentasyonu N.gonorrhoeae'ye özgüdür; meningitidis değil",
+"E": "Sadece maltoz fermentasyonu, bu iki Neisseria türünün özelliğini doğru tanımlamaz"
+},
+"p": 13,
+"hl": "N. gonorrhoeae glikozu fermente ederken, N. meningitidis hem glikoz hem maltozu fermente eder",
+"akilda": "N.gonorrhoeae=glikoz, N.meningitidis=glikoz+maltoz"
+},
+{
+"deck": "mb_lab",
+"sec": "full",
+"stem": "Moraxella'nın besiyerinde karakteristik hareketi nedir?",
+"o": [
+"A) Swarming",
+"B) Satellit hareketi",
+"C) Besiyeri üzerinde öze yardımıyla bozulmadan kayma (Hockey Puck)",
+"D) Spiral hareketi",
+"E) Hiç hareket etmez"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Moraxella kolonileri besiyeri üzerinde öze yardımıyla bozulmadan kayabilir; bu hockey puck fenomeni olarak bilinir.** Bu özellik tanımlamada kullanılır.",
+"x": {
+"A": "Swarming Proteus'un özelliğidir",
+"B": "Satellit hareketi H.influenzae+S.aureus ilişkisini tanımlar",
+"D": "Spiral hareketi anaerop spiroketlere özgüdür",
+"E": "Moraxella hareketsizdir ama koloniler besiyerinde kayabilir; bu farklı bir özelliktir"
+},
+"p": 14,
+"hl": "Koloniler besiyeri üzerinde öze yardımı ile bozulmadan kayabilir (Hockey Puck)",
+"akilda": "Moraxella koloni=besiyerinde kayar (hockey puck)"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Laktoz kullanan gram negatif çomaklar MacConkey besiyerinde hangi renkte koloni oluşturur?",
+"o": [
+"A) Şeffaf",
+"B) Sarı",
+"C) Pembe",
+"D) Mavi",
+"E) Beyaz"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**MacConkey besiyerinde laktoz fermente eden gram negatif çomaklar nötral kırmızısı indikatörü nedeniyle pembe koloni oluşturur.** Laktoz kullanamayanlar şeffaf koloni oluşturur.",
+"p": 5,
+"hl": "pembe koloni oluştururken",
+"akilda": "MacConkey laktoz(+)=pembe koloni"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "E.coli'nin EMB besiyerindeki ayırt edici özelliği nedir?",
+"o": [
+"A) Şeffaf koloni",
+"B) Mukoid koloni",
+"C) Metalik röfle veren koloni",
+"D) Swarming",
+"E) Sarı koloni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**E.coli EMB besiyerinde metalik röfle veren koloniler oluşturur.** Bu özellik E.coli'yi diğer koliformal bakterilerden ayırt eder.",
+"p": 5,
+"hl": "E.coli metalik röfle veren koloniler oluşturur",
+"akilda": "E.coli EMB=metalik röfle"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Klebsiella'nın kanlı ve EMB besiyerinde ürettiği karakteristik koloni tipi nedir?",
+"o": [
+"A) Metalik röfle",
+"B) Mukoid koloni",
+"C) Swarming",
+"D) Şeffaf",
+"E) Siyah pigmentli"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Klebsiella kanlı ve EMB besiyerinde mukoid koloni yapar.** Bu yoğun kapsülü nedeniyledir.",
+"p": 8,
+"hl": "Klebsiella kanlı ve EMB de ürer, Mukoid koloni yapar",
+"akilda": "Klebsiella=mukoid koloni"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "TSI besiyerinde üst alkali/dip alkali reaksiyon hangi bakteri grubunun özelliğidir?",
+"o": [
+"A) E.coli",
+"B) Klebsiella",
+"C) Salmonella",
+"D) Pseudomonas aeruginosa (non-fermentatif)",
+"E) Citrobacter"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**TSI'de üst alkali/dip alkali: karbonhidrat fermentasyonu yok; non-fermentatif Pseudomonas aeruginosa gibi bakterinin özelliğidir.** Fermentatif bakteriler asit oluşturarak rengi değiştirir.",
+"p": 18,
+"hl": "Karbonhidrat fermantasyonu yok, Fermantatifolmayan Pseudomonas aeruginosagibi bakterinin özelliği",
+"akilda": "TSI üst-alk/dip-alk=fermentasyon yok → P.aeruginosa"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "İndol testini pozitifleştiren enzim ve ürün hangisidir?",
+"o": [
+"A) Üreaz; amonyak",
+"B) Triptofanaz; indol",
+"C) Sitrataz; sitat",
+"D) Deaminaz; pirüvat",
+"E) Laktaz; laktik asit"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**İndol testinde triptofanaz enzimi ile triptofan parçalanarak indol oluşur.** Pozitif sonuçta Kovaks ayıracı ile üstte parlak kırmızı halka gözlenir.",
+"p": 19,
+"hl": "Bakterilerdeki triptofanaz enzimiyle triptofanın parçalanması indol oluşumu",
+"akilda": "indol testi=triptofanaz→indol+kırmızı halka"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Sitrat besiyerinde pozitif sonuçta renk değişimi neden oluşur?",
+"o": [
+"A) Laktoz fermentasyonu nedeniyle",
+"B) Sitrat kullanımında bromtimol mavisi indikatörü renk değiştirir",
+"C) Amonyak açığa çıkması nedeniyle",
+"D) H2S oluşumu nedeniyle",
+"E) pH 4,4'ün altına düşmesi nedeniyle"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Bakteri sitratı kullandığında bromtimol mavisi indikatörü nedeniyle besiyeri maviye döner.** pH yükselir; Klebsiella pneumoniae pozitif örnek.",
+"p": 22,
+"hl": "besiyerinin rengi maviye döner",
+"akilda": "sitrat(+)=bromtimol mavisi→mavi"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "VP testinde pozitif sonuç olarak gözlenen renk nedir?",
+"o": [
+"A) Mavi",
+"B) Sarı",
+"C) Kırmızı",
+"D) Pembe-kırmızı",
+"E) Yeşil"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**VP testinde pembe-kırmızı renk oluşması testin pozitif olduğunu gösterir.** Klebsiella, Enterobacter, Serratia VP pozitif örneklerdir.",
+"p": 21,
+"hl": "pembe-kırmızı renk oluşması testin pozitif olduğunu gösterir",
+"akilda": "VP(+)=pembe-kırmızı renk"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Üre besiyerinde pozitif sonuçta hangi mekanizma renk değişimine neden olur?",
+"o": [
+"A) Laktoz parçalanması→asit",
+"B) Sitrat kullanımı→bazik ortam",
+"C) Üre hidrolizi→amonyak açığa çıkma→pembe renk",
+"D) Glikoz fermentasyonu→asit",
+"E) Triptofan parçalanması→indol"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Üre hidroliz edildiğinde amonyak açığa çıkar; oluşan alkali ortam besiyerini pembeye çevirir.** Klebsiella ve Proteus üreaz pozitif örneklerdir.",
+"p": 24,
+"hl": "açığa çıkan amonyaktan dolayı besiyerinin rengi pembeye döner",
+"akilda": "üreaz(+)=amonyak→pembe renk"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "SIM yarı-katı besiyerinde hareketsiz bir bakteri nasıl görünür?",
+"o": [
+"A) Besiyeri bulanıklaşır",
+"B) Besiyeri tamamen kararır",
+"C) Sadece ekim çizgisi üzerinde üreme olur",
+"D) Besiyeri pembeye döner",
+"E) Besiyeri mavi olur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Hareketsiz bakterilerde SIM besiyerinde yalnızca ekim çizgisi üzerinde üreme olur ve besiyeri bulanıklaşmaz.** Klebsiella ve Shigella hareketsiz örneklerdir.",
+"p": 23,
+"hl": "sadece ekim çizgisinin üzerinde üreme olması ve besiyerinin bulanıklaşmaması bakterinin hareketsiz olduğunu gösterir",
+"akilda": "SIM hareketsiz=sadece ekim çizgisinde üreme"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Moraxella'nın DNaz testinin pozitif olması laboratuvarda hangi cinsten ayırt edilmesini sağlar?",
+"o": [
+"A) E.coli",
+"B) Klebsiella",
+"C) Neisseria",
+"D) Haemophilus",
+"E) Proteus"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Moraxella oksidaz, katalaz ve DNaz testi pozitiftir.** Neisseria ise DNaz negatiftir; bu özellik iki cinsin ayrımında kullanılır.",
+"p": 14,
+"hl": "Oksidaz, katalaz ve DNaz testi pozitiftir",
+"akilda": "Moraxella=DNaz(+); Neisseria=DNaz(-)"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "P.aeruginosa'nın ayırt edici koku özelliği nedir?",
+"o": [
+"A) Sirke kokusu",
+"B) Kükürt kokusu",
+"C) Meyvemsi koku",
+"D) Amonyak kokusu",
+"E) Bal kokusu"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Pseudomonas aeruginosa besiyerinde ürediğinde meyvemsi kokusu ile ayırt edilir.** Bu ek olarak mavi-yeşil pigment üretimiyle birlikte karakteristik tanımlayıcıdır.",
+"p": 25,
+"hl": "Besiyerinde ürediğinde özel (meyvemsi) kokusu ile ayırt edilir",
+"akilda": "P.aeruginosa=meyvemsi koku"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "H.influenzae'nin sadece çikolatamsı agarda üremesinin nedeni nedir?",
+"o": [
+"A) Spor formu çikolatalı ortamı gerektirir",
+"B) X ve V faktörlerine ihtiyaç duyması",
+"C) Kapsülün çikolatamsı bileşenlerle etkileşimi",
+"D) Sıcaklık hassasiyeti",
+"E) Sadece CO2'li ortamda üretilir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**H.influenzae X (hemin) ve V (NAD) faktörüne gereksinim duyar; bu faktörler çikolatamsı agarda ısıyla parçalanmış eritrositlerden sağlanır.** Kanlı agarda mevcut değildir.",
+"p": 26,
+"hl": "Sadece çikolatamsı agarda ürerler. Üremeleri için X ve V faktörüne gerekir",
+"akilda": "H.influenzae sadece çikolata agar=X+V faktör gereksinimi"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Oksidaz testinde pozitiflik için kaç saniye içinde renk değişmesi beklenir?",
+"o": [
+"A) 1-5 sn",
+"B) 5-30 sn",
+"C) 1-2 dakika",
+"D) 5-10 dakika",
+"E) 30-60 sn"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Oksidaz testinde 5-30 saniye içinde mor renk oluşumu testin pozitif olduğunu gösterir.** Tetrametil fenilendiamin hidroksiklorid ayıracı kullanılır.",
+"p": 12,
+"hl": "5-30 sn içinde mor renk oluşumu testin pozitif olduğunu gösterir",
+"akilda": "oksidaz pozitif=5-30 sn içinde mor renk"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Enterobacteriales (Enterobacteriaceae) için hangisi doğrudur?",
+"o": [
+"A) Çoğu oksidaz pozitif, katalaz negatif",
+"B) Katalaz pozitif, çoğu oksidaz negatif",
+"C) Spor oluşturur",
+"D) Zorunlu anaeroplardır",
+"E) Sadece laktoz fermente ederler"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Enterobacteriales; katalaz pozitif, çoğu oksidaz negatiftir.** Bu gram-negatif ailesi glikozu fermente eder ve biyokimyasal testlerle ayrılır.",
+"p": 16,
+"hl": "Katalaz pozitif, çoğu oksidaz negatiftir",
+"akilda": "Enterobacteriales=katalaz(+)+oksidaz(-)"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "TSI besiyerinde 'üst alkali / dip asit' reaksiyon hangi bakterilerin özelliğidir?",
+"o": [
+"A) E.coli",
+"B) Klebsiella",
+"C) Pseudomonas",
+"D) Shigella (glikoz fermente, laktoz fermente değil)",
+"E) Salmonella ile H2S oluşumu"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**TSI üst alkali/dip asit: glikoz fermente olmuş, laktoz veya sukroz fermente olmamış. Shigella gibi laktozu fermente etmeyen bakterilerin özelliğidir.** Siyah yoksa H2S oluşmamış demektir.",
+"p": 18,
+"hl": "Glukozfermanteolmuş, laktoz veya sukrozfermanteolmamış. Shigella türleri gibi laktozu fermanteetmeyen bakterilerin özelliği",
+"akilda": "TSI üst-alk/dip-asit=glikoz(+) laktoz(-) → Shigella"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Gram negatif bakterilerin sınıflandırılmasında Campylobacter spp. hangi şekil grubuna aittir?",
+"o": [
+"A) Düz basil",
+"B) Kok",
+"C) Spiral basil",
+"D) Virgül şeklinde gram negatif basil",
+"E) Kokoid basil"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Campylobacter spp. virgül şeklindeki gram negatif basiller grubundadır.** Vibrio spp. ise oksidaz pozitif fermenter grubundadır.",
+"p": 2,
+"hl": "Virgül şeklindeki gram negatif basiller: Campylobacter spp.",
+"akilda": "Campylobacter=virgül şeklinde GN basil"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "EMB ve MacConkey besiyerlerinin seçicilik sağlayan mekanizması nedir?",
+"o": [
+"A) Beta-laktamaz inhibitörü içermeleri",
+"B) Gram pozitif bakterilerin ve mayaların üremesini engelleyen kimyasallar içermeleri",
+"C) Sadece anaerop üreme sağlamaları",
+"D) Spor oluşumunu inhibe etmeleri",
+"E) Viral ajanları inhibe etmeleri"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**MacConkey agardaki kristal viyole ve safra tuzları ile EMB agardaki eosin ve metilen mavisi gram pozitif bakterilerin ve mayaların üremesine izin vermez.** Bu seçicilik mekanizmasıdır.",
+"p": 4,
+"hl": "gram pozitif bakterilerin ve mayaların üremesine izin vermez",
+"akilda": "MacConkey/EMB seçicilik=GP bakteriler+mayalar üremez"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Salmonella ve Citrobacter'in TSI'de birlikte saptanan ortak özelliği nedir?",
+"o": [
+"A) Her ikisi laktoz fermente eder",
+"B) Her ikisi H2S üretir, laktoz fermente etmez",
+"C) Her ikisi oksidaz pozitiftir",
+"D) Her ikisi maltoz fermente eder",
+"E) Her ikisi VP pozitiftir"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Salmonella ve Citrobacter TSI'de laktoz fermente etmez ve H2S üretir; bu üst alkali/dip asit+siyah görünümü verir.** Bu özellik TSI besiyerinde siyah renk olarak gözlenir.",
+"p": 18,
+"hl": "Laktozu fermanteetmeyen, H S oluşturanSalmonella, Citrobacter gibi bakterilerin özelliği",
+"akilda": "Salmonella+Citrobacter TSI=laktoz(-)+H2S(+)→siyah"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Neisseria spp. için üreme koşulları nelerdir?",
+"o": [
+"A) Rutin kanlı agarda aerop",
+"B) Thayer-Martin veya çikolatamsı agarda %5-10 CO2'li ortamda 37°C'de",
+"C) Mac Conkey agarda anaerop",
+"D) Sadece et buyyonunda",
+"E) EMB agarda anerop ortamda"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Neisseria spp. özel selektif besiyeri olan Thayer-Martin veya çikolatamsı besiyerinde %5-10 CO2'li ortamda 37°C'de 48 saat inkübe edilir.** Normal kanlı agarda üreyemez.",
+"p": 13,
+"hl": "Thayer-Martin besiyeri veya Çikolatalamsı besiyerinde %5-10 CO 'li ortamda, 37oC'de 48 saat inkübe edilir",
+"akilda": "Neisseria üreme=Thayer-Martin/%5-10 CO2/37°C/48 saat"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Enterobacteriales'te biyokimyasal ayrım için kullanılan ornitin dekarboksilaz testinin işlevi nedir?",
+"o": [
+"A) Lipid sentezini gösterir",
+"B) Ornitinin dekarbok sinlayarak putresin oluşturma yeteneğini test eder",
+"C) Spor oluşumunu gösterir",
+"D) Sitokrom C oksidazı test eder",
+"E) Üre hidrolizini test eder"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Ornitin dekarboksilaz testi bakterinin ornitini dekarbok sinlayarak putresin oluşturma yeteneğini araştırır.** Bu biyokimyasal ayrım enterik bakterileri birbirinden ayırt etmede kullanılır.",
+"p": 16,
+"hl": "Ornitin dekarboksilaz testi",
+"akilda": "ornitin dekarboksilaz=ornitin→putresin dönüşümü testi"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "TSI besiyerinde gaz oluşumu nasıl anlaşılır?",
+"o": [
+"A) Besiyeri pembeye döner",
+"B) Besiyeri içinde hava kabarcıkları oluşur ve besiyerini yukarı iter",
+"C) Siyah renkli bir çökelti oluşur",
+"D) Besiyerinin yüzeyi bulanıklaşır",
+"E) Besiyeri maviye döner"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**TSI besiyerinde gaz oluşumu: besiyeri içinde hava kabarcıkları oluşur ve besiyeri yukarı itilir.** E.coli bu özelliği gösteren örnek bir bakteridir.",
+"p": 18,
+"hl": "Gaz oluşumu; besiyeri içinde hava kabarcıkları oluşur, besiyerini yukarı iter. Örn; E.coli",
+"akilda": "TSI gaz=besiyerinde hava kabarcıkları+besiyeri yukarı itilir"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Metil Kırmızısı testini negatif (sarı renk) veren bakteri örnekleri nelerdir?",
+"o": [
+"A) E.coli ve Proteus",
+"B) Klebsiella pneumoniae",
+"C) Shigella ve Salmonella",
+"D) Pseudomonas aeruginosa",
+"E) Haemophilus influenzae"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Klebsiella pneumoniae MR testi negatiftir; besiyerinde sarı renk oluşur.** E.coli ise MR pozitiftir (kırmızı). Bu fark iki organizmayı birbirinden ayırır.",
+"p": 20,
+"hl": "sarı renk oluşması ise negatif olduğunu (Örn; Klebsiella pneumoniae) gösterir",
+"akilda": "MR negatif (sarı)=Klebsiella pneumoniae"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "Proteus'un karakteristik hareket özelliği nedir?",
+"o": [
+"A) Sadece ekim çizgisinde ürer",
+"B) Besiyerinde hockey puck gibi kayar",
+"C) Metalik röfle verir",
+"D) Swarming hareketi gösterir",
+"E) Besiyerini bulanıklaştırmaz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**Proteus kanlı ve EMB besiyerinde ürer ve swarming hareketi gösterir.** Bu hızlı yüzey yayılımı tanıda karakteristik bir özelliktir.",
+"p": 9,
+"hl": "Proteus, kanlı ve EMB de ürer Swarming hareketi",
+"akilda": "Proteus=swarming hareketi"
+},
+{
+"deck": "mb_lab",
+"sec": "practice",
+"stem": "VP testinde acetoin nasıl diasetile dönüşür?",
+"o": [
+"A) Üreaz etkisiyle",
+"B) KOH ve oksijen varlığında oksidasyon ile",
+"C) Sitrat enzimiyle",
+"D) Triptofanaz etkisiyle",
+"E) Alfa-hemolizin etkisiyle"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "**VP testinde acetoin KOH ve oksijen varlığında okside olarak diasetile dönüşür; diasetil alfa naftol ile kırmızı renk oluşturur.** Bu olumlu sonucu gösterir.",
+"p": 21,
+"hl": "Acetoin; KOH ve oksijen varlığında okside olarak diasetil meydana getirir",
+"akilda": "VP mekanizma=acetoin+KOH+O2→diasetil→alfa naftol→kırmızı"
+}
+]

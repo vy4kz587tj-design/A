@@ -1,0 +1,705 @@
+[
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da tesadüfi konaklarda kronik taşıyıcılık var mıdır?",
+  "o": [
+   "Yalnız insanda vardır",
+   "Yalnız köpeklerde vardır",
+   "Gösterilmemiştir",
+   "Her zaman vardır",
+   "Ömür boyu sürer"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Kronik enfeksiyonda bakteri sürekliliği için rezervuar konak şarttır.",
+  "p": 52,
+  "hl": " Tesadüfi konaklarda kronik taşıyıcılık gösterilmemiştir.",
+  "akilda": " Tesadüfi konaklarda kronik taşıyıcılık gösterilmemiştir."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "İnsanda leptospiroz riski hangi durumda artar?",
+  "o": [
+   "Kontamine suyla dinlence aktivitesi ve mesleki hayvan teması",
+   "Aşılama",
+   "Risk artmaz",
+   "Kan nakli",
+   "Hastane yatışı"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Sıcak aylarda aktiviteler yoğunlaşır.",
+  "p": 52,
+  "hl": " İnsan dinlence aktiviteleri sırasında kontamine sularla / mesleği",
+  "akilda": " İnsan dinlence aktiviteleri sırasında kontamine sularla / mesleği"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'un iki fazlı seyri nasıldır?",
+  "o": [
+   "Akut (leptospiremik) faz: ateş-miyalji; immün (gecikmiş) faz: bakteriler organlara, en çok böbreğe geçer",
+   "İlk faz immün fazdır",
+   "Tek fazlıdır",
+   "İkinci fazda kan kültürü pozitiftir",
+   "Fazlar arasında 6 ay vardır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İnkübasyon 1-2 haftadır; ikinci fazda BOS kültürü negatif, idrar testleri pozitiftir.",
+  "p": 53,
+  "hl": " Ateş ve miyalji görülen BAŞLANGIÇ fazı akut (leptospiremik) evre.",
+  "akilda": " Ateş ve miyalji görülen BAŞLANGIÇ fazı akut (leptospiremik) evre."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "VAKA: Leptospiroz şüpheli hastada hastalığın 3. gününde hangi örnekler alınmalıdır?",
+  "o": [
+   "Yalnız deri biyopsisi",
+   "Yalnız idrar",
+   "Yalnız dışkı",
+   "Kan ve BOS kültürü (ilk 10 gün)",
+   "Örnek almaya gerek yok"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İlk haftadan sonra 3 ay boyunca idrar örnekleri alınır.",
+  "p": 53,
+  "hl": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif.",
+  "akilda": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "VAKA: Leptospiroz'un 12. gününde olan hastada hangi örnek pozitif, hangisi negatif beklenir?",
+  "o": [
+   "Kan pozitif, idrar negatif",
+   "İkisi de pozitif",
+   "İkisi de negatif",
+   "İdrar pozitif, BOS kültürü negatif",
+   "Yalnız dışkı pozitif"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İmmün (gecikmiş) fazda bakteriler organlara, en çok böbreğe geçer.",
+  "p": 53,
+  "hl": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif.",
+  "akilda": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "VAKA: Kanalizasyon işçisinde ani ateş, şiddetli baldır ağrısı ve konjonktival kanlanma var; 8. günde kan kültürü alınıyor. Doğru mu?",
+  "o": [
+   "Yanlış; deri biyopsisi gerekir",
+   "Yanlış; dışkı alınır",
+   "Doğru; ilk 10 günde kan ve BOS kültürü alınır",
+   "Yanlış; yalnız idrar alınır",
+   "Kültür hiç alınmaz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İlk haftadan sonra 3 ay boyunca idrar örnekleri **alınır.**",
+  "p": 53,
+  "hl": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif.",
+  "akilda": " Bu dönemde BOS kültürü negatif, idrar testleri pozitif."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "VAKA: Leptospiroz'un 3. haftasındaki hastada sarılık, kreatinin yüksekliği ve kanama var. Tablo ve beklenen mortalite nedir?",
+  "o": [
+   "Weil sendromu; mortalite %10-15",
+   "Aseptik menenjit; mortalite düşük",
+   "Hafif leptospiroz; mortalite %0",
+   "Sepsis; mortalite %50",
+   "Hepatit A; mortalite %1"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İkinci fazdaki hastaların %10'unda ikterik forma ilerler.",
+  "p": 53,
+  "hl": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite",
+  "akilda": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da akut fazın diğer adı nedir?",
+  "o": [
+   "Kronik evre",
+   "Konvalesan evre",
+   "İkterik evre",
+   "Leptospiremik evre",
+   "İmmün evre"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Ateş ve miyalji ile seyreder.",
+  "p": 53,
+  "hl": " Ateş ve miyalji görülen BAŞLANGIÇ fazı akut (leptospiremik) evre.",
+  "akilda": " Ateş ve miyalji görülen BAŞLANGIÇ fazı akut (leptospiremik) evre."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'un MSS tutulumu nasıl seyreder?",
+  "o": [
+   "Hiç görülmez",
+   "Mortalite %50",
+   "Kalıcı felç bırakır",
+   "Sınırlı, genellikle komplikasyonsuz, mortalitesi düşük",
+   "Daima fatal"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Viral aseptik menenjit ile karışabilir.",
+  "p": 53,
+  "hl": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite",
+  "akilda": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'un ikterik olmayan formunun seyri nasıldır?",
+  "o": [
+   "Genellikle fatal değildir",
+   "Kronikleşir",
+   "Kalıcı felç bırakır",
+   "Mortalite %50",
+   "Her zaman fatal"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İkterik formda (Weil) mortalite %10-15'tir.",
+  "p": 53,
+  "hl": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite",
+  "akilda": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'un MSS tutulumunun mortalitesi nasıldır?",
+  "o": [
+   "Düşüktür, genellikle komplikasyonsuzdur",
+   "Her zaman ölümcüldür",
+   "%50'dir",
+   "Çok yüksektir",
+   "%90'dır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Viral aseptik menenjit ile karışabilir.",
+  "p": 53,
+  "hl": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite",
+  "akilda": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'un MSS tutulumunun özelliği nedir?",
+  "o": [
+   "Hiç olmaz",
+   "Sınırlı ve genellikle komplikasyonsuzdur",
+   "Mortalitesi %50",
+   "Kalıcı felç bırakır",
+   "Daima fatal"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Viral aseptik menenjitle karışabilir.",
+  "p": 53,
+  "hl": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite",
+  "akilda": " Leptospiroz MSS’ne sınırlı ve genellikle komplikasyonsuzdur, mortalite"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Weil sendromu hangi hastalarda ve hangi sıklıkta gelişir, mortalitesi nedir?",
+  "o": [
+   "İkinci fazdaki hastaların %10'unda ikterik forma ilerler; mortalite %10-15",
+   "Tüm hastalarda; mortalite %50",
+   "Hiç görülmez",
+   "%1 hastada; mortalite %1",
+   "İlk fazda; mortalite %90"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İç kanama, böbrek hasarı ve sarılığa neden olur.",
+  "p": 54,
+  "hl": " Hastalığın ikinci fazında olan hastaların %10’unda ikterik (sarılık)",
+  "akilda": " Hastalığın ikinci fazında olan hastaların %10’unda ikterik (sarılık)"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da en yaygın semptomlar hangileridir?",
+  "o": [
+   "Belirtisizdir",
+   "Yüksek ateş, baş-kas ağrısı, titreme, bulantı-kusma, sarılık, göz kızarıklığı, karın ağrısı, ishal",
+   "Yalnız eklem ağrısı",
+   "Yalnız döküntü",
+   "Yalnız öksürük"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Semptomların şiddeti hastalığın seyrine göre değişir.",
+  "p": 54,
+  "hl": "bulantısı, kusma, sarılık, göz kızarıklığı, karın ağrısı ve ishal yer alır.",
+  "akilda": "bulantısı, kusma, sarılık, göz kızarıklığı, karın ağrısı ve ishal yer alır."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz tanısında mikroskopinin yeri nedir?",
+  "o": [
+   "İnce olduklarından ışık mikroskobunda görülmez; karanlık alanda duyarlılık düşük; floresan antikor kullanılır",
+   "Mikroskopi altın standarttır",
+   "Gram boyama güvenlidir",
+   "Işık mikroskobunda kolayca görülür",
+   "Gümüşleme en duyarlı yöntemdir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Gram ve gümüşleme boyama yöntemleri güvenli değildir.",
+  "p": 55,
+  "hl": " Karanlık alan mikroskopisinde duyarlılık düşük.",
+  "akilda": " Karanlık alan mikroskopisinde duyarlılık düşük."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da hangi tanı yöntemi güvenli değildir?",
+  "o": [
+   "Hepsi güvenlidir",
+   "MAT",
+   "Gram ve gümüşleme boyama",
+   "PCR",
+   "Kültür"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Karanlık alan mikroskobunun duyarlılığı da düşüktür.",
+  "p": 55,
+  "hl": " Gram ve gümüşleme boyama yöntemleri güvenli değil.",
+  "akilda": " Gram ve gümüşleme boyama yöntemleri güvenli değil."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Borrelia kültürü için hangisi doğrudur?",
+  "o": [
+   "Rutin kullanılır",
+   "Hızlı sonuç verir",
+   "Besiyeri temini güç ve üreme yavaş olduğundan pratik değildir",
+   "Kan kültüründe kolayca ürer",
+   "En duyarlı yöntemdir"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Lyme'da başlangıç deri lezyonları dışındaki örneklerde duyarlılık düşüktür; eritema migrans geliştiğinde deride B. burgdorferi sayısı azalır.",
+  "p": 56,
+  "hl": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş",
+  "akilda": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira kültüründe örnek zamanlaması nasıl olmalıdır?",
+  "o": [
+   "İlk 10 gün kan ve BOS, ilk hafta sonrası 3 ay idrar",
+   "Zamanlama önemsizdir",
+   "İlk gün yalnız dışkı",
+   "Her zaman yalnız idrar",
+   "Her zaman yalnız kan"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Organizma sayısı düşük olduğundan farklı örnekler toplanmalıdır.",
+  "p": 56,
+  "hl": " İlk hafta sonrası 3 ay idrarda bulunur.",
+  "akilda": " İlk hafta sonrası 3 ay idrarda bulunur."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira kültüründe idrar örneği nasıl hazırlanır?",
+  "o": [
+   "Dondurulur",
+   "Asitlendirilir",
+   "Doğrudan ekilir",
+   "Kaynatılır",
+   "pH nötrleştirilir, santrifüjlenir ve sedimentten birkaç damla ekilir"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Özel besiyerlerinde (Fletcher, Tween 80-albümin) yavaş ürer; çoğu kültür 2 haftada pozitifleşir.",
+  "p": 56,
+  "hl": "birkaç damla besiyerine ekilir.",
+  "akilda": "birkaç damla besiyerine ekilir."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira kültüründe hangi besiyerleri kullanılır?",
+  "o": [
+   "Sabouraud",
+   "Löwenstein-Jensen",
+   "MacConkey",
+   "Fletcher, Tween 80-albümin",
+   "Thayer-Martin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Yavaş ürer, çoğu kültür 2 haftada pozitifleşir.",
+  "p": 56,
+  "hl": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş",
+  "akilda": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira kültürü ne zaman pozitifleşir?",
+  "o": [
+   "6 ayda",
+   "6 saatte",
+   "1 günde",
+   "Pozitifleşmez",
+   "Çoğu 2 haftada"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Fletcher ve Tween 80-albümin besiyerinde yavaş ürer.",
+  "p": 56,
+  "hl": "ürer (6-16 s.), Çoğu kültür 2 hf.da pozitifleşir.",
+  "akilda": "ürer (6-16 s.), Çoğu kültür 2 hf.da pozitifleşir."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira hangi besiyerinde ürer?",
+  "o": [
+   "Thayer-Martin",
+   "Löwenstein-Jensen",
+   "Fletcher veya Tween 80-albümin",
+   "MacConkey",
+   "Sabouraud"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Yavaş ürer, çoğu kültür 2 haftada pozitifleşir.",
+  "p": 56,
+  "hl": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş",
+  "akilda": " Özel bsy.de (Ör: Fletcher, Tween 80-albümin) kültürü yapılır. Yavaş"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da PCR'ın yeri nedir?",
+  "o": [
+   "Yalnız idrarda yapılır",
+   "Altın standarttır",
+   "Kültürden daha duyarlı ancak günümüzde yaygın kullanılmaz",
+   "Kültürden daha az duyarlıdır",
+   "Hiç kullanılmaz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Nükleik asit problarıyla yapılan ön çalışmalarda sınırlı başarı elde edilmiştir.",
+  "p": 57,
+  "hl": " Günümüzde bu teknik yaygın kullanılmaz.",
+  "akilda": " Günümüzde bu teknik yaygın kullanılmaz."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz serolojisinde DSÖ referans testi hangisidir?",
+  "o": [
+   "Weil-Felix",
+   "Western Blot",
+   "Mikroskobik aglütinasyon testi (MAT)",
+   "IHA",
+   "ELISA"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Hasta serumundaki antikorların canlı leptospiraları aglütine etme yeteneği ölçülür; canlı organizma kullanıldığı için yalnız referans laboratuvarlarda yapılır.",
+  "p": 58,
+  "hl": " DSÖ referans testi mikroskobik aglutinasyon testi (MAT) kabul etm.",
+  "akilda": " DSÖ referans testi mikroskobik aglutinasyon testi (MAT) kabul etm."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz serolojisinde çapraz reaksiyon hangi hastalıklarla görülebilir?",
+  "o": [
+   "Tüberküloz ve bruselloz",
+   "Tifo ve paratifo",
+   "Kızamık ve kızamıkçık",
+   "Hiçbiriyle",
+   "Sifiliz, tekrarlayan ateş, Lyme ve lejyonellozis"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "IHA, aglütinasyon ve ELISA'nın duyarlılık-özgüllüğü düşüktür, tarama amaçlı kullanılır ve pozitifler MAT/kültürle doğrulanmalıdır.",
+  "p": 58,
+  "hl": " Diğer spiroketlerle oluşan enf.lar (Ör: Sifiliz, tekrarlayan ateş, Lyme)",
+  "akilda": " Diğer spiroketlerle oluşan enf.lar (Ör: Sifiliz, tekrarlayan ateş, Lyme)"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "TUS tarzı: Leptospiroz'da MAT testi neden yalnız referans laboratuvarlarında yapılır?",
+  "o": [
+   "Duyarlılığı düşük olduğu için",
+   "Çok pahalı olduğu için",
+   "Sonuç 6 ay sürdüğü için",
+   "Canlı leptospira kullanılması gerektiği için",
+   "Radyoaktif madde gerektiği için"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "DSÖ referans testidir; antikorların **canlı** leptospiraları aglütine etme yeteneği ölçülür.",
+  "p": 58,
+  "hl": " Canlı organizma kullanıldığı için sadece referans lab.larda yapılır.",
+  "akilda": " Canlı organizma kullanıldığı için sadece referans lab.larda yapılır."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz tanısında MAT'ın üstünlüğü ve kısıtlılığı nedir?",
+  "o": [
+   "Kullanılmaz",
+   "Her laboratuvarda yapılır",
+   "DSÖ referans testidir ancak canlı organizma gerektiğinden yalnız referans laboratuvarlarda yapılır",
+   "Duyarlılığı düşüktür ve terk edilmiştir",
+   "Ucuz ve hızlıdır"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "IHA, aglütinasyon ve ELISA tarama amaçlıdır ve pozitifler MAT/kültürle doğrulanır.",
+  "p": 58,
+  "hl": " Canlı organizma kullanıldığı için sadece referans lab.larda yapılır.",
+  "akilda": " Canlı organizma kullanıldığı için sadece referans lab.larda yapılır."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "MAT testinde neden antijen havuzu kullanılır?",
+  "o": [
+   "Spesifik serotipler saptandığı için",
+   "Test ucuzlasın diye",
+   "Çapraz reaksiyon olsun diye",
+   "Canlı bakteri gerekmesin diye",
+   "Duyarlılık düşsün diye"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Canlı organizma kullanıldığı için yalnız referans laboratuvarlarda yapılır.",
+  "p": 58,
+  "hl": " MAT’ta spesifik serotipler saptandığı için testi uygularken leptospira",
+  "akilda": " MAT’ta spesifik serotipler saptandığı için testi uygularken leptospira"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da hangi laboratuvar yöntemi tarama amaçlı kullanılır?",
+  "o": [
+   "Hiçbiri",
+   "Karanlık alan mikroskobu",
+   "Kültür",
+   "IHA, aglütinasyon ve ELISA",
+   "MAT"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Duyarlılık ve özgüllükleri düşük olduğundan pozitifler MAT veya kültürle doğrulanmalıdır.",
+  "p": 58,
+  "hl": " IHA, aglutinasyon ve ELISA testlerin duyarlık ve özgüllüğü düşük.",
+  "akilda": " IHA, aglutinasyon ve ELISA testlerin duyarlık ve özgüllüğü düşük."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospira için hangisi YANLIŞTIR?",
+  "o": [
+   "Kapsüllüdür",
+   "Sporsuzdur",
+   "Kapsülsüzdür",
+   "Uçları kancalıdır",
+   "Zorunlu aeroptur"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İnce spiral yapıdadır.",
+  "p": 58,
+  "hl": " MAT’ta spesifik serotipler saptandığı için testi uygularken leptospira",
+  "akilda": " MAT’ta spesifik serotipler saptandığı için testi uygularken leptospira"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz serolojisinde hangisiyle çapraz reaksiyon olmaz?",
+  "o": [
+   "Lejyonellozis",
+   "Sifiliz",
+   "Tekrarlayan ateş",
+   "Lyme",
+   "Tüberküloz"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "IHA, aglütinasyon ve ELISA tarama amaçlıdır.",
+  "p": 58,
+  "hl": "ve lejyonellozis ile ÇAPRAZ reaksiyon verebilir.",
+  "akilda": "ve lejyonellozis ile ÇAPRAZ reaksiyon verebilir."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "MAT testinde antijen havuzu niçin kullanılır?",
+  "o": [
+   "Spesifik serotipleri saptamak için",
+   "Maliyeti düşürmek için",
+   "Kullanılmaz",
+   "Hızlandırmak için",
+   "Duyarlılığı azaltmak için"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Canlı leptospira gerektiği için referans laboratuvarda yapılır.",
+  "p": 58,
+  "hl": "antijen havuzu kullanılır.",
+  "akilda": "antijen havuzu kullanılır."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz tedavi ve korunması nasıldır?",
+  "o": [
+   "İkterik değilse fatal değil; tedavide IV antibiyotik, profilakside doksisiklin",
+   "Aşı ile tam korunma sağlanır",
+   "Tedavi gerekmez",
+   "Yalnız oral penisilin",
+   "Eradikasyon kolaydır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Çiftlik ve evcil hayvan aşılamaları ile kemirici kontrolü insana bulaşı azaltır; vahşi ve evcil hayvanlarda yaygın olması nedeniyle eradikasyon zordur.",
+  "p": 59,
+  "hl": " Leptospirozis ikterik olmadığı sürece fatal değil.",
+  "akilda": " Leptospirozis ikterik olmadığı sürece fatal değil."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da korunma ve kontrol önlemleri nelerdir?",
+  "o": [
+   "Doksisiklin profilaksisi, çiftlik-evcil hayvan aşılaması ve kemirici kontrolü",
+   "İnsan aşısı ile eradikasyon",
+   "Vektör ilaçlama",
+   "Önlem yoktur",
+   "Karantina"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Vahşi ve **evcil** hayvanlarda yaygın olduğundan eradikasyon zordur.",
+  "p": 59,
+  "hl": " Çiftlik ve evcil hayvan aşılamaları ve kemirici kontrolü insidans ve",
+  "akilda": " Çiftlik ve evcil hayvan aşılamaları ve kemirici kontrolü insidans ve"
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz profilaksisinde hangi antibiyotik kullanılır?",
+  "o": [
+   "Doksisiklin",
+   "Metronidazol",
+   "Gentamisin",
+   "Vankomisin",
+   "Penisilin"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Tedavide intravenöz antibiyotikler kullanılır.",
+  "p": 59,
+  "hl": " Tedavide intravenöz antibiyotikler, profilakside doksisiklin kullanılır.",
+  "akilda": " Tedavide intravenöz antibiyotikler, profilakside doksisiklin kullanılır."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz'da eradikasyon neden zordur?",
+  "o": [
+   "Antibiyotik direnci",
+   "Aşı olmaması",
+   "Tanı konulamaması",
+   "Bulaşıcı olmaması",
+   "Vahşi ve evcil hayvanlarda yaygın olması"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Çiftlik ve **evcil** hayvan aşılaması ile kemirici kontrolü bulaşı azaltır.",
+  "p": 59,
+  "hl": " Vahşi ve evcil hayvanlarda yaygın olması nedeniyle eradikasyonu ZOR.",
+  "akilda": " Vahşi ve evcil hayvanlarda yaygın olması nedeniyle eradikasyonu ZOR."
+ },
+ {
+  "deck": "mb_borrelia",
+  "sec": "practice",
+  "stem": "Leptospiroz kontrolünde hangisi etkilidir?",
+  "o": [
+   "Hayvan aşılaması ve kemirici kontrolü",
+   "Vektör ilaçlama",
+   "Karantina",
+   "Kontrol mümkün değildir",
+   "İnsan aşılaması"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Yaygınlık nedeniyle eradikasyon zordur.",
+  "p": 59,
+  "hl": " Çiftlik ve evcil hayvan aşılamaları ve kemirici kontrolü insidans ve",
+  "akilda": " Çiftlik ve evcil hayvan aşılamaları ve kemirici kontrolü insidans ve"
+ }
+]
