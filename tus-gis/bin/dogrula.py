@@ -19,7 +19,7 @@ HAKEM1 = os.environ.get("HAKEM1", "gemini-flash-lite-latest")
 HAKEM2 = os.environ.get("HAKEM2", "gemma-4-31b-it")
 RPM = {HAKEM1: 14, HAKEM2: 28}
 PAR = {HAKEM1: 3, HAKEM2: 5}
-BATCH, SURUM = 10, 2
+BATCH, SURUM = 10, 3
 NEG = re.compile(r"değildir|yanlıştır|yoktur|beklenmez|olamaz|hariç|dışında|bulunmaz|görülmez|söylenemez|yanlış olan")
 HEPSI = re.compile(r"^(yukarıdakilerin |bunların )?(hepsi|hiçbiri|tümü|hiçbirisi)( doğrudur| yanlıştır)?\.?$")
 LETTER = re.compile(r"^\s*[A-E]\s*[).:\-]\s*")
@@ -134,8 +134,8 @@ def judge(q, r, ctx=""):
         neg = bool(NEG.search(fold(q["stem"])))
         hedef = "Y" if neg else "D"
         i = "ABCDE".index(q["a"])
-        if s[i] != hedef: return f"doğru şık slaytla teyit edilemedi ({s})"
-        if s.count(hedef) > 1: return f"birden fazla olası doğru şık ({s})"
+        if s[i] != hedef: return f"~hakem çelişkili: doğru şık slaytla teyit edilemedi ({s})"
+        if s.count(hedef) > 1: return f"~hakem çelişkili: birden fazla olası doğru şık ({s})"
         if neg and "?" in s: return f"olumsuz kökte slaytta olmayan şık ({s})"
     k = _tok(r.get("kanit", ""))
     if ctx and (len(k) < 2 or len(k & _tok(ctx)) / len(k) < 0.85):
@@ -182,7 +182,8 @@ def _stage(model, qs, pages, cache, log, no):
         if verdicts is None: continue
         for q, w in zip(part, verdicts):
             if w is None: continue
-            if w: cache[qkey(q)] = {"ok": False, "neden": f"{no}. hakem: {w}", "v": SURUM}
+            if w and not (no == 1 and w.startswith("~")):
+                cache[qkey(q)] = {"ok": False, "neden": f"{no}. hakem: {w.lstrip('~')}", "v": SURUM}
             else: passed.append(q)
     return passed
 
