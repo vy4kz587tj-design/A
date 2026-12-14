@@ -126,6 +126,7 @@ def _rolelines(d, im, ws, s, segs, pad, u):
         for x in (b[0] - pad, b[2] + pad): d.ellipse([x - r, y - r, x + r, y + r], fill=UCOL[k % len(UCOL)])
 
 YUK = ("dır","dir","dur","dür","tır","tir","tur","tür","ır","ir","ur","ür","ar","er","maz","mez","mış","miş","muş","müş","dı","di","du","dü","ti","tı")
+# NOT: _rolelines/RCOL deb2c2d'den beri KULLANILMIYOR; SS ve tam slayt altçizgisini _line4 çizer.
 RCOL = {"ozne": (215, 20, 20), "nesne": (25, 95, 230), "yuklem": (10, 25, 105)}
 
 def _rolelines(d, im, ws, s, segs, pad, u):
@@ -195,23 +196,28 @@ def _roles4(g):
     return [min(n - 1, int(n * ((w["x0"] + w["x1"]) / 2 - x0) / L)) for w in g]
 
 def _line4(d, ws, s, keep=None):
-    """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, boşuksuz sürekli, kalın"""
-    rows = {}
-    for w in ws:
+    """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, kalın; renkler kelime sınırında
+    BİTİŞİK → satır başına kopuksuz tek çizgi (kullanıcı: "alt çizerken birleştirme yapılsın")"""
+    rows = []
+    for w in sorted(ws, key=lambda w: w["bottom"]):
         if w["text"].strip() in ("•", "-", "–", "▪", "►", "▶", "") : continue
         if keep and not keep(w): continue
-        rows.setdefault(round(w["bottom"] / 4), []).append(w)
-    for g in rows.values():
+        # görsel satır = alt kenarı yakın kelimeler (sabit 4 pt kovası bir satırı ikiye bölüp çizgiyi kırıyordu)
+        if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
+        else: rows.append([w])
+    for g in rows:
         g.sort(key=lambda w: w["x0"]); r = _roles4(g)
         h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h))
-        y = max(w["bottom"] for w in g) * s + wd / 2; i = 0
+        y = max(w["bottom"] for w in g) * s + wd / 2
+        yakin = lambda j: g[j + 1]["x0"] - g[j]["x1"] < 6 * (g[j]["bottom"] - g[j]["top"])
+        parca, i = [], 0
         while i < len(g):
             j = i
-            # aynı renk grubunu birleştir; boşluk eşiğini büyüt → kesintisiz çizgi
-            while j + 1 < len(g) and r[j + 1] == r[i] and g[j + 1]["x0"] - g[j]["x1"] < 6 * (g[j]["bottom"] - g[j]["top"]): j += 1
-            x0 = g[i]["x0"] * s - 0.08 * h
-            x1 = g[j]["x1"] * s + 0.08 * h  # her zaman bu grubun sonuna kadar çiz
-            d.line([x0, y, x1, y], fill=UCOL4[r[i]], width=wd); i = j + 1
+            while j + 1 < len(g) and r[j + 1] == r[i] and yakin(j): j += 1
+            parca.append([g[i]["x0"] * s - 0.08 * h, g[j]["x1"] * s + 0.08 * h, r[i], j]); i = j + 1
+        for a, b in zip(parca, parca[1:]):
+            if yakin(a[3]): a[1] = b[0]  # renk değişiminde kelime boşluğu kopukluk bırakmasın
+        for x0, x1, c, _ in parca: d.line([x0, y, x1, y], fill=UCOL4[c], width=wd)
 
 def _bright(im, ov):
     """fosfor: kutu içinde açık arka planı beyazlat, koyu yazıyı koru, sonra sarı ile çarp"""
@@ -223,7 +229,7 @@ def _bright(im, ov):
 def slide_full(deck, p, dpi=220):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f7.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f8.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -245,7 +251,7 @@ def shot(deck, p, hl, dpi=300):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v20".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v21".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, sc
     pw, ph, ws = words(deck)[q - 1]

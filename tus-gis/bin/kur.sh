@@ -20,7 +20,7 @@ for deck in "$@"; do
   [ "$size" -gt $LIM ] && gsz "$pdf" -dPDFSETTINGS=/ebook -dColorImageResolution=150 \
       -dColorImageDownsampleThreshold=1.0 -dDownsampleColorImages=true -dJPEGQ=50 && size=$(stat -c%s "$pdf")
   if [ "$size" -gt 0 ] && [ "$size" -le $LIM ]; then
-    python3 -I bin/degisen.py --kaydet "$deck"; echo "GÜNCEL PDF: tus-gis/$pdf ($((size / 1000000)) MB)"
+    flock .kilit_durum python3 -I bin/degisen.py --kaydet "$deck"; echo "GÜNCEL PDF: tus-gis/$pdf ($((size / 1000000)) MB)"
   else
     echo "⚠️ $deck: PDF kurulamadı ya da 60 MB üstü ($size bayt)"
   fi
