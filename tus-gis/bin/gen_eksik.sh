@@ -22,6 +22,9 @@ print(max(0,200-sum(q.get('sec','full')!='practice' for q in qs)), max(0,150-sum
   sleep 10
 done
 
+echo "▶ İpucu onarımı (doğru şıkkı belirgin uzun sorular, gece başına 300; geçmezse orijinal kalır)..."
+python3 -I bin/onar.py "${DECKS[@]}" --limit 300 2>&1 | tail -1
+
 echo "▶ PDF build (yalnız sorusu değişen desteler)..."
 for deck in $(python3 -I bin/degisen.py "${DECKS[@]}"); do
   pdf="out/SORU_${deck}.pdf"
@@ -42,7 +45,7 @@ done
 cd /home/user/A
 git add tus-gis/qb/ tus-gis/out/
 git diff --cached --name-only | grep -q . && git commit -qm "$(cat <<'MSG'
-Gecelik: ters kontrol + eksik soru üretimi
+Gecelik: ters kontrol + eksik soru üretimi + ipucu onarımı
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_014sq2A51fS3zRwgvtM3DY6E

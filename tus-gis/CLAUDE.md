@@ -24,11 +24,13 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Klon/indirme öncesi `df`; 2 GB altına inme (426 repo klonu diski 723 MB'a düşürmüştü).
 - PDF > 60 MB → gs sıkıştır. Soru sayımı `_part*` + `_bank*` ikisini de kapsar.
 - "Bitti" demeden doğrulama komutunu çalıştır, çıktıyı oku; ajan raporunu dosya/diff ile kontrol et.
-- Doğru şık en uzun olmasın (ipucu); çeldiriciler aynı türden ve benzer uzunlukta.
+- Doğru şık en uzun olmasın (ipucu); çeldiriciler aynı türden ve benzer uzunlukta. Uzun kalanları `onar.py` düzeltir; yeni çeldiricinin kelimelerinin yarısı destede geçmeli (uydurma terim/renk reddedilir).
+- Kota hatasında (429/503) soruyu "denendi/olmadı" diye işaretleme; yalnız gerçek hakem kararı kalıcıdır.
+- Kural değişince haksız elenenleri `geri_al.py` ile geri koy; asla elle silme.
 - Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
 
 ## Komutlar
-`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · gece: `bin/gen_eksik.sh`
+`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · gece: `bin/gen_eksik.sh`
 
 ## Şema
 `deck, sec(full|practice), stem, o[5], a, src, tag, why, x{yanlış}, trap?, p, hl(birebir), akilda`

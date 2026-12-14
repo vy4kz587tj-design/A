@@ -11,7 +11,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def ocr_pages(pdf):
-    import pdf_inspector
+    try:
+        import pdf_inspector
+    except ImportError:   # paket yoksa: sayfa sayısı pdfinfo'dan, OCR kararı yalnız karakter sayısından (<20)
+        from types import SimpleNamespace
+        out = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
+        return SimpleNamespace(page_count=int(re.search(r"Pages:\s+(\d+)", out).group(1)), pdf_type="?"), set()
     c = pdf_inspector.classify_pdf(pdf)
     return c, {i + 1 for i in c.pages_needing_ocr}
 
