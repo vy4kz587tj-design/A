@@ -310,5 +310,113 @@
    "E": "Splenica."
   },
   "_neden": "tekrar soru (Jaccard≥0.62)"
+ },
+ {
+  "deck": "an_arter",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi çift visseral dal değildir?",
+  "o": [
+   "A. phrenica inferior",
+   "A. suprarenalis media",
+   "A. renalis",
+   "A. testicularis",
+   "A. ovarica"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**A. phrenica inferior** — A. phrenica inferior çift parietal daldır.",
+  "p": 6,
+  "hl": "2. Çift olanlar: A. suprarenalis media, a. renalis ve a. testicularis",
+  "akilda": "2. Çift olanlar: A. suprarenalis media, a. renalis ve a. testicularis",
+  "x": {
+   "B": "Çift visseral.",
+   "C": "Çift visseral.",
+   "D": "Çift visseral.",
+   "E": "Çift visseral."
+  },
+  "_neden": "2. hakem: hakem çelişkili: doğru şık slaytla teyit edilemedi (DYYYY)",
+  "_kaynak": "an_arter_part1.json"
+ },
+ {
+  "deck": "an_arter",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi a. hepatica communis sisteminin dalı olarak gösterilmez?",
+  "o": [
+   "A. gastroduodenalis",
+   "A. gastrica posterior",
+   "A. gastrica dextra",
+   "A. hepatica propria",
+   "A. retroduodenalis"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**A. gastrica posterior** — A. gastrica posterior a. lienalis dalıdır.",
+  "p": 11,
+  "hl": "A.gastroduodenalis",
+  "akilda": "A.gastroduodenalis",
+  "x": {
+   "A": "HC dalı.",
+   "C": "HC dalı.",
+   "D": "HC dalı.",
+   "E": "GD dalı."
+  },
+  "_neden": "2. hakem: hakem çelişkili: doğru şık slaytla teyit edilemedi (DYDDD)",
+  "_kaynak": "an_arter_part1.json"
+ },
+ {
+  "deck": "an_arter",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi a. mesenterica superior'un dalı değildir?",
+  "o": [
+   "A. pancreaticoduodenalis inferior",
+   "A. iliocolica",
+   "A. colica sinistra",
+   "A. colica dextra",
+   "A. colica media"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**A. colica sinistra** — A. colica sinistra AMI dalıdır.",
+  "p": 18,
+  "hl": "A.colica dextra A.colica media",
+  "akilda": "A.colica dextra A.colica media",
+  "x": {
+   "A": "AMS dalı.",
+   "B": "AMS dalı.",
+   "D": "AMS dalı.",
+   "E": "AMS dalı."
+  },
+  "_neden": "tekrar soru (Jaccard≥0.62)",
+  "_kaynak": "an_arter_part1.json"
+ },
+ {
+  "deck": "an_arter",
+  "sec": "full",
+  "stem": "A. mesenterica inferior'un beslediği alan hangisidir?",
+  "o": [
+   "Colon transversum sol yarısı, descendens, sigmoideum, rectum üst kısmı",
+   "Jejunum ve ileum",
+   "Caecum ve appendix",
+   "Duodenum",
+   "Mide ve dalak"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Colon transversum sol yarısı, descendens, sigmoideum, rectum üst kısmı** — AMI colon transversum sol yarısı, descendens, sigmoideum ve rectum üst kısmını besler.",
+  "p": 20,
+  "hl": "A. mesenterica inferior: Colon transversum’un sol yarısını, colon",
+  "akilda": "A. mesenterica inferior: Colon transversum’un sol yarısını, colon",
+  "x": {
+   "B": "AMS.",
+   "C": "AMS.",
+   "D": "AMS.",
+   "E": "Truncus."
+  },
+  "_neden": "tekrar soru (Jaccard≥0.62)",
+  "_kaynak": "an_arter_part1.json"
  }
 ]
