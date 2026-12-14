@@ -1,29 +1,29 @@
 #!/bin/bash
-# Eksik full sorular için Gemini + PDF build + push
-set -e
+# Gecelik: eski soruları ters kontrol et (elenenleri çıkar) → eksikleri Gemini'ye yazdır
+# (her yeni soru da ters kontrolden geçer) → değişen destelerin PDF'ini kur → push
 cd "$(dirname "$0")/.."
 
-DECKS=(bk_karb hi_sindirim an_dil an_karaciger an_mide hi_gelisim)
+DECKS=($(ls qb/proto/*_part*.json qb/proto/*_bank*.json 2>/dev/null | sed -E 's#.*/(.*)_(part|bank).*#\1#' | sort -u))
+
+echo "▶ Ters kontrol (eski sorular, gece başına 1500)..."
+python3 -I bin/dogrula.py "${DECKS[@]}" --limit 1500 --red 2>&1 | tail -3
 
 for deck in "${DECKS[@]}"; do
-  python3 -I -c "
+  read nf np < <(python3 -I -c "
 import json,glob
-files=glob.glob('qb/proto/${deck}_part*.json')+glob.glob('qb/proto/${deck}_bank*.json')
-full=sum(1 for f in files for q in json.load(open(f)) if q.get('sec','full')!='practice')
-prac=sum(1 for f in files for q in json.load(open(f)) if q.get('sec')=='practice')
-nf=max(0,200-full); np=max(0,150-prac)
-if nf>0 or np>0:
-    print(f'EKSIK:{deck}:{nf}:{np}')
-" 2>/dev/null | while IFS=: read tag d nf np; do
-    [ "$tag" = "EKSIK" ] || continue
-    echo "▶ $d → +${nf}F +${np}P"
-    python3 -I bin/gensoru.py "$d" --full 200 --practice 150 --batch 10
-    sleep 10
-  done
+fs=glob.glob('qb/proto/${deck}_part*.json')+glob.glob('qb/proto/${deck}_bank*.json')
+qs=[q for f in fs for q in json.load(open(f))]
+print(max(0,200-sum(q.get('sec','full')!='practice' for q in qs)), max(0,150-sum(q.get('sec')=='practice' for q in qs)))")
+  [ "$nf" -gt 0 ] || [ "$np" -gt 0 ] || continue
+  [ -f "slides/${deck}.pdf" ] || continue
+  echo "▶ $deck → +${nf}F +${np}P"
+  python3 -I bin/gensoru.py "$deck" --full 200 --practice 150 --batch 10 2>&1 | tail -3
+  sleep 10
 done
 
-echo "▶ PDF build..."
+echo "▶ PDF build (yalnız sorusu değişen desteler)..."
 for deck in "${DECKS[@]}"; do
+  [ -n "$(git status --porcelain -- "qb/proto/${deck}_"*)" ] || continue
   pdf="out/SORU_${deck}.pdf"
   python3 -I bin/proto.py "$deck" 2>&1 | tail -1
   size=$(stat -c%s "$pdf" 2>/dev/null || echo 0)
@@ -36,11 +36,11 @@ for deck in "${DECKS[@]}"; do
 done
 
 cd /home/user/A
-git add tus-gis/qb/proto/ tus-gis/out/
-git diff --cached --name-only | grep -q . && git commit -m "$(cat <<'MSG'
-Gemini: eksik full soru üretimi (gecelik)
+git add tus-gis/qb/ tus-gis/out/
+git diff --cached --name-only | grep -q . && git commit -qm "$(cat <<'MSG'
+Gecelik: ters kontrol + eksik soru üretimi
 
-Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_014sq2A51fS3zRwgvtM3DY6E
 MSG
 )" && git push -q origin claude/setup-claude-environment-1jh61r || echo "Commit yok"

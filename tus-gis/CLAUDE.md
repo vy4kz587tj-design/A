@@ -4,9 +4,9 @@ Devir notu: `DEVAM.md` (sadece gerekirse oku). Türkçe, izin isteme, they/them,
 ## Slayt gelince (sormadan uygula)
 Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çalıştır:
 1. `cp` → `slides/<deste>.pdf`, deste adını DECKS'e ekle (bin/proto.py).
-2. `slides/txt/<deste>.txt` üret: her sayfa için `=== SLAYT i ===` + `pdftotext -f i -l i` (`-layout` YOK).
+2. `python3 -I bin/metin.py slides/<deste>.pdf <deste>` → `slides/txt/<deste>.txt` (taranmış sayfalar OCR'lı; .pptx/.docx de olur).
 3. Bankada o konunun bölümü varsa: `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"`.
-4. Eksik kalanı tek ajanla yaz (~170 full + ~120 practice), `chk_proto` sorunlu 0 olana kadar.
+4. Eksik kalanı yaz (`bin/gensoru.py` Gemini yazar, ya da tek ajan); HER soru `bin/dogrula.py <deste> --red` kapısından geçmeli (iki kör hakem + kanıt alıntısı; şüpheli = elenir), sonra `chk_proto` sorunlu 0.
 5. `python3 -I bin/proto.py <deste>` → PDF ≤60 MB → SendUserFile ile gönder.
 6. DEVAM.md güncelle, commit + push.
 
@@ -16,8 +16,19 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Arka plan işini yoklama; bildirim gelince bak. Ajan raporu en fazla 3 satır.
 - Cevaplar kısa; tablo/özet sadece istenirse.
 
+## Hata defteri (bunları tekrarlama)
+- Soru PDF'e girmeden `dogrula.py`'den geçer; geçmeyen `qb/_red/` (neden yazılı). Banka soruları yalnız raporlanır.
+- `pdftotext` resim sayfalarını boş verir → slayt metni daima `slides/txt` (metin.py, OCR'lı); 14 deste karışık.
+- `python3 -I` bin/ klasörünü sys.path'e koymaz → bin içi import'tan önce `sys.path.insert`.
+- Gemini: 429'da bekle, günlük kota bitince dur; timeout 300 s; büyük destede sayfa grubunu döndür.
+- Klon/indirme öncesi `df`; 2 GB altına inme (426 repo klonu diski 723 MB'a düşürmüştü).
+- PDF > 60 MB → gs sıkıştır. Soru sayımı `_part*` + `_bank*` ikisini de kapsar.
+- "Bitti" demeden doğrulama komutunu çalıştır, çıktıyı oku; ajan raporunu dosya/diff ile kontrol et.
+- Doğru şık en uzun olmasın (ipucu); çeldiriciler aynı türden ve benzer uzunlukta.
+- Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
+
 ## Komutlar
-`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py`
+`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · gece: `bin/gen_eksik.sh`
 
 ## Şema
 `deck, sec(full|practice), stem, o[5], a, src, tag, why, x{yanlış}, trap?, p, hl(birebir), akilda`

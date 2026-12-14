@@ -7,6 +7,7 @@ Kullanım: python3 -I bin/gensoru.py <deste> [--full N] [--practice N]
 """
 import os, sys, json, glob, re, random, time, textwrap, subprocess, argparse
 import urllib.request, urllib.error
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def _load_key():
@@ -55,10 +56,22 @@ SORU KALİTESİ KURALLARI:
 8. why + x + trap + akilda HEPSİ dolu, uzun, öğretici
 9. "sec":"practice" sorularda stem full sorulardan TAMAMEN FARKLI açıdan
 10. Çıktı: SADECE geçerli JSON dizisi [ {...}, {...}, ... ], başka hiçbir şey yok
+
+SORUYU TERSTEN KUR (her soru bağımsız bir denetçiye yalnız slayt metniyle çözdürülecek; tutmayan atılır):
+11. Önce slayttan tek bir cümle seç (hl), cevabı O cümleden çıkar, sonra kökü yaz.
+12. Çeldiriciler aynı slaytta YANLIŞ olduğu açıkça görülen ya da başka bir yapıya/kavrama ait bilgiler olsun;
+    "kısmen doğru" veya slaytta hiç geçmeyen şık koyma — tek ve kesin doğru şık olmalı.
+13. Doğru şıktaki sayı/oran/isim slayttaki ile birebir aynı olsun; doğru şık diğerlerinden belirgin uzun olmasın.
 """
 
 def slide_text(deck: str) -> dict[int, str]:
-    """Slayt PDF'ten sayfa sayfa metin çıkar."""
+    """Sayfa sayfa slayt metni: önce slides/txt/<deste>.txt (OCR'lu, bin/metin.py), yoksa pdftotext."""
+    txt = os.path.join(ROOT, "slides", "txt", f"{deck}.txt")
+    if os.path.exists(txt):
+        pages = {int(n): t.strip() for n, t in re.findall(r"=== SLAYT (\d+) ===\n(.*?)(?=\n=== SLAYT \d+ ===|\Z)",
+                                                           open(txt, encoding="utf-8").read(), re.S) if t.strip()}
+        if pages:
+            return pages
     pdf = os.path.join(ROOT, "slides", f"{deck}.pdf")
     if not os.path.exists(pdf):
         return {}
@@ -220,6 +233,13 @@ Mevcut sorularla kök tekrarı yapmama dikkat et.
             if stem_key not in done_stems:
                 done_stems.add(stem_key)
                 result.append(q)
+    if result:
+        import dogrula
+        cache = dogrula.load_cache()
+        n0 = len(result)
+        result = dogrula.verify(result, deck, pages, cache, log=lambda s: print(s, file=sys.stderr))
+        dogrula.save_cache(cache)
+        print(f"  🔎 ters kontrol: {len(result)}/{n0} geçti", file=sys.stderr)
     return result
 
 def save_part(qs: list, deck: str, part_no: int):
