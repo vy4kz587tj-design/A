@@ -20,7 +20,7 @@ for deck in "${DECKS[@]}"; do
   # 60MB üzerindeyse sıkıştır
   pdf="out/SORU_${deck}.pdf"
   size=$(stat -c%s "$pdf" 2>/dev/null || echo 0)
-  if [ "$size" -gt 62914560 ]; then
+  if [ "$size" -gt 60000000 ]; then
     echo "  ⚡ Sıkıştırılıyor..."
     gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.5 \
        -dPDFSETTINGS=/ebook -dColorImageResolution=150 \

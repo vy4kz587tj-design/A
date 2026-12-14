@@ -1,5 +1,6 @@
 # GİS soru kitabı
 Devir notu: `DEVAM.md` (sadece gerekirse oku). Türkçe, izin isteme, they/them, her deste ayrı PDF ≤60 MB, sahte soru yok, tek ajan.
+**Birinci amaç: minimum token, sıfır hata.** Kullanıcı prompt yazmaktan yoruldu: "devam et" beklemeden kaldığın yerden sürdür, soru sorma, hata defterini uygula; ajan açma, repo araştırmasını tekrarlama (`export/REPO_TARAMA.md`).
 
 ## Slayt gelince (sormadan uygula)
 Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çalıştır:
@@ -27,6 +28,8 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Doğru şık en uzun olmasın (ipucu); çeldiriciler aynı türden ve benzer uzunlukta. Uzun kalanları `onar.py` düzeltir; yeni çeldiricinin kelimelerinin yarısı destede geçmeli (uydurma terim/renk reddedilir).
 - Kota hatasında (429/503) soruyu "denendi/olmadı" diye işaretleme; yalnız gerçek hakem kararı kalıcıdır.
 - Kural değişince haksız elenenleri `geri_al.py` ile geri koy; asla elle silme.
+- Zamanlanmış görev BU oturuma bağlı olmalı: taze oturumda `.env` (Gemini anahtarı) ve slayt PDF'leri yok (repo herkese açık, slaytlar repoda değil) → iş çalışmaz.
+- Gemini günlük kotası 11:00'de (TR) sıfırlanır; ağır işi o saatten sonra başlat. PDF sınırı 60.000.000 bayt.
 - Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
 
 ## Komutlar

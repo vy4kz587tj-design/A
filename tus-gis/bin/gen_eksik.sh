@@ -30,14 +30,14 @@ for deck in $(python3 -I bin/degisen.py "${DECKS[@]}"); do
   pdf="out/SORU_${deck}.pdf"
   python3 -I bin/proto.py "$deck" 2>&1 | tail -1
   size=$(stat -c%s "$pdf" 2>/dev/null || echo 0)
-  if [ "$size" -gt 62914560 ]; then
+  if [ "$size" -gt 60000000 ]; then
     gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.5 \
        -dPDFSETTINGS=/ebook -dColorImageResolution=150 \
        -dAutoFilterColorImages=false -dColorImageFilter=/DCTEncode -dJPEGQ=50 \
        -sOutputFile="${pdf}.gs" "$pdf" && mv "${pdf}.gs" "$pdf"
   fi
   size=$(stat -c%s "$pdf" 2>/dev/null || echo 0)
-  if [ "$size" -gt 0 ] && [ "$size" -le 62914560 ]; then
+  if [ "$size" -gt 0 ] && [ "$size" -le 60000000 ]; then
     python3 -I bin/degisen.py --kaydet "$deck"; echo "GÜNCEL PDF: tus-gis/$pdf"
   fi
 done
