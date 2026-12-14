@@ -105,7 +105,7 @@ def _pace(model):
 
 
 def call(model, prompt):
-    if model in _dead: raise RuntimeError("günlük kota bitti")
+    if model in _dead or G.kota_bitti(model): raise RuntimeError("günlük kota bitti")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={G.API_KEY}"
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0, "maxOutputTokens": 12000}}).encode()
@@ -119,7 +119,7 @@ def call(model, prompt):
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "ignore")[:600]
             if e.code == 429 and "PerDay" in msg:
-                _dead.add(model); raise RuntimeError("günlük kota bitti")
+                _dead.add(model); G.kota_isaretle(model); raise RuntimeError("günlük kota bitti")
             if e.code in (400, 401, 403, 404): raise RuntimeError(f"HTTP {e.code}")
             time.sleep(20 * (att + 1) if e.code in (429, 503) else 5)
         except Exception:
@@ -188,7 +188,7 @@ def _ask(models, ctx, part, log):
                        for j, q in enumerate(part, 1))
     res = None
     for model in models:
-        if model in _dead: continue
+        if model in _dead or G.kota_bitti(model): continue
         try:
             res = G.parse_json_array(call(model, PROMPT.format(ctx=ctx, qs=qtxt))); break
         except Exception as e:
@@ -241,9 +241,16 @@ def load_cache():
 
 
 def save_cache(c):
-    tmp = CACHE + ".tmp"
-    json.dump(c, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
-    os.replace(tmp, CACHE)
+    """Birleştirerek yaz: aynı anda çalışan başka süreçlerin (denetim, banka, onarım) kararları silinmesin."""
+    import fcntl
+    with open(CACHE + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        try: disk = json.load(open(CACHE, encoding="utf-8"))
+        except Exception: disk = {}
+        for k, v in disk.items(): c.setdefault(k, v)
+        tmp = CACHE + ".tmp"
+        json.dump(c, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+        os.replace(tmp, CACHE)
 
 
 def main():

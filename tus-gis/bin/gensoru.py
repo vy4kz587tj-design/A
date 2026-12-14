@@ -106,12 +106,32 @@ def existing_stems(deck: str, sec: str = "full") -> set[str]:
 WRITERS = [MODEL, "gemini-3-flash-preview", "gemini-flash-latest"]
 
 
+KOTA = os.path.join(ROOT, "qb", "_kota.json")   # günlük kotası biten model → yeniden deneme zamanı (kota 08:00 UTC'de sıfırlanır)
+
+
+def kota_bitti(model):
+    try: return json.load(open(KOTA)).get(model, 0) > time.time()
+    except Exception: return False
+
+
+def kota_isaretle(model):
+    import datetime as dt
+    now = dt.datetime.now(dt.timezone.utc)
+    r = now.replace(hour=8, minute=0, second=0, microsecond=0)
+    if r <= now: r += dt.timedelta(days=1)
+    try: k = json.load(open(KOTA))
+    except Exception: k = {}
+    k[model] = r.timestamp()
+    json.dump(k, open(KOTA, "w"))
+
+
 def call_gemini(prompt: str, retries: int = 2) -> str:
     """Yazar modeli; yanıt vermezse (503/429) sıradaki modele geçer."""
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.7, "maxOutputTokens": 8192}}).encode()
     last = None
     for model in WRITERS:
+        if kota_bitti(model): continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
         for attempt in range(retries):
             try:
@@ -121,6 +141,9 @@ def call_gemini(prompt: str, retries: int = 2) -> str:
                 return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
             except Exception as e:
                 last = e; es = str(e)
+                try: es += e.read().decode(errors="ignore")[:3000]
+                except Exception: pass
+                if "PerDay" in es: kota_isaretle(model); break
                 if "404" in es or "400" in es: break
                 time.sleep(20 * (attempt + 1) if ("429" in es or "503" in es) else 5)
         print(f"  ↪ {model} yanıt vermedi ({str(last)[:40]}), sıradaki model", file=sys.stderr)

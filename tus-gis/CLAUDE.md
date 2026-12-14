@@ -31,10 +31,15 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Zamanlanmış görev BU oturuma bağlı olmalı: taze oturumda `.env` (Gemini anahtarı) ve slayt PDF'leri yok (repo herkese açık, slaytlar repoda değil) → iş çalışmaz.
 - Mikrobiyolojide (mb_) antibiyotik/tedavi/profilaksi sorusu YOK (hoca sormuyor, farmakoloji bu kurulda yok): `dogrula.KONU_DISI` kökte/doğru şıkta yakalar, banka dahil `_red`'e taşır; gensoru kural 14.
 - Gemini günlük kotası 11:00'de (TR) sıfırlanır; ağır işi o saatten sonra başlat. PDF sınırı 60.000.000 bayt.
+- Kotası biten model `qb/_kota.json`'a yazılır, 08:00 UTC'ye kadar denenmez (her destede 429 beklemesi saatler yiyordu).
+- Uzun işi ön planda çalıştırma (araç en çok 10 dk bekler): arka plan (≤2 sa) + betik içi süre bütçesi (gen_eksik: Gemini adımları 85 dk, sonra PDF).
+- PDF kurulumu başarısızsa eski dosya "güncel" sayılmaz (kur.sh mtime kontrolü). SendUserFile'a MUTLAK yol ver.
+- Kullanıcıya teknik değer söylemeden önce kodda doğrula (slayt DPI: ≤60 sayfa 220, ≤85 sayfa 180, üstü 150; SS 300).
+- Aynı dosyaya iki süreç yazmasın: denetim kilidi deste deste alır; hakem kaydı birleştirerek yazılır.
 - Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
 
 ## Komutlar
-`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · gece: `bin/gen_eksik.sh`
+`python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · `bin/banka_deste.py [deste...] [--say] [--limit N]` (çıkmış TUS + banka → slaytta karşılığı olan, kapıdan geçen) · `bin/kur.sh <deste>...` (PDF) · zamanlanmış: `bin/gen_eksik.sh` (03:04 + 12:04)
 
 ## Şema
 `deck, sec(full|practice), stem, o[5], a, src, tag, why, x{yanlış}, trap?, p, hl(birebir), akilda`
