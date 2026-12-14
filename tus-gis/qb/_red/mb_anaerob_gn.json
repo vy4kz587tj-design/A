@@ -1,0 +1,527 @@
+[
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "H. influenzae tedavisinde slaytta sayılan antibiyotikler arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "o": [
+   "Ampisilin",
+   "Kloramfenikol",
+   "Seftriakson",
+   "Sefotaksim",
+   "Metronidazol"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta seçilecek antibiyotikler **ampisilin, kloramfenikol ve 3. kuşak sefalosporinler (seftriakson, sefotaksim)** olarak verilmiştir; metronidazol yoktur.",
+  "x": {
+   "A": "Ampisilin slaytta sayılmıştır; doğru cevap değildir.",
+   "B": "Kloramfenikol slaytta sayılmıştır; doğru cevap değildir.",
+   "C": "Seftriakson slaytta sayılmıştır; doğru cevap değildir.",
+   "D": "Sefotaksim slaytta sayılmıştır; doğru cevap değildir."
+  },
+  "trap": "Metronidazol anaerob tedavisinde kullanılır; bu slaytta Mobiluncus ile ilgili olarak geçer.",
+  "p": 20,
+  "hl": "Seçilecek Antibiyotikler: - Ampisilin - Kloramfenikol",
+  "akilda": "Tedavi: ampisilin, kloramfenikol, 3. kuşak sefalosporin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "H. influenzae tedavisinde slaytta örnek verilen 3. kuşak sefalosporinler hangileridir?",
+  "o": [
+   "Sefazolin ve sefaleksin",
+   "Sefuroksim ve sefaklor",
+   "Seftriakson ve sefotaksim",
+   "Sefepim ve seftobiprol",
+   "Sefoksitin ve sefotetan"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta 3. kuşak sefalosporin örnekleri **seftriakson veya sefotaksim** olarak verilmiştir.",
+  "x": {
+   "A": "Sefazolin/sefaleksin 1. kuşaktır; doğru cevap değildir.",
+   "B": "Sefuroksim/sefaklor 2. kuşaktır; doğru cevap değildir.",
+   "D": "Sefepim 4. kuşaktır ve slaytta geçmez; doğru cevap değildir.",
+   "E": "Sefoksitin/sefotetan sefamisinlerdir ve slaytta geçmez; doğru cevap değildir."
+  },
+  "trap": "Menenjitte BOS'a geçen 3. kuşak sefalosporinler tercih edilir.",
+  "p": 20,
+  "hl": "3. Kuşak Sefalosporinler Seftriakson veya Sefotaksim gibi",
+  "akilda": "3. kuşak: seftriakson, sefotaksim.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Slayta göre H. influenzae enfeksiyonunda tedavi süresi ne kadardır?",
+  "o": [
+   "3 gün",
+   "5 gün",
+   "7 gün",
+   "10 gün",
+   "21 gün"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **10 günlük tedavi** önerilmiştir.",
+  "x": {
+   "A": "3 gün slaytta geçmez; doğru cevap değildir.",
+   "B": "5 gün slaytta geçmez; doğru cevap değildir.",
+   "C": "7 gün slaytta geçmez; doğru cevap değildir.",
+   "E": "21 gün slaytta geçmez; doğru cevap değildir."
+  },
+  "trap": "Tedavi süresi sayısal ayrıntı olarak sorulabilir.",
+  "p": 20,
+  "hl": "10 günlük tedavi.",
+  "akilda": "Tedavi süresi: 10 gün.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "H. influenzae kökenlerinin çoğunda bulunan ve direnç oluşturan enzim hangisidir?",
+  "o": [
+   "Koagülaz",
+   "Katalaz",
+   "Beta-laktamaz",
+   "Hyalüronidaz",
+   "Üreaz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **H. influenzae kökenlerinin çoğunun beta-laktamaz üretebildiği** yazılıdır; bu nedenle ampisilin tek başına güvenilir değildir.",
+  "x": {
+   "A": "Koagülaz S. aureus enzimidir; doğru cevap değildir.",
+   "B": "Katalaz bakterinin tanısal enzimidir, direnç enzimi değildir; doğru cevap değildir.",
+   "D": "Hyalüronidaz yayılma enzimidir ve slaytta geçmez; doğru cevap değildir.",
+   "E": "Üreaz slaytta geçmez; doğru cevap değildir."
+  },
+  "trap": "Beta-laktamaz üretimi ampisilin direncinin nedenidir; HACEK grubunda da bulunur.",
+  "p": 20,
+  "hl": "H. influenza kökenlerinin çoğu Beta-laktamaz üretebilir.",
+  "akilda": "Çoğu köken beta-laktamaz üretir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Beta-laktamaz pozitifliği saptanan bir H. influenzae enfeksiyonunda slayta göre hangi antibiyotik tercih edilir?",
+  "o": [
+   "Penisilin",
+   "Ampisilin",
+   "Amoksisilin",
+   "Seftriakson",
+   "Eritromisin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta beta-laktamaz pozitifliği varsa **seftriaksonun penisilin ve ampisilin yerine seçilebileceği** yazılıdır.",
+  "x": {
+   "A": "Penisilin beta-laktamazla parçalanır; doğru cevap değildir.",
+   "B": "Ampisilin beta-laktamazla parçalanır; doğru cevap değildir.",
+   "C": "Amoksisilin de bir aminopenisilindir ve slaytta önerilmemiştir; doğru cevap değildir.",
+   "E": "Eritromisin bu slaytta Legionella tedavisinde geçer; doğru cevap değildir."
+  },
+  "trap": "Beta-laktamaz varlığında aminopenisilinler terk edilir, 3. kuşak sefalosporine geçilir.",
+  "p": 20,
+  "hl": "Seftriakson, Penisilin ve Ampisilin yerine seçilebilir.",
+  "akilda": "Beta-laktamaz (+): seftriakson.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Pontiac ateşi ile Lejyoner hastalığının bildirim ve tedavi açısından karşılaştırılmasında slayta göre doğru ifade hangisidir?",
+  "o": [
+   "İkisinin de bildirimi zorunludur",
+   "İkisi de tedavi gerektirir",
+   "Pontiac ateşinin sürveyansı zorunlu değildir ve tedavi gerektirmez",
+   "Pontiac ateşinin bildirimi zorunlu, Lejyoner hastalığının değildir",
+   "İkisinin de sürveyansı zorunludur"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta Pontiac ateşi için **sürveyansı zorunlu değildir** ve **tedavi gerektirmez**, Lejyoner hastalığı için bildirimi zorunlu ve tedavi gerektirir denmiştir.",
+  "x": {
+   "A": "Yalnızca Lejyoner hastalığının bildirimi zorunludur; doğru cevap değildir.",
+   "B": "Pontiac ateşi tedavi gerektirmez; doğru cevap değildir.",
+   "D": "Durum tam tersidir; doğru cevap değildir.",
+   "E": "Pontiac ateşinin sürveyansı zorunlu değildir; doğru cevap değildir."
+  },
+  "trap": "Mortalitesi %0 olan Pontiac ateşi bildirim ve tedavi gerektirmez.",
+  "p": 33,
+  "hl": "Sürveyansı zorunlu değildir.",
+  "akilda": "Pontiac: sürveyans/tedavi gerekmez; Lejyoner: bildirim zorunlu.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Ağır pnömonisi olan bir hastada hiponatremi, ishal ve beta laktam antibiyotiklere yanıtsızlık saptanması slayta göre öncelikle hangi etkeni düşündürür?",
+  "o": [
+   "Streptococcus pneumoniae",
+   "Legionella pneumophila",
+   "Haemophilus influenzae",
+   "Pasteurella multocida",
+   "Gardnerella vaginalis"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **hiponatremi, ishal ve beta laktam antibiyotiklere yanıtsızlık** bulgularının uyarıcı olması gerektiği belirtilmiştir; bunlar Lejyoner hastalığının ipuçlarıdır.",
+  "x": {
+   "A": "Pnömokok pnömonisi beta laktamlara yanıt verir; doğru cevap değildir.",
+   "C": "H. influenzae bu bulgu üçlüsü ile tanımlanmamıştır; doğru cevap değildir.",
+   "D": "P. multocida ısırık enfeksiyonu etkenidir; doğru cevap değildir.",
+   "E": "G. vaginalis vajinal flora ile ilişkilidir; doğru cevap değildir."
+  },
+  "trap": "Beta laktam yanıtsızlığı hücre içi yaşayan bakteriyi düşündürür.",
+  "p": 34,
+  "hl": "– Hiponatremi -İshal – Beta laktam antibiyotiklere yanıtsızlık",
+  "akilda": "Hiponatremi + ishal + beta laktam yanıtsızlığı: Legionella.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part2.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Lejyoner hastalığında seçkin (ilk tercih) tedavi slayta göre hangisidir?",
+  "o": [
+   "Ampisilin",
+   "Seftriakson",
+   "Metronidazol",
+   "Eritromisin (+rifampisin)",
+   "Penisilin G"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta makrolid grubundan **eritromisin (+rifampisin)** seçkin tedavi olarak verilmiştir.",
+  "x": {
+   "A": "Ampisilin H. influenzae tedavisinde geçer; doğru cevap değildir.",
+   "B": "Seftriakson bir beta laktamdır; Legionella beta laktamlara yanıtsızdır; doğru cevap değildir.",
+   "C": "Metronidazol anaerob etkinliği olan bir ilaçtır; doğru cevap değildir.",
+   "E": "Penisilin G beta laktamdır ve etkisizdir; doğru cevap değildir."
+  },
+  "trap": "Hücre içi yaşayan bakteride hücre içine giren antibiyotikler (makrolid, kinolon) seçilir.",
+  "p": 38,
+  "hl": "Eritromisin (+rifampisin) seçkin tedavi",
+  "akilda": "Seçkin tedavi: eritromisin (+rifampisin).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part3.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Lejyoner hastalığı tedavisinde makrolidler dışında slaytta belirtilen ilaç grubu hangisidir?",
+  "o": [
+   "Kinolonlar",
+   "Aminoglikozidler",
+   "Glikopeptitler",
+   "Karbapenemler",
+   "Nitrofuranlar"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **kinolonların tedavide kullanılabileceği** belirtilmiştir.",
+  "x": {
+   "B": "Aminoglikozidler slaytta geçmez; doğru cevap değildir.",
+   "C": "Glikopeptitler Gram pozitif etkinlik gösterir; doğru cevap değildir.",
+   "D": "Karbapenemler beta laktam grubundandır ve slaytta yer almaz; doğru cevap değildir.",
+   "E": "Nitrofuranlar idrar yolu enfeksiyonunda kullanılır; doğru cevap değildir."
+  },
+  "trap": "Makrolid ve kinolon: hücre içine geçebilen iki grup.",
+  "p": 38,
+  "hl": "Kinolonlar tedavide kullanılabilir",
+  "akilda": "Alternatif: kinolonlar.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part3.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Pasteurella multocida'nın antibiyotik duyarlılığı ile ilgili slayta göre doğru ifade hangisidir?",
+  "o": [
+   "Penisiline dirençli",
+   "Yalnızca metronidazole duyarlı",
+   "Penisiline duyarlı",
+   "Tüm beta laktamlara dirençli",
+   "Yalnızca aminoglikozide duyarlı"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta P. multocida **penisiline duyarlı Gram negatif basil** olarak tanımlanmıştır.",
+  "x": {
+   "A": "Penisiline duyarlıdır; doğru cevap değildir.",
+   "B": "Metronidazol duyarlılığı slaytta verilmemiştir; doğru cevap değildir.",
+   "D": "Beta laktamlara dirençli değildir; doğru cevap değildir.",
+   "E": "Aminoglikozid duyarlılığı slaytta geçmez; doğru cevap değildir."
+  },
+  "trap": "Gram negatif olmasına rağmen penisiline duyarlıdır; bu ayırt edici bir ayrıntıdır.",
+  "p": 41,
+  "hl": "Penisiline duyarlı Gram negatif basil",
+  "akilda": "Penisiline duyarlı GN basil.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part3.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "HACEK grubu bakterilerin üreme hızı ve ek özellikleri slayta göre hangisidir?",
+  "o": [
+   "Hızlı ürerler ve beta laktamaz yapmazlar",
+   "Çok yavaş ürerler (%5-10 CO2) ve beta laktamaz enzimleri vardır",
+   "Hızlı ürerler ve kapsül yaparlar",
+   "Çok yavaş ürerler ve spor yaparlar",
+   "Üremeleri için hücre kültürü gerekir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta HACEK üyelerinin **çok yavaş ürediği (%5-10 CO2)** ve **beta laktamaz enzimleri olduğu** yazılıdır.",
+  "x": {
+   "A": "Beta laktamaz enzimleri vardır; doğru cevap değildir.",
+   "C": "Üremeleri yavaştır; doğru cevap değildir.",
+   "D": "Spor yapma özelliği verilmemiştir; doğru cevap değildir.",
+   "E": "Hücre kültürü zorunluluğu yoktur; doğru cevap değildir."
+  },
+  "trap": "Beta laktamaz varlığı tedavi seçiminde önemlidir; H. influenzae için de geçerlidir.",
+  "p": 50,
+  "hl": "Çok yavaş ürerler (5-10% CO )",
+  "akilda": "Çok yavaş ürer (%5-10 CO2), beta laktamaz (+).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part3.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "full",
+  "stem": "Mobiluncus'un tedavi açısından slaytta belirtilen özelliği hangisidir?",
+  "o": [
+   "Metronidazole duyarlıdır",
+   "Metronidazole dirençlidir",
+   "Penisiline dirençlidir",
+   "Eritromisine dirençlidir",
+   "Tüm antibiyotiklere duyarlıdır"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta Mobiluncus'un **metronidazole dirençli** olduğu belirtilmiştir; bu, bakteriyel vaginoziste tedavi başarısızlığını açıklayabilir.",
+  "x": {
+   "A": "Dirençlidir; doğru cevap değildir.",
+   "C": "Penisilin direnci slaytta belirtilmemiştir; doğru cevap değildir.",
+   "D": "Eritromisin direnci slaytta belirtilmemiştir; doğru cevap değildir.",
+   "E": "Metronidazole dirençlidir; doğru cevap değildir."
+  },
+  "trap": "Anaerob olmasına karşın metronidazole dirençli olması beklenmeyen bir ayrıntıdır.",
+  "p": 54,
+  "hl": "Bakteriyel vajinozis etkeni • Metronidazole dirençli",
+  "akilda": "Mobiluncus: metronidazole dirençli.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part3.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "H. influenzae enfeksiyonunda slaytta önerilen tedavi süresi hangisidir?",
+  "o": [
+   "5 gün",
+   "7 gün",
+   "10 gün",
+   "14 gün",
+   "30 gün"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **10 günlük tedavi** önerilmiştir.",
+  "p": 20,
+  "hl": "10 günlük tedavi.",
+  "akilda": "10 gün tedavi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part4.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "H. influenzae kökenlerinin çoğunda hangi direnç mekanizması bulunur?",
+  "o": [
+   "Beta-laktamaz üretimi",
+   "Efluks pompası",
+   "Porin kaybı",
+   "Ribozomal metilasyon",
+   "D-ala-D-lak değişimi"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta kökenlerin çoğunun **beta-laktamaz üretebildiği** yazılıdır.",
+  "p": 20,
+  "hl": "H. influenza kökenlerinin çoğu Beta-laktamaz üretebilir.",
+  "akilda": "Çoğu köken beta-laktamaz (+).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part4.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Slaytta H. influenzae tedavisi için sayılan antibiyotiklerden biri hangisidir?",
+  "o": [
+   "Vankomisin",
+   "Kloramfenikol",
+   "Metronidazol",
+   "Nitrofurantoin",
+   "İzoniyazid"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta seçilecek antibiyotikler arasında **kloramfenikol** sayılmıştır.",
+  "p": 20,
+  "hl": "- Kloramfenikol",
+  "akilda": "Kloramfenikol tedavide sayılır.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part4.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Pontiac ateşinin tedavisi ile ilgili slayta göre doğru ifade hangisidir?",
+  "o": [
+   "Mutlaka makrolid verilir",
+   "Tedavi gerektirmez",
+   "Mutlaka kinolon verilir",
+   "Beta laktam verilir",
+   "Rifampisin tek başına verilir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta Pontiac ateşinin **tedavi gerektirmediği** yazılıdır.",
+  "p": 33,
+  "hl": "Tedavi gerektirmez.",
+  "akilda": "Pontiac: tedavi gerektirmez.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Lejyoner hastalığında eritromisinle birlikte verilebilen ilaç slayta göre hangisidir?",
+  "o": [
+   "Metronidazol",
+   "Ampisilin",
+   "Rifampisin",
+   "Gentamisin",
+   "Vankomisin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **eritromisin (+rifampisin)** seçkin tedavi olarak verilmiştir.",
+  "p": 38,
+  "hl": "Eritromisin (+rifampisin) seçkin tedavi",
+  "akilda": "Eritromisin + rifampisin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Lejyoner hastalığı tedavisinde kullanılabilen alternatif grup hangisidir?",
+  "o": [
+   "Sefalosporinler",
+   "Penisilinler",
+   "Kinolonlar",
+   "Karbapenemler",
+   "Glikopeptitler"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta **kinolonların tedavide kullanılabileceği** belirtilmiştir.",
+  "p": 38,
+  "hl": "• Kinolonlar tedavide kullanılabilir",
+  "akilda": "Alternatif: kinolon.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Pasteurella multocida hangi antibiyotiğe duyarlıdır?",
+  "o": [
+   "İzoniyazid",
+   "Metronidazol",
+   "Nitrofurantoin",
+   "Penisilin",
+   "Hiçbiri"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta bakteri **penisiline duyarlı Gram negatif basil** olarak tanımlanmıştır.",
+  "p": 41,
+  "hl": "• Penisiline duyarlı Gram negatif basil",
+  "akilda": "Penisiline duyarlı.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "HACEK grubu bakterilerde bulunan direnç enzimi hangisidir?",
+  "o": [
+   "Koagülaz",
+   "Katalaz",
+   "Oksidaz",
+   "Üreaz",
+   "Beta laktamaz"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta HACEK üyelerinde **beta laktamaz enzimleri** bulunduğu yazılıdır.",
+  "p": 50,
+  "hl": "• Beta laktamaz enzimleri var",
+  "akilda": "Beta laktamaz (+).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ },
+ {
+  "deck": "mb_anaerob_gn",
+  "sec": "practice",
+  "stem": "Mobiluncus'un metronidazole duyarlılığı slayta göre nasıldır?",
+  "o": [
+   "Dirençlidir",
+   "Duyarlıdır",
+   "Orta duyarlıdır",
+   "Yalnızca yüksek dozda duyarlıdır",
+   "Bilinmemektedir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slaytta Mobiluncus'un **metronidazole dirençli** olduğu yazılıdır.",
+  "p": 54,
+  "hl": "• Metronidazole dirençli",
+  "akilda": "Metronidazole dirençli.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerob_gn_part5.json"
+ }
+]

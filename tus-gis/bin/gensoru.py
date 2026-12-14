@@ -62,6 +62,7 @@ SORUYU TERSTEN KUR (her soru bağımsız bir denetçiye yalnız slayt metniyle �
 12. Çeldiriciler aynı slaytta YANLIŞ olduğu açıkça görülen ya da başka bir yapıya/kavrama ait bilgiler olsun;
     "kısmen doğru" veya slaytta hiç geçmeyen şık koyma — tek ve kesin doğru şık olmalı.
 13. Doğru şıktaki sayı/oran/isim slayttaki ile birebir aynı olsun; doğru şık diğerlerinden belirgin uzun olmasın.
+14. Mikrobiyoloji (mb_) destelerinde antibiyotik, tedavi, ilaç, profilaksi, antibiyogram sorusu YAZMA; slayttaki tedavi bölümlerini atla (bu kurulda sorulmuyor).
 """
 
 def slide_text(deck: str) -> dict[int, str]:

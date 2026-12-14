@@ -522,32 +522,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "Tetanoz tedavisinde aşağıdakilerden hangisi KULLANILMAZ?",
-    "o": [
-      "A) Yaranın debridmanı",
-      "B) Pasif immünizasyon (THIG)",
-      "C) Metronidazol",
-      "D) Toksoid aşı",
-      "E) Kortikosteroid"
-    ],
-    "a": "E",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Kortikosteroid tetanoz tedavisinde kullanılmaz.** Tedavi yaranın debridmanı, THIG, antibiyotik (metronidazol) ve toksoid aşıyı kapsar.",
-    "trap": "Kortikosteroid tetanoz tedavisinde yer almaz.",
-    "p": 20,
-    "hl": "Antibiyotik kullanımı (metronidazol)",
-    "akilda": "Tetanoz tedavi: debridman + THIG + metronidazol + aşı",
-    "x": {
-      "A": "Yara debridmanı standart tedavidir.",
-      "B": "THIG pasif immünizasyon için kullanılır.",
-      "C": "Metronidazol antibiyotik tedavisinde kullanılır.",
-      "D": "Toksoid aşı aktif immünizasyon için kullanılır."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "C. perfringens kültürde nasıl ürer?",
     "o": [
       "A) Çok yavaş ürer",
@@ -990,32 +964,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "C. perfringens besin zehirlenmesinde antibiyotik önerilir mi?",
-    "o": [
-      "A) Evet, her durumda önerilir",
-      "B) Yalnızca ağır vakalarda önerilir",
-      "C) Önerilmez; kendiliğinden iyileşir",
-      "D) Yalnızca çocuklarda önerilir",
-      "E) Yalnızca yetişkinlerde önerilir"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Gıda zehirlenmesinde semptomatik tedavi uygulanır; antibiyotik önerilmez** çünkü bu tür gıda zehirlenmeleri kendiliğinden iyileşir.",
-    "trap": "C. perfringens besin zehirlenmesi kendiliğinden iyileşir → antibiyotik gerekmez.",
-    "p": 39,
-    "hl": "antibiyotik önerilmez çünkü bu tür gıda zehirlenmeleri kendiliğinden iyileşir",
-    "akilda": "C. perfringens gıda zehir.: antibiyotik YOK",
-    "x": {
-      "A": "Antibiyotik önerilmez.",
-      "B": "Ağır vakalarda da antibiyotik rutin değil.",
-      "D": "Çocuklar için de aynı kural.",
-      "E": "Yetişkinler için de aynı kural."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "Nekrotizan enterit (pig-bel) hangi C. perfringens tipi tarafından oluşturulur?",
     "o": [
       "A) Tip A",
@@ -1224,32 +1172,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "Botulizm tedavisinde trivalan antitoksin hangi toksin tiplerine karşı kullanılır?",
-    "o": [
-      "A) A, B ve C",
-      "B) A, B ve D",
-      "C) A, B ve E",
-      "D) B, D ve F",
-      "E) C, D ve G"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Toksin A, B ve E'ye karşı trivalan botulinum antitoksin kullanılır.** Kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir.",
-    "trap": "Trivalan antitoksin: A, B ve E tiplerine karşı.",
-    "p": 49,
-    "hl": "Toksin A, B ve E'ye karşı trivalan botulinum antitoksin kullanımı",
-    "akilda": "Botulizm antitoksin: A, B, E (trivalan)",
-    "x": {
-      "A": "Tip C insan hastalığı için önemli değildir.",
-      "B": "Tip D insan hastalığı için önemli değildir.",
-      "D": "Bu kombinasyon doğru değildir.",
-      "E": "Bu kombinasyon doğru değildir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "C. difficile iki toksini nelerdir?",
     "o": [
       "A) Alfa toksin ve beta toksin",
@@ -1302,32 +1224,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "C. difficile'ye bağlı hastalık riskini artıran antibiyotikler hangileridir?",
-    "o": [
-      "A) Metronidazol ve vankomisin",
-      "B) Penisilin ve ampisilin",
-      "C) Klindamisin, sefalosporinler ve florokinolonlar",
-      "D) Tetrasiklinler ve kloramfenikol",
-      "E) Aminoglikozidler ve polimiksinler"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Klindamisin, sefalosporinler ve florokinolon antibiyotiklerine direnç bakterinin bağırsak florasında daha çok üremesine yol açar.** Bu antibiyotikler hastalık riskini artırır.",
-    "trap": "Risk AB: klindamisin, sefalosporin, florokinolon. Tedavi AB: metronidazol, vankomisin.",
-    "p": 53,
-    "hl": "Klindamisin, sefalosporinler ve florokinolon antibiyotiklerine direnç",
-    "akilda": "C. difficile risk AB: klindamisin, sefalosporin, florokinolon",
-    "x": {
-      "A": "Metronidazol ve vankomisin C. difficile TEDAVİSİNDE kullanılır.",
-      "B": "Penisilin ve ampisilin birincil risk faktörü değil.",
-      "D": "Tetrasiklinler ve kloramfenikol birincil risk değil.",
-      "E": "Aminoglikozidler ve polimiksinler birincil risk değil."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "Pseudomembranöz kolitte kolonoskopide ne görülür?",
     "o": [
       "A) Normal mukoza",
@@ -1375,32 +1271,6 @@
       "C": "MacConkey agar Gram-negatif bakteriler için kullanılır.",
       "D": "Çikolata agar Haemophilus/Neisseria için kullanılır.",
       "E": "Thayer-Martin agar gonore tanısında kullanılır."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "C. difficile tedavisinde neden relaps sıktır?",
-    "o": [
-      "A) Antibiyotikler etkisizdir",
-      "B) Toksin üretimi durmaz",
-      "C) Antibiyotikler spor formlarını öldürmez",
-      "D) Hastalar immünite geliştirir",
-      "E) Tedavi süresi kısadır"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Antibiyotikler spor formları öldürmediği için relaps sıktır.** Spor formları bağırsakta kalarak tekrar vejetatif forma dönebilir.",
-    "trap": "C. difficile relapsu: antibiyotikler sporu öldüremez.",
-    "p": 58,
-    "hl": "Antibiyotikler spor formları öldürmediği için relaps sıktır",
-    "akilda": "C. difficile relaps: antibiyotik sporu öldürmez",
-    "x": {
-      "A": "Antibiyotikler etkili ancak sporları öldürmez.",
-      "B": "Toksin üretimi durur ama sporlar hayatta kalır.",
-      "D": "İmmünite gelişmesi relapsa katkı sağlamaz.",
-      "E": "Tedavi süresi relapsa tek neden değildir."
     }
   },
   {

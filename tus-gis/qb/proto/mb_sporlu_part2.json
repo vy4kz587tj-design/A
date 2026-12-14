@@ -340,32 +340,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "Botulizm tedavisinde mortaliteyi azaltan birincil önlem hangisidir?",
-    "o": [
-      "A) Antitoksin uygulaması",
-      "B) Antibiyotik tedavisi",
-      "C) Ventilasyon desteği",
-      "D) Cerrahi debridman",
-      "E) İmmünoglobulin tedavisi"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Ventilasyon desteği mortaliteyi azaltır.** Botulizmde ölümün en sık nedeni solunum kaslarının flask felcidir.",
-    "trap": "Botulizm: ventilasyon desteği mortaliteyi azaltır.",
-    "p": 49,
-    "hl": "Ventilasyon desteği mortaliteyi azaltır",
-    "akilda": "Botulizm: ventilasyon desteği önce gelir",
-    "x": {
-      "A": "Antitoksin yararlıdır ama ventilasyon desteği önceliklidir.",
-      "B": "Antibiyotik tedavisi destekleyici role sahiptir.",
-      "D": "Cerrahi debridman yara botulizmi için gereklidir.",
-      "E": "İmmünoglobulin antitoksin ile benzer etkilidir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "Botulizm sonrası immünite oluşur mu?",
     "o": [
       "A) Güçlü immünite oluşur",
@@ -522,32 +496,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "Botulizm tedavisinde gastrik lavaj ve metronidazol/penisilin hangi amaçla kullanılır?",
-    "o": [
-      "A) Toksin üretimini durdurmak",
-      "B) GİS kanaldan mikroorganizmanın eliminasyonu",
-      "C) Kas spazmını kesmek",
-      "D) Nörotoksin etkisini geri döndürmek",
-      "E) Bağışıklık güçlendirmek"
-    ],
-    "a": "B",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Gastrik lavaj ve metronidazol/penisilin kullanımı ile GİS kanaldan mikroorganizmanın eliminasyonu sağlanır.** Bu tedavi toksin emilimini azaltmaya yardımcı olur.",
-    "trap": "Gastrik lavaj + antibiyotik → GİS'ten bakteri eliminasyonu.",
-    "p": 49,
-    "hl": "Gastrik lavaj, metronidazol / penisilin tedavisinin uygun",
-    "akilda": "Botulizm: gastrik lavaj + antibiyotik → GİS eliminasyon",
-    "x": {
-      "A": "Toksin üretimi durdurulmaya çalışılsa da toksin zaten emilmiş olabilir.",
-      "C": "Kas spazmı botulizmde görülmez (flask felç vardır).",
-      "D": "Nörotoksin proteinlere geri dönüşümsüz bağlanmıştır.",
-      "E": "Bağışıklık güçlendirmek birincil amaç değildir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "C. difficile tanısında hangi yöntemler kullanılır?",
     "o": [
       "A) Yalnızca kültür",
@@ -595,32 +543,6 @@
       "B": "%20 yanlıştır.",
       "D": "%10 yanlıştır.",
       "E": "Sağlıklı bireylerde düşük oranda kolonize olabilir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "C. difficile akut diyaresi antibiyotik başlangıcından kaç gün sonra gelişir?",
-    "o": [
-      "A) 1-2 gün",
-      "B) 2-3 gün",
-      "C) 5-10 gün",
-      "D) 15-20 gün",
-      "E) 1 ay sonra"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Akut diyare antibiyotik tedavi başlangıcından 5-10 gün sonra gelişir.** Klinik tablo basit ishalden ölümcül psödomembranöz enterokolite kadar değişebilir.",
-    "trap": "C. difficile diyaresi: antibiyotik başlangıcından 5-10 gün sonra.",
-    "p": 56,
-    "hl": "Akut diyare, antibiyotik tedavi başlangıcından 5-10 gün sonra gelişir",
-    "akilda": "C. difficile diyaresi: AB başlangıcından 5-10 gün sonra",
-    "x": {
-      "A": "1-2 gün çok kısa.",
-      "B": "2-3 gün çok kısa.",
-      "D": "15-20 gün yanlıştır.",
-      "E": "1 ay çok geç."
     }
   },
   {
@@ -704,32 +626,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "C. difficile kolestiramin tedavisinin mekanizması nedir?",
-    "o": [
-      "A) Bakteri hücre duvarını parçalar",
-      "B) Spor germimasyonunu engeller",
-      "C) Toksini bağlayarak etkisiz kılar",
-      "D) Bağırsak mikrobiyotasını artırır",
-      "E) Antibiyotik direncini kırar"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Kolestiramin toksini bağlayarak etkili olur ve C. difficile tedavisine katkı sağlar.** Probiyotikler (Lactobacillus, Bifidobacterium) ile birlikte kullanılabilir.",
-    "trap": "Kolestiramin = toksin bağlama.",
-    "p": 58,
-    "hl": "kolestiramin ve probiyotikler (Lactobacillus, Bifidobacterium) faydalıdır",
-    "akilda": "Kolestiramin: toksini bağlar",
-    "x": {
-      "A": "Bakteri hücre duvarını parçalamaz.",
-      "B": "Spor germinasyonunu engelleme birincil mekanizma değil.",
-      "D": "Mikrobiyota artırma kolestiramin mekanizması değildir.",
-      "E": "Antibiyotik direnci ile ilgisi yoktur."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "Alfa toksin hangi klinik etkilere yol açar?",
     "o": [
       "A) Yalnızca hemoliz",
@@ -777,32 +673,6 @@
       "B": "Hücre duvarı bileşimi serotipleme ölçütü değildir.",
       "D": "Flagella özellikleri serotipleme ölçütü değildir.",
       "E": "Kapsül antijenleri serotipleme ölçütü değildir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "Gazlı gangren tedavisinde ampütasyon ne zaman gereklidir?",
-    "o": [
-      "A) Her vakada",
-      "B) Yalnızca çocuklarda",
-      "C) Şiddetli, hızla ilerleyen enfeksiyonlarda debridman yetmediğinde",
-      "D) Yalnızca diyabetlilerde",
-      "E) Hiçbir zaman gerekmez"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Şiddetli enfeksiyonlar cerrahi debridman, ampütasyon ve yüksek doz penisilin + klindamisin tedavisi gerektirir.** Hızla ilerleyen doku nekrozunda ampütasyon hayat kurtarabilir.",
-    "trap": "Şiddetli gazlı gangren: debridman + gerekirse ampütasyon + penisilin+klindamisin.",
-    "p": 39,
-    "hl": "Şiddetli enf.lar cerrahi debridman / ampütasyon ve yüksek doz",
-    "akilda": "Şiddetli gazlı gangren: debridman+ampütasyon+penisilin+klindamisin",
-    "x": {
-      "A": "Her vakada ampütasyon gerekmez.",
-      "B": "Çocuklara özgü bir kural yoktur.",
-      "D": "Yalnızca diyabetlilere özgü değil.",
-      "E": "Şiddetli vakalarda ampütasyon gerekebilir."
     }
   },
   {
@@ -907,32 +777,6 @@
       "B": "Yedi farklı botulinum toksini (A-G) tanımlanmıştır.",
       "D": "Sporlar toprakta yaygın bulunur.",
       "E": "Toksin bağırsaktan emilerek periferik sinirlere ulaşır."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "Botulizm tedavisinin uzun sürmesinin nedeni nedir?",
-    "o": [
-      "A) Antibiyotiklere direnç",
-      "B) Toksin A, B ve E'ye karşı antitoksin kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir",
-      "C) İmmün sistem baskılanması",
-      "D) Sporların yok edilmesi zordur",
-      "E) Böbrek yetmezliği gelişir"
-    ],
-    "a": "B",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Trivalan botulinum antitoksin kullanımı kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir.** Nöronlara bağlı toksin için antitoksin etkisizdir.",
-    "trap": "Antitoksin: serbest toksin için etkili; bağlı toksin için değil → geç iyileşme.",
-    "p": 49,
-    "hl": "kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir",
-    "akilda": "Botulizm geç iyileşme: antitoksin sadece serbest toksin bağlar",
-    "x": {
-      "A": "Antibiyotik direnci tedavi gecikmesinin nedeni değildir.",
-      "C": "İmmün baskılanma birincil sorun değildir.",
-      "D": "Spor yok etme tedavi gecikmesinin nedeni değildir.",
-      "E": "Böbrek yetmezliği botulizmde birincil değildir."
     }
   },
   {
@@ -1172,58 +1016,6 @@
   {
     "deck": "mb_sporlu",
     "sec": "full",
-    "stem": "Botulizm tedavisinde ventilasyon desteği neden önemlidir?",
-    "o": [
-      "A) Toksini vücuttan uzaklaştırmak için",
-      "B) Solunum kaslarının flask felci nedeniyle solunum yetmezliği gelişebileceğinden",
-      "C) Kardiyak aritmiyi önlemek için",
-      "D) Spor germimasyonunu engellemek için",
-      "E) Antibiyotik etkinliğini artırmak için"
-    ],
-    "a": "B",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Botulinum toksini solunum kaslarında da flask felç yapabildiğinden solunum yetmezliği gelişebilir.** Ventilasyon desteği mortaliteyi azaltır.",
-    "trap": "Botulizm: solunum kası flask felci → ventilasyon desteği şart.",
-    "p": 49,
-    "hl": "Ventilasyon desteği mortaliteyi azaltır",
-    "akilda": "Botulizm: solunum kası felci → ventilasyon desteği",
-    "x": {
-      "A": "Toksini uzaklaştırma için değil; solunum desteği için.",
-      "C": "Kardiyak aritmi botulizmde birincil değildir.",
-      "D": "Spor germinasyonu ile ilgisi yoktur.",
-      "E": "Antibiyotik etkinliği için değil; solunum için."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "Clostridium türlerinin çoğu antibiyotikle tedavisinde hangi antibiyotik etkendir?",
-    "o": [
-      "A) Yalnızca sefalosporinler",
-      "B) Yalnızca florokinolonlar",
-      "C) Metronidazol veya penisilin (türüne göre değişir)",
-      "D) Yalnızca aminoglikozidler",
-      "E) Yalnızca tetrasiklin"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Clostridium enfeksiyonlarında türe göre farklı antibiyotikler kullanılır:** tetanoz için metronidazol, C. perfringens için penisilin+klindamisin, C. difficile için metronidazol ve vankomisin.",
-    "trap": "Clostridium AB: türe göre; tetanoz metronidazol; C. perfingens penisilin+klindamisin.",
-    "p": 20,
-    "hl": "metronidazol",
-    "akilda": "Clostridium antibiyotik: türe göre değişir",
-    "x": {
-      "A": "Sefalosporinler C. difficile riskini artırır.",
-      "B": "Florokinolonlar C. difficile riskini artırır.",
-      "D": "Aminoglikozidler anaerop bakterilere etkisizdir.",
-      "E": "Tetrasiklin birincil seçenek değildir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
     "stem": "Clostridium türlerinin gram boyamadaki sınıflandırmada yeri nedir?",
     "o": [
       "A) Gram-negatif anaerop sporlu basiller",
@@ -1245,32 +1037,6 @@
       "B": "Gram-negatif değil ve aerop değil.",
       "D": "Gram-pozitif doğru ama aerop değil; anaeroptur.",
       "E": "Gram-negatif değil; Gram-pozitiflerdir."
-    }
-  },
-  {
-    "deck": "mb_sporlu",
-    "sec": "full",
-    "stem": "Botulizm tedavisinde gastrik lavaj ne zaman yararlıdır?",
-    "o": [
-      "A) Hastalığın geç döneminde",
-      "B) Yalnızca toksin tipi bilinmiyorsa",
-      "C) Erken dönemde toksin emilimini azaltmak için GİS'ten bakteri ve toksin eliminasyonunda",
-      "D) Sadece bebek botulizminde",
-      "E) Yalnızca yara botulizminde"
-    ],
-    "a": "C",
-    "src": "Komite slaytı",
-    "tag": "slayt",
-    "why": "**Gastrik lavaj erken dönemde GİS'ten mikroorganizmanın eliminasyonu için kullanılır.** Metronidazol/penisilin tedavisi ile kombinasyonu toksini azaltır.",
-    "trap": "Gastrik lavaj: erken → GİS eliminasyon → toksin emilimi azalır.",
-    "p": 49,
-    "hl": "Gastrik lavaj, metronidazol / penisilin tedavisinin uygun",
-    "akilda": "Botulizm: erken gastrik lavaj + antibiyotik → GİS eliminasyon",
-    "x": {
-      "A": "Hastalığın geç döneminde değil; erken dönemde yararlıdır.",
-      "B": "Toksin tipi ne olursa olsun erken eliminasyon yararlıdır.",
-      "D": "Bebek botulizminde kullanımı farklıdır.",
-      "E": "Yalnızca yara botulizmi değil; gıda kaynaklı botulizmde de kullanılır."
     }
   },
   {

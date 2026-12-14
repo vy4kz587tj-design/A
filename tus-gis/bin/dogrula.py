@@ -21,6 +21,15 @@ RPM = {"gemini-flash-lite-latest": 14, "gemini-3.1-flash-lite": 14, "gemini-3-fl
 PAR = {1: 3, 2: 3}
 BATCH, SURUM = 10, 3
 NEG = re.compile(r"değildir|yanlıştır|yoktur|beklenmez|olamaz|hariç|dışında|bulunmaz|görülmez|söylenemez|yanlış olan")
+# Kurulda sorulmayan konular (kullanıcı: "mikrobiyolojide hoca antibiyotik/tedavi sormuyor; farmakoloji bu kurulda yok")
+KONU_DISI = {"mb_": re.compile(
+    r"antibiyo|antimikrob|antifung|antiviral|antitoksin|tedavi|profilaksi|penisilin|sefalospor|sefazolin|seftriakson|"
+    r"sefotaksim|seftazidim|vankomisin|teikoplanin|metronidazol|doksisiklin|tetrasiklin|tigesiklin|makrolid|eritromisin|"
+    r"azitromisin|klaritromisin|kinolon|floksasin|aminoglikozid|gentamisin|amikasin|streptomisin|karbapenem|imipenem|"
+    r"meropenem|kolistin|polimiksin|klindamisin|linezolid|daptomisin|rifampi|izoniazid|kloramfenikol|trimetoprim|"
+    r"sülfametoksazol|sülfonamid|kotrimoksazol|ampisilin|amoksisilin|laktam|metisilin|aztreonam|klavulan|sulbaktam|"
+    r"tazobaktam|fosfomisin|nitrofurantoin|dapson|amfoterisin|flukonazol")}
+KONU_NEDEN = "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)"
 HEPSI = re.compile(r"^(yukarıdakilerin |bunların )?(hepsi|hiçbiri|tümü|hiçbirisi)( doğrudur| yanlıştır)?\.?$")
 LETTER = re.compile(r"^\s*[A-E]\s*[).:\-]\s*")
 _lock, _last, _dead = threading.Lock(), {}, set()
@@ -45,9 +54,25 @@ def uzun_ipucu(q):
     return L[ai] >= 25 and L[ai] == max(L) and L[ai] > 1.5 * (sum(L) - L[ai]) / 4
 
 
+def konu_disi(q, deck=None):
+    """Kök ya da doğru şık konu dışıysa (olumsuz kökte tüm şıklar doğru bilgi taşıdığından hepsine bakılır)."""
+    d = str(deck or q.get("deck", ""))
+    o, a, stem = [str(t) for t in q.get("o", [])], q.get("a"), str(q.get("stem", ""))
+    parts = o if NEG.search(fold(stem)) or a not in list("ABCDE") or len(o) != 5 else [o["ABCDE".index(a)]]
+    return any(d.startswith(pre) and rx.search(fold(" ".join([stem] + parts))) for pre, rx in KONU_DISI.items())
+
+
+def red_ekle(deck, items):
+    os.makedirs(os.path.join(ROOT, "qb", "_red"), exist_ok=True)
+    rf = os.path.join(ROOT, "qb", "_red", f"{deck}.json")
+    old = json.load(open(rf, encoding="utf-8")) if os.path.exists(rf) else []
+    json.dump(old + items, open(rf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def det_check(q, pages):
     """Model çağırmadan kesin hatalar; hl başka sayfadaysa p'yi düzeltir."""
     err = []
+    if konu_disi(q): err.append(KONU_NEDEN)
     o = q.get("o", [])
     if len(o) != 5: err.append("şık!=5")
     if q.get("a") not in list("ABCDE"): err.append("cevap harfi")
@@ -240,6 +265,13 @@ def main():
         qs = json.load(open(fn, encoding="utf-8"))
         if not qs: continue
         deck = qs[0].get("deck") or re.sub(r"_(part|bank).*", "", os.path.basename(fn))
+        dis = [q for q in qs if konu_disi(q, deck)]          # kesin kural: banka dahil her dosyadan çıkar
+        if dis and a.red:
+            red_ekle(deck, [dict(q, _neden=KONU_NEDEN, _kaynak=os.path.basename(fn)) for q in dis])
+            qs = [q for q in qs if not konu_disi(q, deck)]
+            json.dump(qs, open(fn, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        if dis: print(f"✗ {os.path.basename(fn)}: {len(dis)} soru {KONU_NEDEN}{'' if a.red else ' (--red ile çıkar)'}")
+        if not qs: continue
         if not os.path.exists(os.path.join(ROOT, "slides", f"{deck}.pdf")):
             print(f"– {os.path.basename(fn)}: slayt PDF yok, denetlenmedi"); continue
         orig_p = [q.get("p") for q in qs]
@@ -267,11 +299,7 @@ def main():
             is_part = "_part" in os.path.basename(fn)
             drop = bad if is_part else []
             if drop:
-                os.makedirs(os.path.join(ROOT, "qb", "_red"), exist_ok=True)
-                rf = os.path.join(ROOT, "qb", "_red", f"{deck}.json")
-                old = json.load(open(rf, encoding="utf-8")) if os.path.exists(rf) else []
-                old += [dict(q, _neden=why(q), _kaynak=os.path.basename(fn)) for q in drop]
-                json.dump(old, open(rf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                red_ekle(deck, [dict(q, _neden=why(q), _kaynak=os.path.basename(fn)) for q in drop])
             if drop or any(q.get("p") != o for q, o in zip(qs, orig_p)):
                 ids = {id(q) for q in drop}
                 json.dump([q for q in qs if id(q) not in ids], open(fn, "w", encoding="utf-8"),

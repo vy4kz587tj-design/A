@@ -29,6 +29,7 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Kota hatasında (429/503) soruyu "denendi/olmadı" diye işaretleme; yalnız gerçek hakem kararı kalıcıdır.
 - Kural değişince haksız elenenleri `geri_al.py` ile geri koy; asla elle silme.
 - Zamanlanmış görev BU oturuma bağlı olmalı: taze oturumda `.env` (Gemini anahtarı) ve slayt PDF'leri yok (repo herkese açık, slaytlar repoda değil) → iş çalışmaz.
+- Mikrobiyolojide (mb_) antibiyotik/tedavi/profilaksi sorusu YOK (hoca sormuyor, farmakoloji bu kurulda yok): `dogrula.KONU_DISI` kökte/doğru şıkta yakalar, banka dahil `_red`'e taşır; gensoru kural 14.
 - Gemini günlük kotası 11:00'de (TR) sıfırlanır; ağır işi o saatten sonra başlat. PDF sınırı 60.000.000 bayt.
 - Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
 

@@ -1,0 +1,329 @@
+[
+ {
+  "deck": "mb_kucuk",
+  "sec": "full",
+  "stem": "Slayta göre boğmaca tedavisinde seçilecek ilk antibiyotik hangisidir?",
+  "o": [
+   "Penisilin",
+   "Gentamisin",
+   "Streptomisin",
+   "Sefalosporin",
+   "Eritromisin"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: **Seçilecek ilk antibiyotik ERİTROMİSİN'dir**.",
+  "x": {
+   "A": "Slaytta ilk seçenek eritromisindir.",
+   "B": "Gentamisin tularemi tedavisinde verilir.",
+   "C": "Streptomisin tularemide kullanılır.",
+   "D": "Slaytta ilk seçenek eritromisindir."
+  },
+  "p": 45,
+  "hl": "Seçilecek ilk antibiyotik ERİTROMİSİN'dir",
+  "akilda": "Boğmaca ilk tedavi: eritromisin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part1.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin tedavisi ne kadar sürer?",
+  "o": [
+   "3 gün",
+   "24 saat",
+   "6 hafta",
+   "14 gün",
+   "3 ay"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: Eritromisin **14 gün kullanılır**.",
+  "x": {
+   "A": "-",
+   "B": "-",
+   "C": "-",
+   "E": "-"
+  },
+  "p": 45,
+  "hl": "14 gün kullanılır",
+  "akilda": "Boğmaca eritromisin: 14 gün.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part1.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "full",
+  "stem": "Slayta göre tularemi tedavisinde hangi antibiyotikler kullanılır?",
+  "o": [
+   "A) Penisilin ve sefalosporin",
+   "B) Eritromisin ve azitromisin",
+   "C) Gentamisin veya streptomisin",
+   "D) Metronidazol ve kloramfenikol",
+   "E) Trimetoprim-sulfametaksazol"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Tularemi penisilin ve sefalosporinlere dirençlidir; tedavide gentamisin veya streptomisin kullanılır.**",
+  "x": {
+   "A": "Penisilin ve sefalosporinlere direnç vardır; kullanılamaz.",
+   "B": "Eritromisin Bordetella tedavisinde kullanılır; tularemi için slayta göre belirtilmemiştir.",
+   "D": "Metronidazol ve kloramfenikol slayta göre belirtilmemiştir.",
+   "E": "TMP/SMX Burkholderia cepacia ve S. maltophilia için kullanılır."
+  },
+  "trap": "Penisiline dirençli olduğunu hatırlamak önemlidir; aminoglikozidler tercih edilir.",
+  "p": 15,
+  "hl": "Penisilin ve sefalosporinlere dirençlidir",
+  "akilda": "Tularemi: penisiline dirençli, gentamisin/streptomisin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part3.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin tedavisi başlandıktan kaç gün içinde nazofarinksten etken elimine olur?",
+  "o": [
+   "A) 1-2 gün",
+   "B) 3-4 gün",
+   "C) 5-7 gün",
+   "D) 10-14 gün",
+   "E) 3 hafta"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Eritromisin başlandıktan 3-4 gün içinde nazofarinksten etken elimine olmaktadır; tedavi 14 gün uygulanır.**",
+  "p": 45,
+  "hl": "Başlandıktan 3-4 gün içine nazofarinksten etken elimine olmaktadır",
+  "akilda": "Eritromisin: 3-4 gün → nazofarinkste eliminasyon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part3.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "full",
+  "stem": "Slayta göre boğmacada eritromisine ek olarak kullanılabilecek alternatif antibiyotikler hangileridir?",
+  "o": [
+   "A) Penisilin ve amoksisilin",
+   "B) Tetrasiklin ve doksisiklin",
+   "C) Gentamisin ve tobramisin",
+   "D) Azitromisin ve klaritromisin",
+   "E) Vankomisin ve linezolid"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün) ve klaritromisin (15-20 mg/kg/gün, 2 eşit dozda, 5-7 gün) ile trimetoprim-sulfametaksazol diğer seçeneklerdir.**",
+  "x": {
+   "A": "Penisilin ve amoksisilin slayta göre belirtilmemiştir; B. pertussis ampisiline doğal dirençli.",
+   "B": "Tetrasiklin ve doksisiklin slayta göre boğmaca alternatifi olarak belirtilmemiştir.",
+   "C": "Gentamisin ve tobramisin aminoglikozidler; boğmaca için slayta göre belirtilmemiştir.",
+   "E": "Vankomisin ve linezolid Gram pozitif bakteriler için kullanılır."
+  },
+  "trap": "Eritromisin seçilecek ilk ilaçtır; azitro ve klaritromisin makrolid alternatifler.",
+  "p": 45,
+  "hl": "Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün)",
+  "akilda": "Boğmaca alternatif: azitromisin, klaritromisin, TMP/SMX",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part3.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre bruselloz tedavisinde en önemli risk grubu olarak belirtilen laboratuvar çalışanları hangi tehlikeli bakterilerle karşılaştırılmıştır?",
+  "o": [
+   "A) Yalnızca tüberküloz",
+   "B) Kolera ve tifo",
+   "C) Tüberküloz ve şarbon",
+   "D) Kuduz ve tularemi",
+   "E) Sifiliz ve gonore"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Brucella laboratuvar çalışanları için tüberküloz ve şarbondan sonra en tehlikeli bakteridir.**",
+  "p": 32,
+  "hl": "tbc, şarbondan sonra en tehlikeli",
+  "akilda": "Brucella lab tehlikesi: tb + şarbondan sonra 3.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part4.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin kaç gün kullanılır?",
+  "o": [
+   "A) 5 gün",
+   "B) 7 gün",
+   "C) 10 gün",
+   "D) 14 gün",
+   "E) 21 gün"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Seçilecek ilk antibiyotik eritromisindir; 14 gün kullanılır.**",
+  "p": 45,
+  "hl": "14 gün kullanılır",
+  "akilda": "Eritromisin boğmaca: 14 gün",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part4.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "full",
+  "stem": "Slayta göre boğmacada eritromisin direnci için hangisi doğrudur?",
+  "o": [
+   "A) Eritromisin direnci çok yaygındır",
+   "B) Eritromisin direnci orta sıklıkta görülür",
+   "C) Nadiren eritromisin direnci vardır",
+   "D) B. pertussis doğal olarak eritromisine dirençlidir",
+   "E) Eritromisin direnci hiç görülmez"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Nadiren eritromisine direnç vardır; seçilecek ilk antibiyotik eritromisindir.**",
+  "x": {
+   "A": "Çok yaygın değil; nadir.",
+   "B": "Orta sıklık belirtilmemiştir.",
+   "D": "Doğal direnç değil; nadiren kazanılmış direnç.",
+   "E": "'Hiç görülmez' çok kesin; slayt 'nadiren' der."
+  },
+  "trap": "Eritromisin seçilecek ilk ilaçtır çünkü direnç nadir; ancak alternatifler (azitromisin, klaritromisin) de var.",
+  "p": 45,
+  "hl": "Nadiren eritromisine direnç vardır",
+  "akilda": "Eritromisin direnci: nadiren",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part5.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin ile tedavi ne kadar sürer?",
+  "o": [
+   "A) 5 gün",
+   "B) 7 gün",
+   "C) 10 gün",
+   "D) 14 gün",
+   "E) 21 gün"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Seçilecek ilk antibiyotik eritromisindir; 14 gün kullanılır.**",
+  "p": 45,
+  "hl": "14 gün kullanılır",
+  "akilda": "Eritromisin: 14 gün",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part5.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin başlandıktan kaç gün sonra nazofarinksten etken elimine olur?",
+  "o": [
+   "A) 1-2 gün",
+   "B) 3-4 gün",
+   "C) 5-6 gün",
+   "D) 7-8 gün",
+   "E) 10 gün"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Başlandıktan 3-4 gün içinde nazofarinksten etken elimine olmaktadır.**",
+  "p": 45,
+  "hl": "Başlandıktan 3-4 gün içine nazofarinksten etken elimine olmaktadır",
+  "akilda": "Eritromisin → 3-4 gün → nazofarinks temizlenir",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part5.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre tularemi penisilin ve sefalosporinlere nasıl bir direnç profili gösterir?",
+  "o": [
+   "A) Duyarlıdır",
+   "B) Orta düzeyde duyarlıdır",
+   "C) Dirençlidir",
+   "D) Değişken direnç gösterir",
+   "E) Slayta göre belirtilmemiştir"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Penisilin ve sefalosporinlere dirençlidir; tedavide gentamisin veya streptomisin kullanılır.**",
+  "p": 15,
+  "hl": "Penisilin ve sefalosporinlere dirençlidir",
+  "akilda": "Tularemi: penisilin + sefalosporin = dirençli",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part5.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre bruselloz Brucella'nın intrasellüler (hücre içi) olmasının tedaviye yansıması için hangisi doğrudur?",
+  "o": [
+   "A) Dış membranı hedef alan antibiyotikler daha etkili",
+   "B) İntrasellüler patojen olması tedaviyi güçleştirebilir",
+   "C) Hücre içi olduğu için antibiyotik gerekmez",
+   "D) İntrasellüler konum tedaviyi kolaylaştırır",
+   "E) Bu bilgi tedaviyle ilgisizdir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**İntrasellüler patojen olan Brucella hücre içinde saklanarak immün yanıttan ve bazı antibiyotiklerden korunur; bu nedenle kombinasyon tedavisi ve uzun süreli tedavi gerekir.**",
+  "p": 18,
+  "hl": "İntrasellüler (hücre içi)",
+  "akilda": "Brucella intrasellüler → tedavi güç, kombinasyon gerekir",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part6.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin yerine kullanılabilecek alternatif makrolid antibiyotikler hangisidir?",
+  "o": [
+   "A) Vankomisin ve linezolid",
+   "B) Gentamisin ve amikasin",
+   "C) Azitromisin ve klaritromisin",
+   "D) Penisilin G ve amoksisilin",
+   "E) Kloramfenikol ve metronidazol"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün) ve klaritromisin diğer kullanılabilecek antibiyotiklerdir.**",
+  "p": 45,
+  "hl": "Azitromisin (10-12 mg/kg/gün, günde tek doz, 5-7 gün)",
+  "akilda": "Boğmaca alternatif antibiyotik: azitromisin + klaritromisin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part6.json"
+ },
+ {
+  "deck": "mb_kucuk",
+  "sec": "practice",
+  "stem": "Slayta göre boğmacada eritromisin kaç günde nazofarinksten etken elimine eder?",
+  "o": [
+   "A) 1-2 gün",
+   "B) 3-4 gün",
+   "C) 5-7 gün",
+   "D) 10 gün",
+   "E) 14 gün"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**3-4 gün içinde nazofarinksten etken elimine olmaktadır.**",
+  "p": 45,
+  "hl": "Başlandıktan 3-4 gün içine nazofarinksten etken elimine olmaktadır",
+  "akilda": "Eritromisin: 3-4 günde nazofarinks temizlenir",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kucuk_part6.json"
+ }
+]

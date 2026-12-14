@@ -1,0 +1,1187 @@
+[
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 21'e göre P. aeruginosa'nın biyofilm oluşturarak antibiyotik ve immün sistemden korunmasını sağlayan faktör hangisidir?",
+  "o": [
+   "Alginat",
+   "Ekzotoksin A",
+   "Lökosidin",
+   "Enterotoksin",
+   "Elastaz"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 21: **Alginat: biyofilm oluşturarak antibiyotik ve immun sistemden korunma**.",
+  "x": {
+   "B": "Ekzotoksin A protein sentezini inhibe eder.",
+   "C": "Lökosidin nötrofil ve lenfosit fonksiyonlarını inhibe eder.",
+   "D": "Enterotoksin GI aktiviteyi bozar, diyare yapar.",
+   "E": "Elastaz kompleman ve immünglobulinleri parçalar."
+  },
+  "p": 21,
+  "hl": "Alginat: biyofilm oluşturarak antibiyotik ve immun sistemden korunma",
+  "akilda": "Alginat = biyofilm ile korunma.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part1.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 23'e göre P. aeruginosa'nın salgınlara yol açtığı hasta grupları arasında hangisi YOKTUR?",
+  "o": [
+   "Nötropenik hastalar",
+   "Kateteri olan hastalar",
+   "YBÜ hastaları",
+   "Sağlıklı genç sporcular",
+   "Ventilatör tedavisi alanlar"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 23: **nötropenik, kateteri olan YBÜ, ventilatör tedavisi** grupları sayılır.",
+  "x": {
+   "A": "Slaytta sayılır.",
+   "B": "Slaytta sayılır.",
+   "C": "Slaytta sayılır.",
+   "E": "Slaytta sayılır."
+  },
+  "p": 23,
+  "hl": "nötropenik, kateteri olan",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part1.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 29'a göre P. aeruginosa tedavisi ile ilgili önemli bir risk hangisidir?",
+  "o": [
+   "Tedavinin her zaman gereksiz olması",
+   "Tedavi sırasında direnç gelişimi riski",
+   "Antibiyotik direncinin önemsiz olması",
+   "Hiç antibiyotik gerekmemesi",
+   "Yalnızca tek doz tedavi yeterliliği"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 29: Antibiyotik direnci önemli. **Tedavi sırasında direnç gelişimi riski var.**",
+  "x": {
+   "A": "Slaytta direnç gelişimi riski vurgulanır.",
+   "C": "Slaytta antibiyotik direnci önemli denir.",
+   "D": "Slaytta tedavi ve direnç gelişimi vurgulanır.",
+   "E": "Slaytta kombinasyon tedavisi önerilir."
+  },
+  "p": 29,
+  "hl": "Tedavi sırasında direnç gelişimi riski var.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre P. aeruginosa tedavisinde temel yaklaşım hangisidir?",
+  "o": [
+   "Tek ajanla kısa süreli tedavi",
+   "Yalnızca topikal antiseptik",
+   "Antimikrobiyal kombinasyon tedavisi",
+   "Yalnızca aşı ile profilaksi",
+   "Tedavisiz izlem"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: **Antimikrobial kombinasyon tedavisi kullanılır.**",
+  "x": {
+   "A": "Slaytta kombinasyon tedavisi önerilir.",
+   "B": "Slaytta sistemik kombinasyon verilir.",
+   "D": "Slaytta aşı geçmez.",
+   "E": "Slaytta kombinasyon tedavisi vurgulanır."
+  },
+  "p": 30,
+  "hl": "Antimikrobial kombinasyon tedavisi kullanılır.",
+  "akilda": "P. aeruginosa = kombinasyon tedavisi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre ampirik tedavide aminoglikozid örneği olarak hangisi sayılmıştır?",
+  "o": [
+   "Tobramisin, gentamisin, amikasin",
+   "Penisilin G",
+   "Vankomisin",
+   "Eritromisin",
+   "Metronidazol"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: Bir aminoglikozid (**tobramisin, gentamisin, amikasin**).",
+  "x": {
+   "B": "Penisilin G anti-psödomonal değildir; aminoglikozid de değildir.",
+   "C": "Vankomisin slaytta geçmez.",
+   "D": "Eritromisin slaytta geçmez.",
+   "E": "Metronidazol anaeroplara yöneliktir."
+  },
+  "p": 30,
+  "hl": "Bir aminoglikozid (tobramisin, gentamisin, amikasin)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre anti-psödomonal penisilin örneği olarak hangisi verilmiştir?",
+  "o": [
+   "Penisilin V",
+   "Oksasilin, metisilin",
+   "Amoksisilin",
+   "Karbenisilin, mezlosilin, piperasilin",
+   "Ampisilin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: Bir anti-psödomonal penisilin (**karbenisilin, mezlosilin, piperasilin**).",
+  "x": {
+   "A": "Slaytta anti-psödomonal penisilinler sayılır.",
+   "B": "Bunlar antistafilokokal penisilinlerdir.",
+   "C": "Slaytta karbenisilin, mezlosilin, piperasilin verilir.",
+   "E": "Slaytta anti-psödomonal penisilinler sayılır."
+  },
+  "p": 30,
+  "hl": "karbenisilin, mezlosilin, piperasilin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre ampirik tedavide sayılan anti-psödomonal 3. kuşak sefalosporinler hangileridir?",
+  "o": [
+   "Seftazidim, seftriakson",
+   "Sefazolin, sefaleksin",
+   "Sefuroksim, sefaklor",
+   "Sefepim, sefpirom",
+   "Sefoksitin, sefotetan"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: Anti-psödomonal 3. kuşak sefalosporin (**seftazidim, seftriakson**).",
+  "x": {
+   "B": "Bunlar 1. kuşaktır.",
+   "C": "Bunlar 2. kuşaktır.",
+   "D": "Slaytta seftazidim, seftriakson verilir.",
+   "E": "Bunlar sefamisinlerdir."
+  },
+  "p": 30,
+  "hl": "3. kuşak sefalosporin (seftazidim, seftriakson)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre P. aeruginosa tedavisinde kullanılan karbapenemler hangileridir?",
+  "o": [
+   "Ertapenem, faropenem",
+   "Aztreonam, sefepim",
+   "Vankomisin, teikoplanin",
+   "İmipenem, meropenem",
+   "Kolistin, polimiksin B"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: **Karbapenemler (imipenem, meropenem) kombine edilir.**",
+  "x": {
+   "A": "Slaytta imipenem ve meropenem verilir.",
+   "B": "Aztreonam monobaktamdır.",
+   "C": "Bunlar glikopeptidlerdir.",
+   "E": "Slaytta karbapenem olarak imipenem/meropenem verilir."
+  },
+  "p": 30,
+  "hl": "Karbapenemler (imipenem, meropenem) kombine",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 30'a göre P. aeruginosa tedavisinde etkili bir seçenek olan monobaktam hangisidir?",
+  "o": [
+   "İmipenem",
+   "Seftazidim",
+   "Piperasilin",
+   "Aztreonam",
+   "Amikasin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 30: **Aztreonam da (monobaktam) etkili bir seçenektir.**",
+  "x": {
+   "A": "İmipenem bir karbapenemdir.",
+   "B": "Seftazidim 3. kuşak sefalosporindir.",
+   "C": "Piperasilin anti-psödomonal penisilindir.",
+   "E": "Amikasin bir aminoglikoziddir."
+  },
+  "p": 30,
+  "hl": "Aztreonam da(monobaktam) etkili bir seçenektir.",
+  "akilda": "Aztreonam = monobaktam.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 31'e göre Acinetobacter baumannii'nin antibiyotik direnci açısından özelliği hangisidir?",
+  "o": [
+   "Tüm antibiyotiklere duyarlıdır",
+   "Sadece penisiline dirençlidir",
+   "Direnç geliştiremez",
+   "Yalnızca aminoglikozide dirençlidir",
+   "Çoklu ilaç direnci gösterir"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 31: Acinetobacter baumannii **Çoklu ilaç direnci gösterirler.**",
+  "x": {
+   "A": "Slaytta çoklu ilaç direnci belirtilir.",
+   "B": "Slaytta çoklu ilaç direnci denir.",
+   "C": "Slaytta çoklu ilaç direnci vurgulanır.",
+   "D": "Slaytta çoklu ilaç direnci denir."
+  },
+  "p": 31,
+  "hl": "Çoklu ilaç direnci gösterirler.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 35'e göre Acinetobacter enfeksiyonlarının tedavisinde duyarlı kökenlerde karbapenem yerine kullanılabilecek seçenek hangisidir?",
+  "o": [
+   "Sulbaktam",
+   "Vankomisin",
+   "Metronidazol",
+   "Eritromisin",
+   "Penisilin G"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 35: IMP (Karbapenemler) **sulbaktam (duyarlı kökenlerde)**.",
+  "x": {
+   "B": "Slaytta duyarlı kökenlerde sulbaktam verilir.",
+   "C": "Slaytta sulbaktam önerilir.",
+   "D": "Slaytta sulbaktam önerilir.",
+   "E": "Slaytta duyarlı kökenlerde sulbaktam denir."
+  },
+  "p": 35,
+  "hl": "sulbaktam (duyarlı",
+  "akilda": "Acinetobacter: duyarlı kökende sulbaktam.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 35'e göre Acinetobacter tedavisinde tedavi seçimini belirleyen faktörler hangisidir?",
+  "o": [
+   "Sadece hastanın yaşı",
+   "Sadece hastanın cinsiyeti",
+   "İzolatın duyarlılığı ve enfeksiyon lokalizasyonu",
+   "Sadece mevsim",
+   "Sadece hastane büyüklüğü"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 35: **İzolatın duyarlılığı/enfeksiyon lokalizasyonu**.",
+  "x": {
+   "A": "Slaytta duyarlılık ve lokalizasyon verilir.",
+   "B": "Slaytta izolat duyarlılığı ve lokalizasyon denir.",
+   "D": "Slaytta duyarlılık ve lokalizasyon vurgulanır.",
+   "E": "Slaytta duyarlılık ve lokalizasyon denir."
+  },
+  "p": 35,
+  "hl": "İzolatın duyarlılığı/enfeksiyon lokalizasyonu",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 35'e göre Acinetobacter tedavisinde sayılan kombinasyonlar arasında hangisi vardır?",
+  "o": [
+   "Makrolid + metronidazol",
+   "Beta-laktam + aminoglikozid",
+   "Glikopeptid + rifampin",
+   "Tetrasiklin + klindamisin",
+   "Sulfonamid tek başına"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 35: **Beta-laktam + Aminoglikozid (Ag)**.",
+  "x": {
+   "A": "Slaytta beta-laktam + aminoglikozid verilir.",
+   "C": "Slaytta beta-laktam + Ag denir.",
+   "D": "Slaytta beta-laktam + aminoglikozid verilir.",
+   "E": "Slaytta kombinasyonlar önerilir."
+  },
+  "p": 35,
+  "hl": "Beta-laktam + Aminoglikozid (Ag)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 38'e göre B. cepacia tedavisinde duyarlı olduğu belirtilen antibiyotik hangisidir?",
+  "o": [
+   "Penisilin G",
+   "Vankomisin",
+   "Metronidazol",
+   "Eritromisin",
+   "Trimetoprim-sülfametoksazol"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 38: Tedavi - **Trimethoprim sulfamethoxazole duyarlıdır.**",
+  "x": {
+   "A": "Slaytta TMP-SMX'e duyarlı olduğu belirtilir.",
+   "B": "Slaytta trimethoprim sulfamethoxazole duyarlı denir.",
+   "C": "Slaytta TMP-SMX verilir.",
+   "D": "Slaytta trimetoprim-sülfametoksazole duyarlı denir."
+  },
+  "p": 38,
+  "hl": "Trimethoprim sulfamethoxazole duyarlıdır.",
+  "akilda": "B. cepacia tedavi = TMP-SMX.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part2.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayt 44'e göre Stenotrophomonas maltophilia tedavisinde seçilen ilaç nedir?",
+  "o": [
+   "Yalnız karbapenem",
+   "Gentamisin tek başına",
+   "TMP/SMX (trimetoprim/sulfametoksazol)",
+   "Penisilin G",
+   "Vankomisin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: **Tedavi; TMP/SMX (Trimetoprim/sulfametoksazol)**.",
+  "x": {
+   "A": "Slaytta tedavi TMP/SMX'tir; S. maltophilia karbapeneme sıklıkla dirençlidir.",
+   "B": "Slaytta tedavi TMP/SMX olarak verilir.",
+   "D": "Slaytta tedavi TMP/SMX'tir.",
+   "E": "Slaytta tedavi TMP/SMX'tir; vankomisin Gram pozitiflere etkilidir."
+  },
+  "p": 44,
+  "hl": "Tedavi; TMP/SMX (Trimetoprim/sulfametoksazol)",
+  "akilda": "S. maltophilia tedavi: TMP/SMX.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part3.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayt 46'ya göre direnç sorunu yalnız yeni antibiyotiklerle çözülebilir mi?",
+  "o": [
+   "Evet, tek çözüm yeni antibiyotiklerdir",
+   "Hayır, yeni antibiyotiklerle üstesinden gelmek mümkün değildir",
+   "Evet, antibiyotik dozu artırılırsa çözülür",
+   "Sorun zaten kendiliğinden çözülür",
+   "Yalnız aşı ile çözülür"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: **Yeni antibiyotiklerle direnç sorununun üstesinden gelmek mümkün değil**.",
+  "x": {
+   "A": "-",
+   "C": "-",
+   "D": "-",
+   "E": "-"
+  },
+  "p": 46,
+  "hl": "Yeni antibiyotiklerle direnç sorununun üstesinden gelmek mümkün değil",
+  "akilda": "Direnç: yeni antibiyotik tek başına çözmez.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part3.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayt 38'e göre B. cepacia tedavisinde duyarlı olduğu ilaç nedir?",
+  "o": [
+   "Penisilin G",
+   "Vankomisin",
+   "Gentamisin tek başına",
+   "Trimetoprim-sulfametoksazol",
+   "Metronidazol"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: B. cepacia **Trimethoprim sulfamethoxazole duyarlıdır**.",
+  "x": {
+   "A": "-",
+   "B": "-",
+   "C": "-",
+   "E": "-"
+  },
+  "p": 38,
+  "hl": "Trimethoprim sulfamethoxazole duyarlıdır",
+  "akilda": "B. cepacia tedavi: TMP-SMX.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part3.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'da biyofilm oluşturarak antibiyotik ve immün sistemden korunmayı sağlayan virülans faktörü hangisidir?",
+  "o": [
+   "A) Elastaz",
+   "B) Ekzotoksin A",
+   "C) Aljinat",
+   "D) Nöraminidaz",
+   "E) LPS"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aljinat biyofilm oluşturarak antibiyotik ve immün sistemden korunma sağlar.**",
+  "p": 21,
+  "hl": "Alginat: biyofilm oluşturarak antibiyotik ve immun",
+  "akilda": "Aljinat = biyofilm = antibiyotik + immün kaçış",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde duyarlı kökenlerde sulbaktam ile kombinasyon kurulan ilaç hangisidir?",
+  "o": [
+   "A) Piperasilin",
+   "B) Seftazidim",
+   "C) İmipenem",
+   "D) Siprofloksasin",
+   "E) Tobramisin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**İmipenem (karbapenemler) duyarlı kökenlerde sulbaktam ile kombinasyon seçeneğidir.**",
+  "p": 35,
+  "hl": "IMP (Karbapenemler)  sulbaktam (duyarlı",
+  "akilda": "Acinetobacter: imipenem + sulbaktam (duyarlı kökenlerde)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre S. maltophilia'nın tedavisinde seçilen antibiyotik hangisidir?",
+  "o": [
+   "A) Amoksisilin-klavulanat",
+   "B) Piperasilin-tazobaktam",
+   "C) İmipenem",
+   "D) TMP/SMX (Trimetoprim/sulfametoksazol)",
+   "E) Seftazidim"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**S. maltophilia tedavisinde TMP/SMX (Trimetoprim/sulfametoksazol) seçilir.**",
+  "p": 44,
+  "hl": "Tedavi; TMP/SMX (Trimetoprim/sulfametoksazol)",
+  "akilda": "S. maltophilia tedavi: TMP/SMX",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde kullanılan aminoglikozidler hangi seçenekte doğru verilmiştir?",
+  "o": [
+   "A) Gentamisin, penisilin, amikasin",
+   "B) Tobramisin, gentamisin, amikasin",
+   "C) Tobramisin, seftazidim, amikasin",
+   "D) Gentamisin, imipenem, tobramisin",
+   "E) Amikasin, siprofloksasin, gentamisin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Ampirik tedavide aminoglikozidler: tobramisin, gentamisin, amikasin.**",
+  "p": 30,
+  "hl": "Bir aminoglikozid (tobramisin, gentamisin, amikasin)",
+  "akilda": "Pa aminoglikozid: tobramisin+gentamisin+amikasin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa için anti-psödomonal penisilinler hangi seçenekte doğru verilmiştir?",
+  "o": [
+   "A) Amoksisilin, ampisilin, kloksasilin",
+   "B) Karbenisilin, mezlosilin, piperasilin",
+   "C) Metisilin, oksasilin, kloksasilin",
+   "D) Piperasilin, amoksisilin, ampisilin",
+   "E) Karbenisilin, ampisillin, piperasilin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Anti-psödomonal penisilinler: karbenisilin, mezlosilin, piperasilin.**",
+  "p": 30,
+  "hl": "Bir anti-psödomonal penisilin (karbenisilin, mezlosilin,",
+  "akilda": "Pa penisilin: karbenisilin+mezlosilin+piperasilin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa için anti-psödomonal 3. kuşak sefalosporinler hangi seçenekte doğru verilmiştir?",
+  "o": [
+   "A) Sefuroksim ve seftriakson",
+   "B) Seftazidim ve seftriakson",
+   "C) Sefazolin ve seftazidim",
+   "D) Sefepim ve sefuroksim",
+   "E) Seftriakson ve sefazolin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Anti-psödomonal 3. kuşak sefalosporinler: seftazidim, seftriakson.**",
+  "p": 30,
+  "hl": "Anti-psödomonal 3. kuşak sefalosporin (seftazidim,",
+  "akilda": "Pa 3. kuşak sef: seftazidim+seftriakson",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde aztreonamın sınıfı nedir?",
+  "o": [
+   "A) Aminoglikozid",
+   "B) Karbapenem",
+   "C) Monobaktam",
+   "D) Anti-psödomonal penisilin",
+   "E) 3. kuşak sefalosporin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aztreonam bir monobaktamdır ve etkili bir seçenektir.**",
+  "p": 30,
+  "hl": "Aztreonam da(monobaktam) etkili bir seçenektir",
+  "akilda": "Aztreonam = monobaktam (Pa tedavi)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde kullanılan karbapenemler hangi seçenekte doğru verilmiştir?",
+  "o": [
+   "A) Ertapenem ve meropenem",
+   "B) İmipenem ve ertapenem",
+   "C) İmipenem ve meropenem",
+   "D) Meropenem ve doripenem",
+   "E) Yalnızca imipenem"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Karbapenemler: imipenem, meropenem.**",
+  "p": 30,
+  "hl": "Karbapenemler (imipenem, meropenem)",
+  "akilda": "Pa karbapenem: imipenem+meropenem",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'nın kistik fibrozda solunum yoluna bağlanmasından sonra erken ve agresif antimikrobiyal tedavi verilmezse sonuç ne olur?",
+  "o": [
+   "A) Kendiliğinden elimine olur",
+   "B) Eradike olamaz; akciğerlerde kronik kolonizasyon meydana gelir",
+   "C) Yalnızca kısa süreli kolonizasyon oluşur",
+   "D) Sistemik yayılım olur",
+   "E) Pnömoniye dönüşür ama kronik kolonizasyon olmaz"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Erken ve agresif tedavi verilmezse eradike olamaz ve akciğerlerde kronik kolonizasyon meydana gelir.**",
+  "p": 27,
+  "hl": "eradike olamaz ve akciğerlerde kronik",
+  "akilda": "KF: tedavisiz → eradike olamaz → kronik kolonizasyon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'nın kistik fibrozda salgıladığı biyofilm neden önemlidir?",
+  "o": [
+   "A) Piyoverdin üretimini artırır",
+   "B) Antibiyotiklere direnç sağlar",
+   "C) Sitotoksin üretimini artırır",
+   "D) Elastaz aktivitesini artırır",
+   "E) Nöraminidaz üretimini azaltır"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Salgıladıkları biyofilm sayesinde antibiyotiklere dirençli hale gelir.**",
+  "p": 27,
+  "hl": "Salgıladıkları bu biyofilm sayesinde antibiyotiklere dirençli",
+  "akilda": "KF: aljinat → biyofilm → antibiyotik direnci",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'nın solunum tedavi araçları, lavabo delikleri ve banyo gibi hastane ortamlarında bulunabilmesi hangi özelliği ile ilişkilidir?",
+  "o": [
+   "A) Piyoverdin pigmenti",
+   "B) 42°C'de üreme",
+   "C) Suda ve nemli ortamda daha iyi üreme",
+   "D) Spor oluşturma",
+   "E) Zorunlu anaerobik"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Suda ve nemli ortamda daha iyi ürürler; bu nedenle solunum araçları, banyo ve lavabolarda izole edilebilir.**",
+  "p": 15,
+  "hl": "Suda ve nemli ortamda",
+  "akilda": "Pa: suda ve nemli ortamda daha iyi ürer",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde temel yaklaşım nedir?",
+  "o": [
+   "A) Tek antibiyotikle monoterapi",
+   "B) Antimikrobiyal kombinasyon tedavisi",
+   "C) Sadece karbapenem monoterapi",
+   "D) Sadece aminoglikozid monoterapi",
+   "E) Sadece sefalosporin monoterapi"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Antimikrobiyal kombinasyon tedavisi kullanılır.**",
+  "p": 30,
+  "hl": "Antimikrobial kombinasyon tedavisi kullanılır",
+  "akilda": "Pa tedavi: kombinasyon tedavisi",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'nın kan kültürüne ek olarak hangi hastane ortam nesnelerinden izole edilebildiği belirtilmiştir?",
+  "o": [
+   "A) Masa ve sandalyeler",
+   "B) Solunum tedavi araçları, banyo, su musluğu, lavabo delikleri, hasta odalarındaki çiçekler",
+   "C) Yatak çarşafları ve örtüler",
+   "D) Kapı kolları ve zeminler",
+   "E) Duvar yüzeyleri"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Hastanedeki solunum tedavi araçları, banyo, su, su musluğu, lavabo delikleri, hasta odalarındaki çiçekler gibi çevre örneklerinden izole etmek mümkündür.**",
+  "p": 16,
+  "hl": "Hastanedeki solunum tedavi araçları, banyo, su, su musluğu,",
+  "akilda": "Pa hastane kaynakları: solunum araçları, banyo, lavabo, çiçekler",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre enfeksiyon kontrol programlarının içerdiği temel bileşenler arasında hangisi sayılmıştır?",
+  "o": [
+   "A) Yeni antibiyotikler ve aşılar",
+   "B) El hijyeni, standart önlemler ve izolasyonlar, infeksiyon kontrol kılavuzları, kontrollü antibiyotik kullanımı",
+   "C) Yalnızca el hijyeni",
+   "D) Yalnızca izolasyon",
+   "E) Dezenfeksiyon ve sterilizasyon"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**El hijyeni, standart önlemler ve izolasyonlar, infeksiyon kontrol kılavuzları ve kontrollü antibiyotik kullanımı sayılmıştır.**",
+  "p": 46,
+  "hl": "El Hijyeni",
+  "akilda": "İnfeksiyon kontrol: el hijyeni + standart önlemler + kılavuzlar + kontrollü antibiyotik",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part4.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre P. aeruginosa'nın hastane infeksiyonlarında dezenfektanlara direnç nedeniyle salgın yapabildiği hasta grupları arasında hangi üçlü doğru verilmiştir?",
+  "o": [
+   "A) Diyabetikler, kistik fibrozisli, yanıklı",
+   "B) Nötropenik, kateteri olan YBÜ, ventilatör tedavisi alan",
+   "C) Böbrek yetmezlikli, karaciğer nakilli, diyabetik",
+   "D) HIV(+), transplantlı, kemoterapi alan",
+   "E) Prematüre infantlar, immün düşkün, yaşlılar"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Nötropenik, kateteri olan YBÜ hastaları ve ventilatör tedavisi alan hastalar salgın riski altındaki gruplardır.**",
+  "x": {
+   "A": "Diyabetikler ve kistik fibrozisli sayılmamış.",
+   "C": "Bu grup slaytın risk grupları değil.",
+   "D": "Bu grup slaytın risk grupları değil.",
+   "E": "Prematüre infantlar Flavobacterium grubuna aittir."
+  },
+  "trap": "Nötropenik + kateteri olan YBÜ + ventilatör = Pa salgın grupları.",
+  "p": 23,
+  "hl": "(nötropenik, kateteri olan",
+  "akilda": "Pa salgın: nötropenik+kateteri YBÜ+ventilatör",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde kullanılan beta-laktam ile aminoglikozid kombinasyonu ve karbapenemle kombinasyon için hangi seçenek doğrudur?",
+  "o": [
+   "A) Yalnızca karbapenem monoterapi",
+   "B) Beta-laktam + aminoglikozid ya da imipenem ± aminoglikozid",
+   "C) Yalnızca sulbaktam monoterapi",
+   "D) Beta-laktam + sefalosporin",
+   "E) Aminoglikozid + TMP/SMX"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Beta-laktam+aminoglikozid veya imipenem ± aminoglikozid kombinasyonları kullanılır.**",
+  "x": {
+   "A": "Monoterapi önerilmemekte; kombinasyon öneriliyor.",
+   "C": "Sulbaktam kombinasyon partneri olarak kullanılır, monoterapi olarak değil.",
+   "D": "Beta-laktam + sefalosporin slaytında belirtilen kombinasyon değil.",
+   "E": "Aminoglikozid + TMP/SMX belirtilmemiş."
+  },
+  "trap": "Acinetobacter: BL+AG veya IMP±AG kombinasyonu.",
+  "p": 35,
+  "hl": "Beta-laktam + Aminoglikozid (Ag)",
+  "akilda": "Acinetobacter tedavi: BL+AG veya IMP±AG",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde hangi iki temel antibiyotik kombinasyonunu slayt belirtmektedir?",
+  "o": [
+   "A) TMP/SMX ve seftazidim",
+   "B) Beta-laktam + aminoglikozid",
+   "C) Monobaktam + aminoglikozid",
+   "D) Makrolid + aminoglikozid",
+   "E) Siprofloksasin + seftriakson"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Beta-laktam + aminoglikozid (Ag) kombinasyonu temel tedavi seçeneğidir.**",
+  "p": 35,
+  "hl": "Beta-laktam + Aminoglikozid (Ag)",
+  "akilda": "Acinetobacter: BL + AG kombinasyonu",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde bir aminoglikozid ile birlikte kullanılan anti-psödomonal ilaç gruplarından biri değildir?",
+  "o": [
+   "A) Anti-psödomonal penisilin",
+   "B) Anti-psödomonal 3. kuşak sefalosporin",
+   "C) Karbapenem",
+   "D) Monobaktam",
+   "E) Kinolonlar"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Kinolonlar slaytında belirtilmemiştir; anti-psödomonal penisilin, 3. kuşak sefalosporin, karbapenem ve aztreonam (monobaktam) belirtilmiştir.**",
+  "p": 30,
+  "hl": "Ampirik olarak;",
+  "akilda": "Pa ampirik: penisilin/3.kuş.sef/karbapenem/monobaktam; kinolon yok",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde bir aminoglikozid ile kombinasyonda hangi üç ilaç grubu seçeneği olarak verilmiştir?",
+  "o": [
+   "A) Penisilin / sefalosporin / karbapenem",
+   "B) Anti-psödomonal penisilin / anti-psödomonal 3. kuşak sefalosporin / karbapenem",
+   "C) Monobaktam / karbapenem / penisilin",
+   "D) Sefalosporin / kinolon / karbapenem",
+   "E) Penisilin / kinolon / monobaktam"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Anti-psödomonal penisilin, anti-psödomonal 3. kuşak sefalosporin ya da karbapenem ile kombinasyon yapılır.**",
+  "p": 30,
+  "hl": "Anti-psödomonal 3. kuşak sefalosporin (seftazidim,",
+  "akilda": "Pa ampirik: aminoglikozid + (AP-penisilin OR AP-3.sef OR karbapenem)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde izolatın duyarlılığına ek olarak ne göz önünde bulundurulması gerektiği belirtilmiştir?",
+  "o": [
+   "A) Hastanın yaşı",
+   "B) Enfeksiyon lokalizasyonu",
+   "C) Antibiyotik fiyatı",
+   "D) Hastanın ağırlığı",
+   "E) Mevsim"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Tedavi seçiminde izolatın duyarlılığı ve enfeksiyon lokalizasyonu göz önünde bulundurulur.**",
+  "p": 35,
+  "hl": "İzolatın duyarlılığı/enfeksiyon lokalizasyonu",
+  "akilda": "Acinetobacter tedavi: duyarlılık + lokalizasyon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa'nın kistik fibrozda öncelikle bağlandığı yer ve erken tedavinin önemi birlikte hangi seçenekte doğru özetlenmiştir?",
+  "o": [
+   "A) Önce alveol; erken tedavide fark yok",
+   "B) Önce solunum yolu epiteli; erken ve agresif tedavi eradikasyonu sağlar",
+   "C) Önce kan; erken tedavi gerekmez",
+   "D) Önce bağırsak; antibiyotik gerekli değil",
+   "E) Önce deri; topikal tedavi yeterli"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**P. aeruginosa öncelikle solunum yolu epiteline bağlanır; erken ve agresif antimikrobiyal tedavi verilirse eradike edilebilir.**",
+  "p": 27,
+  "hl": "P.aeruginosa öncelikle solunum yolu epiteline bağlanır",
+  "akilda": "KF: Pa → solunum epitel bağlanır; erken tedavi → eradike",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part5.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre P. aeruginosa'da virülans faktörü olarak aljinatın önemi kistik fibrozda neden kritiktir?",
+  "o": [
+   "A) Piyosiyanin sentezini artırır",
+   "B) Biyofilm oluşturarak antibiyotik ve immün sistemden korunma sağlar",
+   "C) LPS üretimini baskılar",
+   "D) Elastaz aktivitesini azaltır",
+   "E) Nöraminidaz üretimini artırır"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aljinat biyofilm oluşturarak antibiyotik ve immün sistemden korunma sağlar; KF'de kronik kolonizasyonun temel nedenidir.**",
+  "x": {
+   "A": "Piyosiyanin sentezini artırması aljinatın işlevi değil.",
+   "C": "LPS üretimini baskılaması aljinatın işlevi değil.",
+   "D": "Elastaz aktivitesini azaltması aljinatın işlevi değil.",
+   "E": "Nöraminidaz sentezini artırması aljinatın işlevi değil."
+  },
+  "trap": "Aljinat = biyofilm = antibiyotik/immün kaçış.",
+  "p": 21,
+  "hl": "Alginat: biyofilm oluşturarak antibiyotik ve immun",
+  "akilda": "Aljinat KF'de kritik: biyofilm → antibiyotik/immün direnci",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre enfeksiyon kontrol programlarında direnç sorununu yalnızca yeni antibiyotiklerle çözmenin mümkün olmadığı belirtilmektedir. Direnç sorununu aşmada slaytın sunduğu tek çözüm nedir?",
+  "o": [
+   "A) Daha güçlü dezenfektanlar",
+   "B) Kapsamlı aşı programları",
+   "C) Başarılı infeksiyon kontrol programları",
+   "D) Yeni nesil antibiyotik araştırmaları",
+   "E) Daha sık kültür alınması"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Yeni antibiyotiklerle direnç sorunu çözülemez; tek çözüm başarılı infeksiyon kontrol programlarıdır.**",
+  "x": {
+   "A": "Dezenfektanlar tek başına yeterli değil.",
+   "B": "Aşı programları slaytın tek çözümü değil.",
+   "D": "Yeni antibiyotik araştırması yeterli değil.",
+   "E": "Sık kültür slaytın çözümü değil."
+  },
+  "trap": "Tek çözüm: başarılı infeksiyon kontrol programları.",
+  "p": 46,
+  "hl": "Yeni antibiyotiklerle direnç sorununun üstesinden gelmek mümkün değil",
+  "akilda": "Direnç çözümü: yalnızca infeksiyon kontrol programları",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde betalaktam/betalaktamaz inhibitörü + aminoglikozid kombinasyonu ne zaman tercih edilebilir?",
+  "o": [
+   "A) Yalnızca menenjitte",
+   "B) İzolatın duyarlılığına ve enfeksiyon lokalizasyonuna göre",
+   "C) Yalnızca pnömonide",
+   "D) Yalnızca bakteriyemide",
+   "E) Yalnızca üriner infeksiyonda"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**İzolatın duyarlılığı ve enfeksiyon lokalizasyonu tedavi seçimini belirler.**",
+  "p": 35,
+  "hl": "İzolatın duyarlılığı/enfeksiyon lokalizasyonu",
+  "akilda": "Acinetobacter tedavi seçimi: duyarlılık + lokalizasyon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre enfeksiyon kontrol programlarında standart önlemler ve izolasyonlar dışında sayılan diğer bileşenler hangileridir?",
+  "o": [
+   "A) Aşılar ve antibiyotik profihaksisi",
+   "B) El hijyeni, infeksiyon kontrol kılavuzları, kontrollü antibiyotik kullanımı",
+   "C) Yalnızca el hijyeni",
+   "D) Yalnızca kültür tarama",
+   "E) Yalnızca dezenfeksiyon"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**El hijyeni, infeksiyon kontrol kılavuzları ve kontrollü antibiyotik kullanımı standart önlemlerle birlikte sayılmıştır.**",
+  "p": 46,
+  "hl": "El Hijyeni",
+  "akilda": "İnf. kontrol programı: el hijyeni+standart önlemler+kılavuzlar+kontrollü antibiyotik",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii çoklu ilaç direncini (ÇİD) göstermektedir. Bu durumun YBÜ açısından önemi nedir?",
+  "o": [
+   "A) Kolayca tedavi edilebilir",
+   "B) ÇİD nedeniyle YBÜ'de tedavi güçleşir ve önemli patojen haline gelir",
+   "C) Yalnızca cerrahi hastalar için önemlidir",
+   "D) ÇİD Pa'dan daha azdır",
+   "E) Yalnızca neonatal YBÜ'lerde sorun oluşturur"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Çoklu ilaç direnci göstermesi YBÜ'lerde önemli patojen olmasının temel nedenlerinden biridir.**",
+  "p": 31,
+  "hl": "Çoklu ilaç direnci gösterirler",
+  "akilda": "Acinetobacter ÇİD: YBÜ'de tedavi güçlüğü",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre B. cepacia tedavisinde hangi antibiyotiğe duyarlılığı belirtilmiştir?",
+  "o": [
+   "A) Karbapenem",
+   "B) Trimetoprim-sulfametoksazol",
+   "C) Aminoglikozid",
+   "D) Siprofloksasin",
+   "E) Piperasilin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**B. cepacia TMP/SMX (Trimetoprim-sulfametoksazol) duyarlıdır.**",
+  "p": 38,
+  "hl": "Trimethoprim sulfamethoxazole duyarlıdır",
+  "akilda": "B. cepacia tedavi: TMP/SMX",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre P. aeruginosa ampirik kombinasyon tedavisinde aminoglikozid ile kullanılabilecek en basit seçenek ikilisi hangisidir?",
+  "o": [
+   "A) Monobaktam + karbapenem",
+   "B) Anti-psödomonal penisilin + karbapenem",
+   "C) Aminoglikozid + seftriakson",
+   "D) Aminoglikozid + anti-psödomonal penisilin",
+   "E) Aminoglikozid + TMP/SMX"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Bir aminoglikozid VE bir anti-psödomonal penisilin kombinasyonu temel ampirik seçeneklerden biridir.**",
+  "p": 30,
+  "hl": "Bir aminoglikozid (tobramisin, gentamisin, amikasin)",
+  "akilda": "Pa ampirik: aminoglikozid + AP-penisilin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii enfeksiyonlarında sulbaktamın nasıl kullanıldığı belirtilmiştir?",
+  "o": [
+   "A) Monoterapi",
+   "B) İmipenem ile kombinasyon (duyarlı kökenlerde)",
+   "C) TMP/SMX ile kombinasyon",
+   "D) Siprofloksasin ile kombinasyon",
+   "E) Yalnızca topikal kullanım"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**İmipenem (karbapenemler) + sulbaktam kombinasyonu duyarlı kökenlerde kullanılır.**",
+  "p": 35,
+  "hl": "IMP (Karbapenemler)  sulbaktam (duyarlı",
+  "akilda": "Acinetobacter: IMP + sulbaktam (duyarlı kökenlerde)",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre P. aeruginosa'nın kistik fibrozda %80 kolonizasyon oranına ulaşmasının temel mekanizması nedir?",
+  "o": [
+   "A) Piyosiyanin üretimi",
+   "B) Aljinat biyofilmiyle antibiyotik ve immün sistemden korunma",
+   "C) LPS endotoksin üretimi",
+   "D) Elastaz ile kompleman parçalaması",
+   "E) Nöraminidaz ile sialik asit uzaklaştırması"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aljinat biyofilm oluşturarak antibiyotik ve immün sistemden korunma sağlar; kronik kolonizasyonun sürmesinde temel mekanizmadır.**",
+  "x": {
+   "A": "Piyosiyanin virülans faktörü ama %80 kolonizasyonun temel mekanizması değil.",
+   "C": "LPS endotoksin sistemik etki yapar.",
+   "D": "Elastaz kompleman parçalar ama kronik kolonizasyon mekanizması değil.",
+   "E": "Nöraminidaz bağlanmayı kolaylaştırır ama kronik kalışın temel mekanizması değil."
+  },
+  "trap": "KF %80 kolonizasyon = aljinat biyofilm koruması.",
+  "p": 21,
+  "hl": "Alginat: biyofilm oluşturarak antibiyotik ve immun",
+  "akilda": "KF %80 Pa: aljinat biyofilm koruması",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "full",
+  "stem": "Slayta göre P. aeruginosa ampirik tedavisinde aztreonam hangi ilaç sınıfına girmekte ve nasıl bir seçenek olduğu belirtilmiştir?",
+  "o": [
+   "A) Karbapenem; birinci tercih",
+   "B) Monobaktam; etkili bir seçenek",
+   "C) Sefalosporin; etkili bir seçenek",
+   "D) Penisilin; etkili bir seçenek",
+   "E) Aminoglikozid; etkili bir seçenek"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aztreonam bir monobaktamdır ve etkili bir seçenektir.**",
+  "x": {
+   "A": "Karbapenem değil; monobaktam.",
+   "C": "Sefalosporin değil; monobaktam.",
+   "D": "Penisilin değil; monobaktam.",
+   "E": "Aminoglikozid değil; monobaktam."
+  },
+  "trap": "Aztreonam = monobaktam; etkili seçenek.",
+  "p": 30,
+  "hl": "Aztreonam da(monobaktam) etkili bir seçenektir",
+  "akilda": "Aztreonam: monobaktam + etkili seçenek",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre Acinetobacter baumannii tedavisinde duyarlı kökenlerde imipenem ile kombinasyon yapılan ajan hangisidir?",
+  "o": [
+   "A) TMP/SMX",
+   "B) Sulbaktam",
+   "C) Aztreonam",
+   "D) Tobramisin",
+   "E) Seftriakson"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Duyarlı kökenlerde imipenem + sulbaktam kombinasyonu kullanılır.**",
+  "p": 35,
+  "hl": "IMP (Karbapenemler)  sulbaktam (duyarlı",
+  "akilda": "Acinetobacter: IMP + sulbaktam",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ },
+ {
+  "deck": "mb_nonferm",
+  "sec": "practice",
+  "stem": "Slayta göre enfeksiyon kontrol programlarında direnç sorununu yalnızca yeni antibiyotiklerle çözmenin mümkün olup olmadığı belirtilmiştir. Sonuç nedir?",
+  "o": [
+   "A) Mümkündür",
+   "B) Mümkün değildir",
+   "C) Kısmen mümkündür",
+   "D) 10 yıl içinde mümkün olacaktır",
+   "E) Yalnızca karbapenemler yeterliydi"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Yeni antibiyotiklerle direnç sorununun üstesinden gelmek mümkün değildir.**",
+  "p": 46,
+  "hl": "Yeni antibiyotiklerle direnç sorununun üstesinden gelmek mümkün değil",
+  "akilda": "Yeni antibiyotik direnç sorununu çözmez",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_nonferm_part6.json"
+ }
+]
