@@ -68,9 +68,10 @@ def slide_text(deck: str) -> dict[int, str]:
     """Sayfa sayfa slayt metni: önce slides/txt/<deste>.txt (OCR'lu, bin/metin.py), yoksa pdftotext."""
     txt = os.path.join(ROOT, "slides", "txt", f"{deck}.txt")
     if os.path.exists(txt):
-        pages = {int(n): t.strip() for n, t in re.findall(r"=== SLAYT (\d+) ===\n(.*?)(?=\n=== SLAYT \d+ ===|\Z)",
-                                                           open(txt, encoding="utf-8").read(), re.S) if t.strip()}
-        if pages:
+        parts = re.split(r"=== SLAYT (\d+) ===", open(txt, encoding="utf-8").read())
+        pages = {int(parts[k]): parts[k + 1].replace("\x0c", "").strip()
+                 for k in range(1, len(parts) - 1, 2) if parts[k + 1].replace("\x0c", "").strip()}
+        if len(pages) >= 3 or len(parts) <= 5:
             return pages
     pdf = os.path.join(ROOT, "slides", f"{deck}.pdf")
     if not os.path.exists(pdf):

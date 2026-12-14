@@ -256,7 +256,9 @@ def main():
         T += len(qs); R += len(bad); P += sum(1 for q in qs if ok_v(q) and cache[qkey(q)]["ok"] and q not in bad)
         for q in bad:
             print(f"✗ {os.path.basename(fn)} | {why(q)[:110]} | {q['stem'][:50]}")
-        if a.red:
+        if a.red and len(qs) >= 10 and len(bad) > 0.5 * len(qs):
+            print(f"⚠️ {os.path.basename(fn)}: elenme %{100 * len(bad) // len(qs)} — sistem hatası olabilir, dosyaya dokunulmadı")
+        elif a.red:
             is_part = "_part" in os.path.basename(fn)
             drop = bad if is_part else []
             if drop:
