@@ -5,7 +5,7 @@
 anahtarla aynı tek cevabı slayttan bulamazsa, doğru şık slaytla teyit edilemezse ya da çift cevap şüphesi
 varsa soru elenir. Şüpheli = elenir.
 Kullanım: python3 -I bin/dogrula.py <deste|dosya.json> ... [--limit N] [--red]
-  --red : elenen _part sorularını qb/_red/<deste>.json'a taşır (banka soruları yalnız raporlanır)"""
+  --red : elenen soruları (üretilmiş, banka, çıkmış hepsi) qb/_red/<deste>.json'a taşır"""
 import os, sys, json, glob, re, time, hashlib, unicodedata, argparse, threading
 import urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
@@ -300,11 +300,13 @@ def main():
         T += len(qs); R += len(bad); P += sum(1 for q in qs if ok_v(q) and cache[qkey(q)]["ok"] and q not in bad)
         for q in bad:
             print(f"✗ {os.path.basename(fn)} | {why(q)[:110]} | {q['stem'][:50]}")
-        if a.red and len(qs) >= 10 and len(bad) > 0.5 * len(qs):
+        # Slaytta doğrulanmayan soru, kaynağı ne olursa olsun (üretilmiş, banka, çıkmış) çıkar.
+        # Sigorta: üretilmiş (_part) dosyada %50+ elenme ya da elenmelerin çoğu sistem hatasıysa dokunma.
+        sistem = [q for q in bad if re.search(r"metni yok|yanıt vermedi|hakem yanıtı", str(why(q)))]
+        if a.red and len(qs) >= 10 and len(bad) > 0.5 * len(qs) and ("_part" in os.path.basename(fn) or len(sistem) > 0.5 * len(bad)):
             print(f"⚠️ {os.path.basename(fn)}: elenme %{100 * len(bad) // len(qs)} — sistem hatası olabilir, dosyaya dokunulmadı")
         elif a.red:
-            is_part = "_part" in os.path.basename(fn)
-            drop = bad if is_part else []
+            drop = bad
             if drop:
                 red_ekle(deck, [dict(q, _neden=why(q), _kaynak=os.path.basename(fn)) for q in drop])
             if drop or any(q.get("p") != o for q, o in zip(qs, orig_p)):

@@ -18,7 +18,7 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Cevaplar kısa; tablo/özet sadece istenirse.
 
 ## Hata defteri (bunları tekrarlama)
-- Soru PDF'e girmeden `dogrula.py`'den geçer; geçmeyen `qb/_red/` (neden yazılı). Banka soruları yalnız raporlanır.
+- Soru PDF'e girmeden `dogrula.py`'den geçer; geçmeyen `qb/_red/` (neden yazılı). Banka/çıkmış/fakülte soruları da slaytta doğrulanmazsa çıkar (kullanıcı: "slaytta olmayan yerlerin sorusunu toplama").
 - `pdftotext` resim sayfalarını boş verir → slayt metni daima `slides/txt` (metin.py, OCR'lı); 14 deste karışık.
 - `python3 -I` bin/ klasörünü sys.path'e koymaz → bin içi import'tan önce `sys.path.insert`.
 - Gemini: 429'da bekle, günlük kota bitince dur; timeout 300 s; büyük destede sayfa grubunu döndür.
