@@ -23,33 +23,38 @@ MODEL   = "gemini-3.8-flash"
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={API_KEY}"
 
 SISTEM = """Sen Türk tıp fakültesi öğrencileri için TUS sınav sorusu yazıyorsun.
+Gerçek TUS çıkmış soruları incelemiş, TUS tarzını çok iyi bilen bir uzman gibi davran.
 
-GÖREV: Verilen slayt içeriğinden, aşağıdaki JSON formatında TUS tarzı çoktan seçmeli sorular üret.
+GÖREV: Verilen slayt içeriğinden, aşağıdaki JSON formatında yüksek kaliteli TUS tarzı sorular üret.
 
 FORMAT (her soru tam bu yapıda, Python dict değil JSON):
 {
   "deck": "<deste_adı>",
   "sec": "full",
-  "stem": "<soru kökü — klinik/tanısal dil, net, Türkçe>",
+  "stem": "<klinik/tanısal dil, net, kısa vaka veya doğrudan soru — TUS tarzı>",
   "o": ["A) ...", "B) ...", "C) ...", "D) ...", "E) ..."],
   "a": "<doğru harf: A/B/C/D/E>",
   "src": "Komite slaytı",
   "tag": "slayt",
-  "why": "<neden doğru — 2-3 cümle, öğretici>",
-  "x": {"<yanlış harf>": "<neden yanlış — 1 cümle>"},
-  "trap": "<sık yapılan hata / tuzak>",
+  "why": "<neden doğru — 3-4 cümle, mekanizma, klinik önemi, slayttaki dayanak>",
+  "x": {"A": "<neden yanlış>", "B": "<neden yanlış>", "C": "<neden yanlış>", "D": "<neden yanlış>", "E": "<neden yanlış>"},
+  "trap": "<TUS'ta sık karıştırılan nokta — somut>",
   "p": <slayt sayfa no, integer>,
-  "hl": "<slayttaki birebir kısa ifade, cevabın geçtiği yer>",
-  "akilda": "<akılda kalması gereken kural, kısa>"
+  "hl": "<slayttaki birebir 3-8 kelimelik ifade — cevabın geçtiği yer>",
+  "akilda": "<tek cümle akılda kalıcı kural — mnemonic veya klinik ipucu>"
 }
 
-KURALLAR:
-- SADECE verilen içerikten soru yaz, hiç dışarıdan bilgi ekleme
-- Şablon soru yok: stem'de "Soru X" olamaz, şıklarda "X1","X2" olamaz
-- Cevap dağılımı dengeli: 25 soruda A,B,C,D,E yaklaşık eşit
-- why + x + trap + akilda HEPSİ dolu olacak, uzun ve öğretici
-- "sec":"practice" sorularda stem full sorulardan FARKLI (aynı kök yok)
-- Çıktı: SADECE geçerli JSON dizisi [ {...}, {...}, ... ], başka açıklama yok
+SORU KALİTESİ KURALLARI:
+1. SADECE verilen slayt içeriğinden soru yaz; slayt dışı bilgi ekleme
+2. Şablon/boş soru yok: her stem özgün klinik senaryo veya doğrudan kavram sorusu
+3. Şıklar homojen: tümü aynı kategoriden (hepsi ilaç, hepsi bakteri, hepsi anatomik yapı gibi)
+4. Cevap dağılımı dengeli: her 20 soruda A,B,C,D,E yaklaşık eşit
+5. x alanında DOĞRU OLAN harf hariç diğer 4 şıkkın açıklaması ayrı ayrı yaz
+6. hl alanı slayttan birebir kopyalanmış kısa ifade olmalı (büyük-küçük önemli)
+7. TUS tarzı: vaka varsa yaş/cinsiyet/belirti + ne sorulduğu net
+8. why + x + trap + akilda HEPSİ dolu, uzun, öğretici
+9. "sec":"practice" sorularda stem full sorulardan TAMAMEN FARKLI açıdan
+10. Çıktı: SADECE geçerli JSON dizisi [ {...}, {...}, ... ], başka hiçbir şey yok
 """
 
 def slide_text(deck: str) -> dict[int, str]:
@@ -73,13 +78,14 @@ def slide_text(deck: str) -> dict[int, str]:
 
 def existing_stems(deck: str, sec: str = "full") -> set[str]:
     stems = set()
-    for f in glob.glob(os.path.join(ROOT, "qb", "proto", f"{deck}_part*.json")):
-        try:
-            for q in json.load(open(f, encoding="utf-8")):
-                if q.get("sec", "full") == sec:
-                    stems.add(q.get("stem","")[:60].lower())
-        except Exception:
-            pass
+    for pattern in [f"{deck}_part*.json", f"{deck}_bank*.json"]:
+        for f in glob.glob(os.path.join(ROOT, "qb", "proto", pattern)):
+            try:
+                for q in json.load(open(f, encoding="utf-8")):
+                    if q.get("sec", "full") == sec:
+                        stems.add(q.get("stem","")[:60].lower())
+            except Exception:
+                pass
     return stems
 
 def call_gemini(prompt: str, retries: int = 3) -> str:
@@ -89,12 +95,18 @@ def call_gemini(prompt: str, retries: int = 3) -> str:
         try:
             req = urllib.request.Request(API_URL, data=body,
                                          headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=120) as resp:
+            with urllib.request.urlopen(req, timeout=300) as resp:
                 d = json.loads(resp.read())
                 return d["candidates"][0]["content"]["parts"][0]["text"]
         except Exception as e:
+            err_str = str(e)
+            if "429" in err_str or "quota" in err_str.lower():
+                wait = 60 * (attempt + 1)
+                print(f"  ⏳ Rate limit, {wait}s bekleniyor...", file=sys.stderr)
+                time.sleep(wait)
+            elif attempt < retries - 1:
+                time.sleep(10 * (attempt + 1))
             if attempt < retries - 1:
-                time.sleep(5 * (attempt + 1))
                 continue
             raise RuntimeError(f"Gemini API hatası: {e}")
 
@@ -168,10 +180,11 @@ def gen_batch(deck: str, pages: dict, sec: str, batch_size: int,
     # Kullanılacak sayfalar
     use_pages = page_range or list(pages.keys())
     random.shuffle(use_pages)
-    sample_pages = use_pages[:min(15, len(use_pages))]
+    # Büyük slaytlarda prompt küçük olsun; her sayfayı 600 karakterle kırp
+    sample_pages = use_pages[:min(10, len(use_pages))]
 
     content = "\n\n".join(
-        f"=== SLAYT SAYFASI {p} ===\n{pages[p]}"
+        f"=== SLAYT SAYFASI {p} ===\n{pages[p][:600]}"
         for p in sorted(sample_pages) if p in pages
     )
     if not content:
@@ -245,21 +258,32 @@ def main():
     done_full = existing_stems(deck, "full")
     done_prac = existing_stems(deck, "practice")
     part_no = next_part_no(deck)
-    total_full = sum(1 for f in glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_part*.json"))
+    _all_files = (glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_part*.json")) +
+                  glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_bank*.json")))
+    total_full = sum(1 for f in _all_files
                      for q in json.load(open(f,encoding="utf-8")) if q.get("sec","full") != "practice")
-    total_prac = sum(1 for f in glob.glob(os.path.join(ROOT,"qb","proto",f"{deck}_part*.json"))
+    total_prac = sum(1 for f in _all_files
                      for q in json.load(open(f,encoding="utf-8")) if q.get("sec") == "practice")
 
     need_full = max(0, args.full - total_full)
     need_prac = max(0, args.practice - total_prac)
     print(f"   Mevcut: {total_full}F + {total_prac}P → Hedef: +{need_full}F +{need_prac}P")
 
+    # Sayfa grupları: her batch farklı sayfa grubunu kullanır
+    all_page_keys = list(pages.keys())
+    group_size = 10
+    page_groups = [all_page_keys[i:i+group_size] for i in range(0, len(all_page_keys), group_size)]
+    group_idx = 0
+    empty_streak = 0
+
     # Full sorular
     batch_qs = []
     while need_full > 0:
         n = min(args.batch, need_full)
-        print(f"   🔄 Full batch {n} soru...")
-        new_qs = gen_batch(deck, pages, "full", n, done_full)
+        pg = page_groups[group_idx % len(page_groups)] if page_groups else None
+        group_idx += 1
+        print(f"   🔄 Full batch {n} soru (sayfa grubu {group_idx}/{len(page_groups)})...")
+        new_qs = gen_batch(deck, pages, "full", n, done_full, pg)
         batch_qs.extend(new_qs)
         need_full -= len(new_qs)
         if len(batch_qs) >= args.batch:
@@ -267,19 +291,26 @@ def main():
             batch_qs = batch_qs[args.batch:]
             part_no += 1
         if not new_qs:
-            print("  ⚠️  Boş batch, duruyorum")
-            break
+            empty_streak += 1
+            if empty_streak >= len(page_groups) or empty_streak >= 3:
+                print("  ⚠️  Tüm sayfa grupları denendi, duruyorum")
+                break
+        else:
+            empty_streak = 0
         time.sleep(1)
     if batch_qs:
         save_part(batch_qs, deck, part_no)
         part_no += 1
 
     # Practice sorular
+    group_idx = 0; empty_streak = 0
     batch_qs = []
     while need_prac > 0:
         n = min(args.batch, need_prac)
-        print(f"   🔄 Practice batch {n} soru...")
-        new_qs = gen_batch(deck, pages, "practice", n, done_prac)
+        pg = page_groups[group_idx % len(page_groups)] if page_groups else None
+        group_idx += 1
+        print(f"   🔄 Practice batch {n} soru (sayfa grubu {group_idx}/{len(page_groups)})...")
+        new_qs = gen_batch(deck, pages, "practice", n, done_prac, pg)
         batch_qs.extend(new_qs)
         need_prac -= len(new_qs)
         if len(batch_qs) >= args.batch:
@@ -287,8 +318,12 @@ def main():
             batch_qs = batch_qs[args.batch:]
             part_no += 1
         if not new_qs:
-            print("  ⚠️  Boş batch, duruyorum")
-            break
+            empty_streak += 1
+            if empty_streak >= len(page_groups) or empty_streak >= 3:
+                print("  ⚠️  Tüm sayfa grupları denendi, duruyorum")
+                break
+        else:
+            empty_streak = 0
         time.sleep(1)
     if batch_qs:
         save_part(batch_qs, deck, part_no)

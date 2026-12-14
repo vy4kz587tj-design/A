@@ -185,7 +185,7 @@ def _roles4(g):
     return [min(n - 1, int(n * ((w["x0"] + w["x1"]) / 2 - x0) / L)) for w in g]
 
 def _line4(d, ws, s, keep=None):
-    """prototip altçizgi: her satırda öğelere göre kırmızı/siyah/mavi/yeşil, kalın, yazının hemen altında"""
+    """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, boşuksuz sürekli, kalın"""
     rows = {}
     for w in ws:
         if w["text"].strip() in ("•", "-", "–", "▪", "►", "▶", "") : continue
@@ -197,9 +197,10 @@ def _line4(d, ws, s, keep=None):
         y = max(w["bottom"] for w in g) * s + wd / 2; i = 0
         while i < len(g):
             j = i
-            while j + 1 < len(g) and r[j + 1] == r[i] and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]): j += 1
+            # aynı renk grubunu birleştir; boşluk eşiğini büyüt → kesintisiz çizgi
+            while j + 1 < len(g) and r[j + 1] == r[i] and g[j + 1]["x0"] - g[j]["x1"] < 6 * (g[j]["bottom"] - g[j]["top"]): j += 1
             x0 = g[i]["x0"] * s - 0.08 * h
-            x1 = (g[j + 1]["x0"] * s if j + 1 < len(g) and g[j + 1]["x0"] - g[j]["x1"] < 2.5 * (g[j]["bottom"] - g[j]["top"]) else g[j]["x1"] * s + 0.08 * h)
+            x1 = g[j]["x1"] * s + 0.08 * h  # her zaman bu grubun sonuna kadar çiz
             d.line([x0, y, x1, y], fill=UCOL4[r[i]], width=wd); i = j + 1
 
 def _bright(im, ov):
