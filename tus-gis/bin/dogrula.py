@@ -302,7 +302,7 @@ def main():
             print(f"✗ {os.path.basename(fn)} | {why(q)[:110]} | {q['stem'][:50]}")
         # Slaytta doğrulanmayan soru, kaynağı ne olursa olsun (üretilmiş, banka, çıkmış) çıkar.
         # Sigorta: üretilmiş (_part) dosyada %50+ elenme ya da elenmelerin çoğu sistem hatasıysa dokunma.
-        sistem = [q for q in bad if re.search(r"metni yok|yanıt vermedi|hakem yanıtı", str(why(q)))]
+        sistem = [q for q in bad if re.search(r"metni yok|yanıt yok|yanıt vermedi|hakem yanıtı", str(why(q)))]
         if a.red and len(qs) >= 10 and len(bad) > 0.5 * len(qs) and ("_part" in os.path.basename(fn) or len(sistem) > 0.5 * len(bad)):
             print(f"⚠️ {os.path.basename(fn)}: elenme %{100 * len(bad) // len(qs)} — sistem hatası olabilir, dosyaya dokunulmadı")
         elif a.red:
