@@ -235,6 +235,8 @@ def main():
         qs = json.load(open(fn, encoding="utf-8"))
         if not qs: continue
         deck = qs[0].get("deck") or re.sub(r"_(part|bank).*", "", os.path.basename(fn))
+        if not os.path.exists(os.path.join(ROOT, "slides", f"{deck}.pdf")):
+            print(f"– {os.path.basename(fn)}: slayt PDF yok, denetlenmedi"); continue
         orig_p = [q.get("p") for q in qs]
         ok_v = lambda q: (cache.get(qkey(q)) or {}).get("v") == SURUM
         why = lambda q: (cache.get(qkey(q)) or {"ok": True}).get("neden") if not (cache.get(qkey(q)) or {"ok": True})["ok"] else "tekrar soru (Jaccard≥0.62)"

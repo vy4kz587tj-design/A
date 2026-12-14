@@ -2,6 +2,7 @@
 # Gecelik: eski soruları ters kontrol et (elenenleri çıkar) → eksikleri Gemini'ye yazdır
 # (her yeni soru da ters kontrolden geçer) → değişen destelerin PDF'ini kur → push
 cd "$(dirname "$0")/.."
+exec 9>.kilit; flock -w 10800 9 || { echo "başka iş sürüyor, çıkılıyor"; exit 1; }
 
 DECKS=($(ls qb/proto/*_part*.json qb/proto/*_bank*.json 2>/dev/null | sed -E 's#.*/(.*)_(part|bank).*#\1#' | sort -u))
 
