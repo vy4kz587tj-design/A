@@ -102,27 +102,28 @@ def existing_stems(deck: str, sec: str = "full") -> set[str]:
                 pass
     return stems
 
-def call_gemini(prompt: str, retries: int = 3) -> str:
+WRITERS = [MODEL, "gemini-3-flash-preview", "gemini-flash-latest"]
+
+
+def call_gemini(prompt: str, retries: int = 2) -> str:
+    """Yazar modeli; yanıt vermezse (503/429) sıradaki modele geçer."""
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.7, "maxOutputTokens": 8192}}).encode()
-    for attempt in range(retries):
-        try:
-            req = urllib.request.Request(API_URL, data=body,
-                                         headers={"Content-Type": "application/json"})
-            with urllib.request.urlopen(req, timeout=300) as resp:
-                d = json.loads(resp.read())
-                return d["candidates"][0]["content"]["parts"][0]["text"]
-        except Exception as e:
-            err_str = str(e)
-            if "429" in err_str or "quota" in err_str.lower():
-                wait = 60 * (attempt + 1)
-                print(f"  ⏳ Rate limit, {wait}s bekleniyor...", file=sys.stderr)
-                time.sleep(wait)
-            elif attempt < retries - 1:
-                time.sleep(10 * (attempt + 1))
-            if attempt < retries - 1:
-                continue
-            raise RuntimeError(f"Gemini API hatası: {e}")
+    last = None
+    for model in WRITERS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
+        for attempt in range(retries):
+            try:
+                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=300) as resp:
+                    d = json.loads(resp.read())
+                return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+            except Exception as e:
+                last = e; es = str(e)
+                if "404" in es or "400" in es: break
+                time.sleep(20 * (attempt + 1) if ("429" in es or "503" in es) else 5)
+        print(f"  ↪ {model} yanıt vermedi ({str(last)[:40]}), sıradaki model", file=sys.stderr)
+    raise RuntimeError(f"Gemini API hatası: {last}")
 
 def repair_json(text: str) -> str:
     """Yaygın JSON hatalarını düzelt."""

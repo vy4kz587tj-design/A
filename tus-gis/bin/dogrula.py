@@ -15,10 +15,10 @@ import slss
 
 ROOT = G.ROOT
 CACHE = os.path.join(ROOT, "qb", "_dogrulama.json")
-HAKEM1 = os.environ.get("HAKEM1", "gemini-flash-lite-latest")
-HAKEM2 = os.environ.get("HAKEM2", "gemma-4-31b-it")
-RPM = {HAKEM1: 14, HAKEM2: 28}
-PAR = {HAKEM1: 3, HAKEM2: 5}
+HAKEM1 = os.environ.get("HAKEM1", "gemini-flash-lite-latest,gemini-3.1-flash-lite").split(",")
+HAKEM2 = os.environ.get("HAKEM2", "gemini-3-flash-preview,gemma-4-31b-it").split(",")
+RPM = {"gemini-flash-lite-latest": 14, "gemini-3.1-flash-lite": 14, "gemini-3-flash-preview": 9, "gemma-4-31b-it": 28}
+PAR = {1: 3, 2: 3}
 BATCH, SURUM = 10, 3
 NEG = re.compile(r"değildir|yanlıştır|yoktur|beklenmez|olamaz|hariç|dışında|bulunmaz|görülmez|söylenemez|yanlış olan")
 HEPSI = re.compile(r"^(yukarıdakilerin |bunların )?(hepsi|hiçbiri|tümü|hiçbirisi)( doğrudur| yanlıştır)?\.?$")
@@ -84,7 +84,7 @@ def call(model, prompt):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={G.API_KEY}"
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0, "maxOutputTokens": 12000}}).encode()
-    for att in range(4):
+    for att in range(3):
         _pace(model)
         try:
             req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
@@ -96,7 +96,7 @@ def call(model, prompt):
             if e.code == 429 and "PerDay" in msg:
                 _dead.add(model); raise RuntimeError("günlük kota bitti")
             if e.code in (400, 401, 403, 404): raise RuntimeError(f"HTTP {e.code}")
-            time.sleep(30 * (att + 1) if e.code == 429 else 5)
+            time.sleep(20 * (att + 1) if e.code in (429, 503) else 5)
         except Exception:
             time.sleep(5)
     raise RuntimeError("model yanıt vermedi")
@@ -158,13 +158,17 @@ def _chunks(qs, pages):
     return out
 
 
-def _ask(model, ctx, part, log):
+def _ask(models, ctx, part, log):
     qtxt = "\n\n".join(f"{j}. {q['stem']}\n" + "\n".join(f"{L}) {opt(t)}" for L, t in zip("ABCDE", q["o"]))
                        for j, q in enumerate(part, 1))
-    try:
-        res = G.parse_json_array(call(model, PROMPT.format(ctx=ctx, qs=qtxt)))
-    except Exception as e:
-        log(f"  ⚠️ {model}: {str(e)[:80]}"); return None
+    res = None
+    for model in models:
+        if model in _dead: continue
+        try:
+            res = G.parse_json_array(call(model, PROMPT.format(ctx=ctx, qs=qtxt))); break
+        except Exception as e:
+            log(f"  ⚠️ {model}: {str(e)[:80]}")
+    if res is None: return None
     byid = {}
     for r in res:
         try: byid[int(r.get("id", 0))] = r
@@ -172,11 +176,11 @@ def _ask(model, ctx, part, log):
     return [judge(q, byid[j], ctx) if j in byid else None for j, q in enumerate(part, 1)]
 
 
-def _stage(model, qs, pages, cache, log, no):
+def _stage(models, qs, pages, cache, log, no):
     if not qs: return []
     chunks = _chunks(qs, pages)
-    with ThreadPoolExecutor(PAR.get(model, 2)) as ex:
-        res = list(ex.map(lambda c: _ask(model, c[0], c[1], log), chunks))
+    with ThreadPoolExecutor(PAR.get(no, 2)) as ex:
+        res = list(ex.map(lambda c: _ask(models, c[0], c[1], log), chunks))
     passed = []
     for (_, part), verdicts in zip(chunks, res):
         if verdicts is None: continue
