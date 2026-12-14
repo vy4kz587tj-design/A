@@ -175,7 +175,7 @@ def _topic(segs, boxes):
                 blk.append(b); pool.remove(b); changed = True; break
     return blk
 
-UCOL4 = [(220, 25, 25), (0, 0, 0), (30, 90, 220), (0, 150, 60)]
+UCOL4 = [(220, 20, 20), (20, 20, 20), (12, 25, 110), (140, 10, 35)]  # kırmızı, siyah, lacivert, bordo
 SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 
 def _roles4(g):
@@ -209,7 +209,7 @@ def _bright(im, ov):
     box = ov.convert("L").point(lambda v: 255 if v < 250 else 0)
     return Image.composite(ImageChops.multiply(lit, ov), im, box)
 
-def slide_full(deck, p, dpi=170):
+def slide_full(deck, p, dpi=220):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
     out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f7.jpg")
@@ -227,10 +227,10 @@ def slide_full(deck, p, dpi=170):
         od.rounded_rectangle([b[0] - hp, b[1] - hp * 0.5, b[2] + hp, b[3]], radius=int(hp + 1), fill=YEL)
     im = _bright(im, ov); d = ImageDraw.Draw(im)
     _line4(d, ws, sc)
-    im.save(out, "JPEG", quality=84, optimize=True)
+    im.save(out, "JPEG", quality=90, optimize=True)
     return out, pw, ph
 
-def shot(deck, p, hl, dpi=230):
+def shot(deck, p, hl, dpi=300):
     """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
