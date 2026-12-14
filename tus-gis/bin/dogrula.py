@@ -266,7 +266,7 @@ def main():
                 os.makedirs(os.path.join(ROOT, "qb", "_red"), exist_ok=True)
                 rf = os.path.join(ROOT, "qb", "_red", f"{deck}.json")
                 old = json.load(open(rf, encoding="utf-8")) if os.path.exists(rf) else []
-                old += [dict(q, _neden=why(q)) for q in drop]
+                old += [dict(q, _neden=why(q), _kaynak=os.path.basename(fn)) for q in drop]
                 json.dump(old, open(rf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             if drop or any(q.get("p") != o for q, o in zip(qs, orig_p)):
                 ids = {id(q) for q in drop}
