@@ -17,6 +17,7 @@ CW = (W - 2 * M - GAP) / 2
 TOP = H - 40; BOT = 34
 LW, LH, LM = 960.0, 540.0, 30.0
 
+PUA = re.compile(r"[\ue000-\uf8ff□▪►▶◦●■➢✓]\s*")
 RED = (0.78, 0.06, 0.18); CRIMSON = (0.78, 0.06, 0.18); NAVY = (0.10, 0.16, 0.42)
 INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
@@ -142,8 +143,8 @@ class Book:
 
     @staticmethod
     def rich(text, base="LS", bold="LSB", color=INK, bcolor=None):
-        segs = []
-        for i, part in enumerate(re.split(r"\*\*", text or "")):
+        segs = []; text = PUA.sub("", text or "")   # slayt madde imleri (Wingdings özel alan) yazı tipinde □ çıkıyordu
+        for i, part in enumerate(re.split(r"\*\*", text)):
             if part: segs.append((part, bold if i % 2 else base, (bcolor or color) if i % 2 else color))
         return segs
 
@@ -294,10 +295,10 @@ class Book:
         c = self.c; a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
         corr = q["o"][ai]; why = q.get("why", "")
         self.need(16); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
-        pre = [] if slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
+        pre = [] if q.get("av") or slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
         self.para(pre + self.rich(why), 8.2, 10.6)
         self.y -= 3
-        for L, why in (q.get("x") or {}).items():
+        for L, why in sorted((q.get("x") or {}).items()):
             if L not in "ABCDE" or L == a: continue
             li = "ABCDE".index(L)
             if li >= len(q["o"]): continue
@@ -312,7 +313,7 @@ class Book:
         self.slide(q)
         # akılda kalsın
         if q.get("akilda"):
-            self.akilda(q["akilda"], slayt=str(q.get("p", "0")) not in ("", "0"))
+            self.akilda(q["akilda"], slayt=not q.get("av") and str(q.get("p", "0")) not in ("", "0"))
         self.y -= 18
 
     def slide(self, q):
