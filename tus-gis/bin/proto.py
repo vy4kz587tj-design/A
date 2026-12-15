@@ -72,7 +72,7 @@ BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json", f"{k}_bank*.json"]) f
 BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json", "mb4a_part*.json", "mb4b_part*.json", "mb4c_part*.json", "mbA_part*.json", "mbB_part*.json", "mbC_part*.json"])
 
 for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC"), ("mb_neisseria", "mbN"), ("mb_sporlu", "mbS")):
-    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_bank*.json"])
+    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_part*.json", f"{_k}_bank*.json"])
 
 for _k in DECKS:
     if _k.startswith("mb_") and _k not in BOOKS:

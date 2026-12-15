@@ -4,7 +4,7 @@
 # Araç arka plan sınırı 2 sa: Gemini adımları en çok 85 dk (timeout), PDF kurulumu her durumda yapılır.
 cd "$(dirname "$0")/.."
 exec 9>.kilit; flock -w 600 9 || { echo "⚠️ başka iş sürüyor (kilit), çıkılıyor"; exit 1; }
-BITIS=$((SECONDS + 85 * 60))
+BITIS=$((SECONDS + ${SURE_DK:-85} * 60))   # SURE_DK: Gemini adımları için dakika bütçesi
 kalan() { local k=$((BITIS - SECONDS)); echo $((k > 60 ? k : 60)); }
 sure_var() { [ $SECONDS -lt $BITIS ]; }
 yazar_var() { python3 -I -c "import sys;sys.path.insert(0,'bin');import gensoru as G;sys.exit(0 if any(not G.kota_bitti(m) for m in G.WRITERS) else 1)"; }
