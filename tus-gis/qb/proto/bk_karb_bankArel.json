@@ -16,7 +16,7 @@
   "why": "**Diyabet tanı kriterleri**: açlık **plazma** glikozu ≥ **126 mg/dL**, OGTT 2. saat ≥ **200**, rastgele ≥ 200 + semptom, **HbA1c ≥ %6,5**. **Kapiller (tam kan) glikoz değerleri plazma değerlerinden ~%10-15 düşüktür**; tanı kriteri **plazma** (venöz) glikozudur, kapiller değil. OGTT 2. saat **140-199 = bozulmuş glikoz toleransı (prediyabet)**. Orak hücre anemisinde HbA1c güvenilmez (eritrosit ömrü kısa): **fruktozamin** tercih edilir. Tip 1'de **anti-GAD** en sık otoantikordur.",
   "x": {
    "A": "Doğru: eritrosit ömrü kısaldığında HbA1c yanıltıcı.",
-   "B": "Doğru: 140-199 = IGT.",
+   "B": "Oral glikoz tolerans testinde 2. saat plazma glikoz seviyesinin 140 ile 199 mg/dL arasında olması, diyabet öncesi evre olan prediyabetin göstergesidir.",
    "C": "Doğru: DM karbonhidrat kullanım bozukluğudur.",
    "D": "Doğru: anti-GAD65 en sık."
   },
@@ -73,5 +73,355 @@
   "p": "0",
   "hl": "",
   "akilda": "PPP: NADPH + riboz-5-P · ATP ÜRETMEZ/TÜKETMEZ · 2 evre."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Glikoliz ile ilgili aşağıdaki tanımlamalardan hangisi doğrudur?",
+  "o": [
+   "Pirüvat kinaz hız sınırlayıcı basamaktır.",
+   "Sadece oksidatif fosforilasyon ile ATP üretilir.",
+   "Reaksiyonun başlangıcında dört ATP tüketilir.",
+   "Bir glukoz molekülünün oksidasyonundan 1 molekül pirüvat ve üç molekül CO2 üretilir.",
+   "Reaksiyonlar mitokondri matriksinde gerçekleşir."
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 21-22 · S41",
+  "tag": "fakulte",
+  "why": "Glikolizin geri dönüşümsüz ve düzenlenen (hız sınırlayıcı) basamakları **heksokinaz/glukokinaz, fosfofruktokinaz-1 ve pirüvat kinazdır**. Glikoliz sitozolde olur, başta 2 ATP harcar, substrat düzeyinde ATP üretir ve 1 glukozdan 2 pirüvat verir.",
+  "x": {
+   "B": "Glikolizde ATP substrat düzeyinde fosforilasyonla üretilir.",
+   "C": "Başlangıçta 2 ATP harcanır (heksokinaz ve PFK-1).",
+   "D": "1 glukozdan 2 pirüvat oluşur; glikolizde CO2 çıkmaz.",
+   "E": "Glikoliz sitozolde gerçekleşir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Glikoliz anahtar enzimleri: HEKSOKİNAZ – PFK-1 – PİRÜVAT KİNAZ (hepsi geri dönüşümsüz)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Pentoz fosfat yolu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+  "o": [
+   "Lipit sentezi için gereklidir.",
+   "Glutatyon redüktaz enzimi için kofaktör sağlar.",
+   "ATP kullanılan bir yoldur.",
+   "Eritrosit membran bütünlüğü için önemlidir.",
+   "Nükleotidler için riboz kaynağıdır."
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 21-22 · S46",
+  "tag": "fakulte",
+  "why": "Pentoz fosfat yolunda **ATP ne kullanılır ne üretilir**; yolun ürünleri NADPH (yağ asidi/steroid sentezi, glutatyon redüktaz) ve riboz-5-fosfattır (nükleotid sentezi).",
+  "x": {
+   "A": "NADPH yağ asidi ve kolesterol sentezinde kullanılır.",
+   "B": "NADPH glutatyon redüktazın kofaktörüdür.",
+   "D": "NADPH-glutatyon sistemi eritrosit membranını oksidatif hasardan korur (G6PD eksikliğinde hemoliz).",
+   "E": "Riboz-5-fosfat nükleotid sentezinin kaynağıdır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "PFY: NADPH + RİBOZ, ATP YOK."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Diyabetik kan glukoz düzeyinin uzun süreli takibinde en iyi ölçüm yöntemi aşağıdakilerden hangisidir?",
+  "o": [
+   "Açlık kan glukozu",
+   "HOMA-İnsülin direnci indeksi",
+   "Rastgele glukoz ölçümü",
+   "Glukoz tolerans testi (GTT)",
+   "HbA1c testi"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 21-22 · S48",
+  "tag": "fakulte",
+  "why": "**HbA1c** (glikozillenmiş hemoglobin) eritrositin ömrü boyunca (~120 gün) kan glukozuna maruz kalmayı yansıtır; **son 2-3 ayın ortalama glisemisini** gösterir ve uzun süreli takipte en iyi testtir.",
+  "x": {
+   "A": "Açlık glukozu yalnız o anki düzeyi gösterir.",
+   "B": "HOMA insülin direncini değerlendirir, takip testi değildir.",
+   "C": "Rastgele glukoz anlık değerdir.",
+   "D": "GTT tanı testidir, uzun dönem takip testi değildir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Uzun dönem takip = HbA1c (2-3 ay)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Glikoliz reaksiyonları ile ilgili aşağıdaki tanımlamalardan hangisi yanlıştır?",
+  "o": [
+   "Bir mol glikozun 2 mol trioz fosfata dönüşümü için 2 mol ATP kullanılması gereklidir.",
+   "Bir mol glikozun pirüvata yıkımı sonucunda iki mol NADH iki mol NAD⁺'a okside edilir.",
+   "Reaksiyonda kullanılan her ADP, substrat düzeyinde fosforilasyon yoluyla ATP'ye fosforile edilir.",
+   "Reaksiyon boyunca oksijene ihtiyaç duyulmaz.",
+   "Pirüvata kadar tüm basamaklar sitozolde gerçekleşir."
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 22-23 · S42",
+  "tag": "fakulte",
+  "why": "Glikolizin GAPDH basamağında **2 NAD⁺, 2 NADH'ye indirgenir**; yani pirüvata yıkımda NADH oluşur, okside edilmez (anaerobik koşulda NADH, laktat oluşurken NAD⁺'a döner). Diğer ifadeler doğrudur: hazırlık evresinde 2 ATP harcanır, ATP substrat düzeyinde üretilir, O2 gerekmez ve tüm basamaklar sitozoldedir.",
+  "x": {
+   "A": "Hazırlık evresinde heksokinaz ve PFK-1 ile 2 ATP harcanır.",
+   "C": "Glikolizde ATP, fosfogliserat kinaz ve pirüvat kinaz ile substrat düzeyinde üretilir.",
+   "D": "Glikoliz oksijen gerektirmez.",
+   "E": "Glikolizin tüm basamakları sitozoldedir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Glikoliz: 2 ATP harca, 4 ATP üret, 2 NAD⁺ → 2 NADH (GAPDH), SİTOZOL, O2 yok."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aşağıdaki ifadelerden hangisi katabolik reaksiyonlar için geçerlidir?",
+  "o": [
+   "Küçük moleküllerin kompleks moleküllere dönüşümüdür.",
+   "ATP'nin parçalanması ile açığa çıkan enerji kullanılır.",
+   "Polimerik son ürünler sentezlenir.",
+   "Açığa çıkan elektronlar taşıyıcılar ile solunum zincirine aktarılır.",
+   "Kimyasal indirgeme için NADPH kullanılabilir."
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S40",
+  "tag": "fakulte",
+  "why": "**Katabolizma** büyük moleküllerin küçük moleküllere **oksidatif yıkımıdır**; açığa çıkan elektronlar **NADH ve FADH2** ile **solunum zincirine** aktarılır ve ATP üretilir. Küçük moleküllerden polimer yapımı, ATP enerjisinin kullanılması ve **NADPH ile indirgeyici sentez anabolizmanın** özellikleridir.",
+  "x": {
+   "A": "Küçük moleküllerden kompleks molekül yapımı anabolizmadır.",
+   "B": "ATP'nin harcandığı tepkimeler anaboliktir; katabolizma ATP üretir.",
+   "C": "Polimer sentezi anabolizmadır.",
+   "E": "NADPH indirgeyici biyosentezde (anabolizma) kullanılır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "KATABOLİZMA: yıkım → NADH/FADH2 → ATP · ANABOLİZMA: sentez + ATP + NADPH."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Karbonhidratların sindirim ve emilimi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+  "o": [
+   "Nişasta sindirimi ağızda başlar.",
+   "Amilaz enzimi tükürük bezlerinden ve pankreastan salgılanır.",
+   "Glikoz ve galaktoz SGLT1 adı verilen bir taşıyıcı ile bağırsak hücresine girer.",
+   "Fruktoz pasif difüzyon ile bağırsakta emilir.",
+   "GLUT4 kasta ve yağ dokusunda bulunan, insülinle uyarılan bir taşıyıcıdır."
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S41",
+  "tag": "fakulte",
+  "why": "**Fruktoz**, enterositin apikal zarından **GLUT5** ile **kolaylaştırılmış difüzyonla** (Na⁺'dan bağımsız) emilir; basit pasif difüzyonla emilmez. Glukoz ve galaktoz **SGLT1** ile Na⁺-bağımlı sekonder aktif transportla alınır; bazolateralden üçü de **GLUT2** ile kana geçer.",
+  "x": {
+   "A": "Nişasta sindirimi ağızda tükürük amilazıyla başlar.",
+   "B": "α-amilaz tükürük bezleri ve pankreastan salgılanır.",
+   "C": "Glukoz ve galaktoz SGLT1 ile Na⁺-bağımlı olarak emilir.",
+   "E": "GLUT4 kas ve yağ dokusunda insülinle zara taşınır."
+  },
+  "p": "164",
+  "hl": "FRUKTOZ GLUT2 ile (insülinden bağımsız) Bağırsak emilimi → GLUT5 Glukokinaz (heksokinaz Fruktokinaz IV) Glukoz-6-fosfat",
+  "akilda": "SGLT1 = glukoz + galaktoz (Na⁺) · GLUT5 = fruktoz (kolaylaştırılmış) · GLUT2 = bazolateral."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aşağıdaki enzimlerden hangisi glikolizin düzenlenmesinde etkili değildir?",
+  "o": [
+   "Hekzokinaz",
+   "Gliseraldehit 3-fosfat dehidrojenaz",
+   "Fosfofruktokinaz 1",
+   "Fosfofruktokinaz 2",
+   "Pirüvat kinaz"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 23-24 · S42",
+  "tag": "fakulte",
+  "why": "Glikolizin düzenlenen basamakları geri dönüşümsüz üç kinazdır: **heksokinaz/glukokinaz, fosfofruktokinaz-1 ve pirüvat kinaz**; **PFK-2** ürettiği fruktoz-2,6-bisfosfat ile PFK-1'i aktive ederek düzenlemeye katılır. **Gliseraldehit 3-fosfat dehidrogenaz** geri dönüşümlü bir basamaktır, düzenleyici değildir.",
+  "x": {
+   "A": "Heksokinaz glukoz-6-fosfat ile inhibe edilen düzenleyici enzimdir.",
+   "C": "PFK-1 glikolizin hız kısıtlayıcı enzimidir.",
+   "D": "PFK-2 fruktoz-2,6-bisfosfat yaparak PFK-1'i aktive eder.",
+   "E": "Pirüvat kinaz fruktoz-1,6-bisfosfat ile aktive, glukagonla inhibe olur."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Glikoliz düzenleyicileri: HK – PFK-1 (+PFK-2) – PK; GAPDH değil."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Sitrik asit siklüsü ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+  "o": [
+   "Siklusun her dönüşünde 3 molekül CO2 oluşur.",
+   "Sitrattan gelen karbon atomlarının CO2 olarak uzaklaştırılmasını sağlar.",
+   "Mitokondride gerçekleşir.",
+   "Koenzim olarak NADPH kullanılır.",
+   "Siklusun bir dönüşü sonucunda 2 ATP kazanılır."
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 23-24 · S43",
+  "tag": "fakulte",
+  "why": "**Sitrik asit siklusu mitokondri matriksinde** gerçekleşir. Her turda **2 CO2, 3 NADH, 1 FADH2 ve 1 GTP (ATP)** oluşur; koenzim olarak NAD⁺ ve FAD kullanılır, NADPH kullanılmaz.",
+  "x": {
+   "A": "Her turda 3 değil 2 CO2 oluşur.",
+   "B": "Siklusun görevi asetil KoA ile gelen asetil grubunun CO2'ye oksidasyonudur; ifade sınav anahtarında doğru kabul edilmemiştir.",
+   "D": "TCA'da NAD⁺ ve FAD kullanılır, NADPH kullanılmaz.",
+   "E": "Bir turda substrat düzeyinde 1 GTP (ATP) kazanılır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TCA = MİTOKONDRİ matriksi; tur başına 2 CO2, 3 NADH, 1 FADH2, 1 GTP."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi üronik asit yolu üzerinden sentez edilen ve zehirsizleştirme reaksiyonlarında kullanılan bir bileşiktir?",
+  "o": [
+   "Glukuronik asit",
+   "UDP-glikoz",
+   "Oksalat",
+   "D-ksilüloz",
+   "L-gulonat"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S44",
+  "tag": "fakulte",
+  "why": "**Üronik asit yolunda** glukoz-6-fosfat → UDP-glukoz → **UDP-glukuronik asit** oluşur. **Glukuronik asit** bilirübin, steroidler ve ilaçlarla **konjuge olarak (glukuronidasyon)** onları suda çözünür hale getirir ve atılımlarını sağlar.",
+  "x": {
+   "B": "UDP-glukoz glukuronik asidin öncüsüdür; zehirsizleştirmede doğrudan kullanılmaz.",
+   "C": "Oksalat glioksilatın son ürünüdür, böbrek taşı yapabilir.",
+   "D": "D-ksilüloz yolun pentoz fosfat yoluna bağlandığı ara üründür.",
+   "E": "L-gulonat insan dışındaki canlılarda askorbik asit sentezine giden ara üründür."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "ÜRONİK ASİT yolu → UDP-GLUKURONİK ASİT → konjugasyon (bilirübin, ilaç)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Pentoz fosfat yolu ile ilgili ifadelerin doğru olarak eşleştirildiği seçenek aşağıdakilerden hangisidir? I. NADPH; II. Riboz-5-fosfat; III. Ribuloz-5-fosfat; IV. Eritroz-4-fosfat — A. Organizmada kullanılmaz. B. Yağ asidi sentezinde kullanılır. C. Pentoz fosfat yolunda oksidatif reaksiyonların son ürünüdür. D. DNA ve RNA sentezine katılır.",
+  "o": [
+   "I-B, II-D, III-C, IV-A",
+   "I-A, II-D, III-C, IV-B",
+   "I-D, II-C, III-A, IV-B",
+   "I-C, II-B, III-D, IV-A",
+   "I-A, II-B, III-C, IV-D"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S45",
+  "tag": "fakulte",
+  "why": "**NADPH** yağ asidi (ve kolesterol) sentezinde kullanılır (**I-B**); **riboz-5-fosfat** nükleotid, DNA ve RNA sentezine katılır (**II-D**); **ribuloz-5-fosfat** oksidatif evrenin son ürünüdür (**III-C**); **eritroz-4-fosfat** insanda kullanılmaz, bitki ve bakterilerde aromatik amino asit sentezine girer (**IV-A**).",
+  "x": {
+   "B": "NADPH organizmada kullanılır; eritroz-4-fosfat yağ asidi sentezine katılmaz.",
+   "C": "NADPH DNA/RNA sentezine doğrudan katılmaz; ribuloz-5-fosfat kullanılmayan bir ürün değildir.",
+   "D": "Riboz-5-fosfat yağ asidi sentezinde, ribuloz-5-fosfat DNA/RNA sentezinde kullanılmaz.",
+   "E": "NADPH kullanılmayan bir ürün değildir; eritroz-4-fosfat DNA/RNA sentezine katılmaz."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "PFY: NADPH → YA sentezi · R-5-P → DNA/RNA · Ru-5-P = oksidatif evre sonu."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Glikoz dışı monosakkaritlerin metabolizması ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+  "o": [
+   "Fruktoz metabolizması insülinden bağımsız işler.",
+   "Sorbitol diyabetik hastalarda katarakt oluşumuna neden olabilir.",
+   "Galaktoz UDP-galaktoza dönüşerek metabolize edilir.",
+   "Karaciğerde fruktoz heksokinaz enzimi ile fruktoz-6-fosfata dönüşür.",
+   "Mannoz fosfomannoz izomeraz enzimi ile fruktoz-6-fosfata dönüşür."
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S46",
+  "tag": "fakulte",
+  "why": "Karaciğerde fruktoz **fruktokinaz** ile **fruktoz-1-fosfata** dönüşür, aldolaz B ile DHAP ve gliseraldehite yıkılır (PFK-1 basamağını atlar, insülinden bağımsız). Heksokinazın fruktoza afinitesi düşüktür; fruktoz-6-fosfat yolu daha çok kas ve yağ dokusunda işler.",
+  "x": {
+   "A": "Fruktoz metabolizması insülinden bağımsızdır.",
+   "B": "Sorbitol lens hücresinde birikip ozmotik hasarla katarakt yapar.",
+   "C": "Galaktoz, galaktoz-1-fosfat → UDP-galaktoz üzerinden metabolize edilir.",
+   "E": "Mannoz-6-fosfat fosfomannoz izomerazla fruktoz-6-fosfata dönüşür."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "KC'de FRUKTOKİNAZ → F-1-P → aldolaz B (PFK-1'i atlar)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Sitoplazmada fruktoz-2,6-bisfosfat düzeylerinin artması aşağıdaki metabolik yolaklardan hangisinde inhibitör etki yapar?",
+  "o": [
+   "Glikoneogenez",
+   "Glikoliz",
+   "Pentoz fosfat yolu",
+   "Sitrik asit siklüsü",
+   "Glikojenez"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S47",
+  "tag": "fakulte",
+  "why": "**Fruktoz-2,6-bisfosfat** PFK-1'in en güçlü **aktivatörü**, fruktoz-1,6-bisfosfatazın ise **inhibitörüdür**; düzeyi arttığında (insülin, tokluk) glikoliz hızlanır, **glukoneogenez baskılanır**.",
+  "x": {
+   "B": "Glikoliz F-2,6-BP ile uyarılır.",
+   "C": "Pentoz fosfat yolu G6PD üzerinden (NADP⁺/NADPH oranı) düzenlenir.",
+   "D": "Sitrik asit siklusu F-2,6-BP ile düzenlenmez.",
+   "E": "Glikojenez glikojen sentaz üzerinden insülinle düzenlenir."
+  },
+  "p": "183",
+  "hl": "Düzenlenme ❌ İNHİBİSYON 1) Fruktoz-2,6-bisfosfat (en güçlü inhibitör) 2) AMP (enerji yok işareti) karaciğerde glikoneogenez durur.",
+  "akilda": "F-2,6-BP ↑ → PFK-1 ↑ (glikoliz) + FBPaz-1 ↓ (GLUKONEOGENEZ ↓)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi/hangileri insülin etkisi altında gerçekleşir? I. Kas ve yağ dokusuna glikoz girişi; II. Karaciğerde glikozun fosforillenmesi; III. Glikoliz; IV. Glikojenez",
+  "o": [
+   "I, II, IV",
+   "I, III",
+   "II, IV",
+   "Yalnız III",
+   "I, II, III, IV"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 23-24 · S48",
+  "tag": "fakulte",
+  "why": "İnsülin **kas ve yağ dokusunda GLUT4'ü** zara taşıyarak glukoz girişini artırır (I); karaciğerde **glukokinaz** sentezini artırarak glukoz fosforilasyonunu hızlandırır (II); PFK-2/F-2,6-BP ve pirüvat kinaz üzerinden **glikolizi** uyarır (III); **glikojen sentazı** defosforilleyerek glikojenezi artırır (IV).",
+  "x": {
+   "A": "III (glikoliz) de insülinle uyarılır.",
+   "B": "II ve IV de insülinle uyarılır.",
+   "C": "I ve III de insülinle uyarılır.",
+   "D": "I, II ve IV de insülinle uyarılır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "İNSÜLİN: GLUT4 ↑, glukokinaz ↑, glikoliz ↑, glikojen sentaz ↑."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aşağıdaki hormonlardan hangisi kasta glikojenolizi hızlandırır?",
+  "o": [
+   "Epinefrin",
+   "Glukagon",
+   "Kortizol",
+   "İnsülin",
+   "Büyüme hormonu"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S49",
+  "tag": "fakulte",
+  "why": "**Kas dokusunda glukagon reseptörü yoktur**; kasta glikojenolizi **epinefrin** (β-adrenerjik, cAMP-PKA → fosforilaz aktivasyonu) ve kasılmadaki **Ca²⁺ ile AMP** hızlandırır. Glukagon yalnız karaciğer glikojenolizini uyarır.",
+  "x": {
+   "B": "Glukagon reseptörü kasta yoktur; etkisi karaciğerdedir.",
+   "C": "Kortizol glukoneogenezi uyarır; kasta glikojenolizi hızlandıran hormon değildir.",
+   "D": "İnsülin glikojenolizi baskılar, glikojenezi artırır.",
+   "E": "Büyüme hormonu lipolizi uyarır, kas glikojenolizinin uyarıcısı değildir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "KAS glikojenolizi = EPİNEFRİN (+Ca²⁺, AMP); glukagon yalnız KC."
  }
 ]

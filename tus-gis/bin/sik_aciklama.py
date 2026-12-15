@@ -106,15 +106,18 @@ def main():
     ap.add_argument("--is", type=int, default=4, dest="isci", help="eşzamanlı çağrı")
     ap.add_argument("--kuru", action="store_true")
     a = ap.parse_args(); bit = time.time() + 60 * a.sure; G.DUSUN = "medium"
+    # hızlı lite modeller önce (15 soru ~16 s, kalite örnekte yeterli); flash kotası soru yazımı/kapı için kalır, 3.5-flash hakemin
+    G.WRITERS[:] = os.environ.get("YAZARLAR", "gemini-3.5-flash-lite,gemini-3.1-flash-lite-preview,gemini-3.6-flash,gemini-3.8-flash,"
+                                  "gemini-3-flash-preview,gemini-flash-latest").split(",")
     desteler = a.desteler or sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(G.ROOT, "slides", "*.pdf")))
     isler = []; budget = a.limit; voc = {}
+    # soruyu "deck" alanından seç: mb_ozet/enterik/salmonella/neisseria/sporlu soruları mbA/mbB/mbC/mbN/mbS_part*.json'da
+    hepsi = {}
+    for fn in sorted(glob.glob(os.path.join(G.ROOT, "qb", "proto", "*.json"))):
+        for q in json.load(open(fn, encoding="utf-8")): hepsi.setdefault(q.get("deck"), []).append((fn, q))
     for deck in desteler:
-        files = [f for f in sorted(glob.glob(os.path.join(G.ROOT, "qb", "proto", f"{deck}_*.json")))
-                 if re.match(rf"{re.escape(deck)}_(part|bank)", os.path.basename(f))]
-        aday = []
-        for fn in files:
-            aday += [(fn, q) for q in json.load(open(fn, encoding="utf-8")) if q.get("sec") == "full" and len(q.get("o", [])) == 5
-                     and q.get("a") in list("ABCDE") and int(q.get("p") or 0) > 0 and eksik(q)]
+        aday = [(fn, q) for fn, q in hepsi.get(deck, []) if q.get("sec") == "full" and len(q.get("o", [])) == 5
+                and q.get("a") in list("ABCDE") and int(q.get("p") or 0) > 0 and eksik(q)]
         aday = aday[:budget]; budget -= len(aday)
         if not aday: continue
         pages = G.slide_text(deck); voc[deck] = sozluk(pages); yer = {id(q): fn for fn, q in aday}

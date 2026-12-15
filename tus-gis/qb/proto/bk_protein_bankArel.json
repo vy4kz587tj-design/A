@@ -42,8 +42,8 @@
   "x": {
    "A": "HCO₃⁻ karbamoil fosfat sentezinde kullanılır.",
    "B": "Aspartat ürenin 2. azotunu verir.",
-   "C": "NH₄⁺ CPS-I substratıdır.",
-   "E": "ATP kullanılır (3 ATP)."
+   "C": "Serbest amonyum üre siklüsünün ilk basamağında karbamoil fosfat sentezi için kullanılmaktadır.",
+   "E": "Üre siklüsünde karbamoil fosfat ve argininosuksinat sentez basamaklarında enerji kaynağı olarak harcanmaktadır."
   },
   "p": "58",
   "hl": "TCA siklüsünde fumarattan oluşan oksalasetat transaminasyon ile aspartat oluşturur ki bu da üre siklüsünde kullanılır ( üre ve TCA siklüs bağlantısı) 5. Arginaz I Arginini ornitin ve üre oluşturmak üzere hidroliz eder.",
@@ -90,13 +90,413 @@
   "tag": "fakulte",
   "why": "**PKU**: **fenilalanin hidroksilaz (PAH)** (veya BH4 metabolizması) eksikliği; **fenilalanin tirozine dönüşemez**, birikir (fenilpirüvat, fenilasetat, fenillaktat). Tedavi: **fenilalanin kısıtlı diyet**, **tirozin takviyesi** (esansiyel hale gelir). Tedavisiz zihinsel gerilik, nöbet, hipopigmentasyon, **'fare idrarı' kokusu**.",
   "x": {
-   "A": "Valin kısıtlanmaz.",
+   "A": "Valin dallı zincirli bir amino asittir ve MSUD diyetinde kısıtlanır; fenilketonüride valin kısıtlaması yapılmaz.",
    "C": "Tirozin tersine takviye edilir (esansiyel olur).",
-   "D": "Triptofan kısıtlanmaz.",
-   "E": "Glisin kısıtlanmaz."
+   "D": "Triptofan fenilketonüride kısıtlanan bir amino asit değildir; diyet kısıtlaması fenilalanine yöneliktir.",
+   "E": "Glisin fenilketonüride kısıtlanan amino asitler arasında yer almaz; temel sorun fenilalanin birikimidir."
   },
   "p": "101",
   "hl": "Erken tanı konulmaz ve diyet başlanmazsa: Zihinsel ve motor gerilik (ilk aylardan itibaren, Nedeni: Beyinde fenilalanin birikir → beyin gelişimi ve miyelinleşme baskılanır, dopamin, norepinefrin sentezi azalır) Mikrosefali Epileptik nöbetler Açık ten ve saç rengi (melanin azalması) Egzama benzeri cilt döküntüleri İdrarda ve terde “küf gibi” koku (fenilasetat nedeniyle) Otizm benzeri davranışlar",
   "akilda": "PKU: Phe kısıtla + Tyr ekle."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Midede protein sindirimi sırasında otokatalizle aktive olan enzim aşağıdakilerden hangisidir?",
+  "o": [
+   "Pepsin",
+   "Tripsin",
+   "Kimotripsin",
+   "Elastaz",
+   "Karboksipeptidaz"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 21-22 · S56 / 23-24 S55",
+  "tag": "fakulte",
+  "why": "Pepsinojen midenin esas hücrelerinden salgılanır; **HCl ile pepsine dönüşür, oluşan pepsin de diğer pepsinojenleri aktive eder (otokataliz)**. Tripsin, kimotripsin, elastaz ve karboksipeptidaz pankreas enzimleridir ve ince bağırsakta aktive olur.",
+  "x": {
+   "B": "Tripsinojen ince bağırsakta enteropeptidazla aktive olur (midede değil).",
+   "C": "Kimotripsinojeni tripsin aktive eder.",
+   "D": "Proelastazı tripsin aktive eder.",
+   "E": "Prokarboksipeptidazı tripsin aktive eder."
+  },
+  "p": "18",
+  "hl": "•Önemli enzim: Pepsin midenin esas hücrelerinden zimojen olarak sekrete olur.",
+  "akilda": "MİDE: pepsinojen → (HCl + pepsin) → PEPSİN."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki taşıma sistemlerinden hangisi protein sindirimi sonucu açığa çıkan amino asitlerin emiliminde kullanılmaz?",
+  "o": [
+   "Gama-glutamil siklusu",
+   "Kolaylaştırılmış transport",
+   "Na-bağımlı sekonder aktif transport",
+   "Difüzyon",
+   "Endositoz"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 21-22 · S57",
+  "tag": "fakulte",
+  "why": "Amino asitler yüklü/polar moleküllerdir, zardan **basit difüzyonla geçemez**. Emilim başlıca **Na⁺-bağımlı sekonder aktif transport**, kolaylaştırılmış (Na⁺'dan bağımsız) transport ve **γ-glutamil siklusu** ile olur; yenidoğanda bazı sağlam proteinler **endositozla** alınır.",
+  "x": {
+   "A": "γ-glutamil (Meister) siklusu amino asitleri hücre içine alır.",
+   "B": "Na⁺'dan bağımsız kolaylaştırılmış taşıyıcılar da kullanılır.",
+   "C": "Başlıca mekanizma Na⁺-bağımlı sekonder aktif transporttur.",
+   "E": "Yenidoğanda immünglobulin gibi proteinler endositozla emilir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Amino asit emilimi: Na⁺-SEKONDER AKTİF + kolaylaştırılmış + γ-GLUTAMİL; difüzyon YOK."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki amino asitlerden hangisi/hangileri yıkım yollarında tek karbon havuzuna kaynak sağlar? I. Glisin II. Metiyonin III. Histidin IV. Serin",
+  "o": [
+   "I, II",
+   "I, II, IV",
+   "I, III, IV",
+   "II, III",
+   "Yalnız II"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 21-22 · S58",
+  "tag": "fakulte",
+  "why": "Tetrahidrofolat (THF) üzerinden **tek karbon havuzuna** birim veren amino asitler: **serin** (en önemli, serin hidroksimetiltransferaz), **glisin** (glisin yıkım sistemi), **histidin** (FIGLU → formimino-THF) ve triptofandır. Metiyonin metil grubunu SAM ile verir; THF havuzuna kaynak olmaz.",
+  "x": {
+   "A": "Metiyonin THF havuzuna birim vermez (SAM ile metil verir).",
+   "B": "Metiyonin dahil edilemez.",
+   "D": "Glisin ve serin eksik; metiyonin yanlış.",
+   "E": "Metiyonin tek başına THF kaynağı değildir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Tek karbon = SERİN – GLİSİN – HİSTİDİN (– triptofan)."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Protein katabolizmasında görevli enzimlerden hangileri kofaktör olarak tetrahidrobiopterin kullanır? I. Glutamin sentetaz II. Histidaz III. Tirozin hidroksilaz IV. Serin hidroksimetiltransferaz V. Triptofan hidroksilaz",
+  "o": [
+   "III, V",
+   "Yalnız III",
+   "III, IV, V",
+   "I, II",
+   "I, II, IV"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 21-22 · S59",
+  "tag": "fakulte",
+  "why": "**Tetrahidrobiopterin (BH4)** aromatik amino asit hidroksilazlarının kofaktörüdür: **fenilalanin hidroksilaz, tirozin hidroksilaz ve triptofan hidroksilaz**. Serin hidroksimetiltransferaz PLP ve THF kullanır; glutamin sentetaz ATP kullanır.",
+  "x": {
+   "B": "Triptofan hidroksilaz da BH4 kullanır.",
+   "C": "Serin hidroksimetiltransferaz BH4 değil PLP + THF kullanır.",
+   "D": "Glutamin sentetaz ve histidaz BH4 kullanmaz.",
+   "E": "Bu enzimlerin hiçbiri BH4 kullanmaz."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "BH4 = FENİLALANİN, TİROZİN, TRİPTOFAN HİDROKSİLAZ."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisinin ön maddesi triptofan değildir?",
+  "o": [
+   "Melatonin",
+   "Serotonin",
+   "Skatol",
+   "Niasin",
+   "DOPA"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 21-22 · S60",
+  "tag": "fakulte",
+  "why": "**DOPA tirozinden** (tirozin hidroksilaz, BH4) sentezlenir. Triptofandan serotonin → melatonin, niasin (NAD) ve bağırsak bakterilerinin yıkımıyla indol/skatol oluşur.",
+  "x": {
+   "A": "Melatonin serotoninden, dolayısıyla triptofandan yapılır.",
+   "B": "Serotonin triptofandan (triptofan hidroksilaz) yapılır.",
+   "C": "Skatol triptofanın bakteriyel yıkım ürünüdür.",
+   "D": "Niasin triptofandan sentezlenebilir (60 mg triptofan ≈ 1 mg niasin)."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TRİPTOFAN → serotonin, melatonin, niasin, skatol; TİROZİN → DOPA."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki ifadelerden hangisi/hangileri lizin amino asidini doğru tanımlamaktadır? I. Vücutta sentezlenemez. II. Nötr bir amino asittir. III. Karnitin sentezine katılır. IV. Bazı proteinlerdeki lizil kalıntıları metillenmiştir. V. Transaminasyona uğramaz.",
+  "o": [
+   "I, II, IV",
+   "Yalnız V",
+   "II, III, V",
+   "I, IV, V",
+   "Yalnız I"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 21-22 · S61",
+  "tag": "fakulte",
+  "why": "Lizin **esansiyeldir (I)**, **bazik** bir amino asittir (II yanlış), histon gibi proteinlerde **metillenmiş lizil kalıntıları** bulunur (IV) ve treoninle birlikte **transaminasyona uğramaz (V)**. III (karnitin sentezi) de doğrudur ama seçeneklerde yalnız doğru ifadeleri içeren en kapsamlı şık D'dir.",
+  "x": {
+   "A": "II yanlıştır: lizin bazik amino asittir.",
+   "B": "V doğru ama I ve IV de doğrudur; eksik.",
+   "C": "II yanlıştır.",
+   "E": "I doğru ama IV ve V de doğrudur; eksik."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "LİZİN: esansiyel, BAZİK, TRANSAMİNASYON YOK (treonin gibi), karnitinin öncüsü."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi biyolojik amin–amino asit çiftlerinden biri değildir?",
+  "o": [
+   "Lizin – Kadaverin",
+   "Arginin – Agmatin",
+   "Serin – Etanolamin",
+   "Ornitin – Putressin",
+   "Tirozin – Taurin"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 21-22 · S62",
+  "tag": "fakulte",
+  "why": "Biyolojik aminler amino asitlerin **dekarboksilasyonuyla** oluşur. **Taurin sisteinden** (sistein sülfinat yoluyla) sentezlenir, tirozinden değil. Tirozinin dekarboksilasyon ürünü tiramindir.",
+  "x": {
+   "A": "Lizin dekarboksilasyonu kadaverin verir.",
+   "B": "Arginin dekarboksilasyonu agmatin verir.",
+   "C": "Serin dekarboksilasyonu etanolamin verir.",
+   "D": "Ornitin dekarboksilasyonu putressin verir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TAURİN ← SİSTEİN; tirozin → tiramin/DOPA."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "B6 vitamini (PLP) eksikliğinde amino asit metabolizmasındaki hangi reaksiyonlar etkilenir? I. Transaminasyon II. Transasetilasyon III. Oksidatif deaminasyon IV. Nonoksidatif deaminasyon",
+  "o": [
+   "II, III",
+   "I, IV",
+   "Yalnız III",
+   "Yalnız I",
+   "Yalnız IV"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 21-22 · S63",
+  "tag": "fakulte",
+  "why": "**PLP** transaminazların (ALT, AST) ve **nonoksidatif deaminasyon** yapan dehidratazların (serin/treonin dehidrataz) koenzimidir. **Oksidatif deaminasyonu glutamat dehidrogenaz NAD(P)⁺ ile** yapar; transasetilasyon PLP gerektirmez.",
+  "x": {
+   "A": "Transasetilasyon ve oksidatif deaminasyon PLP kullanmaz.",
+   "C": "Oksidatif deaminasyon (GDH) NAD(P)⁺ kullanır.",
+   "D": "Nonoksidatif deaminasyon da PLP ister; eksik.",
+   "E": "Transaminasyon da PLP ister; eksik."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "PLP: TRANSAMİNASYON + dehidrataz (NONOKSİDATİF deaminasyon) + dekarboksilasyon."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Hartnup hastalığı tanısı almış bir hastada aşağıdakilerden hangisinin eksikliği görülecektir?",
+  "o": [
+   "Triptofan",
+   "Tirozin",
+   "Treonin",
+   "Alanin",
+   "Valin"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 22-23 · S61",
+  "tag": "fakulte",
+  "why": "**Hartnup hastalığı**, nötral amino asitleri bağırsak ve böbrek tübülünden geri alan taşıyıcının (B⁰AT1) defektidir. Klinik tabloyu belirleyen **triptofan** kaybıdır: **niasin (NAD) yetersizliği → pellagra benzeri deri lezyonları**, ataksi.",
+  "x": {
+   "B": "Tirozin eksikliği fenilketonüride beklenir.",
+   "C": "Treonin de idrarla kaybedilebilir ama klinik tabloyu triptofan eksikliği belirler.",
+   "D": "Alanin de idrarla kaybedilir ama esansiyel değildir, sentezle karşılanır.",
+   "E": "Valin de idrarla kaybedilebilir; klinik bulgulardan sorumlu olan triptofan eksikliğidir."
+  },
+  "p": "30",
+  "hl": " Hartnup hastalığı, Bağırsak ve böbreklerde Na⁺ bağımlı Nötral amino asitlerin ( triptofan, lösin, izolösin, treonin, valin) taşınmasında bozukluk ile karakterize otozomal resesif bir hastalıktır.",
+  "akilda": "HARTNUP = nötral AA taşıyıcı defekti → TRİPTOFAN ↓ → niasin ↓ → PELLAGRA benzeri."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Fenilketonüri tanısı almış bir hastada aşağıdakilerden hangisinin sentezi etkilenmez?",
+  "o": [
+   "Epinefrin",
+   "Melatonin",
+   "Melanin",
+   "Tiroksin",
+   "Dopamin"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 22-23 · S63",
+  "tag": "fakulte",
+  "why": "Fenilketonüride fenilalanin hidroksilaz eksikliği nedeniyle **tirozin** yapılamaz; tirozinden türeyen **dopamin, epinefrin, melanin ve tiroksin** sentezi etkilenir. **Melatonin triptofandan** (serotonin üzerinden) sentezlenir.",
+  "x": {
+   "A": "Epinefrin tirozinden (DOPA → dopamin → norepinefrin → epinefrin) yapılır.",
+   "C": "Melanin tirozinden (tirozinaz) yapılır; PKU'lu çocuklar açık tenli olur.",
+   "D": "Tiroksin tirozin kalıntılarının iyotlanmasıyla yapılır.",
+   "E": "Dopamin tirozinden yapılır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TİROZİN → katekolamin, melanin, tiroksin; TRİPTOFAN → serotonin, melatonin."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki amino asitlerden hangisi transaminasyon reaksiyonuna katılmaz?",
+  "o": [
+   "Histidin",
+   "Treonin",
+   "Fenilalanin",
+   "Glisin",
+   "İzolösin"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 23-24 · S57",
+  "tag": "fakulte",
+  "why": "Amino asitlerin çoğu transaminasyona katılır; **lizin ve treonin transaminasyona uğramaz**. Treonin, treonin dehidrataz ve aldolaz yollarıyla yıkılır.",
+  "x": {
+   "A": "Histidin transaminasyona katılabilir.",
+   "C": "Fenilalanin transaminasyonla fenilpirüvata dönüşebilir (PKU'da artar).",
+   "D": "Glisin transaminasyona katılır.",
+   "E": "İzolösin dallı zincirli aminotransferazla transamine olur."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TRANSAMİNASYONA UĞRAMAYAN: LİZİN + TREONİN."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki reaksiyonlardan hangisinin sonucunda amonyak açığa çıkmaz?",
+  "o": [
+   "Oksidatif deaminasyon reaksiyonu",
+   "Glutaminaz reaksiyonu",
+   "Karbamoil fosfat sentetaz 1 reaksiyonu",
+   "Pürin yıkım reaksiyonu",
+   "Glutamat dehidrojenaz reaksiyonu"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 23-24 · S58",
+  "tag": "fakulte",
+  "why": "**Karbamoil fosfat sentetaz I** üre döngüsünün ilk basamağında amonyağı **kullanır** (NH3 + CO2 + 2 ATP → karbamoil fosfat); amonyak açığa çıkarmaz. Oksidatif deaminasyon (glutamat dehidrogenaz), glutaminaz ve pürin yıkımı (AMP deaminaz) **NH3 açığa çıkarır**.",
+  "x": {
+   "A": "Oksidatif deaminasyon amino grubunu NH3 olarak serbestler.",
+   "B": "Glutaminaz glutamini glutamat + NH3'e yıkar.",
+   "D": "Pürin yıkımında AMP deaminaz NH3 açığa çıkarır.",
+   "E": "Glutamat dehidrogenaz NH3 açığa çıkarır."
+  },
+  "p": "52",
+  "hl": "1. Karaciğerde NH₃'nin akıbeti a) Başlıca yol: Üre sentezi Glutamin → Glutamat + NH₃ (glutaminaz) Glutamat → α-ketoglutarat + NH₃ (glutamat dehidrogenaz) Serbestleşen NH₃:Mitokondride karbamoil fosfat sentetaz I (CPS I) tarafından kullanılır.",
+  "akilda": "CPS-I = NH3'ü TÜKETİR (üre döngüsü başı) · GDH, glutaminaz NH3 ÜRETİR."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Üre döngüsünde açığa çıkan fumaratın karbon iskeletini oluşturan amino asit aşağıdakilerden hangisidir?",
+  "o": [
+   "Aspartat",
+   "Asparagin",
+   "Glutamat",
+   "Ornitin",
+   "Sitrülin"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S59",
+  "tag": "fakulte",
+  "why": "Üre döngüsünde **aspartat** sitrülinle birleşerek argininosüksinatı oluşturur; argininosüksinat liyaz bunu **arginin ve fumarata** ayırır. Fumaratın karbon iskeleti **aspartattan** gelir; fumarat TCA'da okzaloasetata, o da transaminasyonla yeniden aspartata döner.",
+  "x": {
+   "B": "Asparagin üre döngüsüne katılmaz.",
+   "C": "Glutamat azotunu transaminasyonla aspartata veya NH3'e aktarır; fumaratın karbon kaynağı değildir.",
+   "D": "Ornitin döngü içinde yeniden oluşur, fumarat vermez.",
+   "E": "Sitrülin argininosüksinatın arginin kısmını oluşturur."
+  },
+  "p": "58",
+  "hl": "TCA siklüsünde fumarattan oluşan oksalasetat transaminasyon ile aspartat oluşturur ki bu da üre siklüsünde kullanılır ( üre ve TCA siklüs bağlantısı) 5. Arginaz I Arginini ornitin ve üre oluşturmak üzere hidroliz eder.",
+  "akilda": "ARGİNİNOSÜKSİNAT → arginin + FUMARAT (karbonlar ASPARTATTAN)."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Fenilketonüri tanısı konulan bir bebekte fenilalanin alımı kısıtlanıyor. Bebeğin diyetine aşağıdaki amino asitlerden hangisi eklenmelidir?",
+  "o": [
+   "Triptofan",
+   "Tirozin",
+   "Treonin",
+   "Alanin",
+   "Valin"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 23-24 · S60",
+  "tag": "fakulte",
+  "why": "Fenilketonüride **fenilalanin hidroksilaz** eksikliği nedeniyle tirozin sentezlenemez; normalde esansiyel olmayan **tirozin şartlı esansiyel** hale gelir ve fenilalanin kısıtlanırken diyete **tirozin eklenmelidir**.",
+  "x": {
+   "A": "Triptofan metabolizması PKU'da bozulmaz; eklenmesi gerekmez.",
+   "C": "Treonin metabolizması PKU'dan etkilenmez.",
+   "D": "Alanin esansiyel değildir.",
+   "E": "Valin, akçaağaç şurubu idrar hastalığında kısıtlanan dallı zincirli amino asittir."
+  },
+  "p": "103",
+  "hl": "1- Fenilalanin kısıtlı diyet Anne sütü sınırlı verilir Özel medikal mamalar kullanılır (tirozin içeren, fenilalanin içermeyen) Yaşam boyu sürdürülmelidir (özellikle ilk 6 yıl çok kritik) 2- BH₄ tedavisi (sapropterin) BH₄-duyarlı PKU hastalarında işe yarar",
+  "akilda": "PKU: Phe ↓ diyet + TİROZİN ekle (şartlı esansiyel)."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdaki amino asitlerden hangisi 3-fosfogliserattan sentezlenir?",
+  "o": [
+   "Treonin",
+   "Glutamat",
+   "Alanin",
+   "Serin",
+   "Valin"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S62",
+  "tag": "fakulte",
+  "why": "**Serin**, glikoliz ara ürünü **3-fosfogliserattan** (3-PG dehidrogenaz → fosfoserin → serin) sentezlenir; serinden glisin ve sistein yapılabilir. Alanin pirüvattan, glutamat α-ketoglutarattan yapılır; treonin ve valin esansiyeldir.",
+  "x": {
+   "A": "Treonin esansiyeldir, vücutta sentezlenmez.",
+   "B": "Glutamat α-ketoglutarattan sentezlenir.",
+   "C": "Alanin pirüvattan transaminasyonla sentezlenir.",
+   "E": "Valin esansiyel dallı zincirli amino asittir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "3-PG → SERİN → glisin, sistein · pirüvat → alanin · α-KG → glutamat."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi/hangileri verilen molekül ile sentezlendiği amino asit eşleştirmesi için doğrudur? I. Taurin – Serin; II. GABA – Glutamik asit; III. Dopamin – Metiyonin; IV. Serotonin – Triptofan",
+  "o": [
+   "Yalnız I",
+   "III, IV",
+   "II, III",
+   "I, II",
+   "II, IV"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 23-24 · S63",
+  "tag": "fakulte",
+  "why": "**GABA glutamattan** (glutamat dekarboksilaz, PLP) ve **serotonin triptofandan** sentezlenir (II, IV doğru). **Taurin sisteinden**, **dopamin tirozinden** (DOPA üzerinden) sentezlenir (I, III yanlış).",
+  "x": {
+   "A": "I yanlıştır: taurin sisteinden yapılır.",
+   "B": "III yanlıştır: dopamin tirozinden yapılır.",
+   "C": "III yanlıştır.",
+   "D": "I yanlıştır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "GABA ← glutamat · SEROTONİN ← triptofan · TAURİN ← sistein · DOPAMİN ← tirozin."
  }
 ]

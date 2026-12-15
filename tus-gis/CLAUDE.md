@@ -38,6 +38,12 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Aynı dosyaya iki süreç yazmasın: denetim kilidi deste deste alır; hakem kaydı birleştirerek yazılır.
 - Kullanıcı "hepsini tara" derse anahtar kelimeyle süzme; her öğeyi tek tek değerlendir, README'ye bak.
 
+- Gemini ücretsiz kota MODEL BAŞINA günlük (3-flash-preview yalnız 20 istek); düşünme token'ı çıktıyı keser → maxOutputTokens 32768 + thinkingLevel. Yazar biterse lite modeller (3.5-flash-lite, 3.1-flash-lite-preview).
+- Soru seçimi dosya adına göre değil `deck` alanına göre (mb_ozet/enterik/salmonella/neisseria/sporlu → mbA/B/C/N/S dosyaları).
+- Kısa yazmalar `.kilit_json` altında (yeniden oku + birleştir + os.replace); gen_eksik çocuğunda `.kilit` alma (kilitlenir).
+- Fakülte sorusu tekrar kontrolü: sınav no (yıl+S) ve kök+DOĞRU ŞIK birlikte; aynı kök farklı cevap = ayrı soru. Docx/fotoğraf işaretli cevabı tek tek doğrula (22-23 S9 yanlış işaretliydi).
+- Fakülte SS eşleşmesi çoğu zaman alakasız çıkar → elle bak, uymayanı `fakulte_ekle.SS_YOK`'a yaz (SS'siz girer).
+
 ## Komutlar
 `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · `bin/banka_deste.py [deste...] [--say] [--limit N]` (çıkmış TUS + banka → slaytta karşılığı olan, kapıdan geçen) · `bin/kur.sh <deste>...` (PDF) · zamanlanmış: `bin/gen_eksik.sh` (03:04 + 12:04)
 

@@ -105,7 +105,8 @@ def existing_stems(deck: str, sec: str = "full") -> set[str]:
                 pass
     return stems
 
-WRITERS = [MODEL, "gemini-3-flash-preview", "gemini-flash-latest"]
+# her modelin ücretsiz günlük kotası ayrı (3-flash-preview: 20/gün) → çok model sırayla; YAZARLAR ortam değişkeniyle değişir
+WRITERS = os.environ.get("YAZARLAR", "gemini-3.8-flash,gemini-3.6-flash,gemini-3-flash-preview,gemini-flash-latest").split(",")
 
 
 KOTA = os.path.join(ROOT, "qb", "_kota.json")   # günlük kotası biten model → yeniden deneme zamanı (kota 08:00 UTC'de sıfırlanır)

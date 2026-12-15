@@ -17,7 +17,7 @@ SOL = {
 'k3#59': S(59, BK, 'DÖÇ-46', "Glikoliz reaksiyonları ile ilgili aşağıdaki tanımlamalardan hangisi yanlıştır?",
   ["Reaksiyonlar sitozolde başlayıp mitokondride devam eder.", "Reaksiyon boyunca oksijene ihtiyaç duyulmaz.", "Bir mol glikozun, 2 mol trioz fosfata dönüşümü için 2 mol ATP kullanılması gereklidir.", "Bir mol glikozun, pirüvata yıkımı sonucunda iki mol NADH iki mol NAD⁺'a okside edilir.", "Reaksiyonda kullanılan her ADP, substrat düzeyinde fosforilasyon yoluyla ATP'ye fosforile edilir."], "A",
   "**Glikoliz tamamen sitozolde** gerçekleşir; mitokondriye gitmez (pirüvat mitokondriye girer ve PDH ile asetil-KoA olur). **Oksijen gerekmez** (anaerobik yol). **Hazırlık evresinde 2 ATP** (HK, PFK-1) harcanır; fruktoz-1,6-BP → 2 trioz fosfat. **GAPDH'de 2 NADH** oluşur (aerobik/anaerobik NAD⁺ rejenerasyonu gerekir). **Substrat düzeyinde 4 ATP** (PGK ve PK) üretilir, net 2 ATP.",
-  ["Yanlış. Glikoliz **tamamen sitozoldedir**.", "Doğru: oksijen gerekmez.", "Doğru: 2 ATP harcanır.", "Doğru: 2 NADH oluşur.", "Doğru: PGK ve PK substrat düzeyi."],
+  ["Yanlış. Glikoliz **tamamen sitozoldedir**.", "Doğru: oksijen gerekmez.", "Doğru: 2 ATP harcanır.", "Bu ifade de hatalıdır: glikolizde 2 NAD⁺, 2 NADH'ye indirgenir (NADH oksitlenmez); sınav anahtarı A'dır.", "Doğru: PGK ve PK substrat düzeyi."],
   "Glikoliz = tamamen SİTOZOL, O₂'siz, net 2 ATP + 2 NADH.", f="Glikoliz", d=KH),
 'k3#60': S(60, BK, 'DÖÇ-46', "Sitrik asit siklüsü ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
   ["Asetil KoA ve oksalasetatın birleşmesi ile başlar.", "Siklüsün bir dönüşü sonucunda 10 ATP kazanılır.", "Glikozdan gelen karbon atomlarının CO₂ olarak uzaklaştırılmasını sağlar.", "Sitozolde gerçekleşir.", "Üç karboksil grubu taşır."], "D",

@@ -61,6 +61,9 @@ DECKS = {
  "mb_chlamydia": ("MİKROBİYOLOJİ", "Chlamydia ve Mycoplasma"),
  "mb_rickettsia": ("MİKROBİYOLOJİ", "Rickettsia ve Nocardia"),
  "mb_borrelia": ("MİKROBİYOLOJİ", "Borrelia ve Leptospira"),
+ "mb_imm": ("MİKROBİYOLOJİ", "İmmünoloji (Arel çıkmışları)"),
+ "mb_para": ("MİKROBİYOLOJİ", "Parazitoloji (Arel çıkmışları)"),
+ "mb_viro": ("MİKROBİYOLOJİ", "Viroloji (Arel çıkmışları)"),
 }
 MB_ORDER = ["mb_ozet", "mb_enterik", "mb_salmonella", "mb_lab", "mb_anaerob_gn", "mb_kivrik", "mb_kucuk",
             "mb_nonferm", "mb_neisseria", "mb_anaerop", "mb_sporlu", "mb_chlamydia", "mb_rickettsia", "mb_borrelia"]

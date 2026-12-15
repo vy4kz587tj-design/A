@@ -16,7 +16,7 @@ import slss
 ROOT = G.ROOT
 CACHE = os.path.join(ROOT, "qb", "_dogrulama.json")
 HAKEM1 = os.environ.get("HAKEM1", "gemini-flash-lite-latest,gemini-3.1-flash-lite").split(",")
-HAKEM2 = os.environ.get("HAKEM2", "gemini-3-flash-preview,gemma-4-31b-it").split(",")
+HAKEM2 = os.environ.get("HAKEM2", "gemini-3-flash-preview,gemini-3.5-flash,gemma-4-31b-it").split(",")
 RPM = {"gemini-flash-lite-latest": 14, "gemini-3.1-flash-lite": 14, "gemini-3-flash-preview": 9, "gemma-4-31b-it": 28}
 PAR = {1: 3, 2: 3}
 BATCH, SURUM = 10, 3

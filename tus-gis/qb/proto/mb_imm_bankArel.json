@@ -1,0 +1,577 @@
+[
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Hangisi tip 3 aşırı duyarlılık reaksiyonudur?",
+  "o": [
+   "Henoch-Schönlein purpurası",
+   "Anafilaksi",
+   "Astım",
+   "Yenidoğanın Rh uyuşmazlığı",
+   "Transfüzyon reaksiyonları"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 22-23 · S64",
+  "tag": "fakulte",
+  "why": "**Tip III aşırı duyarlılık**: dolaşan **antijen-antikor (immün) komplekslerinin** damar duvarında birikip **komplemanı aktive etmesiyle** oluşur (serum hastalığı, Arthus, SLE, poststreptokokal GN, **Henoch-Schönlein purpurası** – IgA kompleksi).",
+  "x": {
+   "B": "Anafilaksi IgE aracılı tip I reaksiyondur.",
+   "C": "Alerjik astım IgE aracılı tip I reaksiyondur.",
+   "D": "Rh uyuşmazlığı hücre yüzeyine bağlanan IgG ile tip II reaksiyondur.",
+   "E": "Transfüzyon reaksiyonları eritrosit antijenlerine karşı tip II reaksiyondur."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TİP I IgE – TİP II hücreye Ab (Rh, transfüzyon) – TİP III İMMÜN KOMPLEKS (HSP, serum hast.) – TİP IV T hücre."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi bir opsonin değildir?",
+  "o": [
+   "IgG",
+   "C3b",
+   "CRP",
+   "C5a",
+   "Surfaktan"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 22-23 · S65",
+  "tag": "fakulte",
+  "why": "**Opsoninler** mikroorganizmayı kaplayarak fagositik reseptörlerce tanınmasını kolaylaştırır: **IgG, C3b, CRP, MBL, surfaktan proteinleri (SP-A, SP-D)**. **C5a** opsonin değil, güçlü **anafilatoksin ve kemotaktik** faktördür.",
+  "x": {
+   "A": "IgG Fc reseptörü aracılığıyla en önemli opsoninlerdendir.",
+   "B": "C3b en önemli kompleman opsoninidir.",
+   "C": "CRP fosforilkoline bağlanarak opsonizasyon yapar.",
+   "E": "Surfaktan proteinleri (SP-A, SP-D) akciğerde opsonin görevi görür."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "OPSONİN: IgG, C3b, CRP, MBL, surfaktan · C5a = ANAFİLATOKSİN + KEMOTAKSİ."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "\"Antijen sunumuna gerek duymaz. Fc reseptörleri vardır. Antikor ile kaplanmış hücreleri perforin ve granzimleri ile öldürür. Hem doğal hem kazanılmış bağışıklıkta rol alır.\" Yukarıda özellikleri yazılmış olan hücre hangisidir?",
+  "o": [
+   "T helper hücresi",
+   "NK hücresi",
+   "Th17",
+   "Sitotoksik T lenfosit",
+   "Treg"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 22-23 · S66 / 23-24 S76",
+  "tag": "fakulte",
+  "why": "**NK hücreleri** MHC kısıtlaması ve antijen sunumu olmadan hedef hücreyi tanır; **FcγRIII (CD16)** ile antikorla kaplı hücreleri tanıyıp **perforin-granzim** ile öldürür (**ADCC**). Doğal bağışıklığın hücresidir, ADCC ile antikor yanıtına da katılır.",
+  "x": {
+   "A": "T helper hücreleri MHC-II ile sunulan antijeni tanır, hücre öldürmez.",
+   "C": "Th17 IL-17 salgılayarak nötrofil yanıtını yönetir.",
+   "D": "Sitotoksik T lenfosit MHC-I ile sunulan antijene gereksinim duyar.",
+   "E": "Treg bağışıklığı baskılar, hedef hücre öldürmez."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "ADCC = NK (CD16 / FcγRIII) + perforin-granzim, MHC gerekmez."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşı tipi ile aşı eşleştirmelerinden hangisi yanlıştır?",
+  "o": [
+   "Subunit aşı – tetanoz aşısı",
+   "İnaktif aşı – influenza aşısı",
+   "Polisakkarit aşısı – Haemophilus influenzae tip b aşısı",
+   "Canlı virüs aşısı – Sabin polio aşısı",
+   "Canlı bakteri aşısı – BCG aşısı"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 22-23 · S67",
+  "tag": "fakulte",
+  "why": "**Tetanoz aşısı toksoid aşıdır**: tetanospazminin formaldehitle toksisitesi giderilmiş, immünojenitesi korunmuş formudur; subunit aşı olarak eşleştirilmesi yanlıştır.",
+  "x": {
+   "B": "İnaktif influenza aşısı ölü virüs veya parçalarını içerir.",
+   "C": "Hib aşısı kapsül polisakkaridinin (PRP) proteine konjuge edildiği polisakkarit (konjuge) aşıdır.",
+   "D": "Sabin (oral polio) aşısı canlı attenüe virüs aşısıdır.",
+   "E": "BCG canlı attenüe M. bovis aşısıdır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Tetanoz/difteri = TOKSOİD · Sabin, KKK = CANLI virüs · BCG = CANLI bakteri."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi doğal bağışıklıkta minimal inflamasyon ve maksimum antiviral etkisi olan sitokindir?",
+  "o": [
+   "İnterferon alfa",
+   "İnterferon beta",
+   "İnterferon lambda",
+   "İnterferon gama",
+   "İnterferon omega"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 22-23 · S68 / 23-24 S67",
+  "tag": "fakulte",
+  "why": "**İnterferon lambda (tip III IFN)** reseptörü başlıca **epitel hücrelerinde** (solunum ve bağırsak mukozası) bulunduğundan mukozal yüzeylerde güçlü antiviral etki gösterir, sistemik **inflamasyonu en az** düzeyde tetikler.",
+  "x": {
+   "A": "IFN-α (tip I) güçlü antiviraldir ama reseptörü tüm hücrelerde olduğundan sistemik ateş ve inflamasyon yapar.",
+   "B": "IFN-β (tip I) de yaygın reseptörlüdür, sistemik etkilidir.",
+   "D": "IFN-γ (tip II) makrofaj aktive eden güçlü proinflamatuvar sitokindir.",
+   "E": "IFN-ω tip I interferondur, sistemik etkilidir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Tip III IFN-λ = EPİTELE özgü → maksimum antiviral, MİNİMAL inflamasyon."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi heterofil antijen-antikor reaksiyonuna örnek verilemez?",
+  "o": [
+   "Streptococcus pyogenes – miyokard dokusu",
+   "Weil-Felix testi – Proteus",
+   "T. pallidum – kardiyolipin",
+   "Gruber-Widal testi – stafilokok",
+   "Mycoplasma pneumoniae – eritrosit I antijeni"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 22-23 · S69",
+  "tag": "fakulte",
+  "why": "**Heterofil antijenler** farklı türlerde bulunan, çapraz reaksiyon veren ortak antijenlerdir: S. pyogenes–miyokard (romatizmal ateş), **Weil-Felix** (riketsiya–Proteus OX), **kardiyolipin** (sifiliz, VDRL/RPR), M. pneumoniae–eritrosit I antijeni (soğuk aglütinin). **Gruber-Widal** testi tifoda **Salmonella O ve H antijenlerine** karşı antikor arar; stafilokokla ilgisi yoktur.",
+  "x": {
+   "A": "S. pyogenes M proteini ile miyokard arasındaki çapraz reaksiyon romatizmal ateşe yol açar.",
+   "B": "Weil-Felix testinde riketsiya antikorları Proteus OX antijenleriyle aglütinasyon verir.",
+   "C": "Sifilizde nontreponemal testler (VDRL/RPR) kardiyolipin antijeni kullanır.",
+   "E": "M. pneumoniae soğuk aglütininleri eritrosit I antijenine bağlanır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "HETEROFİL: Weil-Felix (Proteus), VDRL (kardiyolipin), Paul-Bunnell (EBV), soğuk aglütinin (Mycoplasma) · WİDAL = Salmonella."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Antijenin giriş yeri ile bunu ilk karşılayan immün sistem oluşumu eşleştirmelerinden hangisi yanlıştır?",
+  "o": [
+   "Kan yolu – dalak",
+   "Oral yol – mukoza altı lenfoid doku",
+   "Cinsel yol – inguinal lenf nodları",
+   "Solunum sistemi – mukoza altı lenfoid doku",
+   "Deri – deri altı lenfoid doku"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 22-23 · S70",
+  "tag": "fakulte",
+  "why": "Antijeni ilk karşılayan yapı giriş yoluna göre değişir: **kan → dalak**, **deri → deri ilişkili lenfoid doku**, **mukozal yollar (oral, solunum, ürogenital) → mukoza altı lenfoid doku (MALT)**. Cinsel yol mukozal bir yoldur; antijeni ilk karşılayan inguinal lenf nodları değil, genital mukoza altındaki lenfoid dokudur.",
+  "x": {
+   "A": "Kana geçen antijen ilk olarak dalakta karşılanır.",
+   "B": "Oral yoldan gelen antijeni GALT (Peyer plakları) karşılar.",
+   "D": "Solunum yolunda mukoza altı lenfoid doku (BALT/NALT) karşılar.",
+   "E": "Deriden giren antijeni deri ilişkili lenfoid doku (Langerhans hücreleri) karşılar."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "KAN → DALAK · DERİ → deri lenfoid doku · MUKOZA (oral, solunum, GENİTAL) → MALT."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "İmmün cevap geliştiren antijen tiplerinden \"timus bağımsız antijenler\" ile ilgili olarak hangisi yanlıştır?",
+  "o": [
+   "Timus bağımsız antijenler direkt B hücrelerini uyarır.",
+   "Bellek hücresi gelişmez.",
+   "Süperantijenler bunlara örnek verilebilir.",
+   "Sadece humoral yanıt gelişir.",
+   "İmmün yanıt sonrası IgG ve IgM oluşur."
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 22-23 · S71 / 23-24 S69",
+  "tag": "fakulte",
+  "why": "**Timus bağımsız antijenler** (polisakkaritler, LPS, polimerik flagellin) tekrarlayan epitoplarıyla B hücre reseptörlerini çapraz bağlayıp **T yardımı olmadan** B hücresini uyarır. T yardımı olmadığından **sınıf değişimi olmaz → başlıca IgM** oluşur, bellek gelişmez, yalnız humoral yanıt vardır. IgG oluştuğunu söylemek yanlıştır.",
+  "x": {
+   "A": "TI antijenler B hücresini doğrudan (T yardımı olmadan) uyarır.",
+   "B": "T yardımı olmadığından bellek hücresi gelişmez.",
+   "C": "Sınav anahtarı bu ifadeyi doğru kabul eder: B hücre süperantijenleri (ör. stafilokok protein A) B hücresini T yardımı olmadan poliklonal uyarır.",
+   "D": "T hücre yanıtı oluşmaz, yalnız humoral yanıt gelişir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TİMUS BAĞIMSIZ: polisakkarit/LPS → yalnız IgM, BELLEK YOK, sınıf değişimi YOK."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi MHC tip II özelliği değildir?",
+  "o": [
+   "B hücrelerinde bulunur.",
+   "Dendritik hücrelerde bulunur.",
+   "HLA-DP alt tipi bulunur.",
+   "İmmünglobulin süper ailesindendir.",
+   "Epitel hücrelerinde bulunur."
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 22-23 · S72 / 23-24 S70",
+  "tag": "fakulte",
+  "why": "**MHC sınıf II (HLA-DP, -DQ, -DR)** başlıca **profesyonel antijen sunan hücrelerde** (dendritik hücre, makrofaj, B lenfosit) bulunur ve CD4⁺ T hücrelerine antijen sunar; immünglobulin süper ailesinin üyesidir. Epitel dahil tüm çekirdekli hücrelerde bulunan **MHC sınıf I**'dir.",
+  "x": {
+   "A": "B lenfositler profesyonel antijen sunan hücredir, MHC-II taşır.",
+   "B": "Dendritik hücreler en güçlü antijen sunan hücredir, MHC-II taşır.",
+   "C": "MHC-II alt tipleri HLA-DP, -DQ ve -DR'dir.",
+   "D": "MHC molekülleri immünglobulin süper ailesindendir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "MHC-I = tüm çekirdekli hücreler → CD8 · MHC-II = APC (DC, makrofaj, B) → CD4."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Th hücrelerinden hangisi bağışıklığı baskılayıcı etki yapar?",
+  "o": [
+   "Th17",
+   "Th1",
+   "Th2",
+   "Treg",
+   "γδ T lenfositler"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 22-23 · S73",
+  "tag": "fakulte",
+  "why": "**Regülatör T hücreleri (Treg; CD4⁺CD25⁺FOXP3⁺)** **IL-10 ve TGF-β** salgılayarak ve CTLA-4 aracılığıyla bağışıklık yanıtını baskılar, periferik toleransı sağlar.",
+  "x": {
+   "A": "Th17 IL-17 ile nötrofil aracılı inflamasyonu artırır.",
+   "B": "Th1 IFN-γ ile makrofajı aktive eder, hücresel yanıtı artırır.",
+   "C": "Th2 IL-4/5/13 ile B hücre, IgE ve eozinofil yanıtını artırır.",
+   "E": "γδ T lenfositler mukozal savunmada görevli efektör hücrelerdir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TREG (FOXP3) = BASKILAYICI (IL-10, TGF-β)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Hangisi Th lenfositlerden salgılanan ve işlevsel öbek oluşturan, hücresel immün yanıtı artıran sitokindir?",
+  "o": [
+   "IL-1",
+   "IL-2",
+   "IL-4",
+   "IL-5",
+   "IL-10"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 22-23 · S74",
+  "tag": "fakulte",
+  "why": "**IL-2** aktive Th hücrelerinden salgılanan **T hücre büyüme faktörüdür**; otokrin/parakrin etkiyle antijene özgü T hücrelerinin **klonal çoğalmasını (işlevsel öbek)** sağlar, sitotoksik T ve NK hücrelerini uyarır.",
+  "x": {
+   "A": "IL-1 makrofajdan salgılanan proinflamatuvar ve pirojen sitokindir.",
+   "C": "IL-4 Th2'den salgılanır, B hücre ve IgE yanıtını artırır.",
+   "D": "IL-5 eozinofil gelişimini ve IgA yanıtını uyarır.",
+   "E": "IL-10 antiinflamatuvar, baskılayıcı sitokindir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "IL-2 = T hücre BÜYÜME faktörü (klonal çoğalma)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi özellikle hücre içinde glukoz, ürik asit ve trigliserit inflamazomları olduğunda immünolojik cevabın başlamasında rol alır?",
+  "o": [
+   "RIG (retinoik asit indüklenebilir) benzeri reseptörler",
+   "NOD (nükleotid oligomerizasyon domain) benzeri reseptörler",
+   "TLR (Toll benzeri reseptörler)",
+   "Kemokin reseptörleri",
+   "CD14 reseptörü"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 22-23 · S75 / 23-24 S75",
+  "tag": "fakulte",
+  "why": "**NOD benzeri reseptörler (NLR; özellikle NLRP3)** sitoplazmada **inflamazom** kompleksini oluşturur; ürik asit kristalleri ve metabolik tehlike sinyallerini algılayıp **kaspaz-1** aracılığıyla **IL-1β ve IL-18** salınımını başlatır.",
+  "x": {
+   "A": "RIG benzeri reseptörler sitoplazmada viral RNA'yı algılar.",
+   "C": "TLR'ler hücre yüzeyi ve endozomda mikrobiyal yapıları tanır, inflamazom oluşturmaz.",
+   "D": "Kemokin reseptörleri lökosit göçünü yönlendirir.",
+   "E": "CD14 LPS'yi TLR4'e sunan yardımcı reseptördür."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "İNFLAMAZOM = NLR (NLRP3) → kaspaz-1 → IL-1β, IL-18 (gut, ürat)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Gebe bir hastada konjenital anomaliye yol açabilecek bir enfeksiyona ait IgG ve IgM testleri aynı anda pozitif bulunduğunda aşağıdaki testlerden hangisi yapılmalıdır?",
+  "o": [
+   "IgA",
+   "IgE",
+   "IgG avidite",
+   "IgG afinite",
+   "IgM afinite"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 22-23 · S76",
+  "tag": "fakulte",
+  "why": "Gebede IgM ve IgG birlikte pozitifse enfeksiyonun yeni mi eski mi olduğunu ayırmak için **IgG avidite testi** yapılır: **düşük avidite yakın zamanda geçirilmiş (primer) enfeksiyonu**, **yüksek avidite** en az birkaç ay önce geçirilmiş enfeksiyonu gösterir (toksoplazma, CMV, rubella).",
+  "x": {
+   "A": "IgA ölçümü yeni-eski enfeksiyon ayrımında standart test değildir.",
+   "B": "IgE alerjik yanıt ve parazit enfeksiyonlarında artar.",
+   "D": "Afinite tek bir bağlanma bölgesinin gücüdür; rutin tanı testi olarak kullanılmaz.",
+   "E": "IgM afinite testi rutin tanıda kullanılmaz."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "IgM + IgG birlikte (+) gebe → IgG AVİDİTE: düşük = YENİ enfeksiyon."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Hangisi tip 2 aşırı duyarlılık reaksiyonudur?",
+  "o": [
+   "Henoch-Schönlein purpurası",
+   "Anafilaksi",
+   "Astım",
+   "Yenidoğanın Rh uyuşmazlığı",
+   "Serum hastalığı"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S64",
+  "tag": "fakulte",
+  "why": "**Tip II aşırı duyarlılık**: IgG/IgM'nin **hücre yüzeyindeki antijenlere bağlanmasıyla** kompleman aktivasyonu, opsonizasyon ve ADCC sonucu hücre yıkımıdır. **Yenidoğanın Rh uyuşmazlığında** annenin anti-D IgG'si plasentayı geçip fetüsün Rh⁺ eritrositlerini yıkar.",
+  "x": {
+   "A": "HSP, IgA immün kompleks birikimiyle oluşan tip III reaksiyondur.",
+   "B": "Anafilaksi IgE aracılı tip I reaksiyondur.",
+   "C": "Alerjik astım IgE aracılı tip I reaksiyondur.",
+   "E": "Serum hastalığı immün kompleks aracılı tip III reaksiyondur."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "TİP II = hücreye bağlanan antikor → Rh uyuşmazlığı, transfüzyon reaksiyonu, otoimmün hemoliz."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi güçlü anafilaktik ve inflamatuvar üründür?",
+  "o": [
+   "IgG",
+   "C3b",
+   "CRP",
+   "C5a",
+   "Surfaktan"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S65",
+  "tag": "fakulte",
+  "why": "**C5a** komplemanın en güçlü **anafilatoksinidir** (C5a > C3a > C4a): mast hücresi degranülasyonu ve damar geçirgenliği artışı yapar, nötrofiller için güçlü **kemotaktik** faktördür.",
+  "x": {
+   "A": "IgG opsonizasyon ve kompleman aktivasyonunda görevlidir.",
+   "B": "C3b esas olarak opsonindir.",
+   "C": "CRP akut faz proteini ve opsonindir.",
+   "E": "Surfaktan proteinleri akciğerde opsonin görevi görür."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "ANAFİLATOKSİN: C5a > C3a > C4a · C5a = kemotaksi."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Hangi aşı gebelikte yapılmamalıdır?",
+  "o": [
+   "Subunit aşı – tetanoz aşısı",
+   "İnaktif aşı – influenza aşısı",
+   "Polisakkarit aşısı – Haemophilus influenzae tip b aşısı",
+   "Canlı virüs aşısı – Sabin polio aşısı",
+   "Rekombinant aşı – hepatit B aşısı"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S66",
+  "tag": "fakulte",
+  "why": "**Canlı attenüe aşılar** (Sabin oral polio, KKK, suçiçeği, sarı humma, BCG) fetüse geçme riski nedeniyle **gebelikte kontrendikedir**. İnaktif, toksoid, polisakkarit ve rekombinant aşılar gerektiğinde gebelikte yapılabilir.",
+  "x": {
+   "A": "Tetanoz aşısı (toksoid) gebelikte yapılabilir ve önerilir.",
+   "B": "İnaktif influenza aşısı gebelikte önerilir.",
+   "C": "Hib polisakkarit (konjuge) aşısı canlı değildir.",
+   "E": "Rekombinant hepatit B aşısı gebelikte gerektiğinde yapılabilir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "GEBELİKTE CANLI AŞI YOK: Sabin, KKK, suçiçeği, sarı humma, BCG."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "IgM için hangisi yanlıştır?",
+  "o": [
+   "Plasentadan geçerek bebeği 6 ay bağışıklar.",
+   "Pentamer yapıdadır.",
+   "Akut enfeksiyon göstergesidir.",
+   "Olgun B lenfositlerin yüzeyinde monomer olarak bulunur.",
+   "Plazmositler tarafından salgılanır."
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 23-24 · S68",
+  "tag": "fakulte",
+  "why": "**IgM** pentamer yapılı en büyük immünglobulindir, **plasentadan geçemez**; primer (akut) yanıtta ilk oluşan antikordur. Olgun naif B hücrelerinin yüzeyinde **monomer IgM** (ve IgD) reseptör olarak bulunur. Plasentadan geçip bebeği yaklaşık 6 ay koruyan **IgG**'dir.",
+  "x": {
+   "B": "Salgılanan IgM J zinciriyle bağlı pentamerdir.",
+   "C": "IgM akut enfeksiyonun göstergesidir.",
+   "D": "Naif B hücresinde monomer IgM yüzey reseptörüdür.",
+   "E": "IgM plazma hücreleri tarafından salgılanır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "PLASENTA = yalnız IgG · IgM = pentamer, AKUT, ilk antikor."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Th hücrelerinden hangisi özellikle B lenfosit aktivasyonunda etki yapar?",
+  "o": [
+   "Th17",
+   "Th1",
+   "Th2",
+   "Treg",
+   "γδ T lenfositler"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 23-24 · S71",
+  "tag": "fakulte",
+  "why": "**Th2 hücreleri** **IL-4, IL-5, IL-13** salgılayarak **B lenfosit aktivasyonu**, antikor üretimi ve **IgE'ye sınıf değişimini** uyarır; helmint savunması ve alerjide rol oynar.",
+  "x": {
+   "A": "Th17 IL-17 ile nötrofil aracılı yanıtı yönetir.",
+   "B": "Th1 IFN-γ ile makrofaj aktivasyonu ve hücresel bağışıklık sağlar.",
+   "D": "Treg bağışıklık yanıtını baskılar.",
+   "E": "γδ T lenfositler mukozal savunmada görevli efektör hücrelerdir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Th2 (IL-4, 5, 13) → B HÜCRESİ, IgE, eozinofil."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Hangisi antiinflamatuvar bir sitokindir?",
+  "o": [
+   "IL-1",
+   "IL-2",
+   "IL-4",
+   "IL-5",
+   "IL-10"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 23-24 · S72",
+  "tag": "fakulte",
+  "why": "**IL-10** (Treg, makrofaj ve Th2 kaynaklı) makrofaj ve dendritik hücre aktivasyonunu, IL-12 ve proinflamatuvar sitokin üretimini baskılayan **antiinflamatuvar** sitokindir (TGF-β ile birlikte).",
+  "x": {
+   "A": "IL-1 proinflamatuvar ve pirojen sitokindir.",
+   "B": "IL-2 T hücre çoğalmasını uyarır.",
+   "C": "IL-4 B hücre ve Th2 yanıtını uyarır.",
+   "D": "IL-5 eozinofil gelişimini uyarır."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "ANTİİNFLAMATUVAR = IL-10 + TGF-β."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Makrofaj aktivasyonu yaparak granülomatöz inflamasyonu uyaran en önemli sitokin hangisidir?",
+  "o": [
+   "IL-1",
+   "IFN-γ",
+   "TNF-β",
+   "IFN-α",
+   "TGF-β"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 23-24 · S73",
+  "tag": "fakulte",
+  "why": "**IFN-γ** (Th1 ve NK hücrelerinden) **makrofajları aktive eden en önemli sitokindir**; hücre içi mikroorganizmaların öldürülmesini ve **granülomatöz inflamasyonu** (ör. tüberküloz) uyarır, MHC ekspresyonunu artırır.",
+  "x": {
+   "A": "IL-1 makrofajın ürettiği pirojen ve proinflamatuvar sitokindir.",
+   "C": "TNF-β (lenfotoksin) sitotoksik etkili sitokindir.",
+   "D": "IFN-α antiviral tip I interferondur.",
+   "E": "TGF-β baskılayıcı ve fibrozis yapıcı sitokindir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "MAKROFAJ AKTİVASYONU + GRANÜLOM = IFN-γ (Th1)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Damardan verilen ilaç sonrası 1-2 dakika içinde \"şiddetli yüz kızarması, deride kırmızı döküntüler, nöbet tarzında öksürük-hapşırık, nefes darlığı ve bayılma\" gelişen hastada en büyük olasılıkla aşağıdakilerden hangisi gelişmiş olabilir?",
+  "o": [
+   "Septik şok",
+   "Astım",
+   "Ürtiker",
+   "Anaflaktik şok",
+   "Serum hastalığı"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S74",
+  "tag": "fakulte",
+  "why": "İlaç verildikten **dakikalar içinde** yaygın eritem-ürtiker, bronkospazm (öksürük, nefes darlığı) ve hipotansiyon-senkop gelişmesi, **IgE aracılı tip I aşırı duyarlılığın sistemik formu olan anaflaktik şoktur**; mast hücresinden histamin ve lökotrien salınımıyla oluşur.",
+  "x": {
+   "A": "Septik şok enfeksiyona bağlıdır, saatler-günler içinde gelişir.",
+   "B": "Astım tek başına deri bulguları ve şok tablosu yapmaz.",
+   "C": "Ürtiker yalnız deri bulgusudur; solunum ve dolaşım tutulumu yapmaz.",
+   "E": "Serum hastalığı tip III reaksiyondur, 1-2 hafta sonra ortaya çıkar."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "DAKİKALAR + deri + solunum + hipotansiyon = ANAFİLAKSİ (tip I, IgE)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi immünolojik (serolojik) tanının kullanım amaçlarından biri değildir?",
+  "o": [
+   "Enfeksiyon hastalığının nedeni olan etkeni antikor ya da antijen tayini yoluyla tanımlamak.",
+   "Enfeksiyon hastalığının nedeni olan etkeni genomik özellikleri bakımından tanımlamak.",
+   "Bir kişi veya toplumun bağışıklığını saptamak.",
+   "Mikroorganizmaların serogrup, serotip ve immünolojik tiplendirilmesi.",
+   "Enfeksiyon hastalığının tedavi ve prognozunu tayin etmek."
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 23-24 · S77",
+  "tag": "fakulte",
+  "why": "**Serolojik (immünolojik) tanı** antijen-antikor reaksiyonuna dayanır: etkeni antijen/antikor tayiniyle tanımlamak, **bağışıklık durumunu saptamak**, **serogrup/serotip tiplendirmesi** yapmak, tedavi yanıtı ve prognozu izlemek için kullanılır. Etkeni **genomik özelliklerine göre tanımlamak moleküler (nükleik asit) yöntemlerin** konusudur.",
+  "x": {
+   "A": "Antijen veya antikor tayini serolojik tanının temel amacıdır.",
+   "C": "Bağışıklık durumu (seroprevalans, aşı yanıtı) serolojiyle saptanır.",
+   "D": "Serotiplendirme antikorlarla yapılan serolojik bir işlemdir.",
+   "E": "Antikor titrelerinin izlenmesi tedavi yanıtı ve prognozu gösterir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "SEROLOJİ = antijen-antikor · GENOM = MOLEKÜLER (PCR, dizileme)."
+ },
+ {
+  "deck": "mb_imm",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi immünolojik (serolojik) yöntemlerden biri değildir?",
+  "o": [
+   "Lam aglütinasyonu",
+   "Presipitasyon",
+   "Flokülasyon",
+   "Real-time PCR",
+   "ELISA"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 23-24 · S78",
+  "tag": "fakulte",
+  "why": "**Lam aglütinasyonu, presipitasyon, flokülasyon ve ELISA** antijen-antikor reaksiyonuna dayanan **serolojik yöntemlerdir**. **Real-time PCR** nükleik asidi çoğaltıp eş zamanlı ölçen **moleküler** bir yöntemdir.",
+  "x": {
+   "A": "Lam aglütinasyonu partiküler antijenle yapılan serolojik testtir.",
+   "B": "Presipitasyon çözünür antijen-antikor reaksiyonudur.",
+   "C": "Flokülasyon (ör. VDRL) presipitasyonun bir türüdür.",
+   "E": "ELISA enzim işaretli antikorla yapılan serolojik testtir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "SEROLOJİ: aglütinasyon, presipitasyon, flokülasyon, ELISA · PCR = moleküler."
+ }
+]
