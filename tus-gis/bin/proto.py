@@ -263,10 +263,16 @@ class Book:
         c = self.c
         num = f"{n}."; ind = 26
         stem = [(q["stem"], "LSB", RED)]
-        if q.get("src") and q.get("tag") != "slayt": stem.append((f" ({q['src']})", "LS", GRAY))
-        h0 = self.para_h(stem, 8.6, 11, indent=ind)
+        fak = str(q.get("src", "")).startswith("Arel")
+        if q.get("src") and q.get("tag") != "slayt" and not fak: stem.append((f" ({q['src']})", "LS", GRAY))
+        h0 = self.para_h(stem, 8.6, 11, indent=ind) + (13 if fak else 0)
         self.need(h0 + 14 + 5 * 11 + (40 if full else 0))
         y0 = self.y
+        if fak:   # kullanıcı: çıkmış etiketi sorunun üzerinde yazsın
+            lab = U(q["src"]); lw_ = tw(lab, "LSB", 6.8) + 8
+            c.setFillColorRGB(*RED); c.roundRect(self.x() + ind - 2, self.y - 10.5, lw_, 10.5, 2, stroke=0, fill=1)
+            c.setFillColorRGB(1, 1, 1); draw(c, self.x() + ind + 2, self.y - 8, lab, "LSB", 6.8)
+            self.y -= 13
         c.setFillColorRGB(*RED); draw(c, self.x(), self.y - 8, num, "LSB", 8.6)
         self.para(stem, 8.6, 11, indent=ind, justify=False)
         # şıklar
@@ -307,6 +313,7 @@ class Book:
         self.y -= 18
 
     def slide(self, q):
+        if not int(q.get("p") or 0): return   # slaytta emin yer yok → SS koyma (yanlış yer gösterme)
         try:
             o = q.get("o") or []; ai = "ABCDE".index(q["a"]) if q.get("a") in list("ABCDE") else 0
             path, pg, sc = slss.shot(q["deck"], int(q["p"]), q.get("hl", ""), ans=o[ai] if ai < len(o) else "", stem=q.get("stem", ""))
@@ -322,7 +329,8 @@ class Book:
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
         self.y -= ih + 2
-        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği cümle kırmızı çerçevede, lacivert okla gösterildi" if sc else f"Bu PDF'te sayfa {pg} (ilgili slayt)", "LSI", 5.8)
+        c.setFillColorRGB(*GRAY); yer = f"{DECKS[q['deck']][1]} slaytı s. {pg}" if getattr(self, "harici", False) else f"Bu PDF'te sayfa {pg}"
+        draw(c, x, self.y - 7, f"{yer} — cevabın geçtiği cümle kırmızı çerçevede, lacivert okla gösterildi" if sc else f"{yer} (ilgili slayt)", "LSI", 5.8)
         self.y -= 14
 
     def akilda(self, text):
@@ -360,9 +368,13 @@ def load(globs):
         seen.add(k); out.append(q)
     return out
 
+BOOKS["arel"] = ("arel_cikmislar", "Arel Fakülte Çıkmışları (tümü)", list(DECKS), ["*_part*.json", "*_bank*.json"])
+
 def build(code):
     fname, title, decks, globs = BOOKS[code]
     qs = load(globs)
+    arel = code == "arel"
+    if arel: qs = [q for q in qs if str(q.get("src", "")).startswith("Arel")]
     full = {d: [q for q in qs if q["deck"] == d and q.get("sec") != "practice"] for d in decks}
     prac = {d: [q for q in qs if q["deck"] == d and q.get("sec") == "practice"] for d in decks}
     for d in decks: full[d].sort(key=lambda q: int(q.get("p", 0))); prac[d].sort(key=lambda q: int(q.get("p", 0)))
@@ -372,8 +384,9 @@ def build(code):
     out = os.path.join(ROOT, "out", f"SORU_{fname}.pdf")
     b = Book(out, head)
     for d in decks:
-        if os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
-    b.head = f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
+        if not arel and os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
+    b.harici = arel
+    b.head = "AREL ÇIKMIŞ - SİNDİRİM SİSTEMİ - " if arel else f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
     b.new_page(); b.top_now = TOP; n = 0
     for d in decks:
         for q in full[d]:

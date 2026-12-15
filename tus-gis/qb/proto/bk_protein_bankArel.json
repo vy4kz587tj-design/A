@@ -1,0 +1,102 @@
+[
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi/hangileri amino asit metabolizmasında metil grubu transferinde rol alır?\nI. Tetrahidrobiopterin\nII. Tetrahidrofolat\nIII. Piridoksal fosfat\nIV. S-Adenozin metyonin\nV. Biyotin",
+  "o": [
+   "I ve II",
+   "II ve IV",
+   "III ve IV",
+   "III ve V",
+   "Yalnız V"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 24-25 · S74",
+  "tag": "fakulte",
+  "why": "**Tek karbon (metil) transferi**: **tetrahidrofolat (THF; formil, metilen, metil)** ve **S-adenozilmetionin (SAM; aktif metil)**. **BH4** hidroksilasyon kofaktörü, **PLP** transaminasyon/dekarboksilasyon, **biyotin** karboksilasyon koenzimidir.",
+  "x": {
+   "A": "BH4 metil taşımaz.",
+   "C": "PLP metil taşımaz.",
+   "D": "PLP ve biyotin metil taşımaz.",
+   "E": "Biyotin karboksilasyon koenzimi."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Metil taşıyıcılar: THF (folat) + SAM · BH4 (hidroksilasyon) · PLP · biyotin (CO₂)."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi üre döngüsünde kullanılan maddelerden biri değildir?",
+  "o": [
+   "HCO₃⁻",
+   "Aspartat",
+   "NH₄⁺",
+   "Arjinin",
+   "ATP"
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 24-25 · S75",
+  "tag": "fakulte",
+  "why": "Üre sentezinde **kullanılan (girdi) maddeler**: **NH₄⁺, HCO₃⁻ (CO₂), aspartat, ATP (3 ATP, 4 yüksek enerjili bağ), N-asetilglutamat (aktivatör)**. **Arjinin** döngünün **ara ürünüdür** (arjinaz ile üre + ornitin verir), girdi değildir.",
+  "x": {
+   "A": "HCO₃⁻ karbamoil fosfat sentezinde kullanılır.",
+   "B": "Aspartat ürenin 2. azotunu verir.",
+   "C": "NH₄⁺ CPS-I substratıdır.",
+   "E": "ATP kullanılır (3 ATP)."
+  },
+  "p": "58",
+  "hl": "TCA siklüsünde fumarattan oluşan oksalasetat transaminasyon ile aspartat oluşturur ki bu da üre siklüsünde kullanılır ( üre ve TCA siklüs bağlantısı) 5. Arginaz I Arginini ornitin ve üre oluşturmak üzere hidroliz eder.",
+  "akilda": "Üre girdileri: NH₄⁺ + HCO₃⁻ + Asp + 3 ATP · arjinin = ara ürün."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi/hangileri verilen molekül ve sentezlendiği amino asit eşleştirmesi için doğrudur?\nI. Serotonin—Serin\nII. Histamin—Histidin\nIII. Melatonin—Metyonin\nIV. Dopamin—Tirozin",
+  "o": [
+   "I ve II",
+   "II ve III",
+   "II ve IV",
+   "I, II ve III",
+   "II, III ve IV"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 24-25 · S78",
+  "tag": "fakulte",
+  "why": "Doğru eşleşmeler: **Histamin ← histidin (histidin dekarboksilaz, PLP)**; **dopamin ← tirozin (tirozin hidroksilaz → DOPA → DOPA dekarboksilaz)**. **Serotonin ve melatonin ← triptofan** (5-HTP → serotonin → N-asetilserotonin → melatonin).",
+  "x": {
+   "A": "Serotonin serinden değil triptofandan.",
+   "B": "Melatonin metyoninden değil triptofandan.",
+   "D": "I ve III yanlış.",
+   "E": "III yanlış."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Serotonin + melatonin = TRİPTOFAN · histamin = histidin · dopamin = tirozin."
+ },
+ {
+  "deck": "bk_protein",
+  "sec": "full",
+  "stem": "Fenilketonüri tanısı almış bir hastada aşağıdakilerden hangisinin besinsel kısıtlaması yapılmalıdır?",
+  "o": [
+   "Valin",
+   "Fenilalanin",
+   "Tirozin",
+   "Triptofan",
+   "Glisin"
+  ],
+  "a": "B",
+  "src": "Arel çıkmış – 24-25 · S79",
+  "tag": "fakulte",
+  "why": "**PKU**: **fenilalanin hidroksilaz (PAH)** (veya BH4 metabolizması) eksikliği; **fenilalanin tirozine dönüşemez**, birikir (fenilpirüvat, fenilasetat, fenillaktat). Tedavi: **fenilalanin kısıtlı diyet**, **tirozin takviyesi** (esansiyel hale gelir). Tedavisiz zihinsel gerilik, nöbet, hipopigmentasyon, **'fare idrarı' kokusu**.",
+  "x": {
+   "A": "Valin kısıtlanmaz.",
+   "C": "Tirozin tersine takviye edilir (esansiyel olur).",
+   "D": "Triptofan kısıtlanmaz.",
+   "E": "Glisin kısıtlanmaz."
+  },
+  "p": "101",
+  "hl": "Erken tanı konulmaz ve diyet başlanmazsa: Zihinsel ve motor gerilik (ilk aylardan itibaren, Nedeni: Beyinde fenilalanin birikir → beyin gelişimi ve miyelinleşme baskılanır, dopamin, norepinefrin sentezi azalır) Mikrosefali Epileptik nöbetler Açık ten ve saç rengi (melanin azalması) Egzama benzeri cilt döküntüleri İdrarda ve terde “küf gibi” koku (fenilasetat nedeniyle) Otizm benzeri davranışlar",
+  "akilda": "PKU: Phe kısıtla + Tyr ekle."
+ }
+]

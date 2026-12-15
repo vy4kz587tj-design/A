@@ -1,0 +1,77 @@
+[
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aşağıdaki verilen özellikler, hangi cins bakterileri ifade etmektedir?\nI. Sülfatı sülfite indirger.\nII. Gram pozitif hücre duvar yapısına sahiptir.\nIII. Sıkı bir anaerobik metabolizmaya sahiptir.\nIV. Endospor oluşturur.",
+  "o": [
+   "Clostridium spp.",
+   "Nocardia spp.",
+   "Bacillus spp.",
+   "Bacteroides spp.",
+   "Rickettsia spp."
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 24-25 · S33",
+  "tag": "fakulte",
+  "why": "**Clostridium**: **Gram pozitif**, **sıkı (obligat) anaerob**, **endospor** oluşturan basiller; **sülfatı sülfite indirger (sülfit indirgeyen)**. Bacillus **aerob/fakültatif** sporludur; Nocardia aerob, zayıf asido-rezistan; Bacteroides Gram negatif spor yapmayan anaerob; Rickettsia hücre içi zorunlu parazit Gram negatif.",
+  "x": {
+   "B": "Nocardia aeroptur, spor yapmaz.",
+   "C": "Bacillus aerob/fakültatif sporludur.",
+   "D": "Bacteroides Gram negatif ve spor yapmaz.",
+   "E": "Rickettsia zorunlu hücre içi Gram negatiftir."
+  },
+  "p": "19",
+  "hl": " Clostridium spp.",
+  "akilda": "Gram(+) + anaerob + sporlu = CLOSTRIDIUM."
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aşağıda verilen bakteri ve Gram boyanma sonucu eşleştirmelerinden hangisi en doğrusudur?\nI. Chlamydia trachomatis — a. Gram pozitif basil\nII. Clostridium tetani — b. Gram negatif basil\nIII. Borrelia burgdorferi — c. Gram boyanmaz",
+  "o": [
+   "I-a, II-b, III-c",
+   "I-b, II-a, III-c",
+   "I-c, II-a, III-b",
+   "I-c, II-b, III-a",
+   "I-b, II-c, III-a"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 24-25 · S41",
+  "tag": "fakulte",
+  "why": "**Chlamydia trachomatis** hücre içi zorunlu, **peptidoglikan yok/ince** olduğundan **Gram boyanmaz (Giemsa/immünofloresan)**. **Clostridium tetani** **Gram pozitif sporlu basil** (tenis raketi/davul sopası). **Borrelia burgdorferi** Gram **negatif** olarak sınıflansa da (spiroket) zor boyanır; Giemsa/Wright veya karanlık alan kullanılır. Sınav anahtarı: **I-c, II-a, III-b**.",
+  "x": {
+   "A": "Eşleşme hatalı.",
+   "B": "Eşleşme hatalı.",
+   "D": "Eşleşme hatalı.",
+   "E": "Eşleşme hatalı."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "Chlamydia = Gram boyanmaz · C. tetani = Gram (+) sporlu basil · Borrelia = Gram (−) spiroket."
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aşağıdaki verilen özelliklerden hangisi Actinomyces cinsi bakteriler için yanlıştır?",
+  "o": [
+   "Bazı türleri kesin anaerop ve çoğu fakültatif anaeroptur.",
+   "Oluşturduğu apselerin klinik görünümünde sülfür granülleri mevcuttur.",
+   "İmmünsüpresse ve kronik hastalıkları olan kişiler risk grubudur.",
+   "Enfeksiyonlar ekzojen kaynaklıdır ve insandan insana bulaşır.",
+   "Bakteri sıvı besiyerinde ekmek kırıntısı gibi küçük topçuklar ve katı besiyerinde azı dişi görünümünde koloni oluşturur."
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 24-25 · S42",
+  "tag": "fakulte",
+  "why": "**Actinomyces**: Gram pozitif dallanan, **anaerop/fakültatif**, **ağız-GİS-genital florasının normal üyesi** — enfeksiyonlar **endojen** (travma/cerrahi sonrası mukozal bariyer bozulması) olup **insandan insana bulaşmaz**. **Sülfür granülleri** (sarı), **servikofasiyal 'lumpy jaw'**, torasik, abdominal (apendisit sonrası), pelvik (RİA). Sıvı besiyerinde ekmek kırıntısı, katı besiyerinde **azı dişi (molar tooth)** koloni.",
+  "x": {
+   "A": "Doğru ifade.",
+   "B": "Doğru ifade: sülfür granülleri.",
+   "C": "Doğru ifade: immünsüpresyon/bariyer hasarı risk.",
+   "E": "Doğru ifade."
+  },
+  "p": "23",
+  "hl": " Konak savunmasını inhibe ederek ve kısmi oksijen basıncını azaltarak ENFEKTE eder ve aktinomikoza yol açar.",
+  "akilda": "Actinomyces: endojen, bulaşıcı DEĞİL, sülfür granülü, molar tooth koloni."
+ }
+]
