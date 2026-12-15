@@ -63,6 +63,8 @@ SORUYU TERSTEN KUR (her soru bağımsız bir denetçiye yalnız slayt metniyle �
     "kısmen doğru" veya slaytta hiç geçmeyen şık koyma — tek ve kesin doğru şık olmalı.
 13. Doğru şıktaki sayı/oran/isim slayttaki ile birebir aynı olsun; doğru şık diğerlerinden belirgin uzun olmasın.
 14. Mikrobiyoloji (mb_) destelerinde antibiyotik, tedavi, ilaç, profilaksi, antibiyogram sorusu YAZMA; slayttaki tedavi bölümlerini atla (bu kurulda sorulmuyor).
+15. Kökte "slayta göre", "slaytta", "slayttaki" gibi ifadeler KULLANMA: Arel fakülte sınavı ve TUS soruları gibi doğal sınav dili kullan
+    (verilen gerçek sınav sorusu örneklerinin tarzında; örnekleri kopyalama, slayttaki başka bilgilerden yeni soru kur).
 """
 
 def slide_text(deck: str) -> dict[int, str]:
@@ -125,28 +127,38 @@ def kota_isaretle(model):
     json.dump(k, open(KOTA, "w"))
 
 
+DUSUN = "low"   # gemini-3 düşünme düzeyi (sik_aciklama "medium" kullanır)
+MESGUL = {}   # 503 veren model → bu saate kadar atlanır (aynı modelde 20-40 s beklemek yerine sıradakine geç)
+
+
 def call_gemini(prompt: str, retries: int = 2) -> str:
-    """Yazar modeli; yanıt vermezse (503/429) sıradaki modele geçer."""
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
-                       "generationConfig": {"temperature": 0.7, "maxOutputTokens": 8192}}).encode()
+    """Yazar modeli; 503'te hemen sıradaki modele geçer (5 dk atlar), 429'da kısa bekler.
+    maxOutputTokens 32768 + gemini-3'te thinkingLevel=low: 8192 sınırında düşünme tokenleri yanıtı kesiyordu (15.12)."""
     last = None
-    for model in WRITERS:
-        if kota_bitti(model): continue
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
-        for attempt in range(retries):
-            try:
-                req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=300) as resp:
-                    d = json.loads(resp.read())
-                return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
-            except Exception as e:
-                last = e; es = str(e)
-                try: es += e.read().decode(errors="ignore")[:3000]
-                except Exception: pass
-                if "PerDay" in es: kota_isaretle(model); break
-                if "404" in es or "400" in es: break
-                time.sleep(20 * (attempt + 1) if ("429" in es or "503" in es) else 5)
-        print(f"  ↪ {model} yanıt vermedi ({str(last)[:40]}), sıradaki model", file=sys.stderr)
+    for tur in range(4):
+        adaylar = [m for m in WRITERS if not kota_bitti(m)]
+        if not adaylar: break
+        for model in [m for m in adaylar if MESGUL.get(m, 0) <= time.time()] or adaylar:   # hepsi meşgulse yine dene
+            gc = {"temperature": 0.7, "maxOutputTokens": 32768}
+            if model.startswith("gemini-3"): gc["thinkingConfig"] = {"thinkingLevel": DUSUN}
+            body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gc}).encode()
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
+            for attempt in range(retries):
+                try:
+                    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+                    with urllib.request.urlopen(req, timeout=300) as resp:
+                        d = json.loads(resp.read())
+                    return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+                except Exception as e:
+                    last = e; es = str(e)
+                    try: es += e.read().decode(errors="ignore")[:3000]
+                    except Exception: pass
+                    if "PerDay" in es: kota_isaretle(model); break
+                    if "503" in es: MESGUL[model] = time.time() + 300; break
+                    if "404" in es or "400" in es: break
+                    time.sleep(15 * (attempt + 1) if "429" in es else 5)
+            print(f"  ↪ {model} yanıt vermedi ({str(last)[:40]}), sıradaki model", file=sys.stderr)
+        time.sleep(20)
     raise RuntimeError(f"Gemini API hatası: {last}")
 
 def repair_json(text: str) -> str:
@@ -214,6 +226,19 @@ def validate_q(q: dict, deck: str, sec: str) -> bool:
     q["sec"] = sec
     return True
 
+def arel_ornek(deck: str, n: int = 6) -> str:
+    """Aynı dersin gerçek Arel sınav soruları (önce aynı deste): tarz örneği — kullanıcı 15.12: "ona benzer sorular hazırla"."""
+    import glob as _g
+    pfx = deck.split("_")[0] + "_"; qs = []
+    for f in _g.glob(os.path.join(ROOT, "qb", "proto", pfx + "*.json")):
+        try: qs += [q for q in json.load(open(f, encoding="utf-8")) if str(q.get("src", "")).startswith("Arel")]
+        except Exception: pass
+    same = [q for q in qs if q.get("deck") == deck]; rest = [q for q in qs if q.get("deck") != deck]
+    random.shuffle(same); random.shuffle(rest)
+    return "\n\n".join(f"ÖRNEK ({q['src']}): {q['stem']}\n" + "\n".join(f"{'ABCDE'[i]}) {re.sub(r'^[A-E][).]\s*', '', str(o))}" for i, o in enumerate(q["o"][:5]))
+                       for q in (same + rest)[:n])
+
+
 def gen_batch(deck: str, pages: dict, sec: str, batch_size: int,
               done_stems: set, page_range: list[int] | None = None) -> list:
     # Kullanılacak sayfalar
@@ -240,6 +265,9 @@ DESTE: {deck}
 
 Aşağıdaki slayt içeriğinden {batch_size} adet soru yaz.
 Mevcut sorularla kök tekrarı yapmama dikkat et.
+
+GERÇEK AREL SINAV SORULARI (bu dersten) — TARZ ÖRNEĞİ (aynı tarzda yaz, kopyalama):
+{arel_ornek(deck)}
 
 {content}
 

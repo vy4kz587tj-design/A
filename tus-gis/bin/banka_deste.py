@@ -88,14 +88,13 @@ def benzer(a, b, esik=0.75):
 def sayac(deck):
     qs = [q for f in glob.glob(os.path.join(ROOT, "qb", "proto", f"{deck}_*.json"))
           if re.match(rf"{re.escape(deck)}_(part|bank)", os.path.basename(f)) for q in json.load(open(f, encoding="utf-8"))]
-    return collections.Counter(q.get("sec", "full") for q in qs), [D._tok(q.get("stem", "")) for q in qs]
+    # tekrar kontrolü yalnız gerçek kaynaklı sorularla: üretilmiş benzer soru var diye çıkmış TUS/banka sorusu atlanmasın
+    return collections.Counter(q.get("sec", "full") for q in qs), [D._tok(q.get("stem", "")) for q in qs if q.get("tag") in ("tus", "banka", "fakulte")]
 
 
 def isle(deck, grup, pages, cache, durum, log):
     sec_say, eski = sayac(deck)
-    kap = sum(max(0, h - sec_say[s]) for s, h in HEDEF.items())
-    if not kap: return 0
-    grup = grup[:kap]
+    # kullanıcı (15.12): "çıkmış TUS sorularına iyice bak" → gerçek sorular için kapasite sınırı yok (kapı yine slayt şartı arar)
     yeni, aday_q = [], {}
     for p in sorted({q["p"] for q in grup}):
         part = [q for q in grup if q["p"] == p]
@@ -130,15 +129,16 @@ def isle(deck, grup, pages, cache, durum, log):
     for nq in yeni:
         q = aday_q[id(nq)]
         if id(nq) in gecen:
-            s = "full" if sec_say["full"] < HEDEF["full"] else ("practice" if sec_say["practice"] < HEDEF["practice"] else None)
-            if not s: break
-            nq["sec"] = s; sec_say[s] += 1; ekle.append(nq); durum[q["id"]] = "eklendi"
+            nq["sec"] = "full"; sec_say["full"] += 1; ekle.append(nq); durum[q["id"]] = "eklendi"
         elif D.qkey(nq) in cache:
             durum[q["id"]] = "kapıdan geçmedi: " + str(cache[D.qkey(nq)].get("neden", ""))[:80]
     if ekle:
+        import fcntl
         fn = os.path.join(ROOT, "qb", "proto", f"{deck}_bankK1.json")
-        eskiler = json.load(open(fn, encoding="utf-8")) if os.path.exists(fn) else []
-        json.dump(eskiler + ekle, open(fn, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        with open(os.path.join(ROOT, ".kilit_json"), "a") as k:   # kısa yazma kilidi (sik_aciklama ile aynı dosya)
+            fcntl.flock(k, fcntl.LOCK_EX)
+            eskiler = json.load(open(fn, encoding="utf-8")) if os.path.exists(fn) else []
+            tmp = fn + ".tmp"; json.dump(eskiler + ekle, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=2); os.replace(tmp, fn)
     return len(ekle)
 
 
