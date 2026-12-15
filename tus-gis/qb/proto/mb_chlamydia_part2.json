@@ -13,16 +13,17 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Konak hücresine EC girişi ve **RC'ye dönüşüm ~20 saat** sürer; EC verimi 48-72 saatte maksimuma ulaşır.",
+    "why": "Chlamydia üreme döngüsü, enfeksiyöz elementer cisimciklerin (EC) konak hücreye girişiyle başlar. Hücre içine giren EC'ler sitoplazmik bir vakuol içerisinde metabolik olarak aktif olan retiküler cisimciklere (RC) dönüşür. Bu giriş ve dönüşüm süreci yaklaşık 20 saat sürer; bu aşamadan sonra RC'ler ikili fisyon ile çoğalmaya başlar.",
     "p": 12,
-    "hl": "RC’ye dönüşümü ~ 20 saat (s) sürer",
-    "akilda": "EC → RC dönüşümü ~20 saat.",
+    "hl": "Konak hc.sine EC’lerin girmesi ve RC’ye dönüşümü ~ 20 saat (s) sürer.",
+    "akilda": "Klamidya döngüsü iki form arasında geçer: Enfeksiyöz EC ve metabolik aktif RC. EC'ler hücreye girer, 20 saatte RC'ye dönüşür. RC'ler bölünerek çoğalır ve 48-72 saatte maksimum EC miktarına ulaşılır. Sonuçta konak hücre patlar ve yeni EC'ler çevreye yayılır.",
     "x": {
-      "A": "2 saat, klamidya yaşam döngüsünde hücreye giriş veya dönüşüm süreci için tanımlanmış bir zaman aralığı değildir.",
-      "B": "6 saat, klamidya replikasyon döngüsünde hücreye giriş veya RC dönüşümü için tanımlanmış bir süre değildir.",
-      "C": "48 saat, klamidya döngüsünde EC veriminin maksimuma ulaştığı süredir, hücreye giriş ve RC'ye dönüşüm süresiyle karıştırılmamalıdır.",
-      "E": "7 gün, klamidya üreme döngüsü için çok uzun bir süredir, döngü genellikle 48-72 saatte tamamlanır."
-    }
+      "A": "~2 saat, klamidya üreme döngüsündeki temel bir basamak süresi değildir, döngü çok daha uzun süren bir süreçtir.",
+      "B": "~6 saat, klamidya döngüsünde EC'den RC'ye dönüşüm için tanımlanmış bir süre dilimi değildir.",
+      "C": "~48 saat, klamidya döngüsünde EC veriminin maksimuma ulaştığı ve hücrenin patladığı dönemdir, dönüşüm süresi değildir.",
+      "E": "~7 gün, klamidya üreme döngüsünün toplam süresiyle uyumlu olmayan, çok uzun bir zaman dilimidir."
+    },
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -38,17 +39,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**Klamidya EC verimi enfeksiyondan 48-72 saat sonra** maksimuma ulaşır; sonunda EC'ler hücreyi patlatır.",
+    "why": "Üreme döngüsü sırasında retiküler cisimcikler (RC), ikili fisyon bölünmeleriyle çoğalarak yeni elementer cisimcik (EC) yavrularına dönüşür. Bu süreç sonunda oluşan enfeksiyöz EC verimi, enfeksiyonun başlamasından yaklaşık 48-72 saat sonra en üst düzeye ulaşır. Bu sürenin sonunda konak hücre parçalanır ve yeni EC'ler serbest kalarak diğer hücreleri enfekte eder.",
     "trap": "20 saat = EC→RC dönüşümü; 48-72 saat = maksimum EC verimi.",
     "p": 12,
     "hl": "48-72 s. sonra maksimuma ulaşır",
-    "akilda": "EC verimi 48-72 saatte maksimum.",
+    "akilda": "Klamidya döngüsü: EC (enfeksiyöz) → 20 saat → RC (metabolik aktif) → İkili fisyon → 48-72 saat → Maksimum EC verimi → Hücre lizisi. Döngü, enfeksiyöz formun girişiyle başlar ve hücrenin patlamasıyla sona erer.",
     "x": {
-      "A": "6-12 saat, klamidya üreme döngüsünün erken aşamalarıdır ve bu sürede EC verimi henüz maksimuma ulaşmamıştır.",
-      "B": "20 saat, enfeksiyöz EC'lerin RC'ye dönüşümü için gereken süredir, EC veriminin maksimuma ulaşma süresi değildir.",
-      "C": "1-2 hafta, klamidya üreme döngüsünün tamamlanması için gereken süreden çok daha uzun bir zaman dilimidir.",
-      "D": "2-6 hafta, klamidya enfeksiyonunun kronik seyrinde görülebilecek bir süre olup, üreme döngüsü süresiyle ilişkisizdir."
-    }
+      "A": "6-12 saat, klamidya döngüsünde EC veriminin maksimuma ulaştığı bir zaman dilimi değildir.",
+      "B": "20 saat, EC'lerin hücreye girip RC'ye dönüşümünün tamamlandığı süredir, maksimum verim süresi değildir.",
+      "C": "1-2 hafta, klamidya üreme döngüsü için oldukça uzun bir süredir.",
+      "D": "2-6 hafta, klamidya üreme döngüsü için tanımlanmış bir süre değildir."
+    },
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -64,16 +66,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "RC'ler **dış hücre duvar sentezinden sonra ikili fisyon** bölünmeleriyle yeni EC'lere dönüşür.",
+    "why": "Retiküler cisimcikler (RC), metabolik olarak aktif formlardır ve hücre içerisinde çoğalmak için ikili fisyon mekanizmasını kullanırlar. Bu bölünme süreci, dış hücre duvarının sentezlenmesini takiben gerçekleşir ve sonuçta yeni enfeksiyöz elementer cisimcikler (EC) oluşur. Bu mekanizma, klamidyaların bakteriyel özelliklerini ve çoğalma stratejilerini yansıtır.",
     "x": {
-      "A": "Tomurcuklanma klamidya üreme mekanizması değildir, genellikle mantarlar veya bazı virüslerin hücreden çıkışında görülen bir yöntemdir.",
-      "C": "Sporulasyon, bakterilerin zorlu koşullarda hayatta kalmasını sağlayan bir yapıdır ve klamidyaların üreme mekanizması değildir.",
-      "D": "Gen aktarım yoludur, çoğalma değildir.",
-      "E": "Mitoz sadece ökaryotik hücrelerin bölünme biçimidir, klamidya prokaryotik bir organizma olduğu için ikili fisyon ile bölünür."
+      "A": "Tomurcuklanma, genellikle virüslerin veya bazı mantarların çoğalma biçimidir, klamidya için geçerli değildir.",
+      "C": "Sporulasyon, Bacillus ve Clostridium gibi bakterilerin olumsuz koşullarda oluşturduğu dayanıklı yapılar için kullanılan bir terimdir.",
+      "D": "Konjugasyon, bakteriler arasında genetik materyal aktarımı sağlayan bir süreçtir, üreme mekanizması değildir.",
+      "E": "Konak hücre mitozu ile pasif bölünme, klamidya için tanımlanmış bir çoğalma yöntemi değildir; klamidya kendi metabolizmasıyla bölünür."
     },
     "p": 12,
-    "hl": "ikili fisyon bölünmelerle",
-    "akilda": "RC → ikili fisyon → yeni EC."
+    "hl": "RC’ler dış hücre duvar sentezinden sonra ikili fisyon bölünmelerle yeni enfeksiyöz EC yavrulara dönüşür.",
+    "akilda": "Klamidya, iki formlu bir döngüye sahiptir: EC (enfeksiyöz, inaktif) ve RC (replikatif, aktif). RC'ler hücre içinde ikili fisyon ile çoğalır. Bu bölünme, dış hücre duvarı sentezini gerektirir. Süreç sonunda oluşan yeni EC'ler, konak hücreyi patlatarak dış ortama çıkar.",
+    "trap": "Öğrenci, bakterilerin genel bölünme şekli olan ikili fisyonu bilse de, klamidyanın bu süreci dış hücre duvar sentezi ile birleştirdiğini gözden kaçırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -89,16 +93,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**RC'lerde genom RNA'ya dönüştürülür, proteinler sentezlenir ve DNA çoğaltılır.**",
+    "why": "Retiküler cisimcikler (RC), klamidya üreme döngüsünün metabolik olarak aktif olan formudur. Bu formda genom RNA'ya transkribe edilir, gerekli proteinler sentezlenir ve DNA çoğaltılarak yeni nesil klamidyaların oluşumu sağlanır. Elementer cisimcik (EC) ise metabolik olarak inaktif, enfeksiyöz formdur ve bu tür bir replikatif aktivite göstermez.",
     "x": {
-      "B": "Elementer cisimcik metabolik olarak inaktiftir ve enfeksiyöz formdur, genom replikasyonu RC formunda gerçekleşir.",
-      "C": "Hücre dışı enfeksiyöz formdur, metabolik inaktiftir.",
-      "D": "Klamidyalar spor oluşturmazlar, yaşam döngüsünde metabolik olarak aktif form RC'dir.",
-      "E": "Klamidya fagolizozom oluşumunu engeller."
+      "B": "Elementer cisimcik (EC), enfeksiyöz formdur ancak metabolik olarak inaktiftir ve hücre içinde replikasyon yapmaz.",
+      "C": "İnklüzyon dışındaki serbest EC, hücreyi terk etmiş enfeksiyöz formdur, replikasyon özelliği yoktur.",
+      "D": "Spor, klamidya döngüsünde yer alan bir form değildir.",
+      "E": "Fagolizozom, konak hücrenin savunma mekanizmasıdır, klamidya bu yapıdan kaçarak vakuol içinde çoğalır."
     },
     "p": 12,
     "hl": "RC’lerde genom RNA'ya dönüştürülür",
-    "akilda": "RC: transkripsiyon, protein sentezi, DNA replikasyonu."
+    "akilda": "Klamidya döngüsü: EC (enfeksiyöz, inaktif) → Hücreye giriş → RC (metabolik aktif, replikatif). RC formunda DNA sentezi, RNA transkripsiyonu ve protein sentezi gerçekleşir. Bu süreç, klamidyanın konak hücre içinde çoğalmasını sağlar.",
+    "trap": "Öğrenci, EC ve RC'nin görevlerini karıştırabilir; EC'nin enfeksiyöz, RC'nin ise replikatif olduğunu ayırt etmelidir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -114,16 +120,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Enfeksiyöz EC'ler enfekte hücrede **sitoplazmik bir vakuol içinde** RC'lere dönüşür.",
+    "why": "Klamidya üreme döngüsünde enfeksiyöz **elementer cisimcik (EC)**, konak hücre içine girdikten sonra sitoplazmik bir vakuol içerisinde metabolik olarak aktif olan **retiküler cisimcik (RC)** formuna dönüşür. Bu vakuol, bakterinin konak hücre savunma mekanizmalarından korunmasını ve kendi replikasyon döngüsünü tamamlamasını sağlar.",
     "x": {
-      "A": "Slayta göre sitoplazmiktir.",
-      "B": "Mitokondri ökaryotik hücrenin enerji merkezidir, klamidya replikasyonu mitokondri içinde değil sitoplazmik vakuolde olur.",
-      "D": "EC'ler hücreye girdikten sonra dönüşür.",
-      "E": "Fago-lizozom birleşmesi engellenir."
+      "A": "Çekirdek, bakteriyel replikasyonun gerçekleştiği bir alan değildir; klamidya sitoplazmik vakuollerde ürer.",
+      "B": "Mitokondri enerji üretimiyle ilişkili bir organeldir ancak klamidya replikasyonu burada gerçekleşmez.",
+      "D": "EC'ler hücre dışındayken enfeksiyözdür ancak RC'ye dönüşüm hücre içinde gerçekleşir.",
+      "E": "Fagolizozom birleşmesi klamidya için ölümcüldür; bakteri bu birleşmeyi engelleyerek hayatta kalır."
     },
     "p": 12,
-    "hl": "sitoplazmik bir vakuol içinde",
-    "akilda": "EC → RC: sitoplazmik vakuol içinde."
+    "hl": "Üreme Döngüsü: Enfeksiyöz EC’ler enfekte hücrede sitoplazmik bir vakuol içinde enfeksiyöz olmayan RC’lere dönüşür.",
+    "akilda": "Klamidya iki formludur: **EC (Elementer Cisimcik)** enfeksiyözdür, metabolik inaktiftir ve dış ortama dayanıklıdır. **RC (Retiküler Cisimcik)** ise enfeksiyöz değildir, metabolik aktiftir ve hücre içinde ikili fisyonla çoğalır. Dönüşüm sitoplazmik vakuol içinde gerçekleşir.",
+    "trap": "Öğrenci EC'lerin hücre dışı form olduğunu bildiği için \"hücre dışında\" şıkkına yönelebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -139,16 +147,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Süre sonunda **EC'ler konak hücreyi patlatır ve yeni hücreleri enfekte eder**.",
+    "why": "Üreme döngüsünün sonunda, **retiküler cisimciklerden (RC)** oluşan yeni **elementer cisimcikler (EC)** konak hücrenin sitoplazmik vakuolünden salınır. Bu süreçte konak hücre parçalanır ve açığa çıkan EC'ler çevre dokuları enfekte etmek üzere yayılır.",
     "x": {
-      "A": "RC'ler enfeksiyöz değildir ve hücre içerisinde replikasyon için bulunurlar, hücreden salınanlar enfeksiyöz EC'lerdir.",
-      "C": "Klamidyalar spor oluşturmazlar, üreme döngüsü sonunda hücre içi EC'lerle dolar.",
-      "D": "Klamidya fago-lizozom birleşmesini engelleyerek lizozomal sindirimden kurtulur, bu döngünün sonu değil ölüm mekanizmasıdır.",
-      "E": "Klamidya konak hücre genomuna entegre olmaz, sitoplazmik bir vakuolde bağımsız olarak çoğalır."
+      "A": "RC'ler değil, EC'ler hücreden salınarak enfeksiyonu devam ettirir; RC'ler hücre içinde kalır.",
+      "C": "Klamidya spor oluşturmaz; EC'ler spor benzeri bir dirence sahip olsa da gerçek spor değildir.",
+      "D": "EC'lerin lizozomlarda sindirilmesi bakterinin ölümüyle sonuçlanır, üreme döngüsünün sonu değildir.",
+      "E": "Klamidya konak genomuna entegre olmaz; sitoplazmik vakuollerde bağımsız replike olur."
     },
     "p": 12,
-    "hl": "EC’ler konak hc.yi patlatır ve yeni hc.leri enfekte eder",
-    "akilda": "Döngü sonunda EC'ler konak hücreyi patlatır."
+    "hl": "Süre sonunda EC’ler konak hc.yi patlatır ve yeni hc.leri enfekte eder.",
+    "akilda": "Klamidya döngüsü: **EC girişi** → **vakuol oluşumu** → **RC'ye dönüşüm** → **ikili fisyon** → **EC'ye dönüşüm** → **hücre patlaması ve yayılım**. Döngü yaklaşık 48-72 saat sürer. EC'ler hücre dışı, RC'ler hücre içi formdur.",
+    "trap": "RC'lerin hücreden salındığı yanılgısı; sadece EC'ler enfeksiyözdür ve hücreyi terk eder.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -164,16 +174,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Hücre dışındaki EC'ler **adezinleri aracılığıyla konak epitel hücrelere** girer.",
+    "why": "**Elementer cisimciklerin (EC)** konak hücre yüzeyine tutunması ve içeri girmesi, yüzeylerinde bulunan **adezin** proteinleri aracılığıyla gerçekleşir. Bu spesifik etkileşim, bakterinin hedef hücreyi tanımasını ve penetrasyonu başlatmasını sağlar.",
     "x": {
-      "A": "Klamidyalar hareketsizdir.",
-      "B": "Klamidyaların belirgin bir kapsül yapısı yoktur, hücreye girişi sağlayan temel yapı adezinlerdir.",
-      "C": "Klamidyalarda ekzotoksin yoktur.",
-      "E": "Klamidyalarda pili yapısı bulunmaz, konak hücreye tutunma adezinler aracılığıyla gerçekleştirilir."
+      "A": "Klamidya hareketsiz bir bakteridir, flagellası yoktur.",
+      "B": "Klamidya kapsül yapısı içermez; dış zarı ve MOMP proteinleri ile karakterizedir.",
+      "C": "Klamidya ekzotoksin salgılamaz; toksik etkisi EC'lerin kendisinden kaynaklanır.",
+      "E": "Pili tip IV ile kayma hareketi klamidyada tanımlanmamıştır; bu mekanizma genellikle başka bakterilerde görülür."
     },
     "p": 13,
-    "hl": "adezinleri aracılığıyla konak epitel",
-    "akilda": "EC'ler adezinleriyle epitel hücreye girer."
+    "hl": "Hücre dışındaki EC’ler, adezinleri aracılığıyla konak epitel hc.lere girer ve birkaç kere ikiye bölünerek RC’ye dönüşür.",
+    "akilda": "Klamidya **zorunlu hücre içi** bir parazittir. Hücreye giriş **adezinler** aracılığıyla olur. Giriş sonrası fago-lizozom birleşmesini engelleyerek vakuol içinde hayatta kalır. **Hemaglutinin** içermesi penetrasyonu kolaylaştıran bir diğer virulans faktörüdür.",
+    "trap": "M. pneumoniae gibi diğer patojenlerdeki P1 adezin ile karıştırılabilir; ancak klamidyada da adezinler girişten sorumludur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -191,14 +203,15 @@
     "tag": "slayt",
     "why": "**Sitoplazmik inklüzyon cisimciği birkaç RC ve EC'den oluşur.**",
     "x": {
-      "B": "İnklüzyon bakteri formlarından oluşur.",
-      "C": "Klamidya bakteriyel bir organizmadır, viral kapsid içermez, inklüzyonlar RC ve EC yapılarını barındırır.",
-      "D": "İnklüzyonlar sadece EC'leri değil, replikasyon aşamasındaki RC'leri de barındıran kompleks yapılardır.",
-      "E": "İnklüzyon cisimciği lizozom artığı değil, klamidyanın üreme formları olan RC ve EC'lerden oluşan sitoplazmik bir yapıdır."
+      "B": "Glikojen inklüzyonları başka patojenlerle ilişkilidir; klamidya inklüzyonu bakteri formlarını içerir.",
+      "C": "Klamidya bir bakteri olduğu için viral kapsid içermez.",
+      "D": "İnklüzyon sadece EC'lerden oluşmaz; RC'ler de yapının temel bir parçasıdır.",
+      "E": "Lizozom artıkları değil, bakteriyel formların kendisi inklüzyonu oluşturur."
     },
     "p": 13,
-    "hl": "Sitoplazmik inklüzyon cisimciği birkaç RC ve EC’den",
-    "akilda": "İnklüzyon cisimciği = RC + EC."
+    "hl": "Sitoplazmik inklüzyon cisimciği birkaç RC ve EC’den oluşur.",
+    "akilda": "**İnklüzyon cisimciği** klamidya enfeksiyonunun karakteristik mikroskobik bulgusudur. İçerisinde hem metabolik aktif **RC** hem de enfeksiyöz **EC** formları bulunur. Bu yapı, bakterinin konak hücre savunmasından saklandığı korunaklı bir bölgedir.",
+    "trap": "Sadece EC'lerin enfeksiyöz olduğu bilgisi, inklüzyonun sadece EC'lerden oluştuğu yanılgısına yol açabilir."
   },
   {
     "deck": "mb_chlamydia",
@@ -214,16 +227,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**Klamidyalarda ekzotoksin yoktur, EC'ler toksiktir.**",
+    "why": "Klamidya türlerinde bilinen bir **ekzotoksin** üretimi yoktur; ancak **elementer cisimciklerin (EC)** kendisi konak hücre için toksik etki gösterir. Bakteri, fago-lizozom birleşmesini engelleyerek hücre içinde hayatta kalır ve bu süreçte hücre hasarına yol açar.",
     "x": {
-      "A": "Klamidyaların patogenezinde ekzotoksin rolü yoktur, hücre hasarı doğrudan yıkım ve enflamatuvar cevapla oluşur.",
-      "B": "RC'ler metabolik olarak aktif ve enfeksiyöz olmayan formdur, toksik olan formlar EC'lerdir.",
-      "C": "Klamidya fago-lizozom birleşmesini engeller, bu sayede hücre içinde canlı kalmayı başarır.",
-      "D": "Klamidya süperantijen ekzotoksini üretmez, patogenezde doğrudan hücre yıkımı ve sitokin cevabı etkilidir."
+      "A": "Klamidyalarda ekzotoksin üretimi tanımlanmamıştır.",
+      "B": "RC'ler metabolik olarak aktif ve replikatif formdur; toksik olan form EC'dir.",
+      "C": "Fago-lizozom birleşmesini hızlandırmak bakterinin ölümüne neden olur; klamidya bunu engeller.",
+      "D": "Süperantijen ekzotoksini klamidya patogenezinde rol oynamaz."
     },
     "p": 14,
-    "hl": "Klamidyalarda ekzotoksin yok, EC’ler toksiktir",
-    "akilda": "Ekzotoksin yok; EC'ler toksik."
+    "hl": "Klamidyalarda ekzotoksin yok, EC’ler toksiktir.",
+    "akilda": "Klamidya **ekzotoksin üretmez**. Virulans faktörleri: **1) EC'lerin toksik olması**, **2) Fago-lizozom birleşmesinin engellenmesi**, **3) Hemaglutinin varlığı (penetrasyonu kolaylaştırır)**. Bu mekanizmalar bakterinin hücre içi hayatta kalmasını ve doku hasarını açıklar.",
+    "trap": "\"Toksiktir\" ifadesi genellikle ekzotoksin ile karıştırılır; oysa burada toksisite EC'nin yapısal özelliğinden kaynaklanır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -239,16 +254,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "En önemli virulans faktörleri: **hemaglutinin** (hücreye penetrasyonu kolaylaştırır) **ve fago-lizozom oluşumunun engellenmesi**.",
+    "why": "Klamidyaların en önemli virulans faktörleri, hücreye girişi kolaylaştıran hemaglutinin içermeleri ve fago-lizozom birleşmesini engelleyerek hücre içi hayatta kalmalarını sağlamalarıdır. Bu mekanizmalar sayesinde bakteri, konak hücrenin savunma sistemlerinden kaçarak enfeksiyonu sürdürür.",
     "x": {
-      "A": "Klamidyalarda kapsül ve ekzotoksin bulunmaz, virulans faktörleri hemaglutinin ve fago-lizozom oluşumunun engellenmesidir.",
-      "B": "P1 adezin klamidya virulans faktörü değildir ve süperantijen etkisi klamidyada tanımlanmamıştır.",
-      "D": "Klamidyalarda flagella bulunmaz ve IgA proteaz klamidyanın temel virulans faktörü olarak tanımlanmamıştır.",
-      "E": "Koagülaz ve hemolizin klamidya virulans faktörü değil, genellikle stafilokok gibi bakterilerin virulans faktörleridir."
+      "A": "Klamidyalarda ekzotoksin bulunmaz ve hücre duvarı yapısı klasik kapsül içermez.",
+      "B": "P1 adezin Mycoplasma pneumoniae için tanımlanmış bir tutunma yapısıdır, Klamidya'da bulunmaz.",
+      "D": "Flagella hareket yeteneği sağlayan bir yapıdır ancak Klamidyalar hareketsizdir ve IgA proteaz üretmezler.",
+      "E": "Koagülaz ve hemolizin stafilokoklar gibi diğer bakterilere özgü virulans faktörleridir."
     },
     "p": 14,
-    "hl": "Hemaglutinin içermeleri: Penetrasyon",
-    "akilda": "Virulans: hemaglutinin + fago-lizozom engellenmesi."
+    "hl": "Klamidyaların en önemli VİRULANS faktörleri: Hemaglutinin içermeleri: Penetrasyon (hc.ye giriş) aşaması kolaylaşır.",
+    "akilda": "Klamidyaların virulans mekanizması hücre içi hayatta kalmaya odaklıdır. Hemaglutinin, hücreye giriş (penetrasyon) aşamasını kolaylaştırır. Fago-lizozom birleşmesinin engellenmesi ise bakterinin lizozomal enzimlerle parçalanmasını önleyerek hücre içi vakuolde korunmasını sağlar. Bu iki faktör, Klamidya'nın zorunlu hücre içi parazit olarak yaşam döngüsünü tamamlaması için kritiktir.",
+    "trap": "Öğrenci, diğer bakterilerin (Stafilokok, Mikoplazma) virulans faktörleri ile Klamidya'nınkileri karıştırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -266,14 +283,15 @@
     "tag": "slayt",
     "why": "Fago-lizozom birleşmesi ancak **dış zar hasarlı, ısıyla inaktive veya antikorla kaplı** ise gerçekleşir.",
     "x": {
-      "A": "Dış zar hasarlı olduğunda fago-lizozom birleşmesi gerçekleşir ve bakteri öldürülür.",
-      "B": "Bakteriler ısı ile inaktive edildiğinde fago-lizozom birleşmesine karşı savunmasız kalır ve öldürülür.",
-      "C": "Antikor ile kaplanmış klamidyalar fago-lizozom birleşmesi ile öldürülmeye duyarlı hale gelir.",
-      "E": "Dış zar hasarı ile aynıdır, sayılır."
+      "A": "Dış zarın hasarlı olması, bakterinin savunma mekanizmasının bozulmasına ve fago-lizozom birleşmesiyle öldürülmesine yol açan bir durumdur.",
+      "B": "Bakterinin ısı ile inaktive edilmesi, canlılığını yitirmesine ve fago-lizozom birleşmesiyle kolayca elimine edilmesine neden olur.",
+      "C": "Antikorla kaplanmış bakteriler, konak savunma hücreleri tarafından daha kolay tanınır ve fago-lizozom birleşmesiyle öldürülür.",
+      "E": "Dış zar bütünlüğünün bozulması, bakterinin fago-lizozom birleşmesine karşı olan direncini kırarak ölümünü kolaylaştırır."
     },
     "p": 14,
-    "hl": "Antikorla kaplanmışsa gerçekleşir",
-    "akilda": "Öldürülme: dış zar hasarı, ısı inaktivasyonu, antikor kaplanması."
+    "hl": "Fago-lizozom birleşmesi ile bakterinin öldürülme olasılıkları: Dış zar hasarlı ise Bakteriler ısı ile inaktive edilmişse Antikorla kaplanmışsa gerçekleşir.",
+    "akilda": "Klamidya'nın enfeksiyöz formu olan elementer cisimcik (EC), dış membranı sayesinde fago-lizozom birleşmesini engelleyerek hücre içinde hayatta kalır. Bu savunma mekanizması; dış zarın hasar görmesi, ısı inaktivasyonu veya antikor bağlanması gibi durumlarda devre dışı kalır. RC formu ise hücre içinde çoğalan metabolik formdur ve bu savunma mekanizmalarından bağımsız olarak değerlendirilir.",
+    "trap": "Öğrenci, EC ve RC formlarının özelliklerini karıştırıp, her iki formun da benzer şekilde öldürülebileceğini düşünebilir."
   },
   {
     "deck": "mb_chlamydia",
@@ -289,16 +307,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**EC'lerin dış membranı**, lizozomlarla EC taşıyan vakuollerin birleşmesini **engelleyerek bakteri ölümünü önler**.",
+    "why": "Elementer cisimciklerin dış membranı, konak hücredeki lizozomların bakteriyi taşıyan vakuol ile birleşmesini engelleyerek bakteri ölümünü önler. Bu mekanizma, bakterinin hücre içinde güvenli bir şekilde retiküler cisimciğe dönüşmesini ve üremesini sağlar.",
     "x": {
-      "A": "Katalaz klamidyanın fago-lizozomdan kurtulma mekanizması değil, bazı bakterilerin oksidatif stresten korunma yoludur.",
-      "B": "Slayta göre vakuol içinde kalır.",
-      "C": "Klamidyalarda kapsül yapısı yoktur, bu nedenle fagositozu engelleme mekanizması kapsül kaynaklı olamaz.",
-      "D": "Lizozim zaten etkisizdir; mekanizma bu değildir."
+      "A": "Klamidyalar katalaz aktivitesi ile oksidatif patlamayı nötralize etmezler, hücre içi hayatta kalmaları vakuol birleşmesini engellemeye bağlıdır.",
+      "B": "Klamidyalar fagozomdan sitoplazmaya kaçmazlar, aksine vakuol içinde hapsolmuş şekilde yaşam döngülerini sürdürürler.",
+      "C": "Klamidyaların hücre içinde hayatta kalması kapsül değil, dış membranın lizozom birleşmesini engelleme özelliğine dayanır.",
+      "D": "Klamidyalar lizozom organelini parçalamazlar, sadece lizozomun vakuol ile füzyonunu engellerler."
     },
     "p": 14,
-    "hl": "vakuollerin birleşmesini engelleyerek bakteri ölümünü önler",
-    "akilda": "EC dış membranı → fago-lizozom birleşmesi yok."
+    "hl": "EC’lerin dış membranı konak hc.deki lizozomlarla EC’leri taşıyan vakuollerin birleşmesini engelleyerek bakteri ölümünü önler.",
+    "akilda": "Klamidyalar, enfeksiyöz form olan EC ile hücreye girer ve sitoplazmik bir vakuol oluşturur. Bu vakuolün lizozomla birleşmemesi bakterinin hayatta kalması için şarttır. Dış membran, bu birleşmeyi engelleyerek vakuol ortamını korur. Böylece bakteri, lizozomal enzimlerin yıkıcı etkisinden kurtularak RC formuna dönüşebilir ve çoğalmaya başlar.",
+    "trap": "Öğrenci, diğer hücre içi patojenlerin (örneğin fagozomdan kaçanlar) mekanizmalarıyla Klamidya'nın mekanizmasını karıştırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -314,16 +334,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Klamidyalar genellikle **mukoz membranlarda lokalize enfeksiyonlara** neden olur.",
+    "why": "Klamidyalar genellikle mukoz membranlarda lokalize enfeksiyonlara neden olan patojenlerdir. Bu enfeksiyonlar, konak hücrelerin sınırlı olması nedeniyle konjunktiva, solunum sistemi, anorektum ve ürogenital sistem gibi mukoza epitel hücrelerinde görülür.",
     "x": {
-      "B": "Deri ve yumuşak doku apseleri klamidya enfeksiyonlarının değil, genellikle piyojenik bakterilerin neden olduğu cerrahi veya travmatik kökenli enfeksiyon tablolarıdır.",
-      "C": "Kemik iliği tutulumu klamidya patogenezinde yer almaz; bu organizmalar mukoza epitelini hedefleyen intrasellüler bir yaşam döngüsüne sahiptir.",
-      "D": "Klamidyalarda ekzotoksin bulunmaz; gastroenterit tablosu genellikle toksin üreten diğer enterik bakterilerin enfeksiyonları sonucu gelişen bir klinik durumdur.",
-      "E": "Merkezi sinir sistemi enfeksiyonları klamidya türlerinin tipik bir klinik bulgusu değildir; bu organizmalar mukoza epitel hücrelerine spesifik tropizm gösterir."
+      "B": "Klamidyalar deri ve yumuşak doku apseleri değil, mukoza epitelini tutan enfeksiyonlar yaparlar.",
+      "C": "Klamidyalar kemik iliği tutulumlu sistemik enfeksiyonlardan ziyade, mukoza epitelinde sınırlı enfeksiyonlara yol açarlar.",
+      "D": "Klamidyalar toksin aracılı gastroenterit etkeni değildir, ekzotoksin üretmezler.",
+      "E": "Klamidyalar merkezi sinir sistemi enfeksiyonu etkeni olarak tanımlanmamışlardır, mukoza epitelini tercih ederler."
     },
     "p": 15,
-    "hl": "mukoz membranlarda lokalize enf.lara",
-    "akilda": "Mukoz membranlarda lokalize enfeksiyon."
+    "hl": "Genellikle mukoz membranlarda lokalize enf.lara neden olurlar.",
+    "akilda": "Klamidyaların enfeksiyon odağı mukoza epitelidir. Konjunktiva, solunum yolları ve ürogenital sistem gibi bölgelerdeki silsiz silindirik-kübik epitel hücreleri temel hedefidir. Hastalık, doğrudan hücre yıkımı ve buna bağlı gelişen enflamatuvar sitokin yanıtı ile karakterizedir. Bu nedenle enfeksiyonlar genellikle mukoz membranlarda lokalize kalır.",
+    "trap": "Öğrenci, sistemik yayılım gösteren diğer bakterilerle Klamidya'nın lokalize mukoza enfeksiyonlarını karıştırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -339,17 +361,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "EC'lerin reseptör hücreleri **silsiz silindirik-kübik epitel hücreleridir**.",
+    "why": "Klamidyaların enfekte ettiği konak hücreler sınırlıdır ve EC'lerin reseptör hücreleri silsiz silindirik-kübik epitel hücreleridir. Bu hücreler konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks mukoza epitelini oluşturur.",
     "x": {
-      "A": "Silli epitel M. pneumoniae'nin hedefidir.",
-      "C": "Çok katlı yassı keratinize epitel klamidyaların replikasyon için kullandığı reseptör hücreleri arasında yer almaz, bunlar genellikle mukoza yüzeyleridir.",
-      "D": "M. pneumoniae P1 adezini eritrositlere bağlanır.",
-      "E": "Nöronlar klamidya enfeksiyonlarının hedef hücreleri değildir; bu organizmalar konak olarak spesifik epitel hücrelerini kullanmaktadır."
+      "A": "Silli solunum epiteli, Mycoplasma pneumoniae gibi diğer patojenlerin hedefidir, Klamidya silsiz epitel tercih eder.",
+      "C": "Çok katlı yassı keratinize epitel, Klamidyaların reseptör hücreleri arasında yer almaz.",
+      "D": "Eritrositler, P1 adezini olan bazı patojenlerin bağlanma noktasıdır ancak Klamidya için reseptör hücre değildir.",
+      "E": "Nöronlar Klamidyaların doğrudan enfekte ettiği hücre tipi değildir, mukoza epitelini tercih ederler."
     },
-    "trap": "Klamidya = silsiz epitel; M. pneumoniae = silli epitel.",
+    "trap": "Öğrenci, Mycoplasma'nın silli epitel tutulumu ile Klamidya'nın silsiz epitel tutulumunu karıştırabilir.",
     "p": 15,
-    "hl": "silsiz silindirik - kübik epitel hc.ler",
-    "akilda": "EC reseptörü: silsiz silindirik-kübik epitel."
+    "hl": "EC’lerin reseptör hc.leri silsiz silindirik kübik epitel hc.ler: Konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks mukoza epitel hc.leri.",
+    "akilda": "Klamidya, zorunlu hücre içi parazittir ve konak seçiciliği yüksektir. Hedef hücreleri silsiz silindirik-kübik epitel hücreleridir. Bu hücreler vücutta konjunktiva, solunum yolları ve ürogenital sistem gibi mukoza bölgelerinde bulunur. Bu spesifik hücre tercihi, Klamidya'nın neden genellikle mukoza membranlarında lokalize enfeksiyonlara yol açtığını açıklar.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -367,14 +390,15 @@
     "tag": "slayt",
     "why": "Sayılan bölgeler: **konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks**.",
     "x": {
-      "A": "Konjunktiva, klamidyaların enfekte ettiği ve trahom veya inklüzyon konjunktiviti gibi hastalıklara yol açan mukoza epitel bölgelerinden biridir.",
-      "B": "Fallop tüpleri klamidyaların enfekte ettiği epitel bölgelerindendir ve bu enfeksiyon skarlaşma sonucu kısırlığa neden olabilmektedir.",
-      "D": "Anorektum, klamidya enfeksiyonlarının yerleşebildiği mukoza epitel bölgelerinden biri olup proktit tablosu ile kendini gösterebilir.",
-      "E": "Endoserviks, klamidyaların enfekte ettiği ve genital enfeksiyonların temel odaklarından biri olan mukoza epitel bölgesidir."
+      "A": "Konjunktiva, klamidyaların enfeksiyon oluşturduğu silli silindirik ve kübik epitel hücrelerinin bulunduğu bölgelerden biridir.",
+      "B": "Fallop tüpleri, klamidyaların enfeksiyon oluşturduğu silli silindirik ve kübik epitel hücrelerinin bulunduğu bölgelerden biridir.",
+      "D": "Anorektum, klamidyaların enfeksiyon oluşturduğu silli silindirik ve kübik epitel hücrelerinin bulunduğu bölgelerden biridir.",
+      "E": "Endoserviks, klamidyaların enfeksiyon oluşturduğu silli silindirik ve kübik epitel hücrelerinin bulunduğu bölgelerden biridir."
     },
     "p": 15,
-    "hl": "endometriyum ve endoserviks mukoza epitel",
-    "akilda": "Hedef: konjunktiva, solunum, anorektum, tuba, üretra, endometriyum, endoserviks."
+    "hl": "EC’lerin reseptör hc.leri silsiz silindirik kübik epitel hc.ler: Konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks mukoza epitel hc.leri.",
+    "akilda": "Klamidya tropizmi: Silli silindirik ve kübik epitel hücreleri. Hedef bölgeler: Konjunktiva, solunum sistemi, anorektum, fallop tüpleri, üretra, endometriyum ve endoserviks. Vajinal çok katlı yassı epitel klamidya için birincil enfeksiyon odağı değildir. Enfeksiyonun klinik belirtileri bu spesifik epitel hücrelerinin yıkımı ve ardından gelen enflamatuvar yanıtla gelişir.",
+    "trap": "Öğrenci tüm mukoza yüzeylerini klamidya için hedef doku gibi düşünebilir, ancak klamidya spesifik epitel tiplerine (silindirik/kübik) yerleşir."
   },
   {
     "deck": "mb_chlamydia",
@@ -390,16 +414,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Klinik belirtiler **replikasyon sürecindeki doğrudan hücre yıkımı ve yıkılan hücrelerin uyardığı enflamatuvar sitokin cevabı** sonucudur.",
+    "why": "Klamidya enfeksiyonlarında klinik belirtilerin ortaya çıkışı, replikasyon süreci boyunca devam eden doğrudan hücre yıkımı ve bu yıkılan hücrelerin uyardığı enflamatuvar sitokin cevabının bir sonucudur. Bakteri, konak hücre içerisinde çoğalırken hücrenin bütünlüğünü bozmakta ve eş zamanlı olarak bağışıklık sistemini tetikleyerek enflamatuvar bir sürece yol açmaktadır. Bu iki mekanizma birleşerek doku hasarını ve klinik semptomları oluşturur.",
     "x": {
-      "A": "Klamidyalarda ekzotoksin bulunmaz; klinik belirtiler doğrudan hücre yıkımı ve buna bağlı gelişen enflamatuvar yanıt sonucunda ortaya çıkar.",
-      "C": "Slayt sitokin cevabını vurgular.",
-      "D": "Klamidya enfeksiyonlarında kapsül aracılı fagositoz engeli değil, fago-lizozom birleşmesinin önlenmesi yoluyla hücre içi hayatta kalma mekanizması mevcuttur.",
-      "E": "M. pneumoniae için anlatılır."
+      "A": "Klamidyalar ekzotoksin üretmezler; klinik belirtiler doğrudan hücre yıkımı ve enflamatuvar yanıtla açıklanır.",
+      "C": "Klinik belirtiler sadece antikor aracılı değil, doğrudan hücre yıkımı ve sitokinlerin tetiklediği enflamatuvar süreçle ortaya çıkar.",
+      "D": "Klamidyalarda kapsül aracılı fagositoz engeli mekanizması tanımlanmamıştır; patogenez hücre içi replikasyon ve enflamasyonla ilgilidir.",
+      "E": "Klamidyalar süperantijen aracılı poliklonal T aktivasyonu ile değil, enflamatuvar sitokinlerin uyarılmasıyla patolojiye neden olur."
     },
     "p": 15,
-    "hl": "Yıkılan hc.lerin uyardığı enflamatuvar sitokin cevabı",
-    "akilda": "Belirti = hücre yıkımı + enflamatuvar sitokin cevabı."
+    "hl": "Klinik belirtilerin ortaya çıkış nedeni: Replikasyon sürecinde devam eden doğrudan hücre yıkımı VE Yıkılan hc.lerin uyardığı enflamatuvar sitokin cevabı sonucudur.",
+    "akilda": "Patogenez mekanizması: 1. Replikasyon sırasında doğrudan hücre yıkımı. 2. Yıkılan hücrelerin uyardığı enflamatuvar sitokin cevabı (IL-1, TNF-α). Bu süreçler doku hasarına ve klinik semptomlara yol açar. Toksin veya süperantijen mekanizması klamidyalar için geçerli değildir.",
+    "trap": "Öğrenci, bakteriyel enfeksiyonlarda sık görülen toksin veya kapsül gibi klasik virülans faktörlerini arayabilir; ancak klamidya patogenezi hücre içi replikasyon ve enflamasyon odaklıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -415,16 +441,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**Enfeksiyon uzun süreli bağışıklık bırakmaz**; tersine tekrar enfeksiyon doku zararına neden olan kuvvetli enflamatuvar cevabı indükler.",
+    "why": "Klamidya enfeksiyonları, konak üzerinde uzun süreli ve koruyucu bir bağışıklık bırakmaz. Aksine, enfeksiyonun tekrarlaması durumunda vücut, doku hasarına neden olan çok daha kuvvetli bir enflamatuvar cevap indükler. Bu durum, hastalığın kronikleşmesine ve dokularda kalıcı hasarların oluşmasına zemin hazırlar; bu nedenle enfeksiyon sonrası gelişen bağışıklık koruyucu değildir.",
     "x": {
-      "A": "Uzun süreli bağışıklık bırakmaz.",
-      "B": "Oluşan antikorlar koruyucu değildir; klamidyalarda enfeksiyon sonrası gelişen bağışıklık yeni enfeksiyonu engelleyecek düzeyde ve sürede değildir.",
-      "C": "Tersine doku hasarı artar.",
-      "D": "Hücresel bağışıklık klamidya enfeksiyonlarında doku hasarının temel nedenlerinden biridir ve koruyuculuğu oldukça sınırlı bir düzeydedir."
+      "A": "Klamidya enfeksiyonları uzun süreli koruyucu bağışıklık bırakmaz, aksine tekrarlayan enfeksiyonlar doku hasarını artırır.",
+      "B": "Oluşan antikorlar koruyucu değildir; enfeksiyonun tekrarı doku hasarını tetikleyen enflamatuvar cevabı artırır.",
+      "C": "Tekrar eden enfeksiyonlar hafiflemez, aksine doku hasarını artıran kuvvetli bir enflamatuvar yanıtı indükler.",
+      "D": "Hücresel bağışıklığın rolünden ziyade, tekrarlayan enfeksiyonun indüklediği enflamatuvar yanıtın doku hasarı üzerindeki etkisi vurgulanmaktadır."
     },
     "p": 16,
     "hl": "Enfeksiyon uzun süreli bağışıklık bırakmaz",
-    "akilda": "Uzun süreli bağışıklık yok; reenfeksiyon → kuvvetli enflamasyon."
+    "akilda": "Bağışıklık özellikleri: Uzun süreli koruyucu bağışıklık gelişmez. Tekrarlayan enfeksiyonlar: Kuvvetli enflamatuvar yanıtı indükler → Doku hasarı artar. Sonuç: Kronik oküler enfeksiyonlarda görme kaybı, genital enfeksiyonlarda kısırlık.",
+    "trap": "Öğrenci, her enfeksiyonun bağışıklık bırakacağı genel bilgisinden yola çıkarak 'uzun süreli bağışıklık' şıkkına yönelebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -440,16 +468,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Genital enfeksiyonlu hastada seksüel fonksiyon bozukluğu ve **skarlaşma sonucu kısırlık** gelişir.",
+    "why": "Tekrarlayan genital klamidya enfeksiyonları, bölgede kronik bir enflamatuvar sürece yol açar. Bu sürecin sonunda dokularda meydana gelen skarlaşma, seksüel fonksiyon bozukluklarına ve üreme yollarında tıkanıklıklara neden olarak kısırlıkla sonuçlanır. Bu durum, klamidyanın genital bölgedeki en önemli geç komplikasyonlarından biridir.",
     "x": {
-      "A": "Kronik oküler enfeksiyonun sonucudur.",
-      "B": "Hemolitik anemi klamidya enfeksiyonlarının bilinen bir komplikasyonu değildir; bu tablo genellikle eritrosit yıkımıyla karakterize sistemik hastalıklarda görülür.",
-      "C": "Glomerülonefrit klamidya enfeksiyonlarının tipik bir komplikasyonu olmayıp genellikle streptokok enfeksiyonları sonrası gelişen bir immün kompleks hastalığıdır.",
-      "E": "Toksik şok klamidyalarda ekzotoksin bulunmadığı için gelişmez; bu tablo genellikle Staphylococcus aureus gibi toksin üreten bakterilerle ilişkilidir."
+      "A": "Görme kaybı, genital enfeksiyonun değil, kronik oküler klamidya enfeksiyonunun bir komplikasyonudur.",
+      "B": "Hemolitik anemi, klamidya enfeksiyonlarının beklenen bir komplikasyonu veya patogenezi değildir.",
+      "C": "Glomerülonefrit, klamidya enfeksiyonu sonrası gelişen tipik bir komplikasyon değildir.",
+      "E": "Toksik şok, klamidya enfeksiyonları ile ilişkili bir klinik tablo değildir."
     },
     "p": 16,
-    "hl": "skarlaşma sonucu kısırlığa neden olur",
-    "akilda": "Tekrarlayan genital enfeksiyon → skar → kısırlık."
+    "hl": "Genital enfeksiyonlu hastada seksüel fonksiyon bozukluğu ve skarlaşma sonucu kısırlığa neden olur.",
+    "akilda": "Enfeksiyonun geç komplikasyonları: Oküler enfeksiyon → Görme kaybı. Genital enfeksiyon → Seksüel fonksiyon bozukluğu ve skarlaşmaya bağlı kısırlık. Her iki durumda da temel mekanizma tekrarlayan enfeksiyonun indüklediği kronik enflamasyon ve doku hasarıdır.",
+    "trap": "Öğrenci, klamidyanın neden olduğu diğer bir komplikasyon olan görme kaybını (oküler) genital enfeksiyonla karıştırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -465,16 +495,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Tekrarlayan enfeksiyonun enflamatuvar cevabı **kronik oküler enfeksiyonlu hastada görme kaybına** yol açar.",
+    "why": "Kronik oküler klamidya enfeksiyonlarında, enfeksiyonun tekrarlaması doku zararına neden olan çok kuvvetli bir enflamatuvar cevabı tetikler. Bu süreç göz yüzeyinde kronik enflamasyona, skarlaşmaya ve zamanla körlüğe kadar varabilen görme kaybına yol açar. Bu nedenle, tekrarlayan oküler klamidya enfeksiyonlarının en belirgin geç sonucu görme kaybıdır.",
     "x": {
-      "B": "Genital enfeksiyonun sonucudur.",
-      "C": "Bubon, LGV enfeksiyonlarında lenfatik yayılım sonucu gelişen şişmiş ve ağrılı lenf nodlarını ifade eden bir klinik bulgudur.",
-      "D": "Proktit, klamidyaların genital veya anal bölgeye yerleşmesiyle oluşan bir enflamasyondur, oküler enfeksiyonların kronik bir sonucu değildir.",
-      "E": "İnfant pnömonisi enfekte doğum kanalından geçiş sonrası yenidoğanda gelişen akut bir klinik tablodur, oküler enfeksiyonun sonucu değildir."
+      "B": "Kısırlık, genital klamidya enfeksiyonlarının skarlaşmaya bağlı bir komplikasyonudur.",
+      "C": "Bubon, lenfogranüloma venereum (LGV) gibi klamidya biyovarlarının neden olduğu lenfatik tutulumdur.",
+      "D": "Proktit, anorektal bölgedeki klamidya enfeksiyonunun sonucudur.",
+      "E": "İnfant pnömonisi, doğum sırasında anneden bebeğe geçen klamidya enfeksiyonunun bir sonucudur."
     },
     "p": 16,
-    "hl": "Kronik oküler enfeksiyonlu hastada görme kaybı",
-    "akilda": "Kronik oküler enfeksiyon → görme kaybı."
+    "hl": "CEVAP Kronik oküler enfeksiyonlu hastada görme kaybı.",
+    "akilda": "Oküler enfeksiyon: Tekrarlayan enfeksiyon → Kuvvetli enflamatuvar yanıt → Doku hasarı → Görme kaybı. Genital enfeksiyon: Tekrarlayan enfeksiyon → Skarlaşma → Kısırlık. Her iki durumda da temel patolojik süreç tekrarlayan enfeksiyonun indüklediği doku hasarıdır.",
+    "trap": "Öğrenci, klamidyanın neden olduğu kısırlık (genital) ile görme kaybını (oküler) birbirinin yerine kullanabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -490,16 +522,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Kuştan solunum yoluyla bulaşan **C. psittaci**'dir; C. trachomatis cinsel yol, fomit/parmak ve doğum kanalı ile bulaşır.",
+    "why": "C. psittaci enfekte kuş veya hayvanlardan solunum yoluyla bulaşır; C. trachomatis için bu bir bulaşma yolu değildir. C. trachomatis genital enfeksiyonlar, kontamine fomitler, doğum kanalı ve otokontaminasyon yoluyla bulaşır. C. psittaci ise zoonotik bir patojendir.",
     "x": {
-      "A": "Genital enfeksiyonlar böyle bulaşır.",
-      "B": "Göz-ÜGS arası bulaş böyledir.",
-      "D": "Yenidoğan enfeksiyonları, doğum sırasında enfekte doğum kanalından geçiş sonucu meydana gelen önemli bir bulaşma yoludur.",
-      "E": "ÜGS'den göze kontamine elle bulaşma, C. trachomatis'in dokular arası yayılımında tanımlanmış bir geçiş mekanizmasıdır."
+      "A": "C. trachomatis genital enfeksiyonları cinsel yolla bulaşır.",
+      "B": "Ürogenital sistemden göze bulaşma kontamine parmaklar, havlu veya diğer fomitler yoluyla gerçekleşir.",
+      "D": "Yenidoğanlar enfekte doğum kanalından geçerken klamidya ile enfekte olabilir.",
+      "E": "Ürogenital sistemden göze bulaşma kontamine eller aracılığıyla sık görülür."
     },
     "p": 17,
-    "hl": "Genital enf.lar cinsel yolla bulaşır",
-    "akilda": "C. trachomatis: cinsel, fomit/parmak, doğum kanalı."
+    "hl": "C. psittaci enfekte kuş / hayvandan solunum yoluyla bulaşır.",
+    "akilda": "C. trachomatis (insan patojeni): Cinsel yol, doğum kanalı, fomitler ve otokontaminasyon ile bulaşır. C. psittaci (zoonoz): Enfekte kuş/hayvanlardan solunum yoluyla bulaşır. C. pneumoniae (insan patojeni): Enfekte bireyden solunum yoluyla bulaşır, cinsel yolla bulaşmaz.",
+    "trap": "Öğrenci C. trachomatis ve C. psittaci türlerinin her ikisinin de klamidya cinsi olduğunu karıştırarak tüm bulaşma yollarını ortak sanabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -515,16 +549,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "ÜGS'den gözlere ve tersi bulaş **kontamine parmaklar, havlu veya diğer fomitler** (cansız eşya) ile olur.",
+    "why": "Ürogenital sistemden gözlere ve gözden ürogenital sisteme bulaşma kontamine parmaklar, havlu veya diğer fomitler yoluyla gerçekleşir. Bu bulaşma şekli otokontaminasyon veya kişisel eşyaların ortak kullanımı sonucu oluşur. Solunum yolu veya kan gibi yollar bu spesifik geçiş için tanımlanmamıştır.",
     "x": {
-      "A": "C. pneumoniae bulaş yoludur.",
-      "B": "Kan transfüzyonu klamidya türlerinin bilinen bir bulaşma yolu değildir; klamidyalar mukoza epitelini hedefleyen organizmalardır.",
-      "C": "Fekal-oral yol klamidyalar için tanımlanmış bir bulaşma yolu değildir; hastalık genellikle mukoza teması veya fomitlerle yayılır.",
-      "E": "C. psittaci bulaş yoludur."
+      "A": "Solunum damlacıkları C. pneumoniae veya C. psittaci için bulaşma yoludur.",
+      "B": "Kan transfüzyonu klamidya enfeksiyonları için tanımlanmış bir bulaşma yolu değildir.",
+      "C": "Fekal-oral yol klamidya bulaşmasında rol oynamaz.",
+      "E": "Kuş dışkısı aerosolü C. psittaci için tipik bulaşma yoludur."
     },
     "p": 17,
-    "hl": "kontamine parmaklar, havlu veya diğer fomitler",
-    "akilda": "Göz ↔ ÜGS: parmak, havlu, fomit."
+    "hl": "ÜGS’den gözlere ve tam tersi şekilde bulaşma kontamine parmaklar, havlu veya diğer fomitler (cansız eşya) yoluyla olur.",
+    "akilda": "C. trachomatis göz ve ürogenital sistem enfeksiyonlarında otokontaminasyon (el ile taşıma) ve fomitler (havlu vb.) önemli rol oynar. Bu durum oküler ve genital enfeksiyonların birlikte yönetilmesini gerektirir. Solunum yolu bulaşması C. pneumoniae ve C. psittaci için karakteristiktir.",
+    "trap": "Öğrenci göz enfeksiyonu olduğu için solunum yolu veya damlacık enfeksiyonu gibi genel bir bulaşma yolu olduğunu düşünebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -540,16 +576,17 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Hastalık **su kıtlığı yaşanan, hijyenin düşük olduğu sıcak-kuru toplumlarda** salgınlar şeklinde görülür.",
+    "why": "Trahom salgınları su kıtlığı yaşanan, hijyenin düşük olduğu sıcak-kuru toplumlarda görülür. Bu çevresel koşullar klamidyanın fomitler aracılığıyla yayılımını kolaylaştırır ve kişisel hijyeni kısıtlar. Soğuk, nemli veya sanayi toplumları bu hastalığın epidemiyolojik karakteristiği ile uyuşmaz.",
     "x": {
-      "A": "Soğuk ve nemli iklimler trahom salgınları için uygun değildir; bu hastalık daha çok sıcak ve kuru bölgelerde görülür.",
-      "B": "Kümes hayvancılığı genellikle C. psittaci enfeksiyonları ile ilişkilidir, trahomun karakteristik toplum özelliği değildir.",
-      "D": "Trahom salgınları hastane ortamlarından ziyade hijyenin düşük olduğu ve su kıtlığı yaşanan toplumsal yaşam alanlarında görülür.",
-      "E": "Yüksek rakımlı dağlık bölgeler trahom için spesifik bir epidemiyolojik özellik değil, hijyen eksikliği olan her bölge risk altındadır."
+      "A": "Soğuk ve nemli iklimler trahomun tipik görüldüğü yerler değildir.",
+      "B": "Kümes hayvancılığı daha çok C. psittaci ile ilişkilidir, trahomun temel özelliği değildir.",
+      "D": "Trahom sadece hastane ortamlarında değil, toplum genelinde hijyen eksikliği olan bölgelerde yaygındır.",
+      "E": "Yüksek rakımlı bölgeler trahom için tanımlayıcı bir özellik değildir."
     },
     "p": 17,
-    "hl": "su kıtlığı yaşanan hijyenin düşük olduğu sıcak-kuru",
-    "akilda": "Trahom: su kıtlığı, düşük hijyen, sıcak-kuru toplum."
+    "hl": "Hastalık su kıtlığı yaşanan hijyenin düşük olduğu sıcak-kuru toplumlarda salgınlar şeklinde görülür.",
+    "akilda": "Trahom: su kıtlığı, düşük hijyen, sıcak-kuru toplum.",
+    "trap": "Öğrenci trahomun sadece gözle ilgili olduğunu düşünerek hijyenik ortamları ihmal edebilir."
   },
   {
     "deck": "mb_chlamydia",
@@ -565,17 +602,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**C. pneumoniae** enfekte bireyden solunum yoluyla bulaşır, **cinsel yolla bulaşmaz**.",
+    "why": "C. pneumoniae enfekte bireyden solunum yoluyla bulaşır ve cinsel yolla bulaşma özelliği yoktur. Diğer klamidya türlerinden farklı olarak bu tür, atipik pnömoni etkeni olarak solunum sistemine odaklanır. C. trachomatis ise cinsel yolla bulaşan bir patojendir.",
     "x": {
-      "A": "C. trachomatis cinsel yolla bulaşabilen bir türdür ve daha çok ürogenital veya oküler enfeksiyonlara neden olmaktadır.",
-      "C": "C. trachomatis LGV biyovarı cinsel yolla bulaşan bir klamidya türüdür ve karakteristik olarak lenfatik tutulumla seyreder.",
-      "D": "Enfekte kuştan/hayvandan bulaşır, insandan değil.",
+      "A": "C. trachomatis cinsel yolla bulaşan bir bakteridir.",
+      "C": "C. trachomatis LGV biyovarı cinsel yolla bulaşır.",
+      "D": "C. psittaci solunumla bulaşır ancak zoonotik bir etkendir.",
       "E": "İnsanda enfeksiyon yapmaz."
     },
-    "trap": "C. psittaci de solunum yoluyla bulaşır ama kaynak kuş/hayvandır.",
+    "trap": "Öğrenci tüm klamidyaların cinsel yolla bulaştığını varsayarak C. pneumoniae şıkkını göz ardı edebilir.",
     "p": 17,
-    "hl": "CİNSEL YOLLA BULAŞMAZ",
-    "akilda": "C. pneumoniae: insan→insan solunum, cinsel yolla bulaşmaz."
+    "hl": "C. pneumoniae enfekte bireyden solunum yoluyla bulaşır, CİNSEL YOLLA BULAŞMAZ.",
+    "akilda": "C. trachomatis: Cinsel yol ve doğum kanalı ile bulaşır. C. pneumoniae: İnsandan insana solunum yoluyla bulaşır, cinsel yolla bulaşmaz. C. psittaci: Enfekte kuş/hayvandan solunum yoluyla bulaşır. Her klamidya türünün bulaşma yolu ve rezervuarı farklıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -591,16 +629,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**C. psittaci enfekte kuş/hayvandan solunum yoluyla** bulaşır.",
+    "why": "C. psittaci enfekte kuş veya hayvanlardan solunum yoluyla bulaşır. Papağan gibi psittasin kuşlar bu bakterinin doğal rezervuarıdır ve dışkı veya salgılarının kurumuş aerosolleri solunumla alınır. İnsandan insana bulaşma veya cinsel yol bu etken için tanımlanmış bir bulaşma yolu değildir.",
     "x": {
-      "B": "C. trachomatis bulaşıdır.",
-      "C": "C. trachomatis göz bulaşıdır.",
-      "D": "Kene ısırığı klamidya türlerinin bulaşmasında rol oynamaz; bu türler genellikle solunum veya mukozal temasla bulaşır.",
-      "E": "Enfekte insandan damlacıkla bulaşma C. pneumoniae'ye özgüdür; papağan kaynaklı pnömonilerde etken C. psittaci'dir."
+      "B": "Cinsel yol C. trachomatis için tanımlanmıştır.",
+      "C": "Kontamine havlu C. trachomatis için bir bulaşma yoludur.",
+      "D": "Kene ısırığı klamidya bulaşmasında bir yol değildir.",
+      "E": "Enfekte insandan damlacıkla bulaşma C. pneumoniae için geçerlidir."
     },
     "p": 17,
-    "hl": "psittaci enfekte kuş / hayvandan solunum yoluyla",
-    "akilda": "C. psittaci: kuş/hayvan → solunum."
+    "hl": "C. psittaci enfekte kuş / hayvandan solunum yoluyla bulaşır.",
+    "akilda": "C. psittaci (Psittakoz): Enfekte kuşlardan solunum yoluyla bulaşır. C. trachomatis: Cinsel yol, fomitler ve doğum kanalı ile bulaşır. C. pneumoniae: İnsandan insana solunum yoluyla bulaşır. Her klamidya türünün bulaşma yolu ve rezervuarı farklıdır.",
+    "trap": "Öğrenci papağanla teması doğrudan yakın temas olarak algılayıp damlacık veya başka bir yolla bulaşacağını düşünebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -616,16 +656,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**Psittakoz C. psittaci** hastalığıdır; C. trachomatis trahom, yetişkin inklüzyon konjunktiviti, yenidoğan konjunktiviti, infant pnömonisi, ürogenital enfeksiyon ve LGV yapar.",
+    "why": "C. psittaci, Chlamydia türlerinden biri olsa da C. trachomatis ile karıştırılmamalıdır; psittakoz hastalığının etkeni C. psittaci'dir ve enfekte kuşlardan solunum yoluyla bulaşır. C. trachomatis ise trahom, inklüzyon konjunktiviti, infant pnömonisi ve ürogenital enfeksiyonlar gibi klinik tablolara yol açan, insanı enfekte eden biyovarları olan bir bakteridir.",
     "x": {
-      "A": "C. trachomatis tablosudur.",
-      "B": "C. trachomatis tablosudur.",
-      "C": "C. trachomatis tablosudur.",
-      "D": "C. trachomatis tablosudur."
+      "A": "Trahom, C. trachomatis enfeksiyonlarının en bilinen klinik tablolarından biridir ve okülo-genital hastalıklarla ilişkilidir.",
+      "B": "Yetişkin inklüzyon konjunktiviti, C. trachomatis kaynaklı oküler bir enfeksiyon olup kişiden kişiye yayılabilen klinik tablolar arasında yer alır.",
+      "C": "İnfant pnömonisi, C. trachomatis ile enfekte anneden doğum kanalında geçen bebeklerde görülen bir klinik tablodur.",
+      "D": "Lenfogranüloma venereum, C. trachomatis'in LGV biyovarının neden olduğu, lenfatik yayılım gösteren bir enfeksiyon tablosudur."
     },
-    "p": 18,
-    "hl": "Yetişkin inklüzyon konjunktiviti",
-    "akilda": "C. trachomatis: trahom, inklüzyon konj., yenidoğan konj., infant pnömonisi, ÜG enf., LGV."
+    "p": 17,
+    "hl": "C. psittaci enfekte kuş / hayvandan solunum yoluyla bulaşır.",
+    "akilda": "C. trachomatis (trahom, LGV biyovarları): Trahom, inklüzyon konjunktiviti, infant pnömonisi, ürogenital enfeksiyonlar ve LGV yapar. C. psittaci: Kuş/hayvan kaynaklıdır, solunum yoluyla bulaşır ve psittakoz etkenidir. C. pneumoniae: İnsandan insana solunum yoluyla bulaşır, cinsel yolla bulaşmaz ve TWAR suşu ile bilinir.",
+    "trap": "C. psittaci ve C. trachomatis aynı cinsin üyeleri olduğu için öğrenci C. psittaci'nin neden olduğu psittakozu C. trachomatis tabloları arasında sanabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -641,16 +683,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "İlk enfeksiyon çocuklukta olur ve aktif hastalık sonunda tablo **genellikle 10-15 yaşta** ortaya çıkar.",
+    "why": "Trahomda ilk enfeksiyon genellikle erken çocukluk döneminde gerçekleşir; ancak aktif hastalığın klinik olarak belirginleştiği ve tablonun ortaya çıktığı dönem genellikle 10-15 yaş aralığıdır. Bu süreç, hastalığın kronikleşme ve komplikasyon gelişimi açısından kritik bir dönemi temsil eder.",
     "p": 19,
-    "hl": "(genellikle 10-15 yaş)",
-    "akilda": "Trahom: ilk enfeksiyon çocuklukta; sonuç genellikle 10-15 yaş.",
+    "hl": "İlk enfeksiyon genellikle çocukluk döneminde görülür ve aktif hastalık sonunda ortaya çıkar (genellikle 10-15 yaş).",
+    "akilda": "Trahom, çocuklukta alınan ilk enfeksiyonla başlar. Aktif hastalık süreci genellikle 10-15 yaşlarında klinik tabloya dönüşür. Uzun süreli seyirde kornea ülseri, skarlaşma ve pannus gelişerek körlüğe ilerleyebilir. C. trachomatis biyovarları arasında trahom biyovarı okülo-genital hastalıklarla ilişkilidir.",
     "x": {
-      "A": "Yenidoğan dönemi trahomun değil, yenidoğan konjunktivitinin tipik olarak görüldüğü yaş aralığıdır.",
-      "B": "1-3 yaş arası dönem trahomun değil, daha erken evredeki enfeksiyon süreçlerinin yaşandığı bir zaman dilimidir.",
-      "C": "20-30 yaş arası dönem aktif trahom hastalığının görülmesi için beklenen tipik yaş aralığı değildir.",
-      "E": "60 yaş üstü bireylerde aktif trahom görülme sıklığı düşüktür; hastalık genellikle çocuklukta başlar ve ilerler."
-    }
+      "A": "Yenidoğan dönemi, C. trachomatis'in neden olduğu konjunktivit ve pnömoni için riskli bir dönemdir ancak trahomun aktifleşme yaşı değildir.",
+      "B": "1-3 yaş, genellikle ilk enfeksiyonun alındığı çocukluk dönemini kapsar ancak aktif hastalığın klinik olarak ortaya çıktığı yaş grubu değildir.",
+      "C": "20-30 yaş, ürogenital enfeksiyonların ve LGV'nin daha sık görüldüğü cinsel aktif dönemdir.",
+      "E": "60 yaş üstü, trahomun komplikasyonlarının (skarlaşma, körlük) uzun süreli seyri sonucunda görülebileceği bir dönemdir, başlangıç yaşı değildir."
+    },
+    "trap": "Öğrenci ilk enfeksiyonun çocuklukta olduğunu bildiği için genel 'çocukluk' ifadesi yerine spesifik yaş aralığını karıştırabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -666,16 +710,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "LGV'de enfeksiyon bölgesinde **kendiliğinden iyileşen ağrısız ülser** gelişir.",
+    "why": "Lenfogranüloma venereum (LGV) enfeksiyonunun başlangıcında, giriş bölgesinde gelişen ve kısa sürede kendiliğinden iyileşen ağrısız bir ülser görülür. Bu lezyon genellikle gözden kaçabilir ve ardından inguinal lenf nodlarının büyümesiyle karakterize olan daha belirgin klinik aşamalar izlenir.",
     "x": {
-      "A": "Ağrılı ve kirli tabanlı ülser genellikle yumuşak şankr (Haemophilus ducreyi) enfeksiyonunda görülür, LGV'deki ülser ise ağrısızdır.",
-      "B": "Pannus, trahomun ilerlemiş evrelerinde korneada görülen vaskülarizasyon bulgusudur, LGV'nin ilk lezyonu değildir.",
-      "C": "Makülopapüler döküntü genellikle sekonder sifiliz gibi sistemik enfeksiyonlarda görülen bir bulgudur, LGV'nin ilk lezyonu değildir.",
-      "D": "LGV ülseri kendiliğinden iyileşir."
+      "A": "Ağrılı, kirli tabanlı ülser, genellikle yumuşak şankr (Haemophilus ducreyi) gibi diğer genital ülser yapan hastalıkların karakteristiğidir.",
+      "B": "Pannus, trahomun ilerlemiş evrelerinde kornea yüzeyinde görülen vaskülarizasyon ve skarlaşma lezyonudur.",
+      "C": "Yaygın makülopapüler döküntü, genellikle sistemik viral enfeksiyonlarda veya sekonder sifiliz gibi tablolarda görülen bir bulgudur.",
+      "D": "Kalıcı sert şankr, sifiliz (Treponema pallidum) enfeksiyonunun primer döneminde görülen, ağrısız ve sert karakterli lezyondur."
     },
     "p": 20,
-    "hl": "kendiliğinden iyileşen ağrısız ülser gelişir",
-    "akilda": "LGV: kendiliğinden iyileşen ağrısız ülser."
+    "hl": "bölgesinde kendiliğinden iyileşen ağrısız ülser gelişir.",
+    "akilda": "LGV'nin seyri: Giriş yerinde ağrısız, geçici ülser → İnguinal lenf nodlarında ağrılı, büyüyen ve yırtılabilen bubonlar → Fistülleşme ve kronik ülseratif aşama. Sistemik belirtiler arasında ateş, baş ve eklem ağrısı bulunur. Tanıda klinik seyir ve lenfatik yayılım önemlidir.",
+    "trap": "Öğrenci, LGV'nin ağrılı bubonları ile başlangıçtaki ağrısız ülseri karıştırarak ülserin de ağrılı olduğunu düşünebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -691,15 +737,17 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**LGV**'de inguinal nodlar ağrılı, büyüyerek **yırtılabilen bubonlar** oluşturur; bubonlar fistüle dönüşebilir.",
+    "why": "Genital bölgede gelişen ve kendiliğinden iyileşen ağrısız ülser sonrası inguinal lenf nodlarında ağrılı, büyüyerek fistülize olabilen bubonların gelişimi, C. trachomatis'in LGV biyovarının neden olduğu Lenfogranüloma venereum tablosu için patognomoniktir. Bu klinik seyir, hastalığın lenfatik yayılım mekanizmasını yansıtır.",
     "x": {
-      "A": "Trahom, gözü etkileyen ve görme kaybına yol açan kronik bir klamidya enfeksiyonudur, inguinal lenf nodu tutulumu yapmaz.",
-      "B": "İnklüzyon konjunktiviti gözde görülen bir enfeksiyondur, LGV'nin aksine inguinal lenf nodu şişmesi yapmaz.",
-      "D": "Psittakoz enfekte kuşlardan bulaşan solunum yolu enfeksiyonudur, inguinal lenf nodu şişmesi ile seyretmez.",
-      "E": "İnfant pnömonisi yenidoğanlarda görülen bir alt solunum yolu enfeksiyonudur, LGV'nin karakteristik inguinal bubonları ile ilişkili değildir."
+      "A": "Trahom, oküler tutulumla giden ve kornea skarlaşmasına yol açan bir C. trachomatis tablosudur, inguinal lenfadenopati ile seyretmez.",
+      "B": "İnklüzyon konjunktiviti, genellikle doğum kanalından bulaşan veya okülo-genital yolla yayılan konjunktival bir enfeksiyondur.",
+      "D": "Psittakoz, C. psittaci kaynaklı solunum yolu enfeksiyonudur ve sistemik belirtilerle seyreder, genital ülser yapmaz.",
+      "E": "İnfant pnömonisi, C. trachomatis ile enfekte bebeklerde solunum sıkıntısı ile seyreden bir tablodur."
     },
     "p": 20,
     "hl": "yırtılabilen bubonları oluşturur",
-    "akilda": "LGV: ağrılı inguinal bubon → fistül."
+    "akilda": "LGV: C. trachomatis LGV biyovarı, ağrısız ülser, inguinal bubonlar, fistülleşme. Trahom: Okülo-genital hastalık, kornea skarlaşması. İnklüzyon konjunktiviti: Göz enfeksiyonu. Psittakoz: C. psittaci, solunum yolu. İnfant pnömonisi: Yenidoğanlarda solunum yolu enfeksiyonu.",
+    "trap": "Öğrenci, C. trachomatis'in tüm tablolarını bildiği için genital bölgeyi görünce genel bir 'genital enfeksiyon' tanısı ile LGV'yi karıştırabilir.",
+    "av": 1
   }
 ]

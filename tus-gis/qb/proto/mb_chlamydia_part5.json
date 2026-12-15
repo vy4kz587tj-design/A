@@ -13,17 +13,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'nın **Mollicutes sınıfında** olduğu, sınıfın içinde 5 aile ve ~200 cins yer aldığı yazılıdır.",
+    "why": "Mycoplasma cinsi, hücre duvarı bulunmayan bakterileri içeren Mollicutes sınıfında yer alır. Bu sınıf, mikrobiyolojide kendine özgü yapısal özellikleri ile diğer bakterilerden ayrılan geniş bir grubu temsil eder. Mycoplasmataceae ailesinin en önemli üyeleri olan Mycoplasma ve Ureaplasma cinsleri, bu sınıflandırma içerisinde yer alarak patojenik özelliklerini sergilerler.",
     "x": {
-      "A": "Actinobacteria Nocardia/Actinomyces gibi cinsleri içerir, doğru cevap değildir.",
-      "B": "Gammaproteobacteria enterik Gram negatifleri içerir, doğru cevap değildir.",
-      "D": "Spirochaetes Treponema ve Borrelia'yı içerir, doğru cevap değildir.",
-      "E": "Chlamydiia Chlamydia cinsinin sınıfıdır, doğru cevap değildir."
+      "A": "Actinobacteria, genellikle yüksek G+C oranına sahip gram-pozitif bakterileri içeren bir gruptur.",
+      "B": "Gammaproteobacteria, E. coli gibi birçok gram-negatif bakteriyi içeren geniş bir sınıftır.",
+      "D": "Spirochaetes, Treponema ve Borrelia gibi farklı morfolojideki bakterileri kapsayan bir sınıftır.",
+      "E": "Chlamydiia, Chlamydia cinsini içeren farklı bir bakteri sınıfıdır."
     },
-    "trap": "Aynı derste anlatılan Chlamydia ile aynı sınıfta sanılabilir.",
+    "trap": "Öğrenci, Chlamydia ve Mycoplasma'nın benzer klinik özellikler göstermesi nedeniyle aynı sınıfta olduklarını düşünebilir.",
     "p": 35,
-    "hl": "Mollicutes sınıfındadır. Sınıfın içinde 5 aile",
-    "akilda": "Mycoplasma = Mollicutes sınıfı."
+    "hl": "Mollicutes sınıfındadır.",
+    "akilda": "Mycoplasma ve Ureaplasma, Mollicutes sınıfında yer alan, hücre duvarı sentezleyemeyen bakterilerdir. Chlamydia ise Chlamydiae sınıfı içinde yer alır. Mycoplasma cinsi yaklaşık 160, Ureaplasma cinsi ise 8 tür içerir. Bu mikroorganizmaların sınıflandırması, klasik bakterilerden oldukça farklıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -39,17 +40,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasmataceae ailesinde **Mycoplasma cinsinin 160, Ureaplasma cinsinin 8 türe sahip** olduğu yazılıdır.",
+    "why": "Mycoplasmataceae ailesi içerisinde yer alan Mycoplasma cinsi yaklaşık 160 farklı türü barındırırken, Ureaplasma cinsi 8 türü ile temsil edilir. Bu türlerin bir kısmı insanlarda kommensal olarak bulunurken, bir kısmı çeşitli enfeksiyonlara yol açar. İnsanda patojen olan türler arasında M. pneumoniae, M. genitalium ve U. urealyticum gibi önemli etkenler yer almaktadır.",
     "x": {
-      "B": "Sayılar ters verilmiştir, doğru cevap değildir.",
-      "C": "16 ve 6 sayıları insanda kolonize olan ve hastalık yapan tür sayılarıdır, doğru cevap değildir.",
-      "D": "200 cins sayısıdır, 5 ise aile sayısıdır, doğru cevap değildir.",
+      "B": "Mycoplasma 8, Ureaplasma 160 şeklinde bir dağılım yanlıştır; tam tersi doğrudur.",
+      "C": "16 türün kolonize olduğu, 6 türün hastalık yaptığı bilgisi tür sayıları ile karıştırılmamalıdır.",
+      "D": "200 tür sayısı aile içindeki toplam türü temsil eder, cinslere özel sayı değildir.",
       "E": "Bu sayılar slaytta yoktur, doğru cevap değildir."
     },
     "trap": "Slaytta birçok sayı var: 5 aile, ~200 cins, 160/8 tür, 16 kolonize, 6 hastalık yapan.",
     "p": 35,
-    "hl": "cinsi 160, Ureaplasma cinsi 8 türe sahip.",
-    "akilda": "Mycoplasma 160, Ureaplasma 8 tür."
+    "hl": "Mycoplasmataceae ailesinin önemli cinsleri olan Mycoplasma cinsi 160, Ureaplasma cinsi 8 türe sahip.",
+    "akilda": "Mycoplasmataceae ailesinde; Mycoplasma cinsi 160 tür, Ureaplasma cinsi 8 tür içerir. Ailenin toplam 16 türü insanda kolonize olurken, 6 türü hastalıklarla ilişkilidir. Patojen türler arasında M. pneumoniae, M. genitalium, M. hominis ve U. urealyticum bulunur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -65,17 +67,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta ailenin **16 türü insanda kolonize, altı türü hastalıklarla ilişkili** olduğu yazılıdır.",
+    "why": "Mycoplasmataceae ailesine mensup türlerin tamamı hastalık yapmaz; ailenin 16 türü insan vücudunda kolonize olabilirken, bunlardan sadece 6 tanesi hastalıklarla ilişkilendirilmiştir. Bu türler, özellikle ürogenital sistem ve solunum yolu enfeksiyonlarında klinik önem taşır. Geri kalan türler ise genellikle kommensal olarak bulunup hastalık oluşturmazlar.",
     "x": {
-      "A": "160 ve 8 cinslerin tür sayılarıdır, doğru cevap değildir.",
-      "B": "5 aile, 200 cins sayısıdır, doğru cevap değildir.",
-      "C": "Sayılar yanlış eşleştirilmiştir, doğru cevap değildir.",
-      "D": "Sayılar ters verilmiştir, doğru cevap değildir."
+      "A": "160 tür sayısı Mycoplasma cinsine aittir, kolonize olan tür sayısı değildir.",
+      "B": "5 aile sayısıdır, 200 ise cins sayısıdır; kolonize olan tür sayısı değildir.",
+      "C": "8 tür Ureaplasma cinsine aittir, kolonize olan tür sayısı değildir.",
+      "D": "16 tür kolonize olur, ancak 6 tür hastalık yapar; bu şıkta sayılar yer değiştirmiştir."
     },
     "trap": "Kolonize sayısı (16) hastalık yapan sayıdan (6) fazladır; ters çevrilmemeli.",
     "p": 35,
     "hl": "Ailenin 16 türü insanda kolonize, altı türü hastalıklarla ilişkili.",
-    "akilda": "16 kolonize, 6 hastalık yapar."
+    "akilda": "Mycoplasmataceae ailesi; 16 türü insanda kolonize olur, 6 türü hastalık yapar. Mycoplasma cinsi 160, Ureaplasma cinsi 8 tür içerir. Patojen türler arasında M. pneumoniae, M. genitalium, M. hominis ve U. urealyticum bulunur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -91,17 +94,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta insanda patojen türler sayılırken **Mycoplasma pneumoniae (Eaton ajanı)** olarak verilmiş ve solunum sistemi (SS) ile ilişkilendirilmiştir.",
+    "why": "Mycoplasma pneumoniae, tarihsel olarak **Eaton ajanı** olarak tanımlanmıştır ve solunum sistemi enfeksiyonları ile ilişkilidir. Bu bakteri, hücre duvarı bulunmayan yapısıyla diğer bakterilerden ayrılır ve **atipik pnömoni** etkenleri arasında yer alır.",
     "x": {
-      "A": "M. genitalium genitoüriner sistem (GÜS) ile ilişkilidir, doğru cevap değildir.",
-      "C": "M. hominis GÜS ve SS ile ilişkilidir, doğru cevap değildir.",
-      "D": "U. urealyticum GÜS ve SS ile ilişkilidir, doğru cevap değildir.",
-      "E": "M. salivarium oral kavite ve periodontal hastalıklarla ilişkilidir, doğru cevap değildir."
+      "A": "M. genitalium, esas olarak genitoüriner sistem enfeksiyonları ile ilişkilendirilen bir patojendir.",
+      "C": "M. hominis, genitoüriner sistem ve bazen solunum sistemi enfeksiyonlarında görülen bir türdür.",
+      "D": "Ureaplasma urealyticum, genitoüriner sistemde kolonize olan ve ürogenital enfeksiyonlara yol açabilen bir bakteridir.",
+      "E": "M. salivarium, oral kavitede yerleşen ve periodontal hastalıklarla ilişkilendirilen bir Mycoplasma türüdür."
     },
-    "trap": "Eaton ajanı tarihsel bir addır ve yalnızca M. pneumoniae'ye aittir.",
+    "trap": "Öğrenciler M. pneumoniae ile diğer Mycoplasma türlerinin (genital/oral) tutulum bölgelerini karıştırabilir.",
     "p": 35,
-    "hl": "Mycoplasma pneumoniae (Eaton ajanı) SS",
-    "akilda": "Eaton ajanı = M. pneumoniae."
+    "hl": "İnsanda patojen Mycoplasma ve Ureaplasma türleri: Mycoplasma pneumoniae (Eaton ajanı) SS Mycoplasma genitalium GÜS M. hominis GÜS ve SS M. fermentas GÜS ve SS M. salivarium Oral kavite, peridontal hast.lar Ureaplasma urealyticum GÜS, SS",
+    "akilda": "M. pneumoniae (Eaton ajanı) solunum sistemi patojenidir. M. genitalium, M. hominis ve U. urealyticum ağırlıklı olarak genitoüriner sistem (GÜS) ile ilişkilidir. M. salivarium ise oral kavitede bulunur. Mycoplasma türleri hücre duvarı içermeyen, küçük boyutlu ve sterol içeren membran yapılarıyla karakterizedir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -117,17 +121,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **M. salivarium oral kavite, periodontal hastalıklar** ile ilişkilendirilmiştir.",
+    "why": "Mycoplasma salivarium, normalde **oral kavitede** bulunan ve **periodontal hastalıklarla** ilişkilendirilen bir türdür. Bu bakteri, diğer Mycoplasma türlerinin aksine solunum veya genitoüriner sistemden ziyade ağız içi flora ve patolojileriyle tanımlanır.",
     "x": {
-      "A": "Atipik pnömoni M. pneumoniae'ye aittir, doğru cevap değildir.",
-      "B": "Üretrit M. genitalium ve U. urealyticum ile ilişkilidir, doğru cevap değildir.",
-      "C": "Trahom Chlamydia trachomatis'e aittir, doğru cevap değildir.",
-      "E": "Septik artrit slaytta bu tür için verilmemiştir, doğru cevap değildir."
+      "A": "M. pneumoniae, solunum sisteminde yerleşerek atipik pnömoniye neden olan temel Mycoplasma türüdür.",
+      "B": "M. genitalium ve M. hominis, genitoüriner sistemde yerleşerek üretrit gibi enfeksiyonlara yol açan türlerdir.",
+      "C": "Chlamydia trachomatis (Trahom biyovarı), göz enfeksiyonları ve trahom ile ilişkilendirilen bir bakteridir.",
+      "E": "Septik artrit, genellikle M. hominis gibi türlerin sistemik yayılımı sonucu nadiren gelişen bir tablodur."
     },
-    "trap": "Adındaki \"salivarium\" tükürük/oral yerleşimi hatırlatır.",
+    "trap": "Mycoplasma türlerinin hepsi benzer isimlere sahip olduğu için tutulum bölgeleri (oral vs. GÜS) sıkça karıştırılır.",
     "p": 35,
-    "hl": "M. salivarium Oral kavite, peridontal hast.lar",
-    "akilda": "M. salivarium: oral kavite, periodontal."
+    "hl": "İnsanda patojen Mycoplasma ve Ureaplasma türleri: Mycoplasma pneumoniae (Eaton ajanı) SS Mycoplasma genitalium GÜS M. hominis GÜS ve SS M. fermentas GÜS ve SS M. salivarium Oral kavite, peridontal hast.lar Ureaplasma urealyticum GÜS, SS",
+    "akilda": "M. salivarium oral kavite ve periodontal hastalıklarla özdeşleşmiştir. M. pneumoniae solunum sistemi (atipik pnömoni), M. genitalium ve M. hominis ise genitoüriner sistem enfeksiyonları ile ilişkilidir. Mycoplasma türlerinin ayrımı, tutulum gösterdikleri anatomik bölgelere göre yapılmalıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -143,17 +148,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta patojen türler listesinde **Mycoplasma genitalium GÜS** (genitoüriner sistem) olarak verilmiştir.",
+    "why": "Mycoplasma genitalium, temel olarak **genitoüriner sistem (GÜS)** enfeksiyonları ile ilişkilendirilen bir patojendir. Bu bakteri, özellikle ürogenital bölgede kolonizasyon gösterir ve cinsel yolla bulaşan enfeksiyonlar arasında değerlendirilir.",
     "x": {
-      "A": "Solunum sistemi M. pneumoniae ile ilişkilendirilmiştir, doğru cevap değildir.",
-      "B": "Santral sinir sistemi slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Gastrointestinal sistem slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Oral kavite M. salivarium ile ilişkilidir, doğru cevap değildir."
+      "A": "Solunum sistemi enfeksiyonları ile ilişkili olan temel Mycoplasma türü M. pneumoniae'dir.",
+      "B": "Mycoplasma türleri arasında santral sinir sistemi enfeksiyonları ile doğrudan özdeşleşen bir tür bulunmamaktadır.",
+      "C": "Gastrointestinal sistem, Mycoplasma türlerinin primer yerleşim bölgesi veya enfeksiyon odağı değildir.",
+      "D": "Oral kavite, M. salivarium'un yerleşim yeri olup M. genitalium ile ilişkilendirilmez."
     },
-    "trap": "M. hominis ve U. urealyticum hem GÜS hem SS ile ilişkiliyken M. genitalium yalnızca GÜS'tür.",
+    "trap": "M. genitalium ismi, öğrenciyi sadece genital bölgeye yönlendirse de, diğer GÜS etkenleri ile karışıklık yaratabilir.",
     "p": 35,
-    "hl": "Mycoplasma genitalium GÜS",
-    "akilda": "M. genitalium: GÜS."
+    "hl": "İnsanda patojen Mycoplasma ve Ureaplasma türleri: Mycoplasma pneumoniae (Eaton ajanı) SS Mycoplasma genitalium GÜS M. hominis GÜS ve SS M. fermentas GÜS ve SS M. salivarium Oral kavite, peridontal hast.lar Ureaplasma urealyticum GÜS, SS",
+    "akilda": "M. genitalium, M. hominis ve U. urealyticum genitoüriner sistem (GÜS) patojenleridir. M. pneumoniae solunum sistemi, M. salivarium ise oral kavite ile ilişkilidir. Mycoplasma türlerinin çoğu mukoza yüzeylerinde kolonize olur ve ilgili bölgede hastalık oluşturur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -171,14 +177,14 @@
     "tag": "slayt",
     "why": "Slaytta Mycoplasma'lar **hücre duvarı olmadan serbest yaşayabilen en küçük bakteriler** (0,2-0,3 µm x 0,1-0,2 µm) olarak tanımlanmıştır.",
     "x": {
-      "A": "Zorunlu hücre içi yaşam Chlamydia özelliğidir; Mycoplasma yapay besiyerinde ürer, doğru cevap değildir.",
-      "B": "Spor oluşumu slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Aside dirençlilik mikobakterilere aittir, doğru cevap değildir.",
-      "E": "Kapsül slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Mycoplasma'lar zorunlu hücre içi değil, hücre duvarı olmadan serbest yaşayabilen bakterilerdir.",
+      "B": "Mycoplasma'lar spor oluşturmazlar; bu özellik daha çok Bacillus ve Clostridium türlerine aittir.",
+      "C": "Aside dirençli boyanma (asit-fast) özelliği Mycoplasma'larda değil, Mycobacterium türlerinde görülür.",
+      "E": "Mycoplasma'lar kapsül yapısına sahip değildir, bu özellik birçok başka bakteride görülen bir virulans faktörüdür."
     },
-    "trap": "Aynı derste anlatılan Chlamydia zorunlu hücre içidir; Mycoplasma serbest yaşar.",
+    "trap": "Öğrenciler Mycoplasma'ların \"küçük\" olmalarından dolayı \"zorunlu hücre içi\" olduklarını (Chlamydia gibi) düşünebilirler.",
     "p": 36,
-    "hl": "Hücre duvarı olmadan serbest yaşayabilen en küçük bakteriler",
+    "hl": "Hücre duvarı olmadan serbest yaşayabilen en küçük bakteriler (0,2-0,3µm X 0,1-0,2µm).",
     "akilda": "Hücre duvarsız, serbest yaşayan en küçük bakteri."
   },
   {
@@ -195,17 +201,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta küçük oldukları için **0.45 µm'lik filtreden geçtikleri** yazılıdır; bu nedenle eskiden virüs sanılmışlardır.",
+    "why": "Mycoplasma'lar, çok küçük boyutları (0,2-0,3 µm) nedeniyle **0.45 µm'lik filtrelerden** geçebilme özelliğine sahiptir. Bu fiziksel özellikleri, geçmişte virüs olarak sınıflandırılmalarına neden olmuş ancak daha sonra bakteriyel özelliklerinin (DNA/RNA içermesi, bölünme) keşfiyle bakteriler sınıfına dahil edilmişlerdir.",
     "x": {
-      "A": "Görülememe ifadesi slaytta yoktur, doğru cevap değildir.",
-      "B": "Yapay hücre içermeyen besiyerinde ürerler, doğru cevap değildir.",
-      "C": "Hücre kültürü zorunluluğu Chlamydia içindir, doğru cevap değildir.",
-      "E": "Hücre duvarı olmadığı için zayıf boyanırlar, doğru cevap değildir."
+      "A": "Mycoplasma'lar ışık mikroskobunda zayıf da olsa görülebilir, ancak tanısal değerleri düşüktür.",
+      "B": "Mycoplasma'lar hücre içermeyen yapay besiyerlerinde üreyebilirler, bu onları virüslerden ayıran önemli bir özelliktir.",
+      "C": "Mycoplasma'lar zorunlu hücre içi parazit değildir, yapay besiyerlerinde çoğalabilirler.",
+      "E": "Hücre duvarı içermedikleri için Gram boyama ile kuvvetli boyanmazlar, aksine çok zayıf boyanırlar."
     },
-    "trap": "Filtreden geçebilmesi onları virüs yapmaz; hem RNA hem DNA içerirler.",
+    "trap": "Öğrenciler Mycoplasma'ların \"virüs\" sanılma geçmişi nedeniyle, virüsler gibi sadece hücre kültüründe ürediklerini düşünebilirler.",
     "p": 36,
     "hl": "Küçük oldukları için 0.45 µm’lik filtreden geçerler.",
-    "akilda": "0.45 µm filtreden geçer."
+    "akilda": "Mycoplasma'lar 0.45 µm filtreden geçecek kadar küçüktür. Virüslerden farkları; DNA ve RNA içermeleri, bölünerek çoğalmaları ve yapay besiyerinde üreyebilmeleridir. Hücre duvarları yoktur, bu yüzden şekilleri değişkendir ve Gram boyasıyla iyi boyanmazlar.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -221,17 +228,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta eskiden virüs sanıldıkları, ancak **hem RNA hem DNA içerdikleri** ve ikiye bölünerek çoğaldıkları yazılıdır.",
+    "why": "Mycoplasma türleri, virüslerin aksine hem DNA hem de RNA moleküllerini aynı anda bünyelerinde bulundururlar. Bu genetik materyal çeşitliliği, onların virüslerden ayrılan ve gerçek birer bakteri olarak sınıflandırılmalarını sağlayan temel biyolojik özelliklerden biridir.",
     "x": {
-      "A": "Yalnızca DNA içermek bazı virüsleri tanımlar, doğru cevap değildir.",
-      "B": "Yalnızca RNA içermek bazı virüsleri tanımlar, doğru cevap değildir.",
-      "D": "Konak ribozomu kullanma slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Zorunlu hücre içi çoğalma Chlamydia özelliğidir, doğru cevap değildir."
+      "A": "Sadece DNA içeren organizmalar virüsler veya bazı özel bakteri formları olabilir, ancak Mycoplasma her iki nükleik asidi de sentezleyebilir.",
+      "B": "Sadece RNA içeren yapılar genellikle virüslerin karakteristik özelliğidir, Mycoplasma ise her iki nükleik asidi de içeren hücresel organizmalardır.",
+      "D": "Konak hücre ribozomlarını kullanmak zorunlu hücre içi parazitlerin özelliğidir, Mycoplasma ise kendi ribozomlarına sahiptir.",
+      "E": "Zorunlu hücre içi çoğalma virüslerin ve bazı bakterilerin özelliğidir; Mycoplasma serbest yaşayabilen bir bakteridir."
     },
-    "trap": "Virüsler yalnızca bir tip nükleik asit taşır; bakteriler ikisini de taşır.",
+    "trap": "Öğrenci, Mycoplasma'nın küçük boyutu ve hücre duvarı yokluğu nedeniyle virüslerle karıştırabilir, ancak nükleik asit yapısı bakteriyeldir.",
     "p": 36,
-    "hl": "Hem RNA hem DNA içerirler.",
-    "akilda": "Hem RNA hem DNA → bakteri."
+    "hl": "R Hem RNA hem DNA içerirler.",
+    "akilda": "Mycoplasma, hücre duvarı olmayan ve sterol içeren membranıyla bilinen en küçük serbest yaşayan bakteridir. Virüslerden farklı olarak hem DNA hem RNA içerirler ve kendi ribozomları ile protein sentezi yapabilirler. İkiye bölünerek çoğalırlar ve hücre içermeyen yapay besiyerinde üretilebilirler.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -247,17 +255,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'ların **ikiye bölünerek çoğaldıkları** yazılıdır.",
+    "why": "Mycoplasma türleri, diğer tipik bakteriler gibi ikili bölünme (fisyon) yoluyla çoğalırlar. Bu süreç, hücrenin genetik materyalini kopyalayıp sitoplazmik bölünme ile iki bağımsız yavru hücre oluşturması prensibine dayanır.",
     "x": {
-      "A": "Tomurcuklanma mayalarda görülür, doğru cevap değildir.",
-      "C": "Retiküler-elemanter cisim döngüsü Chlamydia'ya özgüdür, doğru cevap değildir.",
-      "D": "Spor oluşumu slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Hif uzatma mantarlara aittir, doğru cevap değildir."
+      "A": "Tomurcuklanma genellikle mantarlar veya bazı ökaryotik organizmalarda görülen bir üreme biçimi olup bakterilerde temel üreme yolu değildir.",
+      "C": "İkili yaşam döngüsü (elementer ve retiküler cisimcik) Klamidya cinsine özgü bir üreme stratejisidir, Mycoplasma'da böyle bir döngü yoktur.",
+      "D": "Spor oluşturma genellikle Bacillus ve Clostridium gibi bazı gram-pozitif bakterilerin olumsuz koşullarda hayatta kalmak için kullandığı bir yöntemdir.",
+      "E": "Hif uzatarak çoğalma genellikle mantarların veya aktinomisetlerin karakteristik bir büyüme şeklidir, Mycoplasma kokoidal veya pleomorfik yapıdadır."
     },
-    "trap": "Chlamydia'nın RC/EC döngüsü ile karıştırılmamalı.",
+    "trap": "Klamidya'nın karmaşık yaşam döngüsü (EC-RC) ile Mycoplasma'nın basit bölünmesi sıklıkla karıştırılır.",
     "p": 36,
     "hl": "İkiye bölünerek çoğalırlar.",
-    "akilda": "İkiye bölünerek çoğalır."
+    "akilda": "Mycoplasma, hücre duvarı olmayan ve sterol içeren membranıyla bilinen en küçük serbest yaşayan bakteridir. Virüslerden farklı olarak hem DNA hem RNA içerirler ve kendi ribozomları ile protein sentezi yapabilirler. İkiye bölünerek çoğalırlar ve hücre içermeyen yapay besiyerinde üretilebilirler.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -273,17 +282,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'ların **yapay hücre içermeyen besiyerinde üredikleri** yazılıdır; bu onları zorunlu hücre içi patojenlerden ayırır.",
+    "why": "Mycoplasma türleri, hücre duvarı olmayan ve serbest yaşayabilen bakteriler oldukları için yapay hücre içermeyen besiyerlerinde üreyebilirler. Bu özellikleri, onları zorunlu hücre içi paraziti olan ve sadece canlı hücre kültürlerinde çoğalabilen Klamidya gibi bakterilerden kesin olarak ayırır.",
     "x": {
-      "A": "Hücre kültürü zorunluluğu Chlamydia içindir, doğru cevap değildir.",
-      "B": "Embriyonlu yumurta slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Üretilebildikleri açıkça yazılıdır, doğru cevap değildir.",
-      "D": "Hayvan modeli zorunluluğu slaytta yoktur, doğru cevap değildir."
+      "A": "Sadece canlı hücre kültüründe üreme, zorunlu hücre içi paraziti olan Klamidya ve virüslerin karakteristik bir özelliğidir.",
+      "B": "Embriyonlu yumurta, özellikle virüslerin ve bazı zorunlu hücre içi bakterilerin üretimi için kullanılan bir yöntemdir, Mycoplasma için gerekli değildir.",
+      "C": "Mycoplasma türleri uygun besiyeri koşulları sağlandığında (sterol, nükleik asit prekürsörleri vb.) laboratuvar ortamında üretilebilirler.",
+      "D": "Hayvan modelleri genellikle laboratuvar ortamında üretilemeyen veya spesifik patogenez çalışmaları gereken ajanlar için kullanılır, Mycoplasma için zorunlu değildir."
     },
-    "trap": "Kültürün güç ve yavaş olması, üretilemediği anlamına gelmez.",
+    "trap": "Klamidya'nın zorunlu hücre içi paraziti olması ile Mycoplasma'nın serbest yaşayan bakteri olması arasındaki fark sıklıkla atlanır.",
     "p": 36,
-    "hl": "Yapay hücre içermeyen besiyerinde ürerler.",
-    "akilda": "Hücresiz yapay besiyerinde ürer."
+    "hl": "B Yapay hücre içermeyen besiyerinde ürerler.",
+    "akilda": "Mycoplasma, hücre duvarı olmayan ve sterol içeren membranıyla bilinen en küçük serbest yaşayan bakteridir. Virüslerden farklı olarak hem DNA hem RNA içerirler ve kendi ribozomları ile protein sentezi yapabilirler. İkiye bölünerek çoğalırlar ve hücre içermeyen yapay besiyerinde üretilebilirler.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -299,16 +309,16 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'lar **0,2-0,3 µm x 0,1-0,2 µm** boyutlarıyla serbest yaşayan en küçük bakteriler olarak verilmiştir.",
+    "why": "Mycoplasma türleri, hücre duvarı içermeyen yapıları sayesinde bilinen en küçük serbest yaşayan bakterilerdir ve boyutları yaklaşık 0,2-0,3 µm x 0,1-0,2 µm aralığındadır. Bu küçük boyutları, onların 0,45 µm'lik filtrelerden geçebilmelerine olanak tanır.",
     "x": {
-      "A": "Bu boyutlar daha büyük bakterilere uyar, doğru cevap değildir.",
-      "B": "0,6-1,0 µm N. gonorrhoeae boyutudur, doğru cevap değildir.",
-      "D": "Bu boyutlar slaytta yoktur, doğru cevap değildir.",
-      "E": "10-15 µm bakteri boyutu değildir, doğru cevap değildir."
+      "A": "2-3 µm x 1-2 µm boyutları, tipik bir bakterinin boyutlarına daha yakındır, Mycoplasma'dan çok daha büyüktür.",
+      "B": "0,6-1,0 µm boyutu, Klamidya'nın elementer ve retiküler cisimcikleri için tanımlanan boyut aralığına daha yakındır.",
+      "D": "5-8 µm x 2-3 µm boyutları, bakterilerden ziyade ökaryotik hücrelerin veya bazı büyük mantar yapılarının boyutlarını temsil eder.",
+      "E": "10-15 µm boyutu, insan epitel hücreleri gibi ökaryotik hücrelerin boyut aralığıdır, bakteriler için oldukça büyüktür."
     },
-    "trap": "Bu küçüklük 0.45 µm filtreden geçmelerini açıklar.",
+    "trap": "Klamidya'nın EC (250-300 nm) ve RC (500-600 nm) boyutları ile Mycoplasma'nın boyutları birbirine yakın olduğu için karıştırılabilir.",
     "p": 36,
-    "hl": "(0,2-0,3µm X 0,1-0,2µm).",
+    "hl": "Hücre duvarı olmadan serbest yaşayabilen en küçük bakteriler (0,2-0,3µm X 0,1-0,2µm).",
     "akilda": "0,2-0,3 x 0,1-0,2 µm."
   },
   {
@@ -325,16 +335,16 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta bakterilerden farklarının **hücre duvar yapısının olmaması ve hücre membranlarında sterol içermeleri** olduğu yazılıdır.",
+    "why": "Mycoplasma türlerinin hücre membranlarında sterol bulunması, onları diğer tüm prokaryotlardan ayıran en temel yapısal özelliktir. Bu steroller, hücre duvarı olmayan bu bakterilere membran dayanıklılığı sağlar ve üremeleri için dışarıdan (ekzojen) sterol alımına ihtiyaç duyarlar.",
     "x": {
-      "B": "Lipopolisakkarid Gram negatif hücre duvarı bileşenidir, doğru cevap değildir.",
-      "C": "Mikolik asit mikobakterilere aittir, doğru cevap değildir.",
-      "D": "Peptidoglikan hücre duvarı bileşenidir ve Mycoplasma'da yoktur, doğru cevap değildir.",
-      "E": "Teikoik asit Gram pozitif duvar bileşenidir, doğru cevap değildir."
+      "B": "Lipopolisakkarit (LPS) yapısı, özellikle gram-negatif bakterilerin dış membranında bulunan bir endotoksindir, Mycoplasma'da bulunmaz.",
+      "C": "Mikolik asit, Mycobacterium türlerinin hücre duvarında bulunan ve asit-alkole dirençli boyanmayı sağlayan mumsu bir yapıdır.",
+      "D": "Çift katlı peptidoglikan tabakası, tipik bakterilerin hücre duvarında bulunur; Mycoplasma'da hücre duvarı ve dolayısıyla peptidoglikan yoktur.",
+      "E": "Teikoik asit, gram-pozitif bakterilerin hücre duvarında bulunan bir bileşendir, Mycoplasma'da hücre duvarı bulunmadığı için mevcut değildir."
     },
-    "trap": "Sterol normalde ökaryot membran bileşenidir; Mycoplasma istisnadır.",
+    "trap": "Sterolün ökaryotik hücre membranlarında bulunduğu bilgisi ile Mycoplasma'nın prokaryot olup sterol içermesi arasındaki çelişki kafa karıştırıcıdır.",
     "p": 37,
-    "hl": "hücre membranlarında sterol içermeleri",
+    "hl": "Bakterilerden farkları hücre duvar yapısının olmaması ve hücre membranlarında sterol içermeleri.",
     "akilda": "Membranda sterol var."
   },
   {
@@ -351,14 +361,14 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'nın **üremeleri için besiyerine ekzojen sterole ihtiyaç duyan tek prokaryot** olduğu yazılıdır.",
+    "why": "**Mycoplasma** cinsi bakteriler hücre duvarına sahip olmadıkları için membranlarında **sterol** bulundururlar ve üremeleri için dış ortamdan ekzojen sterole ihtiyaç duyarlar. Bu özellik onları diğer prokaryotlardan ayıran en temel yapısal farklılıklardan biridir. Diğer seçeneklerdeki bakteriler (Chlamydia, Rickettsia, Nocardia, Legionella) hücre duvarı yapısına sahip olduklarından sterol bağımlılığı göstermezler.",
     "x": {
-      "A": "Chlamydia zorunlu hücre içi patojendir, sterol gereksinimi bu şekilde verilmemiştir, doğru cevap değildir.",
-      "C": "Rickettsia için böyle bir gereksinim verilmemiştir, doğru cevap değildir.",
-      "D": "Nocardia için böyle bir gereksinim verilmemiştir, doğru cevap değildir.",
-      "E": "Legionella için böyle bir gereksinim verilmemiştir, doğru cevap değildir."
+      "A": "Chlamydia, hücre duvarı yapısında peptidoglikan benzeri yapılar içerir ve sterol bağımlılığı yoktur.",
+      "C": "Rickettsia, zorunlu hücre içi parazitidir ancak sterol gereksinimi olan bir bakteri değildir.",
+      "D": "Nocardia, hücre duvarında mikolik asit içeren, sterol gereksinimi olmayan bir aktinobakteridir.",
+      "E": "Legionella, hücre duvarı yapısına sahip, sterol gereksinimi bulunmayan bir Gram-negatif basildir."
     },
-    "trap": "\"Tek prokaryot\" vurgusu sınavda sık sorulur.",
+    "trap": "Öğrenci, zorunlu hücre içi paraziti olan Chlamydia ile Mycoplasma'nın \"özel üreme gereksinimleri\" bilgisini karıştırabilir.",
     "p": 37,
     "hl": "Üremeleri için bsy.ne ekzojen sterole ihtiyaç duyan tek prokaryot.",
     "akilda": "Ekzojen sterol isteyen TEK prokaryot."
@@ -377,17 +387,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta esas **antijenik yapılarının membran glikolipiti ve proteinleri** olduğu yazılıdır.",
+    "why": "**Mycoplasma** türlerinin esas antijenik yapıları, hücre duvarı yoksunluğu nedeniyle membranlarında bulunan **glikolipit** ve **proteinlerdir**. Bu yapılar, konak immün sisteminin tanıdığı ve antikor yanıtı geliştirdiği temel moleküler hedeflerdir. Diğer seçeneklerde yer alan yapılar (LPS, kapsül, peptidoglikan, flagella) Mycoplasma'nın temel antijenik yapısını oluşturmaz.",
     "x": {
-      "A": "Lipopolisakkarid Gram negatif duvar bileşenidir, doğru cevap değildir.",
-      "B": "Kapsül slaytta antijenik yapı olarak verilmemiştir, doğru cevap değildir.",
-      "C": "Peptidoglikan ve teikoik asit hücre duvarı bileşenleridir, Mycoplasma'da duvar yoktur, doğru cevap değildir.",
-      "E": "Flagella antijeni slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Lipopolisakkarit (LPS) Gram-negatif bakterilerin dış membranında bulunur, Mycoplasma'da yoktur.",
+      "B": "Mycoplasma türlerinde tipik bir kapsül yapısı antijenik özellik olarak tanımlanmamıştır.",
+      "C": "Mycoplasma'larda hücre duvarı yoktur, dolayısıyla peptidoglikan ve teikoik asit içermezler.",
+      "E": "Mycoplasma'lar hareketsizdir ve flagella yapıları bulunmaz."
     },
-    "trap": "Serolojide glikolipit antijenlere karşı antikor bakılması bu bilgiyle uyumludur.",
+    "trap": "Öğrenci, bakterilerin genel antijenik yapısı olan LPS veya peptidoglikan ile Mycoplasma'nın özgün yapısını karıştırabilir.",
     "p": 37,
     "hl": "Esas ANTİJENİK yapıları membran glikolipiti ve proteinlerdir.",
-    "akilda": "Antijen: membran glikolipiti + proteinleri."
+    "akilda": "**Mycoplasma**'nın hücre duvarı yoktur, bu nedenle Gram boyası ile boyanmazlar. Esas antijenik yapıları **membran glikolipitleri** ve **proteinleridir**. Bu antijenlere karşı oluşan antikorlar tanısal amaçlı serolojik testlerde kullanılır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -403,17 +414,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **bazı türlerin (U. urealyticum) ATP üretimi için üreyi hidrolize ettiği** yazılıdır.",
+    "why": "**Ureaplasma urealyticum**, ATP üretimi için **üreyi hidrolize eden** (üreaz aktivitesi olan) bir Mycoplasmataceae türüdür. Bu metabolik süreç, bakterinin enerji elde etmesini sağlarken aynı zamanda ortamın pH'ını yükselterek üremesi için uygun bir alkali ortam oluşturur. Diğer Mycoplasma türleri üreyi hidrolize etmezler.",
     "x": {
-      "B": "M. pneumoniae glukozu metabolize eder, doğru cevap değildir.",
-      "C": "M. genitalium için üre hidrolizi verilmemiştir, doğru cevap değildir.",
-      "D": "M. salivarium için üre hidrolizi verilmemiştir, doğru cevap değildir.",
-      "E": "C. trachomatis farklı bir cinstir, doğru cevap değildir."
+      "B": "M. pneumoniae, solunum yolu patojeni olup üreyi hidrolize etmez, glikozu fermente eder.",
+      "C": "M. genitalium, ürogenital sistemde yerleşen bir türdür ancak üreaz aktivitesi yoktur.",
+      "D": "M. salivarium, oral kavitede bulunan bir türdür ve üreaz aktivitesi tanımlanmamıştır.",
+      "E": "Chlamydia trachomatis, zorunlu hücre içi parazitidir ve üreaz aktivitesi bulunmaz."
     },
-    "trap": "Adındaki \"urealyticum\" üre hidrolizini hatırlatır; kültürde üre eklenmesi şart olmasının nedenidir.",
+    "trap": "Öğrenci, tüm Mycoplasmataceae ailesini aynı metabolik özelliklere sahip sanarak isim benzerliği olan türlerle karıştırabilir.",
     "p": 37,
     "hl": "Bazı türleri (U.urealyticum) ATP üretimi için üreyi hidrolize eder.",
-    "akilda": "U. urealyticum: üreyi hidrolize eder."
+    "akilda": "**Ureaplasma urealyticum**, ATP üretimi için **üreyi hidrolize eder**. Bu özellik, türün tanısında ve kültür ortamının pH değişiminin takibinde kullanılır. Diğer Mycoplasma türleri (M. pneumoniae, M. genitalium) üreaz aktivitesine sahip değildir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -429,17 +441,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'lar **pleomorfik (değişken morfoloji)** olarak tanımlanmıştır; hücre duvarı olmaması bunu açıklar.",
+    "why": "**Mycoplasma** türleri, hücre duvarı içermedikleri için sabit bir şekle sahip değildir ve **pleomorfik** (değişken morfoloji) olarak tanımlanırlar. Bu yapısal esneklik, bakterinin ortam koşullarına göre şekil değiştirmesine olanak tanır. Diğer seçeneklerdeki sabit morfolojik tanımlar Mycoplasma için geçerli değildir.",
     "x": {
-      "A": "Sabit kok morfolojisi verilmemiştir, doğru cevap değildir.",
-      "C": "Spiral morfoloji spiroketlere aittir, doğru cevap değildir.",
-      "D": "Sabit uzun çomak morfolojisi verilmemiştir, doğru cevap değildir.",
-      "E": "Diplokok morfolojisi Neisseria'ya aittir, doğru cevap değildir."
+      "A": "Mycoplasma'lar kokoidal değildir, hücre duvarı yoksunluğu nedeniyle şekilleri değişkendir.",
+      "C": "Mycoplasma'lar spiral yapıda değildir, pleomorfik bir yapı sergilerler.",
+      "D": "Mycoplasma'lar uzun çomak şeklinde değildir, pleomorfik yapıdadırlar.",
+      "E": "Mycoplasma'lar diplokok dizilimi göstermezler, hücre duvarları olmadığı için pleomorfiktirler."
     },
-    "trap": "Hücre duvarı yokluğu sabit şekil tutmayı engeller.",
+    "trap": "Öğrenci, slaytın başında geçen \"kokoidal\" ifadesini Chlamydia ile karıştırıp Mycoplasma için de kullanabilir.",
     "p": 38,
     "hl": "Pleomorfik (değişken morfoloji)",
-    "akilda": "Pleomorfik."
+    "akilda": "**Mycoplasma** türleri hücre duvarı içermedikleri için **pleomorfik** (değişken) morfolojiye sahiptirler. **Chlamydia** ise küçük, hareketsiz kokoidal morfolojiye sahip bir bakteridir. Bu iki grup arasındaki temel farklardan biri, hücre duvarı varlığı ve buna bağlı olan şekil sabitliğidir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -455,17 +468,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta Mycoplasma'lar **fakültatif anaerop**, **M. pneumoniae ise zorunlu AEROP** olarak verilmiştir.",
+    "why": "**Mycoplasma** türleri genel olarak **fakültatif anaerop** özellik gösterirler; ancak **M. pneumoniae** bu grubun istisnası olarak **zorunlu aerop** bir patojendir. Bu durum, türlerin enerji metabolizması ve çevresel oksijen toleranslarındaki farklılığı yansıtır. Diğer seçenekler (zorunlu anaerop, mikroaerofilik vb.) genel Mycoplasma tanımı için yanlıştır.",
     "x": {
-      "A": "Zorunlu anaerobluk slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Yalnızca M. pneumoniae zorunlu aerobdur, doğru cevap değildir.",
-      "D": "Mikroaerofilik tanımı slaytta yoktur, doğru cevap değildir.",
-      "E": "M. pneumoniae zorunlu aerobdur, anaerob değildir, doğru cevap değildir."
+      "A": "Mycoplasma'ların hepsi zorunlu anaerop değildir, çoğu fakültatif anaeroptur.",
+      "B": "Mycoplasma'ların hepsi zorunlu aerob değildir, sadece M. pneumoniae bu özelliktedir.",
+      "D": "Mycoplasma türleri mikroaerofilik olarak sınıflandırılmazlar.",
+      "E": "M. pneumoniae zorunlu anaerop değil, zorunlu aeroptur."
     },
-    "trap": "Cinsin genel özelliği ile M. pneumoniae'nin istisnası birbirine karıştırılmamalı.",
+    "trap": "Öğrenci, tüm Mycoplasma türlerinin aynı oksijen gereksinimine sahip olduğunu düşünerek M. pneumoniae'nin istisnai durumunu gözden kaçırabilir.",
     "p": 38,
     "hl": "Fakültatif anaerop (M.pneumoniae zorunlu AEROP)",
-    "akilda": "Fakültatif anaerop; M. pneumoniae zorunlu aerop."
+    "akilda": "**Mycoplasma** türleri genellikle **fakültatif anaerop** karakterdedir. **M. pneumoniae** ise bu gruptan farklı olarak **zorunlu aerop** bir bakteridir. Bu fark, türlerin solunum yolu enfeksiyonu oluşturma kapasitesi ve doku tropizmi ile yakından ilişkilidir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -481,17 +495,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta üreme hızının **yavaş (1-16 saat)** olduğu ve **tespit edilmesi güç ufak koloniler** oluşturdukları yazılıdır.",
+    "why": "Mycoplasma türlerinin üreme hızı oldukça yavaştır ve 1-16 saatlik bir süreyi kapsar. Bu yavaş üreme süreci, laboratuvar ortamında tespit edilmesi güç, küçük boyutlu kolonilerin oluşmasına neden olur.",
     "x": {
-      "A": "Hızlı üreme slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Büyük koloni oluşturmazlar, doğru cevap değildir.",
-      "C": "Ürerler, doğru cevap değildir.",
-      "E": "Isıya bağlı hızlı üreme slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Hızlı üreme, Mycoplasma'nın yavaş üreme karakteristiği ile çelişmektedir.",
+      "B": "1-2 saatlik süre, Mycoplasma'nın gerçek üreme hızı olan 1-16 saat ile uyumlu değildir.",
+      "C": "Mycoplasma türleri uygun besiyerlerinde yavaş da olsa üreyebilen canlılardır.",
+      "E": "42 °C gibi spesifik bir sıcaklık gereksinimi veya bu sıcaklıkta hızlı üreme bilgisi bulunmamaktadır."
     },
-    "trap": "Yavaş üreme, kültürün 2-6 hafta sürmesinin nedenidir.",
+    "trap": "Öğrenci, hızlı üreyen bakteriler ile Mycoplasma'nın yavaş üreme karakterini karıştırabilir.",
     "p": 38,
-    "hl": "Üreme hızı yavaş (1-16 saat) ve tespit edilmesi güç",
-    "akilda": "Yavaş üreme (1-16 saat), ufak koloni."
+    "hl": "Üreme hızı yavaş (1-16 saat) ve tespit edilmesi güç ufak koloniler oluşturur.",
+    "akilda": "Mycoplasma türleri, hücre duvarı içermeyen pleomorfik bakterilerdir. Üreme hızları oldukça düşüktür (1-16 saat) ve bu durum tespit edilmelerini zorlaştıran küçük koloniler oluşturmalarına yol açar. Mycoplasma pneumoniae bu grupta yer alan ve solunum yolu epitelinde ekstrasellüler olarak çoğalan bir patojendir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -507,17 +522,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta M. pneumoniae'nin hücre ucundaki özel bir tutunma yapısı olan **P1 adezin** ile solunum epiteline tutunan **ekstrasellüler patojen** olduğu yazılıdır.",
+    "why": "M. pneumoniae, hücre ucunda bulunan P1 adezin adlı özel bir yapı aracılığıyla solunum epitel hücrelerine tutunur. Bu adezin, konak hücre yüzeyindeki reseptörlere bağlanarak patojenin kolonizasyonunu sağlar.",
     "x": {
-      "A": "Pili Neisseria virülans faktörüdür, doğru cevap değildir.",
-      "B": "Kapsül slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Flagella slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Lipooligosakkarid Neisseria yapısıdır, doğru cevap değildir."
+      "A": "Pili, birçok bakteride tutunma için kullanılsa da M. pneumoniae'nin temel tutunma yapısı P1 adezindir.",
+      "B": "Kapsül, bakteriyi fagositozdan koruyan bir yapıdır, tutunma için özelleşmiş bir protein değildir.",
+      "C": "Flagella, bakterilerin hareketini sağlayan yapıdır, tutunma fonksiyonu yoktur.",
+      "E": "Lipooligosakkarid, Gram negatif bakterilerin dış zarında bulunan bir yapıdır, M. pneumoniae'de bulunmaz."
     },
-    "trap": "Tutunma yapısı hücrenin ucundadır ve P1 adı özellikle sorulur.",
+    "trap": "Pili veya fimbria gibi yaygın tutunma yapıları ile P1 adezin karıştırılabilir.",
     "p": 38,
-    "hl": "yapısı ile (P1 adezin) solunum epiteline tutunan",
-    "akilda": "P1 adezin ile tutunur."
+    "hl": "M.pneumoniae hücre ucundaki özel bir tutunma yapısı ile (P1 adezin) solunum epiteline tutunan ekstrasellüler patojen.",
+    "akilda": "M. pneumoniae, solunum yolu epitelinde ekstrasellüler olarak yerleşir. Tutunma işlemi, hücre ucundaki P1 adezin proteinleri ile epitel ve eritrosit yüzeyindeki glikoprotein reseptörleri arasında gerçekleşir. Bu bağlanma, silli hücrelerin kaybına ve inatçı öksürük gibi klinik tablolara zemin hazırlar.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -533,17 +549,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta M. pneumoniae'nin P1 adezin ile solunum epiteline tutunan **ekstrasellüler patojen** olduğu yazılıdır.",
+    "why": "M. pneumoniae, hücre içine girmeden solunum epitel yüzeyine tutunarak hastalık oluşturan bir ekstrasellüler patojendir. P1 adezinleri aracılığıyla epitel hücrelerinin sillerine bağlanır ve bu bölgede çoğalarak patogenezi başlatır.",
     "x": {
-      "A": "Zorunlu hücre içi yaşam Chlamydia özelliğidir, doğru cevap değildir.",
-      "B": "Fakültatif hücre içi tanımı slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Kommensal tanımı slaytta verilmemiştir; normal mukoza florası değildir, doğru cevap değildir.",
-      "E": "Mantar benzeri tanımı slaytta yoktur, doğru cevap değildir."
+      "A": "Chlamydia türleri zorunlu hücre içi parazitlerdir, ancak Mycoplasma türleri hücre dışında yaşayabilir.",
+      "B": "Fakültatif hücre içi patojenler hem hücre içinde hem dışında yaşayabilir, ancak M. pneumoniae ekstrasellüler bir patojendir.",
+      "D": "M. pneumoniae kommensal değil, solunum yolu hastalıklarına neden olan bir patojendir.",
+      "E": "Mycoplasma bir bakteri türüdür, mantar değildir."
     },
-    "trap": "Aynı derste anlatılan Chlamydia hücre içi, Mycoplasma hücre dışıdır.",
+    "trap": "Zorunlu hücre içi parazit olan Chlamydia ile ekstrasellüler patojen olan Mycoplasma sıkça karıştırılır.",
     "p": 38,
-    "hl": "ekstrasellüler patojen.",
-    "akilda": "M. pneumoniae ekstrasellüler patojen."
+    "hl": "M.pneumoniae hücre ucundaki özel bir tutunma yapısı ile (P1 adezin) solunum epiteline tutunan ekstrasellüler patojen.",
+    "akilda": "Chlamydia türleri, konak hücre içine giren zorunlu hücre içi parazitlerdir ve inklüzyon cisimciği oluştururlar. Buna karşın Mycoplasma türleri, hücre dışı yüzeylere tutunarak yaşayan ekstrasellüler patojenlerdir. M. pneumoniae, P1 adezin aracılığıyla solunum epitel sillerine bağlanır ve hücre içine girmeden hasar oluşturur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -559,17 +576,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta P1 adezinlerinin **epitel ve eritrosit hücre yüzey silyalarının taban glikoprotein reseptörlerine** bağlandığı yazılıdır.",
+    "why": "P1 adezinleri, epitel hücreleri ve eritrositlerin yüzeyinde bulunan silyaların tabanındaki glikoprotein reseptörlerine bağlanır. Bu spesifik etkileşim, bakterinin konak dokuya tutunmasını ve ardından silli hücrelerin yok edilmesini kolaylaştırır.",
     "x": {
-      "A": "Hücre içi aktin hedefi slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Kollajen hedefi slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Sürfaktan proteini hedefi slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Hemoglobin hedefi slaytta verilmemiştir, doğru cevap değildir."
+      "A": "M. pneumoniae hücre içine girmez, dolayısıyla aktin filamentleri ile doğrudan etkileşime girmez.",
+      "B": "Bazal membran kollajeni, epitelin altında yer alan bir yapıdır, P1 adezin buraya değil silya tabanına bağlanır.",
+      "C": "Alveoler sürfaktan, akciğerlerde bulunan bir maddedir, P1 adezin bağlanma bölgesi değildir.",
+      "D": "Eritrosit hemoglobinine bağlanma bilgisi yanlıştır, eritrosit yüzeyindeki glikoprotein reseptörleri hedeftir."
     },
-    "trap": "Eritrositlere de bağlanması soğuk aglutinin oluşumuyla ilişkilidir.",
+    "trap": "Hücre içi patojenlerin (Chlamydia gibi) aktin polimerizasyonu ile karıştırılması mümkündür.",
     "p": 39,
-    "hl": "P1 adezinleri epitel ve eritrosit hücre yüzey silyaların taban",
-    "akilda": "P1: silya taban glikoprotein reseptörü."
+    "hl": "P1 adezinleri epitel ve eritrosit hücre yüzey silyaların taban glikoprotein reseptörlerine bağlanır.",
+    "akilda": "P1 adezin, M. pneumoniae'nin en önemli virülans faktörüdür. Bu protein, epitel ve eritrosit yüzeyindeki silya taban glikoproteinlerine bağlanarak tutunmayı sağlar. Bağlanma sonrası silli hücrelerin kaybı, alt solunum yollarının savunma mekanizmasını zayıflatarak enfeksiyonun ilerlemesine neden olur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -585,17 +603,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta P1 adezinlerinin bağlanmasının ardından **önce silleri sonra hücreleri yok ettiği** yazılıdır.",
+    "why": "M. pneumoniae, P1 adezinleri ile tutunduktan sonra ilk olarak silli epitel hücrelerinin sillerini yok eder. Sillerin kaybı ile birlikte epitel hücreleri de zarar görür, bu da inatçı öksürük ve solunum yolu kontaminasyonuna yol açar.",
     "x": {
-      "B": "Sıra terstir, doğru cevap değildir.",
-      "C": "Hücreler de yok edilir, doğru cevap değildir.",
-      "D": "Bazal membran yıkımı slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Ekstrasellüler patojendir, hücre içine girmez, doğru cevap değildir."
+      "B": "Önce hücrelerin yok olup sonra sillerin gitmesi mekanizmaya aykırıdır; sillerin kaybı süreci başlatır.",
+      "C": "Sadece sillerin kaybı ile sınırlı kalmaz, epitel hücreleri de bu süreçten etkilenerek yok olur.",
+      "D": "Bazal membran yıkımı, enfeksiyonun başlangıcında değil, daha derin doku hasarlarında görülebilir.",
+      "E": "M. pneumoniae hücre içine girmez, bu nedenle apoptoz mekanizması hücre içi girişle başlamaz."
     },
-    "trap": "Sıralama soruları için slayttaki \"önce... sonra...\" ifadesi esastır.",
+    "trap": "Sillerin kaybı ile hücrelerin kaybı arasındaki sıralama karıştırılabilir.",
     "p": 39,
     "hl": "Önce silleri sonra hc.lerini yok eder.",
-    "akilda": "Önce siller, sonra hücreler."
+    "akilda": "M. pneumoniae, solunum yolunda silli epitel hücrelerine yerleşir. Tutunma sonrası ilk aşamada siller yok edilir, ardından epitel hücre hasarı gerçekleşir. Bu durum, solunum yolunun temizleme mekanizmasını bozarak inatçı öksürüğe ve süperantijen benzeri sitokin salınımı (TNF-α, IL-1, IL-6) ile enflamasyona neden olur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -611,17 +630,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **silli hücre kaybının alt solunum yollarının mikroplarla kontamine olmasına ve mekanik tahrişine yol açtığı**, bunun semptomlu hastada inatçı öksürüğe neden olduğu yazılıdır.",
+    "why": "**Silli hücrelerin** kaybı, alt solunum yollarının mikroplarla kontamine olmasına ve mekanik tahrişe neden olur. Bu durum, solunum yollarındaki temizleme mekanizmasının bozulmasıyla sonuçlanarak hastada **inatçı öksürük** tablosunu ortaya çıkarır.",
     "x": {
-      "A": "Düz kas spazmı slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Plevral sıvı slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Alveoler kanama slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Larenks ödemi slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Bronş düz kas spazmı astım gibi durumlarda görülür, mikoplazma enfeksiyonunun primer patogenezi değildir.",
+      "B": "Plevral sıvı birikimi mikoplazma enfeksiyonunun tipik bir bulgusu olmayıp genellikle komplikasyonlarda veya farklı etkenlerde görülür.",
+      "C": "Alveoler kanama mikoplazma pnömonisinde beklenen bir tablo değildir, daha çok vaskülit veya ağır enfeksiyonlarda görülür.",
+      "E": "Larenks ödemi üst solunum yolu obstrüksiyonu bulgusudur, mikoplazmanın alt solunum yolu etkisini açıklamaz."
     },
-    "trap": "Mekanizma mukosiliyer temizlemenin bozulmasıdır.",
+    "trap": "Öğrenci, öksürüğü genel bir solunum yolu irritasyonu sanıp yanlış şıklara yönelebilir; oysa mekanizma spesifik olarak silli hücre kaybıdır.",
     "p": 39,
-    "hl": "hastada inatçı öksürüğe nedendir.",
-    "akilda": "Silli hücre kaybı → inatçı öksürük."
+    "hl": "Silli hücre kaybı alt solunum yollarının mikroplarla kontamine olması ve mekanik tahrişine yol açar.",
+    "akilda": "**M. pneumoniae** hücre ucundaki **P1 adezin** ile solunum epiteline tutunur. Silli hücreleri yok ederek alt solunum yollarını kontaminasyona açık hale getirir ve mekanik tahrişle **inatçı öksürüğe** yol açar. Bu süreçte sitokin salınımıyla süperantijen benzeri bir enflamatuvar yanıt oluşturur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -637,17 +657,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta M. pneumoniae'nin inflamatuvar hücrelerin enfeksiyon bölgesine **TNF-α, IL-1 ve IL-6 salınımını uyararak süperantijenmiş gibi iş gördüğü** yazılıdır.",
+    "why": "**M. pneumoniae**, enfeksiyon bölgesinde **TNF-α**, **IL-1** ve **IL-6** gibi pro-enflamatuvar sitokinlerin salınımını uyarır. Bu mekanizma, bakterinin **süperantijen** gibi iş görerek konak immün sistemini aşırı aktive etmesi ve şiddetli bir enflamatuvar yanıt oluşturmasıyla karakterizedir.",
     "x": {
-      "A": "İmmün baskılama değil uyarım tanımlanmıştır, doğru cevap değildir.",
-      "C": "Sitokin uyarımı açıkça yazılıdır, doğru cevap değildir.",
-      "D": "Kompleman inhibisyonu slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Eozinofil yanıtı slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Bakteri immün yanıtı baskılamaz, aksine sitokin salınımını uyararak aşırı bir enflamatuvar yanıtı tetikler.",
+      "C": "Sadece antikor yanıtı oluşturmaz, aksine sitokin salınımı üzerinden hücresel düzeyde güçlü bir enflamatuvar süreç başlatır.",
+      "D": "Komplemanı inhibe ettiğine dair bir bilgi yoktur, aksine sitokinler üzerinden enflamasyonu artırıcı etkisi vurgulanmıştır.",
+      "E": "Eozinofil yanıtı paraziter enfeksiyonlarda veya alerjik durumlarda görülür, mikoplazma enfeksiyonunun temel özelliği değildir."
     },
-    "trap": "\"Süperantijenmiş gibi\" benzetmesi gerçek süperantijen olduğunu söylemez.",
+    "trap": "Öğrenci, \"süperantijen\" terimini duyduğunda bunu sadece toksin üreten bakterilerle ilişkilendirebilir, ancak mikoplazma da bu etkiyi sitokinler üzerinden gösterir.",
     "p": 39,
-    "hl": "IL-1 ve IL-6 salınımını uyararak süperantijenmiş gibi iş görür.",
-    "akilda": "TNF-α, IL-1, IL-6 → süperantijen gibi."
+    "hl": "M.pneumoniae enflamatuar hc.lerin enfeksiyon bölgesine TNF-α, IL-1 ve IL-6 salınımını uyararak süperantijenmiş gibi iş görür.",
+    "akilda": "**M. pneumoniae** enfeksiyonunda **P1 adezin** ile tutunma sonrası silli hücre kaybı gerçekleşir. Bakteri, **TNF-α**, **IL-1** ve **IL-6** salınımını uyararak **süperantijen** gibi davranır. Bu enflamatuvar süreç, klinik tablodaki inatçı öksürük ve doku hasarının temel mekanizmalarından biridir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -663,17 +684,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta patogenez başlığında **yapısının kompleks adezyon proteinlerini içerdiği (M. pneumoniae'de P1 adezin)** yazılıdır.",
+    "why": "**M. pneumoniae**, hücre ucunda bulunan **P1 adezin** adlı özel bir protein kompleksi aracılığıyla solunum epitelindeki silyaların tabanındaki glikoprotein reseptörlerine bağlanır. Bu **kompleks adezyon proteinleri**, bakterinin konak hücreye tutunmasını sağlayan temel yapısal bileşendir.",
     "x": {
-      "B": "Adezyon proteinleri vardır, doğru cevap değildir.",
-      "C": "Kapsül slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Flagella slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Antikor gereksinimi slaytta verilmemiştir, doğru cevap değildir."
+      "B": "Bakterinin solunum epiteline tutunabilmesi için P1 adezin gibi özelleşmiş protein yapılarına sahip olması zorunludur.",
+      "C": "Mikoplazmaların hücre duvarı yoktur, dolayısıyla kapsül gibi yapılarla değil, özel yüzey proteinleriyle tutunurlar.",
+      "D": "Mikoplazma türlerinde hareketliliği sağlayan veya tutunmaya yardımcı olan flagella benzeri yapılar bulunmaz.",
+      "E": "Adezyon süreci konak antikoruna bağımlı değildir; bakteri, yüzeyindeki proteinlerle doğrudan epitel hücrelerine bağlanır."
     },
-    "trap": "Adezyon yapısı tek bir protein değil, kompleks bir yapıdır.",
+    "trap": "Öğrenci, mikoplazmanın hücre duvarı olmadığını bildiği için adezyon yapısı da olmadığını düşünebilir; oysa hücre zarında kompleks proteinler mevcuttur.",
     "p": 39,
-    "hl": "Yapısı kompleks adezyon proteinlerini içerir (M.pneumoniae’de P1",
-    "akilda": "Kompleks adezyon proteinleri; P1."
+    "hl": "Yapısı kompleks adezyon proteinlerini içerir (M.pneumoniae’de P1 adezin).",
+    "akilda": "**M. pneumoniae** hücre duvarı olmayan, ekstrasellüler bir patojendir. Hücre ucundaki **P1 adezin** proteinleri, solunum epitelindeki glikoprotein reseptörlerine bağlanarak kolonizasyonu başlatır. Bu adezyon mekanizması, enfeksiyonun başlaması ve silli hücrelerin yok edilmesi için kritik öneme sahiptir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -689,17 +711,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta epidemiyoloji başlığında **M. pneumoniae'nin zorunlu insan patojeni** olduğu yazılıdır.",
+    "why": "**M. pneumoniae**, doğada sadece insanlarda hastalık yapabilen **zorunlu insan patojeni** olarak tanımlanmıştır. Diğer bazı mikoplazma türleri hayvanlarda bulunabilirken, bu tür insan solunum yollarında spesifik olarak yerleşir ve enfeksiyon oluşturur.",
     "x": {
-      "A": "Kemirgen rezervuarı slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Vektörle bulaş Rickettsia için geçerlidir, doğru cevap değildir.",
-      "C": "Çevresel kaynak slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Kuş kaynağı C. psittaci ile ilişkilidir, doğru cevap değildir."
+      "A": "Kemirgenler rezervuar değildir; bakteri, insandan insana solunum damlacıklarıyla bulaşan zorunlu bir insan patojenidir.",
+      "B": "Vektörle bulaşan bir patojen olmayıp, doğrudan solunum damlacıkları ve yakın temasla bulaşmaktadır.",
+      "C": "Çevresel kaynaklı değil, enfekte bireylerin solunum damlacıklarıyla yayılan, insan popülasyonuna özgü bir etkendir.",
+      "D": "Kuşlardan bulaşan tür Chlamydia psittaci'dir; M. pneumoniae ise sadece insanlarda hastalık oluşturur."
     },
-    "trap": "Aynı derste anlatılan C. psittaci kuş kaynaklıdır; M. pneumoniae insana özgüdür.",
+    "trap": "Öğrenci, Chlamydia psittaci (kuş) veya diğer hayvan mikoplazmalarıyla karıştırıp zoonotik olduğunu düşünebilir; oysa bu tür insana özgüdür.",
     "p": 40,
     "hl": "M.pneumoniae zorunlu insan patojeni.",
-    "akilda": "Zorunlu insan patojeni."
+    "akilda": "**M. pneumoniae** sadece insanlarda hastalık yapan **zorunlu insan patojenidir**. Solunum damlacıkları ve yakın temasla bulaşır, her mevsim görülür. Okul çocuklarında ve gençlerde daha yaygındır; C. psittaci gibi zoonotik değildir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -715,17 +738,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta dünyada her yerde **her mevsim görüldüğü**, **soğuk aylarda diğer enfeksiyöz ajanlar yüzünden daha yaygın** olduğu yazılıdır.",
+    "why": "**M. pneumoniae** enfeksiyonları yılın her döneminde ve dünyanın her yerinde görülebilen bir dağılıma sahiptir. Ancak **soğuk aylarda**, diğer solunum yolu enfeksiyonlarının artışıyla birlikte bu enfeksiyonun insidansı da daha yaygın hale gelmektedir.",
     "x": {
-      "A": "Yaz sınırlaması yoktur, doğru cevap değildir.",
-      "B": "Kış sınırlaması yoktur, doğru cevap değildir.",
-      "D": "İlkbahar sınırlaması yoktur, doğru cevap değildir.",
-      "E": "Mevsimsel bilgi slaytta vardır, doğru cevap değildir."
+      "A": "Sadece yaz aylarında görülmez, yılın her döneminde enfeksiyon riski devam eder.",
+      "B": "Sadece kış aylarında değil, her mevsim görülür; kışın sadece diğer ajanlarla birlikte daha sık rastlanır.",
+      "D": "İlkbahara özgü bir mevsimselliği yoktur, yıl boyu aktif bir patojendir.",
+      "E": "Mevsimsel veriler mevcuttur; soğuk aylarda diğer enfeksiyonlarla birlikte artış gösterdiği belirtilmiştir."
     },
-    "trap": "Soğuk aylardaki artış etkenin kendisinden değil, diğer ajanların katkısından kaynaklanır.",
+    "trap": "Öğrenci, \"soğuk aylarda daha yaygın\" ifadesini \"sadece kışın görülür\" şeklinde yorumlayıp yanlış şıkka düşebilir.",
     "p": 40,
     "hl": "Dünyada her yerde, her mevsim görülür.",
-    "akilda": "Her mevsim; soğukta daha yaygın."
+    "akilda": "**M. pneumoniae** enfeksiyonları **her mevsim** görülür. Soğuk aylarda diğer enfeksiyöz ajanların varlığı nedeniyle daha sık izlenir. Bulaşma solunum damlacıkları ve yakın temasla gerçekleşir, özellikle okul çocuklarında atak hızı yüksektir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -741,17 +765,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **solunum damlacıkları ve yakın temasla bulaştığı**, **inkübasyon ve enfektivitenin uzun süreli** olduğu yazılıdır.",
+    "why": "M. pneumoniae **solunum damlacıkları** ve **yakın temas** yoluyla bulaşır; inkübasyon süresi ve enfektivite dönemi **uzun sürelidir**. Bu bakterinin yayılımı, damlacık enfeksiyonu mekanizmasıyla gerçekleşir ve uzun süren klinik seyri nedeniyle izolasyon pratik bir yöntem değildir.",
     "x": {
-      "A": "Fekal-oral bulaş slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Vektörle bulaş slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Su kaynaklı bulaş slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "Transplasental bulaş slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Fekal-oral yolla değil, solunum yoluyla bulaşır.",
+      "B": "Vektörle değil, damlacık yoluyla bulaşır.",
+      "C": "Kontamine suyla değil, solunum yoluyla bulaşır.",
+      "E": "Transplasental yolla değil, solunum yoluyla bulaşır."
     },
-    "trap": "Uzun enfeksiyöz dönem, hasta izolasyonunu pratikte işlevsiz kılar.",
+    "trap": "C. psittaci ve C. pneumoniae gibi diğer solunum yolu patojenleriyle bulaş yolu benzerdir, ancak M. pneumoniae için inkübasyonun uzunluğu ayırt edicidir.",
     "p": 40,
     "hl": "Solunum damlacıkları ve yakın temasla bulaşır.",
-    "akilda": "Damlacık + yakın temas, uzun inkübasyon."
+    "akilda": "M. pneumoniae (Eaton ajanı) solunum yoluyla bulaşan zorunlu insan patojenidir. İnkübasyon süresi ve enfektivite dönemi uzundur. Okul çocuklarında atak hızı yüksektir. Tanıda nükleik asit amplifikasyon testleri kullanılır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -767,17 +792,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **atak hızının çocuklarda yüksek**, özellikle okul çocuklarında yaygın olduğu yazılıdır.",
+    "why": "M. pneumoniae enfeksiyonlarında **atak hızı** çocuklarda, özellikle de **okul çağı** grubunda oldukça yüksektir. Bu durum, okul ortamındaki yakın temasın ve damlacık yoluyla bulaşmanın yoğunluğuna bağlı olarak enfeksiyonun yayılımını kolaylaştırır.",
     "x": {
-      "A": "Yaşlılar slaytta yüksek atak grubu olarak verilmemiştir, doğru cevap değildir.",
-      "B": "Gebelik slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Meslek grubu slaytta verilmemiştir, doğru cevap değildir.",
-      "E": "İmmünsüpresif sınırlaması M. hominis için geçerlidir, doğru cevap değildir."
+      "A": "Yaşlılarda değil, çocuklarda daha yaygındır.",
+      "B": "Gebelerde değil, çocuklarda daha yaygındır.",
+      "D": "Sağlık çalışanlarında değil, okul çocuklarında daha yaygındır.",
+      "E": "İmmünsüpresiflerde değil, okul çocuklarında daha yaygındır."
     },
-    "trap": "Erişkinlerde düşük atak hızı önceki maruziyete bağlı bağışıklıkla açıklanmıştır.",
+    "trap": "C. trachomatis ile ilgili çocukluk dönemi enfeksiyonları (trahom) ile M. pneumoniae epidemiyolojisi karıştırılabilir.",
     "p": 40,
-    "hl": "Atak hızı çocuklarda yüksek",
-    "akilda": "Atak hızı: çocuklarda yüksek."
+    "hl": "Atak hızı çocuklarda yüksek (erişkin maruziyete karşı bağışık mı?), özellikle okul çocuklarında yaygın.",
+    "akilda": "M. pneumoniae her mevsim ve her yerde görülür. Soğuk aylarda yaygınlığı artar. Okul çocuklarında atak hızı yüksektir. Erişkinlerde maruziyete karşı bağışıklık gelişip gelişmediği tartışmalıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -793,17 +819,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **özellikle kız bebeklerin** Ureaplasma, M. hominis ve M. genitalium türleri ile kolonize olduğu yazılıdır.",
+    "why": "Özellikle **kız bebekler** Ureaplasma, M. hominis ve M. genitalium türleri ile **kolonize** durumdadır. Bu kolonizasyon genellikle geçicidir ve puberte öncesi dönemde çocuklarda gözlenir.",
     "x": {
-      "A": "Yaşlı erkekler slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Gebelik sınırlaması slaytta verilmemiştir, doğru cevap değildir.",
-      "D": "Erkek yenidoğan vurgusu slaytta yoktur, doğru cevap değildir.",
-      "E": "Adölesan erkek vurgusu slaytta yoktur, doğru cevap değildir."
+      "A": "Yaşlı erkeklerde değil, kız bebeklerde kolonizasyon daha sıktır.",
+      "C": "Sadece gebelerde değil, kız bebeklerde kolonizasyon tanımlanmıştır.",
+      "D": "Yenidoğan erkeklerde değil, kız bebeklerde kolonizasyon daha sıktır.",
+      "E": "Adölesan erkeklerde değil, kız bebeklerde kolonizasyon daha sıktır."
     },
-    "trap": "Kolonizasyon puberte öncesi çocuklarda görülür ve taşıyıcılık geçicidir.",
+    "trap": "C. trachomatis ile yenidoğan konjunktiviti/pnömonisi arasındaki ilişki, Mycoplasma kolonizasyonu ile karıştırılabilir.",
     "p": 40,
-    "hl": "Özellikle kız bebekler Ureaplasma, M. hominis, M. genitalium",
-    "akilda": "Kız bebekler kolonize."
+    "hl": "Özellikle kız bebekler Ureaplasma, M. hominis, M. genitalium türleri ile kolonizedir.",
+    "akilda": "Ureaplasma, M. hominis ve M. genitalium türleri kız bebeklerde kolonize olur. Kolonizasyon geçicidir ve puberte öncesi çocuklarda görülür. Erişkinlerde seksüel aktivite ile insidans değişebilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -819,17 +846,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **taşıyıcılığın geçici** olduğu ve **puberte öncesi çocuklarda kolonize** olduğu yazılıdır.",
+    "why": "Genital **Mycoplasma** türlerinin taşıyıcılığı **geçici** bir karakterdedir ve özellikle **puberte öncesi** çocuklarda kolonizasyon şeklinde görülür. Bu durum, enfeksiyonun kalıcı olmadığını ve yaşla birlikte kolonizasyon dinamiklerinin değiştiğini gösterir.",
     "x": {
+      "B": "Sadece erişkinlerde değil, çocuklarda da görülür.",
+      "E": "Hastane kaynaklı değil, toplumda yaygındır.",
       "A": "Kalıcı taşıyıcılık slaytta verilmemiştir, doğru cevap değildir.",
-      "B": "Puberte öncesi çocuklarda da görülür, doğru cevap değildir.",
-      "C": "Taşıyıcılık görülür, doğru cevap değildir.",
-      "E": "Hastane kaynaklı olduğu belirtilmemiştir, doğru cevap değildir."
+      "C": "Taşıyıcılık görülür, doğru cevap değildir."
     },
-    "trap": "Seksüel inaktif yetişkinlerde insidansın azalması bu türlerin cinsel geçişini destekler.",
+    "trap": "M. pneumoniae ile ilgili 'hastalık sonrası taşıyıcılık sürer' bilgisi, genital Mycoplasma'ların 'geçici taşıyıcılık' özelliğiyle karıştırılabilir.",
     "p": 40,
     "hl": "Taşıyıcılığı geçici, puberte öncesi çocuklarda kolonize.",
-    "akilda": "Taşıyıcılık geçici."
+    "akilda": "Genital Mycoplasma türlerinde taşıyıcılık geçicidir. Puberte öncesi çocuklarda kolonizasyon görülür. Seksüel inaktif yetişkinlerde insidans azalır. M. pneumoniae ise farklı olarak hastalık sonrası taşıyıcılık bırakabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -845,17 +873,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **seksüel inaktif yetişkinlerde insidansın azaldığı** yazılıdır; bu, cinsel yolla geçişi destekler.",
+    "why": "Seksüel inaktif yetişkinlerde genital **Mycoplasma** türlerinin **insidansı azalır**. Bu durum, genital türlerin bulaşma yolunun cinsel temasla doğrudan ilişkili olduğunu ve cinsel aktivitenin azalmasıyla yayılımın kısıtlandığını kanıtlar.",
     "x": {
       "A": "Artış slaytta verilmemiştir, doğru cevap değildir.",
       "B": "Değişmediği belirtilmemiştir, doğru cevap değildir.",
       "D": "İki katına çıkma slaytta yoktur, doğru cevap değildir.",
       "E": "Veri slaytta vardır, doğru cevap değildir."
     },
-    "trap": "Bu bilgi tedavi/korunma slaytındaki \"şüpheli cinsel ilişkiden kaçınma\" önerisiyle uyumludur.",
+    "trap": "C. trachomatis gibi cinsel yolla bulaşan diğer ajanların bulaşma yolları ile Mycoplasma'ların bulaşma dinamikleri karıştırılabilir.",
     "p": 40,
     "hl": "Seksüel inaktif yetişkinlerde insidans azalır.",
-    "akilda": "Seksüel inaktifte insidans azalır."
+    "akilda": "Genital Mycoplasma türleri cinsel yolla bulaşır. Seksüel inaktif yetişkinlerde insidans düşüktür. Aktif cinsel yaşam insidansı artırır. Bu türler genital enfeksiyonlara ve kısırlığa yol açabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -871,17 +900,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta M. pneumoniae'nin **normal mukoza florası olmadığı, hastalık sonrası taşıyıcılığın sürdüğü** ve **atipik pnömoni etkeni** olduğu yazılıdır.",
+    "why": "Mycoplasma pneumoniae normal mukoza florasının bir parçası değildir; aksine, atipik pnömoni etkeni olarak solunum yollarında ciddi klinik tablolara yol açar. Enfeksiyon sonrası bakterinin solunum yollarındaki varlığı ve taşıyıcılık durumu bir süre daha devam edebilir. Bu durum, etkenin sadece bir enfeksiyon ajanı olmadığını, aynı zamanda klinik iyileşme sonrasında da konakla etkileşimini sürdürebildiğini gösterir.",
     "x": {
-      "A": "Normal flora değildir, doğru cevap değildir.",
-      "C": "Üst solunum yolu florası olarak tanımlanmamıştır, doğru cevap değildir.",
-      "D": "Bağırsak florası değildir, doğru cevap değildir.",
-      "E": "Deri florası değildir, doğru cevap değildir."
+      "A": "Normal mukoza florası değildir, aksine patojenik bir mikroorganizmadır ve solunum yolu hastalıklarına neden olur.",
+      "C": "Sadece üst solunum yoluyla sınırlı kalmaz, alt solunum yollarını etkileyerek atipik pnömoni tablosuna yol açar.",
+      "D": "Bağırsak florasında yer almaz, solunum yollarında kolonize olan bir mikroorganizmadır.",
+      "E": "Deri florasında bulunmaz, solunum yolu epitelinde yerleşerek hastalık yapar."
     },
-    "trap": "Normal flora olmaması, izolasyonun anlamlı olduğunu gösterir.",
+    "trap": "Öğrenci, mikoplazmaların bazılarının kommensal olmasından yola çıkarak M. pneumoniae'yi de zararsız flora üyesi sanabilir.",
     "p": 41,
-    "hl": "Normal mukoza florası değil, hastalık sonrası",
-    "akilda": "Normal flora DEĞİL; atipik pnömoni."
+    "hl": "Mycoplasma Yaptığı Hastalıklar M. pneumoniae: Normal mukoza florası değil, hastalık sonrası taşıyıcılık sürer.",
+    "akilda": "M. pneumoniae: Normal flora değil, atipik pnömoni etkeni, taşıyıcılık sürer. M. genitalium: NGU, pelvik enflamatuvar hassasiyet. U. urealyticum: NGU, piyelonefrit, spontan düşük. M. hominis: İmmünitesi baskılanmışlarda postpartum ateş, piyelonefrit, sistemik enfeksiyon.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -897,17 +927,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta radyolojik tanıda **akciğerlerde buzlu cam görüntüsünün önemli** olduğu yazılıdır.",
+    "why": "Mycoplasma pneumoniae enfeksiyonuna bağlı gelişen atipik pnömoninin radyolojik incelemesinde akciğerlerde buzlu cam görüntüsü izlenmesi tanısal açıdan oldukça değerlidir. Bu bulgu, tipik bakteriyel pnömonilerdeki lober konsolidasyonlardan farklı olarak, interstisyel tutulumu ve atipik seyri yansıtan karakteristik bir radyolojik görünümdür. Klinik şüphe ile birleştiğinde tanıyı destekleyen önemli bir göstergedir.",
     "x": {
-      "A": "Lober konsolidasyon tipik bakteriyel pnömoniyi düşündürür, doğru cevap değildir.",
-      "B": "Kaviter lezyon slaytta verilmemiştir, doğru cevap değildir.",
-      "C": "Miliyer görünüm tüberkülozu düşündürür, doğru cevap değildir.",
-      "D": "Plevral kalsifikasyon slaytta verilmemiştir, doğru cevap değildir."
+      "A": "Lober konsolidasyon genellikle tipik bakteriyel pnömonilerde görülür, M. pneumoniae ise interstisyel tutulumla karakterizedir.",
+      "B": "Kaviter lezyonlar genellikle nekrotizan pnömoni veya tüberküloz gibi durumlarda görülür, M. pneumoniae ile ilişkili değildir.",
+      "C": "Miliyer görünüm genellikle tüberküloz veya metastatik süreçlerde izlenir, atipik pnömoninin tipik bir bulgusu değildir.",
+      "D": "Plevral kalsifikasyon genellikle geçirilmiş plevral hastalıklar veya asbest maruziyeti ile ilişkilidir, akut enfeksiyon bulgusu değildir."
     },
     "trap": "Atipik pnömonide klinik ile radyoloji uyumsuzluğu tipiktir.",
     "p": 41,
     "hl": "Radyolojik tanıda akc.lerde buzlu cam görüntüsü önemli.",
-    "akilda": "Buzlu cam görüntüsü."
+    "akilda": "M. pneumoniae pnömonisi: Buzlu cam görüntüsü (radyoloji), P1 adezini (silyalara bağlanır), silli hücre kaybı (inatçı öksürük), süperantijen etkisi (TNF-α, IL-1, IL-6 salınımı).",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -923,17 +954,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **M. genitalium: Nongonokoksik üretrit (NGU) ve pelvik enflamatuvar hassasiyet** olarak verilmiştir.",
+    "why": "Mycoplasma genitalium, ürogenital sistem enfeksiyonları arasında önemli bir etken olup nongonokoksik üretrit (NGU) tablosuna neden olur. Ayrıca kadınlarda pelvik enflamatuvar hassasiyet gibi klinik tablolara yol açarak üreme sağlığını olumsuz etkileyebilir. Bu etkenin cinsel yolla bulaştığı ve ürogenital mukozada inflamatuvar süreçleri tetiklediği bilinmektedir.",
     "x": {
-      "B": "Atipik pnömoni M. pneumoniae'ye aittir, doğru cevap değildir.",
-      "C": "Postpartum ateş M. hominis ile ilişkilidir, doğru cevap değildir.",
-      "D": "Periodontal hastalık M. salivarium ile ilişkilidir, doğru cevap değildir.",
-      "E": "Trahom Chlamydia trachomatis'e aittir, doğru cevap değildir."
+      "B": "Atipik pnömoni M. pneumoniae ile ilişkilidir, M. genitalium ise ürogenital sistem enfeksiyonlarında rol oynar.",
+      "C": "Postpartum ateş ve sistemik enfeksiyonlar M. hominis ile daha sık ilişkilendirilen klinik tablolardır.",
+      "D": "Periodontal hastalıklar genellikle ağız florasındaki spesifik bakterilerle ilişkilidir, M. genitalium ürogenital bir patojendir.",
+      "E": "Trahom, Chlamydia trachomatis'in oküler biyovarlarının neden olduğu bir göz hastalığıdır."
     },
-    "trap": "NGU'nun birden çok etkeni vardır: M. genitalium ve U. urealyticum.",
+    "trap": "Öğrenci, tüm mikoplazmaları benzer ürogenital hastalıklarla ilişkilendirebilir ancak her bir türün spesifik klinik tablosunu ayırt etmelidir.",
     "p": 41,
-    "hl": "M. genitalium: Nongonokoksik üretrit (NGU) ve pelvik",
-    "akilda": "M. genitalium: NGU + PID."
+    "hl": "M. genitalium: Nongonokoksik üretrit (NGU) ve pelvik enflamatuvar hassasiyet.",
+    "akilda": "M. genitalium: NGU, pelvik enflamatuvar hassasiyet. U. urealyticum: NGU, piyelonefrit, spontan düşük, prematüre doğum. M. hominis: Postpartum ateş, piyelonefrit, sistemik enfeksiyon (immün baskılanmışlarda).",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -949,16 +981,16 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **U. urealyticum: NGU, piyelonefrit ve spontan düşük / prematüre** olarak verilmiştir.",
+    "why": "Ureaplasma urealyticum, ürogenital sistemde nongonokoksik üretrit (NGU) etkeni olmasının yanı sıra, gebelik döneminde piyelonefrit ve spontan düşük veya prematüre doğum gibi ciddi komplikasyonlarla ilişkilidir. Bu etken, üreme sistemindeki kolonizasyonuyla hem erkek hem de kadınlarda klinik sorunlara yol açabilen önemli bir mikoplazma türüdür.",
     "x": {
-      "A": "Atipik pnömoni M. pneumoniae'ye aittir, doğru cevap değildir.",
-      "B": "Periodontal hastalık M. salivarium ile ilişkilidir, doğru cevap değildir.",
-      "C": "Trahom Chlamydia trachomatis'e aittir, doğru cevap değildir.",
-      "E": "Postpartum ateş M. hominis ile ilişkilidir, doğru cevap değildir."
+      "A": "Atipik pnömoni ve buzlu cam görüntüsü M. pneumoniae enfeksiyonunun karakteristik özellikleridir.",
+      "B": "Periodontal hastalıklar genellikle mikoplazma türleri ile değil, ağız florasındaki diğer bakterilerle ilişkilidir.",
+      "C": "Trahom ve inklüzyon konjonktiviti Chlamydia trachomatis enfeksiyonlarıdır, Ureaplasma türleri ile ilişkili değildir.",
+      "E": "Postpartum ateş, özellikle M. hominis enfeksiyonları ile ilişkilendirilen bir klinik tablodur."
     },
-    "trap": "Gebelik komplikasyonları özellikle Ureaplasma ile ilişkilendirilmiştir.",
+    "trap": "Öğrenci, U. urealyticum ve M. hominis'in yaptığı hastalıkları birbirine karıştırabilir; Ureaplasma gebelik komplikasyonlarıyla daha ön plandadır.",
     "p": 41,
-    "hl": "U. urealyticum: NGU, piyelonefrit ve spontan düşük / prematüre",
+    "hl": "U. urealyticum: NGU, piyelonefrit ve spontan düşük / prematüre M. hominis: İmmünitesi baskılanmış kişilerde postpartum ateş, piyelonefrit ve sistemik enf.",
     "akilda": "U. urealyticum: NGU, piyelonefrit, düşük."
   },
   {
@@ -975,17 +1007,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta **M. hominis: İmmünitesi baskılanmış kişilerde postpartum ateş, piyelonefrit ve sistemik enfeksiyon** olarak verilmiştir.",
+    "why": "Mycoplasma hominis, özellikle immünitesi baskılanmış bireylerde sistemik enfeksiyonlara yol açabilen bir etkendir. Klinik olarak postpartum ateş ve piyelonefrit gibi tablolarla kendini gösterir. Bu etkenin enfeksiyon potansiyeli, konağın bağışıklık durumu ile yakından ilişkili olup, sistemik yayılım riski immün yetmezliği olan hastalarda daha belirgindir.",
     "x": {
-      "A": "Atipik pnömoni M. pneumoniae'ye aittir, doğru cevap değildir.",
-      "B": "Periodontal hastalık M. salivarium ile ilişkilidir, doğru cevap değildir.",
-      "C": "Yenidoğan konjonktiviti Chlamydia/gonokok ile ilişkilidir, doğru cevap değildir.",
-      "D": "Trahom Chlamydia trachomatis'e aittir, doğru cevap değildir."
+      "A": "Atipik pnömoni M. pneumoniae'nin temel hastalığıdır, M. hominis daha çok ürogenital ve sistemik enfeksiyonlarla ilişkilidir.",
+      "B": "Periodontal hastalıklar mikoplazmaların ana hastalık tablosu değildir, M. hominis ürogenital sistemle ilişkilidir.",
+      "C": "Yenidoğan konjonktiviti Chlamydia trachomatis enfeksiyonu sonucu gelişen bir tablodur.",
+      "D": "Trahom, Chlamydia trachomatis'in oküler biyovarlarının neden olduğu bir hastalıktır."
     },
-    "trap": "İmmünsüpresyon vurgusu M. hominis'e özgüdür.",
+    "trap": "Öğrenci, M. hominis'in postpartum ateş yapmasını gebelikle ilişkilendirip U. urealyticum ile karıştırabilir; M. hominis sistemik enfeksiyonla daha belirgindir.",
     "p": 41,
-    "hl": "M. hominis: İmmünitesi baskılanmış kişilerde postpartum ateş,",
-    "akilda": "M. hominis: postpartum ateş, piyelonefrit."
+    "hl": "U. urealyticum: NGU, piyelonefrit ve spontan düşük / prematüre M. hominis: İmmünitesi baskılanmış kişilerde postpartum ateş, piyelonefrit ve sistemik enf.",
+    "akilda": "M. hominis: İmmün baskılanmış kişilerde riskli, postpartum ateş, piyelonefrit, sistemik enfeksiyon. U. urealyticum: NGU, piyelonefrit, spontan düşük, prematüre doğum. M. pneumoniae: Atipik pnömoni.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -1001,16 +1034,16 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Slaytta dört kanıt sayılmıştır: **izolasyon, serolojik yanıt, antibiyotik sonrası iyileşme ve hayvan modelinde hastalığın gösterilmesi**. Aşı ile ilgili kanıt yoktur; nitekim aşılar başarısız bulunmuştur.",
+    "why": "Aşı sonrası insidansın düşmesi, bir hastalığın etiyolojik ajanıyla ilişkisini kanıtlayan klinik mikrobiyolojik kriterler arasında yer almaz. Mycoplasma türlerinin hastalıkla ilişkisi; bakterinin izole edilmesi, serolojik yanıtın gösterilmesi, spesifik müdahale sonrası iyileşme ve hayvan modellerinde hastalığın oluşturulması gibi doğrudan patojenite kanıtlarına dayanır.",
     "x": {
-      "A": "Bu kanıt slaytta sayılmıştır, doğru cevap değildir.",
-      "B": "Bu kanıt slaytta sayılmıştır, doğru cevap değildir.",
-      "C": "Bu kanıt slaytta sayılmıştır, doğru cevap değildir.",
-      "D": "Bu kanıt slaytta sayılmıştır, doğru cevap değildir."
+      "A": "Hasta örneklerinden bakterinin izolasyonu, etkenin varlığını kesinleştiren temel mikrobiyolojik tanı kriterlerinden biridir.",
+      "B": "Organizmaya karşı gelişen spesifik serolojik yanıt, vücudun patojene maruz kaldığını ve immün sistemin aktifleştiğini gösteren önemli bir kanıttır.",
+      "C": "Spesifik müdahale sonrası klinik iyileşme, etkenin hastalık tablosundaki rolünü doğrulayan klinik bir gözlem kriteridir.",
+      "D": "Hayvan modellerinde hastalığın deneysel olarak gösterilmesi, Koch postülatlarının modern uygulamalarındaki en güçlü kanıtlardan biridir."
     },
-    "trap": "İnaktive ve atenüe canlı aşılar başarısız olduğundan aşı temelli kanıt olamaz.",
+    "trap": "Öğrenci, aşı kavramını halk sağlığı koruma önlemi olarak genel bir tıbbi bilgiyle karıştırıp, bunu etiyolojik kanıt kriteri sanabilir.",
     "p": 41,
-    "hl": "Hayvan modellerinde hastalığın gösterilmesi",
+    "hl": "Hastalıklarla organizmaları ilişkilendiren kanıtlar: 1. Hasta örneklerinden bakterinin izolasyonu 2. Organizmaya karşı serolojik yanıt gelişimi 3. Spesifik antibiyotik tedavisi sonrası klinik iyileşme 4. Hayvan modellerinde hastalığın gösterilmesi",
     "akilda": "4 kanıt: izolasyon, seroloji, tedavi yanıtı, hayvan modeli."
   }
 ]

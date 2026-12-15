@@ -1,761 +1,807 @@
 [
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium cinsi bakterilerin karakteristik özelliklerinden biri sülfatı aşağıdakilerden hangisine indirgeyebilmesidir?",
-  "o": [
-   "Nitrata",
-   "Sülfite",
-   "Nitrite",
-   "Tiyosülfata",
-   "Sülfüre"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slaytta Clostridium'un karakteristik özellikleri arasında **sülfatı sülfite indirgeme yeteneği** sayılır.",
-  "x": {
-   "A": "Nitrat indirgeme bu cinsin tanımlayıcı özelliği olarak sayılmaz.",
-   "C": "Nitrit oluşumu slaytta belirtilmez.",
-   "D": "Tiyosülfat indirgemesi slaytta yer almaz.",
-   "E": "İndirgeme ürünü sülfür değil sülfittir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium cinsi bakterilerin karakteristik özelliklerinden biri sülfatı aşağıdakilerden hangisine indirgeyebilmesidir?",
+    "o": [
+      "Nitrata",
+      "Sülfite",
+      "Nitrite",
+      "Tiyosülfata",
+      "Sülfüre"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium cinsi bakterilerin metabolik aktiviteleri arasında **sülfatı sülfite indirgeme** yeteneği bulunur. Bu biyokimyasal özellik, türlerin tanımlanmasında ve karakteristik metabolik süreçlerinin anlaşılmasında kullanılan önemli bir parametredir.",
+    "x": {
+      "A": "Nitrata indirgeme, Clostridium'un tanımlayıcı bir özelliği değildir.",
+      "C": "Nitrite indirgeme, farklı bakteri gruplarının metabolik bir sürecidir.",
+      "D": "Tiyosülfata indirgeme, bu cinsin temel metabolik tanımlayıcıları arasında yer almaz.",
+      "E": "Sülfüre indirgeme, sülfatın sülfite indirgenmesi süreciyle karıştırılmamalıdır."
+    },
+    "p": 5,
+    "hl": "Sülfatı sülfite indirgeme yeteneği",
+    "akilda": "Clostridium cinsi bakteriler sülfatı sülfite indirgeme yeteneğine sahiptir. Bu metabolik özellik, onların karakteristik biyokimyasal tanımlayıcılarından biridir. Sülfat metabolizması, anaerobik ortamdaki enerji üretimi ve çevresel adaptasyon süreçlerinde rol oynar.",
+    "av": 1
   },
-  "p": 5,
-  "hl": "Sülfatı sülfite indirgeme yeteneği",
-  "akilda": "Clostridium: sülfatı sülfite indirgeme yeteneği taşır."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium türleri doğada (toprak, su, kanalizasyon) hangi biçimde bulunur?",
-  "o": [
-   "Vejetatif basil",
-   "Spor",
-   "Kapsül",
-   "Protoplast",
-   "L formu"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayta göre insan/hayvan GİS'inde vejetatif basil, **doğada ise spor formları** bulunur.",
-  "x": {
-   "A": "Vejetatif form insan ve hayvan bağırsağında mikrobiyota üyesidir.",
-   "C": "Kapsül yalnızca birkaç türde (C.perfringens) bulunur.",
-   "D": "Protoplast slaytta geçmez.",
-   "E": "L formu bu cins için tanımlanmamıştır."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium türleri doğada (toprak, su, kanalizasyon) hangi biçimde bulunur?",
+    "o": [
+      "Vejetatif basil",
+      "Spor",
+      "Kapsül",
+      "Protoplast",
+      "L formu"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium türleri, olumsuz çevre koşullarında hayatta kalabilmek için **spor** formuna geçerler. Doğada, toprakta, suda veya kanalizasyonda bulunan bu sporlar, uygun anaerobik koşullar sağlandığında germinasyona uğrayarak **vejetatif** forma dönüşürler.",
+    "x": {
+      "A": "Vejetatif basil formu, genellikle insan GİS'i gibi uygun ortamlarda bulunur.",
+      "C": "Kapsül, bazı türlerde bulunur ancak doğadaki temel formları değildir.",
+      "D": "Protoplast, hücre duvarı olmayan formlardır ve bu bakterilerin temel doğa formu değildir.",
+      "E": "L formu, hücre duvarı eksikliği gösteren bir form olup doğadaki doğal formları değildir."
+    },
+    "p": 5,
+    "hl": "Toprak, su ve kanalizasyonda (doğada) spor formları bulunur.",
+    "akilda": "Clostridium türleri doğada (toprak, su, kanalizasyon) spor formunda bulunur. İnsan ve hayvan GİS'inde ise vejetatif formda mikrobiyota üyesi olarak yer alırlar. Sporlar, olumsuz şartlarda hayatta kalmayı sağlar; anaerobik koşullarda germinasyonla vejetatif forma geçerler.",
+    "trap": "İnsan vücudunda vejetatif formda bulunmaları, öğrenciyi doğada da vejetatif formda oldukları yanılgısına düşürebilir.",
+    "av": 1
   },
-  "p": 5,
-  "hl": "doğada) spor formları bulunur",
-  "akilda": "Toprak, su ve kanalizasyonda spor formları bulunur."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Aşağıdaki Clostridium türlerinden hangisi hareketsizdir?",
-  "o": [
-   "Clostridium difficile",
-   "Clostridium tetani",
-   "Clostridium botulinum",
-   "Clostridium septicum",
-   "Clostridium perfringens"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt klostridiyumların çoğunlukla hareketli (peritrik flagella), **C.perfringens'in ise hareketsiz** olduğunu belirtir.",
-  "x": {
-   "B": "C.tetani hareketlidir.",
-   "C": "C.botulinum hareketlidir.",
-   "D": "C.septicum hareketlidir.",
-   "A": "C.difficile hareketlidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Aşağıdaki Clostridium türlerinden hangisi hareketsizdir?",
+    "o": [
+      "Clostridium difficile",
+      "Clostridium tetani",
+      "Clostridium botulinum",
+      "Clostridium septicum",
+      "Clostridium perfringens"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Clostridium** cinsindeki türlerin büyük çoğunluğu **peritrik flagella** yapıları sayesinde hareketli özellik gösterir. Ancak **C. perfringens**, bu cins içerisinde hareket yeteneği olmayan nadir türlerden biridir ve bu özelliğiyle diğer türlerden morfolojik olarak ayırt edilir.",
+    "x": {
+      "A": "C. difficile, hareketli bir tür olup bağırsak florasında yer alan patojenik bir basildir.",
+      "B": "C. tetani, peritrik flagellaları sayesinde hareket edebilen ve tetanoz toksini üreten bir türdür.",
+      "C": "C. botulinum, botulizm etkeni olup hareketli bir yapıya sahiptir.",
+      "D": "C. septicum, gazlı gangren etkenlerinden biri olup hareketli bir basildir."
+    },
+    "p": 6,
+    "hl": "Çoğunlukla hareketli (peritrik flagella), C.perfringens hareketsiz",
+    "akilda": "**Clostridium** cinsi genel olarak büyük, Gram-pozitif ve hareketli basillerdir. **C. perfringens**, bu cinsin en önemli istisnasıdır; hem **hareketsizdir** hem de kapsül yapısına sahip olabilir. Diğer türlerin çoğu hareketli olup peritrik flagella ile yer değiştirirler.",
+    "trap": "Clostridium türlerinin genelinin hareketli olması, öğrenciyi \"hepsi hareketlidir\" yanılgısına düşürerek istisna olan C. perfringens'i gözden kaçırmasına neden olabilir.",
+    "av": 1
   },
-  "p": 6,
-  "hl": "C.perfringens hareketsiz",
-  "akilda": "Çoğu Clostridium hareketli; C.perfringens hareketsiz.",
-  "trap": "Hareketsiz + kapsüllü klostridium = C.perfringens."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Aşağıdaki Clostridium türlerinden hangisi kapsüllü olmasıyla ayrılır?",
-  "o": [
-   "Clostridium tetani",
-   "Clostridium botulinum",
-   "Clostridium difficile",
-   "Clostridium septicum",
-   "Clostridium perfringens"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slaytta birkaç türün kapsüllü olduğu ve örnek olarak **C.perfringens** verildiği belirtilir.",
-  "x": {
-   "A": "C.tetani kapsülsüzdür.",
-   "B": "C.botulinum için kapsül belirtilmez.",
-   "C": "C.difficile kapsüllü olarak sayılmaz.",
-   "D": "C.septicum kapsüllü örnek olarak verilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Aşağıdaki Clostridium türlerinden hangisi kapsüllü olmasıyla ayrılır?",
+    "o": [
+      "Clostridium tetani",
+      "Clostridium botulinum",
+      "Clostridium difficile",
+      "Clostridium septicum",
+      "Clostridium perfringens"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. perfringens**, **Clostridium** cinsi içerisinde kapsül yapısına sahip olan nadir türlerden biridir. Bu **kapsül** yapısı, bakterinin konak immün sisteminden kaçmasına ve fagositoza karşı direnç göstererek doku enfeksiyonlarında daha etkili olmasına yardımcı olan önemli bir virülans faktörüdür.",
+    "x": {
+      "A": "C. tetani, kapsülsüz bir tür olup nörotoksin üretimi ile karakterizedir.",
+      "B": "C. botulinum, botulizm toksini üreten kapsülsüz bir basildir.",
+      "D": "C. septicum, kapsül yapısı bulunmayan ve gazlı gangren etkenleri arasında yer alan bir basildir.",
+      "C": "C.difficile kapsüllü olarak sayılmaz."
+    },
+    "p": 6,
+    "hl": "Birkaçı kapsüllü (C.perfringens).",
+    "akilda": "**Clostridium** türleri arasında **C. perfringens** hem **hareketsiz** olması hem de **kapsüllü** yapısıyla öne çıkar. Kapsül, bakterinin fagositozdan korunmasını sağlayarak virülansını artırır. Diğer türler genellikle kapsülsüzdür ve patojenitelerini daha çok ürettikleri toksinler üzerinden sağlarlar.",
+    "trap": "Tüm Clostridium türlerinin sporlu olması, öğrencinin kapsül gibi diğer yapısal özellikleri de tüm türlerde ortakmış gibi algılamasına yol açabilir.",
+    "av": 1
   },
-  "p": 6,
-  "hl": "Birkaçı kapsüllü (C.perfringens)",
-  "akilda": "Birkaçı kapsüllü (C.perfringens)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium sporlarının patojenite açısından sağladığı en önemli avantaj aşağıdakilerden hangisidir?",
-  "o": [
-   "Olumsuz ortam şartlarında canlı kalabilme",
-   "İnsandan insana damlacık bulaşı",
-   "Hücre içi üreme",
-   "Antijenik varyasyon",
-   "Kapsül yapımı"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt patojenite kapasitesi olarak sporların **olumsuz ortam şartlarında canlı kalma** yeteneğini vurgular.",
-  "x": {
-   "C": "Hücre içi üreme bu cinsin patojenite maddesi olarak sayılmaz.",
-   "B": "Damlacık bulaşı slaytta geçmez.",
-   "D": "Antijenik varyasyon belirtilmez.",
-   "E": "Kapsül patojenite kapasitesi listesinde değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium sporlarının patojenite açısından sağladığı en önemli avantaj aşağıdakilerden hangisidir?",
+    "o": [
+      "Olumsuz ortam şartlarında canlı kalabilme",
+      "İnsandan insana damlacık bulaşı",
+      "Hücre içi üreme",
+      "Antijenik varyasyon",
+      "Kapsül yapımı"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Sporlar, bakterinin çevresel stres faktörlerine karşı direnç geliştirerek elverişsiz koşullarda uzun süre canlı kalmasını sağlayan yapılardır. Bu yapı, bakterinin toprak gibi dış ortamlarda yıllarca hayatta kalmasına ve uygun anaerobik koşullar oluştuğunda tekrar vejetatif forma dönerek enfeksiyon oluşturmasına olanak tanır.",
+    "x": {
+      "B": "Clostridium türleri genellikle toprak ve dışkı kaynaklıdır, insandan insana damlacık yoluyla bulaşmazlar.",
+      "C": "Clostridium türleri zorunlu anaerobik bakterilerdir ve genellikle hücre dışı ortamlarda ürerler.",
+      "D": "Antijenik varyasyon, Clostridium'un spor oluşumu gibi temel bir patojenite mekanizması değildir.",
+      "E": "Kapsül yapımı bazı türlerde bulunsa da spor oluşumu kadar temel bir hayatta kalma avantajı sağlamaz."
+    },
+    "p": 7,
+    "hl": "PATOJENİTE kapasiteleri: 1. Spor oluşturabilmelerinden dolayı olumsuz ortam şartlarında canlı kalabilme yetenekleri.",
+    "akilda": "Sporlar, Clostridium türlerinin en önemli hayatta kalma mekanizmasıdır. Olumsuz koşullarda (oksijen, kuruluk, ısı) canlılığı korur, uygun anaerobik ortamda vejetatif hale geçerler. Bu sayede toprak ve çevrede yıllarca rezervuar oluştururlar.",
+    "trap": "Sporların \"hızlı üreme\" ile karıştırılması; sporlar üreme değil, hayatta kalma formudur.",
+    "av": 1
   },
-  "p": 7,
-  "hl": "canlı kalabilme yetenekleri",
-  "akilda": "Spor: olumsuz ortam şartlarında canlı kalma yeteneği."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium türlerinin salgıladıkları ekzotoksinlere bağlı gelişen klinik tablolar arasında aşağıdakilerden hangisi YER ALMAZ?",
-  "o": [
-   "Üriner sistem enfeksiyonu",
-   "Gazlı gangren",
-   "Gıda zehirlenmeleri",
-   "Antibiyotik ilişkili diyare ve kolit",
-   "Tetanoz"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt ekzotoksine bağlı enfeksiyonları tetanoz, gazlı gangren, gıda zehirlenmeleri ve antibiyotik ilişkili diyare/kolit olarak sayar; **üriner sistem enfeksiyonu** bu listede yoktur.",
-  "x": {
-   "E": "Tetanoz slaytta sayılır.",
-   "B": "Gazlı gangren slaytta sayılır.",
-   "C": "Gıda zehirlenmeleri slaytta sayılır.",
-   "D": "Antibiyotik ilişkili diyare ve kolit slaytta sayılır."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium türlerinin salgıladıkları ekzotoksinlere bağlı gelişen klinik tablolar arasında aşağıdakilerden hangisi YER ALMAZ?",
+    "o": [
+      "Üriner sistem enfeksiyonu",
+      "Gazlı gangren",
+      "Gıda zehirlenmeleri",
+      "Antibiyotik ilişkili diyare ve kolit",
+      "Tetanoz"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt ekzotoksine bağlı enfeksiyonları tetanoz, gazlı gangren, gıda zehirlenmeleri ve antibiyotik ilişkili diyare/kolit olarak sayar; **üriner sistem enfeksiyonu** bu listede yoktur.",
+    "x": {
+      "B": "Gazlı gangren, Clostridium türlerinin ürettiği histolitik toksinlere bağlı gelişen tipik bir klinik tablodur.",
+      "C": "Gıda zehirlenmeleri, Clostridium türlerinin ürettiği enterotoksinlerin alımıyla ortaya çıkan bir tablodur.",
+      "E": "Tetanoz, C. tetani'nin ürettiği nörotoksinin neden olduğu bir klinik tablodur.",
+      "D": "Antibiyotik ilişkili diyare ve kolit slaytta sayılır."
+    },
+    "p": 8,
+    "hl": "Antibiyotik ile ilişkili diyare ve kolit",
+    "akilda": "Ekzotoksin enfeksiyonları: tetanoz, gazlı gangren, gıda zehirlenmesi, AB ilişkili kolit.",
+    "trap": "Öğrenci, tüm bakterilerin her türlü enfeksiyona neden olabileceği yanılgısına düşerek, Clostridium'un spesifik toksin kaynaklı hastalık spektrumunu karıştırabilir."
   },
-  "p": 8,
-  "hl": "Antibiyotik ile ilişkili diyare ve kolit",
-  "akilda": "Ekzotoksin enfeksiyonları: tetanoz, gazlı gangren, gıda zehirlenmesi, AB ilişkili kolit."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani sporlarının tipik yerleşimi aşağıdakilerden hangisidir?",
-  "o": [
-   "Santral",
-   "Terminal (davul tokmağı)",
-   "Lateral",
-   "Subterminal",
-   "Spor yok"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.tetani sporunun **terminal yerleşimli (davul tokmağı)** olduğunu belirtir.",
-  "x": {
-   "A": "Santral spor C.tetani için tanımlanmaz.",
-   "D": "Subterminal spor C.perfringens ve C.botulinum'da görülür.",
-   "C": "Lateral spor belirtilmez.",
-   "E": "Tüm Clostridium türleri sporludur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani sporlarının tipik yerleşimi aşağıdakilerden hangisidir?",
+    "o": [
+      "Santral",
+      "Terminal (davul tokmağı)",
+      "Lateral",
+      "Subterminal",
+      "Spor yok"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "*Clostridium tetani* sporları, bakterinin ucunda yerleşerek mikroskop altında tipik **davul tokmağı** görünümü oluşturur. Bu **terminal** yerleşim, *C. tetani*'nin morfolojik tanısında kullanılan en karakteristik özelliklerden biridir.",
+    "x": {
+      "A": "Santral spor yerleşimi, diğer bazı Clostridium türlerinde görülür.",
+      "C": "Lateral spor yerleşimi, C. tetani için tanımlayıcı değildir.",
+      "D": "Subterminal spor yerleşimi, örneğin C. botulinum gibi türlerde görülebilir.",
+      "E": "Clostridium türleri spor oluşturan bakterilerdir, spor yokluğu söz konusu değildir."
+    },
+    "p": 11,
+    "hl": "Spor terminal yerleşimlidir (davul tokmağı).",
+    "akilda": "*C. tetani* sporları: **Terminal** yerleşimli. Görünüm: **Davul tokmağı**. Sporlar toprakta yıllarca canlı kalabilir ve uygun anaerop ortamda vejetatif hale geçerek toksin üretir.",
+    "trap": "Öğrenci, sporların yerleşimini diğer Clostridium türleriyle (örneğin subterminal sporlu türler) karıştırıp yanlış şıkka yönelebilir.",
+    "av": 1
   },
-  "p": 11,
-  "hl": "Spor terminal yerleşimlidir (davul tokmağı)",
-  "akilda": "C.tetani: terminal spor = davul tokmağı görünümü.",
-  "trap": "Terminal spor (davul tokmağı) = C.tetani; subterminal = C.perfringens/C.botulinum."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani kanlı agarda nasıl bir hemoliz oluşturur?",
-  "o": [
-   "Gama (hemoliz yok)",
-   "Beta hemoliz",
-   "Alfa hemoliz",
-   "Çift hemoliz zonu",
-   "Yeşilimsi parsiyel hemoliz dışı"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.tetani'nin **kanlı agarda alfa hemoliz** yaptığını belirtir.",
-  "x": {
-   "B": "Beta hemoliz C.perfringens ile ilişkilidir.",
-   "A": "Hemolizsiz üreme belirtilmez.",
-   "D": "Çift hemoliz zonu C.perfringens özelliğidir.",
-   "E": "Böyle bir tanımlama slaytta yoktur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani kanlı agarda nasıl bir hemoliz oluşturur?",
+    "o": [
+      "Gama (hemoliz yok)",
+      "Beta hemoliz",
+      "Alfa hemoliz",
+      "Çift hemoliz zonu",
+      "Yeşilimsi parsiyel hemoliz dışı"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. tetani kanlı agarda **alfa hemoliz** oluşturur. Bu hemoliz tipi, bakterinin ürettiği oksijene duyarlı **tetanolizin** adlı hemolizin ile ilişkilidir. C. perfringens ise çift hemoliz zonu oluşturmasıyla bu türden ayırt edilir.",
+    "x": {
+      "A": "Gama hemoliz, hemoliz zonunun hiç oluşmadığı durumdur ancak C. tetani alfa hemoliz yapar.",
+      "B": "Beta hemoliz tam hemoliz zonudur; C. tetani bu özelliği göstermez.",
+      "D": "Çift hemoliz zonu, C. perfringens'in kanlı agardaki karakteristik özelliğidir.",
+      "E": "Böyle bir tanımlama slaytta yoktur."
+    },
+    "p": 11,
+    "hl": "Kanlı agarda alfa hemoliz oluşturur.",
+    "akilda": "C. tetani: Kanlı agarda alfa hemoliz yapar, oksijene aşırı duyarlıdır. C. perfringens: Kanlı agarda çift hemoliz zonu oluşturur, sütü pıhtılaştırır (fırtına etkisi). Her iki tür de zorunlu anaeroptur ancak C. tetani'nin üretilmesi daha zordur.",
+    "trap": "Öğrenci, C. perfringens'in çift hemoliz zonu özelliği ile C. tetani'nin alfa hemolizini karıştırabilir.",
+    "av": 1
   },
-  "p": 11,
-  "hl": "Kanlı agarda alfa hemoliz oluşturur",
-  "akilda": "C.tetani kanlı agarda alfa hemoliz yapar."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani'nin oksijene karşı özelliği aşağıdakilerden hangisidir?",
-  "o": [
-   "Aerotolerandır",
-   "Oksijen toksisitesine aşırı duyarlıdır",
-   "Mikroaerofildir",
-   "Oksijene dirençlidir",
-   "Fakültatif anaeroptur"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.tetani'nin **oksijen toksisitesine aşırı duyarlı** olduğunu belirtir.",
-  "x": {
-   "A": "Aerotolerans bu bakteride yoktur.",
-   "E": "Fakültatif anaerop değildir.",
-   "C": "Mikroaerofil olarak tanımlanmaz.",
-   "D": "Oksijene dirençli değil, aşırı duyarlıdır."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani'nin oksijene karşı özelliği aşağıdakilerden hangisidir?",
+    "o": [
+      "Aerotolerandır",
+      "Oksijen toksisitesine aşırı duyarlıdır",
+      "Mikroaerofildir",
+      "Oksijene dirençlidir",
+      "Fakültatif anaeroptur"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. tetani oksijen toksisitesine **aşırı duyarlı** bir bakteridir. Vejetatif formları oksijenle temas ettiğinde hızla ölür, bu nedenle sadece anaerop koşullarda gelişebilir. Sporları ise elverişsiz koşullarda bakterinin canlı kalmasını sağlar.",
+    "x": {
+      "A": "Aerotoleran bakteriler oksijen varlığında yaşayabilir ancak C. tetani oksijene karşı çok hassastır.",
+      "C": "Mikroaerofiller düşük oksijen konsantrasyonunda ürer, C. tetani ise oksijensiz ortamı zorunlu kılar.",
+      "D": "Oksijene dirençli olması, anaerop karakteriyle tamamen çelişen bir durumdur.",
+      "E": "Fakültatif anaeroplar oksijenli veya oksijensiz ortamda ürer, C. tetani ise zorunlu anaeroptur."
+    },
+    "p": 11,
+    "hl": "Bakteri oksijen toksisitesine aşırı duyarlı.",
+    "akilda": "C. tetani zorunlu anaeroptur ve oksijen toksisitesine aşırı duyarlıdır. Vejetatif formlar oksijenle temas edince ölür. Sporlar ise toprakta ve hayvan dışkısında yıllarca canlı kalabilir. Laboratuvar ortamında üretimi C. perfringens'e göre çok daha zordur.",
+    "trap": "Öğrenci, bakterinin sporlarının oksijene dayanıklı olmasını, vejetatif formunun da oksijene dayanıklı olduğuyla karıştırabilir.",
+    "av": 1
   },
-  "p": 11,
-  "hl": "oksijen toksisitesine aşırı duyarlı",
-  "akilda": "C.tetani oksijen toksisitesine aşırı duyarlıdır."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani'nin biyokimyasal özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Karbonhidratları güçlü fermente eder",
-   "Üreaz pozitiftir",
-   "Proteolitik aktivitesi vardır ancak karbonhidratları fermente edemez",
-   "Laktozu parçalar",
-   "İndol negatiftir ve glikozu fermente eder"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.tetani'nin **proteolitik aktivitesi olduğunu ancak karbonhidratları fermente edemediğini** belirtir.",
-  "x": {
-   "A": "Karbonhidratları fermente edemez.",
-   "B": "Üreaz özelliği slaytta geçmez.",
-   "D": "Laktoz parçalaması belirtilmez.",
-   "E": "İndol/glikoz ifadesi slaytta yer almaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani'nin biyokimyasal özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Karbonhidratları güçlü fermente eder",
+      "Üreaz pozitiftir",
+      "Proteolitik aktivitesi vardır ancak karbonhidratları fermente edemez",
+      "Laktozu parçalar",
+      "İndol negatiftir ve glikozu fermente eder"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. tetani **proteolitik** aktiviteye sahip olmasına rağmen karbonhidratları fermente etme yeteneğine sahip değildir. Bu özellik, bakterinin metabolik profilini belirleyen temel biyokimyasal ayırt edicilerden biridir.",
+    "x": {
+      "A": "Karbonhidratları fermente edememesi, bu bakterinin temel biyokimyasal özelliğidir.",
+      "B": "Üreaz pozitifliği C. tetani'nin tanımlayıcı bir özelliği değildir.",
+      "D": "Laktozu parçalama yeteneği C. tetani'de bulunmaz.",
+      "E": "İndol negatifliği ve glikoz fermentasyonu C. tetani'nin biyokimyasal özellikleriyle uyuşmaz."
+    },
+    "p": 11,
+    "hl": "Proteolitik aktivitesi var ancak k.hidratları fermente edemez.",
+    "akilda": "C. tetani proteolitik aktiviteye sahiptir ancak karbonhidratları fermente edemez. C. perfringens ise karbonhidratları fermente eder ve sütü pıhtılaştırır (stormy fermentasyon). C. tetani'nin sporları terminal yerleşimlidir ve davul tokmağı görünümü verir.",
+    "trap": "Öğrenci, birçok bakterinin karbonhidratları fermente etmesinden yola çıkarak C. tetani'nin de bu özelliği gösterdiğini düşünebilir.",
+    "av": 1
   },
-  "p": 11,
-  "hl": "Proteolitik aktivitesi var ancak k.hidratları",
-  "akilda": "C.tetani proteolitik; karbonhidratları fermente edemez."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani'de hastalık tablosundan sorumlu, ısıya duyarlı nörotoksik toksin aşağıdakilerden hangisidir?",
-  "o": [
-   "Tetanolizin",
-   "Lesitinaz",
-   "Enterotoksin",
-   "Tetanospazmin",
-   "Epsilon toksin"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt hastalık tablosunu yapan toksini **ısıya duyarlı nörotoksik tetanospazmin (A-B toksin)** olarak tanımlar.",
-  "x": {
-   "A": "Tetanolizin hemoliz ve doku parçalanmasından sorumludur.",
-   "B": "Lesitinaz C.perfringens alfa toksinidir.",
-   "C": "Enterotoksin C.perfringens/C.difficile ile ilişkilidir.",
-   "E": "Epsilon toksin C.perfringens toksinidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani'de hastalık tablosundan sorumlu, ısıya duyarlı nörotoksik toksin aşağıdakilerden hangisidir?",
+    "o": [
+      "Tetanolizin",
+      "Lesitinaz",
+      "Enterotoksin",
+      "Tetanospazmin",
+      "Epsilon toksin"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. tetani'nin hastalık tablosundan sorumlu olan nörotoksik bileşen tetanospazmindir. Bu toksin, inhibitör nörotransmitterların (glisin ve GABA) salınımını engelleyerek motor nöronlarda sinaptik aktiviteyi bozar ve spastik felce neden olur.",
+    "x": {
+      "A": "Tetanolizin, bakterinin hemoliz ve doku yıkımından sorumlu olan oksijene duyarlı toksinidir, hastalık tablosunu yapmaz.",
+      "B": "Lesitinaz (alfa toksin), C. perfringens'in miyonekroz ve doku yıkımından sorumlu temel toksinidir.",
+      "C": "Enterotoksin, genellikle gıda zehirlenmesi yapan Clostridium türlerinde görülen bir toksin tipidir.",
+      "E": "Epsilon toksin, Clostridium perfringens'in tip D suşları tarafından üretilen bir toksindir."
+    },
+    "p": 12,
+    "hl": "Virülansta önemli iki toksini: Isıya duyarlı nörotoksik tetanospazmin (A-B toksin): Hastalık tablosunu yapar.",
+    "akilda": "C. tetani'nin iki önemli toksini vardır: Tetanospazmin (nörotoksik, spastik felç yapar) ve Tetanolizin (hemolizin, doku yıkımı yapar). Tetanospazmin, glisin ve GABA salınımını inaktive ederek motor nöronlarda kontrolsüz sinaptik aktiviteye yol açar.",
+    "trap": "Tetanolizin ile tetanospazmin isim benzerliği nedeniyle karıştırılabilir.",
+    "av": 1
   },
-  "p": 12,
-  "hl": "Isıya duyarlı nörotoksik tetanospazmin",
-  "akilda": "Tetanospazmin = ısıya duyarlı A-B nörotoksin, hastalık tablosunu yapar.",
-  "trap": "Tetanospazmin ısıya duyarlı; tetanolizin oksijene duyarlı."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani'nin hemoliz ve yara çevresindeki hücrelerin parçalanmasından sorumlu, oksijene duyarlı toksini aşağıdakilerden hangisidir?",
-  "o": [
-   "Tetanospazmin",
-   "Tetanolizin (hemolizin)",
-   "Nagler faktörü",
-   "Botulinum toksini",
-   "İota toksin"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **oksijene duyarlı tetanolizin (hemolizin)** toksininin hemoliz ve yara çevresi hücre parçalanmasına yol açtığını belirtir.",
-  "x": {
-   "A": "Tetanospazmin nörotoksindir, hastalık tablosunu yapar.",
-   "C": "Nagler faktörü C.perfringens ile ilişkilidir.",
-   "D": "Botulinum toksini C.botulinum'a aittir.",
-   "E": "İota toksin C.perfringens toksinidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani'nin hemoliz ve yara çevresindeki hücrelerin parçalanmasından sorumlu, oksijene duyarlı toksini aşağıdakilerden hangisidir?",
+    "o": [
+      "Tetanospazmin",
+      "Tetanolizin (hemolizin)",
+      "Nagler faktörü",
+      "Botulinum toksini",
+      "İota toksin"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. tetani'nin hemoliz ve yara çevresindeki hücrelerin parçalanmasından sorumlu olan oksijene duyarlı toksini tetanolizindir. Bu toksin, doku yıkımına katkıda bulunarak bakterinin çevresinde uygun anaerop ortamın oluşmasına yardımcı olur.",
+    "x": {
+      "A": "Tetanospazmin, MSS'yi etkileyerek spastik felç yapan nörotoksindir, hemolizden sorumlu değildir.",
+      "C": "Nagler faktörü, C. perfringens'in lesitinaz aktivitesini göstermek için kullanılan bir testtir.",
+      "D": "Botulinum toksini, Clostridium botulinum tarafından üretilen ve flask felce neden olan nörotoksindir.",
+      "E": "İota toksin, Clostridium perfringens tip E tarafından üretilen bir toksindir."
+    },
+    "p": 12,
+    "hl": "Oksijene duyarlı tetanolizin (hemolizin): Hemoliz ve yara çevresindeki hücrelerin parçalanmasına yol açar.",
+    "akilda": "C. tetani toksinleri: Tetanolizin (oksijene duyarlı, hemoliz ve doku yıkımı) ve Tetanospazmin (ısıya duyarlı, nörotoksik, spastik felç). Tetanolizin, yara bölgesinde doku yıkımı yaparak bakterinin anaerop üreme alanı bulmasını kolaylaştırır.",
+    "trap": "Tetanospazmin ile hemolizin (tetanolizin) görevlerinin karıştırılması hedeflenmiştir.",
+    "av": 1
   },
-  "p": 12,
-  "hl": "Oksijene duyarlı tetanolizin (hemolizin)",
-  "akilda": "Tetanolizin (hemolizin) oksijene duyarlı; hemoliz yapar."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanospazmin aşağıdaki inhibitör nörotransmitterlerden hangilerinin salınımını düzenleyen proteinleri inaktive eder?",
-  "o": [
-   "Dopamin ve serotonin",
-   "Asetilkolin ve noradrenalin",
-   "Glisin ve GABA",
-   "Glutamat ve aspartat",
-   "Histamin ve substans P"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tetanospazminin **glisin ve GABA** gibi inhibitör nörotransmitterlerin salınımını düzenleyen proteinleri inaktive ettiğini belirtir.",
-  "x": {
-   "A": "Dopamin/serotonin slaytta geçmez.",
-   "B": "Asetilkolin salınımını inhibe eden botulinum toksinidir.",
-   "D": "Glutamat/aspartat eksitatördür, belirtilmez.",
-   "E": "Histamin/substans P slaytta yer almaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazmin aşağıdaki inhibitör nörotransmitterlerden hangilerinin salınımını düzenleyen proteinleri inaktive eder?",
+    "o": [
+      "Dopamin ve serotonin",
+      "Asetilkolin ve noradrenalin",
+      "Glisin ve GABA",
+      "Glutamat ve aspartat",
+      "Histamin ve substans P"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanospazmin, MSS'ye ulaştıktan sonra inhibitör nörotransmitterler olan **glisin** ve **GABA**'nın salınımını düzenleyen proteinleri inaktive eder. Bu inhibitör sinyallerin kesilmesi, motor nöronların kontrolsüz aktivasyonuna ve sonuçta spastik felce neden olur.",
+    "x": {
+      "A": "Dopamin ve serotonin MSS'de farklı işlevlere sahip nörotransmitterlerdir, tetanospazmin hedefi değildir.",
+      "B": "Asetilkolin eksitatör bir nörotransmitterdir, tetanospazmin inhibitör olanları hedefler.",
+      "E": "Histamin ve substans P ağrı ve inflamasyon süreçlerinde rol oynar.",
+      "D": "Glutamat/aspartat eksitatördür, belirtilmez."
+    },
+    "p": 13,
+    "hl": "Tetanospazmin aksonlar yoluyla MSS’ne ulaşır glisin ve GABA (gama-aminobütirik asit) gibi inhibitör nörotransmitterların salınımını düzenleyen proteinleri inaktive eder.",
+    "akilda": "Tetanospazmin, inhibitör nörotransmitterlerin (Glisin ve GABA) salınımını engelleyerek çalışır. İnhibisyon kalkınca motor nöronlar sürekli uyarılır ve spastik felç gelişir. Toksin, sinir uçlarına geri dönüşümsüz bağlanır, bu nedenle hastada toksin saptanamaz.",
+    "trap": "Eksitatör (glutamat/asetilkolin) ve inhibitör (glisin/GABA) nörotransmitterleri karıştırmak.",
+    "av": 1
   },
-  "p": 13,
-  "hl": "glisin ve GABA",
-  "akilda": "Tetanospazmin glisin ve GABA (inhibitör) salınımını bozar → spastik felç.",
-  "trap": "Tetanospazmin inhibitör (glisin/GABA) salınımını bozar; botulinum asetilkolin salınımını engeller."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani'de tetanospazmin geni nerede taşınır?",
-  "o": [
-   "Plazmit",
-   "Bakteriyel kromozom",
-   "Bakteriyofaj",
-   "Transpozon",
-   "Ribozomal RNA"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **tetanospazmin geninin plazmitte taşındığını** ve konjugasyon olmadığı için toksik olmayan suşlara geçmediğini belirtir.",
-  "x": {
-   "B": "Kromozom taşıyıcı olarak belirtilmez.",
-   "C": "Faj kontrolü botulinum toksini içindir.",
-   "D": "Transpozon slaytta geçmez.",
-   "E": "rRNA toksin geni taşımaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani'de tetanospazmin geni nerede taşınır?",
+    "o": [
+      "Plazmit",
+      "Bakteriyel kromozom",
+      "Bakteriyofaj",
+      "Transpozon",
+      "Ribozomal RNA"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanospazmin geni, bakterinin **plazmit** yapısında bulunur. Bu genin plazmitte taşınması, toksik olmayan suşlara konjugasyon yoluyla geçişinin olmadığını ve suşlar arası genetik transferin sınırlı olduğunu gösterir.",
+    "x": {
+      "B": "Tetanospazmin geni bakteriyel kromozom üzerinde değil, plazmit üzerinde taşınır.",
+      "C": "Bakteriyofajlar bazı toksinlerin (örn. difteri, kolera) taşınmasında rol oynar, tetanospazminde rolü yoktur.",
+      "D": "Transpozonlar genetik materyalin yer değiştirmesini sağlar ancak tetanospazmin geni plazmitte yerleşiktir.",
+      "E": "rRNA toksin geni taşımaz."
+    },
+    "p": 13,
+    "hl": "Tetanospazmin (A-B toksin): Tetanospazmin geni plazmitte taşınır.",
+    "akilda": "Tetanospazmin geni plazmitte bulunur. Bu özellik, toksin geninin diğer suşlara konjugasyonla geçişinin olmadığını kanıtlar. Clostridium tetani suşları arasında toksin geni transferi gerçekleşmez.",
+    "trap": "Toksin genlerinin bakteriyofaj (örn. botulinum toksini) ile taşınması durumuyla karıştırmak.",
+    "av": 1
   },
-  "p": 13,
-  "hl": "Tetanospazmin geni plazmitte taşınır",
-  "akilda": "Tetanospazmin geni plazmitte; botulinum toksini faj kontrolünde.",
-  "trap": "Tetanospazmin → plazmit; botulinum toksini → faj."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanospazminin motor nöronlar üzerindeki etkisi sonucu ortaya çıkan felç tipi aşağıdakilerden hangisidir?",
-  "o": [
-   "Gevşek (flask) felç",
-   "Periyodik paralizi",
-   "İzole duysal kayıp",
-   "Spastik felç",
-   "Serebellar ataksi"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tetanospazminin sinaptik aktivite regülasyonunu bozarak **spastik felç** oluşturduğunu belirtir.",
-  "x": {
-   "A": "Gevşek felç botulismusta görülür.",
-   "B": "Periyodik paralizi slaytta geçmez.",
-   "C": "İzole duysal kayıp tetanozda beklenmez.",
-   "E": "Serebellar ataksi tabloya ait değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanospazminin motor nöronlar üzerindeki etkisi sonucu ortaya çıkan felç tipi aşağıdakilerden hangisidir?",
+    "o": [
+      "Gevşek (flask) felç",
+      "Periyodik paralizi",
+      "İzole duysal kayıp",
+      "Spastik felç",
+      "Serebellar ataksi"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanospazmin, inhibitör nörotransmitterlar olan **glisin** ve **GABA**'nın salınımını engelleyerek motor nöronların kontrolsüz uyarılmasına neden olur. Bu durum kasların sürekli kasılı kalmasıyla karakterize **spastik felç** tablosunu ortaya çıkarır.",
+    "x": {
+      "A": "Gevşek felç, sinir iletisinin kesilmesi veya sinir-kas kavşağındaki asetilkolin salınımının engellenmesi sonucu oluşur.",
+      "B": "Periyodik paralizi, genellikle iyon kanalı mutasyonlarına bağlı gelişen genetik bir kas hastalığıdır.",
+      "C": "İzole duysal kayıp, tetanospazminin motor nöronlara etkisinden ziyade duyusal yollardaki hasarlarla ilgilidir.",
+      "E": "Serebellar ataksi, beyincik fonksiyonlarının bozulmasıyla ortaya çıkan bir koordinasyon kaybıdır."
+    },
+    "p": 13,
+    "hl": "Motor nöronlarda sinaptik aktivite regülasyonunu bozar ve spastik felç oluşturur.",
+    "akilda": "Tetanospazmin: İnhibitör nörotransmitter (Glisin, GABA) salınımını bloke eder. Sonuç: Motor nöronlarda kontrolsüz uyarı, **spastik felç**. Botulinum toksini: Asetilkolin salınımını bloke eder, **gevşek felç** yapar.",
+    "trap": "Öğrenci, sinir sistemi etkilenince her felcin gevşek (flask) olacağını düşünebilir; oysa tetanozda inhibitör sinyallerin kaybı nedeniyle spastik felç görülür.",
+    "av": 1
   },
-  "p": 13,
-  "hl": "spastik felç oluşturur",
-  "akilda": "Tetanoz = spastik felç; botulizm = gevşek felç.",
-  "trap": "Tetanoz spastik, botulizm flask (gevşek) felç yapar."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Yenidoğan tetanozunda enfeksiyonun en sık giriş yeri aşağıdakilerden hangisidir?",
-  "o": [
-   "Solunum yolu",
-   "Oral mukoza",
-   "İdrar yolu",
-   "Konjonktiva",
-   "Göbek bağı kesim yeri"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt hijyenik kesilmeyen ve bakımı yapılmayan **göbek bağının** yenidoğan tetanozu için giriş yeri olduğunu belirtir.",
-  "x": {
-   "A": "Solunum yolu giriş yeri değildir.",
-   "C": "İdrar yolu belirtilmez.",
-   "D": "Konjonktiva giriş yeri değildir.",
-   "B": "Oral mukoza slaytta geçmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Yenidoğan tetanozunda enfeksiyonun en sık giriş yeri aşağıdakilerden hangisidir?",
+    "o": [
+      "Solunum yolu",
+      "Oral mukoza",
+      "İdrar yolu",
+      "Konjonktiva",
+      "Göbek bağı kesim yeri"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Yenidoğan tetanozu, hijyenik olmayan koşullarda kesilen ve bakımı yapılmayan göbek bağı bölgesinden sporların girişiyle gelişir. Bu durum, özellikle aşı ve tıbbi bakımın yetersiz olduğu bölgelerde yenidoğanlarda mortalitesi çok yüksek olan generalize tetanoza neden olur.",
+    "x": {
+      "A": "Solunum yolu, tetanoz sporlarının giriş yeri değildir; hastalık genellikle kontamine yaralarla bulaşır.",
+      "B": "Oral mukoza, tetanoz sporlarının giriş yeri olarak tanımlanmamıştır; yenidoğanlarda göbek bağı en kritik bölgedir.",
+      "C": "İdrar yolu, tetanoz etkeninin giriş yeri değildir; hastalık genellikle travmatik veya cerrahi yaralanmalarla ilişkilidir.",
+      "D": "Konjonktiva, tetanoz sporlarının giriş yeri olarak klinik bir öneme sahip değildir."
+    },
+    "p": 15,
+    "hl": "Hijyenik olarak kesilmeyen ve bakımı yapılmayan göbek bağı, yenidoğan tetanozu için giriş yeridir.",
+    "akilda": "Tetanoz sporları toprakta yaygındır ve yaralı dokulardan girer. Yenidoğan tetanozu için en önemli giriş kapısı, hijyenik olmayan göbek bağı kesim yeridir. Hastalık, yenidoğanda emme güçlüğü ve kas zayıflığı ile başlar, ardından generalize hale gelir.",
+    "trap": "Öğrenci, tetanozun genel olarak yaralanma ile bulaştığını bildiği için diğer seçenekleri genel yaralanma bölgeleri sanabilir, ancak yenidoğanda spesifik bölge göbek bağıdır.",
+    "av": 1
   },
-  "p": 15,
-  "hl": "yenidoğan tetanozu için giriş yeridir",
-  "akilda": "Göbek bağı = yenidoğan tetanozu giriş yeri."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani enfeksiyonu (tetanoz) ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Geçirilen hastalık kalıcı bağışıklık bırakır",
-   "İmmünite ömür boyu sürer",
-   "Doğal enfeksiyon aşıdan daha koruyucudur",
-   "Hastalık immüniteyi uyarmaz",
-   "Hastalık sonrası rapel gereksizdir"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **hastalığın immüniteyi uyarmadığını** vurgular; bu nedenle iyileşme sonrası da aşılama gerekir.",
-  "x": {
-   "A": "Hastalık bağışıklık bırakmaz.",
-   "C": "Doğal enfeksiyon koruyucu değildir.",
-   "B": "İmmünite oluşmaz.",
-   "E": "Rapel gereklidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani enfeksiyonu (tetanoz) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Geçirilen hastalık kalıcı bağışıklık bırakır",
+      "İmmünite ömür boyu sürer",
+      "Doğal enfeksiyon aşıdan daha koruyucudur",
+      "Hastalık immüniteyi uyarmaz",
+      "Hastalık sonrası rapel gereksizdir"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanoz hastalığı, vücutta koruyucu düzeyde antikor oluşturacak kadar güçlü bir immüniteyi uyarmaz. Bu nedenle, hastalığı geçiren kişilerde bile doğal enfeksiyon sonrası bağışıklık gelişmediği için hastalar tekrar enfeksiyona duyarlı kalırlar.",
+    "x": {
+      "A": "Geçirilen hastalık kalıcı bağışıklık bırakmaz; bu durum tetanozun en karakteristik özelliklerinden biridir.",
+      "B": "İmmünite ömür boyu sürmez, aksine hastalık sonrası koruyucu antikor seviyeleri oluşmaz.",
+      "C": "Doğal enfeksiyon aşıdan daha koruyucu değildir; aşı ile indüklenen antikorlar hastalıktan korunmada şarttır.",
+      "E": "Hastalık sonrası rapel gereksiz değildir, aksine bağışıklık gelişmediği için aşılanma şarttır."
+    },
+    "p": 15,
+    "hl": "Hastalık immüniteyi UYARMAZ.",
+    "akilda": "Tetanozda hastalık immüniteyi uyarmaz. Hastalık sonrası koruyucu antikor gelişmediği için kişi tekrar enfeksiyona duyarlıdır. Korunma için aşılanma şarttır. Hastalık, gelişmekte olan ülkelerde ve yetersiz aşılanmış bireylerde daha sık görülür.",
+    "trap": "Öğrenci, birçok enfeksiyon hastalığında hastalığı geçirmek bağışıklık sağlar genel kuralını tetanoza uygulayarak yanılabilir.",
+    "av": 1
   },
-  "p": 15,
-  "hl": "Hastalık immüniteyi UYARMAZ",
-  "akilda": "Tetanoz geçirmek bağışıklık bırakmaz; aşı şart."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Generalize tetanozda ilk ortaya çıkan, en uzun süren ve en son kaybolan en sık bulgu aşağıdakilerden hangisidir?",
-  "o": [
-   "Kardiyak aritmi",
-   "Opistotonus",
-   "Risus sardonicus",
-   "Trismus",
-   "Aspirasyon pnömonisi"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **trismusun (çene kaslarının felci)** ilk ortaya çıkan, en uzun süren, en son kaybolan ve en sık görülen bulgu olduğunu belirtir.",
-  "x": {
-   "B": "Opistotonus boyun-sırt kaslarının kasılmasıdır.",
-   "C": "Risus sardonicus yüz kaslarının kasılmasıdır.",
-   "A": "Kardiyak aritmi geç/otonom bulgudur.",
-   "E": "Aspirasyon pnömonisi bir komplikasyondur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Generalize tetanozda ilk ortaya çıkan, en uzun süren ve en son kaybolan en sık bulgu aşağıdakilerden hangisidir?",
+    "o": [
+      "Kardiyak aritmi",
+      "Opistotonus",
+      "Risus sardonicus",
+      "Trismus",
+      "Aspirasyon pnömonisi"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium tetani enfeksiyonunun en yaygın klinik formu olan generalize tetanozda, çiğneme kaslarının spazmı olan trismus en erken gelişen bulgudur. Bu belirti hastalığın seyri boyunca en uzun süre devam eden ve en geç kaybolan klinik bulgu olma özelliğini taşır.",
+    "x": {
+      "A": "Kardiyak aritmi generalize tetanozun ilerleyen evrelerinde otonom sinir sistemi tutulumuyla ortaya çıkan bir komplikasyondur, ilk bulgu değildir.",
+      "B": "Opistotonus, boyun ve sırt kaslarının şiddetli kasılmasıyla oluşan bir tablodur ve trismustan sonra gelişir.",
+      "C": "Risus sardonicus yüz kaslarının sürekli kasılmasıyla oluşan alaycı gülümseme ifadesidir, trismus kadar erken ve kalıcı değildir.",
+      "E": "Aspirasyon pnömonisi tetanoz hastalarında görülen ikincil bir komplikasyondur, hastalığın primer klinik bulgusu değildir."
+    },
+    "p": 16,
+    "hl": "Trismus (çene kasların felci); ilk ortaya çıkan, en uzun süren, en son kaybolan en sık görülen bulgudur.",
+    "akilda": "Generalize tetanozda trismus (çene kilitlenmesi) en sık ve en erken görülen bulgudur. Bunu yüz kaslarının kasılmasıyla oluşan risus sardonicus ve sırt kaslarının kasılmasıyla oluşan opistotonus izler. İlerleyen dönemlerde otonom sinir sistemi bozuklukları ve aspirasyon pnömonisi gibi komplikasyonlar tabloya eklenir.",
+    "trap": "Risus sardonicus ve opistotonus gibi diğer kas spazmları tetanozun karakteristik bulgularıdır ancak trismus en erken ve en uzun süren bulgudur.",
+    "av": 1
   },
-  "p": 16,
-  "hl": "ilk ortaya çıkan, en uzun süren",
-  "akilda": "Trismus: ilk çıkan, en uzun süren, en son kaybolan en sık bulgu."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanozda yüz kaslarının sürekli kasılması ile oluşan alaycı gülümseme görünümü aşağıdakilerden hangisidir?",
-  "o": [
-   "Risus sardonicus",
-   "Opistotonus",
-   "Trismus",
-   "Disfaji",
-   "Fasiyal paralizi"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **risus sardonicus**'u yüz kaslarının sürekli kasılması (alaycı gülümseme) olarak tanımlar.",
-  "x": {
-   "B": "Opistotonus boyun-sırt kaslarını ilgilendirir.",
-   "C": "Trismus çene kaslarının felcidir.",
-   "D": "Disfaji yutma güçlüğüdür.",
-   "E": "Fasiyal paralizi sefalik tetanozda görülür."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanozda yüz kaslarının sürekli kasılması ile oluşan alaycı gülümseme görünümü aşağıdakilerden hangisidir?",
+    "o": [
+      "Risus sardonicus",
+      "Opistotonus",
+      "Trismus",
+      "Disfaji",
+      "Fasiyal paralizi"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium tetani tarafından salgılanan tetanospazmin, yüz kaslarında sürekli ve istemsiz kasılmalara neden olarak \"alaycı gülümseme\" olarak tanımlanan risus sardonicus tablosunu oluşturur. Bu durum, yüz kaslarının motor nöronlar üzerindeki inhibitör sinyallerin kalkması sonucu sürekli uyarılmasıyla meydana gelir.",
+    "x": {
+      "B": "Opistotonus, boyun ve sırt kaslarının kasılmasıyla vücudun yay gibi gerilmesi durumudur, yüz kaslarıyla doğrudan ilişkili değildir.",
+      "C": "Trismus çene kaslarının kilitlenmesi olup yüz kaslarının gülümseme görünümü ile değil, ağzın açılamaması ile karakterizedir.",
+      "D": "Disfaji yutma güçlüğüdür, tetanozda görülebilen bir bulgu olsa da yüz kaslarındaki alaycı gülümseme görünümünü tanımlamaz.",
+      "E": "Fasiyal paralizi yüz kaslarının felç olmasıdır, tetanozda ise kaslar felç değil, sürekli kasılma halindedir."
+    },
+    "p": 16,
+    "hl": "Risus sardonicus; yüz kasların sürekli kasılması (alaycı gülümseme) Opistotonus; boyun ve sırt kaslarının kasılması ile karakterizedir.",
+    "akilda": "Tetanozda yüz kasları etkilenerek risus sardonicus (alaycı gülümseme) oluşur. Çene kaslarının tutulumu trismus, boyun ve sırt kaslarının tutulumu ise opistotonus olarak adlandırılır. Bu bulguların tamamı tetanospazmin etkisine bağlı gelişen spastik felç tablosunun birer parçasıdır.",
+    "trap": "Trismus ve risus sardonicus tetanozun yüz bölgesindeki bulgularıdır; trismus kilitlenmeyi, risus sardonicus ise alaycı gülümsemeyi ifade eder.",
+    "av": 1
   },
-  "p": 16,
-  "hl": "yüz kasların sürekli kasılması (alaycı gülümseme)",
-  "akilda": "Risus sardonicus = alaycı gülümseme."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanozda boyun ve sırt kaslarının kasılması ile karakterize bulgu aşağıdakilerden hangisidir?",
-  "o": [
-   "Trismus",
-   "Risus sardonicus",
-   "Terleme",
-   "Salya akıntısı",
-   "Opistotonus"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **opistotonusu** boyun ve sırt kaslarının kasılması ile karakterize bir bulgu olarak tanımlar.",
-  "x": {
-   "A": "Trismus çene kaslarını ilgilendirir.",
-   "B": "Risus sardonicus yüz kaslarının kasılmasıdır.",
-   "D": "Salya akıntısı erken bulgulardandır.",
-   "C": "Terleme otonomik bulgudur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanozda boyun ve sırt kaslarının kasılması ile karakterize bulgu aşağıdakilerden hangisidir?",
+    "o": [
+      "Trismus",
+      "Risus sardonicus",
+      "Terleme",
+      "Salya akıntısı",
+      "Opistotonus"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Opistotonus, tetanozda görülen şiddetli kas spazmlarının bir yansıması olarak boyun ve sırt kaslarının sürekli kasılması durumudur. Bu durum, tetanospazmin toksininin sinir sistemi üzerindeki inhibitör sinyalleri bloke etmesi sonucu ortaya çıkan generalize tetanoz tablosunun tipik bir bulgusudur.",
+    "x": {
+      "A": "Trismus, çene kaslarının felci ile karakterize olan ve tetanozda ilk ortaya çıkan bulgudur.",
+      "B": "Risus sardonicus, yüz kaslarının sürekli kasılması sonucu oluşan alaycı gülümseme görünümüdür.",
+      "C": "Terleme, tetanozda otonom sinir sistemi tutulumuna bağlı olarak görülen genel bir bulgudur.",
+      "D": "Salya akıntısı, hastalığın erken döneminde ortaya çıkan ve sinir sistemi etkilenimiyle ilişkili bir semptomdur."
+    },
+    "p": 16,
+    "hl": "Risus sardonicus; yüz kasların sürekli kasılması (alaycı gülümseme) Opistotonus; boyun ve sırt kaslarının kasılması ile karakterizedir.",
+    "akilda": "Tetanozda kas tutulumu lokalizasyona göre isimlendirilir. Trismus çene kaslarının felci ile en erken bulgudur. Risus sardonicus yüz kaslarının kasılması ile alaycı bir ifade yaratır. Opistotonus ise boyun ve sırt kaslarının kasılması ile karakterize olup generalize tablonun şiddetli bir göstergesidir.",
+    "trap": "Öğrenci, tetanozda görülen tüm kas spazmlarını birbirine karıştırabilir; trismus çene, risus sardonicus yüz, opistotonus ise gövde kaslarını etkiler.",
+    "av": 1
   },
-  "p": 16,
-  "hl": "boyun ve sırt kaslarının kasılması",
-  "akilda": "Opistotonus = boyun ve sırt kaslarının kasılması."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Primer enfeksiyonun göbek bağı kesim yerinden başlayıp generalize hale geldiği, 'yedinci gün hastalığı' olarak da bilinen tetanoz formu aşağıdakilerden hangisidir?",
-  "o": [
-   "Lokalize tetanoz",
-   "Sefalik tetanoz",
-   "Neonatal tetanoz",
-   "Kronik tetanoz",
-   "Generalize tetanoz"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **neonatal tetanozu (yedinci gün hastalığı)** göbek bağı kesim yerinden ilerleyip generalize olan form olarak tanımlar; tedavisiz mortalite %90.",
-  "x": {
-   "A": "Lokalize tetanoz yaralanma bölgesi ile sınırlıdır.",
-   "B": "Sefalik tetanoz baş bölgesinde görülür.",
-   "E": "Generalize tetanoz en yaygın tablodur ancak 'yedinci gün' adını almaz.",
-   "D": "Kronik tetanoz diye bir form slaytta yoktur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Primer enfeksiyonun göbek bağı kesim yerinden başlayıp generalize hale geldiği, 'yedinci gün hastalığı' olarak da bilinen tetanoz formu aşağıdakilerden hangisidir?",
+    "o": [
+      "Lokalize tetanoz",
+      "Sefalik tetanoz",
+      "Neonatal tetanoz",
+      "Kronik tetanoz",
+      "Generalize tetanoz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Neonatal tetanoz**, hijyenik olmayan koşullarda kesilen göbek bağı yoluyla bulaşan ve 'yedinci gün hastalığı' olarak bilinen bir formdur. Bu form, göbek bağı giriş yerinden başlayıp hızla generalize hale gelerek yenidoğanda kas zayıflığı ve emme güçlüğü ile kendini gösterir.",
+    "x": {
+      "A": "Lokalize tetanoz, bakterinin giriş yerinde sınırlı kalan genel bir tanımlamadır, yenidoğana özgü değildir.",
+      "B": "Sefalik tetanoz, baş bölgesindeki yaralanmalardan kaynaklanan ve yüz felci ile seyreden bir formdur.",
+      "D": "Kronik tetanoz, tıbbi literatürde tetanoz için kullanılan tanımlanmış bir klinik form değildir.",
+      "E": "Generalize tetanoz, en yaygın görülen klinik tablo olup belirli bir giriş yerine özgü değildir."
+    },
+    "p": 18,
+    "hl": "Neonatal tetanoz (yedinci gün hastalığı): Primer enf.",
+    "akilda": "Neonatal tetanoz: Göbek bağı giriş yeri, 'yedinci gün hastalığı', generalize forma ilerler. Sefalik tetanoz: Baş/kulak girişi, yüz felci, zayıf prognoz. Lokalize tetanoz: Giriş yeri ile sınırlı, iyi prognoz. Generalize tetanoz: En sık görülen, trismus ile başlayan yaygın form.",
+    "trap": "Öğrenci, generalize tetanozun en yaygın form olmasından dolayı her türlü tetanozu generalize sanabilir.",
+    "av": 1
   },
-  "p": 18,
-  "hl": "Neonatal tetanoz (yedinci gün hastalığı)",
-  "akilda": "Neonatal tetanoz = yedinci gün hastalığı; mortalite %90."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Primer enfeksiyonun baş kısmında ve özellikle kulaklarda görüldüğü, yüz felcine neden olan ve prognozu zayıf olan tetanoz formu aşağıdakilerden hangisidir?",
-  "o": [
-   "Lokalize tetanoz",
-   "Generalize tetanoz",
-   "Neonatal tetanoz",
-   "Sefalik tetanoz",
-   "Jeneralize nörotoksik tetanoz"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **sefalik tetanozun** baş kısmında ve kulaklarda görüldüğünü, yüz felcine neden olduğunu ve prognozunun zayıf olduğunu belirtir.",
-  "x": {
-   "A": "Lokalize tetanozun prognozu iyidir.",
-   "C": "Neonatal tetanoz göbek bağı ile ilişkilidir.",
-   "B": "Generalize tetanoz baş bölgesine özgü değildir.",
-   "E": "Böyle bir form adı slaytta yoktur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Primer enfeksiyonun baş kısmında ve özellikle kulaklarda görüldüğü, yüz felcine neden olan ve prognozu zayıf olan tetanoz formu aşağıdakilerden hangisidir?",
+    "o": [
+      "Lokalize tetanoz",
+      "Generalize tetanoz",
+      "Neonatal tetanoz",
+      "Sefalik tetanoz",
+      "Jeneralize nörotoksik tetanoz"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Sefalik tetanoz, primer enfeksiyonun baş bölgesinde ve özellikle kulaklarda yerleşmesiyle karakterize bir formdur. Bu klinik tabloda yüz felci gelişimi tipiktir ve sistemik yayılım riski nedeniyle prognozu zayıftır.",
+    "x": {
+      "A": "Lokalize tetanoz, bakterinin yerleştiği yaralanma bölgesi ile sınırlı kalır ve prognozu oldukça iyidir.",
+      "B": "Generalize tetanoz, en yaygın görülen klinik tablodur ve tüm vücudu etkileyen spazmlarla karakterizedir.",
+      "C": "Neonatal tetanoz, göbek bağı kesim yerinden giriş yapar ve yenidoğan dönemine özgü bir tablodur.",
+      "E": "Jeneralize nörotoksik tetanoz şeklinde bir klinik sınıflandırma literatürde tanımlanmamıştır."
+    },
+    "p": 18,
+    "hl": "Yüz felcine nedendir",
+    "akilda": "Sefalik tetanoz: Baş/kulak yerleşimli, yüz felci yapar, prognozu zayıftır. Lokalize tetanoz: Yaralanma bölgesi ile sınırlı, prognozu iyidir. Generalize tetanoz: En yaygın form, trismus ile başlar. Neonatal tetanoz: Göbek bağı kaynaklı, emme güçlüğü ile başlar.",
+    "trap": "Lokalize tetanoz ile sefalik tetanoz ikisi de sınırlı görünse de, sefalik formun prognozu zayıftır.",
+    "av": 1
   },
-  "p": 18,
-  "hl": "Yüz felcine nedendir",
-  "akilda": "Sefalik tetanoz: baş/kulak, yüz felci, prognoz zayıf."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium tetani enfeksiyonunun (tetanoz) tanısı ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Tanı esas olarak klinik görünümle konur, laboratuvar testleri yapılmaz",
-   "Kan kültürü altın standarttır",
-   "Serumda toksin kolayca saptanır",
-   "BOS incelemesi tanısaldır",
-   "Mikroskopi ve kültür yüksek duyarlıdır"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tetanozda **klinik görünümün tanı koydurduğunu ve laboratuvar testlerinin yapılmadığını** belirtir; mikroskopi, kültür ve antikor testleri duyarlı değildir.",
-  "x": {
-   "B": "Kan kültürü altın standart değildir.",
-   "C": "Toksin hızla motor nöronlara bağlandığı için saptanamaz.",
-   "D": "BOS normaldir, tanısal değildir.",
-   "E": "Mikroskopi ve kültür duyarlı değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium tetani enfeksiyonunun (tetanoz) tanısı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Tanı esas olarak klinik görünümle konur, laboratuvar testleri yapılmaz",
+      "Kan kültürü altın standarttır",
+      "Serumda toksin kolayca saptanır",
+      "BOS incelemesi tanısaldır",
+      "Mikroskopi ve kültür yüksek duyarlıdır"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanoz tanısı, hastanın tipik klinik bulguları üzerinden konulan bir **klinik tanıdır**. Hastalığın etkeni olan *Clostridium tetani* yavaş üreyen bir bakteri olduğu ve oksijenle temas ettiğinde hızla öldüğü için kültür yöntemleri düşük duyarlılığa sahiptir. Ayrıca toksin hızla sinir hücrelerine bağlandığı için laboratuvar testleri tanısal süreçte rutin olarak kullanılmaz.",
+    "x": {
+      "B": "Kan kültürü, bakteriyemi yapmadığı için C. tetani tanısında kullanılmaz ve tanısal değeri yoktur.",
+      "C": "Toksin hızla motor nöronlara bağlandığı için serumda saptanması mümkün değildir.",
+      "D": "Tetanozda merkezi sinir sistemi tutulumu olsa da BOS incelemesi normaldir, bu nedenle tanı koydurucu değildir.",
+      "E": "Mikroskopi ve kültür, bakterinin çevresel yaygınlığı ve düşük duyarlılıkları nedeniyle tanısal bir yöntem olarak tercih edilmez."
+    },
+    "p": 19,
+    "hl": "KLİNİK görünüm tanı koydurur.",
+    "akilda": "Tetanoz tanısı tamamen klinik bulgularla (trismus, risus sardonicus, opistotonus) konur. Laboratuvar testleri, kültür veya antikor taraması tanı koydurucu değildir. Hastanın duyusal sisteminin sağlam olması ve BOS bulgularının normal olması, diğer nörolojik hastalıkları dışlamak için önemlidir.",
+    "trap": "Öğrenci, enfeksiyon hastalıklarında laboratuvarın altın standart olduğu yanılgısıyla kültür veya toksin saptama şıklarına yönelebilir.",
+    "av": 1
   },
-  "p": 19,
-  "hl": "Laboratuvar testleri YAPILMAZ",
-  "akilda": "Tetanoz tanısı klinik; laboratuvar yapılmaz."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanoz tedavisinde kullanılan antibiyotik aşağıdakilerden hangisidir?",
-  "o": [
-   "Metronidazol",
-   "Vankomisin",
-   "Sefazolin",
-   "Aztreonam",
-   "Gentamisin"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tetanoz tedavisinde antibiyotik olarak **metronidazol** kullanıldığını belirtir (ayrıca debridman ve pasif immünizasyon).",
-  "x": {
-   "D": "Aztreonam anaeroplara etkisizdir.",
-   "B": "Vankomisin tetanoz tedavisinde belirtilmez.",
-   "C": "Sefazolin slaytta geçmez.",
-   "E": "Gentamisin anaeroplara etkisizdir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanoz tedavisinde kullanılan antibiyotik aşağıdakilerden hangisidir?",
+    "o": [
+      "Metronidazol",
+      "Vankomisin",
+      "Sefazolin",
+      "Aztreonam",
+      "Gentamisin"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt tetanoz tedavisinde antibiyotik olarak **metronidazol** kullanıldığını belirtir (ayrıca debridman ve pasif immünizasyon).",
+    "x": {
+      "D": "Aztreonam anaeroplara etkisizdir.",
+      "B": "Vankomisin tetanoz tedavisinde belirtilmez.",
+      "C": "Sefazolin slaytta geçmez.",
+      "E": "Gentamisin anaeroplara etkisizdir."
+    },
+    "p": 20,
+    "hl": "Antibiyotik kullanımı (metronidazol) Aşı: Hamilelikte aşılamalar yenidoğan tetanozunu azaltmıştır.",
+    "akilda": "Tetanozda antibiyotik = metronidazol."
   },
-  "p": 20,
-  "hl": "Antibiyotik kullanımı (metronidazol)",
-  "akilda": "Tetanozda antibiyotik = metronidazol."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Tetanoza karşı erişkinlerde rapel (hatırlatma) doz hangi aralıkla uygulanır (travma öyküsü yoksa)?",
-  "o": [
-   "Her yıl",
-   "Her 3 yılda bir",
-   "Yalnızca bir kez, rapel gerekmez",
-   "Her 20 yılda bir",
-   "Her 10 yılda bir"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt erişkine **her 10 yılda bir rapel doz** uygulandığını (travma öyküsü varsa 5 yıl) belirtir.",
-  "x": {
-   "A": "Yıllık rapel belirtilmez.",
-   "B": "3 yıl aralığı slaytta geçmez.",
-   "D": "20 yıl aralığı belirtilmez.",
-   "C": "Rapel gereklidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Tetanoza karşı erişkinlerde rapel (hatırlatma) doz hangi aralıkla uygulanır (travma öyküsü yoksa)?",
+    "o": [
+      "Her yıl",
+      "Her 3 yılda bir",
+      "Yalnızca bir kez, rapel gerekmez",
+      "Her 20 yılda bir",
+      "Her 10 yılda bir"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tetanoz aşısı, erişkinlerde bağışıklığı devam ettirmek amacıyla her 10 yılda bir rapel doz şeklinde uygulanmalıdır. Travma öyküsü varlığında ise bu süre daha kısa tutularak 5 yıla indirilmektedir.",
+    "x": {
+      "A": "Her yıl aşı uygulaması tetanoz için önerilen bir rutin değildir, gereksiz immünizasyona yol açar.",
+      "C": "Tetanoz bağışıklığı kalıcı değildir, bu nedenle rapel dozlar yaşam boyu gereklidir.",
+      "D": "20 yıllık aralıklar tetanoz antikor seviyelerinin düşmesine ve hastalığa karşı koruyuculuğun kaybolmasına neden olur.",
+      "B": "3 yıl aralığı slaytta geçmez."
+    },
+    "p": 20,
+    "hl": "Erişkine her 10 yılda bir rapel doz uyg (travma öyküsü varsa 5 yıl).",
+    "akilda": "Tetanoz aşısı erişkinlerde rutin olarak 10 yılda bir tekrarlanır. Travma öyküsü olan hastalarda ise son aşı üzerinden 5 yıl geçmişse rapel doz uygulanmalıdır. Hastalık immüniteyi uyarmadığı için iyileşen hastalar dahi aşılanmalıdır.",
+    "av": 1
   },
-  "p": 20,
-  "hl": "Erişkine her 10 yılda bir rapel doz",
-  "akilda": "Erişkin tetanoz rapeli: 10 yılda bir (travmada 5 yıl)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens sporlarının yerleşimi aşağıdakilerden hangisidir?",
-  "o": [
-   "Terminal",
-   "Subterminal",
-   "Lateral",
-   "Santral",
-   "Spor oluşturmaz"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.perfringens'in **subterminal sporlara** sahip olduğunu ve bunların anaerop-asidik ortamda vejetatif forma geçtiğini belirtir.",
-  "x": {
-   "A": "Terminal spor C.tetani özelliğidir.",
-   "D": "Santral spor belirtilmez.",
-   "C": "Lateral spor slaytta geçmez.",
-   "E": "Tüm Clostridium türleri sporludur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens sporlarının yerleşimi aşağıdakilerden hangisidir?",
+    "o": [
+      "Terminal",
+      "Subterminal",
+      "Lateral",
+      "Santral",
+      "Spor oluşturmaz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium perfringens türünde sporlar, bakterinin uç kısmına yakın ancak tam uçta olmayan subterminal bölgede yerleşir. Bu özellik, bakterinin mikroskobik tanısında ve tür ayrımında kullanılan karakteristik bir morfolojik bulgudur.",
+    "x": {
+      "A": "Terminal yerleşim, C. tetani'nin karakteristik spor özelliğidir ve davul tokmağı görünümü oluşturur.",
+      "C": "Lateral yerleşim, klostridyum türlerinde sporlar için tipik bir tanımlama değildir.",
+      "D": "Santral yerleşim, bazı diğer basil türlerinde görülebilen bir spor yerleşimidir.",
+      "E": "Clostridium türlerinin tamamı sporludur, bu nedenle spor oluşturmaz ifadesi yanlıştır."
+    },
+    "p": 22,
+    "hl": "Subterminal sporlar anaerop ve asidik ortamda açılarak vejetatif forma geçer.",
+    "akilda": "Klostridyum türlerinde spor yerleşimi tür ayrımında kritiktir. C. tetani'de sporlar terminal yerleşerek bakteriye davul tokmağı görünümü verir. C. perfringens'te ise sporlar subterminal yerleşimlidir. Her iki tür de anaerop koşullarda spor oluşturur.",
+    "trap": "C. tetani'nin terminal (davul tokmağı) sporları ile C. perfringens'in subterminal sporları sıklıkla karıştırılır.",
+    "av": 1
   },
-  "p": 22,
-  "hl": "Subterminal sporlar anaerop ve asidik ortamda",
-  "akilda": "C.perfringens: subterminal spor.",
-  "trap": "Subterminal = C.perfringens/C.botulinum; terminal = C.tetani."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Kanlı agarda çift hemoliz zonu yapması ile karakterize en olası Clostridium türü aşağıdakilerden hangisidir?",
-  "o": [
-   "Clostridioides difficile",
-   "Clostridium tetani",
-   "Clostridium septicum",
-   "Clostridium botulinum",
-   "Clostridium perfringens"
-  ],
-  "a": "E",
-  "src": "ÖSYM TUS Sonbahar 2026",
-  "tag": "tus",
-  "why": "Slayt C.perfringens'in önemli özelliği olarak **kanlı agarda çift hemoliz zon oluşumunu** belirtir; bu, ÖSYM tarafından da sorulmuştur.",
-  "x": {
-   "A": "C.difficile için çift hemoliz tanımlanmaz.",
-   "B": "C.tetani alfa hemoliz yapar.",
-   "D": "C.botulinum için belirtilmez.",
-   "C": "C.septicum için çift hemoliz tanımlanmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Kanlı agarda çift hemoliz zonu yapması ile karakterize en olası Clostridium türü aşağıdakilerden hangisidir?",
+    "o": [
+      "Clostridioides difficile",
+      "Clostridium tetani",
+      "Clostridium septicum",
+      "Clostridium botulinum",
+      "Clostridium perfringens"
+    ],
+    "a": "E",
+    "src": "ÖSYM TUS Sonbahar 2026",
+    "tag": "tus",
+    "why": "C. perfringens, kanlı agarda ürediğinde iki farklı hemoliz zonu oluşturmasıyla karakterizedir; iç zon tam hemolizi (alfa toksin/lesitinaz), dış zon ise parsiyel hemolizi temsil eder. Bu çift zonlu görünüm, bakterinin ürettiği farklı toksinlerin eritrositler üzerindeki eş zamanlı ve farklı yoğunluktaki yıkıcı etkilerinin bir sonucudur.",
+    "x": {
+      "A": "C. difficile genellikle çift hemoliz zonu oluşturmaz, farklı besiyerlerinde tanımlanır.",
+      "B": "C. tetani kanlı agarda alfa hemoliz yapar ancak çift zonlu tipik bir görünüm sergilemez.",
+      "C": "C. septicum hemolitiktir ancak çift zonlu görünüm C. perfringens için spesifiktir.",
+      "D": "C. botulinum türleri değişken hemolitik özellikler gösterir ancak çift zonlu görünüm ile özdeşleşmemiştir."
+    },
+    "p": 23,
+    "hl": "Kanlı agarda çift hemoliz zon oluşumu",
+    "akilda": "C. perfringens kanlı agarda çift hemoliz zonu oluşturmasıyla tanınır. İç zon, lesitinaz aktivitesi olan alfa toksinin neden olduğu tam hemolizdir. Bu özellik, laboratuvar tanısında C. perfringens'i diğer Clostridium türlerinden ayırmada kullanılan en önemli morfolojik ipuçlarından biridir.",
+    "trap": "C. tetani'nin de kanlı agarda hemoliz yapması (alfa hemoliz), öğrencinin çift zonlu görünümle karıştırmasına neden olabilir.",
+    "av": 1
   },
-  "p": 23,
-  "hl": "Kanlı agarda çift hemoliz zon oluşumu",
-  "akilda": "Çift hemoliz zonu = C.perfringens.",
-  "trap": "Çift hemoliz zonu + ters CAMP pozitif + stormy fermentasyon = C.perfringens."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens'in sütü pıhtılaştırma etkisine verilen isim aşağıdakilerden hangisidir?",
-  "o": [
-   "Satellitizm",
-   "Swarming",
-   "Stormy (fırtına) fermentasyon",
-   "Film tabaka oluşumu",
-   "Quellung reaksiyonu"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.perfringens'in **sütü pıhtılaştırma etkisini (stormy fermentasyon, fırtına etkisi)** önemli özelliklerinden biri olarak belirtir.",
-  "x": {
-   "A": "Satellitizm H.influenzae ile ilişkilidir.",
-   "B": "Swarming Proteus özelliğidir.",
-   "D": "Film tabaka oluşumu belirtilmez.",
-   "E": "Quellung kapsül şişme testidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens'in sütü pıhtılaştırma etkisine verilen isim aşağıdakilerden hangisidir?",
+    "o": [
+      "Satellitizm",
+      "Swarming",
+      "Stormy (fırtına) fermentasyon",
+      "Film tabaka oluşumu",
+      "Quellung reaksiyonu"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. perfringens, süt içeren besiyerlerinde laktozu hızla fermente ederek asit ve gaz üretir; bu durum sütün pıhtılaşmasına ve oluşan gazın pıhtıyı parçalamasına neden olur. Fırtına etkisi olarak adlandırılan bu olay, bakterinin yoğun karbonhidrat fermentasyonu ve gaz üretimi kapasitesinin bir göstergesidir.",
+    "x": {
+      "A": "Satellitizm, Haemophilus influenzae'nın S. aureus çevresinde büyümesidir.",
+      "B": "Swarming, Proteus türlerinin besiyeri yüzeyinde yayılma hareketidir.",
+      "D": "Film tabaka oluşumu C. tetani veya C. botulinum gibi türlerde görülebilen bir özelliktir.",
+      "E": "Quellung reaksiyonu, kapsül şişme testidir ve S. pneumoniae gibi bakterilerde kullanılır."
+    },
+    "p": 23,
+    "hl": "Sütü pıhtılaştırma etkisi (stormy fermentasyon, fırtına etkisi).",
+    "akilda": "C. perfringens sütlü besiyerinde fırtına etkisi (stormy fermentation) yapar. Bu durum, bakterinin laktozu fermente ederek gaz çıkarması ve pıhtıyı parçalamasıyla oluşur. Bu test, C. perfringens'in biyokimyasal özelliklerini ve gaz üretme yeteneğini göstermesi açısından oldukça tipik ve ayırt edicidir.",
+    "trap": "Swarming (yayılma) terimi ile fırtına etkisi (gaz oluşumu) arasındaki fark, hareketli bakterilerle karıştırılmasına yol açabilir.",
+    "av": 1
   },
-  "p": 23,
-  "hl": "Sütü pıhtılaştırma etkisi (stormy fermentasyon, fırtına etkisi)",
-  "akilda": "C.perfringens: stormy (fırtına) fermentasyon."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens'in ürettiği toksinlerden en önemlisi (A'dan E'ye serotiplemede başrol) aşağıdakilerden hangisidir?",
-  "o": [
-   "Beta toksin",
-   "Epsilon toksin",
-   "İota toksin",
-   "Alfa toksin",
-   "Enterotoksin"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt alfa, beta, epsilon ve iota toksinleri sayar ve **en önemlisinin alfa toksin** olduğunu belirtir.",
-  "x": {
-   "A": "Beta toksin nekrotizan enteritle ilişkilidir.",
-   "B": "Epsilon toksin mukoza geçirgenliğini artırır.",
-   "C": "İota toksin tip E tarafından üretilir.",
-   "E": "Enterotoksin besin zehirlenmesinde rol alır ama 'en önemli' olarak sayılmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens'in ürettiği toksinlerden en önemlisi (A'dan E'ye serotiplemede başrol) aşağıdakilerden hangisidir?",
+    "o": [
+      "Beta toksin",
+      "Epsilon toksin",
+      "İota toksin",
+      "Alfa toksin",
+      "Enterotoksin"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Alfa toksin**, C. perfringens'in tüm tipleri tarafından üretilen ve bakterinin virülansında merkezi rol oynayan bir **lesitinaz**dır (fosfolipaz C). Eritrosit, lökosit ve endotel hücrelerini parçalayarak miyonekroz, ağır hemoliz ve vasküler geçirgenlik artışına yol açar. Gazlı gangren kliniğinin temel sorumlusu olan bu toksin, bakterinin doku yıkıcı etkisinin ana belirleyicisidir.",
+    "x": {
+      "A": "Beta toksin, bazı serotiplerde bulunur ancak alfa toksin kadar evrensel ve temel virülans faktörü değildir.",
+      "B": "Epsilon toksin, Gİ mukoza geçirgenliğini artırır ancak alfa toksin kadar geniş doku yıkımından sorumlu değildir.",
+      "C": "İota toksin, sadece tip E tarafından üretilir ve alfa toksin gibi tüm tiplerde ortak değildir.",
+      "E": "Enterotoksin, besin zehirlenmesi ile ilişkilidir ancak sistemik doku yıkımında alfa toksin kadar kritik değildir."
+    },
+    "p": 25,
+    "hl": "Toksinlerden en önemlisi alfa toksin.",
+    "akilda": "Alfa toksin (lesitinaz), C. perfringens'in en önemli toksinidir. Tüm tipler (A-E) tarafından üretilir. Hücre zarlarındaki lesitini parçalayarak miyonekroz ve hemolize yol açar. Gazlı gangrenin temel patojenik faktörüdür. Diğer toksinler (beta, epsilon, iota) ise serotiplendirmede kullanılır ve daha sınırlı etkileri vardır.",
+    "trap": "Öğrenci, tüm toksinlerin (alfa, beta, epsilon, iota) listelendiği slaytları görünce hepsini eşit önemde sanabilir, ancak alfa toksin tüm tiplerde ortaktır.",
+    "av": 1
   },
-  "p": 25,
-  "hl": "Toksinlerden en önemlisi alfa toksin",
-  "akilda": "C.perfringens en önemli toksin = alfa toksin."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens alfa toksininin sahip olduğu enzim aktivitesi aşağıdakilerden hangisidir?",
-  "o": [
-   "Hiyalüronidaz",
-   "Koagülaz",
-   "Lesitinaz (fosfolipaz C)",
-   "Kollajenaz",
-   "Nöraminidaz"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt alfa toksinin **lesitinaz (fosfolipaz C)** aktivitesine sahip olduğunu ve pek çok hücre için toksik olduğunu belirtir.",
-  "x": {
-   "B": "Koagülaz stafilokok enzimidir.",
-   "A": "Hiyalüronidaz alfa toksin aktivitesi olarak sayılmaz.",
-   "D": "Kollajenaz slaytta alfa toksin aktivitesi değildir.",
-   "E": "Nöraminidaz belirtilmez."
-  },
-  "p": 26,
-  "hl": "Lesitinaz (fosfolipaz C, lesitinaz) aktivitesi",
-  "akilda": "Alfa toksin = lesitinaz (fosfolipaz C); Nagler ile saptanır.",
-  "trap": "Alfa toksin Nagler reaksiyonu ve yumurta sarısı agarda saptanır."
- }
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens alfa toksininin sahip olduğu enzim aktivitesi aşağıdakilerden hangisidir?",
+    "o": [
+      "Hiyalüronidaz",
+      "Koagülaz",
+      "Lesitinaz (fosfolipaz C)",
+      "Kollajenaz",
+      "Nöraminidaz"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. perfringens tarafından üretilen **alfa toksin**, **lesitinaz** (fosfolipaz C) aktivitesine sahip bir enzimdir. Bu enzim, hücre membranlarında bulunan lesitini parçalayarak hücre bütünlüğünü bozar ve yıkıma neden olur. Özellikle eritrosit, trombosit ve endotel hücreleri üzerindeki bu yıkıcı etkisi, gazlı gangrenin patogenezinde kritik bir rol oynar.",
+    "x": {
+      "A": "Hiyalüronidaz, bakterilerin doku içinde yayılmasını sağlayan bir enzimdir ancak alfa toksinin temel aktivitesi değildir.",
+      "B": "Koagülaz, Staphylococcus aureus için karakteristik bir enzimdir ve C. perfringens alfa toksininin temel aktivitesi değildir.",
+      "D": "Kollajenaz, doku yıkımına katkıda bulunsa da alfa toksinin tanımlayıcı enzimatik aktivitesi lesitinazdır.",
+      "E": "Nöraminidaz, bazı bakterilerde bulunan bir enzimdir ancak alfa toksinin temel biyokimyasal aktivitesi lesitinazdır."
+    },
+    "p": 26,
+    "hl": "Lesitinaz (fosfolipaz C, lesitinaz) aktivitesi ile pek çok hücre için toksiktir.",
+    "akilda": "Alfa toksin, C. perfringens'in en önemli virülans faktörüdür ve lesitinaz (fosfolipaz C) aktivitesi gösterir. Bu enzim, hücre membranlarını parçalayarak hemoliz ve miyonekroz yapar. Nagler reaksiyonu ile varlığı saptanabilir.",
+    "trap": "Öğrenci, bakterinin doku yıkımı yaptığını bildiği için kollajenaz gibi diğer doku yıkıcı enzimlerle lesitinazı karıştırabilir.",
+    "av": 1
+  }
 ]

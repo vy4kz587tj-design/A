@@ -14,15 +14,16 @@
     "src": "Komite slaytı",
     "tag": "slayt",
     "why": "Her ikisi de bu nedenle beta-laktam antibiyotiklere dirençlidir.",
-    "p": 2,
-    "hl": " Chlamydia ve Mycoplasma cinslerinin:",
+    "p": 6,
+    "hl": "ANCAK: 1. Gram-negatif bakterilere benzer iç ve dış membran varlığı nedeni ile sert bir hücre duvarına sahip.",
     "akilda": " Chlamydia ve Mycoplasma cinslerinin:",
     "x": {
-      "A": "Mycoplasma'da dış membran yoktur, sterol içeren esnek bir hücre zarına sahiptirler.",
-      "B": "Mikolik asit Chlamydia'da değil, Mycobacterium türlerinin hücre duvarında bulunur.",
-      "C": "Chlamydia ve Mycoplasma Gram-pozitif değil, sırasıyla Gram-negatif benzeri yapıya veya hiç duvara sahip değildir.",
-      "E": "Chlamydia'da peptidoglikan tabakası farklı yapıdadır ve kalın peptidoglikan yalnızca tipik Gram-pozitif bakterilere aittir."
-    }
+      "A": "Mycoplasma'da hücre duvarı bulunmadığı için dış membran yapısı da yoktur.",
+      "B": "Chlamydia'da mikolik asit bulunmaz, bu özellik Mycobacterium türlerine aittir.",
+      "C": "İkisi de Gram boyama yöntemiyle klasik şekilde tanımlanamaz, Gram-pozitif değillerdir.",
+      "E": "Chlamydia'da peptidoglikan yok denecek kadar azdır, Mycoplasma'da ise hiç yoktur."
+    },
+    "trap": "Öğrenci, ikisinin de klasik boyanmaması nedeniyle benzer olduğunu düşünebilir ancak yapısal olarak biri dış membranlı, diğeri tamamen duvarsızdır."
   },
   {
     "deck": "mb_chlamydia",
@@ -38,16 +39,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "**Mycoplasma** kendi kendine çoğalabilen en küçük bakteridir.",
-    "p": 2,
-    "hl": " Chlamydia ve Mycoplasma cinslerinin:",
-    "akilda": " Chlamydia ve Mycoplasma cinslerinin:",
+    "why": "Chlamydia, enerji metabolizması için konak hücreye **bağımlı** olduğundan **zorunlu hücre içi** parazitidir ve hücresiz besiyerinde üreyemez. Mycoplasma ise kendi başına yaşayabilen ve **yapay hücre içermeyen besiyerlerinde** üreyebilen bakterilerdir. Bu fark, her iki mikroorganizmanın laboratuvar izolasyon yöntemlerini ve tanısal yaklaşımlarını birbirinden keskin bir şekilde ayırır.",
+    "p": 5,
+    "hl": "Klamidya cinsi bakteriler: Ökaryot hc.lerin zorunlu HÜCRE İÇİ paraziti.",
+    "akilda": "Chlamydia: Zorunlu hücre içi, EC/RC döngüsü, hücre kültüründe üretilir. Mycoplasma: Hücre dışı yaşayabilir, hücresiz besiyerinde ürer, sterol gereksinimi vardır. Tanıda Chlamydia için hücre kültürü veya PCR, Mycoplasma için özel besiyerleri veya PCR kullanılır.",
     "x": {
-      "A": "Chlamydia hücresiz besiyerinde üremez ancak Mycoplasma uygun yapay besiyerlerinde üreyebilir.",
-      "B": "Mycoplasma zorunlu hücre içi değil, hücre dışı ortamlarda üreyebilen fakültatif anaerob veya aerobe bakterilerdir.",
-      "D": "Chlamydia zorunlu hücre içi parazittir ve standart hücresiz laboratuvar besiyerlerinde çoğalamaz.",
-      "E": "Mycoplasma hücre kültürü zorunlu olmadan özel zenginleştirilmiş agar besiyerlerinde üretilebilir."
-    }
+      "A": "Mycoplasma hücresiz besiyerinde üreyebilir, sadece Chlamydia hücre kültürüne ihtiyaç duyar.",
+      "B": "Mycoplasma zorunlu hücre içi değildir, aksine serbest yaşayabilen bir bakteridir.",
+      "D": "Chlamydia hücresiz besiyerinde üreyemez, sadece Mycoplasma bu yeteneğe sahiptir.",
+      "E": "Sadece Chlamydia hücre kültüründe üretilebilir, Mycoplasma için özel besiyerleri kullanılır."
+    },
+    "trap": "İkisi de küçük bakteri kategorisinde değerlendirildiği için zorunlu hücre içi oldukları yanılgısı oluşabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -63,16 +66,17 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Ayrıca C. **trachomatis** sülfonamidlere duyarlıdır ve plazmid DNA taşır.",
+    "why": "C. trachomatis, inklüzyon cisimciği içerisinde **glikojen** biriktiren ve bu nedenle **iyot ile boyanma** özelliği gösteren tek klamidya türüdür. Bu özellik, laboratuvar tanısında tür ayrımı için kullanılan önemli bir morfolojik belirteçtir. Diğer klamidya türleri olan C. pneumoniae ve C. psittaci bu glikojen birikimini göstermez ve iyot ile boyanmazlar.",
     "p": 4,
     "hl": "(trachomatis, trachoma= pürtüklü).",
     "akilda": "(trachomatis, trachoma= pürtüklü).",
     "x": {
-      "A": "C. pneumoniae inklüzyonlarında glikozaminoglikan veya iyotla boyanan glikojen bulunuşu negatif özelliktedir.",
-      "B": "İyot ile boyanma özelliği türler arasında farklılık gösterir, yalnızca C. trachomatis glikojen içerir.",
-      "C": "C. psittaci inklüzyon cisimcikleri iyot ile boyanan glikojen içermez, bu özellik trachomatis'e aittir.",
-      "E": "C. trachomatis türüne ait inklüzyonlar iyot ile boyanarak mikroskop altında pozitif sonuç verir."
-    }
+      "A": "C. pneumoniae inklüzyonları glikojen içermez ve iyot ile boyanmaz.",
+      "B": "Sadece C. trachomatis bu özelliği gösterir, diğerleri negatif sonuç verir.",
+      "C": "C. psittaci inklüzyonları glikojen içermez, bu nedenle iyot ile boyanma özelliği yoktur.",
+      "E": "C. trachomatis türünde glikojen birikimi ve iyot boyanması pozitiftir."
+    },
+    "trap": "Öğrenci, tüm klamidyaların benzer inklüzyon yapısına sahip olduğunu düşünerek hepsinin aynı boyanma özelliğini gösterdiğini sanabilir."
   },
   {
     "deck": "mb_chlamydia",
@@ -88,16 +92,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "C. trachomatis ve C. psittaci plazmid DNA taşır.",
-    "p": 4,
-    "hl": " 2. C. pneumoniae (Chlamydophila",
-    "akilda": " 2. C. pneumoniae (Chlamydophila",
+    "why": "C. pneumoniae, diğer klamidya türlerinden farklı olarak **plazmid DNA** içermeyen bir türdür. Bu genetik özellik, C. trachomatis ve C. psittaci'den ayrılmasında kullanılan temel moleküler farklardan biridir. Plazmid varlığı, klamidya türlerinin patojenite ve biyolojik özelliklerini belirleyen önemli bir genetik unsurdur.",
+    "p": 24,
+    "hl": "C. pneumoniae C. psittaci Primer insan patojeni TWAR Bronşit, pnömoni, Pnömoni (psittakoz) okülogenital hastalık, süt sinüzit, farenjit, kalp- çocuğu (infant) pnömonisi damar hastalıkları (?) Yuvarlak, dar periplazmik Armut şk.de ve geniş Yuvarlak, dar aralık Tek, yuvarlak inklüzyon Çoklu uniform inklüzyon Hayır Hayır",
+    "akilda": "C. trachomatis ve C. psittaci: Plazmid DNA içerir. C. pneumoniae: Plazmid DNA içermez. Bu genetik ayrım, türlerin tanımlanmasında ve moleküler testlerin geliştirilmesinde kritik bir rol oynar.",
     "x": {
-      "A": "C. psittaci türünde plazmid DNA mevcuttur ve bu tür klamidyaların karakteristik genetik özelliklerinden biridir.",
-      "C": "C. trachomatis türü plazmid DNA içerir ve bu yapı türün tanımlanmasında kullanılan önemli bir genetik göstergedir.",
-      "D": "C. pneumoniae türü, plazmid DNA içermeyen nadir klamidya türleri arasında yer almaktadır.",
-      "E": "C. trachomatis ve C. psittaci türlerinin genetik yapısında plazmid DNA bulunmaktadır."
-    }
+      "A": "C. psittaci plazmid DNA içerir, bu nedenle cevap olamaz.",
+      "C": "C. trachomatis plazmid DNA içerir ve bu onun karakteristik özelliğidir.",
+      "D": "C. pneumoniae türünde plazmid DNA bulunmaz.",
+      "E": "C. trachomatis ve C. psittaci plazmid DNA içerir."
+    },
+    "trap": "Öğrenci, tüm klamidya türlerinin benzer genetik yapıya sahip olduğunu düşünerek hepsinde plazmid olduğunu varsayabilir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -118,10 +124,10 @@
     "hl": " 1. Chlamydia trachomatis: Yalnız insanda",
     "akilda": " 1. Chlamydia trachomatis: Yalnız insanda",
     "x": {
-      "A": "C. trachomatis türü sülfonamitlere duyarlılık gösteren bir bakteri olup, bu özellik türün tedavisinde önemli bir yer tutar.",
-      "C": "Sülfonamitlere duyarlılık sadece C. trachomatis türüne özgüdür, diğer klamidya türleri bu antibiyotik grubuna dirençlidir.",
-      "D": "C. psittaci sülfonamitlere karşı doğal direnç gösteren bir türdür, bu duyarlılık sadece C. trachomatis için geçerlidir.",
-      "E": "C. pneumoniae sülfonamitlere duyarlı değildir; bu antibiyotik grubu yalnızca C. trachomatis enfeksiyonlarında etkili sonuç vermektedir."
+      "A": "C. trachomatis sülfonamitlere duyarlıdır, bu nedenle bu ifade yanlıştır.",
+      "C": "Sadece C. trachomatis duyarlıdır, diğer türler dirençlidir.",
+      "D": "C. psittaci sülfonamitlere duyarlı değildir, dirençli bir türdür.",
+      "E": "C. pneumoniae sülfonamitlere karşı doğal direnç gösterir."
     }
   },
   {
@@ -138,16 +144,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "C. trachomatis yalnız insanda, C. psittaci kuşlarla ilgili ve nadiren insanda görülür.",
+    "why": "C. muridarum, Chlamydia cinsine ait bir tür olmasına rağmen insanlarda enfeksiyon oluşturmaz. Bu tür daha çok fare gibi kemirgenlerde hastalık etkeni olarak tanımlanmıştır. İnsan patojeni olan C. trachomatis, C. pneumoniae ve C. psittaci türlerinden bu temel özelliği ile ayrılır.",
     "p": 4,
-    "hl": " 4. C. muridarum: İnsanda enf. yapmaz.",
-    "akilda": " 4. C. muridarum: İnsanda enf. yapmaz.",
+    "hl": "4. C. muridarum: İnsanda enf.",
+    "akilda": "Chlamydia türleri arasında C. trachomatis ve C. pneumoniae primer insan patojenleridir. C. psittaci zoonotik karakterli olup kuşlardan insanlara geçer. C. muridarum ise insanda hastalık yapmayan, kemirgen patojeni bir türdür.",
     "x": {
-      "B": "C. muridarum türü sadece hayvanlarda hastalık oluşturabilen bir klamidya türü olup insanlarda enfeksiyon yapmaz.",
-      "C": "C. pneumoniae insanlarda solunum yolu enfeksiyonlarına ve pnömoniye neden olan patojen bir klamidya türüdür.",
-      "D": "C. trachomatis insanlara özgü bir patojendir ve konjonktivit gibi çeşitli hastalıklara yol açan en yaygın türdür.",
-      "E": "C. psittaci kuşlardan insanlara bulaşabilen zoonotik bir patojen olup nadiren de olsa insanlarda enfeksiyon oluşturabilir."
-    }
+      "B": "C. trachomatis, C. pneumoniae ve C. psittaci türleri insanlarda çeşitli hastalıklara yol açan patojenlerdir.",
+      "C": "C. pneumoniae insanlarda pnömoni, bronşit ve farenjit gibi solunum yolu enfeksiyonlarına neden olan bir patojendir.",
+      "D": "C. trachomatis insanlarda trahom, okülo-genital enfeksiyonlar ve LGV gibi hastalıklara yol açan primer insan patojenidir.",
+      "E": "C. psittaci kuşlardan insanlara bulaşabilen ve psittakoz adı verilen pnömoni tablosuna neden olan bir etkendir."
+    },
+    "trap": "Öğrenci, tüm Chlamydia türlerinin insan patojeni olduğunu varsayarak 'Hepsi yapar' şıkkına yönelebilir; ancak C. muridarum istisnadır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -163,16 +171,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "C. trachomatis yalnız insanda hastalık yapar.",
+    "why": "Trachoma kelimesi Yunanca kökenli olup 'pürtüklü' anlamına gelmektedir. C. trachomatis enfeksiyonu sonucu gözde oluşan konjonktival foliküllerin pürtüklü görünümü nedeniyle bu hastalık 'trahom' olarak adlandırılmıştır. Bu isim, hastalığın karakteristik klinik görünümünü yansıtan temel bir terimdir.",
     "p": 4,
-    "hl": "(trachomatis, trachoma= pürtüklü).",
-    "akilda": "(trachomatis, trachoma= pürtüklü).",
+    "hl": "Chlamydiceae ailesine ait Chlamydia cinsinin klinik önemi olan dört türü: 1. Chlamydia trachomatis: Yalnız insanda (trachomatis, trachoma= pürtüklü).",
+    "akilda": "Chlamydia trachomatis, adını trahom hastalığının gözde oluşturduğu pürtüklü konjonktival görünümden alır. Bu tür, insanlarda oküler ve genital enfeksiyonların en sık nedenidir. Trachoma terimi hastalığın klinik karakterini, yani pürtüklü yapısını tanımlar.",
     "x": {
-      "A": "Trachoma kelimesi etimolojik olarak pürtüklü anlamına gelir ve gözdeki karakteristik doku bozukluğunu tanımlamak için kullanılır.",
-      "C": "Trachoma pürtüklü demektir; körlük, hastalığın tedavi edilmemesi sonucu gelişen sekonder bir klinik komplikasyondur.",
-      "D": "Trachoma pürtüklü yüzey anlamına gelir, bakterinin morfolojisi veya üreme şekliyle ilgili dallanma özelliği bulunmaz.",
-      "E": "Trachoma pürtüklü anlamına gelir; yuvarlak ifadesi bakterinin kokoidal morfolojisini tanımlamak için kullanılabilir ancak ismin anlamı değildir."
-    }
+      "A": "Sarı ifadesi C. trachomatis veya trahom hastalığı ile ilişkili bir tanımlama veya etimolojik anlam değildir.",
+      "D": "Dallanan ifadesi Chlamydia morfolojisi veya hastalık isimlendirmesi ile ilgili herhangi bir anlam taşımamaktadır.",
+      "E": "Yuvarlak ifadesi Chlamydia türlerinin temel morfolojik şekli olan elementer cisimcik yapısını tanımlar, trahom isminin anlamı değildir.",
+      "C": "Trachoma pürtüklü demektir; körlük, hastalığın tedavi edilmemesi sonucu gelişen sekonder bir klinik komplikasyondur."
+    },
+    "trap": "Öğrenci, trahomun körlüğe neden olan bir hastalık olduğunu bildiği için 'Kör' şıkkına yönelebilir; ancak terimin kökeni fiziksel görünümdür.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -188,16 +198,18 @@
     "a": "D",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Biyovarlar MOMP'taki antijenik farklılıklara göre ayrılır.",
-    "p": 4,
-    "hl": "(trachomatis, trachoma= pürtüklü).",
-    "akilda": "(trachomatis, trachoma= pürtüklü).",
+    "why": "C. trachomatis türü, majör dış zar proteini (MOMP) üzerindeki antijenik farklılıklara göre 19 farklı serotipe ayrılmaktadır. Bu serotipler, A'dan K'ye kadar olan trahom biyovarı ve L1-L3 arasındaki LGV biyovarı olarak sınıflandırılır. Bu antijenik çeşitlilik, farklı klinik tabloların ortaya çıkmasında ve serolojik tanı yöntemlerinde oldukça önemli bir rol oynar.",
+    "p": 11,
+    "hl": "Biyovarlar MOMP’taki antijenik farklılıklara göre 19 serotipe ayrılır: A, B, Ba, C, D, Da, E, F, G, Ga, H, I, Ia, J, K, L1, L2, L2a ve L3.",
+    "akilda": "C. trachomatis üç biyovara ayrılır: Trahom, LGV ve fare pnömoni. Bu biyovarlar, MOMP proteinindeki antijenik farklılıklar temelinde toplam 19 serotipe (A-K ve L1-L3) ayrılır. Serotiplerin belirlenmesi, hastalığın klinik seyri ve epidemiyolojik takibi açısından büyük önem taşır.",
     "x": {
-      "A": "C. trachomatis, neden olduğu farklı klinik tablolara göre toplam 19 farklı serotip ile sınıflandırılmaktadır.",
-      "B": "3 sayısı klamidya türlerinin klinik önemi olan ana gruplarını değil, tür çeşitliliğini yansıtan bir değer değildir.",
-      "C": "C. trachomatis türünün serolojik çeşitliliği 10 değil, klinik ve genetik özelliklerine göre 19 ayrı serotipi içermektedir.",
-      "E": "C. trachomatis 25 değil 19 serotipe ayrılır; bu serotipler farklı hastalıkların etkeni olarak tanımlanmıştır."
-    }
+      "A": "15 sayısı C. trachomatis serotip sayısını yansıtmaz; güncel slayt verilerine göre toplam 19 serotip tanımlanmıştır.",
+      "B": "3 sayısı türün biyovar sayısını ifade eder; bunlar trahom, LGV ve fare pnömoni biyovarlarıdır.",
+      "C": "10 sayısı C. trachomatis serotiplerini veya biyovarlarını tanımlamak için kullanılan doğru bir rakamsal değer değildir.",
+      "E": "25 sayısı C. trachomatis serotip sayısı ile uyumlu değildir; serotip sayısı toplamda 19 olarak belirlenmiştir."
+    },
+    "trap": "Öğrenci biyovar sayısı olan 3 ile serotip sayısı olan 19'u karıştırabilir; biyovarların alt grupları serotiplerdir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -213,16 +225,18 @@
     "a": "C",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Kümes hayvanları dahil yabani ve evcil kuşlarla taşınır.",
-    "p": 4,
-    "hl": " 3. C. psittaci (Chlamydophila psittaci):",
-    "akilda": " 3. C. psittaci (Chlamydophila psittaci):",
+    "why": "Psittakoz, Chlamydia psittaci bakterisinin neden olduğu zoonotik bir enfeksiyondur. Bu hastalık genellikle enfekte kuşların (özellikle papağan gibi psittasin kuşlar) dışkı veya solunum salgılarıyla temas veya inhalasyon yoluyla insanlara bulaşır. Hastalık klinik olarak pnömoni tablosu ile seyreder ve C. psittaci türünün en karakteristik klinik yansımasıdır.",
+    "p": 28,
+    "hl": "C.psittaci: Kuşlar ve bazen insanda psittakoz etkeni.",
+    "akilda": "Psittakoz, Chlamydia psittaci kaynaklı bir zoonozdur. Bulaşma, enfekte kuşların salgılarıyla temas veya solunum yoluyla gerçekleşir. C. pneumoniae solunum yolu enfeksiyonu yapsa da psittakoz etkeni değildir. C. trachomatis ise trahom ve genital enfeksiyonlarla özdeşleşmiştir.",
     "x": {
-      "A": "Pnömoni etkeni olan C. pneumoniae solunum yolu enfeksiyonlarına neden olur, psittakoz etkeni kuş kaynaklı psittaci türüdür.",
-      "B": "C. trachomatis daha çok ürogenital ve oküler enfeksiyonların etkenidir; psittakoz ise papağan kaynaklı psittaci türüne aittir.",
-      "D": "M. pneumoniae bir mikoplazma türü olup atipik pnömoni etkenidir, psittakoz hastalığı klamidya türlerinden kaynaklanır.",
-      "E": "U. urealyticum ürogenital sistem enfeksiyonları ile ilişkilidir, psittakoz hastalığının etkeni ise Chlamydia psittaci bakterisidir."
-    }
+      "A": "C. pneumoniae insanlarda solunum yolu enfeksiyonlarına neden olur ancak psittakozun etkeni değildir.",
+      "B": "C. trachomatis trahom ve okülo-genital enfeksiyonların etkenidir, psittakoz ile ilişkili değildir.",
+      "D": "Mycoplasma pneumoniae atipik pnömoni etkenidir ancak Chlamydia ailesinden değildir ve psittakozun etkeni değildir.",
+      "E": "Ureaplasma urealyticum ürogenital sistem enfeksiyonları ile ilişkili bir bakteridir, psittakoz ile ilgisi yoktur."
+    },
+    "trap": "Öğrenci, C. pneumoniae isminde pnömoni geçtiği için onu psittakoz etkeni sanabilir; ancak psittakoz kuşlarla ilişkili C. psittaci enfeksiyonudur.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -238,16 +252,18 @@
     "a": "E",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Bazen insanda da patojendir.",
-    "p": 4,
-    "hl": " 3. C. psittaci (Chlamydophila psittaci):",
-    "akilda": " 3. C. psittaci (Chlamydophila psittaci):",
+    "why": "Chlamydia psittaci, primer olarak kuşlar ve diğer hayvanlarda enfeksiyon oluşturan bir türdür. İnsanlara nadiren bulaşarak psittakoz hastalığına yol açar. Buna karşılık C. trachomatis ve C. pneumoniae primer olarak insan patojenleridir ve enfeksiyon döngüleri insan popülasyonu içerisinde devam eder.",
+    "p": 24,
+    "hl": "C. pneumoniae C. psittaci Primer insan patojeni TWAR Bronşit, pnömoni, Pnömoni (psittakoz) okülogenital hastalık, süt sinüzit, farenjit, kalp- çocuğu (infant) pnömonisi damar hastalıkları (?) Yuvarlak, dar periplazmik Armut şk.de ve geniş Yuvarlak, dar aralık Tek, yuvarlak inklüzyon Çoklu uniform inklüzyon Hayır Hayır",
+    "akilda": "C. trachomatis ve C. pneumoniae primer insan patojenleridir. C. psittaci ise primer olarak hayvan (özellikle kuş) patojenidir, insanlara tesadüfen bulaşır. C. muridarum ise fare patojenidir. Chlamydia türlerinin konakçı spesifitesi tanı ve epidemiyolojide ayırıcıdır.",
     "x": {
-      "A": "C. trachomatis sadece insanları enfekte eden ve insandan insana bulaşan bir klamidya türüdür.",
-      "B": "C. muridarum hayvan patojeni olmasına rağmen primer olarak kuşlarla ilişkili olan psittaci türü kadar ön planda değildir.",
-      "C": "C. psittaci türü primer olarak kuşlar gibi hayvanlarda enfeksiyon yapan ve zoonotik karakter taşıyan bir patojendir.",
-      "D": "C. pneumoniae türü insanlarda pnömoni ilişkili enfeksiyonlara neden olan, insanlara özgü bir klamidya türüdür."
-    }
+      "A": "C. trachomatis primer olarak insan patojenidir; insan-insan bulaşı ile yayılır.",
+      "B": "C. muridarum kemirgen patojenidir ancak tablo C. psittaci'yi primer hayvan patojeni olarak net şekilde ayırmıştır.",
+      "C": "C. psittaci primer hayvan patojeni olduğu için Hiçbiri şıkkı yanlıştır.",
+      "D": "C. pneumoniae primer olarak insan patojenidir ve solunum yoluyla insandan insana bulaşır."
+    },
+    "trap": "Öğrenci C. muridarum'un da hayvan patojeni olduğunu düşünebilir ancak tablo C. psittaci'yi primer olarak hayvan patojeni şeklinde vurgulamıştır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -263,16 +279,18 @@
     "a": "B",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "C. trachomatis, C. pneumoniae, C. psittaci ve C. muridarum.",
+    "why": "Chlamydia cinsinin klinik önemi olan dört türü bulunmaktadır. Bunlar **Chlamydia trachomatis**, **Chlamydia pneumoniae**, **Chlamydia psittaci** ve **Chlamydia muridarum** olarak sınıflandırılır. Bu türlerin her biri farklı konakçı spesifitesi ve klinik tablo ile karakterizedir; C. trachomatis ve C. pneumoniae insan patojeni iken, C. psittaci zoonotik bir etken, C. muridarum ise insanlarda hastalık yapmayan bir türdür.",
     "p": 4,
-    "hl": "cinsinin klinik önemi olan dört türü:",
-    "akilda": "cinsinin klinik önemi olan dört türü:",
+    "hl": "Chlamydiceae ailesine ait Chlamydia cinsinin klinik önemi olan dört türü: 1. Chlamydia trachomatis: Yalnız insanda (trachomatis, trachoma= pürtüklü).",
+    "akilda": "Chlamydia cinsinin klinik önemi olan dört türü vardır: C. trachomatis (insan patojeni), C. pneumoniae (insan patojeni), C. psittaci (zoonotik/kuş) ve C. muridarum (insanda enfeksiyon yapmaz). Bu türler konakçı ve hastalık spektrumlarına göre birbirinden ayrılır. Sınıflandırma, klinik ve mikrobiyolojik özelliklere dayanır.",
     "x": {
-      "A": "Klamidya cinsinin insan sağlığı açısından klinik öneme sahip olan toplam dört farklı türü bulunmaktadır.",
-      "C": "Klinik önemi olan dört tür vardır; on sayısı klamidya cinsi içindeki tür çeşitliliğini yansıtmamaktadır.",
-      "D": "Klamidya cinsinde trachomatis, pneumoniae, psittaci ve muridarum olmak üzere klinik önemi kabul edilmiş dört tür yer alır.",
-      "E": "Cinsin klinik önemi olan tür sayısı altı değil, dört olarak tanımlanmıştır; bunlar trachomatis, pneumoniae, psittaci ve muridarumdur."
-    }
+      "A": "İki tür değil, klinik önemi olan dört tür tanımlanmıştır.",
+      "C": "On tür ifadesi yanlıştır, klinik olarak tanımlanan dört ana tür mevcuttur.",
+      "D": "Tek bir tür değil, dört farklı tür klinik süreçlerde yer almaktadır.",
+      "E": "Altı tür ifadesi, ailenin tamamı veya diğer cinslerle karıştırılmış olabilir; klinik önemi olan dört türdür."
+    },
+    "trap": "Öğrenci, Chlamydia türlerinin çeşitliliğini diğer bakteriyel ailelerle karıştırabilir; Chlamydiaceae ailesi içinde klinik önemi olan dört tür olduğunu unutmamalıdır.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",
@@ -288,16 +306,18 @@
     "a": "A",
     "src": "Komite slaytı",
     "tag": "slayt",
-    "why": "Ökaryot hücrelerin zorunlu hücre içi parazitidir; morfolojisi küçük, hareketsiz kokoidaldir.",
+    "why": "Chlamydia cinsi bakterilerin en ayırt edici mikrobiyolojik özelliği, enfekte ettikleri konak hücre içerisinde **inklüzyon cisimcikleri** oluşturmalarıdır. Bu yapı, bakterinin hücre içi yaşam döngüsünün bir parçası olarak gelişir ve tanısal açıdan oldukça değerlidir. Diğer bakterilerden farklı olarak, bu inklüzyonlar klamidyaların hücre içi replikasyonunun görsel bir göstergesidir.",
     "p": 5,
-    "hl": " Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri.",
-    "akilda": " Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri.",
+    "hl": "Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri.",
+    "akilda": "Chlamydia cinsi zorunlu hücre içi parazitidir, hareketsizdir ve inklüzyon cisimciği oluşturur. Mycoplasma ile karıştırılmamalıdır; Mycoplasma'da hücre duvarı yoktur ve sterol içerir. Klamidyalar ATP için konak hücreye bağımlıdır. İnklüzyon cisimciği, klamidya enfeksiyonlarının sitolojik ve mikroskobik tanısında temel bir bulgudur.",
     "x": {
-      "B": "Chlamydia türleri Gram-negatif bakterilere benzer şekilde sert bir hücre duvarına ve iç-dış membrana sahiptir.",
-      "C": "Chlamydia cinsi bakteriler morfolojik olarak küçük ve hareketsiz kokoidal yapıda mikroorganizmalardır.",
-      "D": "Chlamydia metabolik olarak aktif üreme döngüsüne sahiptir ancak klasik anlamda endospor oluşturmazlar.",
-      "E": "Sterol içermesi Chlamydia'nın değil, hücre zarlarında sterol bulunduran Mycoplasma cinsinin özelliğidir."
-    }
+      "B": "Klamidyalar hücre duvarına sahiptir, hücre duvarı yoktur ifadesi yanlıştır.",
+      "C": "Klamidyalar hareketsiz kokoidal bakterilerdir, hareketli değildirler.",
+      "D": "Klamidyalar spor oluşturmazlar, yaşam döngüleri elementer ve retiküler cisimcik formları arasındadır.",
+      "E": "Klamidyalar sterol içermezler, sterol içeren bakteriler Mycoplasma cinsidir."
+    },
+    "trap": "Öğrenci, Mycoplasma ile karıştırıp hücre duvarı yoktur veya sterol içerir şıklarına yönelebilir; ancak klamidyaların en karakteristik özelliği inklüzyon cisimciğidir.",
+    "av": 1
   },
   {
     "deck": "mb_chlamydia",

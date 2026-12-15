@@ -1,732 +1,776 @@
 [
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens beta toksini öncelikli olarak hangi klinik tabloya yol açar?",
-  "o": [
-   "Gazlı gangren",
-   "Pseudomembranöz kolit",
-   "Besin zehirlenmesi",
-   "Nekrotizan enterit",
-   "Tetanoz"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt beta toksinin bağırsak hareketinin yavaşlaması ve mukoza kaybı ile **nekrotizan enterit** yaptığını belirtir.",
-  "x": {
-   "A": "Gazlı gangrenden esas alfa toksin sorumludur.",
-   "C": "Besin zehirlenmesinden enterotoksin sorumludur.",
-   "B": "Pseudomembranöz kolit C.difficile ile ilişkilidir.",
-   "E": "Tetanoz C.tetani enfeksiyonudur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens beta toksini öncelikli olarak hangi klinik tabloya yol açar?",
+    "o": [
+      "Gazlı gangren",
+      "Pseudomembranöz kolit",
+      "Besin zehirlenmesi",
+      "Nekrotizan enterit",
+      "Tetanoz"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. perfringens **beta toksini**, bağırsak hareketlerini yavaşlatarak nekrotik lezyonlara ve mukoza kaybına yol açar. Bu süreç, özellikle tip C suşları tarafından oluşturulan **nekrotizan enterit** (pig-bel) kliniğinin temel mekanizmasıdır.",
+    "x": {
+      "A": "Gazlı gangren, öncelikli olarak alfa toksin tarafından oluşturulan bir klinik tablodur.",
+      "B": "Pseudomembranöz kolit, C. difficile enfeksiyonu ile ilişkilidir.",
+      "C": "Besin zehirlenmesi, enterotoksinin (toksin A) sporülasyon sırasında üretilmesiyle ortaya çıkar.",
+      "E": "Tetanoz, Clostridium tetani tarafından üretilen tetanospazmin ile oluşur."
+    },
+    "p": 27,
+    "hl": "BETA toksin: Bağırsak hareketinin yavaşlaması Nekrotik lezyon oluşumu ile mukoza kaybı Nekrotizan enterit yapar.",
+    "akilda": "C. perfringens toksinleri: Alfa toksin (gazlı gangren), Beta toksin (nekrotizan enterit), Enterotoksin (besin zehirlenmesi/sulu ishal). Her toksin farklı bir klinik tabloya özgüdür.",
+    "trap": "Öğrenci, C. perfringens'in tüm toksinlerini \"gazlı gangren\" ile ilişkilendirme eğilimindedir.",
+    "av": 1
   },
-  "p": 27,
-  "hl": "Nekrotizan enterit yapar",
-  "akilda": "Beta toksin → nekrotizan enterit."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens epsilon toksininin etki mekanizması aşağıdakilerden hangisidir?",
-  "o": [
-   "Tripsini aktive ederek GİS mukoza geçirgenliğini artırır",
-   "Asetilkolin salınımını engeller",
-   "GABA salınımını bozar",
-   "Lesitinaz aktivitesi gösterir",
-   "Süperantijen gibi davranır"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt epsilon toksinin **tripsini aktive ederek gastrointestinal mukoza geçirgenliğini artırdığını** belirtir.",
-  "x": {
-   "B": "Asetilkolin inhibisyonu botulinum toksinine aittir.",
-   "C": "GABA'yı tetanospazmin etkiler.",
-   "D": "Lesitinaz alfa toksin aktivitesidir.",
-   "E": "Süperantijen rolü enterotoksine aittir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens epsilon toksininin etki mekanizması aşağıdakilerden hangisidir?",
+    "o": [
+      "Tripsini aktive ederek GİS mukoza geçirgenliğini artırır",
+      "Asetilkolin salınımını engeller",
+      "GABA salınımını bozar",
+      "Lesitinaz aktivitesi gösterir",
+      "Süperantijen gibi davranır"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Epsilon toksin**, bağırsak lümenindeki **tripsini** aktive ederek gastrointestinal mukoza geçirgenliğini artırır. Bu durum, bağırsak bütünlüğünün bozulmasına ve toksinin sistemik etkilerinin ortaya çıkmasına neden olan temel patojenik mekanizmadır.",
+    "x": {
+      "B": "Asetilkolin salınımını engellemek, tetanoz veya botulinum toksinlerinin mekanizmasıdır.",
+      "C": "GABA salınımını bozmak, tetanoz toksininin (tetanospazmin) nörolojik etkisidir.",
+      "D": "Lesitinaz aktivitesi, alfa toksinin temel özelliğidir.",
+      "E": "Süperantijen gibi davranmak, C. perfringens enterotoksininin (toksin A) özelliğidir."
+    },
+    "p": 27,
+    "hl": "EPSİLON toksin: Tripsini aktive ederek Gİ mukoza geçirgenliğini arttırır.",
+    "akilda": "Epsilon toksin: Tripsin aktivasyonu ile mukoza geçirgenliğini artırır. Enterotoksin: Süperantijen etkisi gösterir ve sporülasyon sırasında üretilir. Alfa toksin: Lesitinaz aktivitesi ile hücre zarlarını parçalar.",
+    "trap": "Öğrenci, enterotoksinin süperantijen özelliği ile epsilon toksinin tripsin aktivasyonu mekanizmasını karıştırabilir.",
+    "av": 1
   },
-  "p": 27,
-  "hl": "Tripsini aktive ederek Gİ mukoza geçirgenliğini arttırır",
-  "akilda": "Epsilon toksin: tripsini aktive eder, mukoza geçirgenliğini artırır."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens iota toksini hangi serotip tarafından üretilir?",
-  "o": [
-   "Tip A",
-   "Tip B",
-   "Tip C",
-   "Tip E",
-   "Tip D"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **iota toksinin tip E tarafından üretildiğini** ve nekrotik aktivite ile vasküler geçirgenlik artışı yaptığını belirtir.",
-  "x": {
-   "A": "Tip A esas enterotoksin ve alfa toksin üretir.",
-   "B": "Tip B iota toksin kaynağı olarak belirtilmez.",
-   "C": "Tip C beta toksin ile nekrotizan enterit yapar.",
-   "E": "Tip D iota toksin üreticisi olarak sayılmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens iota toksini hangi serotip tarafından üretilir?",
+    "o": [
+      "Tip A",
+      "Tip B",
+      "Tip C",
+      "Tip E",
+      "Tip D"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium perfringens **iota toksini** **Tip E** tarafından üretilir. Bu toksin bakterinin serotiplendirilmesinde kullanılan güçlü bir nekrotizan ve vasküler geçirgenliği artırıcı bileşendir.",
+    "x": {
+      "A": "Tip A serotipi alfa toksin ve enterotoksin üretimiyle bilinir.",
+      "B": "Tip B serotipi alfa, beta ve epsilon toksinlerini birlikte üretir.",
+      "C": "Tip C serotipi beta toksin üretir ve nekrotizan enteritten sorumludur.",
+      "E": "Tip D serotipi alfa ve epsilon toksinlerini sentezler."
+    },
+    "p": 27,
+    "hl": "İOTA toksin: Tip E tarafından üretilir.",
+    "akilda": "**C. perfringens** serotipleri farklı toksin kombinasyonları üretir. Tip A alfa ve enterotoksin, Tip C beta toksin, Tip E ise alfa ve iota toksin üretir.",
+    "trap": "Öğrenci iota toksinini diğer yaygın tiplerle karıştırabilir, ancak iota tip E'ye özgüdür.",
+    "av": 1
   },
-  "p": 27,
-  "hl": "İota toksin: Tip E tarafından üretilir",
-  "akilda": "İota toksin = Tip E."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens enterotoksini en çok hangi serotip tarafından üretilir?",
-  "o": [
-   "Tip E",
-   "Tip D",
-   "Tip C",
-   "Tip B",
-   "Tip A"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **enterotoksini en çok tip A'nın ürettiğini** belirtir.",
-  "x": {
-   "A": "Tip E iota toksin üretir.",
-   "B": "Tip D esas enterotoksin kaynağı değildir.",
-   "C": "Tip C beta toksin ile ilişkilidir.",
-   "D": "Tip B esas enterotoksin üreticisi değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens enterotoksini en çok hangi serotip tarafından üretilir?",
+    "o": [
+      "Tip E",
+      "Tip D",
+      "Tip C",
+      "Tip B",
+      "Tip A"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin**, *C. perfringens* Tip A suşları tarafından en yoğun şekilde üretilen ve gıda zehirlenmesi kliniğinden sorumlu olan toksindir. Bu toksin, ince bağırsağın alkali ortamında sporülasyon sırasında sentezlenir ve epitel hücre reseptörlerine bağlanarak sıvı kaybına yol açar. Diğer tipler (B, C, D, E) daha çok doku yıkımı ve nekroz yapan toksinleri ile ön plana çıkar.",
+    "x": {
+      "A": "Tip E suşları enterotoksinden ziyade iota toksin üretimi ile karakterizedir ve nekrotik aktivite gösterir.",
+      "B": "Tip D suşları temel olarak epsilon toksin üretir ve bu toksin bağırsak hareketlerini etkilemez.",
+      "C": "Tip C suşları nekrotizan enterit tablosundan sorumludur ve beta toksin üretimi ile bilinir.",
+      "D": "Tip B suşları beta ve epsilon toksin üretimi ile karakterizedir, enterotoksin üretimi baskın değildir."
+    },
+    "p": 28,
+    "hl": "ENTEROTOKSİN: En çok tip A üretir.",
+    "akilda": "*C. perfringens* enterotoksini en çok Tip A tarafından üretilir. Enterotoksin, sporülasyon sırasında sentezlenir ve ince bağırsak epitelinde (ileum/jejunum) etki gösterir. Tip C nekrotizan enterit, Tip A ise gıda zehirlenmesi (sulu ishal) ile ilişkilidir.",
+    "trap": "Enterotoksinin tüm tiplerde üretildiği yanılgısı, toksinlerin genel olarak *C. perfringens*'e ait olması nedeniyle sıkça düşülen bir hatadır.",
+    "av": 1
   },
-  "p": 28,
-  "hl": "En çok tip A üretir",
-  "akilda": "C.perfringens enterotoksinini en çok tip A üretir."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens enterotoksini ne zaman üretilir?",
-  "o": [
-   "Logaritmik üreme fazında",
-   "Germinasyon sırasında",
-   "Vejetatiften spor forma geçerken (sporülasyon)",
-   "Sadece aerobik koşullarda",
-   "Konjugasyon sırasında"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt enterotoksinin **vejetatiften spor forma geçerken (sporülasyon)** üretildiğini ve ince bağırsağın alkali ortamının sporülasyonu teşvik ettiğini belirtir.",
-  "x": {
-   "A": "Logaritmik faz belirtilmez.",
-   "B": "Germinasyon spordan vejetatife geçiştir.",
-   "D": "Aerobik koşul şartı belirtilmez.",
-   "E": "Konjugasyon ile ilişkilendirilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens enterotoksini ne zaman üretilir?",
+    "o": [
+      "Logaritmik üreme fazında",
+      "Germinasyon sırasında",
+      "Vejetatiften spor forma geçerken (sporülasyon)",
+      "Sadece aerobik koşullarda",
+      "Konjugasyon sırasında"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin**, *C. perfringens*'in vejetatif formdan **spor** formuna dönüştüğü **sporülasyon** evresinde üretilir. İnce bağırsağın alkali ortamı bu süreci tetikler ve toksin bu aşamada salınır. Bu mekanizma, bakterinin bağırsak lümeninde hayatta kalmasını ve toksin aracılı hastalık tablosunu oluşturmasını sağlar.",
+    "x": {
+      "A": "Logaritmik üreme fazı, bakterinin hızla çoğaldığı evredir ancak enterotoksin sentezi bu evrede gerçekleşmez.",
+      "B": "Germinasyon, sporun vejetatif forma dönüşme sürecidir ve bu aşamada enterotoksin üretimi beklenmez.",
+      "D": "*C. perfringens* zorunlu anaeroptur, aerobik koşullarda üreyemez ve toksin üretemez.",
+      "E": "Konjugasyon, genetik materyal aktarımıdır ve doğrudan toksin sentez fazı ile ilişkili değildir."
+    },
+    "p": 28,
+    "hl": "Vejetatiften spor forma geçerken üretilir (SPORÜLASYON).",
+    "akilda": "*C. perfringens* enterotoksini sporülasyon (vejetatiften spora geçiş) sırasında üretilir. İnce bağırsağın alkali ortamı sporülasyonu teşvik eder. Toksin, ileum ve jejunum epitel reseptörlerine bağlanarak sıvı ve iyon kaybına yol açar.",
+    "trap": "Öğrenci, toksinlerin genellikle bakterinin aktif üreme (logaritmik) fazında üretildiği genel bilgisiyle karıştırarak hata yapabilir.",
+    "av": 1
   },
-  "p": 28,
-  "hl": "Vejetatiften spor forma geçerken",
-  "akilda": "Enterotoksin sporülasyon sırasında üretilir."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens enterotoksini ince bağırsağın hangi bölümlerinin epitel membran reseptörlerine bağlanır?",
-  "o": [
-   "Yalnızca duodenum",
-   "Yalnızca kolon",
-   "İleum ve jejunum",
-   "Mide ve duodenum",
-   "Rektum"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt toksinin **ileum ve jejunum** epitel membran reseptörüne bağlandığını, duodenumda bağlanmadığını belirtir.",
-  "x": {
-   "A": "Duodenumda bağlanmaz.",
-   "B": "Kolon belirtilmez.",
-   "D": "Mide/duodenum bağlanma yeri değildir.",
-   "E": "Rektum belirtilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens enterotoksini ince bağırsağın hangi bölümlerinin epitel membran reseptörlerine bağlanır?",
+    "o": [
+      "Yalnızca duodenum",
+      "Yalnızca kolon",
+      "İleum ve jejunum",
+      "Mide ve duodenum",
+      "Rektum"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin**, ince bağırsağın **ileum** ve **jejunum** bölümlerindeki epitel membran reseptörlerine spesifik olarak bağlanır. Duodenum, bu toksin için bağlayıcı reseptör içermez, bu nedenle toksin etkisi bu bölgede görülmez. Bu bölgesel bağlanma, toksinin bağırsak lümenindeki sıvı ve iyon dengesini bozarak ishale yol açan temel mekanizmadır.",
+    "x": {
+      "A": "Duodenumda toksin için reseptör bulunmadığı için bağlanma gerçekleşmez ve toksik etki oluşmaz.",
+      "B": "Kolon, *C. perfringens* enterotoksininin etki ettiği veya bağlandığı bir bölge değildir.",
+      "D": "Mide asidik ortamı ve duodenum reseptör eksikliği nedeniyle toksin etkisizdir.",
+      "E": "Rektum, toksinin bağlandığı veya etkilediği bir bağırsak segmenti değildir."
+    },
+    "p": 28,
+    "hl": "Toksin ileum ve jejunum epitel membran reseptörüne bağlanır, duodenumda bağlanmaz.",
+    "akilda": "*C. perfringens* enterotoksini ileum ve jejunum epitel reseptörlerine bağlanır. Duodenumda reseptör yoktur. Toksin, T lenfositleri için süperantijen özelliği gösterir. İyileşme, yeni aksonal uçların oluşumuna bağlı değildir (bu tetanoz için geçerlidir).",
+    "trap": "Öğrenci, tüm bağırsak segmentlerinin toksine duyarlı olduğunu düşünebilir; ancak reseptör dağılımı ileum ve jejunum ile sınırlıdır.",
+    "av": 1
   },
-  "p": 28,
-  "hl": "ileum ve jejunum epitel membran reseptörüne bağlanır",
-  "akilda": "Enterotoksin ileum ve jejunuma bağlanır; duodenuma bağlanmaz."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens enterotoksininin T lenfosit aktivitesini uyaran özelliği aşağıdakilerden hangisi ile tanımlanır?",
-  "o": [
-   "Süperantijen",
-   "Endotoksin",
-   "Nörotoksin",
-   "Hemolizin",
-   "Koagülaz"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt enterotoksinin **T lenfosit aktivitesini uyaran süperantijen rolü** olduğunu belirtir.",
-  "x": {
-   "B": "Endotoksin LPS yapısıdır, belirtilmez.",
-   "C": "Nörotoksik etki tanımlanmaz.",
-   "D": "Hemolizin özelliği bu bağlamda sayılmaz.",
-   "E": "Koagülaz bu bakteride tanımlanmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens enterotoksininin T lenfosit aktivitesini uyaran özelliği aşağıdakilerden hangisi ile tanımlanır?",
+    "o": [
+      "Süperantijen",
+      "Endotoksin",
+      "Nörotoksin",
+      "Hemolizin",
+      "Koagülaz"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Enterotoksin**, T lenfosit aktivitesini doğrudan uyararak **süperantijen** rolü üstlenir. Bu özellik, toksinin immün sistemi aşırı aktive ederek doku hasarına ve inflamatuar yanıta katkıda bulunmasını sağlar. Süperantijenik etki, toksinin sadece epitel hücreleri üzerindeki doğrudan etkisinden farklı olarak immün modülasyon yoluyla da hastalık tablosunu ağırlaştırır.",
+    "x": {
+      "B": "Endotoksin, Gram-negatif bakterilerin hücre duvarında bulunan lipopolisakkarit yapısıdır, *C. perfringens* Gram-pozitiftir.",
+      "C": "Nörotoksin, sinir sistemi üzerinde etki gösteren toksinlerdir (tetanospazmin veya botulinum toksini gibi).",
+      "D": "Hemolizin, eritrositleri parçalayan enzimlerdir (alfa toksin gibi), T lenfosit aktivasyonu ile tanımlanmaz.",
+      "E": "Koagülaz, plazmayı pıhtılaştıran bir enzimdir (S. aureus'ta bulunur), *C. perfringens* enterotoksini ile ilişkisi yoktur."
+    },
+    "p": 28,
+    "hl": "T lenfosit aktivitesini uyaran SÜPERANTİJEN rolü var.",
+    "akilda": "*C. perfringens* enterotoksini bir süperantijendir ve T lenfositlerini aktive eder. Isıya duyarlıdır (iyi pişirme inaktive eder). Tripsine maruz kalması aktivitesini artırır. İnce bağırsak (ileum/jejunum) epitelinde sıvı kaybına yol açar.",
+    "trap": "Öğrenci, enterotoksinin sadece bir enzim veya nekrotizan bir toksin olduğunu düşünerek süperantijenik özelliğini göz ardı edebilir.",
+    "av": 1
   },
-  "p": 28,
-  "hl": "SÜPERANTİJEN rolü var",
-  "akilda": "C.perfringens enterotoksini süperantijen gibi davranır."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens'in insan enfeksiyonlarının çoğundan (yumuşak doku, besin zehirlenmesi, septisemi) sorumlu serotipi aşağıdakilerden hangisidir?",
-  "o": [
-   "Tip E",
-   "Tip A",
-   "Tip C",
-   "Tip B",
-   "Tip D"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt **tip A suşlarının** yumuşak doku enfeksiyonları, besin zehirlenmesi ve primer septisemi dahil birçok insan enfeksiyonundan sorumlu olduğunu belirtir.",
-  "x": {
-   "A": "Tip E iota toksin üretir.",
-   "E": "Tip D bu enfeksiyonların ana kaynağı değildir.",
-   "C": "Tip C nekrotizan enteritten sorumludur.",
-   "D": "Tip B ana kaynak olarak belirtilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens'in insan enfeksiyonlarının çoğundan (yumuşak doku, besin zehirlenmesi, septisemi) sorumlu serotipi aşağıdakilerden hangisidir?",
+    "o": [
+      "Tip E",
+      "Tip A",
+      "Tip C",
+      "Tip B",
+      "Tip D"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. perfringens Tip A suşları, doğada toprak ve su gibi alanlarda yaygın bulunmalarının yanı sıra insan bağırsak florasında da yer alarak birçok enfeksiyondan sorumludur. Yumuşak doku enfeksiyonları, besin zehirlenmesi ve primer septisemi gibi klinik tabloların büyük çoğunluğu bu tip tarafından oluşturulur. Diğer tipler ise daha sınırlı ve spesifik klinik tablolarla ilişkilidir.",
+    "x": {
+      "A": "Tip E, daha nadir görülen ve vasküler geçirgenliği artıran iota toksini üreten spesifik bir serotiptir.",
+      "C": "Tip C, özellikle nekrotizan enterit tablosundan sorumlu olan ve beta toksin üretimiyle bilinen bir serotiptir.",
+      "D": "Tip B, genellikle hayvanlarda enterotoksemiye yol açan ve epsilon toksin üreten bir serotiptir.",
+      "E": "Tip D, epsilon toksin üretimiyle bilinen ve genellikle hayvanlarda görülen hastalıklardan sorumlu olan bir serotiptir."
+    },
+    "p": 29,
+    "hl": "Tip A suşlar birçok insan enf.dan sorumludur.",
+    "akilda": "Tip A, en yaygın serotiptir; yumuşak doku enfeksiyonları, besin zehirlenmesi ve septisemi yapar. Tip C ise nekrotizan enterit ile karakterizedir. Diğer tipler (B, D, E) daha çok hayvan hastalıkları veya spesifik toksin profilleriyle ayrılır.",
+    "trap": "Öğrenci, tüm tiplerin benzer hastalıklar yaptığını düşünebilir, ancak Tip A'nın en yaygın ve genel enfeksiyonlardan sorumlu olduğunu ayırt etmelidir.",
+    "av": 1
   },
-  "p": 29,
-  "hl": "Tip A suşlar birçok insan enf.dan",
-  "akilda": "İnsan enfeksiyonlarının çoğu = Tip A.",
-  "trap": "Tip A: insan enfeksiyonları; Tip C: nekrotizan enterit."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens'in perine ve perianal bölgede gelişen fasiitine verilen özel ad aşağıdakilerden hangisidir?",
-  "o": [
-   "Buruli ülseri",
-   "Ludwig anjini",
-   "Pott hastalığı",
-   "Fournier gangreni",
-   "Erizipel"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt perine ve perianal bölgede gelişen fasiitin **Fournier gangreni** olarak adlandırıldığını belirtir.",
-  "x": {
-   "B": "Ludwig anjini ağız tabanı enfeksiyonudur.",
-   "C": "Pott hastalığı spinal tüberkülozdur.",
-   "A": "Buruli ülseri M.ulcerans ile ilişkilidir.",
-   "E": "Erizipel streptokok enfeksiyonudur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens'in perine ve perianal bölgede gelişen fasiitine verilen özel ad aşağıdakilerden hangisidir?",
+    "o": [
+      "Buruli ülseri",
+      "Ludwig anjini",
+      "Pott hastalığı",
+      "Fournier gangreni",
+      "Erizipel"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium perfringens tarafından perine ve perianal bölgede oluşturulan nekrotizan fasiit tablosuna Fournier gangreni adı verilir. Bu tablo, bölgedeki yumuşak dokuların hızla enfekte olması ve nekroza uğramasıyla karakterize, acil müdahale gerektiren ciddi bir klinik durumdur. Genellikle polimikrobiyal kaynaklı olabilse de C. perfringens bu tablonun etkenleri arasında yer alır.",
+    "x": {
+      "A": "Buruli ülseri, Mycobacterium ulcerans kaynaklı deri ve yumuşak doku enfeksiyonudur ve genellikle tropikal bölgelerde görülür.",
+      "B": "Ludwig anjini, ağız tabanında gelişen ve genellikle diş kaynaklı olan ciddi bir yumuşak doku enfeksiyonudur.",
+      "E": "Erizipel, genellikle Streptococcus pyogenes kaynaklı, derinin üst tabakalarını tutan ve belirgin sınırları olan yüzeysel bir enfeksiyondur.",
+      "C": "Pott hastalığı spinal tüberkülozdur."
+    },
+    "p": 30,
+    "hl": "Perine ve perianal bölgede gelişen fasiite ‘’Fournier gangreni’’ denir.",
+    "akilda": "C. perfringens klinik tabloları: Gazlı gangren (miyonekroz), besin zehirlenmesi, nekrotizan enterit ve Fournier gangreni (perineal fasiit). Fournier gangreni perine ve perianal bölgeyi tutan, hızla ilerleyen nekrotizan bir fasiittir. Ayırıcı tanıda diğer nekrotizan fasiit etkenleri ve tüberküloz gibi kronik enfeksiyonlar göz önünde bulundurulmalıdır.",
+    "trap": "Fournier gangreni, C. perfringens ile ilişkilendirilen özel bir klinik tablo olmasına rağmen, öğrenciler bunu genel gazlı gangren veya diğer nekrotizan enfeksiyonlarla karıştırabilir.",
+    "av": 1
   },
-  "p": 30,
-  "hl": "Fournier gangreni",
-  "akilda": "Perine/perianal fasiit = Fournier gangreni."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridial miyonekroz (gazlı gangren) ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "C.perfringens en sık etkendir (yaklaşık %60)",
-   "En sık etkeni C.tetani'dir",
-   "Yalnızca cerrahi sonrası görülür",
-   "Sistemik yayılım nadirdir",
-   "Ağrısız seyreder"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt gazlı gangrenin (klostridial miyonekroz) **en sık etkeninin C.perfringens (%60)** olduğunu belirtir.",
-  "x": {
-   "B": "En sık etken C.perfringens'tir.",
-   "C": "Travmasız gazlı gangren de ortaya çıkabilir.",
-   "D": "Sistemik yayılım yüksek mortalite nedenidir.",
-   "E": "Doku yıkımı ağrılı ve hızlıdır."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridial miyonekroz (gazlı gangren) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "C.perfringens en sık etkendir (yaklaşık %60)",
+      "En sık etkeni C.tetani'dir",
+      "Yalnızca cerrahi sonrası görülür",
+      "Sistemik yayılım nadirdir",
+      "Ağrısız seyreder"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Gazlı gangren veya klostridial miyonekroz vakalarının yaklaşık %60'ından Clostridium perfringens sorumludur. Bu tablo, bakterinin dokuya girmesinden sonra hızla gelişen yoğun kas nekrozu, şiddetli ağrı ve gaz üretimi ile karakterizedir. Hastalık, doku yıkımı ve sistemik toksisite nedeniyle oldukça ölümcül seyredebilen acil bir klinik durumdur.",
+    "x": {
+      "B": "C. tetani gazlı gangrenin değil, tetanozun etkenidir; tetanoz çene kaslarında felç (trismus) ile karakterize nörolojik bir tablodur.",
+      "C": "Gazlı gangren sadece cerrahi sonrası değil, travma veya travmasız (spontan) yollarla da ortaya çıkabilen bir enfeksiyondur.",
+      "D": "Gazlı gangren, doku yıkımı ve toksin salınımı nedeniyle hızla sistemik yayılım gösterir ve şok, renal yetmezlik gibi ağır tablolara yol açar.",
+      "E": "Gazlı gangren, bakterinin doku yıkımı ve gaz üretimi nedeniyle oldukça şiddetli ve yoğun ağrı ile seyreden bir klinik tablodur."
+    },
+    "p": 31,
+    "hl": "Gazlı gangren (klostridial miyonekroz): En sık etkeni (%60).",
+    "akilda": "C. perfringens gazlı gangrenin en sık etkenidir. Hastalık travma, cerrahi veya spontan gelişebilir; dokuda gaz üretimi, kötü kokulu akıntı ve şiddetli ağrı ile seyreder. C. tetani ise tetanoz etkenidir ve trismus, opistotonus gibi kas spazmları ile karakterizedir. İki hastalık da ciddi komplikasyonlar ve yüksek mortalite riski taşır.",
+    "trap": "Öğrenciler C. tetani ve C. perfringens arasındaki ayrımı karıştırarak tetanozun da gazlı gangren yaptığını düşünebilirler, oysa tetanoz nörotoksik bir süreçtir.",
+    "av": 1
   },
-  "p": 31,
-  "hl": "En sık etkeni (%60)",
-  "akilda": "Gazlı gangren en sık etkeni C.perfringens (~%60)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Gazlı gangrende (klostridial miyonekroz) mikroskopik incelemede tipik bulgu aşağıdakilerden hangisidir?",
-  "o": [
-   "Bol enflamatuvar hücre ve az bakteri",
-   "Bol dikdörtgen biçimli bakteri, enflamatuvar hücre yokluğu",
-   "Çok sayıda nötrofil ve spor",
-   "Granülom yapısı",
-   "İntrasellüler diplokoklar"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt miyonekrozda **bol miktarda dikdörtgen biçiminde bakteri görüldüğünü ve enflamatuvar hücrelere rastlanmadığını** belirtir.",
-  "x": {
-   "A": "Enflamatuvar hücreler görülmez.",
-   "C": "Bol nötrofil beklenmez.",
-   "D": "Granülom tanımlanmaz.",
-   "E": "İntrasellüler diplokok bu tabloya ait değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Gazlı gangrende (klostridial miyonekroz) mikroskopik incelemede tipik bulgu aşağıdakilerden hangisidir?",
+    "o": [
+      "Bol enflamatuvar hücre ve az bakteri",
+      "Bol dikdörtgen biçimli bakteri, enflamatuvar hücre yokluğu",
+      "Çok sayıda nötrofil ve spor",
+      "Granülom yapısı",
+      "İntrasellüler diplokoklar"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Gazlı gangrenli doku örneklerinin mikroskobik incelemesinde, yoğun toksin üretimi nedeniyle tipik olarak bol miktarda dikdörtgen biçimli basil görülürken, enflamatuvar hücre yanıtının olmaması dikkat çekicidir. Bu durum, toksinlerin lökositleri parçalaması veya doku yıkımının çok hızlı gerçekleşmesiyle ilişkilidir.",
+    "x": {
+      "A": "Enflamatuvar hücre varlığı, toksinlerin lökositleri parçalaması nedeniyle gazlı gangrende beklenen bir bulgu değildir.",
+      "C": "Nötrofil ve sporların varlığı, gazlı gangrenin tipik mikroskobik tablosuyla uyumlu değildir.",
+      "D": "Granülom yapısı, kronik enfeksiyonlarda görülür, gazlı gangren gibi akut ve nekrotizan bir tabloda izlenmez.",
+      "E": "İntrasellüler diplokoklar, Neisseria gibi farklı bakteri gruplarının karakteristiğidir, klostridyumlar için tanımlayıcı değildir."
+    },
+    "p": 32,
+    "hl": "Mikroskopik inc.de bol miktarda dikdörtgen biçiminde bakteriler gözlenir, enflamatuvar hc.lere rastlanmaz.",
+    "akilda": "Gazlı gangren (klostridial miyonekroz) hızlı ilerleyen bir nekrozdur. Mikroskopide bol dikdörtgen basil görülür, ancak enflamatuvar hücreler (lökositler) izlenmez. Bu, toksinlerin (özellikle alfa toksin) doku ve hücreleri hızla parçalaması sonucu gelişen bir durumdur.",
+    "trap": "Öğrenci, enfeksiyon varlığında her zaman lökosit (enflamatuvar hücre) yanıtı beklentisiyle yanlış şıkka yönelebilir.",
+    "av": 1
   },
-  "p": 32,
-  "hl": "enflamatuvar hc.lere rastlanmaz",
-  "akilda": "Miyonekroz: bol dikdörtgen bakteri, enflamatuvar hücre yok."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens besin zehirlenmesinin klinik özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Yüksek ateşle seyreder",
-   "Belirtiler haftalarca sürer",
-   "İnkübasyon süresi 7 gündür",
-   "Kanlı dizanteri tipiktir",
-   "Belirtiler 8-24 saatte başlar, ateşsiz sulu diyare görülür"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tip A enterotoksine bağlı besin zehirlenmesinde belirtilerin **8-24 saatte başladığını, ateşsiz sulu diyare** görüldüğünü ve kendiliğinden sonlandığını belirtir.",
-  "x": {
-   "A": "Diyare ateşsizdir.",
-   "C": "İnkübasyon 8-24 saattir.",
-   "D": "Kanlı dizanteri değil sulu diyare olur.",
-   "B": "Tablo kendiliğinden sonlanır, kısa sürelidir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens besin zehirlenmesinin klinik özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Yüksek ateşle seyreder",
+      "Belirtiler haftalarca sürer",
+      "İnkübasyon süresi 7 gündür",
+      "Kanlı dizanteri tipiktir",
+      "Belirtiler 8-24 saatte başlar, ateşsiz sulu diyare görülür"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium perfringens tip A enterotoksini, ince bağırsak epitel hücrelerine bağlanarak sıvı ve iyon kaybına neden olur. Bu süreç sonucunda 8-24 saatlik inkübasyon süresini takiben ateşsiz sulu diyare ve abdominal kramplar gelişir, tablo genellikle kısa süreli ve kendiliğinden sınırlıdır.",
+    "x": {
+      "A": "C. perfringens besin zehirlenmesi tipik olarak ateşsiz seyreder, yüksek ateş tablonun bir parçası değildir.",
+      "B": "Belirtiler genellikle kısa süreli olup kendiliğinden sonlanır, haftalarca süren bir seyir beklenmez.",
+      "C": "İnkübasyon süresi oldukça kısadır (8-24 saat), 7 gün gibi uzun bir süre değildir.",
+      "D": "Kanlı dizanteri C. perfringens besin zehirlenmesinde görülmez, sulu ishal karakteristiktir."
+    },
+    "p": 34,
+    "hl": "Klinik belirtiler 8-24 saat içinde başlar.",
+    "akilda": "C. perfringens tip A enterotoksini, sporülasyon sırasında üretilir ve ince bağırsakta sıvı kaybına yol açar. Klinik tablo 8-24 saat içinde başlayan, ateşsiz sulu diyare ve kramplar ile karakterizedir. Hastalık genellikle hafif seyreder ve kendiliğinden iyileşir.",
+    "trap": "Öğrenci, besin zehirlenmesi denince akla gelen \"ateş ve kusma\" gibi genel semptomları bu tabloya da atfedebilir, ancak bu hastalıkta ateş görülmez.",
+    "av": 1
   },
-  "p": 34,
-  "hl": "ateşsiz sulu diyare hızla başlar",
-  "akilda": "C.perfringens besin zehirlenmesi: 8-24 saat, ateşsiz sulu diyare."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Nekrotizan enterit (pig-bel) ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "C.perfringens tip A ve alfa toksin sorumludur",
-   "Yüksek proteinli diyet koruyucudur",
-   "C.botulinum sorumludur",
-   "C.perfringens tip C ve beta toksin sorumludur",
-   "Tripsin fazlalığı hastalığı başlatır"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt nekrotizan enteriti (pig-bel) **tip C'nin oluşturduğunu ve hastalığa beta-toksinin neden olduğunu** belirtir; tripsin yetersizliği risk faktörüdür.",
-  "x": {
-   "A": "Sorumlu tip C ve beta toksindir.",
-   "C": "Etken C.perfringens'tir, C.botulinum değil.",
-   "B": "Protein yoksunluğu risk faktörüdür.",
-   "E": "Tripsin yetersizliği (fazlalığı değil) kolaylaştırır."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Nekrotizan enterit (pig-bel) ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "C.perfringens tip A ve alfa toksin sorumludur",
+      "Yüksek proteinli diyet koruyucudur",
+      "C.botulinum sorumludur",
+      "C.perfringens tip C ve beta toksin sorumludur",
+      "Tripsin fazlalığı hastalığı başlatır"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Nekrotizan enterit (pig-bel), Clostridium perfringens tip C suşlarının ürettiği beta toksin tarafından oluşturulur. Bu toksin, bağırsak mukozasında nekrotik lezyonlara ve mukoza kaybına yol açarak ağır klinik tabloya neden olur. Hastalık özellikle protein yoksunluğu olan ve tripsin aktivitesi düşük bireylerde, kontamine domuz eti tüketimi sonrası görülür.",
+    "x": {
+      "A": "Tip A suşları ve alfa toksin, gazlı gangren ve besin zehirlenmesinden sorumludur, nekrotizan enterit ile ilişkili değildir.",
+      "B": "Protein yoksunluğu hastalığın ana risk faktörüdür; yüksek proteinli diyet, tripsin sentezini destekleyerek hastalığa karşı koruyucu bir rol oynar.",
+      "C": "Clostridium botulinum, botulizm toksini üreterek felçle seyreden nörolojik bir tabloya yol açar, nekrotizan enterit etkeni değildir.",
+      "E": "Tripsin, beta toksini parçalayarak etkisiz hale getiren bir proteazdır; bu nedenle tripsin eksikliği hastalığı başlatır, fazlalığı değil."
+    },
+    "p": 36,
+    "hl": "Tip C oluşturur. Hastalığa beta-toksin neden olur",
+    "akilda": "C. perfringens tipleri: Tip A (alfa toksin) → Gazlı gangren ve besin zehirlenmesi. Tip C (beta toksin) → Nekrotizan enterit (pig-bel). Beta toksin tripsin tarafından inaktive edilir; bu yüzden tripsin eksikliği (protein yoksunluğu) veya tripsin inhibitörleri (Ascaris, tatlı patates) hastalığı kolaylaştırır.",
+    "trap": "Öğrenci, C. perfringens'in en yaygın tipi olan Tip A ve en önemli toksini olan alfa toksini tüm klinik tabloların sorumlusu sanabilir.",
+    "av": 1
   },
-  "p": 36,
-  "hl": "Tip C oluşturur. Hastalığa beta-toksin neden olur",
-  "akilda": "Pig-bel = C.perfringens tip C + beta toksin.",
-  "trap": "Nekrotizan enterit (pig-bel): Tip C, beta toksin; tripsin inhibisyonu/yokluğu kolaylaştırır."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Nekrotizan enterit (pig-bel) gelişiminde Ascaris istilasının rolü aşağıdakilerden hangisi ile açıklanır?",
-  "o": [
-   "Barsak mukozasını mekanik yırtması",
-   "Alfa toksini aktive etmesi",
-   "Bir tripsin inhibitörü salgılaması",
-   "Safra asidi üretmesi",
-   "Enterotoksin üretmesi"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt Ascaris'in **bir tripsin inhibitörü salgılayarak** hastalığı kolaylaştırdığını belirtir (tripsin, beta toksini parçalayan enzimdir).",
-  "x": {
-   "A": "Mekanik yırtma mekanizma olarak belirtilmez.",
-   "B": "Alfa toksin aktivasyonu rol oynamaz.",
-   "D": "Safra asidi üretimi parazite ait değildir.",
-   "E": "Enterotoksin üretimi Ascaris'e ait değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Nekrotizan enterit (pig-bel) gelişiminde Ascaris istilasının rolü aşağıdakilerden hangisi ile açıklanır?",
+    "o": [
+      "Barsak mukozasını mekanik yırtması",
+      "Alfa toksini aktive etmesi",
+      "Bir tripsin inhibitörü salgılaması",
+      "Safra asidi üretmesi",
+      "Enterotoksin üretmesi"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Ascaris paraziti, bağırsakta bir tripsin inhibitörü salgılayarak Clostridium perfringens tip C tarafından üretilen beta toksinin parçalanmasını engeller. Normalde tripsin, beta toksini inaktive eden bir proteazdır; ancak bu inhibitör varlığında toksin aktivitesini korur ve bağırsak mukozasında nekrotik lezyonlara yol açar. Bu mekanizma, paraziter enfeksiyonun nekrotizan enterit riskini artırmasını açıklar.",
+    "x": {
+      "A": "Ascaris bağırsak mukozasına tutunabilir ancak nekrotizan enterit tablosunun temel patogenezi mekanik hasardan ziyade toksin inaktivasyonunun engellenmesidir.",
+      "B": "Alfa toksin C. perfringens tip A tarafından üretilir ve nekrotizan enterit ile değil, gazlı gangren ile ilişkilidir.",
+      "D": "Safra asidi üretimi Ascaris'in nekrotizan enterit gelişimindeki rolü ile ilgili bir mekanizma değildir, tripsin inhibisyonu esastır.",
+      "E": "Enterotoksin üretimi C. perfringens tip A'nın besin zehirlenmesi mekanizmasıdır, Ascaris'in nekrotizan enterit gelişimindeki rolü değildir."
+    },
+    "p": 36,
+    "hl": "Risk grupları: Prematüre doğum / henüz olgunlaşmamış GIS mikrobiyotasına sahip yeni doğan / bağışıklığı ve beslenmesi bozuk kişiler Protein yoksunluğu (tripsin proteaz enzim sentezinin yetersizliğine yol açar) Kontamine ve az pişmiş et / domuz ziyafetleri Yapısında tripsin inhibitörü içeren gıda yenmesi (Ör: Tatlı patates) Ascaris istilası (bu parazit bir tripsin inhibitörü salgılar)",
+    "akilda": "Nekrotizan enterit patogenezi: Beta toksin (Tip C) + Tripsin eksikliği/inhibisyonu. Tripsin, beta toksini yıkar. Tripsin inhibitörleri: Protein yoksunluğu (enzim sentezi az), Ascaris (parazit salgısı), tatlı patates (gıda içeriği). Bu faktörler toksinin bağırsakta yıkılmadan kalmasını ve nekroz yapmasını sağlar.",
+    "trap": "Öğrenci, parazitlerin bağırsakta fiziksel hasar yaptığını bildiğinden, mekanik yırtma şıkkına yönelebilir ancak patogenezdeki biyokimyasal inhibitör rolünü atlayabilir.",
+    "av": 1
   },
-  "p": 36,
-  "hl": "bu parazit bir tripsin inhibitörü salgılar",
-  "akilda": "Ascaris tripsin inhibitörü salgılar → beta toksin parçalanamaz → pig-bel riski."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens tanısında aşağıdaki biyokimyasal test sonuçlarından hangisi doğrudur?",
-  "o": [
-   "Spot indol pozitif ve lesitinaz pozitif",
-   "Lesitinaz negatif",
-   "Lipaz pozitif",
-   "Katalaz pozitif",
-   "Ters CAMP negatif"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.perfringens için katalaz negatif, **spot indol pozitif, lesitinaz pozitif**, lipaz negatif ve ters CAMP pozitif olduğunu belirtir.",
-  "x": {
-   "D": "Katalaz negatiftir.",
-   "B": "Lesitinaz pozitiftir.",
-   "C": "Lipaz negatiftir.",
-   "E": "Ters CAMP pozitiftir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens tanısında aşağıdaki biyokimyasal test sonuçlarından hangisi doğrudur?",
+    "o": [
+      "Spot indol pozitif ve lesitinaz pozitif",
+      "Lesitinaz negatif",
+      "Lipaz pozitif",
+      "Katalaz pozitif",
+      "Ters CAMP negatif"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt C.perfringens için katalaz negatif, **spot indol pozitif, lesitinaz pozitif**, lipaz negatif ve ters CAMP pozitif olduğunu belirtir.",
+    "x": {
+      "B": "C. perfringens lesitinaz pozitiftir; bu enzim, doku yıkımı ve gazlı gangren patogenezinde kritik öneme sahip olan alfa toksinidir.",
+      "C": "C. perfringens lipaz negatiftir; lipaz pozitifliği diğer bazı Clostridium türlerinin ayırt edici bir özelliğidir.",
+      "D": "C. perfringens katalaz negatiftir; bu özellik, anaerop karakterini destekleyen temel laboratuvar bulgularından biridir.",
+      "E": "C. perfringens ters CAMP testi pozitiftir; bu test, S. agalactiae ile sinerjik hemoliz oluşturmasıyla tanıda kullanılır."
+    },
+    "p": 37,
+    "hl": "Katalaz: Negatif, Spot indol: Pozitif, Lesitinaz: Pozitif, Lipaz: Negatif, Turnusol sütü: Fırtınalı fermantasyon, Ters CAMP plakası: Pozitif Kromotografisi ürünleri: Asetik, bütirik ve laktik asitler",
+    "akilda": "C.perfringens: katalaz(-), spot indol(+), lesitinaz(+), lipaz(-), ters CAMP(+).",
+    "trap": "Katalaz negatiflik ve lipaz negatiflik gibi benzer isimli testler, öğrencinin sonuçları karıştırmasına neden olabilir."
   },
-  "p": 37,
-  "hl": "Spot indol: Pozitif, Lesitinaz: Pozitif",
-  "akilda": "C.perfringens: katalaz(-), spot indol(+), lesitinaz(+), lipaz(-), ters CAMP(+)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens'in şiddetli yumuşak doku enfeksiyonlarının tedavisinde önerilen antibiyotik kombinasyonu aşağıdakilerden hangisidir?",
-  "o": [
-   "Nitrofurantoin",
-   "Aztreonam + gentamisin",
-   "Trimetoprim-sülfametoksazol",
-   "Seftriakson monoterapisi",
-   "Yüksek doz penisilin + klindamisin"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt şiddetli enfeksiyonlarda cerrahi debridman/ampütasyon ile birlikte **yüksek doz penisilin + klindamisin** tedavisi gerektiğini ve hiperbarik oksijenin faydalı olduğunu belirtir.",
-  "x": {
-   "B": "Aztreonam anaeroplara etkisizdir.",
-   "C": "TMP-SMX slaytta yer almaz.",
-   "D": "Seftriakson monoterapisi önerilmez.",
-   "A": "Nitrofurantoin üriner antiseptiktir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens'in şiddetli yumuşak doku enfeksiyonlarının tedavisinde önerilen antibiyotik kombinasyonu aşağıdakilerden hangisidir?",
+    "o": [
+      "Nitrofurantoin",
+      "Aztreonam + gentamisin",
+      "Trimetoprim-sülfametoksazol",
+      "Seftriakson monoterapisi",
+      "Yüksek doz penisilin + klindamisin"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt şiddetli enfeksiyonlarda cerrahi debridman/ampütasyon ile birlikte **yüksek doz penisilin + klindamisin** tedavisi gerektiğini ve hiperbarik oksijenin faydalı olduğunu belirtir.",
+    "x": {
+      "B": "Aztreonam anaeroplara etkisizdir.",
+      "C": "TMP-SMX slaytta yer almaz.",
+      "D": "Seftriakson monoterapisi önerilmez.",
+      "A": "Nitrofurantoin üriner antiseptiktir."
+    },
+    "p": 39,
+    "hl": "Şiddetli enf.lar cerrahi debridman / ampütasyon ve yüksek doz penisilin + klindamisin tedavisi gerektirir.",
+    "akilda": "Şiddetli C.perfringens: debridman + penisilin + klindamisin + hiperbarik O2."
   },
-  "p": 39,
-  "hl": "yüksek doz\npenisilin + klindamisin tedavisi gerektirir",
-  "akilda": "Şiddetli C.perfringens: debridman + penisilin + klindamisin + hiperbarik O2."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium perfringens besin zehirlenmesinin tedavisi ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Mutlaka geniş spektrumlu antibiyotik verilir",
-   "Semptomatik tedavi ve rehidratasyon uygulanır, antibiyotik önerilmez",
-   "Cerrahi debridman şarttır",
-   "Antitoksin verilmesi gerekir",
-   "Hiperbarik oksijen zorunludur"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt gıda zehirlenmesinde **semptomatik tedavi ve rehidratasyon uygulandığını, antibiyotik önerilmediğini** çünkü tablonun kendiliğinden iyileştiğini belirtir.",
-  "x": {
-   "A": "Antibiyotik önerilmez.",
-   "C": "Cerrahi debridman gerekmez.",
-   "D": "Antitoksin gereği belirtilmez.",
-   "E": "Hiperbarik oksijen bu tablo için belirtilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium perfringens besin zehirlenmesinin tedavisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Mutlaka geniş spektrumlu antibiyotik verilir",
+      "Semptomatik tedavi ve rehidratasyon uygulanır, antibiyotik önerilmez",
+      "Cerrahi debridman şarttır",
+      "Antitoksin verilmesi gerekir",
+      "Hiperbarik oksijen zorunludur"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt gıda zehirlenmesinde **semptomatik tedavi ve rehidratasyon uygulandığını, antibiyotik önerilmediğini** çünkü tablonun kendiliğinden iyileştiğini belirtir.",
+    "x": {
+      "C": "Cerrahi debridman, sadece nekrotik doku enfeksiyonlarında gereklidir, besin zehirlenmesinde uygulanmaz.",
+      "E": "Hiperbarik oksijen, sadece şiddetli yumuşak doku enfeksiyonlarında faydalıdır, gıda zehirlenmesinde uygulanmaz.",
+      "D": "Antitoksin gereği belirtilmez."
+    },
+    "p": 39,
+    "hl": "Rehidratasyon sağlanır, antibiyotik önerilmez çünkü bu tür gıda zehirlenmeleri kendiliğinden iyileşir.",
+    "akilda": "C.perfringens gıda zehirlenmesi: semptomatik tedavi, antibiyotik yok."
   },
-  "p": 39,
-  "hl": "SEMPTOMATİK tedavi uygulanır",
-  "akilda": "C.perfringens gıda zehirlenmesi: semptomatik tedavi, antibiyotik yok."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum'un fizyolojik özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Aerop, kolay üreyen bir bakteridir",
-   "Zorunlu anaerop, subterminal sporlu, zor üreyen bir bakteridir",
-   "Sporsuz bir basildir",
-   "Gram-negatif bir koktur",
-   "Kapsüllü diplokoktur"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt C.botulinum'u **subterminal sporlu, zorunlu anaerop ve zor üreyen** heterojen bir bakteri olarak tanımlar.",
-  "x": {
-   "A": "Zorunlu anaerop ve zor ürer.",
-   "C": "Sporludur.",
-   "D": "Gram-pozitif basildir.",
-   "E": "Kapsüllü diplokok değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum'un fizyolojik özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Aerop, kolay üreyen bir bakteridir",
+      "Zorunlu anaerop, subterminal sporlu, zor üreyen bir bakteridir",
+      "Sporsuz bir basildir",
+      "Gram-negatif bir koktur",
+      "Kapsüllü diplokoktur"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "C. botulinum, morfolojik olarak subterminal sporlu, fizyolojik olarak ise zorunlu anaerop ve zor üreyen bir basildir. Bu bakteriler, oksijensiz ortamda spor oluşturarak çevresel koşullara karşı direnç kazanır ve uygun anaerobik ortamlarda vejetatif forma geçerek toksin üretirler.",
+    "x": {
+      "A": "Clostridium cinsi zorunlu anaeroptur, aerop değildir.",
+      "C": "Clostridium cinsi sporlu basillerdir, sporsuz değildir.",
+      "D": "Clostridium cinsi Gram-pozitif basildir, Gram-negatif kok değildir.",
+      "E": "Clostridium cinsi basil morfolojisindedir, diplokok değildir."
+    },
+    "p": 41,
+    "hl": "Geniş (0,6-1,4 x 3,0-20,2 μm), subterminal sporlu, zorunlu anaerop ve zor üreyen heterojen bakteri.",
+    "akilda": "Clostridium cinsi Gram-pozitif, anaerop, sporlu basillerdir. C. botulinum bu grubun subterminal sporlu, zor üreyen ve zorunlu anaerop bir üyesidir. Sporları çevresel koşullara çok dirençlidir. Vejetatif formları oksijene duyarlıdır ve uygun anaerobik koşullarda toksin üretimi gerçekleşir.",
+    "trap": "Öğrenci Clostridium cinsinin genel özelliklerini (Gram pozitif, anaerop, sporlu) karıştırabilir.",
+    "av": 1
   },
-  "p": 41,
-  "hl": "subterminal sporlu, zorunlu anaerop ve zor üreyen",
-  "akilda": "C.botulinum: subterminal spor, zorunlu anaerop, zor ürer."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum'un antijenik olarak tanımlı yedi toksini (A-G) içinde insan hastalıklarıyla ilişkili olanlar aşağıdakilerden hangisidir?",
-  "o": [
-   "Yalnızca A ve B",
-   "B, C ve D",
-   "C ve D",
-   "Yalnızca G",
-   "A, B, E ve F"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt yedi botulinum toksininden (A-G) insan hastalıklarının **A, B, E ve F** ile ilişkili olduğunu belirtir.",
-  "x": {
-   "A": "E ve F de insan hastalıklarıyla ilişkilidir.",
-   "C": "C ve D insan için ana tipler olarak sayılmaz.",
-   "D": "Yalnızca G ilişkisi belirtilmez.",
-   "B": "Bu kombinasyon slaytta yer almaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum'un antijenik olarak tanımlı yedi toksini (A-G) içinde insan hastalıklarıyla ilişkili olanlar aşağıdakilerden hangisidir?",
+    "o": [
+      "Yalnızca A ve B",
+      "B, C ve D",
+      "C ve D",
+      "Yalnızca G",
+      "A, B, E ve F"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "İnsanlarda botulizm tablosuna yol açan temel toksin tipleri A, B, E ve F olarak tanımlanmıştır. Bu toksinler mide asidine ve proteolitik enzimlere karşı yüksek direnç gösterir. Diğer tipler (C, D, G) genellikle hayvanlarda hastalık yaparken veya nadir izolatlar olarak kalırken, insan vakalarının neredeyse tamamı bu dört tip ile ilişkilidir.",
+    "x": {
+      "A": "Sadece A ve B değil, E ve F de insanlarda botulizme neden olmaktadır.",
+      "B": "C ve D tipleri genellikle hayvan hastalıkları ile ilişkilidir, insan botulizminde temel etken değildir.",
+      "C": "C ve D tipleri insanlarda nadirdir, daha çok hayvanlarda hastalık etkenidir.",
+      "D": "G tipi nadir bir izolat olup insan hastalıklarında birincil rol oynamaz."
+    },
+    "p": 41,
+    "hl": "İnsan hastalıkları; tip A, B, E ve F ile ilişkili.",
+    "akilda": "C. botulinum yedi farklı antijenik toksin (A-G) üretir. İnsanlarda botulizme en sık A, B, E ve F tipleri neden olur. Tip C ve D hayvanlarda, tip G ise nadir toprak izolatlarında görülür. Bu toksinler bilinen en güçlü zehirli proteinler olup, mide asidine ve proteolitik enzimlere karşı dirençlidir.",
+    "trap": "Öğrenci toksin tiplerinin tamamının insanlarda hastalık yaptığını düşünebilir veya sadece en sık görülenleri (A, B) işaretleyebilir.",
+    "av": 1
   },
-  "p": 41,
-  "hl": "tip A, B, E ve F ile\nilişkili",
-  "akilda": "İnsan botulizmi: tip A, B, E, F."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum toksininin nöromusküler bileşkedeki temel etki mekanizması aşağıdakilerden hangisidir?",
-  "o": [
-   "GABA salınımını artırır",
-   "Sodyum kanalını açar",
-   "Glisin reseptörünü bloke eder",
-   "Asetilkolin salınımını geri dönüşümsüz inhibe eder",
-   "Asetilkolinesterazı inhibe eder"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt botulinum toksininin kolinerjik sinir uçlarına bağlanıp **asetilkolin salınımını dönüşümsüz inhibe ederek** flask (gevşek) paraliziye yol açtığını belirtir.",
-  "x": {
-   "A": "GABA'yı tetanospazmin etkiler.",
-   "C": "Glisin reseptör bloğu mekanizma değildir.",
-   "B": "Sodyum kanalı açılması belirtilmez.",
-   "E": "Asetilkolinesteraz inhibisyonu değil, asetilkolin salınımı inhibe edilir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum toksininin nöromusküler bileşkedeki temel etki mekanizması aşağıdakilerden hangisidir?",
+    "o": [
+      "GABA salınımını artırır",
+      "Sodyum kanalını açar",
+      "Glisin reseptörünü bloke eder",
+      "Asetilkolin salınımını geri dönüşümsüz inhibe eder",
+      "Asetilkolinesterazı inhibe eder"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Botulinum toksini**, nöromusküler bileşkedeki kolinerjik reseptörlere ve sinir uçlarına bağlanarak hücre içine girer ve **asetilkolin salınımını geri dönüşümsüz olarak inhibe eder**. Bu mekanizma sinir iletisini keserek kasların kasılmasını engeller. Tetanoz toksini inhibitör nörotransmitterleri engellerken, botulinum toksini doğrudan asetilkolin salınımını durdurur.",
+    "x": {
+      "A": "GABA salınımını artıran değil, tetanoz toksininin hedefi olan inhibitör nörotransmitter salınımını engelleyen ajanlardır.",
+      "B": "Sodyum kanalını açarak depolarizasyon yapan nörotoksinler arasında yer almaz; aksine sinaptik iletiyi bloke eder.",
+      "C": "Glisin reseptörünü bloke eden etken tetanozda rol oynayan tetanospazmin mekanizmasıyla ilişkilidir, botulinum farklıdır.",
+      "E": "Asetilkolinesterazı inhibe eden maddeler sinaptik aralıktaki asetilkolin miktarını artırırken, botulinum salınımı engeller."
+    },
+    "p": 42,
+    "hl": "Nöromusküler bileşkedeki kolinerjik reseptörlere, postganglionik parasempatik sinir uçlarına, otonomik ganglionlara bağlanır ve sinir hc.ne girerek dönüşümsüz asetil kolin salınımını inhibe eder.",
+    "akilda": "**Clostridium botulinum toksini**, **faj kontrolünde** ve **A-B yapısında** güçlü bir proteindir. Bağırsaktan emilip periferik sinirlere ulaşır ve **asetilkolin salınımını geri dönüşümsüz inhibe eder**. Bu durum **flask paraliziye (gevşek felç)** neden olur.",
+    "trap": "Öğrenci tetanoz ile botulizm toksinlerinin nörotransmitter mekanizmalarını karıştırıp glisin/GABA inhibitör yoluna gidebilir.",
+    "av": 1
   },
-  "p": 42,
-  "hl": "dönüşümsüz asetil kolin salınımını inhibe eder",
-  "akilda": "Botulinum: asetilkolin salınımını inhibe → gevşek (flask) felç.",
-  "trap": "Botulinum asetilkolin salınımını engeller (gevşek felç); tetanospazmin glisin/GABA'yı bozar (spastik felç)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Gıda kaynaklı botulismusta belirtiler besin alımından ne kadar sonra ortaya çıkar?",
-  "o": [
-   "30 dakika içinde",
-   "18-36 saat içinde",
-   "2-4 saat içinde",
-   "7-10 gün içinde",
-   "3 hafta sonra"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt gıda kaynaklı botulismusta belirtilerin besin alımından **18-36 saat içinde** etkili olduğunu belirtir.",
-  "x": {
-   "A": "30 dakika çok erkendir.",
-   "C": "2-4 saat belirtilmez.",
-   "D": "7-10 gün yara botulismusu inkübasyonuna yakındır.",
-   "E": "3 hafta belirtilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Gıda kaynaklı botulismusta belirtiler besin alımından ne kadar sonra ortaya çıkar?",
+    "o": [
+      "30 dakika içinde",
+      "18-36 saat içinde",
+      "2-4 saat içinde",
+      "7-10 gün içinde",
+      "3 hafta sonra"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Gıda kaynaklı botulismus, toksin içeren besinlerin tüketiminden genellikle **18-36 saat** sonra klinik belirtilerle ortaya çıkar. Bu süre, toksinin gastrointestinal sistemden emilip periferik sinir uçlarına ulaşması ve **asetilkolin** salınımını inhibe etmesi için gereken süreyi kapsar. Hastalık tablosu, sindirilen toksin miktarına ve bireysel duyarlılığa bağlı olarak değişkenlik gösterebilir.",
+    "x": {
+      "A": "30 dakika, çok hızlı bir başlangıçtır ve genellikle kimyasal zehirlenmelerde görülür, botulismus için oldukça kısa bir süredir.",
+      "C": "2-4 saat, stafilokokal gıda zehirlenmesi gibi hızlı etkili toksinlerin tipik kuluçka süresidir, botulismus için çok erkendir.",
+      "D": "7-10 gün, botulismus için çok uzun bir süredir, bu süre genellikle yara botulismusu gibi farklı formlarda görülebilir.",
+      "E": "3 hafta, klinik tablonun başlaması için çok uzun bir süredir, bu süre zarfında hastalık çoktan ilerlemiş veya sonuçlanmış olur."
+    },
+    "p": 44,
+    "hl": "Besin alımından 18-36 saat içinde etkili.",
+    "akilda": "Gıda kaynaklı botulismus belirtileri genellikle **18-36 saat** içinde başlar. Hastalıkta **ağız kuruluğu, diplopi ve flask paralizi** gibi nörolojik bulgular ön plandadır. Besin zehirlenmesi dışında bebek botulismusu, yara botulismusu ve iyatrojenik botulismus gibi farklı klinik formları da mevcuttur.",
+    "trap": "Öğrenci, diğer gıda zehirlenmeleriyle (örneğin S. aureus) karıştırarak çok daha kısa bir kuluçka süresi olduğunu düşünebilir.",
+    "av": 1
   },
-  "p": 44,
-  "hl": "Besin alımından 18-36 saat içinde etkili",
-  "akilda": "Gıda kaynaklı botulizm: 18-36 saat."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Gıda kaynaklı botulismusun erken bulguları arasında aşağıdakilerden hangisi yer alır?",
-  "o": [
-   "Yüksek ateş ve titreme",
-   "Spastik kasılmalar",
-   "Kanlı ishal",
-   "Ağız kuruluğu, pupil dilatasyonu, bulanık görme ve diplopi",
-   "Makülopapüler döküntü"
-  ],
-  "a": "D",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt bulguları **ağız kuruluğu, pupiller dilatasyon, bulanık görme ve diplopi** olarak sayar.",
-  "x": {
-   "A": "Botulizmde ateş tipik değildir.",
-   "C": "Kanlı ishal beklenmez.",
-   "B": "Spastik kasılma tetanoz bulgusudur.",
-   "E": "Döküntü tabloya ait değildir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Gıda kaynaklı botulismusun erken bulguları arasında aşağıdakilerden hangisi yer alır?",
+    "o": [
+      "Yüksek ateş ve titreme",
+      "Spastik kasılmalar",
+      "Kanlı ishal",
+      "Ağız kuruluğu, pupil dilatasyonu, bulanık görme ve diplopi",
+      "Makülopapüler döküntü"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Gıda kaynaklı botulismusun erken dönem klinik bulguları arasında **ağız kuruluğu**, **pupiller dilatasyon**, **bulanık görme** ve **diplopi** (çift görme) yer alır. Bu belirtiler, toksinin otonomik ganglionlar ve postganglionik parasempatik sinir uçları üzerindeki etkisine bağlı olarak gelişen sinir iletim bozukluklarını yansıtır. Hastalarda genellikle ateş görülmez ve zihinsel durum korunmuştur.",
+    "x": {
+      "A": "Yüksek ateş ve titreme genellikle enfeksiyöz süreçlerde görülür, botulismus ise toksin aracılı bir hastalıktır ve genellikle ateşsiz seyreder.",
+      "B": "Spastik kasılmalar tetanoz hastalığının karakteristik bulgusudur, botulismus ise gevşek (flask) paralizi ile karakterizedir.",
+      "C": "Kanlı ishal, invaziv bakteriyel enteritlerde veya C. perfringens tip C gibi durumlarda görülür, botulismusun ana bulgusu değildir.",
+      "E": "Makülopapüler döküntü genellikle viral enfeksiyonlar veya sistemik alerjik reaksiyonlarda görülür, botulismusun klinik tablosunda yer almaz."
+    },
+    "p": 44,
+    "hl": "Bulgular: Ağız kuruluğu, pupiller dilatasyon, bulanık görme ve diplopidi",
+    "akilda": "Botulismus, **ateşsiz** seyreden ve **flask paralizi** ile giden bir tablodur. Erken dönemde **ağız kuruluğu, diplopi, bulanık görme ve pupiller dilatasyon** görülür. Hastalarda zihinsel durum genellikle açıktır ve duyu bozukluğu beklenmez.",
+    "trap": "Öğrenci, \"gıda zehirlenmesi\" ifadesinden yola çıkarak ateş ve ishal gibi tipik gastroenterit semptomlarını işaretleyebilir.",
+    "av": 1
   },
-  "p": 44,
-  "hl": "pupiller dilatasyon, bulanık görme ve diplopi",
-  "akilda": "Botulizm: ağız kuruluğu, pupil dilatasyonu, bulanık görme, diplopi."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Konserve balık tüketimi ile ilişkili botulismusta sorumlu toksin tipi aşağıdakilerden hangisidir?",
-  "o": [
-   "Tip A",
-   "Tip B",
-   "Tip E",
-   "Tip F",
-   "Tip G"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt ev tipi konservelerin tip A ve B, **nadiren konserve balık tüketiminin tip E toksin** ile ilişkili olduğunu belirtir.",
-  "x": {
-   "A": "Tip A ev tipi konservelerle ilişkilidir.",
-   "B": "Tip B ev tipi konservelerle ilişkilidir.",
-   "D": "Tip F balık ile özdeşleştirilmez.",
-   "E": "Tip G insan hastalığında sayılmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Konserve balık tüketimi ile ilişkili botulismusta sorumlu toksin tipi aşağıdakilerden hangisidir?",
+    "o": [
+      "Tip A",
+      "Tip B",
+      "Tip E",
+      "Tip F",
+      "Tip G"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Konserve balık tüketimi ile ilişkili botulismus vakalarında genellikle **tip E toksin** sorumludur. *Clostridium botulinum* suşları farklı toksin tipleri üretir ve bu tiplerin çevresel dağılımı ile besin kaynakları arasında ilişki vardır. Tip E toksin, özellikle sucul ortamlarda ve balık ürünlerinde daha sık karşılaşılan bir formdur.",
+    "x": {
+      "A": "Tip A toksin genellikle toprak kaynaklıdır ve ev tipi konserve sebze/meyve ürünlerinde daha sık görülür.",
+      "B": "Tip B toksin de toprak kaynaklıdır ve ev tipi konserve ürünlerinde A ile birlikte yaygın olarak bulunur.",
+      "D": "Tip F toksin nadir görülen bir tiptir ve genellikle insan hastalıklarıyla sınırlı bir ilişkiye sahiptir.",
+      "E": "Tip G toksin, botulismusun çok nadir görülen bir tipidir ve genellikle balık konserveleriyle ilişkilendirilmez."
+    },
+    "p": 44,
+    "hl": "Nadiren konserve balık tüketimi (tip E toksin) ile ilişkili.",
+    "akilda": "*C. botulinum* toksin tipleri besin kaynağına göre değişir: **Tip A ve B** toprak kaynaklı olup ev tipi konservelerde, **Tip E** ise sucul ortamlarda bulunup balık konservelerinde daha sık görülür. Toksinler ısıya duyarlıdır ve kaynatma ile inaktive edilebilirler.",
+    "trap": "Öğrenci, en yaygın görülen tipler olan A ve B'yi tüm konserveler için genelleyerek hata yapabilir.",
+    "av": 1
   },
-  "p": 44,
-  "hl": "konserve balık tüketimi (tip E toksin)",
-  "akilda": "Konserve balık → tip E; ev konservesi → tip A, B.",
-  "trap": "Ev konservesi tip A/B; konserve balık tip E."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "İnfant (bebek) botulismusu ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "İki yaş üstü çocuklarda görülür",
-   "Her zaman ateş yüksektir",
-   "Bir yaş altı bebeklerde görülür ve bal tüketimi ile ilişkilidir",
-   "Kanlı ishalle başlar",
-   "Yalnızca yara yoluyla bulaşır"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt infant botulismusunun **bir yaş altı bebeklerde** görüldüğünü ve kontamine **bal**, süt tozu gibi besinlerle ilişkili olduğunu belirtir.",
-  "x": {
-   "A": "Bir yaş altında görülür.",
-   "B": "Ateş tipik bir başlangıç bulgusu değildir.",
-   "D": "Kabızlık, güçsüz ağlama gibi bulgular görülür.",
-   "E": "Sindirim yolu ile alınan sporlar sorumludur."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "İnfant (bebek) botulismusu ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "İki yaş üstü çocuklarda görülür",
+      "Her zaman ateş yüksektir",
+      "Bir yaş altı bebeklerde görülür ve bal tüketimi ile ilişkilidir",
+      "Kanlı ishalle başlar",
+      "Yalnızca yara yoluyla bulaşır"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "İnfant botulismusu **bir yaş altı bebeklerde** görülür ve sindirim kanalına ulaşan sporların kolonize olup toksin üretmesiyle, özellikle **bal tüketimi** ile ilişkilidir. Bebeklerin bağırsak florası henüz tam gelişmediği için sporlar kolonize olabilir.",
+    "x": {
+      "A": "İki yaş üstü çocuklarda değil, bağırsak florası olgunlaşmış olduğu için genellikle bir yaş altı bebeklerde görülür.",
+      "B": "Botulizm tablolarında ateş tipik olarak yüksek değildir; enfeksiyon genellikle afebrile seyreder.",
+      "D": "Kanlı ishal botulizmin bulgusu değildir; başlangıçta kabızlık ve genel güçsüzlük görülür.",
+      "E": "Yalnızca yara yoluyla bulaşmaz; bebek botulizmi sindirim yoluyla spor alımı ve bağırsak kolonizasyonu ile gerçekleşir."
+    },
+    "p": 46,
+    "hl": "Bir yaş altı bebeklerde görülür.",
+    "akilda": "İnfant botulizmi 1 yaş altı bebeklerde görülür ve kontamine bal veya toz ile bulaşır. Toksin dışarıdan hazır alınmaz, bağırsakta kolonize olan bakteriler tarafından üretilir. Başlıca belirtileri kabızlık ve güçsüz ağlamadır.",
+    "trap": "Öğrenci gıda kaynaklı erişkin botulizmi ile bebek botulizminin bulaş yollarını (hazır gıda toksini vs. sindirim kanalında spor kolonizasyonu) karıştırabilir.",
+    "av": 1
   },
-  "p": 46,
-  "hl": "Bir yaş altı bebeklerde görülür",
-  "akilda": "İnfant botulizm: <1 yaş, bal; kabızlık ve güçsüz ağlama.",
-  "trap": "1 yaş altı çocuğa bal yedirilmemeli."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Yara botulismusu ile gıda kaynaklı botulismusu ayıran özellik aşağıdakilerden hangisidir?",
-  "o": [
-   "Yara botulismusunda ateş çok yüksektir",
-   "Yara botulismusunda inkübasyon daha uzun (~10 gün) ve GİS semptomları daha azdır",
-   "Yara botulismusunda spastik felç görülür",
-   "Yara botulismusu yalnızca bebeklerde olur",
-   "Yara botulismusunda toksin rol oynamaz"
-  ],
-  "a": "B",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt yara botulismusunda **inkübasyonun ~10 gün ile daha uzun ve gastrointestinal semptomların daha az** olduğunu belirtir.",
-  "x": {
-   "A": "Ateş botulizm için tipik değildir.",
-   "C": "Botulizm gevşek felç yapar.",
-   "D": "Yara botulismusu yaralanmalarla ilişkilidir, bebek formu ayrıdır.",
-   "E": "Toksin merkezi roldedir."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Yara botulismusu ile gıda kaynaklı botulismusu ayıran özellik aşağıdakilerden hangisidir?",
+    "o": [
+      "Yara botulismusunda ateş çok yüksektir",
+      "Yara botulismusunda inkübasyon daha uzun (~10 gün) ve GİS semptomları daha azdır",
+      "Yara botulismusunda spastik felç görülür",
+      "Yara botulismusu yalnızca bebeklerde olur",
+      "Yara botulismusunda toksin rol oynamaz"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Yara botulizmi, delici yaralar veya apseler gibi anaerobik ortam sağlayan dokularda bakterinin üreyip toksin salgılamasıyla oluşur. Gıda kaynaklı botulizme göre inkübasyon süresi yaklaşık **10 gün** kadar daha uzundur ve sindirim sistemi semptomları klinik tabloda daha az belirgindir.",
+    "x": {
+      "A": "Botulizm tiplerinin hiçbirinde karakteristik olarak yüksek ateş beklenmez; hastalık nörolojik bulgularla seyreder.",
+      "C": "Botulizm, asetil kolin salınımının inhibisyonu nedeniyle spastik değil, flask (gevşek) felç ile karakterizedir.",
+      "D": "Yara botulizmi sadece bebeklerde değil, anaerobik ortam sağlayan yarası olan her yaş grubunda görülebilir.",
+      "E": "Yara botulizmi, yarada üreyen bakterilerin ürettiği toksinlerin sistemik dolaşıma geçmesiyle oluşan bir hastalıktır; toksin bu tablonun temelidir."
+    },
+    "p": 47,
+    "hl": "Ancak inkübasyonu daha uzun ve Gİ semptomlar daha az. Yara debridmanı gerektirir.",
+    "akilda": "Yara botulizmi: inkübasyon ~10 gün, GİS semptomu az.",
+    "trap": "Botulizmin tüm formlarını aynı klinik seyirle (GİS semptomları dahil) karıştırmak."
   },
-  "p": 47,
-  "hl": "inkübasyonu daha uzun ve Gİ semptomlar daha az",
-  "akilda": "Yara botulizmi: inkübasyon ~10 gün, GİS semptomu az."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum enfeksiyonunun (botulizm) tanısı ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Ateşin olmaması, simetrik nörolojik defisit ve normal duyu-zihinsel durum değerlidir",
-   "Yüksek ateş tanı koydurur",
-   "Asimetrik defisit tipiktir",
-   "Bilinç bulanıklığı erken bulgudur",
-   "Duyusal kayıp esastır"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt botulizm tanısında **ateşin olmaması, simetrik nörolojik defisitler ve normal duyu-zihinsel durumun** değerli olduğunu belirtir.",
-  "x": {
-   "B": "Ateş tipik değildir.",
-   "C": "Defisitler simetriktir.",
-   "D": "Zihinsel durum normaldir.",
-   "E": "Bulanık/çift görme dışında duyusal bozukluk olmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum enfeksiyonunun (botulizm) tanısı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Ateşin olmaması, simetrik nörolojik defisit ve normal duyu-zihinsel durum değerlidir",
+      "Yüksek ateş tanı koydurur",
+      "Asimetrik defisit tipiktir",
+      "Bilinç bulanıklığı erken bulgudur",
+      "Duyusal kayıp esastır"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Botulizm tanısında ateşin olmaması, simetrik nörolojik defisitlerin varlığı ve hastanın duyusal/zihinsel durumunun normal olması en önemli klinik göstergelerdir. Bu tablo, hastanın bilincinin açık olduğu ancak motor fonksiyonların felç olduğu bir durumu tanımlar.",
+    "x": {
+      "B": "Botulizmde ateş genellikle görülmez, ateşin varlığı başka enfeksiyonları düşündürmelidir.",
+      "C": "Botulizmde tipik olarak simetrik, yani vücudun her iki tarafını da etkileyen nörolojik defisitler görülür.",
+      "D": "Botulizmde hastanın zihinsel durumu korunmuştur, bilinç bulanıklığı beklenen bir bulgu değildir.",
+      "E": "Botulizmde bulanık veya çift görme dışında duyusal bozukluklar görülmez, duyusal sistem sağlamdır."
+    },
+    "p": 48,
+    "hl": "Ateşin olmaması Simetrik nörolojik defisitler Normal duyu ve zihinsel durum Normal / yavaş kalp atış hızı ve normal kan basıncı Bulanık / çift görme dışında duyusal bozuklukların olmaması Konuşma bozukluğu, disfaji (yutma zorluğu)",
+    "akilda": "Botulizm tanısı klinik bulgularla konur: Ateş yok, bilinç açık, duyu sistemi sağlam, kalp hızı ve kan basıncı normal. Nörolojik defisitler simetriktir; disfaji ve konuşma bozukluğu sık görülür. Laboratuvar testleri (kültür/toksin) tanıyı doğrulamak için kullanılır ancak klinik tablo tanı koydurucudur.",
+    "trap": "Öğrenci, nörolojik felç tablosunu bilinç kaybı veya duyu kaybı ile karıştırabilir.",
+    "av": 1
   },
-  "p": 48,
-  "hl": "Simetrik nörolojik defisitler",
-  "akilda": "Botulizm: ateş yok, simetrik defisit, duyu ve zihin normal."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum kültürde üretilirken, diğer tüm canlı mikroorganizmaları öldürmek için örnekler nasıl işlenir?",
-  "o": [
-   "4°C'de bekletilir",
-   "Gama ışını ile sterilize edilir",
-   "80°C'de 10 dakika ısıtılır",
-   "Formol ile fikse edilir",
-   "Asitle muamele edilir"
-  ],
-  "a": "C",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt örneklerin klostridium dışındaki canlı mikroorganizmaları öldürmek için **80°C'de 10 dakika ısıtılması** gerektiğini belirtir (sporlar ısıya dayanıklıdır).",
-  "x": {
-   "A": "4°C saklama bu amaca hizmet etmez.",
-   "B": "Gama ışını belirtilmez.",
-   "D": "Formol fiksasyonu kültür için uygun değildir.",
-   "E": "Asit muamelesi belirtilmez."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum kültürde üretilirken, diğer tüm canlı mikroorganizmaları öldürmek için örnekler nasıl işlenir?",
+    "o": [
+      "4°C'de bekletilir",
+      "Gama ışını ile sterilize edilir",
+      "80°C'de 10 dakika ısıtılır",
+      "Formol ile fikse edilir",
+      "Asitle muamele edilir"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Clostridium botulinum kültüründe, örnekteki diğer canlı mikroorganizmaları elemek ve sadece sporların kalmasını sağlamak için 80°C'de 10 dakika ısıtma işlemi uygulanır. Bu yöntem, vejetatif formların ölmesini sağlarken sporların canlı kalmasına olanak tanır.",
+    "x": {
+      "A": "4°C, gıdalarda spor gelişimini engellemek için kullanılan bir saklama sıcaklığıdır.",
+      "B": "Gama ışını sterilizasyon için kullanılır ancak kültür öncesi örnek hazırlamada standart bir yöntem değildir.",
+      "D": "Formol ile fiksasyon, doku örneklerini korumak için kullanılır, bakteri eleme yöntemi değildir.",
+      "E": "Asitle muamele, gıdaların korunması için kullanılan bir yöntemdir, bakteri izolasyonu için standart değildir."
+    },
+    "p": 48,
+    "hl": "Kültürde üretirken örnekler tüm klostridium dışındaki tüm canlı mo.ların öldürülmesi için 80oC’de 10 dk. ısıtılmalıdır.",
+    "akilda": "Sporların izolasyonu: 80°C'de 10 dakika ısıtma, vejetatif formları öldürür, sporları izole eder. Toksinin inaktivasyonu: 60-100°C'de 10 dakika ısıtma toksini yıkar. Botulizm tanısında klinik bulgular esastır, kültür ve toksin analizi (serum, dışkı, gıda) doğrulamak için kullanılır.",
+    "trap": "Öğrenci, toksinin 60-100°C'de 10 dakikada yıkılması bilgisi ile sporların ısıya dayanıklılığını karıştırabilir.",
+    "av": 1
   },
-  "p": 48,
-  "hl": "80oC’de 10 dk. ısıtılmalıdır",
-  "akilda": "Botulinum kültürü: örnek 80°C'de 10 dk ısıtılır (spor seçici)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Clostridium botulinum enfeksiyonunun tedavisinde serbest dolaşan toksinleri bağlamak için kullanılan ajan aşağıdakilerden hangisidir?",
-  "o": [
-   "Monovalan A antitoksini",
-   "Toksoid aşı",
-   "İntravenöz immünglobulin",
-   "Kolestiramin",
-   "Trivalan botulinum antitoksini (A, B, E)"
-  ],
-  "a": "E",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt tedavide **toksin A, B ve E'ye karşı trivalan botulinum antitoksin** kullanıldığını, bunun kan dolaşımındaki serbest toksinleri bağladığını belirtir.",
-  "x": {
-   "A": "Monovalan değil trivalan antitoksin kullanılır.",
-   "C": "IVIG belirtilmez.",
-   "D": "Kolestiramin C.difficile tedavisinde geçer.",
-   "B": "Toksoid aşı akut tedavide kullanılmaz."
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "Clostridium botulinum enfeksiyonunun tedavisinde serbest dolaşan toksinleri bağlamak için kullanılan ajan aşağıdakilerden hangisidir?",
+    "o": [
+      "Monovalan A antitoksini",
+      "Toksoid aşı",
+      "İntravenöz immünglobulin",
+      "Kolestiramin",
+      "Trivalan botulinum antitoksini (A, B, E)"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slayt tedavide **toksin A, B ve E'ye karşı trivalan botulinum antitoksin** kullanıldığını, bunun kan dolaşımındaki serbest toksinleri bağladığını belirtir.",
+    "x": {
+      "A": "Monovalan değil trivalan antitoksin kullanılır.",
+      "C": "IVIG belirtilmez.",
+      "D": "Kolestiramin C.difficile tedavisinde geçer.",
+      "B": "Toksoid aşı akut tedavide kullanılmaz."
+    },
+    "p": 49,
+    "hl": "3. Toksin A, B ve E’ye karşı trivalan botulinum antitoksin kullanımı kan dolaşımındaki serbest toksinleri bağladığı için klinik tablo geç düzelir.",
+    "akilda": "Botulizm tedavisi: ventilasyon + trivalan antitoksin (A,B,E)."
   },
-  "p": 49,
-  "hl": "trivalan botulinum antitoksin kullanımı",
-  "akilda": "Botulizm tedavisi: ventilasyon + trivalan antitoksin (A,B,E)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "İnfant botulismusundan korunmak için aşağıdakilerden hangisi önerilir?",
-  "o": [
-   "Bir yaşından küçük çocuğa bal yedirilmemelidir",
-   "Çiğ süt verilmelidir",
-   "Erken dönemde antibiyotik verilmelidir",
-   "Toksoid aşı yapılmalıdır",
-   "Çocuğa yüksek proteinli diyet verilmelidir"
-  ],
-  "a": "A",
-  "src": "Komite slaytı",
-  "tag": "slayt",
-  "why": "Slayt sporların kontamine **bal** ile ilişkilendirildiğini ve bu nedenle **1 yaşından küçük çocuğa bal yedirilmemesi** gerektiğini belirtir.",
-  "x": {
-   "B": "Çiğ süt önerisi slaytta yoktur.",
-   "C": "Profilaktik antibiyotik önerilmez.",
-   "D": "Toksoid aşı infant botulizmi korunmasında belirtilmez.",
-   "E": "Yüksek protein diyeti ile ilişkilendirilmez."
-  },
-  "p": 50,
-  "hl": "1 yaşından küçük çocuğa bal yedirilmemeli",
-  "akilda": "İnfant botulizmi korunma: <1 yaş bal yok."
- }
+  {
+    "deck": "mb_sporlu",
+    "sec": "full",
+    "stem": "İnfant botulismusundan korunmak için aşağıdakilerden hangisi önerilir?",
+    "o": [
+      "Bir yaşından küçük çocuğa bal yedirilmemelidir",
+      "Çiğ süt verilmelidir",
+      "Erken dönemde antibiyotik verilmelidir",
+      "Toksoid aşı yapılmalıdır",
+      "Çocuğa yüksek proteinli diyet verilmelidir"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Bebek botulizmi, sporlarla kontamine olmuş **bal** tüketimi ile doğrudan ilişkilidir. Bir yaşından küçük çocukların sindirim sisteminde kolonize olan bakteriler toksin üreterek hastalığa yol açtığı için bu yaş grubuna bal verilmesi önerilmez. Sporların sindirim yoluyla alınması, bebeklerde botulizmin en yaygın bulaşma yollarından biridir.",
+    "x": {
+      "B": "Çiğ süt tüketimi bebek botulizmi için doğrudan bir risk faktörü olarak belirtilmemiştir, bal tüketimi en temel risk kaynağıdır.",
+      "D": "Botulizm için bebeklere uygulanan rutin bir toksoid aşı programı bulunmamaktadır, korunma daha çok beslenme alışkanlıklarıyla sağlanır.",
+      "E": "Yüksek proteinli diyet bebek botulizmini önlemez; hastalığın temel nedeni spor içeren gıdaların sindirim yoluyla alınmasıdır.",
+      "C": "Profilaktik antibiyotik önerilmez."
+    },
+    "p": 50,
+    "hl": "Bebek botulismusunda sporlar kontamine BAL tüketimi ile ilişkilendirildiği için 1 yaşından küçük çocuğa bal yedirilmemeli",
+    "akilda": "İnfant botulizmi, bağırsaklarda kolonizasyon ve toksin üretimi ile karakterizedir. **Bal**, sporları içerebilen en önemli kaynaktır; bu nedenle 1 yaş altı bebeklere verilmemelidir. Semptomlar kabızlık ve güçsüz ağlama ile başlar, solunum durmasına kadar ilerleyebilir. Hastalık, sporla kontamine toprak veya tozun sindirimi ile de ortaya çıkabilir.",
+    "trap": "Öğrenci, tüm konservelerin riskli olduğunu düşünerek konserve gıdalardan kaçınmanın bebekler için yeterli olacağını sanabilir.",
+    "av": 1
+  }
 ]

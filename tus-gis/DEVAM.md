@@ -2,6 +2,15 @@
 
 Son güncelleme: 2026-12-15
 
+## 15.12 16:50 — SON DURUM (önce bunu oku)
+- Tam devir belgesi: `export/DEVIR.md` (kullanıcıya giden kopyada GİS mesajlarının tam dökümü de var).
+- Kullanıcı Gemini/dış araç zincirini DURDURTTU ("repoları durdur, sen kendin hazırla"): soru ve açıklamaları Claude yazar.
+  Zamanlanmış görev (gen_eksik, 03:04/12:04) kapatıldı.
+- Açıklama sorunu (5633 full): 3828 kısa gerekçe, 4187 akılda kalsın = slayt satırı kopyası, 4160 tuzaksız, ~917 SS alakasız.
+  Gemini ile kısmen yenilenen: mb_rickettsia 153, mb_chlamydia 128, mb_sporlu 257, mb_neisseria 67 (`av=1`).
+  Sıradaki iş: `bin/calisma.py` çalışma kâğıdı → Claude yazar → `bin/uygula.py` (yazılacak, `av=2`) → `kur.sh` → gönder.
+- SS kırpma satır başını kesiyor, SS alt yazısı yandaki sütuna taşıyor → `slss.shot` + `proto.slide` düzeltilecek.
+
 ## 15.12 durumu (sınav 18.12)
 - Arel fakülte çıkmışları: 21-22 (GİS.pdf), 22-23 (Kurul-3 GİS.docx), 23-24 (3-Sindirim Sistemi.pdf foto) → `sol/exam/arel_*.py`, `bin/fakulte_ekle.py` ile eklendi (toplam Arel 303). Bağışıklık/parazit/viroloji soruları `mb_imm/mb_para/mb_viro` destelerinde (yalnız Arel kitabında).
 - Şık açıklaması (`x`): `bin/sik_aciklama.py` (lite modeller) → full soruların ~%99'unda var. Seçim `deck` alanına göre.

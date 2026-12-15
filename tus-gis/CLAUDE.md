@@ -45,6 +45,8 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Fakülte SS eşleşmesi çoğu zaman alakasız çıkar → elle bak, uymayanı `fakulte_ekle.SS_YOK`'a yaz (SS'siz girer).
 - Yalnız lite modellerle ağır iş verimsiz (15.12: banka 55 dk'da 263 adaydan 9 soru, gensoru 8 dk'da 0; hakem-2 zinciri yavaş): flash kotası (08:00 UTC) yenilenince çalıştır. Kitap globları desteye ait TÜM dosyaları kapsamalı (mb_sporlu_part 156 soru dışarıda kalmıştı).
 
+- 15.12: Gemini açıklamaları yetersiz bulundu; kullanıcı "repoları durdur, sen kendin hazırla" dedi → soru/açıklama yazımı Claude'da (`calisma.py`). SS yeri kökteki kelimeye göre değil, doğru şıktaki bilginin geçtiği cümleye göre TÜM destede aranır (Rickettsia aktin örneği: 7. değil 13. slayt). Tam devir: `export/DEVIR.md`.
+
 ## Komutlar
 `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · `bin/banka_deste.py [deste...] [--say] [--limit N]` (çıkmış TUS + banka → slaytta karşılığı olan, kapıdan geçen) · `bin/kur.sh <deste>...` (PDF) · zamanlanmış: `bin/gen_eksik.sh` (03:04 + 12:04)
 
