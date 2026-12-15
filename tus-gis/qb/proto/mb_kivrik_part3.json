@@ -15,7 +15,7 @@
     "tag": "slayt",
     "why": "V. cholerae spor yapmaz; **ısı, dezenfektan, asit ve kuruluğa çok duyarlıdır**.",
     "x": {
-      "B": "V. cholerae spor yapmaz.",
+      "B": "Vibrio cholerae spor oluşturmayan bir bakteridir, spor yapısı ile ısıya direnç göstermez.",
       "C": "Dışkıda normal ısıda ve asit ortamda yalnızca 1-2 gün canlı kalır.",
       "D": "Dezenfektanlara duyarlıdır.",
       "A": "Lamda kuru halde yalnızca 3 saat canlı kalabilir."
@@ -367,7 +367,7 @@
     "why": "V. cholerae **laktozu çok geç fermente eder, bu nedenle laktoz (-) gibi görülür**; **sükrozu fermente eder** (TCBS'de sarı koloni).",
     "x": {
       "A": "İfade terstir; geç fermente edilen laktozdur.",
-      "C": "Sükrozu fermente eder.",
+      "C": "Vibrio cholerae laktozu geç de olsa fermente eder ve sükrozu fermente etme yeteneğine sahiptir.",
       "D": "Laktoz fermentasyonu çok yavaştır.",
       "E": "Sükroz da fermente edilir."
     },
@@ -443,7 +443,7 @@
     "x": {
       "B": "Bu süreler slaytta verilenden kısadır.",
       "C": "24-48 saat slaytta verilmemiştir.",
-      "D": "2-5 gün slaytta geçmez.",
+      "D": "2 gün sonra şok ve 5 gün sonra ölüm süreci koleranın hızlı seyreden klinik tablosu ile uyuşmaz.",
       "E": "Kolera çok daha hızlı seyreder."
     },
     "p": 58,
@@ -544,7 +544,7 @@
       "A": "Değişiklikler ters verilmiştir.",
       "C": "Belirgin hemokonsantrasyon ve asidoz gelişir.",
       "E": "Kan pH'sı düşer, yükselmez.",
-      "B": "Hematokrit yükselir."
+      "B": "Sıvı kaybı kanın yoğunlaşmasına ve Hct'nin yükselmesine, metabolik asidoz ise pH'nın düşmesine yol açar."
     },
     "p": 60,
     "hl": "Sıvı kaybına bağlı Hct yükselir. Kan",
@@ -669,7 +669,7 @@
       "A": "Bakteri aside duyarlıdır, asidik ortamda üreyemez.",
       "C": "Üreme ortamında %2-3 NaCl ister.",
       "D": "Asidik ortam üreme için uygun değildir.",
-      "E": "Kuruluğa çok duyarlıdır."
+      "E": "V. cholerae hipertonik ortamı sevmez; kuru ortamlarda canlılığını yitirir, nemli ve alkali ortamda yaşamını sürdürür."
     },
     "p": 64,
     "hl": "İnce barsağın alkali ve safralı ortamında bakteri ürer.",
@@ -793,7 +793,7 @@
     "why": "Kolerada dışkının mikroskobisinde **lökosit ve eritrosit yoktur**; karanlık alan mikroskobisinde çılgın hareketli, sinek uçuşması gibi görünüm izlenir.",
     "x": {
       "A": "Bol lökosit invaziv ishallerde (örn. Shigella) görülür.",
-      "C": "Eritrosit de bulunmaz.",
+      "C": "İnvaziv olmayan bir hastalık olduğu için dışkıda eritrosit görülmez; dışkıdaki pirinç suyu görünümü mukus ve dökülen epitelden kaynaklıdır.",
       "D": "Makrofaj hakimiyeti kolera dışkısında tanımlanmamıştır.",
       "E": "Parazit yumurtası kolera ile ilişkili değildir."
     },
@@ -818,8 +818,8 @@
     "why": "Koleranın **rezervuarı insandır** ve **vektör ile arakonakçısı yoktur**; insandan insana fekal-oral yolla bulaşır.",
     "x": {
       "B": "Kene ile bulaş kolera için tanımlanmamıştır.",
-      "C": "Arakonakçı yoktur.",
-      "D": "Rezervuar insandır.",
+      "C": "V. cholerae için arakonak gerekmez; yaşam döngüsü insan rezervuarı üzerinde fekal-oral yol ile devam eder.",
+      "D": "Kümes hayvanları kolera rezervuarı değildir; hastalıkta tek rezervuar insandır ve bulaşma doğrudan insandan insana olmaktadır.",
       "A": "Zoonoz olan Campylobacter infeksiyonudur."
     },
     "p": 69,
@@ -867,7 +867,7 @@
     "tag": "slayt",
     "why": "**Civciv eritrositleri ile hemaglutinasyon klasik kolerada pozitif, El Tor'da negatiftir**; aynı şekilde klasik IV fajı ile erime klasikte (+), El Tor'da (-)'dir.",
     "x": {
-      "B": "Sonuç ters verilmiştir.",
+      "B": "Klasik biyotip civciv eritrositleri ile hemaglutinasyon oluştururken, El Tor biyotipi bu reaksiyonu vermez.",
       "C": "El Tor negatif sonuç verir.",
       "D": "Klasik biyotip pozitif sonuç verir.",
       "A": "Test her iki biyotipte uygulanır."
@@ -970,7 +970,7 @@
       "A": "Tuzsuz ortamda üremez; halofiliktir.",
       "B": "%0,5 slaytta verilen eşik değildir.",
       "D": "%7-8 NaCl üremeyi artıran orandır, minimum değer değildir.",
-      "E": "%15 NaCl slaytta geçmez."
+      "E": "%15 tuz yoğunluğu V. parahaemolyticus için oldukça yüksektir; üremesi %7-8 civarında en yüksek düzeye ulaşır."
     },
     "p": 76,
     "hl": "Basit besiyerinde en az % 2 tuz konsantrasyonunda ürer.",
@@ -1020,7 +1020,7 @@
       "A": "Vibrionaceae üyeleri oksidaz pozitiftir.",
       "C": "V. mimicus non-halofiliktir.",
       "D": "Vibriolar çok hareketlidir.",
-      "E": "Vibriolar spor yapmaz."
+      "E": "Vibrio türleri spor yapmaz; spor oluşumu Vibrio cinsine ait bir özellik değil, başka bakterilere özgüdür."
     },
     "p": 77,
     "hl": "V. cholerae’nın sukroz (-) varyantıdır.",
@@ -1092,9 +1092,9 @@
     "tag": "slayt",
     "why": "P. shigelloides oksidaz pozitif, su ve toprak bakterisidir; **Shigella ile ortak antijenleri** vardır ve gastroenterit yapar.",
     "x": {
-      "A": "Oksidaz pozitiftir.",
+      "A": "Plesiomonas shigelloides Vibrio ailesi ile benzer şekilde oksidaz pozitif bir özelliğe sahip olan bir bakteridir.",
       "C": "Su ve toprak bakterisi olarak tanımlanmıştır.",
-      "D": "Gastroenterit yapar.",
+      "D": "Plesiomonas shigelloides bağırsak enfeksiyonlarına neden olur; insanlarda gastroenterit tablosu oluşturan bir bakteri türüdür.",
       "B": "Vibrionaceae ile ilişkili Gram negatif bir bakteridir."
     },
     "p": 80,
@@ -1118,8 +1118,8 @@
     "why": "V. cholerae **katalaz ve oksidaz pozitif**, **sitratta üreyen**, **H2S (-)**, **indol (+)** bir bakteridir ve nitratı nitrite çevirir. H2S pozitifliği yanlıştır.",
     "x": {
       "A": "Katalaz ve OKSİDAZ pozitiftir.",
-      "B": "Sitratta ürerler.",
-      "D": "İndol (+)'dir.",
+      "B": "Vibrio cholerae sitratta üreyebilme özelliğine sahip bir bakteridir, bu ifade doğru bir bilgidir.",
+      "D": "Vibrio cholerae indol pozitif bir bakteridir, bu ifade doğru bir bilgidir.",
       "E": "Nitrattan nitrit yapar; bu özellik kolera kırmızısı reaksiyonunun temelidir."
     },
     "p": 54,

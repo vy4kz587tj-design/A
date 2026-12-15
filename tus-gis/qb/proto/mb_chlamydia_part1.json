@@ -40,7 +40,7 @@
     "tag": "slayt",
     "why": "**C. psittaci (Chlamydophila psittaci)** kuşlarla (papağan) ilişkilidir, nadiren insanda hastalık yapar.",
     "x": {
-      "A": "Yalnız insanda bulunur.",
+      "A": "C. trachomatis kuşlarla değil, sadece insanlarla ilişkili olup insandan insana bulaşan bir klamidya türüdür.",
       "C": "Yalnız insanda, pnömoni ile ilişkilidir.",
       "D": "İnsanda enfeksiyon yapmaz.",
       "E": "Klamidya türü değildir; Mollicutes sınıfındadır."
@@ -169,7 +169,7 @@
     "x": {
       "B": "Hücre duvarsızlık Mycoplasma'ya özgüdür.",
       "C": "Hem DNA hem RNA içerirler.",
-      "D": "Ribozomları vardır.",
+      "D": "Klamidyaların protein sentezini sağlayan ribozomları mevcuttur, zorunlu parazitliklerinin temel sebebi ATP üretememeleridir.",
       "E": "Kendi proteinlerini sentezlerler."
     },
     "p": 5,
@@ -193,7 +193,7 @@
     "why": "Merkezi yoğun kor bölge **sitoplazma zarı ve çift katlı dış zar** ile çevrilidir.",
     "x": {
       "A": "Gram-pozitif hücre duvarı özelliğidir.",
-      "B": "Mycoplasma yapısıdır.",
+      "B": "Klamidya yapısı sitoplazma zarı ve dış zar ile çevrilidir, sterol içeriklerine dair özel bir tanımlama yoktur.",
       "D": "Slaytta kapsülden söz edilmez.",
       "E": "Aside dirençli bakterilere özgüdür."
     },
@@ -244,7 +244,7 @@
     "x": {
       "A": "Kendi ribozomları vardır.",
       "C": "ATP'ye bağımlıdır ama sentezi kendisi yapar.",
-      "D": "Virüs özelliğidir.",
+      "D": "Klamidyalar virüs değil bakteridir, bu nedenle kapsid proteini oluşturmazlar.",
       "E": "Slaytta geçmez; retrovirüs özelliğidir."
     },
     "p": 6,
@@ -268,8 +268,8 @@
     "why": "Üreme döngüsünde **elementer cisimcik (EC)** ve **retiküler cisimcik (RC)** formlarına dönüşür.",
     "x": {
       "A": "Sporlu bakterilerin formlarıdır.",
-      "B": "Protozoon formlarıdır.",
-      "C": "Leishmania formlarıdır.",
+      "B": "Trofozoit ve kist yapıları protozoonlara özgü formlardır, klamidya ise prokaryotik bir bakteri hücresidir.",
+      "C": "Leishmania türlerine özgü olan promastigot ve amastigot formları, klamidyaların üreme döngüsünde bulunmaz.",
       "D": "Hücre duvarı hasarlı bakteri formlarıdır."
     },
     "p": 6,
@@ -295,7 +295,7 @@
       "A": "Tersidir: NAGA var, NAMA yok.",
       "C": "Gerçek peptidoglikan tabaka içermez.",
       "D": "Slaytta geçmez; Gram-pozitif özelliği.",
-      "E": "Mycoplasma özelliğidir."
+      "E": "Sterol yapısı mikoplazmalara özgüdür, klamidya hücre duvarı sterol içermez."
     },
     "trap": "NAMA yok ≠ peptidoglikan hiç yok: bölünmeye yetecek kadar işlevsel peptidoglikan vardır.",
     "p": 7,
@@ -318,8 +318,8 @@
     "tag": "slayt",
     "why": "Klamidya hücre duvarında **beta 1-4 glikozit bağları olmadığı için lizozimler etkisizdir**.",
     "x": {
-      "A": "Slaytta kapsül yoktur.",
-      "B": "Slaytta geçmez.",
+      "A": "Klamidyalarda kapsül yapısı bulunmaz, lizozim etkisizliği hücre duvarındaki peptidoglikan bağlarının yapısıyla ilgilidir.",
+      "B": "Klamidyaların lizozim inhibitörü salgıladığına dair bir bilgi bulunmamaktadır.",
       "D": "Klamidyanın hücre duvarı vardır.",
       "E": "LPS içerir (zayıf endotoksin)."
     },
@@ -343,10 +343,10 @@
     "tag": "slayt",
     "why": "Klamidyalar **Gram yöntemi ile tanımlanmaz**; diğer ifadeler slaytta doğrudur.",
     "x": {
-      "B": "Doğrudur.",
-      "C": "Doğrudur.",
-      "D": "Doğrudur.",
-      "E": "Doğrudur."
+      "B": "Klamidyaların hücre duvarı zayıf endotoksin yapısında lipopolisakkarit (LPS) içerir.",
+      "C": "Klamidyalar kendi bölünmelerini sağlayacak kadar işlevsel peptidoglikana sahiptir.",
+      "D": "Klamidya hücre duvarında N-asetil glukozamin (NAGA) bulunur.",
+      "E": "Hücre duvarında beta 1-4 glikozit bağları olmadığı için lizozimler etkisizdir."
     },
     "p": 7,
     "hl": "Gram yöntemi ile tanımlanmaz",
@@ -368,10 +368,10 @@
     "tag": "slayt",
     "why": "NAMA olmamasına rağmen klamidyalar **çok az da olsa kendi bölünmesini sağlayacak kadar işlevsel peptidoglikana** sahiptir.",
     "x": {
-      "A": "Slaytta geçmez.",
-      "C": "Mycoplasma özelliğidir.",
-      "D": "Bulunmaz.",
-      "E": "Bulunmaz."
+      "A": "Klamidyalar kendi peptidoglikanlarını sentezler, konaktan almazlar.",
+      "C": "Sterol içeren zar yapısı bölünme mekanizması ile doğrudan ilgili değildir.",
+      "D": "Klamidyalarda teikoik asit tabakası bulunmaz.",
+      "E": "Klamidyalarda kapsül yapısı yoktur."
     },
     "p": 7,
     "hl": "Çok az da olsa kendi bölünmesini sağlayacak kadar işlevsel",
@@ -395,7 +395,7 @@
     "x": {
       "A": "Klamidyada NAMA bulunmaz.",
       "B": "LPS Gram-negatiflerde de vardır.",
-      "D": "Mycoplasma özelliğidir.",
+      "D": "Klamidya zar yapısında sterol bulunmaz.",
       "E": "Klamidyalar hareketsizdir."
     },
     "p": 8,
@@ -418,10 +418,10 @@
     "tag": "slayt",
     "why": "**Disülfit çapraz bağlar** EC duvarının sertliği ve osmotik kararlılığına katkı verir; EC'ler **sporlar gibi zor koşullara dayanıklıdır**.",
     "x": {
-      "A": "Slaytta yoktur.",
+      "A": "Klamidyalarda koruyucu bir polisakkarit kapsül bulunmaz.",
       "B": "Gerçek spor özelliğidir; klamidyada geçmez.",
-      "C": "EC metabolik inaktiftir.",
-      "D": "Mycoplasma özelliğidir."
+      "C": "Elementer cisimcik metabolik olarak inaktiftir, bu inaktivite zor koşullara dayanıklılığını sağlar.",
+      "D": "Klamidya zarında sterol bulunmaz."
     },
     "p": 8,
     "hl": "EC’ler bakteri sporları gibi zor koşullara",
@@ -495,9 +495,9 @@
     "why": "MOMP genindeki değişken bölgelere göre biyovar/serovara ayrılanlar **C. trachomatis ve C. psittaci**'dir; **C. pneumoniae tek serovarlıdır**.",
     "x": {
       "A": "Doğru: EC enfeksiyöz, RC replikatif form.",
-      "B": "Doğrudur.",
-      "D": "Doğrudur.",
-      "E": "Doğru: NAMA yoktur."
+      "B": "C. trachomatis trahom ve genital enfeksiyonların temel etkenidir.",
+      "D": "Klamidyalar konak hücreye bağımlı zorunlu hücre içi bakterilerdir.",
+      "E": "Klamidya hücre duvarında klasik peptidoglikan (muramik asit) bulunmaz."
     },
     "p": 8,
     "hl": "MOMP’ları kodlayan genin değişken",
@@ -519,10 +519,10 @@
     "tag": "slayt",
     "why": "Şemada **LPS, PG, MOMP, Pmps, OmcA, OmcB ve Omp85** gösterilir; teikoik asit Gram-pozitif bileşenidir.",
     "x": {
-      "A": "Şemada gösterilir.",
-      "C": "Şemada gösterilir.",
-      "D": "Şemada gösterilir.",
-      "E": "Şemada gösterilir."
+      "A": "MOMP, EC'lerin periplazmik ve dış zar ilişkili temel proteinlerinden biridir.",
+      "C": "OmcB, EC'lerin dış zarında bulunan ve yapısal bütünlüğü sağlayan bir proteindir.",
+      "D": "Omp85, EC'lerin periplazmik ve dış zar ilişkili bileşenlerindendir.",
+      "E": "Pmps, EC'lerin dış zar yapısında yer alan ve şemada gösterilen proteinlerdir."
     },
     "p": 9,
     "hl": "Lipopolisakkarit (LPS), peptidoglikan (PG), MOMP, Pmps, OmcA, OmcB ve Omp85",
@@ -544,10 +544,10 @@
     "tag": "slayt",
     "why": "**EC**: 250-300 nm, **enfeksiyöz**, enfekte parçalanmış konak hücrelerden salınır, **metabolik inaktif**.",
     "x": {
-      "B": "RC'nin çapıdır.",
-      "C": "RC metabolik aktiftir.",
-      "D": "RC'nin tanımıdır.",
-      "E": "EC enfeksiyöz formdur."
+      "B": "Elementer cisimciğin çapı 250-300 nm'dir, 500-600 nm olan form retiküler cisimcik (RC) formudur.",
+      "C": "Elementer cisimcik metabolik olarak inaktiftir.",
+      "D": "Replikasyon ve büyüme ile ilgili intrasitoplazmik form retiküler cisimcik (RC) formudur.",
+      "E": "Elementer cisimcik klamidyanın enfeksiyöz olan formudur."
     },
     "trap": "Küçük olan (EC) bulaştırır; büyük olan (RC) çoğalır.",
     "p": 10,
@@ -570,10 +570,10 @@
     "tag": "slayt",
     "why": "Konak hücreden salınıp yeni hücreleri enfekte eden **EC**'dir; **RC enfeksiyöz değildir**, hücre içinde çoğalır.",
     "x": {
-      "A": "Doğrudur.",
-      "B": "Doğrudur.",
-      "C": "Doğrudur.",
-      "D": "Doğrudur."
+      "A": "Retiküler cisimciğin çapı 500-600 nm'dir.",
+      "B": "Retiküler cisimcik metabolik olarak aktiftir.",
+      "C": "Retiküler cisimcik enfeksiyöz değildir.",
+      "D": "Retiküler cisimcik replikasyon ve büyümeden sorumlu intrasitoplazmik formdur."
     },
     "p": 10,
     "hl": "Replikasyon ve büyüme ile ilgili intrasitoplazmik form",
@@ -596,9 +596,9 @@
     "why": "EC temel gövdesi DNA, **gizli DNA plazmiti**, RNA polimeraz ve ribozomları içerir.",
     "x": {
       "A": "Protein sentezi organelidir, genetik eleman değildir.",
-      "B": "Enzimdir.",
+      "B": "RNA polimeraz transkripsiyon sürecini yöneten enzimdir.",
       "C": "Hücre duvarı bileşenidir.",
-      "E": "Dış zar proteinidir."
+      "E": "MOMP dış zar proteinidir."
     },
     "p": 10,
     "hl": "Temel gövde DNA, gizli DNA plazmiti, RNA polimeraz ve ribozomları",
@@ -623,7 +623,7 @@
       "A": "Klamidyalar spor oluşturmaz; EC sadece spora benzer dayanıklılıktadır.",
       "B": "RC ikili fisyonla bölünür.",
       "C": "Sitoplazmik vakuolde çoğalır.",
-      "E": "Zorunlu hücre içidir."
+      "E": "Klamidyalar zorunlu hücre içi parazitidir, hücre dışında çoğalamazlar."
     },
     "p": 10,
     "hl": "Üreme evrimi diğer bakterilerden farklı",
@@ -646,8 +646,8 @@
     "why": "C. trachomatis'in üç biyovarı vardır; insanı enfekte edenler **trahom ve LGV biyovarlarıdır**.",
     "x": {
       "A": "Fare pnömoni biyovarı insanı enfekte etmez.",
-      "B": "TWAR C. pneumoniae'dir.",
-      "D": "İnsanı enfekte etmez.",
+      "B": "TWAR, C. pneumoniae etkeninin serovar adıdır.",
+      "D": "İnsanı enfekte eden biyovarlar trahom ve LGV'dir.",
       "E": "Psittakoz C. psittaci hastalığıdır."
     },
     "p": 11,
@@ -671,7 +671,13 @@
     "why": "Biyovarlar **MOMP'taki antijenik farklılıklara göre 19 serotipe** ayrılır (A-K, L1, L2, L2a, L3 ve alt tipler).",
     "p": 11,
     "hl": "antijenik farklılıklara göre 19 serotipe",
-    "akilda": "MOMP antijenik farklılığı → 19 serotip."
+    "akilda": "MOMP antijenik farklılığı → 19 serotip.",
+    "x": {
+      "B": "3, klamidyanın serotip sayısı değil, sahip olduğu biyovar sayısıdır.",
+      "C": "12 sayısı klamidya serotiplerinin toplamını temsil etmez, bu serotipler 19 farklı antijenik grupta toplanır.",
+      "D": "15 sayısı klamidya serotiplerinin sayısı ile ilişkisiz olup herhangi bir biyovarsal sınıflandırmayı ifade etmez.",
+      "E": "25 sayısı klamidya serotipleri için tanımlanmış bir değer değildir, toplam serotip sayısı 19 olarak belirtilmiştir."
+    }
   },
   {
     "deck": "mb_chlamydia",
@@ -690,7 +696,7 @@
     "why": "**Trahom biyovarı okülo-genital hastalıklarla** ilişkilidir.",
     "x": {
       "A": "Lenfogranüloma venereum etkenidir.",
-      "C": "İnsanı enfekte etmez.",
+      "C": "Fare pnömoni biyovarı, insanları enfekte etmeyen, sadece kemirgenlerde pnömoni etkeni olarak tanımlanmış klamidya suşlarını kapsar.",
       "D": "C. pneumoniae serovarıdır.",
       "E": "Slaytta C. trachomatis biyovarı olarak geçmez."
     },
@@ -715,9 +721,9 @@
     "why": "**L1, L2, L2a ve L3** serotipleri **LGV** (lenfogranüloma) biyovarına aittir.",
     "x": {
       "A": "A-K serotipleri trahom biyovarındadır.",
-      "B": "İnsan serotipi değildir.",
-      "C": "C. pneumoniae'dir.",
-      "D": "C. psittaci'dir."
+      "B": "Fare pnömoni biyovarı, insanları enfekte etmeyen ve kemirgenlerde hastalık yapan klamidya suşlarını temsil eden ayrı bir biyovardır.",
+      "C": "TWAR, Chlamydophila pneumoniae türünün eski adıdır ve C. trachomatis serotipleri ile herhangi bir biyovarsal ilişkisi bulunmaz.",
+      "D": "Psittakoz etkeni Chlamydia psittaci'dir ve bu türün serotipleri L harfi ile gösterilen serotiplerden tamamen farklıdır."
     },
     "trap": "L = LGV; A-C trahom, D-K okülogenital.",
     "p": 11,

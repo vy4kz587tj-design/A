@@ -17,7 +17,7 @@
     "x": {
       "A": "Hücre duvarında kitin/glukan yoktur.",
       "B": "Çekirdek zarı yoktur (prokaryottur).",
-      "C": "Sporsuzdur.",
+      "C": "Actinomyces sporsuz bir bakteridir, mantarların aksine üreme veya direnç için spor oluşturmaz.",
       "D": "Aside dirençli değildir (ARB negatif)."
     },
     "p": 21,
@@ -40,10 +40,10 @@
     "tag": "slayt",
     "why": "A. israelii mantara benzese de **hücre duvarında kitin/glukan yok**, çekirdek zarı yok ve antibakteriyellere duyarlıdır.",
     "x": {
-      "A": "Çekirdek zarı yoktur.",
-      "B": "Sporsuzdur.",
+      "A": "Çekirdek zarı prokaryotlarda bulunmaz; Actinomyces bir bakteri olup çekirdek zarına sahip değildir.",
+      "B": "Actinomyces sporsuz bir bakteridir; gerçek mantarlar gibi spor oluşturma yeteneği yoktur.",
       "D": "Antibakteriyellere duyarlıdır.",
-      "E": "ARB negatiftir."
+      "E": "Actinomyces aside dirençli değildir (ARB negatiftir); bu özellik Mycobacterium ve Nocardia'ya aittir."
     },
     "p": 21,
     "hl": "Hücre duvarında kitin / glukan yok",
@@ -66,9 +66,9 @@
     "why": "A. israelii **Gram pozitif, sporsuz ve aside dirençli değildir (ARB negatif)**.",
     "x": {
       "B": "Gram pozitiftir, ARB negatiftir.",
-      "C": "ARB negatiftir.",
-      "D": "Gram pozitiftir.",
-      "E": "Sporsuzdur."
+      "C": "Actinomyces gram pozitif olmakla birlikte aside dirençli (ARB) değildir.",
+      "D": "Actinomyces gram negatif değil, difteroidlere benzeyen gram pozitif bir basildir.",
+      "E": "Actinomyces sporsuz bir bakteri olduğundan standart spor boyalarıyla pozitif boyanmaz."
     },
     "p": 21,
     "hl": "Aside dirençli değil (ARB negatif)",
@@ -92,8 +92,8 @@
     "x": {
       "A": "Sporsuzdur, ısıya dirençli spor yapmaz.",
       "B": "60-65°C'de bir saatte ölür.",
-      "C": "Kuruluğa dayanıksızdır.",
-      "E": "Isıya dayanıksızdır."
+      "C": "Actinomyces kuruluğa ve ısıya karşı oldukça dayanıksız bir mikroorganizmadır.",
+      "E": "Pastörizasyona dirençli olmayıp, 60-65°C gibi görece düşük sıcaklıklarda kolayca inaktive olur."
     },
     "p": 21,
     "hl": "60-650C’de bir saatte ölür",
@@ -116,9 +116,9 @@
     "why": "A. israelii **difteroidlere benzer V ve Y gibi dallanmalar gösteren bölmeli pleomorfik çomak** şeklindedir.",
     "x": {
       "A": "Pleomorfik ve dallanan yapıdadır.",
-      "C": "Gram pozitif çomaktır.",
+      "C": "Actinomyces gram negatif değil gram pozitifir ve kokobasit değil plemorfik çomak yapısındadır.",
       "D": "Virgül şekli Vibrio/Campylobacter'e aittir.",
-      "E": "Sporsuzdur."
+      "E": "Actinomyces sporlu değil, aksine net bir şekilde sporsuz bir basildir."
     },
     "p": 21,
     "hl": "difteroidlere benzer V ve Y gibi",
@@ -140,7 +140,7 @@
     "tag": "slayt",
     "why": "**Kesin anaerop olan A. israelii, A. bovis ve A. meyeri dışında hepsi fakültatif anaerop**tur.",
     "x": {
-      "A": "Zorunlu aerop değildir.",
+      "A": "Actinomyces türleri zorunlu aerop değildir; bir kısmı kesin anaerop, kalanı ise fakültatif anaeroptur.",
       "B": "Yalnız üçü kesin anaeroptur.",
       "C": "Hepsi anaerop özelliktedir.",
       "D": "Slaytta mikroaerofil denmez."
@@ -165,10 +165,10 @@
     "tag": "slayt",
     "why": "Mycobacterium ve Nocardia'nın aksine **Actinomyces duvarında mikolik asit yer almaz; aside dirençli boyanmaz (Nocardia'dan fark)**.",
     "x": {
-      "A": "Aside dirençli boyanmaz.",
-      "B": "Mikolik asit içermez.",
-      "D": "İlk kültürde anaeroptur.",
-      "E": "Sporsuzdur."
+      "A": "Actinomyces aside dirençli boyanmaz; bu özellik Nocardia cinsine aittir.",
+      "B": "Actinomyces hücre duvarında mikolik asit bulundurmaz; bu yapı Nocardia ve Mycobacterium'a aittir.",
+      "D": "Actinomyces zorunlu aerop değil, kesin veya fakültatif anaerop karakterdedir.",
+      "E": "Actinomyces sporsuz bir basildir; Nocardia da sporsuz olup bu özellik onları ayırt etmez."
     },
     "p": 22,
     "hl": "mikolik asit yer almaz",
@@ -191,7 +191,7 @@
     "why": "Actinomyces **ilk kültürde anaerop, %5-10 CO2'li ve 37°C'lik ortamda ürer**.",
     "x": {
       "B": "Anaerop ilk kültür gerektirir.",
-      "C": "CO2'li ortam ister.",
+      "C": "CO2'siz aerop ortamda değil, ilk kültürde anaerop ve %5-10 CO2'li ortamda gelişir.",
       "D": "37°C'de ürer.",
       "E": "Slaytta tuz koşulu yoktur."
     },
@@ -240,10 +240,10 @@
     "tag": "slayt",
     "why": "A. israelii konak savunmasını inhibe ederek ve kısmi oksijen basıncını azaltarak **aktinomikoza yol açar**.",
     "x": {
-      "A": "Nocardia'ya aittir.",
-      "C": "Mycobacterium'a aittir.",
+      "A": "Nokardiyoz etkeni Nocardia türleridir; Actinomyces ise aktinomikoza neden olur.",
+      "C": "Tüberküloz etkeni Mycobacterium tuberculosis'tir; Actinomyces tüberküloz tablosu oluşturmaz.",
       "D": "C. diphtheriae'ye aittir.",
-      "E": "C. tetani'ye aittir."
+      "E": "Tetanoz etkeni Clostridium tetani'dir; Actinomyces anaeropsporsuz bir basildir."
     },
     "p": 23,
     "hl": "aktinomikoza yol açar",
@@ -290,8 +290,8 @@
     "tag": "slayt",
     "why": "Aktinomikoz **endojen kaynaklı (GİS) olup insandan insana BULAŞMAZ**.",
     "x": {
-      "A": "Bulaşmaz.",
-      "B": "Endojen kaynaklıdır.",
+      "A": "Actinomyces solunum yoluyla kişiden kişiye bulaşan bir patojen değildir.",
+      "B": "Aktinomikoz ekzojen değil endojen kaynaklıdır ve zoonotik bir karakter taşımaz.",
       "D": "Cinsel bulaş tanımlanmaz.",
       "E": "Vektör bulaşı tanımlanmaz."
     },
@@ -317,7 +317,7 @@
     "x": {
       "B": "Başlıca etken A. israelii'dir.",
       "C": "Başlıca etken A. israelii'dir.",
-      "D": "P. acnes akne etkenidir.",
+      "D": "Cutibacterium acnes aktinomikoz etkeni olmayıp akne patogenezinde rol oynayan farklı bir basildir.",
       "E": "Nocardia nokardiyoz etkenidir."
     },
     "p": 23,
@@ -340,10 +340,10 @@
     "tag": "slayt",
     "why": "A. israelii **ağız boşluğu, çürük dişler, diş plakları, tonsil kriptleri, bağırsak ve kadın genital sisteminin** normal flora üyesidir.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "A": "Ağız boşluğu Actinomyces türlerinin fizyolojik olarak kolonize olduğu normal flora yerlerinden biridir.",
+      "B": "Çürük dişler ve diş plakları Actinomyces'in ağız içindeki başlıca yerleşim ve barınma alanlarıdır.",
+      "C": "Tonsil kriptleri bu bakterinin oral florada doğal olarak bulunduğu bölgeler arasında yer alır.",
+      "E": "Bağırsak ve kadın genital sistemi Actinomyces'in endojen flora üyesi olarak bulunduğu bölgelerdendir."
     },
     "p": 23,
     "hl": "Ağız boşluğu, çürük dişler, diş plakları",
@@ -366,9 +366,9 @@
     "why": "Aktinomikozda sarı sülfür granülleri karakteristiktir; **sarı rengin nedeni çok sayıda lipid vakuolü içeren makrofaj varlığıdır**.",
     "x": {
       "A": "Slaytta demir birikimi geçmez.",
-      "C": "Bilirubin denmez.",
-      "D": "Melanin denmez.",
-      "E": "Karoten denmez."
+      "C": "Bilirubin boyanması sarılık durumlarında görülür; granüllerdeki sarılık hücresel içerikle ilgilidir.",
+      "D": "Melanin üretimi bazı mantar ve bakterilerde görülen pigmentasyon olup granül rengini açıklamaz.",
+      "E": "Karoten depolanması bitkisel kaynaklı pigmentlerin birikimidir, aktinomikoz granüllerinde bulunmaz."
     },
     "p": 24,
     "hl": "Aktinomikozda sarı renkli sülfür granülleri",
@@ -390,9 +390,9 @@
     "tag": "slayt",
     "why": "Granüllerin lam-lamel preparasyonunda **çevreye uzanan uçlarında şişlikleri olan filamanlar** görülür.",
     "x": {
-      "A": "Mantar değil bakteridir.",
-      "B": "Virgül şekli ilgisizdir.",
-      "C": "Dallanan filamanlardır.",
+      "A": "Mantar hifleri ve sporangiumlar gerçek mantarlara aittir; Actinomyces bakteriyel yapıda flamanlar oluşturur.",
+      "B": "Virgül şekilli kıvrık çomaklar Vibrio kolera gibi mikroorganizmaların tipik morfolojik özelliğidir.",
+      "C": "Dallanmasız düz basiller birçok Enterobacteriaceae üyesinde bulunur; Actinomyces dallanma gösterir.",
       "D": "Kapsüllü diplokok değildir."
     },
     "p": 24,
@@ -417,8 +417,8 @@
     "x": {
       "A": "Actinomyces'te mikolik asit yoktur.",
       "B": "LPS Gram (-) anaeroplarda bulunur.",
-      "D": "Slaytta geçmez.",
-      "E": "Slaytta geçmez."
+      "D": "Demir-sülfür kompleksi granül rengiyle ilgisiz olup Actinomyces flaman uçlarındaki şişliklerin kaynağı olan bir yapı değildir.",
+      "E": "Bazı bakterilerde pigment sağlasa da Actinomyces granül yapısındaki şişliklerin oluşumunda melanin birikimi gibi bir mekanizma tanımlanmamıştır."
     },
     "p": 24,
     "hl": "polisakkarit-protein kompleksi ve",
@@ -440,10 +440,10 @@
     "tag": "slayt",
     "why": "Sülfür granüller **mantarlar, nokardiya, streptomiçes ve stafilokok** cinslerince de oluşturulur AMA şişlikler bulunmaz.",
     "x": {
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "D": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "B": "Sülfür granülleri Actinomyces dışında mantarlar tarafından da oluşturulabilen ancak flaman uçlarındaki karakteristik şişlikleri içermeyen mikrobiyolojik oluşumlardır.",
+      "C": "Nokardiya türleri sülfür granülü oluşturabilen mikroorganizmalar arasında yer alır ancak yapısal olarak Actinomyces granüllerindeki şişlikleri içermezler.",
+      "D": "Actinomyces benzeri granül oluşturma yeteneğine sahip Streptomiçes türlerinde de granül yapısı gözlenir ancak şişlikler bu organizmalarda görülmez.",
+      "E": "Bazı stafilokok suşları sülfür granülü oluşturabilir ancak bu granüllerin morfolojik yapısında Actinomyces'e özgü flaman uçlarındaki şişlikler mevcut değildir."
     },
     "p": 24,
     "hl": "Sülfür granüller mantarlar, nokardiya, streptomiçes",
@@ -467,7 +467,7 @@
     "x": {
       "A": "Birincil giriş mukokutanöz engeldir.",
       "B": "Endojen kaynaklıdır, transfüzyonla değil.",
-      "C": "Vektör bulaşı yoktur.",
+      "C": "Aktinomikoz hastalık etkeni endojen kaynaklıdır ve herhangi bir vektör aracılığıyla bulaşma özelliği göstermeyen, flora üyesi bir bakteridir.",
       "E": "Su kaynaklı bulaş tanımlanmaz."
     },
     "p": 26,
@@ -490,8 +490,8 @@
     "tag": "slayt",
     "why": "**Servikofasiyal aktinomikoz 'topaklı çene sendromu' (%60)** en yaygın anatomik tutulumdur.",
     "x": {
-      "A": "Toraks tutulumudur.",
-      "C": "Karın tutulumudur.",
+      "A": "Torasik aktinomikoz akciğer ve mediasten bölgelerini etkilerken, topaklı çene sendromu servikofasiyal bölgedeki lokalize enfeksiyonu ifade eden spesifik bir tablodur.",
+      "C": "Abdominal aktinomikoz karın içi organları etkileyen bir tablo olup, çene bölgesindeki karakteristik lezyonları tanımlamak için kullanılmaz.",
       "D": "RİA kullananlarda sık görülür.",
       "E": "Slaytta ayrı tip olarak sayılmaz."
     },
@@ -516,8 +516,8 @@
     "why": "**Pelvik aktinomikoz rahim içi araç kullananlarda sık** görülür.",
     "x": {
       "A": "Topaklı çene sendromudur.",
-      "B": "Toraks tutulumudur.",
-      "C": "Karın tutulumudur.",
+      "B": "Torasik aktinomikoz alt solunum yollarını etkiler ve pelvik bölgedeki rahim içi araçların varlığı ile doğrudan ilişkili bir klinik tablo değildir.",
+      "C": "Abdominal aktinomikoz genellikle gastrointestinal sistem kaynaklı enfeksiyonları tanımlar, pelvik bölgeyi etkilese de rahim içi araçla özdeşleşen tip pelviktir.",
       "D": "Slaytta ayrı tip sayılmaz."
     },
     "p": 26,
@@ -540,10 +540,10 @@
     "tag": "slayt",
     "why": "Risk grupları: **transplant hastası, alkolik, kronik akciğer hastalığı olan, AIDS, kanser hastası**.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "A": "Transplant hastaları bağışıklık sistemlerinin baskılanmış olması nedeniyle Actinomyces enfeksiyonlarına karşı duyarlı olan risk grupları arasında yer almaktadır.",
+      "B": "Alkolik bireylerde bağışıklık yanıtı ve mukoza bariyeri zayıfladığı için Actinomyces enfeksiyonlarına karşı artmış bir duyarlılık ve risk söz konusudur.",
+      "C": "Kronik akciğer hastalığı olan kişilerde mukoza savunması zayıfladığı için Actinomyces enfeksiyonlarının gelişimi açısından riskli bir grup olarak tanımlanmıştır.",
+      "E": "Bağışıklık sistemini zayıflatan AIDS ve kanser hastalıkları, Actinomyces'in enfeksiyon oluşturma kapasitesini kolaylaştıran bilinen risk faktörleri arasında yer alır."
     },
     "p": 26,
     "hl": "Transplant hastası",
@@ -565,10 +565,10 @@
     "tag": "slayt",
     "why": "Muayene maddesi **lezyonlardan alınan irin, balgam, fistül içeriği, doku biyopsisi** gibi örneklerdir.",
     "x": {
-      "A": "Yalnız kan değildir.",
-      "C": "İdrar değildir.",
-      "D": "BOS değildir.",
-      "E": "Dışkı değildir."
+      "A": "Actinomyces kan kültüründe nadiren izole edilir; tanı için lezyon bölgesinden alınan irin, balgam veya doku biyopsisi gibi örnekler gereklidir.",
+      "C": "Aktinomikoz genellikle ağız, toraks veya karın bölgesinde gelişir, idrar yolu enfeksiyonu etkeni olmadığı için tanı materyali olarak kullanılmaz.",
+      "D": "Serebral aktinomikoz çok nadir bir formdur ve tanı için öncelikle lezyon bölgesinden alınan doku veya irin örnekleri incelenmelidir.",
+      "E": "Actinomyces bağırsak florasında bulunsa da, hastalık etkeni olarak tanı konulmasında dışkı örneği değil, spesifik enfeksiyon bölgesinden alınan örnekler değerlidir."
     },
     "p": 28,
     "hl": "lezyonlardan alınan irin, balgam, fistül",
@@ -590,10 +590,10 @@
     "tag": "slayt",
     "why": "Muayene maddesinde **gözle görülebilen sülfür granüllerin varlığı** araştırılır.",
     "x": {
-      "A": "Slaytla ilgisizdir.",
+      "A": "Virüs inklüzyon cisimcikleri viral enfeksiyonların sitopatolojik bulgusudur, Actinomyces ise bakteriyel bir etken olup sülfür granülleri ile karakterize edilir.",
       "B": "Actinomyces mantar değildir.",
-      "C": "Slaytla ilgisizdir.",
-      "D": "Slaytla ilgisizdir."
+      "C": "Kılcal hemoliz zonu bazı streptokok türlerinin besiyerindeki karakteristik özelliğidir, Actinomyces tanısında ise sülfür granülleri ilk bakılan yapıdır.",
+      "D": "Kazeöz nekroz tüberkülozun karakteristik doku bulgusudur, Actinomyces enfeksiyonlarında ise irin içerisinde sülfür granüllerinin varlığı ilk olarak araştırılır."
     },
     "p": 28,
     "hl": "gözle görülebilen sülfür granüllerin varlığı",
@@ -615,10 +615,10 @@
     "tag": "slayt",
     "why": "Sülfür granüller ezildikten sonra **tiyoglikolatlı buyyon ve kanlı/kansız BHI (brain heart infusion) agara** ekilir.",
     "x": {
-      "A": "MacConkey agar değildir.",
-      "B": "Çukulata agar değildir.",
-      "D": "Mantar besiyeridir.",
-      "E": "TBC besiyeridir."
+      "A": "MacConkey agar Gram-negatif basillerin üremesi için kullanılan bir besiyeridir, Actinomyces ise anaerop Gram-pozitif bir basil olup bu besiyerinde üremez.",
+      "B": "Çukulata agar Haemophilus gibi zor üreyen bakteriler için kullanılır, Actinomyces ise tiyoglikolatlı buyyon veya kanlı BHI agarda çoğaltılır.",
+      "D": "Sabouraud dekstroz agar mantarların üretilmesi için tasarlanmış bir besiyeridir, Actinomyces ise bakteriyel bir organizma olup bu ortamda üremez.",
+      "E": "Löwenstein-Jensen besiyeri Mycobacterium tuberculosis üretimi için kullanılır, Actinomyces ise anaerop koşullarda BHI veya tiyoglikolatlı besiyerinde ürer."
     },
     "p": 28,
     "hl": "tiyoglikolatlı\nbuyyon ve kanlı / kansız BHI",
@@ -641,9 +641,9 @@
     "why": "Actinomyces yavaş ürer; **uygun koşullarda 2-4 hafta inkübe edilir**.",
     "x": {
       "B": "Saatler değil haftalardır.",
-      "C": "24 saat değildir.",
-      "D": "Gün değil haftadır.",
-      "E": "Ay değil haftadır."
+      "C": "Actinomyces yavaş üreyen bir bakteri olduğu için 24 saatlik inkübasyon süresi koloni oluşumu için yeterli değildir, süreç haftalar sürer.",
+      "D": "2-4 günlük inkübasyon süresi Actinomyces'in koloni oluşturması için yetersizdir, olgun kolonilerin oluşumu için 2-4 haftalık bir süre gereklidir.",
+      "E": "Actinomyces enfeksiyonları kronik seyretse de, laboratuvarda üreme süresi 6-12 ay değil, 2-4 haftalık bir inkübasyon süresini kapsamaktadır."
     },
     "p": 28,
     "hl": "uygun koşullarda 2-4 hf. inkübe edilir",
@@ -665,8 +665,8 @@
     "tag": "slayt",
     "why": "Koloni morfolojisi **büyük, opak beyaz azı dişi şeklinde**dir.",
     "x": {
-      "A": "Büyük ve opaktır.",
-      "B": "Metalik yeşil değildir.",
+      "A": "Actinomyces kolonileri büyük ve opak görünümlüdür, küçük ve saydam koloni yapısı diğer hızlı üreyen bakteriler için daha karakteristiktir.",
+      "B": "Metalik yeşil parlak koloni Pseudomonas aeruginosa'ya özgü bir özelliktir, Actinomyces'in koloni morfolojisi ise azı dişi şeklindedir.",
       "C": "Pigmentsizdir; siyah pigment Prevotella/Porphyromonas'tadır.",
       "E": "İç içe hemoliz C. perfringens'tedir."
     },
@@ -691,8 +691,8 @@
     "why": "Tiyoglikolatlı buyyonda **ekmek kırıntısı gibi küçük topçuklar şeklinde heterojen** görünür.",
     "x": {
       "A": "Homojen değil heterojendir.",
-      "C": "Pellikül tanımlanmaz.",
-      "D": "Siyah pigment yapmaz.",
+      "C": "Pellikül oluşumu aerop bakterilerin yüzeyde üremesiyle gerçekleşir, anaerop olan Actinomyces ise besiyerinin içinde topçuklar şeklinde çoğalır.",
+      "D": "Siyah çökelti sülfür üreten bakterilerin besiyerindeki karakteristik özelliğidir, Actinomyces ise sıvı ortamda ekmek kırıntısı şeklinde görünür.",
       "E": "Metalik parlaklık yoktur."
     },
     "p": 28,
@@ -715,9 +715,9 @@
     "tag": "slayt",
     "why": "Propionibacterium **karbonhidratlardan propiyonik asit oluşturur**; katalaz pozitiftir.",
     "x": {
-      "A": "Propiyonik asit üretir.",
-      "B": "Slaytta H2S geçmez.",
-      "C": "Üreaz özelliği verilmez.",
+      "A": "Karbonhidratlardan laktik asit oluşturanlar laktobasillerdir; Propionibacterium ise propiyonik asit üreten metabolik bir yolağa sahiptir.",
+      "B": "Hidrojen sülfür üretimi farklı enterik bakterilerin özelliğidir, Propionibacterium temel olarak propiyonik asit fermantasyonu gerçekleştiren bir bakteridir.",
+      "C": "Üreaz aktivitesi bazı bakterilere özgüdür, Propionibacterium'un temel tanımlayıcı metabolik özelliği karbonhidratlardan propiyonik asit oluşturmasıdır.",
       "D": "Slaytta nitrat özelliği verilmez."
     },
     "p": 30,
@@ -742,8 +742,8 @@
     "x": {
       "A": "Hareketsiz ve katalaz pozitiftir.",
       "B": "Anaerop/oksijen tolere eder.",
-      "D": "Sporsuzdur.",
-      "E": "Gram pozitif basildir."
+      "D": "Propionibacterium sporsuz bir bakteridir, spor oluşturma özelliği ise Bacillus veya Clostridium gibi cinslerin temel özelliğidir.",
+      "E": "Propionibacterium Gram-pozitif bir basil olup, Gram-negatif koklar ise Neisseria gibi tamamen farklı bir bakteri grubuna aittir."
     },
     "p": 30,
     "hl": "Katalaz pozitif",
@@ -766,9 +766,9 @@
     "why": "Propionibacterium cilt ve mukoza florasıdır; **en sık deride (Actinomyces'ten farklı)** kolonize olur.",
     "x": {
       "B": "Actinomyces bağırsak/ağız kaynaklıdır.",
-      "C": "Yalnız ağızda değildir.",
-      "D": "Kan florası değildir.",
-      "E": "Flora üyesidir."
+      "C": "Propionibacterium deri, konjunktiva ve orofarenks gibi geniş bir alanda kolonize olurken, Actinomyces özellikle ağız boşluğu ve diş eti dokularında yerleşim göstermektedir.",
+      "D": "Propionibacterium kanın asli bir flora üyesi değildir; kan kültürlerinde görülmesi genellikle flebotom bölgesindeki deri kontaminasyonundan kaynaklanan bir durumdur.",
+      "E": "Propionibacterium deri ve mukozalarda yaygın olarak bulunan, çeşitli vücut bölgelerinde kolonizasyon gösteren bir flora üyesidir, steril bir ortamda yaşamaz."
     },
     "p": 30,
     "hl": "En sık deri (Actinomyces’ten farklı)",
@@ -792,8 +792,8 @@
     "x": {
       "A": "Pseudomonas/Proteus türleridir.",
       "B": "Proteus/Providencia türleridir.",
-      "C": "Pasteurella türleridir.",
-      "E": "Prevotella türleridir."
+      "C": "P. multocida ve P. canis Pasteurella cinsine ait zoonotik karakterli Gram-negatif bakterilerdir, Propionibacterium cinsinin üyeleri arasında yer almazlar.",
+      "E": "P. melaninogenica ve P. bivia türleri Prevotella cinsine ait anaerop bakterilerdir, Propionibacterium cinsinin sık izole edilen türleri P. acnes ve P. propionicum'dur."
     },
     "p": 30,
     "hl": "Sık izole edilen türler P.acnes ve P.propionicum",
@@ -816,9 +816,9 @@
     "why": "P. acnes ergenlikte ve genç erişkinlerde en sık **akne vulgaris**e neden olur.",
     "x": {
       "A": "Fırsatçı enf. olabilir ama en sık değildir.",
-      "C": "Actinomyces'e aittir.",
+      "C": "Aktinomikoz hastalığına neden olan etken Actinomyces türleridir; P. acnes ise akne vulgaris ve biyofilm kaynaklı fırsatçı enfeksiyonlardan sorumlu bir bakteridir.",
       "D": "Mobiluncus ile ilişkilidir.",
-      "E": "Fusobacterium'a aittir."
+      "E": "Plaut-Vincent anjini Treponema vincentii ve Fusobacterium türlerinin birlikteliği ile oluşan bir enfeksiyondur, P. acnes bu klinik tablodan sorumlu değildir."
     },
     "p": 31,
     "hl": "ergenlikte ve genç erişkinlerde AKNE VULGARİS",
@@ -840,10 +840,10 @@
     "tag": "slayt",
     "why": "P. acnes **biyofilm oluşturabilmesi nedeni ile protez ve damar içi uygulamalarda fırsatçı enf.** yapar.",
     "x": {
-      "A": "P. acnes sporsuzdur.",
-      "B": "Mekanizma biyofilmdir.",
+      "A": "Propionibacterium cinsi sporsuz bir anaeroptur, spor oluşumu Bacillus ve Clostridium gibi bazı Gram-pozitif basillerin çevresel şartlara direnç sağlayan bir özelliğidir.",
+      "B": "P. acnes fırsatçı enfeksiyonları ekzotoksin salgısından ziyade, yabancı yüzeylerde kolonizasyonunu sağlayan biyofilm üretme yeteneğine bağlı olarak gelişmektedir.",
       "C": "Slaytta kapsül vurgulanmaz.",
-      "D": "Aside dirençli değildir."
+      "D": "P. acnes aside dirençli bir bakteri değildir; aside dirençli boyanma özelliği Mycobacterium ve Nocardia gibi hücre duvarında mikolik asit içeren bakterilere özgüdür."
     },
     "p": 31,
     "hl": "Biyofilm oluşturabilmesi nedeni ile protez",
@@ -867,8 +867,8 @@
     "x": {
       "A": "Çoğu kez kontaminasyondur.",
       "B": "Zorunlu patojen değildir.",
-      "D": "Besin kaynaklı değildir.",
-      "E": "Vektör bulaşı yoktur."
+      "D": "P. acnes besin kaynaklı bulaşan bir bakteri değildir; deri florasında yerleşiktir ve kan alımı sırasında deriden kontamine olarak kültüre geçer.",
+      "E": "P. acnes vektör aracılığıyla bulaş göstermez, insan derisinde doğal olarak bulunan ve kontaminasyon yoluyla kan kültürüne geçen bir bakteridir."
     },
     "p": 31,
     "hl": "kan\nkültürlerinden sık izole edilir",
@@ -890,10 +890,10 @@
     "tag": "slayt",
     "why": "Bifidobacterium **dışkı florasında en çok olan bakterilerdendir**; anne sütü ile beslenen çocukların bağırsak florasında yoğundur.",
     "x": {
-      "B": "Deri florası değildir.",
-      "C": "Dışkı florasındadır.",
+      "B": "Bifidobacterium dışkı florasında baskın olan bir bakteridir; deri florasında ise ağırlıklı olarak Staphylococcus ve Propionibacterium türleri bulunmaktadır.",
+      "C": "Bifidobacterium insan vücudunda, özellikle bağırsak ve dışkı florasında yoğun şekilde bulunan ve probiyotik etkisi olan bir bakteridir.",
       "D": "Flora üyesidir, zorunlu patojen değildir.",
-      "E": "Bağırsak florasındadır."
+      "E": "Bifidobacterium ağız florasında bulunabilir ancak dışkı florasında en yoğun miktarda izole edilen bir bakteri türüdür."
     },
     "p": 32,
     "hl": "Dışkı florasında en çok olan bakterilerdendir",
@@ -915,9 +915,9 @@
     "tag": "slayt",
     "why": "Bifidobacterium **insan dışkısının suya bulaştığını gösteren önemli bir parametredir**.",
     "x": {
-      "A": "Slaytla ilgisizdir.",
-      "B": "Slaytla ilgisizdir.",
-      "C": "Slaytla ilgisizdir.",
+      "A": "Suyun klorlanma düzeyi kimyasal analiz yöntemleri ile belirlenir; Bifidobacterium ise dışkı kirliliğini gösteren mikrobiyolojik bir parametredir.",
+      "B": "Su sertliği suyun içerdiği kalsiyum ve magnezyum iyonlarının miktarı ile ilgilidir, mikrobiyolojik bir gösterge değildir.",
+      "C": "Suyun mineral içeriği kimyasal analizler ile ölçülür; Bifidobacterium varlığı ise doğrudan dışkı kontaminasyonunu işaret eder.",
       "E": "Slaytla ilgisizdir."
     },
     "p": 32,
@@ -940,10 +940,10 @@
     "tag": "slayt",
     "why": "Bifidobacterium **son yıllarda probiyotik olarak kullanılmaktadır**.",
     "x": {
-      "A": "Slaytta adjuvan denmez.",
+      "A": "Bifidobacterium bir bakteri türüdür ve aşı adjuvanı olarak kullanılmaz; aşılar bağışıklık yanıtını güçlendirmek için spesifik antijenik yapılar içerir.",
       "C": "Antibiyotik kaynağı olarak verilmez.",
-      "D": "Dezenfektan değildir.",
-      "E": "Slaytla ilgisizdir."
+      "D": "Bifidobacterium dezenfektan olarak kullanılmaz; dezenfektanlar ortamdaki mikroorganizmaları öldürmek için kullanılan kimyasal maddelerdir.",
+      "E": "Bifidobacterium kan ürünü saklamada kullanılan bir ajan değildir; kan ürünleri belirli sıcaklıklarda ve antikoagülanlı torbalarda saklanır."
     },
     "p": 32,
     "hl": "probiyotik olarak kullanılmaktadır",
@@ -965,10 +965,10 @@
     "tag": "slayt",
     "why": "Mobiluncus **uçları sivri kıvrık çomak** şeklinde, zorunlu anaerop, Gram-negatif/Gram-değişkendir.",
     "x": {
-      "A": "Kıvrık çomaktır.",
-      "B": "Çomaktır, kok değildir.",
-      "C": "Sporsuzdur.",
-      "D": "Çomaktır."
+      "A": "Mobiluncus düz bir basil değil, kıvrık yapılı uçları sivri bir çomaktır, morfolojik olarak ayırt edici bir şekle sahiptir.",
+      "B": "Mobiluncus kok değil, çomak şeklinde bir bakteridir; kapsül yapısı da bu tür için tanımlayıcı bir özellik değildir.",
+      "C": "Mobiluncus sporsuz bir bakteridir; spor oluşturma özelliği Bacillus ve Clostridium gibi belirli Gram-pozitif basillere özgüdür.",
+      "D": "Mobiluncus virgüle benzer kıvrık bir yapı sergiler, düz veya yuvarlak kok yapısında değildir."
     },
     "p": 33,
     "hl": "Uçları sivri kıvrık çomak",
@@ -990,9 +990,9 @@
     "tag": "slayt",
     "why": "Mobiluncus'un fenotipik ipuçları: **Gram pozitif hücre duvarının olması ve endotoksinlerinin olmaması**.",
     "x": {
-      "A": "Endotoksinleri yoktur.",
+      "A": "Mobiluncus endotoksin içermez; endotoksin yapısı Gram-negatif bakterilerin dış membranında bulunan lipopolisakkarit (LPS) yapısına özgüdür.",
       "B": "Mikolik asit özelliği verilmez.",
-      "D": "Sporsuzdur.",
+      "D": "Mobiluncus sporsuz bir bakteridir; spor yapımı bakterinin Gram-pozitif hücre duvarına sahip olduğunu kanıtlayan bir özellik değildir.",
       "E": "Slaytta kapsül vurgulanmaz."
     },
     "p": 33,
@@ -1017,7 +1017,7 @@
     "x": {
       "A": "Tersine; vajinozda artar.",
       "B": "Vajinal flora ile ilişkilidir.",
-      "C": "Vajinada bulunur.",
+      "C": "Mobiluncus curtisii kadın vajinal florasında düşük sayılarda da olsa bulunabilen bir bakteridir, hiç bulunmaması söz konusu değildir.",
       "E": "Bakteriyel vajinozla ilişkilidir."
     },
     "p": 33,
@@ -1041,9 +1041,9 @@
     "why": "Lactobacillus **fakültatif/zorunlu anaerop çomak**tır; GİS ve GÜS flora üyesidir.",
     "x": {
       "A": "Zorunlu aerop kok değildir.",
-      "C": "Gram pozitif çomaktır.",
-      "D": "Sporsuz Gram pozitiftir.",
-      "E": "Diplokok değildir."
+      "C": "Lactobacillus Gram-pozitif bir bakteridir; hücre duvarı yapısı Gram-negatiflerden farklılık gösterir.",
+      "D": "Lactobacillus sporsuzdur; sporlu Gram-pozitif basiller Bacillus ve Clostridium gibi farklı taksonomik gruplarda yer alır.",
+      "E": "Lactobacillus kok yapısında değil, çomak şeklinde bir bakteridir; vajinal floranın korunmasında önemli rol oynar."
     },
     "p": 35,
     "hl": "Fakültatif / zorunlu anaerop çomak",
@@ -1066,9 +1066,9 @@
     "why": "Lactobacillus **vajinal pH'yı düşürerek** kendi üremesine uygun ortam oluşturur, böylece patojen kolonizasyonunu önler.",
     "x": {
       "A": "pH'yı düşürür, yükseltmez.",
-      "B": "Mekanizma pH düşüşüdür.",
-      "C": "Mukusu durdurmaz.",
-      "D": "Oksijen üretmez."
+      "B": "Lactobacillus toksin salgılayarak değil, laktik asit üretimi ile ortamın pH'sını düşürerek patojen kolonizasyonunu baskılar.",
+      "C": "Mukus salgısı epitel hücreler tarafından yapılır; Lactobacillus ise asit üretimi ile vajinal mikrobiyotayı korur.",
+      "D": "Lactobacillus'un patojenleri önlemesi oksijen üretimi ile ilgili değildir; temel mekanizma asit ortamı oluşturmasıdır."
     },
     "p": 35,
     "hl": "Vajinal pH’yı düşürerek",
@@ -1091,7 +1091,7 @@
     "why": "Lactobacillus'ta **glikopeptit direnci söz konusudur, probiyotik olarak kullanılır**; virülansı düşüktür.",
     "x": {
       "A": "Glikopeptit direnci vardır.",
-      "B": "Virülansı düşüktür.",
+      "B": "Düşük virülanslı bir organizma olup genellikle kontaminant olarak kabul edilen, fırsatçı bir patojendir.",
       "D": "Probiyotik olarak kullanılır.",
       "E": "Glikopeptit (vankomisin) direnci söz konusudur."
     },
@@ -1140,7 +1140,7 @@
     "tag": "slayt",
     "why": "Lactobacillus etken kabul edilmesi için **birden fazla örnekte çok sayıda izole edilmesi ve başka patojen organizma olmaması** gerekir.",
     "x": {
-      "A": "Tek kolonide değildir.",
+      "A": "Tek bir örnekte üreme, florada bulunması nedeniyle genellikle kontaminasyon olarak değerlendirilir.",
       "B": "İdrarda yüksek sayı kontaminasyonu gösterir.",
       "C": "Flora üyesi olması tek başına yeterli değildir.",
       "E": "Bir kez saptanması yeterli değildir."
@@ -1190,9 +1190,9 @@
     "tag": "slayt",
     "why": "Lactobacillus kana üç şekilde yayılır: **genitoüriner kaynaktan geçici bakteriyemi, endokardit, fırsatçı septisemi**.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
+      "A": "Genitoüriner sistemdeki işlemler sonrası bakteriyemi gelişimi, Lactobacillus'un kana geçiş yollarından biridir.",
+      "B": "Lactobacillus türleri, endokardit vakalarında nadiren de olsa etken olarak tanımlanabilen mikroorganizmalardır.",
+      "C": "İmmün sistemi baskılanmış bireylerde fırsatçı septisemi, bu bakterinin kana yayılım gösterdiği klinik tablolardan biridir.",
       "D": "Genitoüriner geçici bakteriyemiye örnektir."
     },
     "p": 36,

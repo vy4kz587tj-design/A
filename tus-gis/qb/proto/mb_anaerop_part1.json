@@ -240,8 +240,8 @@
     "tag": "slayt",
     "why": "Anaeroplar **toprak, bataklık, kanalizasyon, göl-nehir tortuları, denizler ve insan-hayvan florasında** bulunur.",
     "x": {
-      "A": "Toprak sayılmıştır.",
-      "B": "Bataklık sayılmıştır.",
+      "A": "Toprak, anaerop bakterilerin doğal habitatları arasında yer alan ve yaygın olarak bulundukları çevresel kaynaklardan biridir.",
+      "B": "Bataklıklar, düşük oksijen seviyeleri nedeniyle anaerop bakterilerin yaşaması ve çoğalması için uygun doğal ortamlardan biridir.",
       "D": "Kanalizasyon sayılmıştır.",
       "E": "Göl ve nehir tortuları sayılmıştır."
     },
@@ -267,7 +267,7 @@
     "x": {
       "B": "Redoks potansiyeli yükselmez, düşer.",
       "C": "Oksijenlenme azalır (hipoksi).",
-      "D": "Kan akışı bozulur.",
+      "D": "Kan akışının artması dokuya oksijen taşınmasını sağlar, bu da anaerop bakterilerin üremesi için gerekli olan hipoksik ortamı bozar.",
       "E": "Slaytta pH değişikliği belirleyici olarak verilmemiştir."
     },
     "p": 9,
@@ -368,7 +368,7 @@
       "B": "Sitotoksik ilaç kullanımı sayılmıştır.",
       "C": "Kortikosteroid kullanımı sayılmıştır.",
       "D": "Hipogamaglobulinemi sayılmıştır.",
-      "E": "Nötropeni sayılmıştır."
+      "E": "Nötropeni, nötrofil sayısındaki azalma ile bağışıklık sistemini baskıladığından anaerop bakterilerin fırsatçı patojen haline gelmesine zemin hazırlayan klinik bir tablodur."
     },
     "p": 10,
     "hl": "Bağışıklığın baskılanması",
@@ -415,10 +415,10 @@
     "tag": "slayt",
     "why": "Maligniteler alt başlığında **kolon, uterus, GİS** verilmiştir.",
     "x": {
-      "A": "Slaytta yer almaz.",
-      "B": "Slaytta yer almaz.",
-      "C": "Slaytta yer almaz.",
-      "D": "Slaytta yer almaz."
+      "A": "Akciğer, meme ve prostat kanserleri anaerobik enfeksiyonlar için predispozan faktör olarak listelenen malignite örnekleri arasında yer almaz.",
+      "B": "Beyin, tiroid ve böbrek tümörleri anaerobik enfeksiyonların gelişimi açısından predispozan faktör olarak slayt metninde yer almamaktadır.",
+      "C": "Pankreas, karaciğer ve safra kesesi maligniteleri anaerobik enfeksiyon riskini artıran predispozan faktörler listesinde örnek olarak belirtilmemiştir.",
+      "D": "Testis, over ve mesane kanserleri anaerobik enfeksiyonlara yatkınlığı artıran maligniteler arasında slaytta örnek olarak sunulmamıştır."
     },
     "p": 10,
     "hl": "Kolon, uterus, GIS",
@@ -468,7 +468,7 @@
       "A": "Cerrah drenaj için başvurulan kişidir.",
       "B": "Hemşire koordinasyon ve eğitimde görevlidir.",
       "C": "Uzman tuhaf/yanıtsız enf.da danışılır.",
-      "D": "Slaytta sayılmaz."
+      "D": "Laboratuvar teknisyeni, klinik örneklerin analizini gerçekleştirir; ilaç seçimi, etkileşimlerin takibi ve hasta uyumunun izlenmesi eczacının sorumluluk alanına girer."
     },
     "p": 12,
     "hl": "Eczacı ilaç seçimi, ilaç etkileşimi ve hasta uyumunu",
@@ -492,8 +492,8 @@
     "x": {
       "A": "Slayt böyle bir seyir belirtmez.",
       "B": "Slayt böyle bir sonuç belirtmez.",
-      "D": "Mortalite artar.",
-      "E": "Slaytla ilgisiz."
+      "D": "Anaerobik enfeksiyonların yanlış teşhis edilmesi mortalite olasılığını artırdığı için mortaliteyi etkilemediği ifadesi klinik olarak yanlıştır.",
+      "E": "Yanlış teşhis edilen bir anaerobik enfeksiyonda uygun tedavi yapılamadığı için bakteriyemi oranı sıfırlanmaz, tam tersine sistemik yayılım riski artar."
     },
     "p": 12,
     "hl": "Anaerobik enfeksiyon yanlış teşhis edilirse mortalite",
@@ -516,8 +516,8 @@
     "why": "Anaerobik bakteri enfeksiyonları **genellikle ENDOJEN ve POLİMİKROBİYAL**dir.",
     "x": {
       "A": "Ekzojen enf.lar daha az sıktır; çoğu polimikrobiyaldir.",
-      "B": "Çoğu polimikrobiyaldir.",
-      "C": "Genellikle endojendir.",
+      "B": "Anaerobik enfeksiyonlar genellikle birden fazla bakteri türünün katıldığı polimikrobiyal süreçlerdir, monomikrobiyal enfeksiyonlar genel kural olarak kabul edilmez.",
+      "C": "Anaerobik enfeksiyonlar genellikle vücut florasından kaynaklanan endojen kökenlidir, ekzojen ve sadece toksin aracılı enfeksiyonlar sınırlı bir grubu oluşturur.",
       "E": "Slaytta bu şekilde tanımlanmaz."
     },
     "p": 13,
@@ -565,10 +565,10 @@
     "tag": "slayt",
     "why": "**Malignite ve immünsüpresyon**dan dolayı normal mikrobiyata üyesi anaeroplar fırsatçı patojen hale gelir.",
     "x": {
-      "A": "Slaytta yer almaz.",
-      "B": "Slaytta yer almaz.",
-      "C": "Slaytta yer almaz.",
-      "D": "Slaytta yer almaz."
+      "A": "Aşılama ve beslenme, normal mikrobiyata üyesi olan anaeropların fırsatçı patojen hale gelmesine neden olan faktörler arasında sayılmamıştır.",
+      "B": "Egzersiz ve uyku bozukluğu, mikrobiyota üyelerinin fırsatçı patojen hale gelmesini tetikleyen temel klinik nedenler arasında yer almaz.",
+      "C": "Hipertansiyon ve obezite, bağışıklık sisteminin baskılanması gibi anaeropların fırsatçı hale gelmesini sağlayan doğrudan nedenler olarak listelenmemiştir.",
+      "D": "Viral üst solunum yolu enfeksiyonu ve ateş, mikrobiyotadaki anaeropların fırsatçı patojenite kazanmasına yol açan tanımlanmış faktörler değildir."
     },
     "p": 13,
     "hl": "Malignite ve immünsüpresyondan dolayı normal mikrobiyata",
@@ -590,10 +590,10 @@
     "tag": "slayt",
     "why": "**Anaerop kolonizasyon yaş, organ bölgesi ve çevresel faktörlerle değişir.**",
     "x": {
-      "A": "Slaytta yer almaz.",
-      "B": "Slaytta yer almaz.",
-      "D": "Slaytta yer almaz.",
-      "E": "Slaytta yer almaz."
+      "A": "Kan grubu, anaerop kolonizasyonun dağılımını belirleyen temel faktörler arasında yer almaz; bu dağılım yaş ve bölgeye bağlıdır.",
+      "B": "Cinsiyet, anaerop kolonizasyonun farklılaşmasında tek başına belirleyici bir faktör olmayıp yaş ve çevresel faktörler daha etkindir.",
+      "D": "Boy ve kilo, anaerop bakterilerin vücut florasındaki kolonizasyon oranlarını ve dağılımını belirleyen biyolojik parametreler arasında yer almaz.",
+      "E": "Göz rengi ve deri tipi, mikrobiyotadaki anaerop kolonizasyonun yapısını ve değişimini etkileyen faktörler arasında sayılmamıştır."
     },
     "p": 13,
     "hl": "Anaerop kolonizasyon yaş, organ bölgesi ve çevresel faktörlerle",
@@ -693,7 +693,7 @@
       "A": "Bakteriyemide oran <%5'tir.",
       "B": "Kadın genital enf.larında %50-75.",
       "C": "Kronik sinüzit/otitte %50 üstü.",
-      "D": "Meme apselerinde %50-80."
+      "D": "Puerperal olmayan meme apselerinde anaeropların görülme sıklığı %50-80 arasında olup %95-100 değerine ulaşmaz."
     },
     "p": 15,
     "hl": "Postoperatif baş ve boyun enf.ları",
@@ -716,9 +716,9 @@
     "why": "Listede en düşük oran **bakteriyemi <%5**'tir.",
     "x": {
       "A": "Beyin apselerinde %80 üstü.",
-      "B": "Diyabetik ayakta %85-95.",
-      "D": "İntraabdominal %60-100.",
-      "E": "Plöropulmoner %75 üstü."
+      "B": "Diyabetik ayak ülseri vakalarında anaerop bakterilerin görülme sıklığı %85-95 gibi oldukça yüksek bir orana sahiptir.",
+      "D": "İntraabdominal enfeksiyonlarda anaerop bakterilerin etken olma sıklığı %60-100 arasında değişen yüksek bir oranla seyretmektedir.",
+      "E": "Plöropulmoner enfeksiyonlarda anaeropların etken olma sıklığı %75'in üzerinde olup bakteriyemiye göre oldukça yüksektir."
     },
     "p": 15,
     "hl": "Bakteriyemi",
@@ -741,7 +741,7 @@
     "why": "**Diyabetik ayak ülseri %85-95.**",
     "x": {
       "B": "Postoperatif baş-boyun enf. oranıdır.",
-      "C": "Bakteriyemi oranıdır.",
+      "C": "<%5 sıklık oranı bakteriyemi vakalarına aittir; diyabetik ayak ülserinde anaeroplar çok daha yüksek oranlarda gözlenmektedir.",
       "D": "Kadın genital sistemi oranıdır.",
       "E": "İntraabdominal enf. oranıdır."
     },
@@ -765,10 +765,10 @@
     "tag": "slayt",
     "why": "**Ağız, diş ve kök kanalı enf.ları %90-100.**",
     "x": {
-      "A": "Meme apseleri oranıdır.",
+      "A": "%50-80 sıklık oranı puerperal olmayan meme apseleri için tanımlanmış olup ağız ve diş enfeksiyonlarından düşüktür.",
       "B": "Plöropulmoner enf. oranıdır.",
-      "C": "Bakteriyemi oranıdır.",
-      "E": "Beyin apseleri oranıdır."
+      "C": "<%5 sıklık oranı bakteriyemi için geçerlidir, ağız ve diş enfeksiyonlarında anaeroplar %90-100 oranında saptanır.",
+      "E": "%80 üstü sıklık oranı beyin apseleri için geçerli olup ağız ve diş enfeksiyonlarındaki %90-100 oranı daha yüksektir."
     },
     "p": 15,
     "hl": "Ağız, diş ve kök kanalı enf.ları",
@@ -791,7 +791,7 @@
     "why": "**Beyin apseleri %80 üstü.**",
     "x": {
       "A": "Kronik sinüzit/otit oranıdır.",
-      "C": "Diyabetik ayak oranıdır.",
+      "C": "%85-95 sıklık oranı diyabetik ayak ülseri için tanımlanmıştır, beyin apselerinde ise bu oran %80'in üzerindedir.",
       "D": "İntraabdominal enf. oranıdır.",
       "E": "Kadın genital sistemi oranıdır."
     },
@@ -815,10 +815,10 @@
     "tag": "slayt",
     "why": "Gram (+) anaerop virülansı: **ekzotoksinler, enzimler, spor yapımı, oksijen toleransı**. LPS Gram (-) anaeropların yapısal komponentidir.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "D": "Sayılmıştır."
+      "A": "Ekzotoksinler, tetanospazmin ve alfa toksin gibi örneklerle Gram-pozitif anaeropların önemli virülans faktörleri arasında sayılmıştır.",
+      "B": "Enzimler, Gram-pozitif anaeroplarda hiyalüronidaz ve kollejenaz gibi doku yıkımına neden olan temel virülans faktörlerindendir.",
+      "C": "Spor yapımı, Gram-pozitif anaeropların çevresel zorlu koşullara dayanmasını sağlayan ve enfeksiyon sürekliliğini destekleyen yapısal bir özelliktir.",
+      "D": "Oksijen toleransı, Gram-pozitif anaeropların bulunduğu doku ortamında canlılığını sürdürebilmesini sağlayan biyolojik bir virülans faktörü olarak kabul edilir."
     },
     "p": 16,
     "hl": "Gram-pozitif Anaerop Bakterilerin Virülans Faktörleri",
@@ -890,10 +890,10 @@
     "tag": "slayt",
     "why": "Gram (-) anaerop yapısal komponentler: **yapısal beta laktamazlar, kapsül, dış membran proteinleri, pili, lipopolisakkarit**.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "A": "Yapısal beta laktamazlar, Gram-negatif anaerob bakterilerin yapısal komponentleri arasında yer alan temel bir savunma mekanizmasıdır.",
+      "B": "Kapsül, Gram-negatif anaerob bakterilerin yapısal komponentleri arasında virülans faktörü olarak tanımlanmış bir yapıdır.",
+      "C": "Dış membran proteinleri, Gram-negatif hücre duvarı yapısının temel bileşenlerinden olup virülans faktörü olarak sınıflandırılmıştır.",
+      "E": "Pili, Gram-negatif anaerob bakterilerin hücre yüzeyinde bulunan ve tutunmayı sağlayan yapısal bir virülans faktörüdür."
     },
     "p": 17,
     "hl": "Yapısal beta laktamazlar",
@@ -915,8 +915,8 @@
     "tag": "slayt",
     "why": "Ekstrasellüler ürünler: **Proteazlar: özellikle IgA proteaz**.",
     "x": {
-      "A": "Slaytta yer almaz.",
-      "C": "Slaytta yer almaz.",
+      "A": "Koagülaz, Staphylococcus aureus gibi türlerde bulunan ve plazmanın pıhtılaşmasını sağlayan bir enzimdir, Gram-negatif anaeroblarda yer almaz.",
+      "C": "Streptokinaz, Streptococcus türlerinin ürettiği fibrinolitik bir enzim olup Gram-negatif anaerobların ekstrasellüler ürünleri arasında sayılmamıştır.",
       "D": "Gram (+) anaerop enzimidir.",
       "E": "Gram (+) anaerop ekzotoksinidir."
     },
@@ -940,10 +940,10 @@
     "tag": "slayt",
     "why": "Ekstrasellüler ürünlerden **fosfolipaz A (invazyon)** olarak verilmiştir.",
     "x": {
-      "A": "Yapısal komponenttir.",
-      "B": "Yapısal komponenttir.",
+      "A": "Kapsül, bakteriyi fagositozdan koruyan yapısal bir bileşen olup invazyon sürecinden ziyade bağışıklıktan kaçınma ile ilişkilidir.",
+      "B": "Pili, bakterinin yüzeylere tutunmasını ve kolonizasyonunu sağlayan bir yapıdır, doğrudan invazyon mekanizmasında enzim olarak görev yapmaz.",
       "C": "Kısa zincirli yağ asididir; invazyonla eşlenmemiştir.",
-      "D": "Yapısal komponenttir."
+      "D": "Dış membran proteini, hücre bütünlüğünü sağlayan yapısal bir bileşen olup invazyon ile doğrudan ilişkili bir hidrolitik enzim değildir."
     },
     "p": 17,
     "hl": "Fosfolipaz A (invazyon)",
@@ -965,9 +965,9 @@
     "tag": "slayt",
     "why": "Kısa zincirli yağ asitleri: **bütirik, süksinik, propionik asit**. Mikolik asit Mycobacterium/Nocardia duvarındadır.",
     "x": {
-      "A": "Sayılmıştır.",
-      "B": "Sayılmıştır.",
-      "D": "Sayılmıştır.",
+      "A": "Bütirik asit, Gram-negatif anaerob bakterilerin ekstrasellüler ürünleri arasında sayılan kısa zincirli yağ asitlerinden biridir.",
+      "B": "Süksinik asit, Gram-negatif anaerobların metabolizma sonucu dış ortama saldığı kısa zincirli yağ asitleri arasında yer alır.",
+      "D": "Propionik asit, Gram-negatif anaerob bakterilerin ekstrasellüler ürünleri olarak listelenen kısa zincirli yağ asitlerinden biridir.",
       "E": "Seçenek bir asit değil, bir yorumdur."
     },
     "p": 17,
@@ -990,10 +990,10 @@
     "tag": "slayt",
     "why": "B. fragilis diğer virülans faktörleri: **kapsül, hareket, enterotoksin salınımı, fragilisin salınımı**. Spor yapımı Gram (+) anaeroplara aittir.",
     "x": {
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "D": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "B": "Kapsül, Bacteroides fragilis'in virülansını artıran ve fagositoza karşı koruma sağlayan önemli yapısal bileşenlerinden biridir.",
+      "C": "Hareket, Bacteroides fragilis'in diğer virülans faktörleri arasında slaytta açıkça belirtilen bir yetenektir.",
+      "D": "Enterotoksin salınımı, Bacteroides fragilis'in patojenitesine katkıda bulunan ve virülans faktörleri arasında sayılan bir mekanizmadır.",
+      "E": "Fragilisin salınımı, Bacteroides fragilis'in doku hasarı yapmasında ve virülansında temel rol oynayan özgül bir toksik faktördür."
     },
     "p": 17,
     "hl": "Fragilisin salınımı",
@@ -1015,10 +1015,10 @@
     "tag": "slayt",
     "why": "Hidrolitik enzimler: **hyalüronidaz, lipaz, kondroitin sülfataz, heparinaz**.",
     "x": {
-      "A": "Slaytta yer almaz.",
-      "B": "Slaytta yer almaz.",
-      "C": "Slaytta yer almaz.",
-      "E": "Slaytta yer almaz."
+      "A": "Koagülaz, Staphylococcus aureus gibi Gram-pozitif koklar tarafından üretilen bir enzim olup Gram-negatif anaerobların hidrolitik enzimleri arasında yer almaz.",
+      "B": "Katalaz, bakterilerin hidrojen peroksidi parçalamasını sağlayan bir enzim olup hidrolitik enzimler grubunda sınıflandırılmamıştır.",
+      "C": "Üreaz, üreyi amonyak ve karbondioksite parçalayan bir enzim olup Gram-negatif anaerobların hidrolitik enzim listesinde bulunmaz.",
+      "E": "Oksidaz, solunum zincirinde görev alan bir enzim olup hidrolitik enzimler sınıfında yer almamaktadır."
     },
     "p": 17,
     "hl": "Hidrolitik enzimler: Hyalüronidaz",
@@ -1040,9 +1040,9 @@
     "tag": "slayt",
     "why": "Gram (+) anaerop koklar: **Peptococcus, Peptostreptococcus, Anaerococcus, Micromonas, Sarcina**.",
     "x": {
-      "A": "Gram (-) koktur.",
-      "C": "Gram (-) basildir.",
-      "D": "Gram (-) basildir.",
+      "A": "Veillonella, tıbbi önemi olan anaerop bakterilerin sınıflamasında Gram-negatif kok olarak yer alan bir cinstir.",
+      "C": "Bacteroides, tıbbi önemi olan anaerop bakterilerin sınıflamasında Gram-negatif basil olarak gruplandırılmıştır.",
+      "D": "Fusobacterium, tıbbi önemi olan anaerop bakterilerin sınıflamasında Gram-negatif basil olarak yer alan bir bakteridir.",
       "E": "Gram (+) basil grubundadır."
     },
     "p": 18,
@@ -1065,10 +1065,10 @@
     "tag": "slayt",
     "why": "Gram (-) anaerop kok: **Veillonella**.",
     "x": {
-      "A": "Gram (+) koktur.",
-      "B": "Gram (+) koktur.",
-      "C": "Gram (+) koktur.",
-      "D": "Gram (+) koktur."
+      "A": "Peptococcus, sınıflandırmada Gram-pozitif koklar içerisinde yer alan bir anaerop bakteri cinsidir.",
+      "B": "Sarcina, sınıflandırmada Gram-pozitif koklar arasında yer alan ve kübik gruplar oluşturan bir bakteri cinsidir.",
+      "C": "Micromonas, sınıflandırmada Gram-pozitif koklar arasında yer alan anaerop bir bakteri cinsidir.",
+      "D": "Anaerococcus, sınıflandırmada Gram-pozitif koklar içerisinde yer alan anaerop bir bakteri cinsidir."
     },
     "p": 18,
     "hl": "Veillonella",
@@ -1116,8 +1116,8 @@
     "why": "Gram (-) spiral: **Treponema, Borrelia**.",
     "x": {
       "B": "Virgül şekilli Gram (-)'lerdir.",
-      "C": "Gram (-) basillerdir.",
-      "D": "Gram (+) koklardır.",
+      "C": "Bacteroides ve Prevotella, sınıflandırmada basiller grubunda yer alan Gram-negatif anaerop bakterilerdir.",
+      "D": "Peptococcus ve Sarcina, Gram-pozitif koklar arasında yer alan anaerop bakteri cinsleridir.",
       "E": "Gram (-) kok ve basildir."
     },
     "p": 18,
@@ -1140,10 +1140,10 @@
     "tag": "slayt",
     "why": "Gram (-) **virgül: Vibrio, Campylobacter**.",
     "x": {
-      "A": "Spiral şekillidir.",
-      "B": "Gram (-) basildir.",
-      "C": "Gram (+) basildir.",
-      "E": "Gram (+) basildir."
+      "A": "Treponema ve Borrelia, anaerop sınıflamasında spiral şekilli bakteriler olarak yer alırlar.",
+      "B": "Porphyromonas ve Prevotella, sınıflandırmada Gram-negatif basiller grubunda yer almaktadır.",
+      "C": "Actinomyces ve Mobiluncus, her ikisi de Gram-pozitif basil olarak sınıflandırılan anaerop bakterilerdir.",
+      "E": "Eubacterium ve Lactobacillus, Gram-pozitif basiller grubunda yer alan anaerop bakterilerdir."
     },
     "p": 18,
     "hl": "Virgül",
@@ -1165,10 +1165,10 @@
     "tag": "slayt",
     "why": "Sporsuz basiller: **Actinomyces, Propionibacterium, Bifidobacterium, Mobiluncus, Lactobacillus**. **Clostridium sporlu basildir.**",
     "x": {
-      "A": "Sporsuz basildir.",
-      "C": "Sporsuz basildir.",
-      "D": "Sporsuz basildir.",
-      "E": "Sporsuz basildir."
+      "A": "Actinomyces spp., sporsuz anaerop Gram-pozitif basiller grubunda yer alan bir bakteridir.",
+      "C": "Propionibacterium spp., anaerop Gram-pozitif basillerin sporsuz olanları arasında sınıflandırılmaktadır.",
+      "D": "Bifidobacterium spp., anaerop Gram-pozitif basiller içinde sporsuz olanlar arasında yer alır.",
+      "E": "Mobiluncus spp., anaerop Gram-pozitif basillerin sporsuzlar grubunda sınıflandırılmıştır."
     },
     "p": 19,
     "hl": "Sporsuz basiller Sporlu basiller",
@@ -1192,8 +1192,8 @@
     "x": {
       "A": "Gram (-) kok ve basildir.",
       "B": "Basillerdir; Nocardia anaerop değildir.",
-      "C": "Gram (+) basillerdir.",
-      "D": "Gram (-) basillerdir."
+      "C": "Lactobacillus ve Bifidobacterium, Gram-pozitif basiller grubunda sınıflandırılan anaerop bakterilerdir.",
+      "D": "Fusobacterium ve Prevotella, Gram-negatif anaerop basiller olarak sınıflandırılmış bakterilerdir."
     },
     "p": 20,
     "hl": "Peptococcus ve Peptostreptococcus",
@@ -1215,10 +1215,10 @@
     "tag": "slayt",
     "why": "Slayt örneği: **GÜS → endometrit, pelvik abseler**.",
     "x": {
-      "A": "ÜSY kaynaklıdır.",
-      "B": "Deri kaynaklıdır.",
-      "D": "Kan yoluyladır.",
-      "E": "Bağırsak kaynaklıdır."
+      "A": "Sinüzit, Peptococcus ve Peptostreptococcus'un ÜSY'de kolonizasyonu sonucu gelişen bir enfeksiyondur.",
+      "B": "Selülit, Peptococcus ve Peptostreptococcus'un derideki kolonizasyon alanlarından yayılarak oluşturduğu yumuşak doku enfeksiyonudur.",
+      "D": "Kemik ve solid organ enfeksiyonu, Peptococcus ve Peptostreptococcus'un kan yoluyla yayılarak oluşturduğu sistemik enfeksiyonlardır.",
+      "E": "Karın içi enfeksiyon, bu bakterilerin bağırsak florasından yayılarak oluşturduğu klinik tablolardan biridir."
     },
     "p": 20,
     "hl": "GÜS Endometrit, pelvik abseler",
@@ -1240,10 +1240,10 @@
     "tag": "slayt",
     "why": "Peptokoklar: **kronik orta kulak iltihabı, kronik sinüzit, aspirasyon pnömonisi, tüp-yumurtalık apsesi, PID**. Akne P. acnes ile ilişkilidir.",
     "x": {
-      "B": "Sayılmıştır.",
-      "C": "Sayılmıştır.",
-      "D": "Sayılmıştır.",
-      "E": "Sayılmıştır."
+      "B": "Kronik orta kulak iltihabı, Peptococcus ve Peptostreptococcus gibi anaeropların patojen olarak neden olduğu enfeksiyonlar arasındadır.",
+      "C": "Kronik sinüzit, bu anaerop kokların ÜSY enfeksiyonları içerisinde yer alan klinik bir tablodur.",
+      "D": "Aspirasyon pnömonisi, Peptococcus ve Peptostreptococcus'un neden olduğu klinik enfeksiyon tablolarından biridir.",
+      "E": "Tüp-yumurtalık apsesi, Peptococcus ve Peptostreptococcus'un pelvik bölgede oluşturduğu enfeksiyonlar arasında sayılmaktadır."
     },
     "p": 20,
     "hl": "aspirasyon pnömonisi, tüp-yumurtalık apseleri, pelvik enflamatuar",

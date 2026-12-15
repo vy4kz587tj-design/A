@@ -41,9 +41,9 @@
     "why": "Slayt 28: **Keratit / göz enfeksiyonları**.",
     "x": {
       "B": "Slaytta keratit verilir; retinoblastom tümördür.",
-      "C": "Slaytta keratit verilir.",
-      "D": "Slaytta keratit verilir.",
-      "E": "Slaytta keratit verilir."
+      "C": "Katarakt lensin matlaşması ile karakterize bir durumdur, P. aeruginosa ise korneal enfeksiyon olan keratite yol açmaktadır.",
+      "D": "Glokom göz içi basıncının artması sonucu oluşan bir hastalıktır, P. aeruginosa ise gözde enfeksiyöz keratit etkenidir.",
+      "E": "Optik nörit genellikle multipl skleroz gibi otoimmün süreçlerle ilişkilidir ve doğrudan P. aeruginosa enfeksiyonu ile gelişen klinik bir tablo değildir."
     },
     "p": 28,
     "hl": "Keratit /göz enfeksiyonları"
@@ -333,7 +333,7 @@
     "x": {
       "A": "Slaytta formika 13 gün verilir.",
       "B": "6 gün kuru filtre kağıdı içindir.",
-      "C": "25 gün pamuk içindir.",
+      "C": "25 gün, Acinetobacter'ın pamuk yüzeyinde canlı kalma süresidir, formika yüzeyinde ise 13 gün canlı kalır.",
       "D": "4 hafta seramik, PVC, kauçuk için verilir."
     },
     "p": 34,
@@ -356,7 +356,7 @@
     "why": "Slayt 34: **Pamukta > 25 gün**.",
     "x": {
       "A": "6 gün kuru filtre kağıdı içindir.",
-      "C": "13 gün formika içindir.",
+      "C": "13 gün, Acinetobacter'ın formika yüzeyindeki canlı kalma süresidir, pamukta ise 25 günden fazla canlılığını korur.",
       "D": "Camda 7 günden fazla verilir.",
       "E": "Slaytta pamukta >25 gün verilir."
     },
@@ -380,9 +380,9 @@
     "why": "Slayt 34: **Seramik, PVC, boyasız çelik, kauçuk kuru yüzeylerde > 4 hafta**.",
     "x": {
       "A": "6 gün kuru filtre kağıdı içindir.",
-      "B": "13 gün formika içindir.",
-      "C": "7 gün cam içindir.",
-      "D": "25 gün pamuk içindir."
+      "B": "13 gün, Acinetobacter'ın formika yüzeyindeki canlı kalma süresidir, seramik ve benzeri yüzeylerde 4 haftadan fazla yaşar.",
+      "C": "7 gün, Acinetobacter'ın cam yüzeyindeki canlı kalma süresidir, seramik ve benzeri yüzeylerde 4 haftadan fazla yaşar.",
+      "D": "25 gün, Acinetobacter'ın pamuk üzerindeki canlı kalma süresidir, seramik ve benzeri yüzeylerde 4 haftadan fazla yaşar."
     },
     "p": 34,
     "hl": "Seramik, PVC, boyasız çelik, kauçuk kuru yüzeylerde > 4 hafta"
@@ -403,9 +403,9 @@
     "tag": "slayt",
     "why": "Slayt 34: **Kuru filtre kağıdı 6 gün**.",
     "x": {
-      "B": "13 gün formika içindir.",
-      "C": "25 gün pamuk içindir.",
-      "D": "7 gün cam içindir.",
+      "B": "13 gün, Acinetobacter'ın formika yüzeyinde canlı kalma süresidir, kuru filtre kağıdında ise sadece 6 gün canlı kalır.",
+      "C": "25 gün, Acinetobacter'ın pamuk yüzeyinde canlı kalma süresidir, kuru filtre kağıdında ise sadece 6 gün canlı kalır.",
+      "D": "7 gün, Acinetobacter'ın cam yüzeyinde canlı kalma süresidir, kuru filtre kağıdında ise sadece 6 gün canlı kalır.",
       "E": "4 hafta seramik/PVC/kauçuk içindir."
     },
     "p": 34,
@@ -599,8 +599,8 @@
     "tag": "slayt",
     "why": "Slayt 37: Hastane infeksiyon izolatları içinde **%0.7**.",
     "x": {
-      "A": "Slaytta %0.7 verilir.",
-      "B": "Slaytta %0.7 denir.",
+      "A": "%7, B. cepacia'nın hastane enfeksiyon izolatları içindeki gerçek oranından çok daha yüksektir; doğru oran %0.7'dir.",
+      "B": "%17, B. cepacia'nın hastane enfeksiyon izolatları içindeki gerçek oranını yansıtmaz; doğru oran %0.7 seviyesindedir.",
       "C": "%54.4 NFGNB dağılımı ile ilgilidir.",
       "E": "%80 kistik fibrozda P. aeruginosa oranıdır."
     },

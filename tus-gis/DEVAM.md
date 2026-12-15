@@ -1,6 +1,12 @@
 # DEVAM — GİS soru kitabı (Arel Tıp Dönem II, 3. Ders Kurulu)
 
-Son güncelleme: 2026-12-08
+Son güncelleme: 2026-12-15
+
+## 15.12 durumu (sınav 18.12)
+- Arel fakülte çıkmışları: 21-22 (GİS.pdf), 22-23 (Kurul-3 GİS.docx), 23-24 (3-Sindirim Sistemi.pdf foto) → `sol/exam/arel_*.py`, `bin/fakulte_ekle.py` ile eklendi (toplam Arel 303). Bağışıklık/parazit/viroloji soruları `mb_imm/mb_para/mb_viro` destelerinde (yalnız Arel kitabında).
+- Şık açıklaması (`x`): `bin/sik_aciklama.py` (lite modeller) → full soruların ~%99'unda var. Seçim `deck` alanına göre.
+- `bin/terfi.py`: practice → full terfi (150/200 full, ≥60/150 practice). gen_eksik'e terfi + şık açıklaması adımları eklendi; `TERS=0` ters kontrolü atlar.
+- Bekleyen: banka_deste (836 aday) lite yazarlarla; deste hedefleri (200 full + 150 practice) için gensoru (kural 15: Arel tarzı) — flash kotası 08:00 UTC'de yenilenir.
 
 ## Kullanıcı tercihleri (değişmez)
 - Türkçe konuş; izin isteme, direkt yap (bypassPermissions); they/them.

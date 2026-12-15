@@ -18,7 +18,7 @@
       "B": "Tularemi Francisella tularensis hastalığıdır.",
       "C": "Boğmaca Bordetella pertussis etkenidir.",
       "D": "Slaytta Brucella için böyle bir hastalık geçmez.",
-      "E": "Slaytta geçmez."
+      "E": "Kedi tırmığı hastalığı Bartonella henselae ile ilişkilidir; Brucella türleri ise insanlarda bruselloz etkenidir."
     },
     "p": 16,
     "hl": "İnsanlarda bruselloz (malta humması, dalgalı ateş)",
@@ -42,7 +42,7 @@
     "x": {
       "A": "Slayt onu hem insan hem hayvan patojeni, zoonoz olarak verir.",
       "C": "Slaytta zoonoz olduğu, insana bulaştığı belirtilir.",
-      "D": "Slaytta geçmez.",
+      "D": "Brucella toprak kaynaklı bir saprofit değil, hayvanların genital organlarına yerleşen ve zoonoz yolla insanlara bulaşan bir bakteridir.",
       "E": "Damlacık bulaşı Bordetella için verilir."
     },
     "p": 16,
@@ -68,7 +68,7 @@
       "A": "Sığır B. abortus kaynağıdır.",
       "B": "Köpek B. canis kaynağıdır.",
       "D": "Domuz B. suis kaynağıdır.",
-      "E": "Koç B. ovis kaynağıdır."
+      "E": "Koçlar Brucella ovis için enfeksiyon kaynağıdır; B. melitensis ise temel olarak koyun ve keçilerden insanlara bulaşmaktadır."
     },
     "p": 17,
     "hl": "Brucella melitensis …koyun ve keçi",
@@ -93,7 +93,7 @@
       "A": "Koyun-keçi B. melitensis kaynağıdır.",
       "B": "Köpek B. canis kaynağıdır.",
       "C": "Domuz B. suis kaynağıdır.",
-      "E": "Koç B. ovis kaynağıdır."
+      "E": "Koçlar B. ovis kaynağıdır; B. abortus ise sığırlarda enfeksiyon oluşturan temel Brucella türüdür."
     },
     "p": 17,
     "hl": "Brucella abortus….. sığır",
@@ -193,7 +193,7 @@
       "A": "Slaytta intrasellüler (hücre içi) olduğu belirtilir.",
       "B": "Slaytta Gram negatif, hücre duvarlı olarak verilir.",
       "D": "Epitele tutunma Bordetella için anlatılır.",
-      "E": "Slaytta geçmez."
+      "E": "Brucella eritrositleri parçalamaz; enfeksiyon sonrası lenf düğümleri ve retikuloendoteliyal sistem organlarına yerleşerek orada çoğalan bir patojendir."
     },
     "p": 18,
     "hl": "İntrasellüler (hücre içi)",
@@ -218,7 +218,7 @@
       "A": "Slaytta gerçek kapsülü olmadığı belirtilir.",
       "B": "Slaytta böyle bir ifade yoktur.",
       "C": "Slaytta böyle bir bilgi geçmez.",
-      "E": "Brucella sporsuzdur."
+      "E": "Brucella'nın kapsülü sporla çevrili değildir; aksine bu bakteri spor oluşturmayan, gerçek kapsülü bulunmayan bir mikroorganizmadır."
     },
     "p": 18,
     "hl": "Hücre etrafında ince bir tabaka bulunmasına rağmen gerçek kapsülleri yok",
@@ -619,7 +619,7 @@
     "x": {
       "A": "Bu bulgular paroksismal döneme aittir.",
       "B": "Bunlar paroksismal dönem bulgularıdır.",
-      "C": "Bu konvelesan dönemdir.",
+      "C": "Tam iyileşme konvelesan döneme aittir; kataral dönem 1-2 hafta süren soğuk algınlığı benzeri belirtilerle başlar.",
       "D": "Slaytta kataral dönem soğuk algınlığı benzeri verilir."
     },
     "p": 40,
@@ -643,7 +643,7 @@
     "why": "Slayt: Karakteristik bulgu **patlar tarzda ,yoğun ve hızlı öksürük nöbetleridir**.",
     "x": {
       "B": "Bunlar kataral dönem bulgularıdır.",
-      "C": "Bu konvelesan dönemdir.",
+      "C": "Öksürüğün tamamen geçmesi iyileşme dönemine aittir; paroksismal dönem patlar tarzda ve yoğun öksürüklerle karakterizedir.",
       "D": "Düşük ateş kataral dönemde görülür.",
       "E": "Paroksismal dönem şiddetli öksürük nöbetleriyle seyreder."
     },

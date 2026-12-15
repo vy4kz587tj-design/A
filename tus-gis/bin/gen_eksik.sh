@@ -11,8 +11,12 @@ yazar_var() { python3 -I -c "import sys;sys.path.insert(0,'bin');import gensoru 
 
 DECKS=($(ls qb/proto/*_part*.json qb/proto/*_bank*.json 2>/dev/null | sed -E 's#.*/(.*)_(part|bank).*#\1#' | sort -u))
 
-echo "▶ Ters kontrol (eski sorular, en çok 1500)..."
-timeout $(kalan) python3 -I bin/dogrula.py "${DECKS[@]}" --limit 1500 --red 2>&1 | tail -3
+if [ "${TERS:-1}" = 1 ]; then   # TERS=0: elle çalıştırmada hakem kotasını üretime sakla
+  echo "▶ Ters kontrol (eski sorular, en çok 1500)..."
+  timeout $(kalan) python3 -I bin/dogrula.py "${DECKS[@]}" --limit 1500 --red 2>&1 | tail -3
+fi
+echo "▶ Terfi (açıklamalı soru 200'e, alıştırma 150 altına inmeden)..."
+python3 -I bin/terfi.py 2>&1 | tail -1
 
 if yazar_var; then
   sure_var && { echo "▶ Çıkmış TUS + banka soruları (slaytta karşılığı olanlar)..."
@@ -30,6 +34,7 @@ print(max(0,200-sum(q.get('sec','full')!='practice' for q in qs)), max(0,150-sum
     timeout $(kalan) python3 -I bin/gensoru.py "$deck" --full 200 --practice 150 --batch 10 2>&1 | tail -3
   done
   sure_var && { echo "▶ İpucu onarımı..."; timeout $(kalan) python3 -I bin/onar.py "${DECKS[@]}" --limit 300 2>&1 | tail -1; }
+  sure_var && { echo "▶ Şık açıklamaları (eksik olanlar)..."; timeout $(kalan) python3 -I bin/sik_aciklama.py --is 4 --sure $(( $(kalan) / 60 )) 2>&1 | tail -1; }
 else
   echo "⚠️ yazar modellerin günlük kotası bitti (11:00 TR'de yenilenir); yalnız denetim + PDF"
 fi

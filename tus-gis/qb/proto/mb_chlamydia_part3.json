@@ -15,10 +15,10 @@
     "tag": "slayt",
     "why": "**Bubonlar direne olabilen fistülalara dönüşür.**",
     "x": {
-      "B": "Slaytta yoktur.",
-      "C": "Bubonlar ağrılıdır.",
-      "D": "Slaytta yoktur.",
-      "E": "Slaytta yoktur."
+      "B": "Bubonlar kalsifiye olmaz; bu yapılar zamanla yırtılarak direne olan fistülalara dönüşür ve kronik ülseratif aşamaya ilerleyebilir.",
+      "C": "LGV'de inguinal nodlar ağrısız kalmaz; nodlar büyür ve oldukça ağrılı, şişmiş bubon yapılarını oluşturur.",
+      "D": "Kazeifikasyon tüberküloz enfeksiyonlarında görülür; LGV'de ise lenf nodlarında süpüratif ve fistülize olan bir enflamatuvar süreç izlenir.",
+      "E": "LGV lenfatik yolla yayılır ve inguinal lenf nodlarını tutar, sistemik olarak kemik iliğine metastaz yapan bir enfeksiyon değildir."
     },
     "p": 20,
     "hl": "Bubonlar direne olabilen fistülalara dönüşür",
@@ -65,10 +65,10 @@
     "tag": "slayt",
     "why": "LGV'de sistemik belirtiler **ateş, üşüme, iştahsızlık, baş, kas ve eklem ağrısıdır**.",
     "x": {
-      "A": "Sayılır.",
-      "B": "Sayılır.",
-      "C": "Sayılır.",
-      "D": "Sayılır."
+      "A": "Ateş, LGV'nin sistemik belirtileri arasında yer alan ve enfeksiyonun vücut üzerindeki genel etkilerinden kaynaklanan klinik bir bulgudur.",
+      "B": "Üşüme hissi, klamidya enfeksiyonlarının sistemik yanıtında sık karşılaşılan ve LGV kliniğinde belirtilen vücut tepkilerinden biridir.",
+      "C": "İştahsızlık, LGV sistemik belirtileri arasında sayılan, enfeksiyonun genel vücut üzerindeki etkilerinden kaynaklanan klinik bir bulgudur.",
+      "D": "Eklem ağrısı, LGV'nin sistemik belirtileri arasında yer alır ve klamidya enfeksiyonlarının genel enflamatuvar yanıtı ile ilişkilidir."
     },
     "p": 20,
     "hl": "Sistemik belirtiler ateş, üşüme, iştahsızlık",
@@ -90,7 +90,7 @@
     "tag": "slayt",
     "why": "**C. trachomatis** erkeklerde **NGÜ, post-gonokoksik üretrit ve epididimitin en sık nedenidir**; Reiter sendromu da gelişebilir.",
     "x": {
-      "A": "Cinsel yolla bulaşmaz.",
+      "A": "C. pneumoniae atipik pnömoni ve farenjit etkenidir, erkeklerde üretrit veya epididimitin en sık nedeni olarak tanımlanmaz.",
       "B": "Kuş kaynaklı pnömoni yapar.",
       "C": "Atipik pnömoni etkenidir.",
       "E": "Slaytta immünsüpreside postpartum ateş, piyelonefrit için verilir."
@@ -115,8 +115,8 @@
     "tag": "slayt",
     "why": "C. trachomatis üretriti sonrası **Reiter sendromu** gelişebilir.",
     "x": {
-      "B": "Trahomun son lezyonudur.",
-      "C": "Kronik LGV bulgusudur.",
+      "B": "Pannus, trahom enfeksiyonlarında gözde skarlaşma sonucu gelişen lezyon olup, üretrit sonrası gelişen artrit tablosuyla ilişkili değildir.",
+      "C": "Genital elefantiyaz, LGV'nin tedavi edilmeyen kronik ülseratif aşamasında gelişen bir komplikasyon olup, Reiter sendromu ile karıştırılmamalıdır.",
       "D": "Yenidoğan komplikasyonudur.",
       "E": "C. psittaci pnömonisidir."
     },
@@ -143,7 +143,7 @@
       "A": "LGV lenf nodu lezyonudur.",
       "B": "M. hominis kültür görünümüdür.",
       "D": "M. pneumoniae radyolojisidir.",
-      "E": "LGV bubonunun sonucudur."
+      "E": "Fistül, LGV enfeksiyonunda bubonların direne olmasıyla oluşan yapıdır, trahomun skarlaşma süreci sonucunda körlüğe yol açan lezyon değildir."
     },
     "p": 22,
     "hl": "zamanla pannus denen lezyonla sonu, körlük",
@@ -165,10 +165,10 @@
     "tag": "slayt",
     "why": "**Genital enfeksiyonlar göz bulaşında temel kaynaktır.**",
     "x": {
-      "A": "C. psittaci kaynağıdır.",
+      "A": "Kuş dışkısı C. psittaci için bulaş kaynağıdır; C. trachomatis'in göz enfeksiyonu bulaşında rol oynamaz.",
       "B": "Slaytta temel kaynak olarak geçmez.",
       "C": "C. pneumoniae için geçerlidir.",
-      "E": "Slaytta yoktur."
+      "E": "Kan ürünleri klamidya türlerinin bulaşında yer almaz, klamidya enfeksiyonları daha çok mukozal temas veya direkt temasla yayılır."
     },
     "p": 22,
     "hl": "GENİTAL enf.lar göz bulaşında temel kaynak",
@@ -191,9 +191,9 @@
     "why": "C. psittaci enfeksiyonları lokalize enflamatuvar hücre infiltrasyonu, **nekroz ve hemoraji** ile **asemptomatik kolonizasyondan ciddi bronkopnömoniye** kadar değişir.",
     "x": {
       "A": "Slaytta pnömoni ön plandadır.",
-      "C": "LGV'ye aittir.",
-      "D": "Asemptomatik olabilir.",
-      "E": "Slaytta yoktur."
+      "C": "C. psittaci genital ülser yapmaz; genital ülserler daha çok LGV biyovarı veya diğer klamidya türleri ile ilişkilidir.",
+      "D": "C. psittaci her zaman ölümcül sepsis yapmaz; asemptomatik kolonizasyondan ciddi pnömoniye kadar geniş bir yelpazede seyredebilir.",
+      "E": "C. psittaci yalnızca yenidoğanda görülmez, zoonotik bir enfeksiyon olduğu için her yaş grubunda hayvan temasıyla bulaşabilir."
     },
     "p": 23,
     "hl": "nekroz ve hemoraji ile birlikte asemptomatik kolonizasyondan",
@@ -217,7 +217,7 @@
     "x": {
       "A": "EC'si yuvarlak, dar periplazmik aralıklıdır.",
       "B": "EC'si yuvarlak, dar periplazmik aralıklıdır.",
-      "C": "Tabloda yer almaz.",
+      "C": "C. muridarum insan patojeni olmayan bir klamidya türü olup, insanlarda hastalık yapan türlerin ayrım tablosunda yer almaz.",
       "E": "İkisi de yuvarlak EC'lidir."
     },
     "p": 24,
@@ -266,10 +266,10 @@
     "tag": "slayt",
     "why": "Plazmid DNA **C. trachomatis ve C. psittaci'de var, C. pneumoniae'de yoktur**.",
     "x": {
-      "A": "Plazmid DNA içerir.",
-      "B": "Plazmid DNA içerir.",
+      "A": "C. trachomatis plazmid DNA içeren klamidya türleri arasında yer alır ve bu özelliği onu C. pneumoniae'den ayırır.",
+      "B": "C. psittaci plazmid DNA içeren klamidya türlerinden biridir ve bu yönüyle plazmid içermeyen türlerden farklılık gösterir.",
       "D": "C. trachomatis olarak plazmid içerir.",
-      "E": "Plazmid içerir."
+      "E": "Trahom biyovarı C. trachomatis türü içinde yer alan ve plazmid DNA varlığı ile karakterize edilen bir gruptur."
     },
     "p": 24,
     "hl": "Plazmid DNA Evet Hayır Evet",
@@ -318,8 +318,8 @@
     "x": {
       "B": "Primer insan patojenidir.",
       "C": "Primer insan patojenidir, tek biyovar (TWAR).",
-      "D": "İnsan patojenidir.",
-      "E": "İnsan patojenidir."
+      "D": "C. trachomatis LGV, insan patojeni olan C. trachomatis türünün bir biyovarı olup, hayvanlardan bulaşan bir tür değildir.",
+      "E": "C. pneumoniae TWAR, insan patojeni olan C. pneumoniae türünün tek biyovarıdır, C. psittaci'nin aksine hayvan kaynaklı değildir."
     },
     "p": 24,
     "hl": "Primer olarak hayvan",
@@ -343,8 +343,8 @@
     "x": {
       "A": "Okülogenital hastalık, LGV, infant pnömonisi yapar.",
       "B": "Psittakoz pnömonisi yapar.",
-      "C": "İnsanda hastalık yapmaz.",
-      "D": "Oküler hastalık yapar."
+      "C": "C. muridarum insanlarda hastalık yapmayan bir tür olup, kalp-damar hastalıkları ile ilgili klinik bir veri içermez.",
+      "D": "C. trachomatis trahom biyovarı göz ve genital sistem enfeksiyonlarından sorumludur, kardiyovasküler sistem üzerinde etkili olduğu bilinmemektedir."
     },
     "p": 24,
     "hl": "Bronşit, pnömoni",
@@ -367,9 +367,9 @@
     "why": "**Klamidya enfeksiyonları kronik enflamasyon ile karakterizedir.**",
     "x": {
       "A": "Slayt kronik enflamasyonu vurgular.",
-      "B": "Slaytta yoktur.",
-      "C": "Ekzotoksin yoktur.",
-      "E": "Enflamasyon belirgindir."
+      "B": "Klamidya enfeksiyonları granülom oluşumu ile karakterizedir, eozinofilik yanıt genellikle paraziter enfeksiyonlarda veya alerjik durumlarda görülür.",
+      "C": "Klamidyalar doğrudan toksin aracılı nekroz yapmazlar; doku hasarı daha çok enfekte hücrelere verilen enflamatuvar yanıt sonucu gelişir.",
+      "E": "Klamidya enfeksiyonları enflamasyonsuz seyretmez; aksine, yoğun bir enflamatuvar yanıt ve sitokin salınımı ile karakterize olan kronik bir süreçtir."
     },
     "p": 25,
     "hl": "Klamidya enf.ları kronik enflamasyon ile karakterizedir",
@@ -392,9 +392,9 @@
     "why": "Klamidyalar enflamasyonda etkili **IL-1α, IL-1β ve TNF-α** sitokinlerini uyarır.",
     "x": {
       "A": "Slaytta yoktur; Th2 sitokinleridir.",
-      "C": "Slaytta yoktur.",
-      "D": "Slaytta yoktur.",
-      "E": "Slaytta yoktur."
+      "C": "IL-10 ve TGF-β immünsüpresif sitokinler olup, klamidya enfeksiyonlarında enflamasyonu uyaran temel faktörler arasında yer almazlar.",
+      "D": "IFN-α ve IFN-β, esas olarak viral enfeksiyonlara karşı oluşan tip-1 interferon yanıtında görevli olan antiviral sitokinlerdir.",
+      "E": "IL-2 ve IL-17 T-hücre proliferasyonu ve mukozal savunmada rol oynayan sitokinler olup, klamidya enfeksiyonunda belirtilen ana enflamatuvar uyarıcılar değildir."
     },
     "p": 25,
     "hl": "(IL-1α, IL-1β ve TNF-α) uyarırlar",
@@ -416,10 +416,10 @@
     "tag": "slayt",
     "why": "**Enfekte hücreden anjiyogenez faktörlerinin salınımı** enfekte gözdeki kan damarlarını çoğaltır.",
     "x": {
-      "A": "Ekzotoksin yoktur.",
-      "B": "Slaytta yoktur.",
+      "A": "Klamidyalar ekzotoksin salgılamaz, bu nedenle vaskülit gelişimi toksin aracılı değil, hücre içi enfeksiyona karşı gelişen enflamatuvar yanıtla ilişkilidir.",
+      "B": "Kompleman aracılı damar hasarı klamidyalarda temel mekanizma değildir; damar çoğalması daha çok anjiyogenez faktörlerinin salgılanmasıyla gerçekleşir.",
       "C": "M. pneumoniae için anlatılır.",
-      "E": "Slaytta yoktur."
+      "E": "Eozinofil infiltrasyonu klamidya göz enfeksiyonlarında doku hasarının nedeni değil, daha çok enflamatuvar hücrelerin rol aldığı bir süreçtir."
     },
     "p": 25,
     "hl": "anjiyogenez faktörlerin",
@@ -442,7 +442,13 @@
     "why": "**C. trachomatis L2 serovarı enfekte monositlerin IL-1** üretimini uyarır; LPS'leri IL-1α ve IL-1β üretimini uyarır.",
     "p": 25,
     "hl": "L2 serovarı enfekte monositlerin IL-1",
-    "akilda": "L2 serovarı → monositlerde IL-1."
+    "akilda": "L2 serovarı → monositlerde IL-1.",
+    "x": {
+      "A": "Serovar A trahom biyovarına ait olup göz enfeksiyonları ile ilişkilidir, monositlerdeki IL-1 üretimini uyaran serovar olarak tanımlanmamıştır.",
+      "C": "Serovar D genital enfeksiyonlara neden olan bir C. trachomatis serovarıdır, monositlerdeki IL-1 üretimini uyaran spesifik serovar değildir.",
+      "D": "Serovar K genital sistem enfeksiyonlarından sorumlu C. trachomatis serovarlarından biridir, monositler üzerindeki spesifik etkisi belirtilmemiştir.",
+      "E": "TWAR C. pneumoniae türünün tek biyovarıdır, C. trachomatis L2 serovarı ile karıştırılmamalıdır ve monositlerdeki IL-1 uyarımı ile ilişkili değildir."
+    }
   },
   {
     "deck": "mb_chlamydia",
@@ -461,9 +467,9 @@
     "why": "**C. psittaci pnömonisine ateş eşlik eder.**",
     "x": {
       "A": "Slaytta ateş vurgusu C. psittaci içindir.",
-      "B": "Pnömoni değildir.",
-      "C": "Oküler hastalıktır.",
-      "D": "Oküler hastalıktır."
+      "B": "LGV, C. trachomatis'in L serovarları tarafından oluşturulan ve genellikle ürogenital sistemde veziküllerle seyreden sistemik bir enfeksiyon tablosudur.",
+      "C": "Trahom, C. trachomatis'in oküler serotiplerinin neden olduğu kronik bir göz enfeksiyonu olup pnömoni ile ilişkili bir klinik tablo değildir.",
+      "D": "İnklüzyon konjunktiviti, doğum sırasında C. trachomatis'in enfekte serviks kanalından geçişiyle yenidoğan gözlerinde ortaya çıkan lokal bir enfeksiyondur."
     },
     "p": 25,
     "hl": "C.psittaci pnömonisine ateş eşlik eder",
@@ -486,7 +492,7 @@
     "why": "**Konakta oluşan antikorlar kişide yeni enfeksiyonu engellemez.**",
     "x": {
       "A": "Uzun süreli bağışıklık yoktur.",
-      "B": "Slaytta yoktur.",
+      "B": "Klamidya enfeksiyonlarına karşı gelişen immün yanıt yalnızca IgE sınıfı ile sınırlı olmayıp IgG ve IgM gibi çeşitli sınıfları içerir.",
       "D": "Çoğu hastada hücre duvar proteinlerine antikor gelişir.",
       "E": "Antikor kaplanması tersine öldürmeyi kolaylaştırır."
     },
@@ -510,10 +516,10 @@
     "tag": "slayt",
     "why": "**EC'lerin MOMP proteinlerine karşı oluşan monoklonal antikorlar** enfeksiyöz EC'leri nötralize eder.",
     "x": {
-      "B": "Klamidyada NAMA yoktur.",
-      "C": "M. pneumoniae'ye aittir.",
-      "D": "Ekzotoksin yoktur.",
-      "E": "Klamidya hareketsizdir."
+      "B": "NAMA, klamidya hücre duvarında bulunmayan veya peptidoglikan yapısı klamidya enfeksiyonlarının nötralizasyonunda antikor hedefi olarak tanımlanmamış bir moleküldür.",
+      "C": "P1 adezin, Mycoplasma pneumoniae'nin konak hücreye tutunmasını sağlayan spesifik bir yapı olup klamidya nötralizasyonu ile ilgisi yoktur.",
+      "D": "Klamidyalar klasik anlamda ekzotoksin salgılamazlar, bu nedenle nötralize edici antikorlar ekzotoksinlere karşı değil yüzey proteinlerine karşı oluşur.",
+      "E": "Flagellin, hareketli bakterilerde bulunan bir yapı olup klamidyalar zorunlu hücre içi bakterilerdir ve hareketli flagella yapılarına sahip değildir."
     },
     "p": 26,
     "hl": "monoklonal antikorlar, enfeksiyöz EC’leri nötralize",
@@ -535,9 +541,9 @@
     "tag": "slayt",
     "why": "Genital enfeksiyonlu bireylerde **tüm serotiplerin sisteinden zengin proteinlerine** karşı antikor gelişir.",
     "x": {
-      "B": "Slaytta yoktur.",
-      "C": "Ekzotoksin yoktur.",
-      "D": "Kapsül yoktur.",
+      "B": "Genital klamidya enfeksiyonlarında antikorlar sadece L serotiplerine değil, tüm serotiplerin ortak yapılarına karşı gelişmektedir.",
+      "C": "Klamidya enfeksiyonlarında bağışıklık yanıtı ekzotoksinler üzerinden değil, hücre duvarında bulunan MOMP ve sistein zengin proteinler üzerinden gerçekleşir.",
+      "D": "Klamidyalarda kapsül yapısı bulunmaz ve bağışıklık yanıtı kapsül polisakkaritlerine karşı değil, hücre yüzey proteinlerine karşı gelişir.",
       "E": "Soğuk aglutinin (Mycoplasma) ile ilgilidir."
     },
     "p": 26,
@@ -560,10 +566,10 @@
     "tag": "slayt",
     "why": "**Hücre aracılı bağışıklığın kesin rolü tam bilinmemektedir**; iltihaplanmaya bağlı doku hasarı önemlidir.",
     "x": {
-      "A": "Doğrudur.",
-      "B": "Doğrudur.",
-      "C": "Doğrudur.",
-      "E": "Doğrudur."
+      "A": "Klamidya antikorları konakta oluşan yeni enfeksiyonları engelleme kapasitesine sahip değildir, bu nedenle enfeksiyonun kronikleşmesi mümkündür.",
+      "B": "MOMP proteinlerine karşı üretilen monoklonal antikorlar, enfeksiyöz EC formlarının konak hücreye girişini nötralize ederek etkisiz hale getirir.",
+      "C": "C. trachomatis ile enfekte olan hastaların büyük çoğunluğunda bakterinin hücre duvarı proteinlerine karşı belirgin antikor yanıtı geliştiği gözlenmiştir.",
+      "E": "Klamidya enfeksiyonlarında doku hasarı, bakterinin doğrudan sitotoksik etkisinden ziyade kronik enflamasyon sürecinde gelişen immün yanıtla ilişkilidir."
     },
     "p": 26,
     "hl": "Hücre aracılı bağışıklığın kesin rolü tam bilinmemekte",
@@ -586,6 +592,12 @@
     "why": "Oküler trahom **~1,9 milyon** insanın körlük veya görme bozukluğundan sorumludur (~500 milyon yaygınlık).",
     "p": 27,
     "hl": "1,9 milyon insanın körlük veya görme",
-    "akilda": "Trahom: ~500 milyon yaygın, ~1,9 milyon körlük/görme bozukluğu."
+    "akilda": "Trahom: ~500 milyon yaygın, ~1,9 milyon körlük/görme bozukluğu.",
+    "x": {
+      "A": "98.829 sayısı DSÖ'nün 2025 yılı verilerine göre ileri göz cerrahisi uygulanan hasta sayısını temsil eden bir ölçüdür.",
+      "C": "47,4 milyon sayısı DSÖ'nün 2025 yılı verilerine göre antibiyotik tedavisi alan trahom hastalarının toplam sayısını ifade eder.",
+      "D": "500 milyon, dünya genelinde oküler trahomun yaygın olduğu bölgelerdeki toplam riskli nüfus büyüklüğünü temsil eden bir değerdir.",
+      "E": "19 milyon değeri, klamidya ile ilgili epidemiyolojik verilerde körlük veya görme bozukluğu için kullanılan bir sayısal değer değildir."
+    }
   }
 ]

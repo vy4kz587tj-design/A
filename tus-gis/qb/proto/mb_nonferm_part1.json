@@ -69,7 +69,7 @@
       "A": "Slaytta uzun dalga boylu UV ışık belirtilir.",
       "B": "Slaytta kızılötesi geçmez.",
       "D": "Polarize ışık slaytta geçmez.",
-      "E": "X ışını slaytta geçmez."
+      "E": "Piyoverdin pigmentinin floresan özellik göstermesi için uzun dalga boylu ultraviyole ışık gereklidir; X ışını kullanılmaz."
     },
     "p": 6,
     "hl": "uzun dalga boylu ultraviyole ışığında florasan veren"
@@ -117,8 +117,8 @@
     "why": "Slayt 6: **Bu grubun iki üyesi piyoverdin üretir.**",
     "x": {
       "A": "Slaytta 'bu grubun iki üyesi piyoverdin üretir' denir.",
-      "B": "Slaytta sayı ikidir.",
-      "C": "Slaytta sayı ikidir.",
+      "B": "Floresan grubun sadece iki üyesi piyoverdin üretir; üç sayısı, piyoverdin üretimi yapmayan diğer oksidaz negatif veya farklı pigmentli bakterileri kapsamaz.",
+      "C": "Floresan grubun piyoverdin üreten sadece iki üyesi vardır; dört üye sayısı gerçek değerin üzerindedir.",
       "E": "Slaytta grubun piyoverdin ürettiği yazılıdır."
     },
     "p": 6,
@@ -287,7 +287,7 @@
     "why": "Slayt 14: **42C'de üreyebilme yeteneği vardır.**",
     "x": {
       "A": "Slaytta 30-37°C optimal, 42°C'de de ürer.",
-      "B": "Optimal 30-37°C verilir.",
+      "B": "P. aeruginosa geniş bir sıcaklık aralığında, özellikle 42°C'ye kadar yüksek sıcaklıklarda üreyebilir.",
       "D": "Nonfermentatifler sporsuzdur.",
       "E": "Slayta göre 42°C'de üreyebilir."
     },
@@ -338,7 +338,7 @@
       "A": "Bu, Acinetobacter baumannii özellikidir.",
       "C": "Bu tanım Flavobacterium içindir.",
       "D": "P. aeruginosa oksidaz (+)'dır.",
-      "E": "Grup sporsuzdur."
+      "E": "P. aeruginosa sporsuz olup oksidaz pozitif özellik göstermektedir; katalaz negatif özelliği de yanlıştır."
     },
     "trap": "Oksidaz negatif+hareketsiz=Acinetobacter; oksidaz pozitif+non-motil=Flavobacterium.",
     "p": 15,
@@ -362,7 +362,7 @@
     "x": {
       "B": "Slaytta beta hemolitik denir.",
       "C": "Slaytta beta hemolitik yazılı.",
-      "D": "Slaytta çift zon geçmez.",
+      "D": "P. aeruginosa kanlı agarda beta hemoliz sergilemektedir; çift zon hemolizi bu bakteri için tanımlanmamıştır.",
       "E": "P. aeruginosa zorunlu aeroptur."
     },
     "p": 15,
@@ -435,7 +435,7 @@
       "A": "Tuzda ürese de uzun yaşam koşulu nemdir.",
       "C": "P. aeruginosa zorunlu aeroptur.",
       "D": "Slaytta kan koşulu geçmez.",
-      "E": "Böyle koşul geçmez."
+      "E": "Nemli ortam bakteri yaşamı ve hayatta kalması için gerekli olan temel koşuldur; sıcaklık tek başına yetmez."
     },
     "p": 16,
     "hl": "Eğer yeterli nem varsa çok az besinle uzun süre yaşayabilir."
@@ -456,10 +456,10 @@
     "tag": "slayt",
     "why": "Slayt 16: solunum tedavi araçları, banyo, su, su musluğu, **lavabo delikleri, hasta odalarındaki çiçekler** vb. sayılır; kuru kağıt havlu geçmez.",
     "x": {
-      "A": "Slaytta sayılır.",
-      "B": "Slaytta sayılır.",
-      "C": "Slaytta sayılır.",
-      "D": "Slaytta sayılır."
+      "A": "Solunum tedavi araçları Pseudomonas için yaygın bir kontaminasyon kaynağıdır ve izole edilebilir.",
+      "B": "Bakteri nemli olan lavabo deliklerinde kolayca kolonize olabilir ve izole edilebilir.",
+      "C": "Çiçekler hastane ortamında Pseudomonas için önemli bir rezervuardır ve izole edilebilir.",
+      "D": "Nemli su muslukları Pseudomonas izole edilebilen tipik ortamlardır."
     },
     "p": 16,
     "hl": "solunum tedavi araçları, banyo, su, su musluğu, lavabo delikleri"
@@ -529,8 +529,8 @@
     "why": "Slayt 16: **steril saf su içinde bile** (kontamine olduktan sonra) oda derecesinde üreyebilirler.",
     "x": {
       "A": "Slaytta alkol geçmez; steril saf su verilir.",
-      "B": "Slaytta böyle ifade yok.",
-      "D": "Slaytta geçmez.",
+      "B": "Otoklav sterilizasyon sağlar; bakteri steril saf su içinde oda sıcaklığında üreyebilmektedir.",
+      "D": "Bakteri steril saf su gibi düşük besinli ortamlarda üreme kapasitesine sahiptir; sıvı azot üreme için uygun değildir.",
       "E": "İfade steril saf su içindir."
     },
     "p": 16,
@@ -554,7 +554,7 @@
     "x": {
       "A": "Slaytta basit organik moleküller geçer.",
       "C": "Zorunlu hücre içi parazit değildir.",
-      "D": "Grup nonfermentatiftir.",
+      "D": "Laktoz fermentasyonu Pseudomonas için tanımlayıcı bir özellik değildir; çoğu tür laktozu fermente etmez.",
       "E": "Slaytta fotosentez geçmez."
     },
     "p": 17,
@@ -602,8 +602,8 @@
     "x": {
       "A": "Slaytta çok dayanıklı olduğu belirtilir.",
       "B": "Slaytta genel olarak dayanıklı denir.",
-      "C": "Slaytta dayanıklıdır.",
-      "E": "Grup sporsuzdur."
+      "C": "Dezenfektanlara olan yüksek direnci sayesinde bu ajanlarla temas ettiğinde hemen ölmez, aksine orada yaşamaya devam eder.",
+      "E": "Pseudomonas bir sporlu bakteri değildir, dolayısıyla dezenfektanlardan etkilenmemesini spor yapmasına bağlamak bakteriyolojik olarak yanlıştır."
     },
     "p": 17,
     "hl": "Kimyasal dezenfektanlara çok dayanıklıdır.",
@@ -675,7 +675,7 @@
     "why": "Slayt 18: **Pseudomonas aeruginosa'nın somatik (O) ve flagella (H) antijeni vardır.**",
     "x": {
       "A": "Slaytta O ve H antijeni verilir.",
-      "B": "Slaytta Vi geçmez.",
+      "B": "Vi antijeni Salmonella Typhi'ye özgü bir kapsül antijenidir, Pseudomonas aeruginosa yapısında kesinlikle bulunmayan bir yapıdır.",
       "D": "Pilus antijeni de var ama temel ikili O ve H'dir.",
       "E": "Teikoik asit Gram pozitif yapıdır."
     },
@@ -724,8 +724,8 @@
     "why": "Slayt 20: **Bağlanma proteinleri ve kapsül, Enzim ve proteazları, Toksin ve pigmentleri** sayılır; spor yoktur.",
     "x": {
       "B": "Slaytta ana başlık olarak sayılır.",
-      "C": "Slaytta sayılır.",
-      "D": "Slaytta sayılır.",
+      "C": "Enzim ve proteazlar, doku hasarı ve konak savunma mekanizmalarının aşılması için üretilen kritik virülans faktörlerindendir.",
+      "D": "Toksin ve pigmentler, bakterinin hem doku hasarı yapmasında hem de diğer bakterileri inhibe etmesinde rol oynayan faktörlerdir.",
       "E": "Bağlanma proteinleri ve kapsül başlığında yer alır."
     },
     "p": 20,
@@ -943,7 +943,7 @@
       "A": "Bu görev neurominidaza aittir.",
       "B": "Bu görev fosfolipaz C'ye aittir.",
       "C": "Bu görev alginata aittir.",
-      "E": "Bu görev LPS'ye aittir."
+      "E": "Endotoksin ile sepsis yapan yapı LPS'dir, piyosiyanin ise solunum sisteminde oksidatif hasar oluşturan bir pigmenttir."
     },
     "p": 22,
     "hl": "Pyosiyanin: diğer bakterileri inhibe etmek, solunum"
@@ -988,7 +988,7 @@
     "tag": "slayt",
     "why": "Slayt 23: **Dezenfektanlara direnç nedeniyle salgınlar** (nötropenik, kateteri olan YBÜ, ventilatör...).",
     "x": {
-      "A": "Grup sporsuzdur.",
+      "A": "Pseudomonas spor oluşturmaz, bu nedenle hastane salgınlarını spor varlığıyla açıklamak bakteriyolojik olarak hatalıdır.",
       "C": "P. aeruginosa zorunlu aeroptur.",
       "D": "P. aeruginosa'nın çok sayıda toksini vardır.",
       "E": "P. aeruginosa 42°C'de üreyebilir."
@@ -1184,9 +1184,9 @@
     "tag": "slayt",
     "why": "Slayt 26: tüm hastaların **%80'i zamanla, mutlaka bu bakteri ile enfekte olmaktadır**.",
     "x": {
-      "A": "Slaytta %80 verilir.",
-      "B": "Slaytta %80 verilir.",
-      "C": "Slaytta %80 verilir.",
+      "A": "%10 kistik fibroz hastalarında çok düşük bir orandır, zamanla enfekte olan hasta oranı çok daha yüksektir.",
+      "B": "%25 oranı kistik fibroz hastalarında Pseudomonas kolonizasyonunu yansıtmaz, çoğu hasta zamanla enfekte olmaktadır.",
+      "C": "%50 oranı kistik fibroz enfeksiyonlarında görülen gerçek orandan düşüktür, hastaların %80'i enfekte olur.",
       "D": "Slaytta 'tüm hastaların %80'i' denir."
     },
     "p": 26,
@@ -1208,7 +1208,7 @@
     "tag": "slayt",
     "why": "Slayt 26: KİSTİK FİBROZ olgularında kolonizasyon ve önemli etken (**mukoid yapı=aljinat / kapsül benzeri polisakkarit**).",
     "x": {
-      "A": "Grup sporsuzdur.",
+      "A": "Endospor, Pseudomonas'ta bulunmayan ve bakterinin çevresel direnciyle alakası olmayan bir yapıdır.",
       "B": "Mikolik asit mikobakterilerdedir.",
       "D": "Teikoik asit Gram pozitif yapıdır.",
       "E": "Slaytta mukoid aljinat yapı vurgulanır."
@@ -1258,7 +1258,7 @@
     "x": {
       "A": "Slaytta mukoid koloniler verilir.",
       "B": "Slaytta mukoid koloni dönüşümü vurgulanır.",
-      "D": "Grup sporsuzdur.",
+      "D": "Spor içeren koloniler Pseudomonas için söz konusu değildir çünkü bu bakteri spor oluşturmaz.",
       "E": "Slaytta mukoid koloniler denir."
     },
     "p": 27,
@@ -1283,7 +1283,7 @@
       "A": "Slaytta yaklaşık 15 dakika verilir.",
       "B": "Slaytta 15 dakika verilir.",
       "D": "Slaytta 15 dakika verilir.",
-      "E": "Slaytta 15 dakika denir."
+      "E": "24 saat kronik enfeksiyonun yerleştiği ileri bir dönemdir, genin erken regülasyonu 15 dakikada başlar."
     },
     "p": 27,
     "hl": "15 dakika içinde aljinat sentezini sağlayan algC geninin"

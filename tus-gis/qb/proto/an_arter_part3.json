@@ -18,10 +18,10 @@
     "hl": "dalların bir kısmı karın duvarını besler (parietal dallar)",
     "akilda": "dalların bir kısmı karın duvarını besler (parietal dallar)",
     "x": {
-      "A": "Organları besler.",
-      "B": "L4 dalları.",
-      "D": "Sindirim.",
-      "E": "Sindirim dışı organ."
+      "A": "Visseral dallar karın duvarını değil, karın içerisindeki organları beslemekle görevli olan damar grubudur.",
+      "B": "Uç dallar aortanın L4 seviyesinde ayrıldığı arteria iliaca communis'ler olup doğrudan karın duvarı beslenmesini ifade etmezler.",
+      "D": "Tek visseral dallar karın duvarını değil, sindirim sistemi organlarını ve dalağı beslemek üzere ön yüzden çıkarlar.",
+      "E": "Çift visseral dallar karın duvarı yerine sindirim sistemi dışında kalan böbrek ve böbrek üstü gibi organları besler."
     }
   },
   {
@@ -43,10 +43,10 @@
     "hl": "çift** (sindirim sistemi dışında kalan organları besler)",
     "akilda": "çift** (sindirim sistemi dışında kalan organları besler)",
     "x": {
-      "A": "Tek dallar.",
-      "B": "Parietal.",
-      "C": "Phrenica.",
-      "E": "Iliaca interna."
+      "A": "Sindirim sistemi organlarını ve dalağı besleyen damarlar çift değil, aortanın ön yüzünden çıkan tek visseral dallardır.",
+      "B": "Karın duvarını besleyen damarlar visseral dallar kategorisinde değil, parietal dallar olarak isimlendirilen grupta yer almaktadır.",
+      "C": "Diaphragmayı besleyen dallar çift visseral dal tanımına girmez; bu organ damar sisteminde farklı parietal komşuluklarla beslenir.",
+      "E": "Pelvis duvarı beslenmesi abdominal aortanın çift visseral dalları tarafından değil, uç dalların devamındaki arterler tarafından sağlanır."
     }
   },
   {
@@ -68,10 +68,10 @@
     "hl": "1. Tek olanlar: Truncus coeliacus, a. mesenterica superior ve a.",
     "akilda": "1. Tek olanlar: Truncus coeliacus, a. mesenterica superior ve a.",
     "x": {
-      "A": "Sindirim dışı.",
-      "B": "Duvar.",
-      "C": "Sakral.",
-      "D": "İliak."
+      "A": "Çift visseral dallar a. renalis ve a. testicularis gibi sindirim sistemi dışındaki organları besleyen damarları kapsayan gruptur.",
+      "B": "Parietal çift dallar a. phrenica inferior ve aa. lumbales gibi karın duvarını besleyen damarların oluşturduğu gruptur.",
+      "C": "Parietal tek dallar grubunda yalnızca a. sacralis mediana bulunur ve bu damar visceral bir organ olan dalağı beslemez.",
+      "D": "Uç dallar aorta abdominalis'in sonlandığı a. iliaca communis'lerdir; dalağı besleyen a. lienalis ise truncus coeliacus'un bir yan dalıdır."
     }
   },
   {
@@ -93,10 +93,10 @@
     "hl": "Hiatus aorticus’un hemen altında aorta’nın ön yüzünden doğar.",
     "akilda": "Hiatus aorticus’un hemen altında aorta’nın ön yüzünden doğar.",
     "x": {
-      "B": "Ön yüz.",
-      "C": "Arka lumballer.",
-      "D": "AMS altındadır.",
-      "E": "Hiatus altında."
+      "B": "Truncus coeliacus yan yüzden değil ön yüzden çıkar; L2 seviyesi ise genellikle çift olan a. renalis'lerin çıkış bölgesidir.",
+      "C": "Truncus coeliacus ön yüzden köken alan tek bir daldır; L4 seviyesi aortanın sonlandığı ve uç dallarına ayrıldığı noktadır.",
+      "D": "Truncus coeliacus ön yüzden çıksa da a. mesenterica superior'un altında değil, daha üst seviyede hiatus aorticus'un hemen altındadır.",
+      "E": "Truncus coeliacus yan yüzden değil ön yüzden doğar ve diyafragmadaki hiatus aorticus'un üzerinde değil hemen altında konumlanır."
     }
   },
   {
@@ -118,10 +118,10 @@
     "hl": "r.dexter r.sinister",
     "akilda": "r.dexter r.sinister",
     "x": {
-      "A": "HC dalları.",
-      "B": "Slaytta yok.",
-      "D": "Slaytta yok.",
-      "E": "Truncus dalları."
+      "A": "A. gastroduodenalis, a. hepatica propria'nın uç dalı değil a. hepatica communis'in ana dallarından birisi olarak aşağı yönde uzanır.",
+      "B": "A. cystica genellikle r. dexter'in dalıdır; a. retroduodenalis ise a. gastroduodenalis'ten köken alan daha küçük bir arterdir.",
+      "D": "Pancreaticoduodenalis superior a. gastroduodenalis'in, inferior dalı ise a. mesenterica superior'un dalı olup hepatica propria ile ilgisizdir.",
+      "E": "A. lienalis ve a. gastrica sinistra, a. hepatica propria'nın uç dalları değil truncus coeliacus'un doğrudan çıkan diğer ana dallarıdır."
     }
   },
   {
@@ -143,10 +143,10 @@
     "hl": "A.gastrica posterior",
     "akilda": "A.gastrica posterior",
     "x": {
-      "A": "HC.",
-      "C": "GD.",
-      "D": "HC.",
-      "E": "HC."
+      "A": "A. hepatica propria'dan çıkar ve midenin küçük kurvatürünün sağ tarafını besleyerek a. gastrica sinistra ile anastomoz yapar.",
+      "C": "A. gastroduodenalis'in dalıdır ve midenin büyük kurvatürünün sağ bölümünü kanlandırarak a. gastroomentalis sinistra ile birleşir.",
+      "D": "A. hepatica communis'ten ayrılan, mide ve duodenum arasında seyrederek pankreas başına da dallar veren kalın bir arterdir.",
+      "E": "A. hepatica communis'in devamı olup karaciğere giden ve yol boyunca a. gastrica dextra'yı veren ana damardır."
     }
   },
   {
@@ -168,10 +168,10 @@
     "hl": "olup pancreas, dalak ve midenin beslenmesini",
     "akilda": "olup pancreas, dalak ve midenin beslenmesini",
     "x": {
-      "A": "HC.",
-      "C": "AMS.",
-      "D": "AMS/AMI.",
-      "E": "Çift dallar."
+      "A": "Bu organlar a. hepatica propria ve ondan ayrılan a. cystica tarafından beslenen, ön bağırsak türevi yapılardır.",
+      "C": "İnce bağırsağın bu bölümleri a. mesenterica superior'dan köken alan ve sayıları 12 ile 15 arasında değişen intestinal dallarla beslenir.",
+      "D": "Bu segmentin sağ yarısı a. mesenterica superior, sol yarısı ise a. mesenterica inferior tarafından kanlandırılan geniş bir yapıdır.",
+      "E": "Karın aortasından doğrudan çıkan a. renalis ve a. suprarenalis'ler tarafından kanlandırılan, üriner ve endokrin sisteme ait organlardır."
     }
   },
   {
@@ -193,10 +193,10 @@
     "hl": "ileum’u, caecum’u, colon ascendens’i ve colon transversum’un",
     "akilda": "ileum’u, caecum’u, colon ascendens’i ve colon transversum’un",
     "x": {
-      "A": "Sol yarı.",
-      "C": "Üst GİS.",
-      "D": "Böbrek.",
-      "E": "Pelvis."
+      "A": "Transvers kolonun sol yarısı ile inen kolonun kanlanmasından sorumlu olan ve daha aşağıdan çıkan arter sistemidir.",
+      "C": "Embriyolojik ön bağırsak türevlerini besleyen bu sistem, transvers kolona kadar uzanan fonksiyonel dallar vermez.",
+      "D": "Aortadan yanlara doğru çıkan bu damarlar sadece böbreklerin ve böbrek üstü bezlerinin kanlanmasını sağlamakla görevlidir.",
+      "E": "Pelvis boşluğundaki yapıları besleyen bu arterin, karın üst bölgesindeki kolon transversum seviyesine çıkan bir dalı yoktur."
     }
   },
   {
@@ -218,10 +218,10 @@
     "hl": "A.pancreaticoduodenalis inferior",
     "akilda": "A.pancreaticoduodenalis inferior",
     "x": {
-      "A": "Superior'u verir.",
-      "B": "Slaytta yok.",
-      "C": "AMI dalı değil.",
-      "E": "Doğrudan değil."
+      "A": "A. pancreaticoduodenalis superior'u veren bu arter, inferior dalın AMS'den çıktığı bölge ile anastomoz yaparak kanlanmayı tamamlar.",
+      "B": "Pankreasın gövde ve kuyruk kısmını besleyen rami pancreatici dallarını veren, truncus coeliacus'a ait bir ana daldır.",
+      "C": "Kalın bağırsağın sol yarısını besleyen bu arterin, üst segmentte yer alan pankreas veya duodenum ile komşuluğu yoktur.",
+      "E": "Bu ana gövde doğrudan inferior dalı vermez, ancak dalları aracılığıyla duodenumun üst kısımlarını besleyen superior dalı oluşturur."
     }
   },
   {
@@ -243,10 +243,10 @@
     "hl": "(a.caecallis anterior, posterior, a.appendicularis)",
     "akilda": "(a.caecallis anterior, posterior, a.appendicularis)",
     "x": {
-      "A": "AMI.",
-      "B": "AMI.",
-      "C": "AMS.",
-      "D": "AMS."
+      "A": "Kalın bağırsağın sol tarafını besleyen bu damarlar a. mesenterica inferior'un dallarıdır ve a. iliocolica ile bağlantıları yoktur.",
+      "B": "A. mesenterica inferior'un uç dalı olup rektumun proksimal kısmının beslenmesini gerçekleştiren, pelvise inen bir damardır.",
+      "C": "İnce bağırsakların başlangıç kısımlarını besleyen bu damarlar AMS'nin sol tarafından çıkan, a. iliocolica'dan bağımsız dallardır.",
+      "D": "Transvers kolonun sağ yarısını beslemek üzere AMS'den ayrılan, a. iliocolica'nın daha yukarısında konumlanmış bir daldır."
     }
   },
   {
@@ -268,10 +268,10 @@
     "hl": "1.a.colica sinistra 2.a.sigmoidei",
     "akilda": "1.a.colica sinistra 2.a.sigmoidei",
     "x": {
-      "A": "AMI.",
-      "C": "AMI.",
-      "D": "AMI.",
-      "E": "AMI."
+      "A": "A. colica sinistra, a. mesenterica inferior’un ilk dalı olup colon descendens ve flexura coli sinistra’yı besler.",
+      "C": "Aa. sigmoideae, a. mesenterica inferior’dan ayrılan ve colon sigmoideum’un beslenmesini sağlayan birden fazla sayıdaki daldır.",
+      "D": "A. rectalis superior, a. mesenterica inferior’un terminal dalı olup rectum’un üst kısmının ana arteriyel beslemesini yapar.",
+      "E": "A. rectalis superior, a. mesenterica inferior’un uç dalı olarak rektumun proksimal bölümünü besleyen karakteristik bir damardır."
     }
   },
   {
@@ -293,10 +293,10 @@
     "hl": "colon sigmoideum’u ve rectum’un üst kısmını",
     "akilda": "colon sigmoideum’u ve rectum’un üst kısmını",
     "x": {
-      "A": "Sağ kolon.",
-      "C": "Slaytta yok.",
-      "D": "Böbrek.",
-      "E": "Üst GİS."
+      "A": "Bu arter sistemi sindirim kanalını sadece fleksura coli sinistra seviyesine kadar beslemekte olup rektuma dal vermez.",
+      "C": "Aortanın en son ve ince parietal dalı olup sadece sakrum ve koksiks bölgesindeki yapıları kanlandırır.",
+      "D": "Böbrekleri besleyen bu arterler üst abdominal seviyede yer alır ve pelvis içindeki rektumun kanlanmasına katılmazlar.",
+      "E": "Mide ve duodenumun üst kısımlarına kadar olan embriyolojik ön bağırsak bölgesini besleyen en üstteki visseral daldır."
     }
   },
   {
@@ -318,10 +318,10 @@
     "hl": "glandulae suprarenalis’leri besleyen bir çift küçük daldır.",
     "akilda": "glandulae suprarenalis’leri besleyen bir çift küçük daldır.",
     "x": {
-      "B": "Böbrek.",
-      "C": "Parietal.",
-      "D": "Gonad.",
-      "E": "Duvar."
+      "B": "A. renalis, böbrekleri besleyen en kalın dal olup böbrek üstü bezini besleyen a. suprarenalis inferior dalını verir.",
+      "C": "A. phrenica inferior, diaphragmayı besleyen bir parietal daldır ve aynı zamanda a. suprarenalis superior dalını da köken olarak verir.",
+      "D": "A. testicularis, gonadları besleyen çift visseral bir dal olup böbrek üstü bezlerinin primer beslenmesinde görev almaz.",
+      "E": "Aa. lumbales, aortanın arka yüzünden çıkan 4 çift parietal daldır ve organ beslemek yerine karın duvarında dağılırlar."
     }
   },
   {
@@ -343,10 +343,10 @@
     "hl": "Bu dallara a. iliaca communis dextra ve a. iliaca communis sinistra denir.",
     "akilda": "Bu dallara a. iliaca communis dextra ve a. iliaca communis sinistra denir.",
     "x": {
-      "B": "Communis'in dalları.",
-      "C": "Visseral.",
-      "D": "Alt ekstremite.",
-      "E": "Parietal."
+      "B": "A. iliaca interna ve externa, a. iliaca communis’in sacroiliac eklem hizasında ikiye ayrılmasıyla oluşan ikincil dallardır.",
+      "C": "A. renalis dextra ve sinistra, aortadan L1-L2 hizasında ayrılan çift visseral dallardır ancak aortanın uç dalları değildir.",
+      "D": "A. femoralis, a. iliaca externa’nın ligamentum inguinale’yi geçtikten sonra aldığı isimdir ve aortanın doğrudan bir dalı değildir.",
+      "E": "A. sacralis mediana ve aa. lumbales aortanın parietal dallarıdır; aortanın kendisi ise iki büyük a. iliaca communis ile sonlanır."
     }
   },
   {
@@ -368,10 +368,10 @@
     "hl": "Sağ ve sol a. iliaca communis’ler dışa ve aşağı doğru uzanarak",
     "akilda": "Sağ ve sol a. iliaca communis’ler dışa ve aşağı doğru uzanarak",
     "x": {
-      "B": "Slaytta yok.",
-      "C": "Slaytta yok.",
-      "D": "Slaytta yok.",
-      "E": "Sacralis mediana."
+      "B": "A. iliaca communis'ler aortadan ayrıldıktan sonra art. sacroiliaca'ya doğru dışa ve aşağı yönde uzanırlar.",
+      "C": "A. iliaca communis'ler aortadan ayrıldıktan sonra pelvis girişine doğru dışa ve aşağı yönelirler, sadece öne doğru ilerlemezler.",
+      "D": "A. iliaca communis'ler aşağı ve dışa doğru seyreder; yukarı yönlü seyir aortanın kalbe gidiş yönüne terstir.",
+      "E": "Aortanın kendisi orta hatta aşağı inerken, uç dalları olan a. iliaca communis'ler yanlara yani dışa doğru açılırlar."
     }
   },
   {
@@ -393,10 +393,10 @@
     "hl": "Dalları parietal ve visceral olarak iki grupta incelenir.",
     "akilda": "Dalları parietal ve visceral olarak iki grupta incelenir.",
     "x": {
-      "A": "Aorta grubu.",
-      "C": "Slaytta yok.",
-      "D": "Slaytta yok.",
-      "E": "İki grup."
+      "A": "A. iliaca interna dalları simetrik çift yapılardır; sınıflandırma yapısal olarak parietal ve visseral gruplar şeklinde yapılır.",
+      "C": "A. iliaca interna ön ve arka trunkuslara ayrılsa da genel sınıflandırma parietal ve visseral dallar şeklindedir.",
+      "D": "Slayt metnine göre a. iliaca interna dalları parietal ve visseral olmak üzere sadece iki ana grupta incelenir.",
+      "E": "A. iliaca interna hem pelvis duvarını hem de iç organları beslediği için parietal ve visseral olarak iki grupta incelenir."
     }
   },
   {
@@ -418,10 +418,10 @@
     "hl": "V.porta’yı meydana getiren venlerin içinde kapakcık yoktur",
     "akilda": "V.porta’yı meydana getiren venlerin içinde kapakcık yoktur",
     "x": {
-      "A": "Yoktur.",
-      "B": "Slaytta yok.",
-      "C": "Slaytta yok.",
-      "D": "Slaytta yok."
+      "A": "V. porta'yı oluşturan venlerin tipik özelliği kapakçık içermemeleridir; kapakçıklar genellikle ekstremite venlerinde bulunur.",
+      "B": "Venlerin duvarında düz kas tabakası bulunur; v. porta sisteminin temel ayırıcı özelliği kapakçık yokluğudur.",
+      "C": "Venler arterlerle komşuluk yapar ancak içinde seyretmezler; v. porta sistemi kapakçık içermeyen bir yapıdadır.",
+      "D": "Lenf damarları venlere dökülür ancak yapısal bir birleşme yoktur; v. porta venleri kapakçıksız olmalarıyla bilinir."
     }
   },
   {
@@ -443,10 +443,10 @@
     "hl": "solunda a.hepatica propria, arkasında da foramen epiploicum",
     "akilda": "solunda a.hepatica propria, arkasında da foramen epiploicum",
     "x": {
-      "A": "Ön-sağ.",
-      "B": "Arka.",
-      "D": "Slaytta yok.",
-      "E": "Slaytta yok."
+      "A": "Lig. hepatoduodenale içinde v. porta'nın ön-sağında yer alır; ön-sol tarafta bulunan yapı a. hepatica propria'dır.",
+      "B": "V. cava inferior v. porta'nın arkasında foramen epiploicum aracılığıyla komşuluk yapar; ön-sol konumda a. hepatica propria bulunur.",
+      "D": "A. gastroduodenalis genellikle duodenumun arkasında seyreder; lig. hepatoduodenale içinde v. porta'nın ön-solunda a. hepatica propria yer alır.",
+      "E": "Lig. teres karaciğerin alt kenarında bulunur; v. porta'nın ön-solunda lig. hepatoduodenale içerisinde a. hepatica propria uzanır."
     }
   },
   {
@@ -468,10 +468,10 @@
     "hl": "bulunan bu ven ince bağırsaklardan gelen vv.",
     "akilda": "bulunan bu ven ince bağırsaklardan gelen vv.",
     "x": {
-      "A": "Sol kolon.",
-      "B": "Dalak.",
-      "C": "Sistemik.",
-      "D": "Sistemik."
+      "A": "V. mesenterica inferior kalın bağırsağın sol kısmını drene eder; ince bağırsak venleri olan vv. jejunales v. mesenterica superior'a dökülür.",
+      "B": "V. lienalis dalak ve pankreasın venlerini toplar; jejunum ve ileum'dan gelen venler v. mesenterica superior'a açılırlar.",
+      "C": "V. cava inferior vücudun sistemik venöz kanını toplar; ince bağırsak venleri portal sisteme, v. mesenterica superior'a dökülür.",
+      "D": "V. renalis böbreklerin venöz kanını toplar; vv. jejunales ve vv. ilei v. mesenterica superior'un ana dallarıdır."
     }
   },
   {
@@ -493,10 +493,10 @@
     "hl": "jejunales, vv. ilei; ince bağırsakların son kısmı",
     "akilda": "jejunales, vv. ilei; ince bağırsakların son kısmı",
     "x": {
-      "A": "Sol.",
-      "B": "Dalak.",
-      "C": "Mide.",
-      "D": "Pelvis."
+      "A": "V. mesenterica inferior sol kolon ve rektumu toplar; terminal ileum ve çekumdan gelen v. ileocolica v. mesenterica superior'a açılır.",
+      "B": "V. lienalis dalak ve midenin bir kısmını drene eder; v. ileocolica ise ince bağırsağın son bölümünden gelip v. mesenterica superior'a dökülür.",
+      "C": "V. gastrica dextra midenin küçük kurvaturundan v. porta'ya dökülür; v. ileocolica ise v. mesenterica superior'un bir dalıdır.",
+      "D": "V. iliaca interna pelvik organları ve rektumun altını drene eder; v. ileocolica bağırsak kökenli olup v. mesenterica superior'a açılır."
     }
   },
   {
@@ -518,10 +518,10 @@
     "hl": "V.mesenterica superior duodenumun üçüncü",
     "akilda": "V.mesenterica superior duodenumun üçüncü",
     "x": {
-      "A": "Slaytta 3.",
-      "B": "Slaytta 3.",
-      "C": "Slaytta 3.",
-      "D": "Slaytta 3."
+      "A": "V. porta pars superior duodeni'nin arkasında yer alır; v. mesenterica superior ise duodenumun üçüncü bölümünün önünden geçer.",
+      "B": "Duodenumun inen kısmıdır; v. mesenterica superior horizontal seyreden üçüncü bölümün önünden geçerek pankreas arkasına ilerler.",
+      "C": "Duodenumun yükselen kısmıdır; v. mesenterica superior ise üçüncü bölümün önünden geçerek collum pancreatis'e ulaşır.",
+      "D": "Bulbus duodenumun ilk kısmıdır ve v. porta bunun arkasındadır; v. mesenterica superior üçüncü bölümün önünden çaprazlama yapar."
     }
   },
   {
@@ -543,10 +543,10 @@
     "hl": "Pankreasın arka yüzünden üst kenarına yakın",
     "akilda": "Pankreasın arka yüzünden üst kenarına yakın",
     "x": {
-      "A": "Slaytta yok.",
-      "C": "Arka yüz.",
-      "D": "Slaytta yok.",
-      "E": "AMS."
+      "A": "V. lienalis pankreasın üst kenarına yakın seyreder; alt kenar komşuluğu v. mesenterica superior ve inferior dalları ile ilişkilidir.",
+      "C": "Ven pankreasın ön yüzünde değil, organın arka yüzünde ve üst kenara yakın bir oluk içinde yerleşmiştir.",
+      "D": "Processus uncinatus pankreas başının alt kısmıdır; v. lienalis ise corpus ve collum pancreatis'in arka yüzüyle ilişkilidir.",
+      "E": "Pankreas çentiği olan incisura pancreatis'ten v. mesenterica superior geçer; v. lienalis daha üst seviyede yatay seyreder."
     }
   },
   {
@@ -568,10 +568,10 @@
     "hl": "Corpus pancreatis’in arka yüzünde v.mesnterica inferior ile",
     "akilda": "Corpus pancreatis’in arka yüzünde v.mesnterica inferior ile",
     "x": {
-      "A": "VMS ile.",
-      "B": "Oluşum yeri.",
-      "C": "VP dallanma.",
-      "E": "VMS."
+      "A": "Collum pancreatis arkasında v. lienalis ile v. mesenterica superior birleşerek v. porta hepatis'i meydana getirir.",
+      "B": "Hilus lienalis dalağa giriş kapısıdır; v. mesenterica inferior ise daha distalde, pankreas gövdesi arkasında sisteme katılır.",
+      "C": "Porta hepatis v. porta'nın karaciğere girdiği yerdir; v. lienalis ve v. mesenterica inferior birleşmesi pankreas arkasında gerçekleşir.",
+      "E": "Duodenumun üçüncü bölümü önünden v. mesenterica superior geçer; v. lienalis birleşmeleri pankreasın posteriorunda derin planda bulunur."
     }
   },
   {
@@ -593,10 +593,10 @@
     "hl": "V .pylorica: Pilordan gelen ince venlerin birleşmesi ile",
     "akilda": "V .pylorica: Pilordan gelen ince venlerin birleşmesi ile",
     "x": {
-      "A": "Breves.",
-      "C": "Gastroepiploica.",
-      "D": "Slaytta yok.",
-      "E": "Aksesuar."
+      "A": "Fundus venleri vv. gastricae breves adıyla v. lienalis'e açılır; v. pylorica ise pilordan gelerek doğrudan v. porta'ya dökülür.",
+      "C": "Büyük kurvaturun sağ kısmından gelen v. gastroepiploica dextra v. mesenterica superior'a açılır; pilor venleri ise v. porta'ya gider.",
+      "D": "Duodenum venleri portal sisteme dökülür; v. cava inferior sindirim kanalı venlerini doğrudan almaz, karaciğer sonrası kanı taşır.",
+      "E": "Safra kesesi venleri vv. portae accessoriae olarak karaciğere girer; v. pylorica ise mide çıkışından gelip v. porta'ya dökülür."
     }
   },
   {
@@ -618,10 +618,10 @@
     "hl": "bu vene v. paraumbilicalis adı verilir.",
     "akilda": "bu vene v. paraumbilicalis adı verilir.",
     "x": {
-      "B": "Karın duvarı.",
-      "C": "Safra kesesi.",
-      "D": "Pilor.",
-      "E": "Mide."
+      "B": "V. epigastrica superficialis karın ön duvarında yüzeyel seyreden sistemik bir vendir; lig. teres hepatis içindeki ven paraumbilikaldir.",
+      "C": "V. cystica safra kesesinin venidir ve v. porta'nın sağ dalına açılır; lig. teres hepatis içinde seyreden bir yapı değildir.",
+      "D": "V. pylorica midenin pilor bölgesinden kan toplayarak v. porta'ya dökülür; v. umbilicalis artığı olan ligamanla ilişkisi yoktur.",
+      "E": "V. coronaria midenin küçük kurvaturundaki venlerin ortak adıdır; lig. teres hepatis içindeki venöz yapı paraumbilikal ven olarak adlandırılır."
     }
   },
   {
@@ -643,10 +643,10 @@
     "hl": "Burada da porto-cav anastomoz oluşur.",
     "akilda": "Burada da porto-cav anastomoz oluşur.",
     "x": {
-      "A": "Slaytta yok.",
-      "B": "Slaytta yok.",
-      "C": "Slaytta yok.",
-      "E": "Slaytta yok."
+      "A": "Arteriyovenöz anastomozlar kapiller yatak olmaksızın arter ve ven birleşmesidir; göbek çevresindeki bağlantı iki farklı venöz sistem arasındadır.",
+      "B": "Lenfatiko-venöz bağlantılar lenf sıvısının venlere karıştığı noktalardır; v. paraumbilicalis ise portal ve sistemik venöz kanı birbirine bağlar.",
+      "C": "Kavo-kaval anastomozlar v. cava superior ve inferior arasındaki bağlantılardır; göbek çevresinde ise portal sistem ile kaval sistem birleşir.",
+      "E": "Porto-portal anastomoz portal sistemin kendi dalları arasındadır; göbek çevresi venleri sistemik dolaşıma ait olduğu için porto-kaval kabul edilir."
     }
   },
   {
@@ -668,10 +668,10 @@
     "hl": "Dalağın hilumundan başlar.",
     "akilda": "Dalağın hilumundan başlar.",
     "x": {
-      "A": "Slaytta yok.",
-      "B": "Breves.",
-      "D": "VP.",
-      "E": "Renal."
+      "A": "Pankreas kuyruğundan başlamaz; v. splenica dalağın hilumundan başlar ve pankreas arkasında seyreder.",
+      "B": "Mide fundusundan v. splenica başlamaz, buradan vv. gastricae breves çıkarak v. splenica'ya dökülür.",
+      "D": "Porta hepatis karaciğerin giriş kapısıdır; v. splenica ise dalağın hilumundan başlayarak ilerler.",
+      "E": "Böbrek hilumundan v. renalis başlar; v. splenica ise dalağın hilumundan kaynaklanır."
     }
   },
   {
@@ -693,10 +693,10 @@
     "hl": "Dalak, pankreas ve midenin bir kısmını venöz",
     "akilda": "Dalak, pankreas ve midenin bir kısmını venöz",
     "x": {
-      "A": "VMS.",
-      "C": "VMI.",
-      "D": "Hepatik.",
-      "E": "Renal."
+      "A": "Jejunum ve ileumun kanını v. mesenterica superior toplar, v. splenica ise dalak ve pankreası drene eder.",
+      "C": "Colon descendens venöz kanını v. mesenterica inferior toplar, v. splenica dalak ve pankreası drene eder.",
+      "D": "Karaciğer kanı v. porta tarafından alınır, v. splenica ise dalak, pankreas ve mideyi drene eder.",
+      "E": "Böbrek kanını v. renalis drene eder, v. splenica ise dalak, pankreas ve midenin bir kısmına aittir."
     }
   },
   {
@@ -718,10 +718,10 @@
     "hl": "Mezenteriumun iki yaprağı arasında yukarı",
     "akilda": "Mezenteriumun iki yaprağı arasında yukarı",
     "x": {
-      "B": "VP.",
-      "C": "Paraumbilikal.",
-      "D": "VMI.",
-      "E": "Splenica."
+      "B": "Omentum minus midenin küçük kurvaturu ile karaciğer arasında yer alır, v. mesenterica superior ise mezenterium arasındadır.",
+      "C": "Lig. teres göbekten porta hepatis'e uzanan v. umbilicalis kalıntısıdır, v. mesenterica superior ise mezenteriumdadır.",
+      "D": "Mesocolon sigmoideum sigmoid kolonun zarıdır, v. mesenterica superior ise ince bağırsak mezenteriumunun iki yaprağı arasındadır.",
+      "E": "Lig. splenorenale dalak ile sol böbrek arasında bulunur, v. mesenterica superior ise mezenterium iki yaprağındadır."
     }
   },
   {
@@ -743,10 +743,10 @@
     "hl": "Yukarı doğru seyrederek v. splenica’ya açılır.",
     "akilda": "Yukarı doğru seyrederek v. splenica’ya açılır.",
     "x": {
-      "A": "Sistemik.",
-      "B": "Sistemik.",
-      "D": "Rectum alt.",
-      "E": "Toraks."
+      "A": "V. cava inferior sistemik bir vendir, v. mesenterica inferior ise slayta göre v. splenica'ya açılır.",
+      "B": "V. renalis sinistra sol böbrek venidir, v. mesenterica inferior ise v. splenica'ya dökülür.",
+      "D": "V. iliaca interna pelvis organlarını drene eder, v. mesenterica inferior ise v. splenica ile birleşir.",
+      "E": "V. azygos göğü duvarı kanını taşır, v. mesenterica inferior ise v. splenica'ya açılır."
     }
   },
   {
@@ -768,10 +768,10 @@
     "hl": "kurvaturunun sağ yarısının kirli kanını",
     "akilda": "kurvaturunun sağ yarısının kirli kanını",
     "x": {
-      "A": "Sinistra.",
-      "B": "Gastroepiploica.",
-      "C": "Breves.",
-      "E": "Posterior."
+      "A": "Küçük kurvaturun sol yarısını v. gastrica sinistra drene eder, sağ yarısını v. gastrica dextra alır.",
+      "B": "Bücük kurvaturun venöz kanını gastroomentalis venler toplar, v. gastrica dextra küçük kurvatura aittir.",
+      "C": "Fundus bölgesinin venöz kanını vv. gastricae breves drene eder, v. gastrica dextra sağ kurvaturdadır.",
+      "E": "Arka yüz midenin farklı komşuluklarına göre drene olur, v. gastrica dextra küçük kurvaturun sağ yarısındadır."
     }
   },
   {
@@ -793,10 +793,10 @@
     "hl": "Buna caput medusa denir.",
     "akilda": "Buna caput medusa denir.",
     "x": {
-      "A": "Rektal.",
-      "B": "Özofagus.",
-      "C": "Testis.",
-      "D": "Cilt."
+      "A": "Hemoroid anal bölgedeki venlerin genişlemesiyle oluşur, göbek çevresindeki genişlemiş venler caput medusae adını alır.",
+      "B": "Özofagus varisleri alt özofagus mukozasındaki portosistemik anastomoz venlerinin genişlemesiyle ortaya çıkar.",
+      "C": "Varikosel skrotumdaki pampiniform pleksus venlerinin genişlemesidir, göbek çevresindekiler caput medusae'dir.",
+      "D": "Spider anjiom deri üzerindeki küçük arteriyel damar genişlemeleridir, portal hipertansiyonda göbekte caput medusae görülür."
     }
   },
   {
@@ -818,10 +818,10 @@
     "hl": "3-Vagina musculi recti abdominis’in lamina anterior’u",
     "akilda": "3-Vagina musculi recti abdominis’in lamina anterior’u",
     "x": {
-      "A": "Sonra.",
-      "B": "Sonra.",
-      "D": "Orta hat.",
-      "E": "Deri altı."
+      "A": "Lamina posterior rectus kesisinde arka duvarda yer alır, ilk karşılaşılan kılıf yaprağı ön yüzde bulunur.",
+      "B": "Fascia transversalis kas kılıfı olmayıp, rectus kılıfının arkasında ve peritondan hemen önce yer alan fasyadır.",
+      "D": "Linea alba karın ön duvarının orta hattındaki aponevrotik birleşimdir, rectus kasının kılıf yaprağı değildir.",
+      "E": "Scarpa fasyası fascia superficialis'in derin yaprağıdır, m. rectus kılıfının ön yaprağı ile ilgisi yoktur."
     }
   },
   {
@@ -843,10 +843,10 @@
     "hl": "N.İliohypogastricus",
     "akilda": "N.İliohypogastricus",
     "x": {
-      "A": "Slaytta yok.",
-      "B": "Slaytta yok.",
-      "C": "Slaytta yok.",
-      "E": "Slaytta yok."
+      "A": "Kranial sinirler beyin sapından çıkan baş ve boyun yapılarına ait sinirlerdir, karın duvarı ile ilgisi yoktur.",
+      "B": "Sakral pleksus pelvis ve alt ekstremiteyi inerve eder, n. iliohypogastricus bu pleksusa ait değildir.",
+      "C": "N. vagus otonom sinir sistemine ait bir kranial sinirdir, karın duvarındaki iliohypogastricus ile gösterilmez.",
+      "E": "Servikal pleksus boyun ve omuz bölgesini inerve eder, karın duvarı sinirleriyle aynı grupta yer almaz."
     }
   },
   {
@@ -868,10 +868,10 @@
     "hl": "yanda costa’lar ile crista iliaca arasında ise M. Quadratus lumborum",
     "akilda": "yanda costa’lar ile crista iliaca arasında ise M. Quadratus lumborum",
     "x": {
-      "A": "Ön.",
-      "B": "Ön.",
-      "C": "Yan.",
-      "E": "Yan."
+      "A": "M. rectus abdominis karın ön duvarında orta hattın iki yanında yer alır, arkada costalar ile crista iliaca arasındadır.",
+      "B": "M. pyramidalis alt karın duvarında bulunan küçük bir kas olup arkadaki yan duvar bölgesinde yer almaz.",
+      "C": "M. obliquus externus karın yan duvarının yüzeyinde yer alır, arkada costalar ve crista arasında bu kas bulunmaz.",
+      "E": "M. transversus abdominis yan duvarın derin kasıdır ancak arkadaki bu özel bölgede tek başına yer almaz."
     }
   },
   {
@@ -893,10 +893,10 @@
     "hl": "Yeşil: Bursa omentalis",
     "akilda": "Yeşil: Bursa omentalis",
     "x": {
-      "A": "Slayt yeşil=bursa.",
-      "B": "Slayt yeşil=bursa.",
-      "D": "Slayt yeşil=bursa.",
-      "E": "Slayt yeşil=bursa."
+      "A": "Recessus hepatorenalis karaciğer ile sağ böbrek arasında yer alan bir peritoneal cep olup bu kesitte değildir.",
+      "B": "Spatium retroperitoneale periton arkasında yer alan boşluktur, slaytta yeşil ile gösterilen bursa değildir.",
+      "D": "Cavitas pleuralis akciğerlerin bulunduğu göğüs boşluğudur, batın içerisindeki bu kesitte yer almaz.",
+      "E": "Canalis analis sindirim kanalının son bölümü olup karın üst alt kesit seviyesindeki bu alanda bulunmaz."
     }
   },
   {
@@ -918,10 +918,10 @@
     "hl": "Sol ventrikülün tabanından başlar.",
     "akilda": "Sol ventrikülün tabanından başlar.",
     "x": {
-      "A": "Truncus pulmonalis.",
-      "B": "Slaytta yok.",
-      "D": "Slaytta yok.",
-      "E": "Slaytta yok."
+      "A": "Sağ ventrikül aortanın değil, küçük dolaşımla ilgili olan truncus pulmonalis'in başladığı kalp boşluğudur.",
+      "B": "Sol atrium akciğerlerden gelen temiz kanın toplandığı odacıktır; aorta ise kanı pompalayan sol ventrikülden köken alır.",
+      "D": "Sağ atrium vücuttan gelen kirli kanın döküldüğü yerdir; aorta ise temiz kanı vücuda dağıtan sol ventrikülden başlar.",
+      "E": "Septum kalp karıncıklarını birbirinden ayırır; aorta ise sol ventrikülün tabanından başlar."
     }
   },
   {
@@ -943,10 +943,10 @@
     "hl": "3.A.lienalis karaciğer ve omentum majus’u besler.",
     "akilda": "3.A.lienalis karaciğer ve omentum majus’u besler.",
     "x": {
-      "B": "Slaytta yok.",
-      "C": "Pelvis.",
-      "D": "Böbrek.",
-      "E": "Sakrum."
+      "B": "A. mesenterica inferior; colon descendens, sigmoideum ve rektumu besler ancak omentum majus'un beslenmesinde ana gövde olarak görev almaz.",
+      "C": "A. iliaca interna, pelvis boşluğundaki organları ve perine bölgesini besleyen ana damar olup omentum majus ile bağlantısı yoktur.",
+      "D": "A. renalis, aorta abdominalis'in yan yüzünden çıkan çift visseral bir dal olup yalnızca böbreklerin beslenmesini sağlamakla görevlidir.",
+      "E": "A. sacralis mediana, karın duvarını besleyen parietal bir dal olup omentum majus gibi karın içi visseral yapıları beslemez."
     }
   },
   {
@@ -968,10 +968,10 @@
     "hl": "a.cauda pancreatis",
     "akilda": "a.cauda pancreatis",
     "x": {
-      "B": "Baş.",
-      "C": "Baş.",
-      "D": "Slaytta yok.",
-      "E": "Slaytta yok."
+      "B": "Bu arter mide ve duodenumu besleyen dallar verir, ancak pankreasın kuyruk kısmına kadar uzanan bir dalı bulunmaz.",
+      "C": "A. mesenterica superior pankreasın alt kısmına dal verir ancak kauda pankreatis dalı doğrudan a. lienalis'e aittir.",
+      "D": "Karaciğerin beslenmesinden sorumlu olan bu ana damar pankreas dokusu içinde kuyruk bölgesine giden dallanma göstermez.",
+      "E": "Truncus coeliacus'un en küçük dalı olup sadece midenin küçük kurvatürünü ve özofagusun alt ucunu beslemekle görevlidir."
     }
   }
 ]

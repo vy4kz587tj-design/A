@@ -312,7 +312,7 @@ class Book:
         self.slide(q)
         # akılda kalsın
         if q.get("akilda"):
-            self.akilda(q["akilda"])
+            self.akilda(q["akilda"], slayt=str(q.get("p", "0")) not in ("", "0"))
         self.y -= 18
 
     def slide(self, q):
@@ -336,8 +336,8 @@ class Book:
         draw(c, x, self.y - 7, f"{yer} — cevabın geçtiği cümle kırmızı çerçevede, lacivert okla gösterildi" if sc else f"{yer} (ilgili slayt)", "LSI", 5.8)
         self.y -= 14
 
-    def akilda(self, text):
-        segs = [("Akılda kalsın (slayttan): ", "LSB", NAVY)] + self.rich(text)
+    def akilda(self, text, slayt=True):
+        segs = [("Akılda kalsın (slayttan): " if slayt else "Akılda kalsın: ", "LSB", NAVY)] + self.rich(text)
         h = self.para_h(segs, 7.8, 10, indent=0, width=CW - 30) + 12
         self.need(h + 4)
         c = self.c; x = self.x() + 8; y0 = self.y
@@ -363,11 +363,15 @@ def load(globs):
     for q in qs:
         if len(q.get("o", [])) == 5 and q.get("a") in list("ABCDE") and q.get("deck") in DECKS and q.get("stem"):
             ok.append(q)
-    # tekrar ayıkla (aynı kök)
+    # tekrar ayıkla (aynı kök). Fakülte sorusu: aynı kökle farklı sınavda/farklı cevapla sorulmuş olabilir → sınav etiketiyle
+    # ayır; fakülte sorusuyla aynı köklü üretilmiş/banka sorusu atılır (gerçek sınav sorusu kalır).
+    kok = lambda q: slss.fold(re.sub(r"\W", "", q["stem"]))[:90]
+    fak = lambda q: str(q.get("src", "")).startswith("Arel")
+    arel_k = {kok(q) for q in ok if fak(q)}
     seen, out = set(), []
     for q in ok:
-        k = slss.fold(re.sub(r"\W", "", q["stem"]))[:90]
-        if k in seen: continue
+        k = (kok(q), q.get("src")) if fak(q) else kok(q)
+        if k in seen or (not fak(q) and k in arel_k): continue
         seen.add(k); out.append(q)
     return out
 
