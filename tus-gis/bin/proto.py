@@ -308,7 +308,8 @@ class Book:
 
     def slide(self, q):
         try:
-            path, pg, sc = slss.shot(q["deck"], int(q["p"]), q.get("hl", ""))
+            o = q.get("o") or []; ai = "ABCDE".index(q["a"]) if q.get("a") in list("ABCDE") else 0
+            path, pg, sc = slss.shot(q["deck"], int(q["p"]), q.get("hl", ""), ans=o[ai] if ai < len(o) else "", stem=q.get("stem", ""))
         except Exception as e:
             print("SS hata:", q.get("deck"), q.get("p"), e); return
         iw = CW - 8; ir = ImageReader(path); w0, h0 = ir.getSize()
@@ -321,7 +322,7 @@ class Book:
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
         self.y -= ih + 2
-        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer kırmızı okla gösterildi", "LSI", 5.8)
+        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği cümle kırmızı çerçevede, lacivert okla gösterildi" if sc else f"Bu PDF'te sayfa {pg} (ilgili slayt)", "LSI", 5.8)
         self.y -= 14
 
     def akilda(self, text):

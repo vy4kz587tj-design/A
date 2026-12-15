@@ -55,6 +55,7 @@ def uzun_ipucu(q):
 
 
 def konu_disi(q, deck=None):
+    if fakulte(q): return False  # fakülte çıkmışı: kullanıcı hepsini istedi
     """Kök ya da doğru şık konu dışıysa (olumsuz kökte tüm şıklar doğru bilgi taşıdığından hepsine bakılır)."""
     d = str(deck or q.get("deck", ""))
     o, a, stem = [str(t) for t in q.get("o", [])], q.get("a"), str(q.get("stem", ""))
@@ -253,6 +254,10 @@ def save_cache(c):
         os.replace(tmp, CACHE)
 
 
+def fakulte(q):
+    """Arel fakülte çıkmışı: kullanıcı (15.12) "çıkmış soruların hepsini ekle" dedi → hiçbir kapı elemez."""
+    return str(q.get("src", "")).startswith("Arel") or q.get("tag") == "fakülte"
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("hedef", nargs="+")
@@ -289,12 +294,12 @@ def main():
             verify(new, deck, G.slide_text(deck), cache)
             budget -= len(new)
             save_cache(cache)
-        bad = [q for q in qs if ok_v(q) and not cache[qkey(q)]["ok"]]
+        bad = [q for q in qs if ok_v(q) and not cache[qkey(q)]["ok"] and not fakulte(q)]
         kept = seen.setdefault(deck, [])
         for q in qs:
             if q in bad: continue
             t = _tok(q.get("stem", ""))
-            if t and any(len(t & u) / len(t | u) >= 0.62 for u in kept):
+            if t and not fakulte(q) and any(len(t & u) / len(t | u) >= 0.62 for u in kept):
                 bad.append(q)
             else: kept.append(t)
         T += len(qs); R += len(bad); P += sum(1 for q in qs if ok_v(q) and cache[qkey(q)]["ok"] and q not in bad)

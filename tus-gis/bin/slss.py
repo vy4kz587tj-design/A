@@ -247,27 +247,129 @@ def slide_full(deck, p, dpi=220):
     im.save(out, "JPEG", quality=90, optimize=True)
     return out, pw, ph
 
-def shot(deck, p, hl, dpi=300):
-    """SS jpg yolu (ve kullanılan sayfa). hl bulunamazsa tüm slayt, işaretsiz."""
+TSTOP = {"slayt", "hangi", "asagi", "degil", "olara", "gore", "yanli", "dogru", "ilgil", "belir", "icin", "olan", "bir",
+         "ile", "gibi", "daha", "veya", "hakki", "nedir", "secen", "ozell", "sunla", "bunla", "hepsi"}
+BUL = tuple(b for b in ("•", "▪", "►", "▶", "◦", "●", "■", "□", "➢", "✓", "\uf0a7", "\uf0d8", "\uf076", "\uf0fc", "\uf0b7") if b)
+
+def _tk(s):
+    """içerik kelimeleri (5 harflik kök): doğru şık/kök ile slayt cümlesini eşleştirmek için"""
+    return {w[:5] for w in re.findall(r"[a-z0-9]{3,}", fold(s))} - TSTOP
+
+def _rows(ws):
+    rows = []
+    for w in sorted(ws, key=lambda w: w["bottom"]):
+        if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
+        else: rows.append([w])
+    for g in rows: g.sort(key=lambda w: w["x0"])
+    return rows
+
+def _sentences(ws):
+    """sayfa kelimeleri -> cümle/madde listeleri; önce sütun/kutu blokları (sağdaki resim yazısı karışmaz)"""
+    chunks, first = [], set()
+    for g in _rows(ws):
+        cur = [g[0]]
+        for w in g[1:]:
+            if w["x0"] - cur[-1]["x1"] < 2.2 * (w["bottom"] - w["top"]): cur.append(w)
+            else: chunks.append(cur); cur = [w]
+        chunks.append(cur)
+    blocks = []
+    for c in chunks:
+        first.add(id(c[0])); x0, x1 = c[0]["x0"], c[-1]["x1"]
+        top = min(w["top"] for w in c); h = max(w["bottom"] - w["top"] for w in c)
+        for b in blocks:
+            l = b[-1]; lb = max(w["bottom"] for w in l)
+            if -0.2 * h <= top - lb < 0.9 * h and min(x1, l[-1]["x1"]) - max(x0, l[0]["x0"]) > -0.5 * h:
+                b.append(c); break
+        else: blocks.append([c])
+    out = []
+    for b in blocks:
+        cur = []
+        for w in (w for c in b for w in c):
+            t = w["text"].strip(); h = w["bottom"] - w["top"]
+            bul = t.startswith(BUL) or (t in ("-", "–", "o") and id(w) in first)
+            hp = sorted(x["bottom"] - x["top"] for x in cur)[len(cur) // 2] if cur else h
+            # yazı boyu değişimi yalnız satır başında (OCR kelime kutuları harfe göre değişir: 've' < 'karaciğer')
+            if cur and (bul or (id(w) in first and abs(h - hp) > 0.45 * max(h, hp))):
+                out.append(cur); cur = []
+            cur.append(w)
+            if t[-1:] in ".!?" and not re.fullmatch(r"[A-Za-zÇĞİÖŞÜçğıöşü]{1,2}\.|\d+\.", t):
+                out.append(cur); cur = []
+        if cur: out.append(cur)
+    return out
+
+def _hit(a, b):
+    """a'daki köklerden kaçı b'de (yazım farkına toleranslı: mezenterium~mesenterium, agar~agarda)"""
+    n = 0
+    for x in a:
+        if x in b or any(min(len(x), len(y)) >= 4 and (x.startswith(y) or y.startswith(x)) or
+                         (len(x) == len(y) == 5 and sum(c != d for c, d in zip(x, y)) == 1) for y in b): n += 1
+    return n
+
+def _anchor(ws, hl, ans, stem, need=0.6):
+    """cevabın geçtiği cümle (kelime listesi) ya da None. hl'nin cümlesi doğru şıkkın bir terimini içeriyorsa o;
+    içermiyorsa doğru şık terimlerinin en az yarısını içeren en iyi cümle (kullanıcı: 'alakasız yeri gösterme')."""
+    sents = _sentences(ws)
+    if not sents: return None
+    ka, ks = _tk(ans), _tk(stem)
+    T = [_tk(" ".join(w["text"] for w in s)) for s in sents]
+    hs, ids = None, set()
+    if hl:
+        sc, hw = match(ws, hl)
+        if sc >= 0.6 and hw:
+            ids = {id(w) for w in hw}
+            k = max(range(len(sents)), key=lambda i: sum(id(w) in ids for w in sents[i]))
+            if any(id(w) in ids for w in sents[k]): hs = k
+    sa = lambda i: _hit(ka, T[i]) / len(ka) if ka else 0.0
+    ss = lambda i: _hit(ks, T[i]) / len(ks) if ks else 0.0
+    b = max(range(len(sents)), key=lambda i: (sa(i), ss(i)))
+    neg = re.search(r"degil|yanlis|yoktur|olamaz|beklenmez|disinda|haric|bulunmaz|gorulmez|icermez", fold(stem))
+    # hl cümlesinden yalnız şu hâlde ayrıl: cevabın hiçbir terimi yok, soru olumsuz değil, hl kısa/konu dışı
+    kay = hs is None or (ka and sa(hs) == 0 and not neg and (ss(hs) < 0.5 or len(hl.split()) <= 3))
+    if hs is not None and not (kay and sa(b) >= need): k = hs
+    elif ka and sa(b) >= need: k = b
+    else: return None
+    s = [w for w in sents[k] if not w["text"].strip() in BUL + ("-", "–")]
+    rows = _rows(s)
+    if len(rows) > 6:   # çok uzun blok → yalnız hl/cevap geçen satırlar
+        keep = [r for r in rows if any(id(w) in ids for w in r) or (ka & _tk(" ".join(w["text"] for w in r)))]
+        s = [w for r in (keep[:6] or rows[:4]) for w in r]
+    return s or None
+
+def _arrow(d, tail, tip, w, col=NAVY):
+    """kalın lacivert ok, beyaz kenarlı, büyük üçgen uç"""
+    (ax, ay), (bx, by) = tail, tip
+    L = math.hypot(bx - ax, by - ay) or 1.0; ux, uy = (bx - ax) / L, (by - ay) / L; px, py = -uy, ux
+    for c, e in (((255, 255, 255), 0.45 * w), (col, 0)):
+        cx, cy = bx - ux * 3.0 * w, by - uy * 3.0 * w; hw_ = 1.9 * w + e
+        d.line([ax - ux * e, ay - uy * e, cx, cy], fill=c, width=int(w + 2 * e))
+        d.polygon([(bx + ux * e, by + uy * e), (cx + px * hw_ - ux * e, cy + py * hw_ - uy * e),
+                   (cx - px * hw_ - ux * e, cy - py * hw_ - uy * e)], fill=c)
+
+def shot(deck, p, hl, dpi=300, ans="", stem=""):
+    """SS jpg yolu, sayfa, işaret (1/0). Cevabın geçtiği cümle (hl + doğru şık terimleriyle) kırmızı çerçeve +
+    büyük lacivert ok; görüntü o bölgeye yakınlaşır. Bulunamazsa tüm slayt, işaretsiz (yanlış yer göstermez)."""
+    pages = words(deck)
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{dpi}|v21".encode()).hexdigest()[:14]
+    ch = _anchor(pages[q - 1][2], hl if sc >= 0.6 else "", ans, stem)
+    if not ch and ans:
+        for r in (p, p - 1, p + 1):
+            if r != q and 1 <= r <= len(pages):
+                ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
+                if ch: q = r; break
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v24".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
-    if os.path.exists(out): return out, q, sc
-    pw, ph, ws = words(deck)[q - 1]
+    if os.path.exists(out): return out, q, 1.0 if ch else 0.0
+    pw, ph, ws = pages[q - 1]
     base = os.path.join(IMG, key + "_raw")
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(q), "-l", str(q), "-png", "-singlefile",
                     os.path.join(SLIDES, deck + ".pdf"), base], check=True)
     im = Image.open(base + ".png").convert("RGB"); os.remove(base + ".png")
     s = im.width / pw; IW, IH = im.size; u = s / 2.2
-    _, hw = match(ws, hl) if (hl and sc >= 0.6) else (0, [])
-    if hw:
-        # satır satır kutular
-        lines = {}
-        for w in hw: lines.setdefault(round(w["top"] / 4), []).append(w)
-        boxes = [(min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
-                  max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in lines.values()]
-        boxes.sort(key=lambda b: (b[1], b[0]))
+    if ch:
+        boxes = sorted(((min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
+                         max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in _rows(ch)), key=lambda b: (b[1], b[0]))
+        lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
         ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
         pad = 3 * u
         segs = _topic(_segments(ws, s), boxes)
@@ -279,17 +381,21 @@ def shot(deck, p, hl, dpi=300):
             return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in S)
         _line4(d, ws, s, _in)
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
-        lw = max(3, int(2.8 * u))
-        d.rectangle([x0 - 2 * pad, y0 - 2 * pad, x1 + 2 * pad, y1 + 2 * pad + 3 * u], outline=RED, width=lw)
-        tx = x0 + 6 * u; ty = y0 - 2 * pad - lw; sx, sy = tx, max(4 * u, ty - 60 * u)
-        aw = max(3, int(3.2 * u)); ah = 12 * u
-        d.line([sx, sy, tx, ty], fill=RED, width=aw)
-        for dx in (-0.6, 0.6): d.line([tx, ty, tx + dx * ah, ty - ah], fill=RED, width=aw)
-        # kırp: ifade çevresi, en az %60 genişlik
-        cw = IW; ch = min(IH, max(y1 - y0 + 150 * u, cw * 0.42))
-        cx = (min(x0, sx) + x1) / 2; cy = (min(y0, sy) + y1) / 2
-        L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - ch / 2), IH - ch)
-        im = im.crop((int(L), int(T), int(L + cw), int(T + ch)))
+        fx0, fy0, fx1, fy1 = x0 - 0.2 * lh, y0 - 0.15 * lh, x1 + 0.2 * lh, y1 + 0.3 * lh
+        d.rectangle([fx0, fy0, fx1, fy1], outline=RED, width=max(4, int(0.09 * lh), int(0.0025 * IW)))
+        # büyük lacivert ok: sol üstten çerçevenin köşesine; üstte yer yoksa soldan yatay
+        Lr = max(2.6 * lh, 0.07 * IW); aw = max(6, int(0.24 * lh), int(0.0065 * IW))  # küçük etikette de büyük ok
+        tip = (fx0 - 0.04 * lh, fy0 - 0.04 * lh); tail = (tip[0] - 0.72 * Lr, tip[1] - 0.72 * Lr)
+        if tail[1] < 0.3 * lh:
+            yc = (boxes[0][1] + boxes[0][3]) / 2; tip = (fx0 - 0.06 * lh, yc); tail = (tip[0] - Lr, yc)
+        tail = (max(0.3 * lh, tail[0]), max(0.3 * lh, tail[1]))
+        _arrow(d, tail, tip, aw)
+        # kırp: çerçeve + ok + bağlam; okunur olsun diye dar (en az %55 genişlik)
+        bx0 = min(fx0, tail[0]) - 0.5 * lh; by0 = min(fy0, tail[1]) - 0.5 * lh; bx1 = fx1 + 0.8 * lh; by1 = fy1 + 0.8 * lh
+        cw = min(IW, max(bx1 - bx0, 0.55 * IW)); chh = min(IH, max(by1 - by0, 0.36 * cw))
+        cx = (bx0 + bx1) / 2; cy = (by0 + by1) / 2
+        L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - chh / 2), IH - chh)
+        im = im.crop((int(L), int(T), int(L + cw), int(T + chh)))
     # siyah letterbox şeritlerini kırp (sütunun %85'i koyuysa şerit)
     bw = im.convert("L").point(lambda v: 255 if v < 60 else 0)
     cnt = bw.resize((im.width, 1), Image.BOX).tobytes(); a, b = 0, im.width
@@ -305,7 +411,7 @@ def shot(deck, p, hl, dpi=300):
     cap = 1100
     if im.width > cap: im = im.resize((cap, int(im.height * cap / im.width)), Image.LANCZOS)
     im.save(out, "JPEG", quality=88, optimize=True)
-    return out, q, sc
+    return out, q, 1.0 if ch else 0.0
 
 if __name__ == "__main__":
     import sys
