@@ -55,23 +55,23 @@
   "sec": "full",
   "stem": "Mutualizm ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
   "o": [
+   "Taraflar karşılıklı yarar sağlar ama bu birliktelik vazgeçilmez değildir",
    "Mikroorganizma konağa gerek duymadan hazır organik besinle beslenir",
    "Bir taraf yararlanır, diğeri zarar görür",
    "Taraflar karşılıklı yarar sağlar ve birbirleri olmadan yaşayamazlar",
-   "Bir taraf yararlanır, diğeri hiç etkilenmez",
-   "Taraflar karşılıklı yarar sağlar ama bu birliktelik vazgeçilmez değildir"
+   "Bir taraf yararlanır, diğeri hiç etkilenmez"
   ],
-  "a": "E",
+  "a": "A",
   "tag": "slayt",
   "src": "Komite slaytı",
   "why": "**Mutualizm: Konak ile parazitin karşılıklı yarar sağlaması (vazgeçilmez değil).** Yani taraflar birbirinden fayda görür ama birliktelik zorunlu değildir.",
   "p": 4,
   "hl": "(vazgeçilmez değil).",
   "x": {
-   "A": "Bu tanım saprofite aittir",
-   "B": "Bu tanım parazitizme aittir",
-   "C": "Slaytta açıkça 'vazgeçilmez değil' denir; zorunlu birliktelik yanlıştır",
-   "D": "Bu tanım kommensalizme aittir"
+   "B": "Bu tanım saprofite aittir",
+   "C": "Bu tanım parazitizme aittir",
+   "D": "Slaytta açıkça 'vazgeçilmez değil' denir; zorunlu birliktelik yanlıştır",
+   "E": "Bu tanım kommensalizme aittir"
   },
   "trap": "Tuzak: Mutualizmi 'zorunlu ortaklık' sanmak; slayt parantez içinde 'vazgeçilmez değil' der.",
   "akilda": "Mutualizm = İKİ taraf kazanır AMA ayrılabilirler (zorunlu evlilik değil).",
@@ -230,13 +230,13 @@
   "sec": "practice",
   "stem": "Mutualizmde taraflar nasıl etkilenir?",
   "o": [
-   "İkisi de yarar sağlar",
    "Konak yoktur",
+   "İkisi de yarar sağlar",
    "Biri yararlanır, diğeri zarar görür",
    "Biri yararlanır, diğeri etkilenmez",
    "İkisi de zarar görür"
   ],
-  "a": "A",
+  "a": "B",
   "tag": "slayt",
   "src": "Komite slaytı",
   "why": "**Mutualizm: Konak ile parazitin karşılıklı yarar sağlaması.**",
@@ -249,13 +249,13 @@
   "sec": "practice",
   "stem": "Parazitizmde taraflar nasıl etkilenir?",
   "o": [
-   "Biri yararlanır, diğeri etkilenmez",
    "Biri yararlanır, diğeri zarar görür",
+   "Biri yararlanır, diğeri etkilenmez",
    "İkisi de yararlanır",
    "İkisi de etkilenmez",
    "Konak şart değildir"
   ],
-  "a": "B",
+  "a": "A",
   "tag": "slayt",
   "src": "Komite slaytı",
   "why": "**Parazitizm: Bir taraf yarar sağlarken diğer taraf zarar görür.**",
@@ -281,6 +281,32 @@
   "p": 4,
   "hl": "Ör: Ekmeğin üzerinde oluşan küf mantarı.",
   "akilda": "Ekmek küfü = saprofit.",
+  "deck": "k1_mb_konak1"
+ },
+ {
+  "sec": "full",
+  "stem": "Aşağıda verilen tanımlardan hangisi, parazit yaşama uygun değildir?",
+  "o": [
+   "Parazit, besinini haksız ve usulsüz sağlar.",
+   "Parazit, canlı üzerinde ona zarar vererek yaşar.",
+   "Parazit, üzerinde yaşadığı canlıyı konak olarak kullanarak kendini korur.",
+   "Parazit üzerinde yaşadığı canlının besinine ortaktır.",
+   "Parazit, sadece kendinden küçük canlılara zarar verir."
+  ],
+  "a": "E",
+  "tag": "fakulte",
+  "src": "Arel Dönem II Final 2025-26, S100",
+  "why": "**Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.** Tanımda konağın büyüklüğüne dair bir sınır yoktur; 'sadece kendinden küçük canlılara' ifadesi parazit yaşama uymaz.",
+  "p": 4,
+  "hl": "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",
+  "x": {
+   "A": "Besinini konaktan sağlar (haksız kazanç) — parazit tanımına uyar",
+   "B": "Konağa zarar vererek yaşar — slayttaki parazitizm tanımı",
+   "C": "Konağın içinde/üzerinde yaşayarak korunur — parazit tanımına uyar",
+   "D": "Konağın besinine ortak olur — besinlerini konaktan sağlar"
+  },
+  "trap": "'Değildir' sorusu: dört şık parazitin tanımını verir; tek uymayan 'sadece kendinden küçük' kısıtıdır.",
+  "akilda": "PARAZİT = konakta yaşar + konaktan beslenir + konağa ZARAR verir. Boyut şartı YOK.",
   "deck": "k1_mb_konak1"
  }
 ]

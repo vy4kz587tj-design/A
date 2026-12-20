@@ -117,3 +117,18 @@ P(4, "Ör: Ekmeğin üzerinde oluşan küf mantarı.",
   "Ekmeğin üzerinde oluşan küf mantarı hangi yaşam biçimine örnektir?",
   ["Saprofit", "Mutualizm", "Kommensalizm", "Parazitizm", "Simbiyoz"],
   "**Saprofit … Ör: Ekmeğin üzerinde oluşan küf mantarı.**", "Ekmek küfü = saprofit.")
+
+# ÇIKMIŞ — Arel Tıp Dönem II Final 2025-26, S100 (DÖÇ-68); şık sırası/metni aynen, cevap anahtarı E
+F(4, "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",
+  "Aşağıda verilen tanımlardan hangisi, parazit yaşama uygun değildir?",
+  ["Parazit, besinini haksız ve usulsüz sağlar.", "Parazit, canlı üzerinde ona zarar vererek yaşar.",
+   "Parazit, üzerinde yaşadığı canlıyı konak olarak kullanarak kendini korur.", "Parazit üzerinde yaşadığı canlının besinine ortaktır.",
+   "Parazit, sadece kendinden küçük canlılara zarar verir."],
+  "**Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.** Tanımda konağın büyüklüğüne dair bir sınır yoktur; 'sadece kendinden küçük canlılara' ifadesi parazit yaşama uymaz.",
+  ["Besinini konaktan sağlar (haksız kazanç) — parazit tanımına uyar",
+   "Konağa zarar vererek yaşar — slayttaki parazitizm tanımı",
+   "Konağın içinde/üzerinde yaşayarak korunur — parazit tanımına uyar",
+   "Konağın besinine ortak olur — besinlerini konaktan sağlar"],
+  trap="'Değildir' sorusu: dört şık parazitin tanımını verir; tek uymayan 'sadece kendinden küçük' kısıtıdır.",
+  ak="PARAZİT = konakta yaşar + konaktan beslenir + konağa ZARAR verir. Boyut şartı YOK.",
+  a="E", tag="fakulte", src="Arel Dönem II Final 2025-26, S100", shuf=False)

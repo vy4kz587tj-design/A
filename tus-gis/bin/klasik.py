@@ -81,7 +81,7 @@ class K:
     def etiket(q):
         t = q.get("tag", "slayt")
         if t == "tus": return f"[Çıkmış TUS sorusu{(' – ' + q['src']) if q.get('src') else ''}]"
-        if t == "fakulte": return f"[Çıkmış soru{(' – ' + q['src']) if q.get('src') else ''}]"
+        if t == "fakulte": return f"[ÇIKMIŞ SORU{(' – ' + q['src']) if q.get('src') else ''}]"
         if t in ("banka", "kitap"): return f"[{q.get('src') or 'Soru bankası'}]"
         return "[Slayt sorusu]"
 
@@ -104,8 +104,6 @@ class K:
         if q.get("trap"):
             t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
             self.para([("Dikkat:", "LSB", RED), (t, "LS", INK)], 7.6, 9.8)
-        if q.get("akilda"):
-            self.para([("Akılda kalsın:", "LSB", NAVY), (q["akilda"], "LS", NAVY)], 7.6, 9.8)
         self.y -= 6
 
     def ss(self, q):
@@ -129,7 +127,27 @@ class K:
         c.setFillColorRGB(*RED); c.rect(x, y - h - bh, w, bh, stroke=0, fill=1)
         t = f"Slayt {pg}"; c.setFillColorRGB(1, 1, 1); draw(c, x + (w - tw(t, "LSB", 7.2)) / 2, y - h - bh + 4.5, t, "LSB", 7.2)
         c.setStrokeColorRGB(*RED); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
-        self.y -= h + bh + 22
+        self.y -= h + bh + 8
+        if q.get("akilda"): self.akilda(q["akilda"])
+        self.y -= 14
+
+    def akilda(self, text):
+        """Akılda kalsın kutusu: lacivert çerçeve, hedef simgesi, kodlama"""
+        segs = [("Akılda kalsın:", "LSB", NAVY)] + [(t, "LSB" if i % 2 else "LS", INK) for i, t in enumerate(re.split(r"\*\*", text)) if t]
+        ind = 18; L = self.lines(segs, 8.2, CW - ind - 8); hh = len(L) * 10.8 + 10
+        self.need(hh + 4); c = self.c; x = self.x(); y0 = self.y
+        c.setFillColorRGB(0.93, 0.95, 1.0); c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.1)
+        c.roundRect(x, y0 - hh, CW, hh, 4, stroke=1, fill=1)
+        cx, cy = x + 9, y0 - 11
+        for r, col in ((4.6, RED), (3.0, (1, 1, 1)), (1.5, RED)):
+            c.setFillColorRGB(*col); c.circle(cx, cy, r, stroke=0, fill=1)
+        self.y -= 5; sp = pdfmetrics.stringWidth(" ", "LS", 8.2)
+        for ln in L:
+            cx2 = x + ind
+            for w, f, col in ln:
+                c.setFillColorRGB(*col); cx2 = draw(c, cx2, self.y - 8.2, w, f, 8.2) + sp
+            self.y -= 10.8
+        self.y = y0 - hh
 
     def key_table(self, items, title):
         """cevap anahtarı: kırmızı başlık + 10 sütun tablo"""
@@ -165,14 +183,14 @@ class K:
 def build(deck, ornek=None):
     ders, title = proto.DECKS[deck]
     qs = [q for q in proto.load([f"{deck}_part*.json", f"{deck}_bank*.json"]) if q["deck"] == deck]
-    full = sorted(qs, key=lambda q: int(q.get("p", 0)))  # kullanıcı: her sorunun altında çözüm
+    full = sorted(qs, key=lambda q: (int(q.get("p", 0)), q.get("tag") not in ("fakulte", "tus")))  # her sorunun altında çözüm; çıkmış önce
     prac = []
     nf, npr = len(full), len(prac)
     T = proto.U(title).replace(" VE ", " ve ")
-    name = f"{ders} - {title} - fosforlu alti cizili - {nf} soru (ss li, lacivert okla, cozumlu).pdf"
+    name = f"{ders} - {title} - fosforlu alti cizili - {nf} soru (ss li).pdf"
     out = os.path.join(slss.ROOT, "out", name)
     global DPI
-    n0 = len(slss.words(deck)); DPI = 200 if n0 <= 60 else (170 if n0 <= 90 else 140)
+    n0 = len(slss.words(deck)); DPI = 260 if n0 <= 60 else (210 if n0 <= 90 else 170)
     k = K(out, ders, T)
     # 1) slaytlar (yatay, fosforlu)
     n = len(slss.words(deck)); rng = [ornek] if ornek else range(1, n + 1)
@@ -184,12 +202,7 @@ def build(deck, ornek=None):
     k.page = 0; k.new_page(); c = k.c
     t = f"{proto.U(title)} – {len(full) + len(prac)} SORU"; c.setFillColorRGB(*RED)
     draw(c, (W - tw(t, "LSB", 15)) / 2, k.y - 14, t, "LSB", 15)
-    info = [f"1–{len(full)}: Her sorunun altında çözüm – doğru cevap, açıklama ve slaytın tam sayfası (fosforlu) var.",
-            "Cevabın geçtiği yer slaytta lacivert kutu ve lacivert okla gösterildi; bantta slayt numarası yazıyor. Yanlış şıkların neden yanlış olduğu da yazıldı.",
-            "Slayt altçizgileri (sesli okuma): kırmızı = özne/başlık · yeşil = nesne · bordo = tümleç · siyah = VURGU (yüklemden önceki öğe) · lacivert = yüklem"]
-    yy = k.y - 30; c.setFillColorRGB(0.3, 0.3, 0.3)
-    for s in info:
-        if s: draw(c, (W - tw(s, "LS", 7.6)) / 2, yy, s, "LS", 7.6); yy -= 10
+    yy = k.y - 26
     k.y = k.top = yy - 22
     k.band(f"{proto.U(title)}", f"(1–{len(full)})")
     i = 0
