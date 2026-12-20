@@ -10,7 +10,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from tus import draw, tw
-import slss, proto, karikatur
+import slss, proto, karikatur, kapak
 
 W, H = 595.276, 841.89
 M = 34; GAP = 18; CW = (W - 2 * M - GAP) / 2; TOP = H - 50; BOT = 40
@@ -250,7 +250,7 @@ def build(deck, ornek=None):
         i += 1; k.stem(i, q); k.answer(q); k.ss(q)
         p_ = str(q.get("p")); son = j + 1 == len(full) or str(full[j + 1].get("p")) != p_
         if son and p_ in kar:  # slayt grubunun sonunda karikatür sayfası
-            k.new_page(); karikatur.sayfa(k.c, W, H, kar[p_], title, p_)
+            k.new_page(); k.c.drawImage(ImageReader(kapak.ciz(deck, p_, kar[p_])), 0, 0, W, H)
             if j + 1 < len(full): k.new_page()
     k.kartlar(full)
     # 3) SS'siz sorular + anahtar + açıklamalar
