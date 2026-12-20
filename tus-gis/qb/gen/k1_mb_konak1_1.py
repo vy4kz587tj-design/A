@@ -98,25 +98,9 @@ F(4, "yaşaması (taraflardan biri yararlanır diğeri fayda / zarar görmez).",
   "Saprofit = KONAKSIZ yaşam. Diğer üçü = KONAKLI (simbiyoz).",
   a="C", shuf=False)
 
-P(4, "(sym= beraber, bios= yaşam)",
-  "'Simbiyoz' kelimesindeki 'sym' ve 'bios' neyi ifade eder?",
-  ["Beraber – yaşam", "Yarar – zarar", "Konak – parazit", "Besin – organizma", "Ortak – hastalık"],
-  "**Simbiyoz (sym= beraber, bios= yaşam).**", "Sym-bios = beraber yaşam.")
 
-P(4, "a. Mutualizm: Konak ile parazitin karşılıklı yarar sağlaması",
-  "Mutualizmde taraflar nasıl etkilenir?",
-  ["İkisi de yarar sağlar", "Biri yararlanır, diğeri etkilenmez", "Biri yararlanır, diğeri zarar görür", "İkisi de zarar görür", "Konak yoktur"],
-  "**Mutualizm: Konak ile parazitin karşılıklı yarar sağlaması.**", "Mutualizm (+/+).")
 
-P(4, "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",
-  "Parazitizmde taraflar nasıl etkilenir?",
-  ["Biri yararlanır, diğeri zarar görür", "İkisi de yararlanır", "Biri yararlanır, diğeri etkilenmez", "İkisi de etkilenmez", "Konak şart değildir"],
-  "**Parazitizm: Bir taraf yarar sağlarken diğer taraf zarar görür.**", "Parazitizm (+/–).")
 
-P(4, "Ör: Ekmeğin üzerinde oluşan küf mantarı.",
-  "Ekmeğin üzerinde oluşan küf mantarı hangi yaşam biçimine örnektir?",
-  ["Saprofit", "Mutualizm", "Kommensalizm", "Parazitizm", "Simbiyoz"],
-  "**Saprofit … Ör: Ekmeğin üzerinde oluşan küf mantarı.**", "Ekmek küfü = saprofit.")
 
 # ÇIKMIŞ — Arel Tıp Dönem II Final 2025-26, S100 (DÖÇ-68); şık sırası/metni aynen, cevap anahtarı E
 F(4, "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",

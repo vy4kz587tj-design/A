@@ -38,9 +38,13 @@ class K:
             if self.col == 0: self.col = 1; self.y = self.top
             else: self.new_page()
     def lines(self, segs, size, width):
-        toks = [(w, f, col) for t, f, col in segs for w in t.split()]
+        toks = [(w, f, col) for t, f, col in segs for k, part in enumerate(t.split("\n"))
+                for w in ([None] if k else []) + part.split()]  # None = zorunlu satır sonu
         sp = pdfmetrics.stringWidth(" ", "LS", size); out, cur, cw = [], [], 0
         for w, f, col in toks:
+            if w is None:
+                if cur: out.append(cur)
+                cur, cw = [], 0; continue
             ww = tw(w, f, size)
             if cur and cw + sp + ww > width: out.append(cur); cur, cw = [], 0
             cur.append((w, f, col)); cw += (sp if len(cur) > 1 else 0) + ww
