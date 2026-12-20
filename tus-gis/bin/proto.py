@@ -31,6 +31,7 @@ DECKS = {
  "an_bagirsak": ("ANATOMİ", "Bağırsaklar Anatomisi"),
  "bk_karb": ("BİYOKİMYA", "Karbonhidrat Metabolizması"),
  "bk_hemostaz": ("BİYOKİMYA", "Hemostaz"),
+ "k1_mb_konak1": ("MİKROBİYOLOJİ", "Konak-Parazit İlişkileri I"),
  "hi_tukpank": ("HİSTOLOJİ", "Tükürük Bezleri ve Pankreas Histolojisi"),
  "hi_sindirim": ("HİSTOLOJİ", "Sindirim Sistemi Histolojisi"),
  "hi_ozmide": ("HİSTOLOJİ", "Özefagus ve Mide Histolojisi"),
@@ -373,7 +374,7 @@ def build(code):
     b = Book(out, head)
     for d in decks:
         if os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
-    b.head = f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
+    b.head = f"{U(ders)} - " + ("KURUL 1" if decks[0].startswith("k1_") else "SİNDİRİM SİSTEMİ") + " - "; b.head2 = U(title)
     b.new_page(); b.top_now = TOP; n = 0
     for d in decks:
         for q in full[d]:
