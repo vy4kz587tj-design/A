@@ -100,7 +100,7 @@ class Book:
         c = self.c
         if header:
             c.setFillColorRGB(*INK); x = draw(c, M, H - 24, self.head, "LSB", 7.2)
-            c.setFillColorRGB(*RED); draw(c, x, H - 24, getattr(self, "head2", ""), "LSB", 7.2)
+            c.setFillColorRGB(*INK); draw(c, x, H - 24, getattr(self, "head2", ""), "LSB", 7.2)
             c.setStrokeColorRGB(*INK); c.setLineWidth(0.6); c.line(M, H - 30, W - M, H - 30)
             n = str(self.page); nw = tw(n, "LSB", 7.5); tx = (W - nw) / 2
             c.setFillColorRGB(*INK); draw(c, tx, 15, n, "LSB", 7.5); c.setLineWidth(0.5)
@@ -136,7 +136,10 @@ class Book:
             gap = sp if (last or len(ln) == 1 or not justify) else (width - raw) / (len(ln) - 1)
             cx = x + indent
             for w, fn, col in ln:
-                c.setFillColorRGB(*col); cx = draw(c, cx, self.y - 8, w, fn, size) + gap
+                c.setFillColorRGB(*col[:3]); x1 = draw(c, cx, self.y - 8, w, fn, size)
+                if len(col) > 3:  # Meditus: olumsuz kelime altı çizili
+                    c.setStrokeColorRGB(*col[:3]); c.setLineWidth(0.6); c.line(cx, self.y - 9.6, x1, self.y - 9.6)
+                cx = x1 + gap
             self.y -= ld
 
     @staticmethod
@@ -261,20 +264,47 @@ class Book:
         self.y = y - bh - 18; self.top_now = self.y
 
     # ---------------------------------------------------- soru
+    NEG = re.compile(r"(yanlıştır|yanlış|değildir|değil|bulunmaz|yoktur|olamaz|beklenmez|görülmez|yer almaz|içermez|söylenemez|kullanılmaz|etkilemez|gerekmez|yapmaz|olmaz)", re.I)
+    def stem_segs(self, stem):
+        out = []
+        for k, part in enumerate(self.NEG.split(stem)):
+            if not part: continue
+            if k % 2: out.append((part, "LSB", INK + ("U",)))
+            else: out.append((part, "LSB", INK))
+        # kelime bölünmesin: bitişik parçaları birleştir (para kelime kelime böler)
+        segs = []
+        for t, fn, col in out:
+            if segs and not t[:1].isspace() and not segs[-1][0][-1:].isspace() and len(col) == 3 and len(segs[-1][2]) == 3:
+                segs[-1] = (segs[-1][0] + t, fn, col)
+            else: segs.append((t, fn, col))
+        return segs
+
     def question(self, n, q, full=True):
         c = self.c
-        num = f"{n}."; ind = 26
-        stem = [(q["stem"], "LSB", RED)]
+        num = f"{n}."; ind = 16
+        stem = self.stem_segs(q["stem"])
         if q.get("src") and q.get("tag") != "slayt": stem.append((f" ({q['src']})", "LS", GRAY))
-        h0 = self.para_h(stem, 8.6, 11, indent=ind)
+        h0 = self.para_h(stem, 8.4, 10.8, indent=ind)
         self.need(h0 + 14 + 5 * 11 + (40 if full else 0))
         y0 = self.y
-        c.setFillColorRGB(*RED); draw(c, self.x(), self.y - 8, num, "LSB", 8.6)
-        self.para(stem, 8.6, 11, indent=ind, justify=False)
-        # şıklar
-        for i, o in enumerate(q["o"][:5]):
-            L = "ABCDE"[i]
-            self.para([(o, "LS", RED)], 8.4, 10.6, indent=18, justify=False, lead=(f"{L})", "LSB", RED, 12))
+        c.setFillColorRGB(*INK); draw(c, self.x(), self.y - 8, num, "LSB", 8.4)
+        self.para(stem, 8.4, 10.8, indent=ind, justify=True)
+        self.y -= 3
+        # şıklar: Meditus — kısa şıklar iki sütun (A B / C D / E ortada), uzunlar alt alta
+        opts = q["o"][:5]; half = (CW - ind) / 2
+        short = all(tw(f"{'ABCDE'[i]}) {o}", "LS", 8.2) < half - 6 for i, o in enumerate(opts))
+        if short and len(opts) == 5:
+            for r in range(3):
+                self.need(11); x = self.x() + ind
+                row = [(2 * r, x), (2 * r + 1, x + half)] if r < 2 else [(4, x + half / 2)]
+                for i, xx in row:
+                    c.setFillColorRGB(*INK); xx = draw(c, xx, self.y - 8, f"{'ABCDE'[i]})", "LSB", 8.2)
+                    draw(c, xx + 3, self.y - 8, opts[i], "LS", 8.2)
+                self.y -= 11
+        else:
+            for i, o in enumerate(opts):
+                L = "ABCDE"[i]
+                self.para([(o, "LS", INK)], 8.2, 10.4, indent=ind + 13, justify=False, lead=(f"{L})", "LSB", INK, 13))
         self.y -= 4
         if not full:
             self.y -= 4
@@ -287,8 +317,7 @@ class Book:
         c = self.c; a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
         corr = q["o"][ai]; why = q.get("why", "")
         self.need(16); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
-        pre = [] if slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
-        self.para(pre + self.rich(why), 8.2, 10.6)
+        self.para(self.rich(why), 8.2, 10.6)
         self.y -= 3
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
@@ -317,14 +346,17 @@ class Book:
         ih = iw * h0 / w0
         if ih > 150: ih = 150; iw2 = ih * w0 / h0
         else: iw2 = iw
-        cap = 13
+        cap = 16
         self.need(ih + cap + 4)
         x = self.x() + 8 + (iw - iw2) / 2; c = self.c
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
-        self.y -= ih + 2
-        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer lacivert okla gösterildi", "LSI", 5.8)
-        self.y -= 14
+        self.y -= ih
+        # Meditus şekil başlığı: koyu bant, beyaz kalın yazı
+        c.setFillColorRGB(0.22, 0.22, 0.24); c.roundRect(x, self.y - 11, iw2, 11, 2, stroke=0, fill=1)
+        t = f"Slayt {pg} (PDF sayfa {pg}) — cevap lacivert okla gösterildi"
+        c.setFillColorRGB(1, 1, 1); draw(c, x + (iw2 - tw(t, "LSB", 6.2)) / 2, self.y - 8, t, "LSB", 6.2)
+        self.y -= 16
 
     def akilda(self, text):
         segs = [("Akılda kalsın (slayttan): ", "LSB", NAVY)] + self.rich(text)

@@ -357,7 +357,7 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
             if r != q and 1 <= r <= len(pages):
                 ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
                 if ch: q = r; break
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v26".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v27".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, 1.0 if ch else 0.0
     pw, ph, ws = pages[q - 1]
@@ -389,7 +389,7 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
         # büyük lacivert ok: sol üstten çerçevenin köşesine; üstte yer yoksa soldan yatay
         Lr = max(2.6 * lh, 0.07 * IW); aw = max(6, int(0.24 * lh), int(0.0065 * IW))  # küçük etikette de büyük ok
         tip = (fx0 - 0.04 * lh, fy0 - 0.04 * lh); tail = (tip[0] - 0.72 * Lr, tip[1] - 0.72 * Lr)
-        if True:  # referans: soldan yatay ok, cevap satırını gösterir
+        if tail[1] < 0.3 * lh or tail[0] < 0.3 * lh:  # yer yoksa soldan yatay
             yc = (boxes[0][1] + boxes[0][3]) / 2; tip = (fx0 - 0.06 * lh, yc); tail = (tip[0] - Lr, yc)
         tail = (max(0.3 * lh, tail[0]), max(0.3 * lh, tail[1]))
         _arrow(d, tail, tip, aw)
