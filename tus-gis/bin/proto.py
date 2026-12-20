@@ -17,7 +17,7 @@ CW = (W - 2 * M - GAP) / 2
 TOP = H - 40; BOT = 34
 LW, LH, LM = 960.0, 540.0, 30.0
 
-RED = (0.78, 0.06, 0.18); CRIMSON = (0.78, 0.06, 0.18); NAVY = (0.10, 0.16, 0.42)
+RED = (0.78, 0.06, 0.18); BORDO = (0.66, 0.09, 0.17); CRIMSON = (0.78, 0.06, 0.18); NAVY = (0.10, 0.16, 0.42)
 INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
@@ -100,7 +100,7 @@ class Book:
         c = self.c
         if header:
             c.setFillColorRGB(*INK); x = draw(c, M, H - 24, self.head, "LSB", 7.2)
-            c.setFillColorRGB(*INK); draw(c, x, H - 24, getattr(self, "head2", ""), "LSB", 7.2)
+            c.setFillColorRGB(*RED); draw(c, x, H - 24, getattr(self, "head2", ""), "LSB", 7.2)
             c.setStrokeColorRGB(*INK); c.setLineWidth(0.6); c.line(M, H - 30, W - M, H - 30)
             n = str(self.page); nw = tw(n, "LSB", 7.5); tx = (W - nw) / 2
             c.setFillColorRGB(*INK); draw(c, tx, 15, n, "LSB", 7.5); c.setLineWidth(0.5)
@@ -269,8 +269,8 @@ class Book:
         out = []
         for k, part in enumerate(self.NEG.split(stem)):
             if not part: continue
-            if k % 2: out.append((part, "LSB", INK + ("U",)))
-            else: out.append((part, "LSB", INK))
+            if k % 2: out.append((part, "LSB", BORDO + ("U",)))
+            else: out.append((part, "LSB", BORDO))
         # kelime bölünmesin: bitişik parçaları birleştir (para kelime kelime böler)
         segs = []
         for t, fn, col in out:
@@ -287,24 +287,13 @@ class Book:
         h0 = self.para_h(stem, 8.4, 10.8, indent=ind)
         self.need(h0 + 14 + 5 * 11 + (40 if full else 0))
         y0 = self.y
-        c.setFillColorRGB(*INK); draw(c, self.x(), self.y - 8, num, "LSB", 8.4)
+        c.setFillColorRGB(*BORDO); draw(c, self.x(), self.y - 8, num, "LSB", 8.4)
         self.para(stem, 8.4, 10.8, indent=ind, justify=True)
         self.y -= 3
-        # şıklar: Meditus — kısa şıklar iki sütun (A B / C D / E ortada), uzunlar alt alta
-        opts = q["o"][:5]; half = (CW - ind) / 2
-        short = all(tw(f"{'ABCDE'[i]}) {o}", "LS", 8.2) < half - 6 for i, o in enumerate(opts))
-        if short and len(opts) == 5:
-            for r in range(3):
-                self.need(11); x = self.x() + ind
-                row = [(2 * r, x), (2 * r + 1, x + half)] if r < 2 else [(4, x + half / 2)]
-                for i, xx in row:
-                    c.setFillColorRGB(*INK); xx = draw(c, xx, self.y - 8, f"{'ABCDE'[i]})", "LSB", 8.2)
-                    draw(c, xx + 3, self.y - 8, opts[i], "LS", 8.2)
-                self.y -= 11
-        else:
-            for i, o in enumerate(opts):
-                L = "ABCDE"[i]
-                self.para([(o, "LS", INK)], 8.2, 10.4, indent=ind + 13, justify=False, lead=(f"{L})", "LSB", INK, 13))
+        # şıklar: Meditus Anatomi — alt alta, harf kalın bordo, metin bordo
+        for i, o in enumerate(q["o"][:5]):
+            L = "ABCDE"[i]
+            self.para([(o, "LS", BORDO)], 8.2, 10.4, indent=ind + 14, justify=False, lead=(f"{L})", "LSB", BORDO, 13))
         self.y -= 4
         if not full:
             self.y -= 4
@@ -316,19 +305,19 @@ class Book:
     def explain(self, q):
         c = self.c; a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
         corr = q["o"][ai]; why = q.get("why", "")
-        self.need(16); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
-        self.para(self.rich(why), 8.2, 10.6)
+        self.need(16); c.setFillColorRGB(*INK); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
+        self.para(self.rich(why.replace("**", ""), base="LSBI", bold="LSBI"), 8.2, 10.6)
         self.y -= 3
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
             li = "ABCDE".index(L)
             if li >= len(q["o"]): continue
-            self.para([(q["o"][li], "LSB", INK), (" – " + why, "LS", INK)], 7.2, 9.2, indent=18,
-                      lead=("×", "LSB", INK, 9))
+            self.para([(q["o"][li] + ";", "LSB", INK), (" " + why, "LS", INK)], 7.6, 9.6, indent=18,
+                      lead=("•", "LSB", INK, 9))
         if q.get("trap"):
             self.y -= 2
             t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
-            self.para([("⚠ Tuzak: ", "LSB", TRAP), (t, "LS", TRAP)], 7.6, 9.8, indent=8, justify=False)
+            self.para([("Dikkat: ", "LSB", BORDO), (t, "LS", INK)], 7.6, 9.8, indent=0, justify=False)
         # SS
         self.y -= 6
         self.slide(q)
@@ -350,10 +339,10 @@ class Book:
         self.need(ih + cap + 4)
         x = self.x() + 8 + (iw - iw2) / 2; c = self.c
         c.drawImage(ir, x, self.y - ih, iw2, ih)
-        c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
+        c.setStrokeColorRGB(*BORDO); c.setLineWidth(0.7); c.roundRect(x, self.y - ih - 11, iw2, ih + 11, 4)
         self.y -= ih
         # Meditus şekil başlığı: koyu bant, beyaz kalın yazı
-        c.setFillColorRGB(0.22, 0.22, 0.24); c.roundRect(x, self.y - 11, iw2, 11, 2, stroke=0, fill=1)
+        c.setFillColorRGB(*BORDO); c.roundRect(x, self.y - 11, iw2, 11, 3, stroke=0, fill=1)
         t = f"Slayt {pg} (PDF sayfa {pg}) — cevap lacivert okla gösterildi"
         c.setFillColorRGB(1, 1, 1); draw(c, x + (iw2 - tw(t, "LSB", 6.2)) / 2, self.y - 8, t, "LSB", 6.2)
         self.y -= 16
