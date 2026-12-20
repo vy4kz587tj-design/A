@@ -323,7 +323,7 @@ class Book:
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
         self.y -= ih + 2
-        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer kırmızı okla gösterildi", "LSI", 5.8)
+        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer lacivert okla gösterildi", "LSI", 5.8)
         self.y -= 14
 
     def akilda(self, text):

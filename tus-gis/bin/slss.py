@@ -229,7 +229,7 @@ def _bright(im, ov):
 def slide_full(deck, p, dpi=220):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f8.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f9.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -241,7 +241,7 @@ def slide_full(deck, p, dpi=220):
     ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
     for b in segs:
         hp = 0.10 * (b[3] - b[1])
-        od.rounded_rectangle([b[0] - hp, b[1] - hp * 0.5, b[2] + hp, b[3]], radius=int(hp + 1), fill=YEL)
+        od.rectangle([b[0] - hp, b[1] - hp * 0.5, b[2] + hp, b[3]], fill=YEL)
     im = _bright(im, ov); d = ImageDraw.Draw(im)
     _line4(d, ws, sc)
     im.save(out, "JPEG", quality=90, optimize=True)
@@ -357,7 +357,7 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
             if r != q and 1 <= r <= len(pages):
                 ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
                 if ch: q = r; break
-    key = hashlib.md5(f"{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v24".encode()).hexdigest()[:14]
+    key = hashlib.md5(f"{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v26".encode()).hexdigest()[:14]
     out = os.path.join(IMG, key + ".jpg")
     if os.path.exists(out): return out, q, 1.0 if ch else 0.0
     pw, ph, ws = pages[q - 1]
@@ -373,26 +373,29 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
         ov = Image.new("RGB", im.size, (255, 255, 255)); od = ImageDraw.Draw(ov)
         pad = 3 * u
         segs = _topic(_segments(ws, s), boxes)
-        for b in segs: od.rounded_rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], radius=int(3 * u), fill=YEL)
+        for b in segs: od.rectangle([b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad], fill=YEL)
         im = _bright(im, ov)
         d = ImageDraw.Draw(im)
         def _in(w, S=segs):
             cx, cy = (w["x0"] + w["x1"]) / 2 * s, (w["top"] + w["bottom"]) / 2 * s
+            if any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in boxes): return False  # cevap satırı: lacivert
             return any(b[0] - 2 <= cx <= b[2] + 2 and b[1] - 2 <= cy <= b[3] + 2 for b in S)
         _line4(d, ws, s, _in)
         x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
         fx0, fy0, fx1, fy1 = x0 - 0.2 * lh, y0 - 0.15 * lh, x1 + 0.2 * lh, y1 + 0.3 * lh
-        d.rectangle([fx0, fy0, fx1, fy1], outline=RED, width=max(4, int(0.09 * lh), int(0.0025 * IW)))
+        # cevap cümlesi: kalın lacivert altçizgi (kırmızı çerçeve yok)
+        uw = max(5, int(0.12 * lh), int(0.003 * IW))
+        for b in boxes: d.rectangle([b[0] - 2, b[3] + 0.06 * lh, b[2] + 2, b[3] + 0.06 * lh + uw], fill=NAVY)
         # büyük lacivert ok: sol üstten çerçevenin köşesine; üstte yer yoksa soldan yatay
         Lr = max(2.6 * lh, 0.07 * IW); aw = max(6, int(0.24 * lh), int(0.0065 * IW))  # küçük etikette de büyük ok
         tip = (fx0 - 0.04 * lh, fy0 - 0.04 * lh); tail = (tip[0] - 0.72 * Lr, tip[1] - 0.72 * Lr)
-        if tail[1] < 0.3 * lh:
+        if True:  # referans: soldan yatay ok, cevap satırını gösterir
             yc = (boxes[0][1] + boxes[0][3]) / 2; tip = (fx0 - 0.06 * lh, yc); tail = (tip[0] - Lr, yc)
         tail = (max(0.3 * lh, tail[0]), max(0.3 * lh, tail[1]))
         _arrow(d, tail, tip, aw)
         # kırp: çerçeve + ok + bağlam; okunur olsun diye dar (en az %55 genişlik)
         bx0 = min(fx0, tail[0]) - 0.5 * lh; by0 = min(fy0, tail[1]) - 0.5 * lh; bx1 = fx1 + 0.8 * lh; by1 = fy1 + 0.8 * lh
-        cw = min(IW, max(bx1 - bx0, 0.55 * IW)); chh = min(IH, max(by1 - by0, 0.36 * cw))
+        cw = IW; chh = min(IH, max(by1 - by0, 0.36 * cw))
         cx = (bx0 + bx1) / 2; cy = (by0 + by1) / 2
         L = min(max(0, cx - cw / 2), IW - cw); T = min(max(0, cy - chh / 2), IH - chh)
         im = im.crop((int(L), int(T), int(L + cw), int(T + chh)))
