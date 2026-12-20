@@ -132,3 +132,22 @@ F(4, "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",
   trap="'Değildir' sorusu: dört şık parazitin tanımını verir; tek uymayan 'sadece kendinden küçük' kısıtıdır.",
   ak="PARAZİT = konakta yaşar + konaktan beslenir + konağa ZARAR verir. Boyut şartı YOK.",
   a="E", tag="fakulte", src="Arel Dönem II Final 2025-26, S100", shuf=False)
+
+# KODLA kutuları (slayt 4'e özgü kodlamalar): kök parçası -> "başlık|gövde"
+_SIM = "Simbiyoz = SİM + BİOS = beraber yaşam|**SYM** = beraber, **BİOS** = yaşam → **simbiyoz** = farklı canlıların birlikte yaşaması (ortak yaşam). Şemsiye kavram; altında slayttaki 3 harf: **a-b-c = M-K-P** (Mutualizm, Kommensalizm, Parazitizm)."
+_ISARET = "İşaret kodu: ++ / +0 / +–|**M**utualizm **(+/+)** karşılıklı yarar · **K**ommensalizm **(+/0)** biri yararlanır, diğeri fayda da zarar da görmez · **P**arazitizm **(+/–)** biri yarar, diğeri zarar. Sıra slayttaki gibi: a → b → c = artan zarar."
+KOD = {
+ "Doğada farklı canlıların": _SIM,
+ "'Simbiyoz' kelimesindeki": _SIM,
+ "karşılıklı yarar sağladığı": "MUTUalizm = MUTlu–MUTlu (+/+)|Konak da parazit de **kazanır**. Slayttaki parantez: **(vazgeçilmez DEĞİL)** → 'mutlu ama evli değil': ayrılsalar da yaşarlar.",
+ "Mutualizm ile ilgili": "MUTUalizm = MUTlu–MUTlu (+/+)|Konak da parazit de **kazanır**. Slayttaki parantez: **(vazgeçilmez DEĞİL)** → 'mutlu ama evli değil': ayrılsalar da yaşarlar.",
+ "Mutualizmde taraflar": _ISARET,
+ "fayda ya da zarar görmediği": "KOMmensal = KOMŞU (+/0)|Lat. **com + mensa = aynı sofra**: komşu senin sofrandan yer (**+**), sen ne kazanırsın ne kaybedersin (**0**). Slayt: 'birbirine **zarar vermeden** yaşama'.",
+ "diğer tarafın zarar gördüğü": "PARAzit = PARAyı biri alır, bedeli öteki öder (+/–)|Slayt: '**Bir taraf yarar** sağlarken **diğer taraf zarar** görür.' Simbiyozun tek zararlı kolu = **c** şıkkı.",
+ "Parazitizmde taraflar": _ISARET,
+ "parazit yaşama uygun değildir": "PARAZİT = 3 Z: Zemin + Zahire + Zarar|Konakta yaşar (**zemin**), konaktan beslenir (**zahire**), konağa **zarar** verir. Boyut şartı **YOK** → 'sadece küçük canlılara' = tuzak.",
+ "Konağın şart olmadığı": "SAPRO = ÇÜRÜK → konaksız, hazır yemek|Saprofit: **konak ŞART DEĞİL**, mikroorganizma **hazır organik besinle** beslenir. Slayt örneği tek: **ekmek küfü** ('bayat ekmek = sapro').",
+ "Ekmeğin üzerinde oluşan küf": "SAPRO = ÇÜRÜK → konaksız, hazır yemek|Saprofit: **konak ŞART DEĞİL**, mikroorganizma **hazır organik besinle** beslenir. Slayt örneği tek: **ekmek küfü** ('bayat ekmek = sapro').",
+ "eşleştirmelerden hangisi yanlıştır": _ISARET,
+ "Konak-parazit ilişkileri ile ilgili;": "4'lü tablo: M-K-P + S|**M (+/+)**, **K (+/0)**, **P (+/–)** simbiyozun içinde; **Saprofit** dışarıda → **konak şart değil** (IV yanlış).",
+}

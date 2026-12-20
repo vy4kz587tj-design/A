@@ -43,7 +43,10 @@ if __name__ == "__main__":
     deck, out = sys.argv[1], sys.argv[2]
     for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), deck + "_*.py"))):
         spec = importlib.util.spec_from_file_location("m", f); m = importlib.util.module_from_spec(spec)
-        m.F, m.P = F, P; spec.loader.exec_module(m)
+        n0 = len(_ALL); m.F, m.P = F, P; spec.loader.exec_module(m)
+        for q in _ALL[n0:]:  # KOD: kök parçası -> "Kod başlığı|gövde" (KODLA kutusu)
+            for k, v in getattr(m, "KOD", {}).items():
+                if k in q["stem"]: q["akilda"] = v; break
     for q in _ALL: q["deck"] = deck
     qs = balance(_ALL, 20261220)
     json.dump(qs, open(out, "w"), ensure_ascii=False, indent=1)

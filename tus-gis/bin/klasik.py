@@ -16,6 +16,7 @@ W, H = 595.276, 841.89
 M = 34; GAP = 18; CW = (W - 2 * M - GAP) / 2; TOP = H - 50; BOT = 40
 RED = (0.78, 0.07, 0.09); INK = (0.08, 0.08, 0.08); BLK = (0, 0, 0); GRAY = (0.45, 0.45, 0.45)
 NAVY = (0.08, 0.14, 0.45)
+MOR = (0.42, 0.18, 0.62); MORZ = (0.955, 0.935, 1.0)  # KODLA kutusu (sarı slayttan ayrılsın)
 DPI = 200  # slayt sayfaları ve SS aynı resmi kullanır (tek gömülür)
 
 class K:
@@ -128,26 +129,64 @@ class K:
         t = f"Slayt {pg}"; c.setFillColorRGB(1, 1, 1); draw(c, x + (w - tw(t, "LSB", 7.2)) / 2, y - h - bh + 4.5, t, "LSB", 7.2)
         c.setStrokeColorRGB(*RED); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
         self.y -= h + bh + 8
-        if q.get("akilda"): self.akilda(q["akilda"])
+        if q.get("akilda"): self.kodla(q["akilda"])
         self.y -= 14
 
-    def akilda(self, text):
-        """Akılda kalsın kutusu: lacivert çerçeve, hedef simgesi, kodlama"""
-        segs = [("Akılda kalsın:", "LSB", NAVY)] + [(t, "LSB" if i % 2 else "LS", INK) for i, t in enumerate(re.split(r"\*\*", text)) if t]
-        ind = 18; L = self.lines(segs, 8.2, CW - ind - 8); hh = len(L) * 10.8 + 10
-        self.need(hh + 4); c = self.c; x = self.x(); y0 = self.y
-        c.setFillColorRGB(0.93, 0.95, 1.0); c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.1)
-        c.roundRect(x, y0 - hh, CW, hh, 4, stroke=1, fill=1)
-        cx, cy = x + 9, y0 - 11
-        for r, col in ((4.6, RED), (3.0, (1, 1, 1)), (1.5, RED)):
-            c.setFillColorRGB(*col); c.circle(cx, cy, r, stroke=0, fill=1)
-        self.y -= 5; sp = pdfmetrics.stringWidth(" ", "LS", 8.2)
-        for ln in L:
-            cx2 = x + ind
-            for w, f, col in ln:
-                c.setFillColorRGB(*col); cx2 = draw(c, cx2, self.y - 8.2, w, f, 8.2) + sp
+    def glue_lines(self, segs, size, width):
+        """kelime içi biçim değişimi (**M**utualizm) boşluksuz: (kelime, font, renk, öncesinde boşluk?)"""
+        toks = []; endws = False
+        for t, f, col in segs:
+            first = True
+            for m in re.finditer(r"\s*\S+", t):
+                w = m.group(); sp_ = w[:1].isspace() or (first and endws)
+                toks.append([w.strip(), f, col, sp_ if toks else False]); first = False
+            endws = t[-1:].isspace()
+        sp = pdfmetrics.stringWidth(" ", "LS", size); out, cur, cw = [], [], 0
+        for w, f, col, g in toks:
+            ww = tw(w, f, size) + (sp if (g and cur) else 0)
+            if cur and g and cw + ww > width: out.append(cur); cur, cw = [], 0; ww = tw(w, f, size)
+            cur.append((w, f, col, g and len(cur) > 0)); cw += ww
+        if cur: out.append(cur)
+        return out
+
+    def kodla(self, text, width=None, x=None):
+        """KODLA kutusu: açık mor zemin, kesikli mor çerçeve, ampul + 'KODLA · başlık', gövdede kodlu harfler kalın"""
+        t, b = (text.split("|", 1) + [""])[:2] if "|" in text else ("Akılda kalsın", text)
+        Wd = width or CW; x = self.x() if x is None else x
+        hseg = [(f"KODLA · {t}", "LSB", MOR)]
+        bseg = [(u, "LSB" if i % 2 else "LS", INK) for i, u in enumerate(re.split(r"\*\*", b)) if u]
+        HL = self.glue_lines(hseg, 8.4, Wd - 26); BL = self.glue_lines(bseg, 8.0, Wd - 14)
+        hh = len(HL) * 10.8 + len(BL) * 10.4 + 14
+        self.need(hh + 4); c = self.c; y0 = self.y
+        c.setFillColorRGB(*MORZ); c.setStrokeColorRGB(*MOR); c.setLineWidth(0.9); c.setDash(3, 2)
+        c.roundRect(x, y0 - hh, Wd, hh, 4, stroke=1, fill=1); c.setDash()
+        # ampul
+        bx, by = x + 11, y0 - 10.5
+        c.setFillColorRGB(*MOR); c.circle(bx, by + 1, 3.6, stroke=0, fill=1); c.rect(bx - 1.8, by - 5.2, 3.6, 2.6, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1); c.circle(bx - 1, by + 2, 1.0, stroke=0, fill=1)
+        self.y -= 4; sp = pdfmetrics.stringWidth(" ", "LS", 8.2)
+        for k, ln in enumerate(HL):
+            cx2 = x + 19
+            for w, f, col, g in ln: c.setFillColorRGB(*col); cx2 = draw(c, cx2 + (sp if g else 0), self.y - 8.4, w, f, 8.4)
             self.y -= 10.8
+        for ln in BL:
+            cx2 = x + 7
+            for w, f, col, g in ln: c.setFillColorRGB(*col); cx2 = draw(c, cx2 + (sp if g else 0), self.y - 8.0, w, f, 8.0)
+            self.y -= 10.4
         self.y = y0 - hh
+
+    def kartlar(self, qs):
+        """Son gece kodlama kartları: destenin tüm KODLA kutuları (tekrarsız), iki sütun"""
+        seen, cards = set(), []
+        for q in qs:
+            a = q.get("akilda")
+            if a and a not in seen: seen.add(a); cards.append(a)
+        if not cards: return
+        self.new_page(); c = self.c
+        c.setFillColorRGB(*MOR); draw(c, M, self.y - 16, "Son gece kodlama kartları", "LSB", 17)
+        c.setStrokeColorRGB(*MOR); c.setLineWidth(0.8); c.line(M, self.y - 24, W - M, self.y - 24)
+        self.y = self.top = self.y - 36
+        for a in cards: self.kodla(a); self.y -= 10
 
     def key_table(self, items, title):
         """cevap anahtarı: kırmızı başlık + 10 sütun tablo"""
@@ -208,6 +247,7 @@ def build(deck, ornek=None):
     i = 0
     for q in full:
         i += 1; k.stem(i, q); k.answer(q); k.ss(q)
+    k.kartlar(full)
     # 3) SS'siz sorular + anahtar + açıklamalar
     items = []
     if prac:
