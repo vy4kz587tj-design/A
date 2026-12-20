@@ -15,7 +15,8 @@ import slss, proto
 W, H = 595.276, 841.89
 M = 34; GAP = 18; CW = (W - 2 * M - GAP) / 2; TOP = H - 50; BOT = 40
 RED = (0.78, 0.07, 0.09); INK = (0.08, 0.08, 0.08); BLK = (0, 0, 0); GRAY = (0.45, 0.45, 0.45)
-NAVY = (0.10, 0.16, 0.42)
+NAVY = (0.08, 0.14, 0.45)
+DPI = 200  # slayt sayfaları ve SS aynı resmi kullanır (tek gömülür)
 
 class K:
     def __init__(self, path, ders, title):
@@ -96,17 +97,35 @@ class K:
         self.para(segs, 8.8, 11.5, keep=True)
         just = self.just(q)
         if just: self.para([(just, "LSBI", INK)], 8.2, 10.8)
+        for L, why in (q.get("x") or {}).items():
+            if L not in "ABCDE" or L == a: continue
+            o = q["o"]["ABCDE".index(L)]
+            self.para([(f"{L}) {o}:", "LSB", INK), (why, "LS", INK)], 7.6, 9.8, indent=10, lead=("•", "LSB", RED, 2))
+        if q.get("trap"):
+            t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
+            self.para([("Dikkat:", "LSB", RED), (t, "LS", INK)], 7.6, 9.8)
+        if q.get("akilda"):
+            self.para([("Akılda kalsın:", "LSB", NAVY), (q["akilda"], "LS", NAVY)], 7.6, 9.8)
         self.y -= 6
 
     def ss(self, q):
         try:
-            path, pg, ok = slss.full_mark(q["deck"], int(q["p"]), q.get("hl", ""), q["o"]["ABCDE".index(q["a"])], q["stem"])
+            path, pg, ok, fr, ar, pw, ph = slss.full_mark(q["deck"], int(q["p"]), q.get("hl", ""), q["o"]["ABCDE".index(q["a"])], q["stem"], DPI)
         except Exception as e:
             print("SS hata", q.get("p"), e); return
-        ir = ImageReader(path); iw, ih = ir.getSize(); w = CW; h = w * ih / iw; bh = 14
+        w = CW; h = w * ph / pw; bh = 14; k = w / pw
         self.need(h + bh + 4)
         c = self.c; x = self.x(); y = self.y
-        c.drawImage(ir, x, y - h, w, h)
+        c.drawImage(ImageReader(path), x, y - h, w, h)
+        if fr:  # lacivert kutu + lacivert ok (vektör)
+            X = lambda v: x + v * k; Y = lambda v: y - v * k
+            c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.3)
+            c.rect(X(fr[0]), Y(fr[3]), (fr[2] - fr[0]) * k, (fr[3] - fr[1]) * k)
+            (tx, ty), (hx, hy) = ar; d = 1 if hx > tx else -1; aw = 6.5
+            c.setLineWidth(2.2); c.line(X(tx), Y(ty), X(hx) - d * aw, Y(hy))
+            c.setFillColorRGB(*NAVY); pth = c.beginPath()
+            pth.moveTo(X(hx), Y(hy)); pth.lineTo(X(hx) - d * aw, Y(hy) + 3.6); pth.lineTo(X(hx) - d * aw, Y(hy) - 3.6); pth.close()
+            c.drawPath(pth, stroke=0, fill=1)
         c.setFillColorRGB(*RED); c.rect(x, y - h - bh, w, bh, stroke=0, fill=1)
         t = f"Slayt {pg}"; c.setFillColorRGB(1, 1, 1); draw(c, x + (w - tw(t, "LSB", 7.2)) / 2, y - h - bh + 4.5, t, "LSB", 7.2)
         c.setStrokeColorRGB(*RED); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
@@ -146,27 +165,28 @@ class K:
 def build(deck, ornek=None):
     ders, title = proto.DECKS[deck]
     qs = [q for q in proto.load([f"{deck}_part*.json", f"{deck}_bank*.json"]) if q["deck"] == deck]
-    full = sorted([q for q in qs if q.get("sec") != "practice"], key=lambda q: int(q.get("p", 0)))
-    prac = sorted([q for q in qs if q.get("sec") == "practice"], key=lambda q: int(q.get("p", 0)))
+    full = sorted(qs, key=lambda q: int(q.get("p", 0)))  # kullanıcı: her sorunun altında çözüm
+    prac = []
     nf, npr = len(full), len(prac)
     T = proto.U(title).replace(" VE ", " ve ")
-    name = f"{ders} - {title} - fosforlu alti cizili - {nf} soru (ss li, okla) - {npr} soru (cevap anahtari sonda).pdf"
+    name = f"{ders} - {title} - fosforlu alti cizili - {nf} soru (ss li, lacivert okla, cozumlu).pdf"
     out = os.path.join(slss.ROOT, "out", name)
+    global DPI
+    n0 = len(slss.words(deck)); DPI = 200 if n0 <= 60 else (170 if n0 <= 90 else 140)
     k = K(out, ders, T)
     # 1) slaytlar (yatay, fosforlu)
     n = len(slss.words(deck)); rng = [ornek] if ornek else range(1, n + 1)
     for p in rng:
-        dpi = 100 if n > 85 else (125 if n > 60 else 170)
-        path, pw, ph = slss.slide_full(deck, p, dpi)
+        path, pw, ph = slss.slide_full(deck, p, DPI)
         k.c.setPageSize((pw, ph)); k.c.drawImage(ImageReader(path), 0, 0, pw, ph); k.c.showPage()
     if ornek: full = [q for q in full if int(q.get("p", 0)) == ornek]; prac = [q for q in prac if int(q.get("p", 0)) == ornek]
     # 2) başlık + SS'li sorular
     k.page = 0; k.new_page(); c = k.c
     t = f"{proto.U(title)} – {len(full) + len(prac)} SORU"; c.setFillColorRGB(*RED)
     draw(c, (W - tw(t, "LSB", 15)) / 2, k.y - 14, t, "LSB", 15)
-    info = [f"1–{len(full)}: SS'li sorular – her sorunun altında doğru cevap, açıklama ve slaytın tam sayfası (fosforlu) var.",
-            "Cevabın geçtiği yer slaytta lacivert kutu ve lacivert okla gösterildi; bantta slayt numarası yazıyor.",
-            (f"{len(full) + 1}–{len(full) + len(prac)}: SS'siz sorular – cevap anahtarı ve açıklamalar en sonda." if prac else "")]
+    info = [f"1–{len(full)}: Her sorunun altında çözüm – doğru cevap, açıklama ve slaytın tam sayfası (fosforlu) var.",
+            "Cevabın geçtiği yer slaytta lacivert kutu ve lacivert okla gösterildi; bantta slayt numarası yazıyor. Yanlış şıkların neden yanlış olduğu da yazıldı.",
+            "Slayt altçizgileri (sesli okuma): kırmızı = özne/başlık · yeşil = nesne · bordo = tümleç · siyah = VURGU (yüklemden önceki öğe) · lacivert = yüklem"]
     yy = k.y - 30; c.setFillColorRGB(0.3, 0.3, 0.3)
     for s in info:
         if s: draw(c, (W - tw(s, "LS", 7.6)) / 2, yy, s, "LS", 7.6); yy -= 10

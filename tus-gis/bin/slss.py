@@ -26,11 +26,14 @@ def words(deck):
     if os.path.exists(key):
         _mem[deck] = json.load(open(key)); return _mem[deck]
     src = os.path.join(SLIDES, deck + ".pdf"); out = []
-    with pdfplumber.open(src) as pdf:
-        for pg in pdf.pages:
-            ws = [{"text": w["text"], "x0": w["x0"], "x1": w["x1"], "top": w["top"], "bottom": w["bottom"]}
-                  for w in pg.extract_words() if w["text"].strip()]
-            out.append([pg.width, pg.height, ws])
+    # pdftotext -bbox: pdfplumber bazı PDF'lerde her sayfaya tüm destenin kelimelerini veriyordu (k1_mb_konak1: 1438/sayfa)
+    import html as _h
+    xml = subprocess.run(["pdftotext", "-bbox", src, "-"], capture_output=True, text=True).stdout
+    for pgm in re.finditer(r'<page width="([\d.]+)" height="([\d.]+)">(.*?)</page>', xml, re.S):
+        ws = [{"text": _h.unescape(t), "x0": float(a), "top": float(b), "x1": float(c), "bottom": float(d)}
+              for a, b, c, d, t in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>', pgm.group(3))
+              if _h.unescape(t).strip()]
+        out.append([float(pgm.group(1)), float(pgm.group(2)), ws])
     if sum(len(p[2]) for p in out) < 20 * len(out):   # görsel slayt -> OCR
         out = _ocr(src, out)
     else:                                              # karışık deste: yalnız resim sayfalarını OCR'la
@@ -186,14 +189,91 @@ def _topic(segs, boxes):
                 blk.append(b); pool.remove(b); changed = True; break
     return blk
 
-UCOL4 = [(220, 20, 20), (20, 20, 20), (12, 25, 110), (140, 10, 35)]  # kırmızı, siyah, lacivert, bordo
+UCOL4 = [(220, 20, 20), (20, 20, 20), (12, 25, 110), (140, 10, 35), (0, 135, 45)]  # özne kırmızı, vurgu siyah, yüklem lacivert, tümleç bordo, nesne yeşil
 SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 
-def _roles4(g):
-    """satır kelimeleri -> 0..3 (kırmızı, siyah, mavi, yeşil) sırayla, kelime sınırında eşit parçalar"""
-    x0 = g[0]["x0"]; L = max(1e-6, g[-1]["x1"] - x0); h = max(w["bottom"] - w["top"] for w in g)
-    n = max(1, min(4, int(L / (4 * h)))) if len(g) > 1 else 1
-    return [min(n - 1, int(n * ((w["x0"] + w["x1"]) / 2 - x0) / L)) for w in g]
+_ZA = None; _ZC = {}
+def _za(w):
+    """zeyrek çözümlemesi (önbellekli): (tür, durum ekleri, kök)"""
+    global _ZA
+    if _ZA is None:
+        import logging, zeyrek; logging.disable(logging.WARNING); _ZA = zeyrek.MorphAnalyzer()
+    k = w.replace("I", "ı").replace("İ", "i").lower().strip(".,;:!?()[]\"'“”‘’…*•-–—/")
+    if k in _ZC: return _ZC[k]
+    r = ("", "", k)
+    try:
+        an = _ZA.analyze(k)
+        if an and an[0]:
+            f = an[0][0].formatted; pos = re.findall(r"\[[^:]+:([A-Za-z]+)", f); last = f.split("→")[-1]
+            r = (last.split(":")[1].split("+")[0] if ":" in last else (pos[0] if pos else ""), last, an[0][0].lemma)
+    except Exception: pass
+    _ZC[k] = r; return r
+
+CASE_T = (":Dat", ":Loc", ":Abl", ":Ins")
+POSTP = {"ile", "için", "gibi", "kadar", "göre", "rağmen", "sonra", "önce", "ait", "dolayı", "beraber", "birlikte", "karşı", "doğru", "değin", "boyunca"}
+AUXL = {"değil", "olmak", "etmek", "yapmak", "eylemek", "kılmak"}
+CONV = (":While", ":ByDoingSo", ":AfterDoingSo", ":When", ":SinceDoingSo", ":AsIf", ":WithoutHavingDoneSo", ":Adamantly")
+VERBISH = ("dır", "dir", "dur", "dür", "tır", "tir", "tur", "tür", "dırlar", "dirler")
+
+def _roles_gram(ws):
+    """dilbilgisi altçizgisi: kelime -> renk (0 özne, 1 vurgu, 2 yüklem, 3 tümleç, 4 nesne).
+    Yan cümleler . ; : ? ! ve madde işaretinde ayrılır; öbek baş kelimesinin durum ekine göre rol;
+    yüklemden hemen önceki öğe = sesli okumada vurgu (siyah)."""
+    seq = [w for w in sorted(ws, key=lambda w: (round(w["bottom"] / max(1.0, 0.6 * (w["bottom"] - w["top"]))), w["x0"]))
+           if w["text"].strip(".,;:!?()•-–—▪►▶ ")]
+    sizes = sorted(w["bottom"] - w["top"] for w in seq); body = sizes[len(sizes) // 2] if sizes else 10
+    out = {}; cl = []
+    def flush(cl):
+        if not cl: return
+        t_last = cl[-1]["text"].rstrip()
+        big = sum(w["bottom"] - w["top"] for w in cl) / len(cl) > 1.25 * body
+        if big or (t_last.endswith(":") and len(cl) <= 4) or len(cl) <= 2:
+            for w in cl: out[id(w)] = 0
+            return
+        A = [_za(w["text"]) for w in cl]
+        # yüklem: son kelime (+ yardımcı fiil / değil ise önceki kelime)
+        n = len(cl); yk = [n - 1]
+        if A[-1][2] in AUXL or cl[-1]["text"].lower().strip(".,;:!?") in ("değil", "değildir", "olur", "eder", "olabilir", "edilir"):
+            if n >= 2: yk = [n - 2, n - 1]
+        # öbekler (yüklemden öncesi)
+        ph, cur = [], []; dep = 0
+        for i in range(min(yk)):
+            cur.append(i); w = cl[i]["text"]; a = A[i]
+            dep += w.count("(") - w.count(")")
+            if dep > 0: continue  # parantez içi öbeği bölme
+            nxt = A[i + 1][1] if i + 1 < len(cl) else ""
+            ile_conj = A[i][2] == "ile" and ":Gen" in nxt
+            end = ((any(c in a[1] for c in CASE_T + (":Acc",)) or a[0] == "Postp" or (A[i][2] in POSTP and not ile_conj)
+                    or any(z in a[1] for z in CONV) or a[1] == "Adv" or w.rstrip().endswith(","))
+                   and ":Gen" not in a[1] and "(" not in (cl[i + 1]["text"][:1] if i + 1 < len(cl) else ""))
+            if end: ph.append(cur); cur = []
+        if cur: ph.append(cur)
+        roles = []
+        for k, P in enumerate(ph):
+            h = A[P[-1]][1]; hw = A[P[-1]][2]
+            if ":Acc" in h: r = 4
+            elif any(c in h for c in CASE_T + CONV) or h == "Adv" or A[P[-1]][0] == "Postp" or hw in POSTP: r = 3
+            elif k == 0: r = 0
+            else: r = 4 if k == len(ph) - 1 else 0
+            roles.append(r)
+        if ph and len(ph) >= 1 and not (len(ph) == 1 and roles[0] == 0): roles[-1] = 1  # vurgu: yüklemden önceki öğe
+        for P, r in zip(ph, roles):
+            for i in P: out[id(cl[i])] = r
+        for i in yk: out[id(cl[i])] = 2
+        for i, w in enumerate(cl):  # sayı+birim siyah vurgu
+            if re.search(r"\d", w["text"]) and i not in yk: out[id(w)] = 1
+    prev = None
+    for w in seq:
+        t = w["text"].strip()
+        newline = prev is not None and w["top"] > prev["bottom"] - 0.2 * (prev["bottom"] - prev["top"])
+        bullet = t[:1] in "•▪►▶➢✓-–" or re.match(r"^[a-eA-E1-9][\.\)]$", t)
+        if cl and (bullet or (newline and t[:1].isupper() and not prev["text"].rstrip().endswith((",", "ve", "ile")))):
+            flush(cl); cl = []
+        if bullet and len(t) <= 2: prev = w; continue
+        cl.append(w); prev = w
+        if t.endswith((".", ";", ":", "?", "!", "…")): flush(cl); cl = []
+    flush(cl)
+    return out
 
 def _line4(d, ws, s, keep=None):
     """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, kalın; renkler kelime sınırında
@@ -205,8 +285,9 @@ def _line4(d, ws, s, keep=None):
         # görsel satır = alt kenarı yakın kelimeler (sabit 4 pt kovası bir satırı ikiye bölüp çizgiyi kırıyordu)
         if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
         else: rows.append([w])
+    R = _roles_gram([w for g in rows for w in g])
     for g in rows:
-        g.sort(key=lambda w: w["x0"]); r = _roles4(g)
+        g.sort(key=lambda w: w["x0"]); r = [R.get(id(w), 1) for w in g]
         h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h))
         y = max(w["bottom"] for w in g) * s + wd / 2
         yakin = lambda j: g[j + 1]["x0"] - g[j]["x1"] < 6 * (g[j]["bottom"] - g[j]["top"])
@@ -229,7 +310,7 @@ def _bright(im, ov):
 def slide_full(deck, p, dpi=220):
     """tüm slayt: her satır sarı fosfor + kalın 4 renkli (kırmızı/siyah/mavi/yeşil) altçizgi -> (jpg, pw, ph)"""
     pw, ph, ws = words(deck)[p - 1]
-    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_f9.jpg")
+    out = os.path.join(SLF, f"{deck}_{p}_{dpi}_g3.jpg")
     if os.path.exists(out): return out, pw, ph
     base = out[:-4] + "_raw"
     subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
@@ -420,9 +501,10 @@ if __name__ == "__main__":
     import sys
     print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))
 
-def full_mark(deck, p, hl, ans="", stem="", dpi=120):
-    """klasik düzen SS: slaytın TAM sayfası (fosforlu + altçizgili), cevabın geçtiği cümle lacivert kutu + lacivert ok.
-    Bulunamazsa işaretsiz tam slayt."""
+def full_mark(deck, p, hl, ans="", stem="", dpi=200):
+    """klasik düzen SS: slaytın TAM sayfası (fosforlu + dilbilgisi altçizgili) + cevap geometrisi (pt, üst-sol köken):
+    (jpg, sayfa, işaret, (çerçeve x0,y0,x1,y1), (ok kuyruk, uç), pw, ph). Resim slayt başına tek (PDF küçük kalır);
+    lacivert kutu ve ok PDF'e vektör çizilir."""
     pages = words(deck)
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
@@ -432,28 +514,22 @@ def full_mark(deck, p, hl, ans="", stem="", dpi=120):
             if r != q and 1 <= r <= len(pages):
                 ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
                 if ch: q = r; break
-    key = hashlib.md5(f"FM|{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v2".encode()).hexdigest()[:14]
-    out = os.path.join(IMG, key + ".jpg")
-    if os.path.exists(out): return out, q, 1.0 if ch else 0.0
     path, pw, ph = slide_full(deck, q, dpi)
-    im = Image.open(path).convert("RGB"); s = im.width / pw; IW = im.width
-    if ch:
-        d = ImageDraw.Draw(im)
-        boxes = sorted(((min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
-                         max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in _rows(ch)), key=lambda b: (b[1], b[0]))
-        lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
-        x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
-        fx0, fy0, fx1, fy1 = x0 - 0.15 * lh, y0 - 0.12 * lh, x1 + 0.15 * lh, y1 + 0.25 * lh
-        d.rectangle([fx0, fy0, fx1, fy1], outline=NAVY, width=max(3, int(0.08 * lh), int(0.003 * IW)))
-        aw = max(5, int(0.2 * lh), int(0.006 * IW)); L = max(2.6 * lh, 0.08 * IW)
-        # ok: cevabı en çok taşıyan satıra
-        want = _tk(hl) | _tk(ans); rows = _rows(ch)
-        best = max(range(len(rows)), key=lambda i: len(_tk(" ".join(w["text"] for w in rows[i])) & want)) if want else 0
-        rb = sorted(((min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s, max(w["x1"] for w in g) * s,
-                      max(w["bottom"] for w in g) * s) for g in rows[best:best + 1]))[0]
-        yc = (rb[1] + rb[3]) / 2
-        if fx0 - L > 2: tip, tail = (fx0 - 2, yc), (fx0 - 2 - L, yc)      # soldan →
-        else: tip, tail = (fx1 + 2, yc), (min(IW - 2, fx1 + 2 + L), yc)  # yer yoksa sağdan ←
-        _arrow(d, tail, tip, aw)
-    im.save(out, "JPEG", quality=82, optimize=True)
-    return out, q, 1.0 if ch else 0.0
+    if not ch: return path, q, 0.0, None, None, pw, ph
+    rows = _rows(ch)
+    want = _tk(hl) | _tk(ans)
+    if want:  # kutu yalnız cevabı taşıyan satırlar (bitişik blok)
+        sc_ = [len(_tk(" ".join(w["text"] for w in g)) & want) for g in rows]
+        if max(sc_) > 0:
+            ix = [i for i, v in enumerate(sc_) if v > 0]; rows = rows[ix[0]:ix[-1] + 1]
+    boxes = sorted(((min(w["x0"] for w in g), min(w["top"] for w in g), max(w["x1"] for w in g), max(w["bottom"] for w in g)) for g in rows), key=lambda b: (b[1], b[0]))
+    lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
+    fr = (min(b[0] for b in boxes) - 0.15 * lh, min(b[1] for b in boxes) - 0.12 * lh,
+          max(b[2] for b in boxes) + 0.15 * lh, max(b[3] for b in boxes) + 0.25 * lh)
+    want = _tk(hl) | _tk(ans)
+    best = max(range(len(rows)), key=lambda i: len(_tk(" ".join(w["text"] for w in rows[i])) & want)) if want else 0
+    g = rows[best]; yc = (min(w["top"] for w in g) + max(w["bottom"] for w in g)) / 2
+    L = max(2.6 * lh, 0.08 * pw)
+    if fr[0] - L > 2: ar = ((fr[0] - 2 - L, yc), (fr[0] - 2, yc))
+    else: ar = ((min(pw - 2, fr[2] + 2 + L), yc), (fr[2] + 2, yc))
+    return path, q, 1.0, fr, ar, pw, ph
