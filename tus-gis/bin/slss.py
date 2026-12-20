@@ -419,3 +419,41 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
 if __name__ == "__main__":
     import sys
     print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))
+
+def full_mark(deck, p, hl, ans="", stem="", dpi=120):
+    """klasik düzen SS: slaytın TAM sayfası (fosforlu + altçizgili), cevabın geçtiği cümle lacivert kutu + lacivert ok.
+    Bulunamazsa işaretsiz tam slayt."""
+    pages = words(deck)
+    sc, q = locate(deck, p, hl) if hl else (0, p)
+    if sc < 0.6: q = p
+    ch = _anchor(pages[q - 1][2], hl if sc >= 0.6 else "", ans, stem)
+    if not ch and ans:
+        for r in (p, p - 1, p + 1):
+            if r != q and 1 <= r <= len(pages):
+                ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
+                if ch: q = r; break
+    key = hashlib.md5(f"FM|{deck}|{q}|{hl}|{ans}|{stem}|{dpi}|v2".encode()).hexdigest()[:14]
+    out = os.path.join(IMG, key + ".jpg")
+    if os.path.exists(out): return out, q, 1.0 if ch else 0.0
+    path, pw, ph = slide_full(deck, q, dpi)
+    im = Image.open(path).convert("RGB"); s = im.width / pw; IW = im.width
+    if ch:
+        d = ImageDraw.Draw(im)
+        boxes = sorted(((min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s,
+                         max(w["x1"] for w in g) * s, max(w["bottom"] for w in g) * s) for g in _rows(ch)), key=lambda b: (b[1], b[0]))
+        lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
+        x0 = min(b[0] for b in boxes); y0 = min(b[1] for b in boxes); x1 = max(b[2] for b in boxes); y1 = max(b[3] for b in boxes)
+        fx0, fy0, fx1, fy1 = x0 - 0.15 * lh, y0 - 0.12 * lh, x1 + 0.15 * lh, y1 + 0.25 * lh
+        d.rectangle([fx0, fy0, fx1, fy1], outline=NAVY, width=max(3, int(0.08 * lh), int(0.003 * IW)))
+        aw = max(5, int(0.2 * lh), int(0.006 * IW)); L = max(2.6 * lh, 0.08 * IW)
+        # ok: cevabı en çok taşıyan satıra
+        want = _tk(hl) | _tk(ans); rows = _rows(ch)
+        best = max(range(len(rows)), key=lambda i: len(_tk(" ".join(w["text"] for w in rows[i])) & want)) if want else 0
+        rb = sorted(((min(w["x0"] for w in g) * s, min(w["top"] for w in g) * s, max(w["x1"] for w in g) * s,
+                      max(w["bottom"] for w in g) * s) for g in rows[best:best + 1]))[0]
+        yc = (rb[1] + rb[3]) / 2
+        if fx0 - L > 2: tip, tail = (fx0 - 2, yc), (fx0 - 2 - L, yc)      # soldan →
+        else: tip, tail = (fx1 + 2, yc), (min(IW - 2, fx1 + 2 + L), yc)  # yer yoksa sağdan ←
+        _arrow(d, tail, tip, aw)
+    im.save(out, "JPEG", quality=82, optimize=True)
+    return out, q, 1.0 if ch else 0.0
