@@ -17,7 +17,6 @@ CW = (W - 2 * M - GAP) / 2
 TOP = H - 40; BOT = 34
 LW, LH, LM = 960.0, 540.0, 30.0
 
-PUA = re.compile(r"[\ue000-\uf8ff□▪►▶◦●■➢✓]\s*")
 RED = (0.78, 0.06, 0.18); CRIMSON = (0.78, 0.06, 0.18); NAVY = (0.10, 0.16, 0.42)
 INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
@@ -31,6 +30,7 @@ DECKS = {
  "an_karaciger": ("ANATOMİ", "Karaciğer ve Safra Kesesi Anatomisi"),
  "an_bagirsak": ("ANATOMİ", "Bağırsaklar Anatomisi"),
  "bk_karb": ("BİYOKİMYA", "Karbonhidrat Metabolizması"),
+ "bk_hemostaz": ("BİYOKİMYA", "Hemostaz"),
  "hi_tukpank": ("HİSTOLOJİ", "Tükürük Bezleri ve Pankreas Histolojisi"),
  "hi_sindirim": ("HİSTOLOJİ", "Sindirim Sistemi Histolojisi"),
  "hi_ozmide": ("HİSTOLOJİ", "Özefagus ve Mide Histolojisi"),
@@ -62,9 +62,6 @@ DECKS = {
  "mb_chlamydia": ("MİKROBİYOLOJİ", "Chlamydia ve Mycoplasma"),
  "mb_rickettsia": ("MİKROBİYOLOJİ", "Rickettsia ve Nocardia"),
  "mb_borrelia": ("MİKROBİYOLOJİ", "Borrelia ve Leptospira"),
- "mb_imm": ("MİKROBİYOLOJİ", "İmmünoloji (Arel çıkmışları)"),
- "mb_para": ("MİKROBİYOLOJİ", "Parazitoloji (Arel çıkmışları)"),
- "mb_viro": ("MİKROBİYOLOJİ", "Viroloji (Arel çıkmışları)"),
 }
 MB_ORDER = ["mb_ozet", "mb_enterik", "mb_salmonella", "mb_lab", "mb_anaerob_gn", "mb_kivrik", "mb_kucuk",
             "mb_nonferm", "mb_neisseria", "mb_anaerop", "mb_sporlu", "mb_chlamydia", "mb_rickettsia", "mb_borrelia"]
@@ -73,7 +70,7 @@ BOOKS = {k: (f"{k}", DECKS[k][1], [k], [f"{k}_part*.json", f"{k}_bank*.json"]) f
 BOOKS["mb"] = ("mikrobiyoloji", "GİS Mikrobiyolojisi (Hayati Hoca)", MB_ORDER, ["mb1_part*.json", "mb2_part*.json", "mb3_part*.json", "mb4_part*.json", "mb4a_part*.json", "mb4b_part*.json", "mb4c_part*.json", "mbA_part*.json", "mbB_part*.json", "mbC_part*.json"])
 
 for _k, _g in (("mb_ozet", "mbA"), ("mb_enterik", "mbB"), ("mb_salmonella", "mbC"), ("mb_neisseria", "mbN"), ("mb_sporlu", "mbS")):
-    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_part*.json", f"{_k}_bank*.json"])
+    BOOKS[_k] = (_k, DECKS[_k][1], [_k], [f"{_g}_part*.json", f"{_k}_bank*.json"])
 
 for _k in DECKS:
     if _k.startswith("mb_") and _k not in BOOKS:
@@ -143,8 +140,8 @@ class Book:
 
     @staticmethod
     def rich(text, base="LS", bold="LSB", color=INK, bcolor=None):
-        segs = []; text = PUA.sub("", text or "")   # slayt madde imleri (Wingdings özel alan) yazı tipinde □ çıkıyordu
-        for i, part in enumerate(re.split(r"\*\*", text)):
+        segs = []
+        for i, part in enumerate(re.split(r"\*\*", text or "")):
             if part: segs.append((part, bold if i % 2 else base, (bcolor or color) if i % 2 else color))
         return segs
 
@@ -162,7 +159,7 @@ class Book:
         """önce tüm ders slaytları: baştan sona sarı fosfor + 4 renk altçizgi (slayt no = PDF sayfa no)"""
         n = len(slss.words(deck)); c = self.c
         for p in range(1, n + 1):
-            _npg = len(slss.words(deck)); _dpi = 150 if _npg > 85 else (180 if _npg > 60 else 220)
+            _npg = len(slss.words(deck)); _dpi = 100 if _npg > 85 else (125 if _npg > 60 else 170)
             path, pw, ph = slss.slide_full(deck, p, _dpi)
             c.setPageSize((pw, ph)); c.drawImage(ImageReader(path), 0, 0, pw, ph)
             c.showPage()
@@ -267,16 +264,10 @@ class Book:
         c = self.c
         num = f"{n}."; ind = 26
         stem = [(q["stem"], "LSB", RED)]
-        fak = str(q.get("src", "")).startswith("Arel")
-        if q.get("src") and q.get("tag") != "slayt" and not fak: stem.append((f" ({q['src']})", "LS", GRAY))
-        h0 = self.para_h(stem, 8.6, 11, indent=ind) + (13 if fak else 0)
+        if q.get("src") and q.get("tag") != "slayt": stem.append((f" ({q['src']})", "LS", GRAY))
+        h0 = self.para_h(stem, 8.6, 11, indent=ind)
         self.need(h0 + 14 + 5 * 11 + (40 if full else 0))
         y0 = self.y
-        if fak:   # kullanıcı: çıkmış etiketi sorunun üzerinde yazsın
-            lab = U(q["src"]); lw_ = tw(lab, "LSB", 6.8) + 8
-            c.setFillColorRGB(*RED); c.roundRect(self.x() + ind - 2, self.y - 10.5, lw_, 10.5, 2, stroke=0, fill=1)
-            c.setFillColorRGB(1, 1, 1); draw(c, self.x() + ind + 2, self.y - 8, lab, "LSB", 6.8)
-            self.y -= 13
         c.setFillColorRGB(*RED); draw(c, self.x(), self.y - 8, num, "LSB", 8.6)
         self.para(stem, 8.6, 11, indent=ind, justify=False)
         # şıklar
@@ -295,10 +286,10 @@ class Book:
         c = self.c; a = q["a"]; ai = "ABCDE".index(a) if a in "ABCDE" else 0
         corr = q["o"][ai]; why = q.get("why", "")
         self.need(16); draw(c, self.x(), self.y - 9, f"Doğru cevap: {a}", "LSBI", 8.6); self.y -= 15
-        pre = [] if q.get("av") or slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
+        pre = [] if slss.fold(re.sub(r"\W", "", why))[:12] == slss.fold(re.sub(r"\W", "", corr))[:12] else [(corr.rstrip(".") + ": ", "LSB", INK)]
         self.para(pre + self.rich(why), 8.2, 10.6)
         self.y -= 3
-        for L, why in sorted((q.get("x") or {}).items()):
+        for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
             li = "ABCDE".index(L)
             if li >= len(q["o"]): continue
@@ -313,14 +304,12 @@ class Book:
         self.slide(q)
         # akılda kalsın
         if q.get("akilda"):
-            self.akilda(q["akilda"], slayt=not q.get("av") and str(q.get("p", "0")) not in ("", "0"))
+            self.akilda(q["akilda"])
         self.y -= 18
 
     def slide(self, q):
-        if not int(q.get("p") or 0): return   # slaytta emin yer yok → SS koyma (yanlış yer gösterme)
         try:
-            o = q.get("o") or []; ai = "ABCDE".index(q["a"]) if q.get("a") in list("ABCDE") else 0
-            path, pg, sc = slss.shot(q["deck"], int(q["p"]), q.get("hl", ""), ans=o[ai] if ai < len(o) else "", stem=q.get("stem", ""))
+            path, pg, sc = slss.shot(q["deck"], int(q["p"]), q.get("hl", ""))
         except Exception as e:
             print("SS hata:", q.get("deck"), q.get("p"), e); return
         iw = CW - 8; ir = ImageReader(path); w0, h0 = ir.getSize()
@@ -333,12 +322,11 @@ class Book:
         c.drawImage(ir, x, self.y - ih, iw2, ih)
         c.setStrokeColorRGB(0.8, 0.8, 0.8); c.setLineWidth(0.4); c.rect(x, self.y - ih, iw2, ih)
         self.y -= ih + 2
-        c.setFillColorRGB(*GRAY); yer = f"{DECKS[q['deck']][1]} slaytı s. {pg}" if getattr(self, "harici", False) else f"Bu PDF'te sayfa {pg}"
-        draw(c, x, self.y - 7, f"{yer} — cevabın geçtiği cümle kırmızı çerçevede, lacivert okla gösterildi" if sc else f"{yer} (ilgili slayt)", "LSI", 5.8)
+        c.setFillColorRGB(*GRAY); draw(c, x, self.y - 7, f"Bu PDF'te sayfa {pg} — cevabın geçtiği yer kırmızı okla gösterildi", "LSI", 5.8)
         self.y -= 14
 
-    def akilda(self, text, slayt=True):
-        segs = [("Akılda kalsın (slayttan): " if slayt else "Akılda kalsın: ", "LSB", NAVY)] + self.rich(text)
+    def akilda(self, text):
+        segs = [("Akılda kalsın (slayttan): ", "LSB", NAVY)] + self.rich(text)
         h = self.para_h(segs, 7.8, 10, indent=0, width=CW - 30) + 12
         self.need(h + 4)
         c = self.c; x = self.x() + 8; y0 = self.y
@@ -364,25 +352,17 @@ def load(globs):
     for q in qs:
         if len(q.get("o", [])) == 5 and q.get("a") in list("ABCDE") and q.get("deck") in DECKS and q.get("stem"):
             ok.append(q)
-    # tekrar ayıkla (aynı kök). Fakülte sorusu: aynı kökle farklı sınavda/farklı cevapla sorulmuş olabilir → sınav etiketiyle
-    # ayır; fakülte sorusuyla aynı köklü üretilmiş/banka sorusu atılır (gerçek sınav sorusu kalır).
-    kok = lambda q: slss.fold(re.sub(r"\W", "", q["stem"]))[:90]
-    fak = lambda q: str(q.get("src", "")).startswith("Arel")
-    arel_k = {kok(q) for q in ok if fak(q)}
+    # tekrar ayıkla (aynı kök)
     seen, out = set(), []
     for q in ok:
-        k = (kok(q), q.get("src")) if fak(q) else kok(q)
-        if k in seen or (not fak(q) and k in arel_k): continue
+        k = slss.fold(re.sub(r"\W", "", q["stem"]))[:90]
+        if k in seen: continue
         seen.add(k); out.append(q)
     return out
-
-BOOKS["arel"] = ("arel_cikmislar", "Arel Fakülte Çıkmışları (tümü)", list(DECKS), ["*_part*.json", "*_bank*.json"])
 
 def build(code):
     fname, title, decks, globs = BOOKS[code]
     qs = load(globs)
-    arel = code == "arel"
-    if arel: qs = [q for q in qs if str(q.get("src", "")).startswith("Arel")]
     full = {d: [q for q in qs if q["deck"] == d and q.get("sec") != "practice"] for d in decks}
     prac = {d: [q for q in qs if q["deck"] == d and q.get("sec") == "practice"] for d in decks}
     for d in decks: full[d].sort(key=lambda q: int(q.get("p", 0))); prac[d].sort(key=lambda q: int(q.get("p", 0)))
@@ -392,9 +372,8 @@ def build(code):
     out = os.path.join(ROOT, "out", f"SORU_{fname}.pdf")
     b = Book(out, head)
     for d in decks:
-        if not arel and os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
-    b.harici = arel
-    b.head = "AREL ÇIKMIŞ - SİNDİRİM SİSTEMİ - " if arel else f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
+        if os.path.exists(os.path.join(slss.SLIDES, d + ".pdf")): b.slides_section(d)
+    b.head = f"{U(ders)} - SİNDİRİM SİSTEMİ - "; b.head2 = U(title)
     b.new_page(); b.top_now = TOP; n = 0
     for d in decks:
         for q in full[d]:
