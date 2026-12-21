@@ -235,3 +235,10 @@ Drive klasörü 1uoi-2mAL2keljzY45xvFBFYFmJxGb2Qh: tüm slaytlar orada (UNLISTED
 Ajan talimatı: bin/AJAN.md. Gruplar: [mb_kucuk,mb_nonferm,mb_anaerop] [bk_protein,bk_lipit,mbB,mbC,mbA] [an_pankreas..an_bagirsak] [fz_*] [hi_*].
 Hedef her deste ≥170 full + ≥120 practice. Kesilirse: aynı gruplarla yeni ajan, AJAN.md'yi uygulasın (mevcutları sayıp eksiği yazar).
 Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrelia, mb_kivrik. Diğerleri derleniyor/ajan bekliyor.
+
+## 22.12.2026 (gece otomatik devam)
+- Mikrobiyoloji 5 deste: yayınevi dizgisiyle yeniden üretildi (551.6x777.6, lacivert bantlar, CEVAP rozeti, italik çözüm), sonlarına spot kartlar eklendi; checklist ve beyaz tahta güncel.
+- Yeni üreticiler: `bin/spot.py` (TUS Analiz tarzı spot kart, Shantell SemiBold), `bin/checklist.py` (küçük stajlar checklist, 312x709 pt).
+- `bin/tahta.py`: solda slaytlar, sağda soru sayfaları, iki pano #E3E2DD, her öğenin altında not boşluğu.
+- ANATOMİ k1_an_thorax bitti: 104 soru, chk sorunlu 0, A-E 21/20/21/21/21, uzun doğru şık 0. Slayt 21'in metin katmanı boş (görsel), oradan soru yok.
+- SIRADA: k1_an_kalp (167 slayt), k1_an_fetal (36), sonra arter1/2/3, ven, lenf. Ardından çıkmış/banka sorularından slaytta karşılığı olanların eklenmesi.
