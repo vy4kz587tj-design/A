@@ -12,10 +12,11 @@ from reportlab.pdfbase import pdfmetrics
 from tus import draw, tw
 import slss, proto, karikatur, kapak
 
-W, H = 595.276, 841.89
-M = 34; GAP = 18; CW = (W - 2 * M - GAP) / 2; TOP = H - 50; BOT = 40
+W, H = 551.6, 777.6                      # yayınevi soru kitabı boyutu
+M = 38; GAP = 22; CW = (W - 2 * M - GAP) / 2; TOP = H - 72; BOT = 52
 RED = (0.78, 0.07, 0.09); INK = (0.08, 0.08, 0.08); BLK = (0, 0, 0); GRAY = (0.45, 0.45, 0.45)
-NAVY = (0.08, 0.14, 0.45)
+NAVY = (0.11, 0.22, 0.45)
+LACI = (0.11, 0.22, 0.45)
 MOR = (0.42, 0.18, 0.62); MORZ = (0.955, 0.935, 1.0)  # KODLA kutusu (sarı slayttan ayrılsın)
 DPI = 200  # slayt sayfaları ve SS aynı resmi kullanır (tek gömülür)
 
@@ -33,11 +34,19 @@ class K:
         c = self.c
         if self.page: c.showPage()
         c.setPageSize((W, H)); self.page += 1; self.col = 0; self.y = self.top = TOP
-        c.setFillColorRGB(*INK); x = draw(c, M, H - 30, self.ders + " - ", "LSB", 9)
-        c.setFillColorRGB(*RED); draw(c, x, H - 30, self.title, "LSB", 9)
-        t = "Soru • Cevap • Slayttaki yeri"; c.setFillColorRGB(*GRAY); draw(c, W - M - tw(t, "LS", 7.5), H - 30, t, "LS", 7.5)
-        c.setStrokeColorRGB(*RED); c.setLineWidth(0.8); c.line(M, H - 36, W - M, H - 36)
-        n = str(self.page); c.setFillColorRGB(*BLK); draw(c, (W - tw(n, "LSB", 9)) / 2, 22, n, "LSB", 9)
+        sol = f"{self.title} Çalışma Soruları"; sag = self.ders
+        c.setFillColorRGB(*NAVY)
+        w1 = tw(sol, "LSB", 7.8) + 26; c.roundRect(M, H - 46, w1, 16, 8, stroke=0, fill=1)
+        w2 = tw(sag, "LSB", 7.8) + 26; c.roundRect(W - M - w2, H - 46, w2, 16, 8, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1)
+        draw(c, M + 13, H - 41.5, sol, "LSB", 7.8)
+        draw(c, W - M - w2 + 13, H - 41.5, sag, "LSB", 7.8)
+        c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.0); c.line(M, H - 54, W - M, H - 54)
+        c.setLineWidth(0.6); c.line(W / 2, H - 60, W / 2, BOT - 12)          # sütun ayracı
+        c.line(M, BOT - 20, W - M, BOT - 20)
+        n = str(self.page)
+        c.setFillColorRGB(*NAVY); c.circle(W / 2, BOT - 20, 9, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1); draw(c, W / 2 - tw(n, "LSB", 8) / 2, BOT - 23, n, "LSB", 8)
     def x(self): return M + self.col * (CW + GAP)
     def need(self, h):
         if self.y - h < BOT:
@@ -79,14 +88,14 @@ class K:
         self.y -= hh + 14
 
     def stem(self, n, q):
-        st = [(q["stem"], "LSB", RED)]
-        ind = max(13, tw(f"{n}.", "LSB", 8.9) + 4)
-        self.need(self.h(st, 8.9, 11.5, ind) + 5 * 12.5 + 10)
-        self.para(st, 8.9, 11.5, indent=ind, lead=(f"{n}.", "LSB", RED, 0))
-        self.y -= 3
+        st = [(q["stem"], "LSB", BLK)]
+        ind = max(15, tw(f"{n}.", "LSB", 9.2) + 6)
+        self.need(self.h(st, 9.2, 11.8, ind) + 5 * 12.4 + 12)
+        self.para(st, 9.2, 11.8, indent=ind, lead=(f"{n}.", "LSB", BLK, 0))
+        self.y -= 4
         for i, o in enumerate(q["o"][:5]):
-            self.para([(o, "LS", RED)], 8.5, 12.5, indent=ind + 15, lead=(f"{'ABCDE'[i]})", "LSB", RED, ind + 2))
-        self.y -= 6
+            self.para([(o, "LS", BLK)], 9.0, 12.4, indent=ind + 16, lead=(f"{'ABCDE'[i]})", "LS", BLK, ind + 2))
+        self.y -= 8
 
     @staticmethod
     def etiket(q):
@@ -103,19 +112,30 @@ class K:
         return w if len(w) >= len(h) else h
 
     def answer(self, q):
-        a = q["a"]; corr = q["o"]["ABCDE".index(a)]
-        segs = [("Doğru cevap:", "LSBI", BLK), (f"{a})", "LSBI", RED), (corr, "LSBI", BLK), (self.etiket(q), "LS", GRAY)]
-        self.para(segs, 8.8, 11.5, keep=True)
+        a = q["a"]
         just = liste(self.just(q))
-        if just: self.para([(just, "LSBI", INK)], 8.2, 10.8)
+        if just: self.para([(just, "LSI", INK)], 8.6, 11.2, indent=6, keep=True)
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
             o = q["o"]["ABCDE".index(L)]
-            self.para([(f"{L}) {o}:", "LSB", INK), (why, "LS", INK)], 7.6, 9.8, indent=10, lead=("•", "LSB", RED, 2))
+            self.para([(f"{L}) {o}:", "LSBI", INK), (why, "LSI", INK)], 7.8, 10.2, indent=12, lead=("•", "LSB", NAVY, 3))
         if q.get("trap"):
             t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
-            self.para([("Dikkat:", "LSB", RED), (t, "LS", INK)], 7.6, 9.8)
-        self.y -= 6
+            self.para([("Dikkat:", "LSBI", NAVY), (t, "LSI", INK)], 7.8, 10.2, indent=6)
+        self.y -= 4
+        self.cevap_rozet(a, self.etiket(q))
+
+    def cevap_rozet(self, a, et=""):
+        """yayınevi tarzı 'CEVAP (X)' rozeti, sütunun sağına yaslı"""
+        c = self.c; rw, rh = 58, 15; self.need(rh + 8)
+        x = self.x() + CW - rw; y = self.y - rh
+        c.setFillColorRGB(*NAVY); c.roundRect(x, y, rw, rh, 7.5, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1); draw(c, x + 9, y + 4.4, "CEVAP", "LSB", 7.4)
+        c.circle(x + rw - 11, y + rh / 2, 6.2, stroke=0, fill=1)
+        c.setFillColorRGB(*NAVY); draw(c, x + rw - 11 - tw(a, "LSB", 7.6) / 2, y + rh / 2 - 2.6, a, "LSB", 7.6)
+        if et:
+            c.setFillColorRGB(*GRAY); draw(c, self.x(), y + 4.4, et, "LS", 6.8)
+        self.y -= rh + 8
 
     def ss(self, q):
         try:
@@ -135,9 +155,10 @@ class K:
             c.setFillColorRGB(*NAVY); pth = c.beginPath()
             pth.moveTo(X(hx), Y(hy)); pth.lineTo(X(hx) - d * aw, Y(hy) + 3.6); pth.lineTo(X(hx) - d * aw, Y(hy) - 3.6); pth.close()
             c.drawPath(pth, stroke=0, fill=1)
-        c.setFillColorRGB(*RED); c.rect(x, y - h - bh, w, bh, stroke=0, fill=1)
-        t = f"Slayt {pg}"; c.setFillColorRGB(1, 1, 1); draw(c, x + (w - tw(t, "LSB", 7.2)) / 2, y - h - bh + 4.5, t, "LSB", 7.2)
-        c.setStrokeColorRGB(*RED); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
+        t = f"Slayt {pg}"; tw_ = tw(t, "LSB", 7.2) + 24
+        c.setFillColorRGB(*NAVY); c.roundRect(x + 6, y - h - bh + 2, tw_, bh - 3, 5.5, stroke=0, fill=1)
+        c.setFillColorRGB(1, 1, 1); draw(c, x + 18, y - h - bh + 5.8, t, "LSB", 7.2)
+        c.setStrokeColorRGB(*NAVY); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
         self.y -= h + bh + 8
         if q.get("akilda"): self.kodla(q["akilda"])
         self.ayrac()
