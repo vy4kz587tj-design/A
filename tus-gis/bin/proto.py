@@ -23,7 +23,9 @@ TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
 DECKS = {
  "k1_an_thorax": ("ANATOMİ", "Thorax Duvarı ve Anatomisi"),
- "k1_an_kalp": ("ANATOMİ", "Kalbin Yapısı, Pericardium ve Koroner Dolaşım"),
+ "k1_an_kalp": ("ANATOMİ", "Kalbin Yeri, Duvarı ve Pericardium"),
+ "k1_an_kalp2": ("ANATOMİ", "Kalbin Dış Yüzü ve Boşlukları"),
+ "k1_an_kalp3": ("ANATOMİ", "Kalp Kapakları, İletim Sistemi ve Koroner Dolaşım"),
  "k1_an_fetal": ("ANATOMİ", "Fetal Dolaşım ve Konjenital Kalp Anomalileri"),
  "k1_an_arter1": ("ANATOMİ", "Arterler I"),
  "k1_an_arter2": ("ANATOMİ", "Arterler II"),

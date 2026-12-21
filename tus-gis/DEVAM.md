@@ -242,3 +242,22 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - `bin/tahta.py`: solda slaytlar, sağda soru sayfaları, iki pano #E3E2DD, her öğenin altında not boşluğu.
 - ANATOMİ k1_an_thorax bitti: 104 soru, chk sorunlu 0, A-E 21/20/21/21/21, uzun doğru şık 0. Slayt 21'in metin katmanı boş (görsel), oradan soru yok.
 - SIRADA: k1_an_kalp (167 slayt), k1_an_fetal (36), sonra arter1/2/3, ven, lenf. Ardından çıkmış/banka sorularından slaytta karşılığı olanların eklenmesi.
+
+## 21.12.2026 (gece otomatik devam)
+- ANATOMİ kalp destesi 167 slayt → üçe bölündü (tek PDF 300+ sayfa ve 80 MB olurdu):
+  `k1_an_kalp` 123 soru (slayt 1-45 + pericardium), `k1_an_kalp2` 101 (46-104), `k1_an_kalp3` 94 (105-167).
+  Üçü de aynı slayt PDF'ini paylaşır (`slides/k1_an_kalp*.pdf` hardlink, txt ve slwords kopya → OCR tekrarı yok).
+- `k1_an_fetal` 74 soru. Dört destede de chk_proto sorunlu 0, A-E dengeli, uzun doğru şık 0.
+- Yeni `bin/sikis.py`: reportlab resimleri ASCII85Decode+DCTDecode ile gömüyor (%25 şişme) → binary DCTDecode'a
+  çevirip JPEG'i yeniden kodluyor, çözünürlük aynı kalıyor. Kalp PDF'leri 81.0 → 48.3 MB. `gs` kurulu değil.
+  Kullanım: `python3 -I bin/sikis.py <pdf> [kalite] [hedef_MB]` (kalite yoksa 80,72,64,56,48 sırayla denenir).
+- 16 dosya gönderildi (her deste: soru kitabı spotlu + beyaz tahta + spot kartlar + checklist), hepsi <60 MB.
+- Slayt hataları (o noktalardan soru sorulmadı): slayt 56 facies sternocostalis'in büyük bölümünü sol ventriküle,
+  slayt 78 ve 127'deki TUS sorusu sağ ventriküle veriyor; slayt 95 başlığı "Atrium dextrum iç yüzü" ama içerik sol atrium.
+- Çıkmış/banka havuzu (`bin/banka_deste.py --say`): kalp/fetal/thorax için 33 aday, elle incelendi → kullanılmadı.
+  Kaynak OCR'ı bozuk (şıklar birbirine karışmış, boş şıklar) ve eşleşenlerin çoğu konu dışı (B lenfosit, VLDL, teres minor).
+- SIRADA: k1_an_arter1/2/3, k1_an_ven, k1_an_lenf. Slaytları Drive'da kullanıcının klasöründe ama ANONİM İNDİRİLEMİYOR
+  (accounts.google.com sign-in HTML dönüyor, ~920 KB): Arterler-1 `1vu1_6hXerPqhgd72OrrAJaDB3743qdUA`,
+  Arterler2 `1CKzSlsxCd3pDJBGMDjA6UxoKsdkRxGaf`, Aeterler3 `1eFkYPdZWWFppxfsylpAXteJL39kjT0uD`,
+  venler `1lEbPok2udGJxr-rFfH1XBlDzuTeXRmPq`, lenf `1SLGcSHzXwzpFq6UZS5CDLkD3ypOshwIT`.
+  Çözüm: kullanıcı dosyaları sohbete yüklesin ya da linki "bağlantıya sahip herkes" yapsın; sonra normal akış.
