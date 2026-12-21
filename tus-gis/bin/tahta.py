@@ -89,7 +89,7 @@ def kur(deste, sut=SUT):
     c = rcanvas.Canvas(yol, pagesize=(W, H))
     c.setPageCompression(1)
     c.setFillColorRGB(*ZEMIN); c.rect(0, 0, W, H, fill=1, stroke=0)
-    c.setFillColorRGB(*BEYAZ); c.rect(xSol, H - KEN - hSol, wSol, hSol, fill=1, stroke=0)
+    c.setFillColorRGB(*GRI); c.rect(xSol, H - KEN - hSol, wSol, hSol, fill=1, stroke=0)
     if Q:
         c.setFillColorRGB(*GRI); c.rect(xSag, H - KEN - hSag, wSag, hSag, fill=1, stroke=0)
 
