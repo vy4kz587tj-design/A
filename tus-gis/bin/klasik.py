@@ -175,6 +175,7 @@ class K:
         Wd = width or CW; x0 = x
         hseg = [(f"KODLA · {t}", "LSB", MOR)]
         if " · " in b: b = "• " + b.replace(" · ", "\n• ")
+        b = re.sub(r"• (?=(?:\*\*)?\d{1,2}\. )", "", b)   # numaralı maddeye ayrıca nokta koyma
         b = liste(b)
         bseg = [(u, "LSB" if i % 2 else "LS", INK) for i, u in enumerate(re.split(r"\*\*", b)) if u]
         HL = self.glue_lines(hseg, 8.4, Wd - 26); BL = self.glue_lines(bseg, 8.0, Wd - 14)
