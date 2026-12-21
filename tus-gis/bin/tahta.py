@@ -10,7 +10,9 @@ import proto as P
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(KOK, "bin", "font")
-ZEMIN = (255, 255, 255)          # beyaz tahta
+ZEMIN = (232, 231, 226)          # pano (acik gri)
+CANVAS = (46, 46, 46)            # dis zemin (koyu gri)
+NOKTA = (78, 78, 78)             # nokta izgara
 MAVI = (28, 48, 168)
 KIRMIZI = (200, 25, 30)
 MOR = (110, 40, 150)
@@ -110,13 +112,19 @@ def kur(deste, sut=6):
         notyuk = max((sum(52 if t == "B" else 46 for t, _ in s) for _, _, s in g), default=0)
         satir_yuk.append((res, notyuk + 30))
 
-    W = BOS + sut * (SG + BOS)
-    H = UST + sum(a + b + BOS for a, b in satir_yuk) + BOS
-    im = Image.new("RGB", (W, H), ZEMIN)
+    PW = BOS + sut * (SG + BOS)
+    PH = UST + sum(a + b + BOS for a, b in satir_yuk) + BOS
+    KEN = 150                                  # pano ile dis zemin arasi
+    W, H = PW + 2 * KEN, PH + 2 * KEN
+    im = Image.new("RGB", (W, H), CANVAS)
     d = ImageDraw.Draw(im)
-    d.text((BOS, 60), f"{ders} – {konu}", font=fbaslik, fill=(40, 40, 40))
+    for yy in range(0, H, 60):                 # nokta izgara
+        for xx in range(0, W, 60):
+            d.ellipse([xx, yy, xx + 4, yy + 4], fill=NOKTA)
+    d.rectangle([KEN, KEN, KEN + PW, KEN + PH], fill=ZEMIN)
+    d.text((KEN + BOS, KEN + 60), f"{ders} – {konu}", font=fbaslik, fill=(40, 40, 40))
 
-    y = UST
+    y = KEN + UST
     for r in range(satir_sayisi):
         res, nyuk = satir_yuk[r]
         for c in range(sut):
@@ -124,7 +132,7 @@ def kur(deste, sut=6):
             if k >= len(hucre):
                 break
             p, yuk, sat = hucre[k]
-            x = BOS + c * (SG + BOS)
+            x = KEN + BOS + c * (SG + BOS)
             s = Image.open(p).convert("RGB").resize((SG, yuk), Image.LANCZOS)
             im.paste(s, (x, y))
             d.rectangle([x, y, x + SG, y + yuk], outline=(150, 150, 150), width=2)
