@@ -19,6 +19,12 @@ NAVY = (0.08, 0.14, 0.45)
 MOR = (0.42, 0.18, 0.62); MORZ = (0.955, 0.935, 1.0)  # KODLA kutusu (sarı slayttan ayrılsın)
 DPI = 200  # slayt sayfaları ve SS aynı resmi kullanır (tek gömülür)
 
+NUM = re.compile(r"[ \t]*[,;]?[ \t]+(?=(?:\*\*)?(?:\d{1,2}[.)]|\d\.\d)(?:\*\*)?\s+(?:\*\*)?[A-ZÇĞİÖŞÜ])")
+def liste(t):
+    """numaralı maddeleri (1. … 2. …) alt alta yaz"""
+    return NUM.sub("\n", t) if len(NUM.findall(t)) >= 2 else t
+
+
 class K:
     def __init__(self, path, ders, title):
         self.c = canvas.Canvas(path, pagesize=(W, H)); self.ders = ders; self.title = title
@@ -100,7 +106,7 @@ class K:
         a = q["a"]; corr = q["o"]["ABCDE".index(a)]
         segs = [("Doğru cevap:", "LSBI", BLK), (f"{a})", "LSBI", RED), (corr, "LSBI", BLK), (self.etiket(q), "LS", GRAY)]
         self.para(segs, 8.8, 11.5, keep=True)
-        just = self.just(q)
+        just = liste(self.just(q))
         if just: self.para([(just, "LSBI", INK)], 8.2, 10.8)
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
@@ -134,19 +140,29 @@ class K:
         c.setStrokeColorRGB(*RED); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
         self.y -= h + bh + 8
         if q.get("akilda"): self.kodla(q["akilda"])
-        self.y -= 14
+        self.ayrac()
+
+    def ayrac(self):
+        """sorular arası boşluk + ince kesikli çizgi"""
+        self.y -= 13
+        if self.y - 40 > BOT:
+            c = self.c; c.setStrokeColorRGB(.72, .72, .72); c.setLineWidth(.6); c.setDash(2, 2)
+            c.line(self.x() + 18, self.y, self.x() + CW - 18, self.y); c.setDash()
+        self.y -= 23
 
     def glue_lines(self, segs, size, width):
         """kelime içi biçim değişimi (**M**utualizm) boşluksuz: (kelime, font, renk, öncesinde boşluk?)"""
-        toks = []; endws = False
+        toks = []; endws = endnl = False
         for t, f, col in segs:
             first = True
             for m in re.finditer(r"\s*\S+", t):
                 w = m.group(); sp_ = w[:1].isspace() or (first and endws)
-                toks.append([w.strip(), f, col, sp_ if toks else False]); first = False
-            endws = t[-1:].isspace()
+                br = "\n" in w[:len(w) - len(w.lstrip())] or (first and endnl)
+                toks.append([w.strip(), f, col, sp_ if toks else False, br]); first = False
+            endws = t[-1:].isspace(); endnl = t.rstrip(" \t")[-1:] == "\n" or (endnl and not t.strip())
         sp = pdfmetrics.stringWidth(" ", "LS", size); out, cur, cw = [], [], 0
-        for w, f, col, g in toks:
+        for w, f, col, g, br in toks:
+            if br and cur: out.append(cur); cur, cw = [], 0
             ww = tw(w, f, size) + (sp if (g and cur) else 0)
             if cur and g and cw + ww > width: out.append(cur); cur, cw = [], 0; ww = tw(w, f, size)
             cur.append((w, f, col, g and len(cur) > 0)); cw += ww
@@ -156,12 +172,15 @@ class K:
     def kodla(self, text, width=None, x=None):
         """KODLA kutusu: açık mor zemin, kesikli mor çerçeve, ampul + 'KODLA · başlık', gövdede kodlu harfler kalın"""
         t, b = (text.split("|", 1) + [""])[:2] if "|" in text else ("Akılda kalsın", text)
-        Wd = width or CW; x = self.x() if x is None else x
+        Wd = width or CW; x0 = x
         hseg = [(f"KODLA · {t}", "LSB", MOR)]
+        if " · " in b: b = "• " + b.replace(" · ", "\n• ")
+        b = liste(b)
         bseg = [(u, "LSB" if i % 2 else "LS", INK) for i, u in enumerate(re.split(r"\*\*", b)) if u]
         HL = self.glue_lines(hseg, 8.4, Wd - 26); BL = self.glue_lines(bseg, 8.0, Wd - 14)
         hh = len(HL) * 10.8 + len(BL) * 10.4 + 14
         self.need(hh + 4); c = self.c; y0 = self.y
+        x = self.x() if x0 is None else x0  # sütun/sayfa değiştiyse yeni sütun
         c.setFillColorRGB(*MORZ); c.setStrokeColorRGB(*MOR); c.setLineWidth(0.9); c.setDash(3, 2)
         c.roundRect(x, y0 - hh, Wd, hh, 4, stroke=1, fill=1); c.setDash()
         # ampul
