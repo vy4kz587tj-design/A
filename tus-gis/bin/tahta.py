@@ -7,6 +7,7 @@ import os, re, sys, json, glob, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont
 import proto as P
+import slss
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(KOK, "bin", "font")
@@ -72,16 +73,12 @@ def sar(d, s, f, gen):
 def kur(deste, sut=6):
     pdf = os.path.join(KOK, "slides", f"{deste}.pdf")
     ders, konu = P.DECKS[deste]
-    tmp = os.path.join(KOK, "idx", "tahta", deste)
-    os.makedirs(tmp, exist_ok=True)
-    if not glob.glob(os.path.join(tmp, "s-*.png")):
-        subprocess.run(["pdftoppm", "-r", str(DPI), "-png", pdf, os.path.join(tmp, "s")], check=True)
-    sayfalar = sorted(glob.glob(os.path.join(tmp, "s-*.png")),
-                      key=lambda p: int(re.search(r"s-(\d+)", p).group(1)))
+    n = len(slss.words(deste))
+    sayfalar = [slss.slide_full(deste, i, DPI)[0] for i in range(1, n + 1)]   # fosforlu + altı çizili
     nt = notlar(deste)
 
     SG = 1000                                   # hücre genişliği (slayt)
-    BOS, UST = 70, 230                          # hücreler arası boşluk, başlık payı
+    BOS, UST = 130, 300                          # hücreler arası boşluk, başlık payı
     LS = "/usr/share/fonts/truetype/liberation/"
     fb = ImageFont.truetype(LS + "LiberationSans-Bold.ttf", 38)    # not başlığı
     fn = ImageFont.truetype(LS + "LiberationSans-Regular.ttf", 34)  # not satırı
@@ -110,17 +107,14 @@ def kur(deste, sut=6):
         g = hucre[r * sut:(r + 1) * sut]
         res = max(h for _, h, _ in g)
         notyuk = max((sum(52 if t == "B" else 46 for t, _ in s) for _, _, s in g), default=0)
-        satir_yuk.append((res, notyuk + 30))
+        satir_yuk.append((res, notyuk + 110))
 
     PW = BOS + sut * (SG + BOS)
     PH = UST + sum(a + b + BOS for a, b in satir_yuk) + BOS
-    KEN = 150                                  # pano ile dis zemin arasi
+    KEN = 230                                  # pano ile dis zemin arasi
     W, H = PW + 2 * KEN, PH + 2 * KEN
     im = Image.new("RGB", (W, H), CANVAS)
     d = ImageDraw.Draw(im)
-    for yy in range(0, H, 60):                 # nokta izgara
-        for xx in range(0, W, 60):
-            d.ellipse([xx, yy, xx + 4, yy + 4], fill=NOKTA)
     d.rectangle([KEN, KEN, KEN + PW, KEN + PH], fill=ZEMIN)
     d.text((KEN + BOS, KEN + 60), f"{ders} – {konu}", font=fbaslik, fill=(40, 40, 40))
 
