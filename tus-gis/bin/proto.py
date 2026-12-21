@@ -22,6 +22,14 @@ INK = (0.08, 0.08, 0.08); GRAY = (0.42, 0.42, 0.42); PINK = (0.98, 0.86, 0.87)
 TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
 DECKS = {
+ "k1_an_thorax": ("ANATOMİ", "Thorax Duvarı ve Anatomisi"),
+ "k1_an_kalp": ("ANATOMİ", "Kalbin Yapısı, Pericardium ve Koroner Dolaşım"),
+ "k1_an_fetal": ("ANATOMİ", "Fetal Dolaşım ve Konjenital Kalp Anomalileri"),
+ "k1_an_arter1": ("ANATOMİ", "Arterler I"),
+ "k1_an_arter2": ("ANATOMİ", "Arterler II"),
+ "k1_an_arter3": ("ANATOMİ", "Arterler III"),
+ "k1_an_ven": ("ANATOMİ", "Venler"),
+ "k1_an_lenf": ("ANATOMİ", "Lenfatik Dolaşım"),
  "an_agiz": ("ANATOMİ", "Ağız ve Tükürük Bezleri Anatomisi"),
  "an_dil": ("ANATOMİ", "Dil ve Diş Anatomisi"),
  "an_pharynx": ("ANATOMİ", "Pharynx ve Oesophagus Anatomisi"),
