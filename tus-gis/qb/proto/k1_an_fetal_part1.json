@@ -62,19 +62,19 @@
   "stem": "Plasentada temizlenen kanı fetüse getiren damar hangisidir?",
   "o": [
    "A. umbilicalis",
+   "V. umbilicalis",
    "Aorta descendens",
    "V. porta hepatis",
-   "V. umbilicalis",
    "V. cava superior"
   ],
   "why": "Plasentadaki fetal kan v. umbilicalis ile fetüse gelir; temiz kan taşır.",
   "bolum": "Göbek kordonu ve umbilikal damarlar",
   "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Yönü terstir; kirli kanı fetüsten plasentaya götürür.",
-   "B": "Oksijen ve besini azalmış kanı alt extremite, karın ve pelvise götürür.",
-   "C": "İçinde venöz kan vardır ve karaciğere açılır.",
+   "C": "Oksijen ve besini azalmış kanı alt extremite, karın ve pelvise götürür.",
+   "D": "İçinde venöz kan vardır ve karaciğere açılır.",
    "E": "Fetüsün kirli kanını sağ atriuma getirir."
   }
  },
@@ -88,20 +88,20 @@
   "stem": "Intrauterin hayatta iki adet olan v. umbilicalis'lerin sonraki durumu hangisidir?",
   "o": [
    "İkisi birleşip tek ven olur",
-   "Sağdaki kaybolur, soldaki kalır",
    "İkisi de doğuma kadar açık kalır",
    "İkisi de doğumdan önce kapanır",
-   "Soldaki kaybolur, sağdaki kalır"
+   "Soldaki kaybolur, sağdaki kalır",
+   "Sağdaki kaybolur, soldaki kalır"
   ],
   "why": "Bu ven intrauterin hayatta 2 adettir; sağ taraftaki kaybolur, sol v. umbilicalis kalır.",
   "bolum": "Göbek kordonu ve umbilikal damarlar",
   "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Birleşme yoktur, biri tamamen kaybolur.",
-   "C": "Biri daha intrauterin dönemde kaybolur.",
-   "D": "Sol ven açık kalır ve doğumdan 2-5 gün sonra kapanır.",
-   "E": "Taraflar terstir; kalan sol v. umbilicalis'tir."
+   "B": "Biri daha intrauterin dönemde kaybolur.",
+   "C": "Sol ven açık kalır ve doğumdan 2-5 gün sonra kapanır.",
+   "D": "Taraflar terstir; kalan sol v. umbilicalis'tir."
   }
  },
  {
@@ -1098,6 +1098,33 @@
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 21,
+  "hl": "lig. umbilicale mediale’yi oluştururlar",
+  "tag": "fakulte",
+  "src": "2023-24 Kurul 1, S5",
+  "stem": "Doğumdan sonra a. umbilicalis'lerin kapanması sonucu oluşan yapı aşağıdakilerden hangisidir?",
+  "o": [
+   "Lig. umbilicale mediale",
+   "Lig. arteriosum",
+   "Lig. venosum",
+   "Lig. teres hepatis",
+   "Lig. arcuatum"
+  ],
+  "why": "Arterin göbekten a. vesicalis superior'a kadar olan bölümü kapanır; lig. umbilicale mediale'yi oluşturur.",
+  "trap": "Arter → lig. umbilicale MEDIALE, ven → lig. TERES hepatis.",
+  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
+  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "a": "A",
+  "x": {
+   "B": "Kapanan ductus arteriosus'un yerinde kalan bağdır.",
+   "C": "Ductus venosus'un kapanmasıyla oluşur.",
+   "D": "V. umbilicalis'in kapanmasıyla oluşur.",
+   "E": "Fetal damarların kapanmasıyla oluşan bir bağ değildir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 21,
   "hl": "Geri kalan bölümü açık kalır",
   "tag": "slayt",
   "src": "Komite slaytı",
@@ -1144,6 +1171,85 @@
    "C": "İkisi de ductus arteriosus'a aittir.",
    "D": "İkisi de a. umbilicalis'e aittir.",
    "E": "Yapı doğru, süre ductus arteriosus'a aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 22,
+  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis’i oluşturur",
+  "tag": "fakulte",
+  "src": "2023-24 Bütünleme, S62",
+  "stem": "Doğumdan sonra v. umbilicalis'lerin kapanması sonucu oluşan yapı aşağıdakilerden hangisidir?",
+  "o": [
+   "Lig. umbilicale mediale",
+   "Lig. arteriosum",
+   "Lig. venosum",
+   "Lig. teres hepatis",
+   "Lig. arcuatum"
+  ],
+  "why": "V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis'i oluşturur.",
+  "trap": "Aynı bilgi üç sınavda soruldu: 2022-23 Final, 2023-24 Bütünleme, 2024-25 Kurul 1.",
+  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
+  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "a": "D",
+  "x": {
+   "A": "A. umbilicalis'lerin kapanan bölümünden oluşur.",
+   "B": "Ductus arteriosus'un artığıdır.",
+   "C": "Ductus venosus'un artığıdır.",
+   "E": "Göbek damarlarının artığı değildir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 22,
+  "hl": "lig. teres hepatis’i oluşturur",
+  "tag": "fakulte",
+  "src": "2022-23 Final, S3",
+  "stem": "V. umbilicalis doğumdan sonra kapandıktan sonra adı ne olur?",
+  "o": [
+   "Lig. teres uteri",
+   "Lig. venosum",
+   "Lig. arteriosum",
+   "Lig. teres hepatis",
+   "Lig. falciforme hepatis"
+  ],
+  "why": "V. umbilicalis kapanınca lig. teres hepatis'i, ductus venosus kapanınca lig. venosum'u oluşturur.",
+  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
+  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "a": "D",
+  "x": {
+   "A": "Adı benzer ama v. umbilicalis'ten oluşmaz.",
+   "B": "Ductus venosus'un kapanmış hâlidir.",
+   "C": "Ductus arteriosus'un kapanmış hâlidir (Botalli bağı).",
+   "E": "Karaciğerin başka bir bağıdır; kapanan ven lig. teres hepatis adını alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 22,
+  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
+  "tag": "fakulte",
+  "src": "2024-25 Kurul 1, S17",
+  "stem": "Hangi fetal oluşum ligamentum teres hepatisi oluşturur?",
+  "o": [
+   "Umblikal arter",
+   "Umblikal ven",
+   "Duktus arteriozus",
+   "Duktus venozus",
+   "Urakus"
+  ],
+  "why": "Umbilikal ven doğumdan 2-5 gün sonra kapanır ve lig. teres hepatis'i oluşturur.",
+  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
+  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "a": "B",
+  "x": {
+   "A": "Kapanan bölümü lig. umbilicale mediale olur.",
+   "C": "Lig. arteriosum'a dönüşür.",
+   "D": "Lig. venosum'a dönüşür.",
+   "E": "Göbek kordonunun iki arteri ve bir veni arasında yer almaz; damar değildir."
   }
  },
  {
@@ -1353,6 +1459,32 @@
    "B": "Doğumdan sonra açık kalırsa (PDA) görülen yöndür.",
    "C": "Ductus venosus'taki akım yönüdür.",
    "D": "Foramen ovale'deki akım yönüdür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 18,
+  "hl": "a. pulmonalis’ten aorta’ya kan geçişini sağlayan ductus arteriosus",
+  "tag": "fakulte",
+  "src": "2024-25 Kurul 1, S25",
+  "stem": "Intrauterin hayatta a. pulmonalis'ten aorta'ya kan geçişini sağlayan yapı hangisidir?",
+  "o": [
+   "Lig. venosum",
+   "A. umbilicalis",
+   "Ductus arteriosus",
+   "V. umbilicalis",
+   "Ductus venosus"
+  ],
+  "why": "Intrauterin hayatta a. pulmonalis'ten aorta'ya kan geçişini ductus arteriosus sağlar; doğumdan sonra daralarak kapanır.",
+  "bolum": "Patent ductus arteriosus (PDA)",
+  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
+  "a": "C",
+  "x": {
+   "A": "Kapanmış ductus venosus'tur; içinden kan geçmez.",
+   "B": "A. iliaca interna'dan plasentaya kirli kan götürür.",
+   "D": "Plasentadan fetüse temiz kan getirir.",
+   "E": "V. umbilicalis ile v. cava inferior arasındaki kısa yoldur."
   }
  },
  {

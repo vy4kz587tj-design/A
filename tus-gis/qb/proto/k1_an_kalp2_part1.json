@@ -8,20 +8,20 @@
   "src": "Komite slaytı",
   "stem": "Kalbin göğüs ön duvarındaki izdüşümünde sağ üst nokta nerededir?",
   "o": [
-   "3. kıkırdak kaburga üst kenarı, orta hattın 2 cm sağı",
    "3. kıkırdak kaburga alt kenarı, orta hattın 7 cm sağı",
    "6. kıkırdak kaburga hizası, orta hattın 2 cm sağı",
    "2. kıkırdak kaburga üst kenarı, orta hattın 3 cm sağı",
+   "3. kıkırdak kaburga üst kenarı, orta hattın 2 cm sağı",
    "5. interkostal aralık, orta hattın 2 cm sağı"
   ],
   "why": "Sağ 3. kıkırdak kaburganın üst kenarı, orta hattın 2 cm sağında işaretlenir.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kalbin izdüşümü (4 nokta)|**1)** Sağ **3. kıkırdak** kaburga üst kenarı, orta hattın **2 cm sağı** · **2)** **6. kıkırdak** kaburga, orta hattın **2 cm sağı** · **3)** **5. interkostal** aralık, **7-9 cm sol** (apex) · **4)** **2. kıkırdak** kaburga üst kenarı, **3 cm sol** · Birleştir = **rölatif matite** · Göğüs duvarına **doğrudan** değen kısım = **mutlak matite**",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Kenar ve uzaklık yanlıştır; 7-9 cm apex noktasınındır.",
-   "C": "Sağ alt noktadır.",
-   "D": "2. kıkırdak ve 3 cm sol üst noktaya aittir.",
+   "A": "Kenar ve uzaklık yanlıştır; 7-9 cm apex noktasınındır.",
+   "B": "Sağ alt noktadır.",
+   "C": "2. kıkırdak ve 3 cm sol üst noktaya aittir.",
    "E": "5. aralık sol alt nokta (apex) içindir."
   }
  },
@@ -211,6 +211,32 @@
   "sec": "full",
   "deck": "k1_an_kalp2",
   "p": 62,
+  "hl": "Mitral kapak: sol 4.kıkırdak kaburganın sternuma tutunduğu yer",
+  "tag": "fakulte",
+  "src": "2023-24 Kurul 1, S2",
+  "stem": "Sol 4. kıkırdak kaburganın sternuma tutunduğu yer kalbin hangi kapağının bulunduğu yerdir?",
+  "o": [
+   "Trikuspit kapak",
+   "Mitral kapak",
+   "Valva ostium vena cava inferioris",
+   "Valva trunci pulmonalis",
+   "Valva aorta"
+  ],
+  "why": "Mitral kapak, sol 4. kıkırdak kaburganın sternuma tutunduğu yere uyar.",
+  "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
+  "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
+  "a": "B",
+  "x": {
+   "A": "5. kıkırdak kaburgaların sternal uçlarını birleştiren çizgi üzerindedir.",
+   "C": "Sağ atriumdaki rudimenter kapaktır; ön duvardaki izdüşümü verilmez.",
+   "D": "Sol 3. kıkırdak kaburganın sternuma tutunduğu yerdedir.",
+   "E": "Sol 3. kıkırdak kaburganın alt kenarı hizasındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 62,
   "hl": "Trikuspit kapak 5.kıkırdak kaburgaların sternal uçlarını",
   "tag": "slayt",
   "src": "Komite slaytı",
@@ -237,26 +263,27 @@
   "sec": "full",
   "deck": "k1_an_kalp2",
   "p": 62,
-  "hl": "Sol 3.kıkırdak kaburganın sternuma tutunduğu yer",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sol 3. kıkırdak kaburganın sternuma tutunduğu yerde hangi kapağın izdüşümü bulunur?",
+  "hl": "Ostium trunci pulmonalis (valva trunci pulmonalis): Sol 3.kıkırdak kaburganın sternuma tutunduğu yer",
+  "tag": "fakulte",
+  "src": "2022-23 Kurul 1, S11",
+  "stem": "Kalp kapaklarının göğüs ön duvarındaki izdüşümlerine göre sol 3. kıkırdak kaburganın sternuma tutunduğu yer hangi kapağın yerini temsil eder?",
   "o": [
-   "Triküspit kapak",
-   "Pulmoner kapak",
-   "Valvula venae cavae inferioris",
-   "Mitral kapak",
-   "Aort kapağı"
+   "Ostium atrioventriculare dextrum (trikuspit kapak)",
+   "Ostium atrioventriculare sinistrum (mitral kapak)",
+   "Ostium trunci pulmonalis (valva trunci pulmonalis)",
+   "Ostium aorta (valva aorta)",
+   "Ostium vena cava inferioris (valva vena cava inferioris)"
   ],
-  "why": "Ostium trunci pulmonalis: sol 3. kıkırdak kaburganın sternuma tutunduğu yer.",
+  "why": "Valva trunci pulmonalis, sol 3. kıkırdak kaburganın sternuma tutunduğu yere uyar.",
+  "trap": "Sol 3. kıkırdak: tutunduğu yer PULMONER, alt kenarı AORT.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "5. kıkırdak kaburgalar düzeyindedir.",
-   "C": "Sağ atrium içindeki rudimenter kapaktır.",
-   "D": "Bir alttaki, sol 4. kıkırdak kaburgadadır.",
-   "E": "Aynı kaburganın alt kenarı hizasındadır."
+   "A": "5. kıkırdak kaburgaların sternal uçlarını birleştiren çizginin septum atrioventriculare'yi kestiği yerdir.",
+   "B": "Sol 4. kıkırdak kaburganın sternuma tutunduğu yerdir.",
+   "D": "Sol 3. kıkırdak kaburganın alt kenarı hizasındadır.",
+   "E": "İzdüşümü verilen dört kapaktan biri değildir; sağ atriumdadır."
   }
  },
  {
@@ -268,21 +295,21 @@
   "src": "Komite slaytı",
   "stem": "Aort kapağının göğüs ön duvarındaki izdüşümü hangisidir?",
   "o": [
-   "Sol 4. kıkırdak kaburganın sternuma tutunduğu yer",
-   "Sağ 6. kıkırdak kaburga hizası",
-   "Sağ 2. interkostal aralık, sternum kenarı",
+   "Sol 2. interkostal aralık, sternum kenarı",
    "Sol 3. kıkırdak kaburganın alt kenarı hizası",
-   "Sol 2. interkostal aralık, sternum kenarı"
+   "Sağ 6. kıkırdak kaburga hizası",
+   "Sol 4. kıkırdak kaburganın sternuma tutunduğu yer",
+   "Sağ 2. interkostal aralık, sternum kenarı"
   ],
   "why": "Ostium aortae (valva aortae): sol 3. kıkırdak kaburganın alt kenarı hizasında.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Mitral kapağın izdüşümüdür.",
-   "B": "Triküspit kapağın dinleme yeridir.",
-   "C": "Aort kapağının dinleme yeridir.",
-   "E": "Pulmoner kapağın dinleme yeridir."
+   "A": "Pulmoner kapağın dinleme yeridir.",
+   "C": "Triküspit kapağın dinleme yeridir.",
+   "D": "Mitral kapağın izdüşümüdür.",
+   "E": "Aort kapağının dinleme yeridir."
   }
  },
  {
@@ -294,22 +321,22 @@
   "src": "Komite slaytı",
   "stem": "Aort kapağının sesi hangi noktada dinlenir?",
   "o": [
-   "2. interkostal aralık, sternumun sağı",
-   "6. kıkırdak kaburga hizası, sağ",
-   "2. interkostal aralık, sternumun solu",
    "5. interkostal aralık, orta hattın 7-9 cm solu",
-   "3. kıkırdak kaburga alt kenarı, sol"
+   "3. kıkırdak kaburga alt kenarı, sol",
+   "2. interkostal aralık, sternumun solu",
+   "2. interkostal aralık, sternumun sağı",
+   "6. kıkırdak kaburga hizası, sağ"
   ],
   "why": "Valva aortae: 2. interkostal aralıkta ve sternumun sağ tarafında dinlenir.",
   "trap": "Aort sesi SAĞDA, pulmoner ses SOLDA duyulur; oysa damarlar kalpte çaprazdır.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Triküspit kapağın dinleme yeridir.",
+   "A": "Mitral kapağın dinleme yeridir.",
+   "B": "Aort kapağının izdüşümüdür, dinleme yeri değil.",
    "C": "Pulmoner kapağın dinleme yeridir.",
-   "D": "Mitral kapağın dinleme yeridir.",
-   "E": "Aort kapağının izdüşümüdür, dinleme yeri değil."
+   "E": "Triküspit kapağın dinleme yeridir."
   }
  },
  {
@@ -321,21 +348,21 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapağın sesi en iyi nerede dinlenir?",
   "o": [
-   "6. kıkırdak kaburga hizası, sternumun sağı",
+   "5. interkostal aralık, orta hattın 7-9 cm solu",
    "5. kıkırdak kaburga, sternumun sağ kenarı",
-   "2. interkostal aralık, sternumun solu",
    "4. kıkırdak kaburga, sternumun sol kenarı",
-   "5. interkostal aralık, orta hattın 7-9 cm solu"
+   "2. interkostal aralık, sternumun solu",
+   "6. kıkırdak kaburga hizası, sternumun sağı"
   ],
   "why": "Mitral kapak: 5. interkostal aralıkta, orta hattın 7-9 cm sol tarafında (kalbin tepesinde) dinlenir.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Triküspit kapağın dinleme yeridir.",
    "B": "Triküspit izdüşümünün düzeyidir.",
-   "C": "Pulmoner kapağın dinleme yeridir.",
-   "D": "Mitral kapağın izdüşümüdür."
+   "C": "Mitral kapağın izdüşümüdür.",
+   "D": "Pulmoner kapağın dinleme yeridir.",
+   "E": "Triküspit kapağın dinleme yeridir."
   }
  },
  {
@@ -348,20 +375,20 @@
   "stem": "Sağ 6. kıkırdak kaburga hizasında hangi kapağın sesi dinlenir?",
   "o": [
    "Aort ve pulmoner birlikte",
-   "Triküspit kapak",
-   "Aort kapağı",
    "Pulmoner kapak",
-   "Mitral kapak"
+   "Aort kapağı",
+   "Mitral kapak",
+   "Triküspit kapak"
   ],
   "why": "Triküspit kapak sağ 6. kıkırdak kaburga hizasında dinlenir.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "İkisi de 2. interkostal aralıkta duyulur.",
+   "B": "2. interkostal aralıkta, sternumun solunda dinlenir.",
    "C": "2. interkostal aralıkta, sternumun sağında dinlenir.",
-   "D": "2. interkostal aralıkta, sternumun solunda dinlenir.",
-   "E": "Kalbin tepesinde, 5. interkostal aralıkta dinlenir."
+   "D": "Kalbin tepesinde, 5. interkostal aralıkta dinlenir."
   }
  },
  {
@@ -373,21 +400,21 @@
   "src": "Komite slaytı",
   "stem": "Sternumun hemen solunda, 2. interkostal aralığa konan steteskopla hangi kapak dinlenir?",
   "o": [
-   "Valva trunci pulmonalis",
-   "Valva tricuspidalis",
    "Valvula sinus coronarii",
-   "Valva aortae",
-   "Valva mitralis"
+   "Valva trunci pulmonalis",
+   "Valva mitralis",
+   "Valva tricuspidalis",
+   "Valva aortae"
   ],
   "why": "Valva trunci pulmonalis sesi 2. interkostal aralıkta ve sternumun sol tarafında dinlenir.",
   "bolum": "Kalbin göğüs ön duvarındaki izdüşümü",
   "akilda": "Kapak: izdüşüm ve dinleme|**İzdüşüm (A-T-M-P = 3-5-4-3)**: aort sol 3 (alt kenar), triküspit 5, mitral sol 4, pulmoner sol 3 · **Ses (A-T-M-P = 2-6-5-2)**: aort **2. aralık SAĞ**, triküspit **sağ 6. kıkırdak**, mitral **5. aralık (apex)**, pulmoner **2. aralık SOL** · Hepsi **sol 3 – sağ 6** hattı (septum atrioventriculare) üzerinde",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Sağ 6. kıkırdak kaburga hizasında dinlenir.",
-   "C": "Dinleme odağı tarif edilmeyen küçük bir kapakçıktır.",
-   "D": "Aynı aralıkta ama sternumun sağında dinlenir.",
-   "E": "5. interkostal aralıkta, kalbin tepesinde dinlenir."
+   "A": "Dinleme odağı tarif edilmeyen küçük bir kapakçıktır.",
+   "C": "5. interkostal aralıkta, kalbin tepesinde dinlenir.",
+   "D": "Sağ 6. kıkırdak kaburga hizasında dinlenir.",
+   "E": "Aynı aralıkta ama sternumun sağında dinlenir."
   }
  },
  {
@@ -451,20 +478,20 @@
   "src": "Komite slaytı",
   "stem": "Kalp duvarının tabakaları içten dışa doğru hangisinde doğru sıralanmıştır?",
   "o": [
-   "Epicardium – myocardium – endocardium",
    "Endocardium – myocardium – epicardium",
-   "Epicardium – endocardium – myocardium",
    "Endocardium – epicardium – myocardium",
+   "Epicardium – endocardium – myocardium",
+   "Epicardium – myocardium – endocardium",
    "Myocardium – endocardium – epicardium"
   ],
   "why": "Kalp duvarı içten dışa doğru endocardium, myocardium ve epicardium'dan oluşur.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Dıştan içe sıralamadır.",
+   "B": "Myocardium ortadadır, epicardium en dıştadır.",
    "C": "Epicardium en dış tabakadır.",
-   "D": "Myocardium ortadadır, epicardium en dıştadır.",
+   "D": "Dıştan içe sıralamadır.",
    "E": "En içteki tabaka endocardium'dur."
   }
  },
@@ -477,21 +504,21 @@
   "src": "Komite slaytı",
   "stem": "Kalp boşluklarının iç yüzünü döşeyen ve kapakçıkları oluşturan tabaka hangisidir?",
   "o": [
-   "Epicardium",
-   "Lamina parietalis",
    "Myocardium",
    "Endocardium",
-   "Pericardium fibrosum"
+   "Lamina parietalis",
+   "Pericardium fibrosum",
+   "Epicardium"
   ],
   "why": "Endocardium, kalp boşluklarının iç yüzünü döşeyen ve kalp kapakçıklarını oluşturan ince, düz ve parlak bir zardır.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Kalbin dış yüzünü örten seröz yapraktır.",
-   "B": "Fibröz pericardium'un iç yüzüne yapışıktır.",
-   "C": "Duvarın orta katını yapan kalın kas tabakasıdır.",
-   "E": "Kalbi saran kesenin en dış, sağlam tabakasıdır."
+   "A": "Duvarın orta katını yapan kalın kas tabakasıdır.",
+   "C": "Fibröz pericardium'un iç yüzüne yapışıktır.",
+   "D": "Kalbi saran kesenin en dış, sağlam tabakasıdır.",
+   "E": "Kalbin dış yüzünü örten seröz yapraktır."
   }
  },
  {
@@ -503,21 +530,21 @@
   "src": "Komite slaytı",
   "stem": "Kalp kası yapı ve çalışma bakımından hangi kaslara benzer?",
   "o": [
+   "Yapısı ve çalışması çizgili kasa",
    "Hiçbir kas türüne benzemez",
-   "Yapısı ve çalışması düz kasa",
-   "Yapısı çizgili kasa, çalışması düz kasa",
    "Yapısı düz kasa, çalışması çizgili kasa",
-   "Yapısı ve çalışması çizgili kasa"
+   "Yapısı çizgili kasa, çalışması düz kasa",
+   "Yapısı ve çalışması düz kasa"
   ],
   "why": "Kalp kası yapı itibarıyla çizgili kasa, çalışması bakımından düz kasa benzer.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Her iki kas türüyle ortak yönü vardır.",
-   "B": "Yapısında çizgilenme vardır.",
-   "D": "Özellikler yer değiştirmiştir.",
-   "E": "Çalışması istemsizdir, düz kasa benzer."
+   "A": "Çalışması istemsizdir, düz kasa benzer.",
+   "B": "Her iki kas türüyle ortak yönü vardır.",
+   "C": "Özellikler yer değiştirmiştir.",
+   "E": "Yapısında çizgilenme vardır."
   }
  },
  {
@@ -529,10 +556,10 @@
   "src": "Komite slaytı",
   "stem": "Atrium ve ventriküllerde myocardium kaç tabakalıdır?",
   "o": [
-   "Her ikisinde 2",
    "Atriumda 1, ventrikülde 4",
    "Her ikisinde 3",
    "Atriumda 3, ventrikülde 2",
+   "Her ikisinde 2",
    "Atriumda 2, ventrikülde 3"
   ],
   "why": "Kalp kası atriumlarda iki tabakalı ve ince, ventriküllerde üç tabakalı ve daha kalındır.",
@@ -540,10 +567,10 @@
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
   "a": "E",
   "x": {
-   "A": "Ventriküllerde üçüncü bir tabaka vardır.",
-   "B": "Bu sayılar tarif edilmez.",
-   "C": "Atriumlarda yalnız yüzeyel ve derin tabaka vardır.",
-   "D": "Sayılar yer değiştirmiştir."
+   "A": "Bu sayılar tarif edilmez.",
+   "B": "Atriumlarda yalnız yüzeyel ve derin tabaka vardır.",
+   "C": "Sayılar yer değiştirmiştir.",
+   "D": "Ventriküllerde üçüncü bir tabaka vardır."
   }
  },
  {
@@ -555,21 +582,21 @@
   "src": "Komite slaytı",
   "stem": "Sol ventrikül kas tabakasının sağdakinden kalın olmasının nedeni hangisidir?",
   "o": [
-   "İki tabakalı olması",
-   "Diaphragma'ya değmesi",
    "Kanı tüm vücuda dağıtması",
-   "Kanı akciğerlere göndermesi",
-   "Daha çok kan alması"
+   "Daha çok kan alması",
+   "Diaphragma'ya değmesi",
+   "İki tabakalı olması",
+   "Kanı akciğerlere göndermesi"
   ],
   "why": "Sağ ventrikül kanı akciğerlere gönderirken, sol ventrikül kanı tüm vücuda dağıtır.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Ventriküller üç tabakalıdır; iki tabaka atriumlardadır.",
-   "B": "Komşuluk kalınlığın nedeni değildir.",
-   "D": "Sağ ventrikülün görevidir ve daha az güç ister.",
-   "E": "Kalınlığı belirleyen, kanın ne kadar uzağa gönderildiğidir."
+   "B": "Kalınlığı belirleyen, kanın ne kadar uzağa gönderildiğidir.",
+   "C": "Komşuluk kalınlığın nedeni değildir.",
+   "D": "Ventriküller üç tabakalıdır; iki tabaka atriumlardadır.",
+   "E": "Sağ ventrikülün görevidir ve daha az güç ister."
   }
  },
  {
@@ -581,21 +608,21 @@
   "src": "Komite slaytı",
   "stem": "Atrium ve ventriküllerin ayrı ayrı kasılabilmesini sağlayan yapısal özellik hangisidir?",
   "o": [
-   "Atrium kasının üç tabakalı olması",
-   "Kas liflerinin tümüyle kesintisiz olması",
+   "Ventriküllerin ayrı sinirle uyarılması",
    "Endocardium'un atriumlarda bulunmaması",
+   "Kas liflerinin tümüyle kesintisiz olması",
    "Kas liflerinin birbirinin devamı olmaması",
-   "Ventriküllerin ayrı sinirle uyarılması"
+   "Atrium kasının üç tabakalı olması"
   ],
   "why": "Atrium ve ventrikülleri saran kas tabakası birbirinin devamı değildir; o yüzden ayrı ayrı çalışabilir.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
   "a": "D",
   "x": {
-   "A": "Atrium kası iki tabakalıdır.",
-   "B": "Kesintisiz olan yalnız iki ventrikülün lifleridir.",
-   "C": "Endocardium tüm boşlukları döşer.",
-   "E": "Uyarı AV düğüm ve His demetiyle atriumdan gelir."
+   "A": "Uyarı AV düğüm ve His demetiyle atriumdan gelir.",
+   "B": "Endocardium tüm boşlukları döşer.",
+   "C": "Kesintisiz olan yalnız iki ventrikülün lifleridir.",
+   "E": "Atrium kası iki tabakalıdır."
   }
  },
  {
@@ -607,21 +634,21 @@
   "src": "Komite slaytı",
   "stem": "Atrium kas tabakalarından hangisi her iki atriumu birden sarar?",
   "o": [
-   "Derin tabaka",
    "Orta sirküler tabaka",
+   "Yüzeyel tabaka",
+   "Derin tabaka",
    "Endocardium",
-   "İç longitudinal tabaka",
-   "Yüzeyel tabaka"
+   "İç longitudinal tabaka"
   ],
   "why": "Yüzeyel tabakadaki lifler her iki atriumu, derin tabakadaki lifler ise sadece bir atriumu sarar.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bu lifler yalnız bir atriumu sarar.",
-   "B": "Ventrikül kasının orta katıdır; atriumda bulunmaz.",
-   "C": "Kas değil, iç yüzü döşeyen zardır.",
-   "D": "Ventrikülde yukarı, iskelete doğru giden liflerdir."
+   "A": "Ventrikül kasının orta katıdır; atriumda bulunmaz.",
+   "C": "Bu lifler yalnız bir atriumu sarar.",
+   "D": "Kas değil, iç yüzü döşeyen zardır.",
+   "E": "Ventrikülde yukarı, iskelete doğru giden liflerdir."
   }
  },
  {
@@ -659,21 +686,48 @@
   "src": "Komite slaytı",
   "stem": "Ventrikül kasının orta tabakasındaki lifler hangi yönde seyreder?",
   "o": [
-   "Sirküler",
    "Longitudinal",
-   "Transvers",
    "Oblik",
-   "Radial"
+   "Radial",
+   "Transvers",
+   "Sirküler"
   ],
   "why": "Liflerin bir kısmı sirküler seyreder ve orta tabakayı oluşturur; dış ve iç tabaka longitudinaldir.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
+  "a": "E",
+  "x": {
+   "A": "Dış ve iç tabakadaki liflerin yönüdür.",
+   "B": "Slaytta orta tabaka için sirküler seyir verilir.",
+   "C": "Ventrikül tabakaları içinde tarif edilmez.",
+   "D": "Oblik ile birlikte pericardium çıkmazlarının seyridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 67,
+  "hl": "dış tabakada longitudinal (sarı) olarak tepeye doğru uzanır",
+  "tag": "fakulte",
+  "src": "2023-24 Kurul 1, S3",
+  "stem": "Kalbin ventriküllerinde bulunan kas tabakasının dıştan içe doğru dizilimi aşağıdaki şıklardan hangisinde doğru olarak verilmiştir?",
+  "o": [
+   "Dış tabakada longitudinal, orta tabaka sirküler ve iç tabaka longitudinal",
+   "Dış tabakada sirküler, orta tabaka longitudinal ve iç tabaka longitudinal",
+   "Dış tabakada longitudinal, orta tabaka longitudinal ve iç tabaka sirküler",
+   "Dış tabakada sirküler, orta tabaka vertikal ve iç tabaka longitudinal",
+   "Dış tabakada sirküler, orta tabaka longitudinal ve iç tabaka vertikal"
+  ],
+  "why": "Kalp iskeletinden başlayan lifler dışta longitudinal uzanır, ortada sirküler seyreder, içte longitudinal olarak kalp iskeletinde sonlanır.",
+  "trap": "Boyuna – halka – boyuna: sirküler olan tek tabaka ORTADAKİ.",
+  "bolum": "Kalp duvarının yapısı",
+  "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
   "a": "A",
   "x": {
-   "B": "Dış ve iç tabakadaki liflerin yönüdür.",
-   "C": "Oblik ile birlikte pericardium çıkmazlarının seyridir.",
-   "D": "Slaytta orta tabaka için sirküler seyir verilir.",
-   "E": "Ventrikül tabakaları içinde tarif edilmez."
+   "B": "Dış ile orta tabakanın yönleri yer değiştirmiştir.",
+   "C": "Sirküler lifler içte değil, ortadadır.",
+   "D": "Yalnız iç tabaka doğrudur; dış longitudinal, orta sirkülerdir.",
+   "E": "Üç tabakanın hiçbiri slaytla uyuşmaz."
   }
  },
  {
@@ -686,20 +740,20 @@
   "stem": "Ventrikül kasını yapan üç tip lifin başlangıç ve sonlanma yeri neresidir?",
   "o": [
    "Apex cordis",
-   "Kalp iskeleti",
    "Epicardium",
    "Papiller kaslar",
-   "Septum interatriale"
+   "Septum interatriale",
+   "Kalp iskeleti"
   ],
   "why": "Her üç tip kas lifi de kalp iskeletinde başlar ve sonlanır.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Dış lifler tepeye uzanır ama burada başlayıp bitmez.",
-   "C": "Kalbi dıştan örten seröz yapraktır.",
-   "D": "Chorda tendinea'ların başladığı yerdir.",
-   "E": "Atriumlar arasındaki bölmedir."
+   "B": "Kalbi dıştan örten seröz yapraktır.",
+   "C": "Chorda tendinea'ların başladığı yerdir.",
+   "D": "Atriumlar arasındaki bölmedir."
   }
  },
  {
@@ -712,20 +766,46 @@
   "stem": "Ventriküllerin kas yapısı ile ilgili hangisi yanlıştır?",
   "o": [
    "Üç tabakalıdır",
+   "Sol ventrikül duvarı sağın 2 katı kalınlığındadır",
    "Atriumlardan daha kalın ve komplekstir",
    "Dış tabaka lifleri tepeye doğru uzanır",
-   "Sol ventrikül duvarı sağın 2 katı kalınlığındadır",
    "İç tabaka lifleri yukarı, iskelete doğru gider"
   ],
   "why": "Sol ventrikül duvarı sağ tarafın 3 katı kalınlığındadır.",
   "bolum": "Kalp duvarının yapısı",
   "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Doğru: dış, orta ve iç tabaka vardır.",
-   "B": "Doğru: atriumlar iki tabakalı ve incedir.",
-   "C": "Doğru: dış tabaka longitudinaldir.",
+   "C": "Doğru: atriumlar iki tabakalı ve incedir.",
+   "D": "Doğru: dış tabaka longitudinaldir.",
    "E": "Doğru: lifler kalp iskeletinde son bulur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 67,
+  "hl": "sirküler (siyah) şekilde seyreder ve orta tabakayı oluşturur",
+  "tag": "fakulte",
+  "src": "2022-23 Kurul 1, S18",
+  "stem": "Aşağıdaki kalp kası ile ilgili bilgilerden hangisi yanlıştır?",
+  "o": [
+   "Ventriküldeki kas tabakası atriumlardan daha kalın ve komplekstir.",
+   "Sol ventrikül duvarı sağ tarafın 3 katı kalınlığındadır.",
+   "Ventriküllerde kalp iskeletinden başlayan kas lifleri dış tabakada sirküler, orta tabaka longitudinal şekilde, iç tabakayı oluşturacak lifler ise sirküler olarak yukarı doğru seyreder.",
+   "Ventrikülde bulunan her üç tip kas lifi de kalp iskeletinde başlar ve sonlanır.",
+   "Atriumları saran kas tabakası yüzeyel ve derin olarak bulunur. Yüzeyel tabakadaki lifler her iki atriumu, derin tabakadaki lifler ise sadece bir atriumu sarar."
+  ],
+  "why": "Doğru dizilim dışta longitudinal, ortada sirküler, içte longitudinaldir; seçenekte yönler ters verilmiştir.",
+  "bolum": "Kalp duvarının yapısı",
+  "akilda": "Kalp duvarı|İçten dışa **endocardium – myocardium – epicardium** · **Endocardium**: iç yüzü döşer, **kapakçıkları** yapar · **Myocardium**: en kalın; yapısı **çizgili**, çalışması **düz kas** gibi · Atrium **2 tabaka**, ventrikül **3 tabaka** · Sol ventrikül = sağın **3 katı** · Atrium ve ventrikül lifleri **ayrı** → ayrı ayrı kasılır · Lifler **iskelette** başlar ve biter",
+  "a": "C",
+  "x": {
+   "A": "Doğru: ventrikülde üç, atriumda iki tabaka vardır.",
+   "B": "Doğru: sol ventrikül kanı tüm vücuda dağıtır.",
+   "D": "Doğru: kalp iskeleti başlangıç ve sonlanma yeridir.",
+   "E": "Doğru: iki atriumu birden saran, yüzeyel tabakadır."
   }
  },
  {
@@ -737,21 +817,47 @@
   "src": "Komite slaytı",
   "stem": "Epicardium aşağıdakilerden hangisidir?",
   "o": [
-   "Pericardium serosum'un visceral yaprağı",
-   "Pericardium fibrosum'un iç tabakası",
    "Pericardium serosum'un parietal yaprağı",
-   "Endocardium'un dış yaprağı",
-   "Myocardium'un yüzeyel tabakası"
+   "Myocardium'un yüzeyel tabakası",
+   "Pericardium fibrosum'un iç tabakası",
+   "Pericardium serosum'un visceral yaprağı",
+   "Endocardium'un dış yaprağı"
   ],
   "why": "Epicardium, pericardium serosum'un kalbin üzerini örten yaprağıdır.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
+  "a": "D",
+  "x": {
+   "A": "Fibröz pericardium'un iç yüzüne yapışıktır.",
+   "B": "Myocardium kas tabakasıdır.",
+   "C": "Fibröz tabaka tek ve en dıştadır.",
+   "E": "Endocardium boşlukların iç yüzündedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 70,
+  "hl": "Lamina visceralis (epicardium)",
+  "tag": "fakulte",
+  "src": "2021-22 Bütünleme, S2",
+  "stem": "Kalbi saran perikardın hangisi visseral parçasıdır?",
+  "o": [
+   "Epicardium",
+   "Endocardium",
+   "Myocardium",
+   "Pericardium fibrosum",
+   "Peritoneum"
+  ],
+  "why": "Pericardium serosum'un lamina visceralis'i epicardium'dur; kalbi sıkıca sarar.",
+  "bolum": "Pericardium",
+  "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
   "a": "A",
   "x": {
-   "B": "Fibröz tabaka tek ve en dıştadır.",
-   "C": "Fibröz pericardium'un iç yüzüne yapışıktır.",
-   "D": "Endocardium boşlukların iç yüzündedir.",
-   "E": "Myocardium kas tabakasıdır."
+   "B": "Kalp boşluklarının iç yüzünü döşer; perikardın parçası değildir.",
+   "C": "Kalp duvarının orta katını yapan kas tabakasıdır.",
+   "D": "En dıştaki fibröz tabakadır; visseral yaprak seröz bölümdedir.",
+   "E": "Karın boşluğunun zarıdır; kalbi sarmaz."
   }
  },
  {
@@ -763,19 +869,19 @@
   "src": "Komite slaytı",
   "stem": "Pericardium'daki kollagen ve elastik liflerin görevleri hangisinde doğru verilmiştir?",
   "o": [
-   "Kollagen eski hâline döndürür, elastik aşırı genişlemeyi önler",
-   "Kollagen kasılmayı, elastik sıvı üretimini sağlar",
    "Kollagen aşırı genişlemeyi önler, elastik eski hâline döndürür",
+   "Kollagen kasılmayı, elastik sıvı üretimini sağlar",
+   "Kollagen eski hâline döndürür, elastik aşırı genişlemeyi önler",
    "Kollagen kapakları, elastik septumu oluşturur",
    "Kollagen duyuyu, elastik beslenmeyi sağlar"
   ],
   "why": "Kollagen lifler aşırı genişlemeyi önler; elastik lifler zarın tekrar eski hâline dönmesini sağlar.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Görevler yer değiştirmiştir.",
    "B": "Bu liflerin böyle bir görevi verilmez.",
+   "C": "Görevler yer değiştirmiştir.",
    "D": "Kapakları endocardium oluşturur.",
    "E": "Duyuyu n. phrenicus, beslenmeyi damarlar sağlar."
   }
@@ -789,21 +895,21 @@
   "src": "Komite slaytı",
   "stem": "Pericardium'un bölümleri hangisinde doğru verilmiştir?",
   "o": [
+   "Fibrosum; serosum (lamina parietalis + visceralis)",
    "Serosum; fibrosum (lamina parietalis + visceralis)",
-   "Lamina visceralis; myocardium",
    "Fibrosum; muscularis (lamina interna + externa)",
-   "Lamina parietalis; endocardium",
-   "Fibrosum; serosum (lamina parietalis + visceralis)"
+   "Lamina visceralis; myocardium",
+   "Lamina parietalis; endocardium"
   ],
   "why": "Pericardium fibrosum ve pericardium serosum'dan oluşur; serosum lamina parietalis ve lamina visceralis'e (epicardium) ayrılır.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "İki yaprak fibröz değil seröz tabakaya aittir.",
-   "B": "Myocardium kalp duvarının orta katıdır.",
+   "B": "İki yaprak fibröz değil seröz tabakaya aittir.",
    "C": "Pericardium'un kas tabakası yoktur.",
-   "D": "Endocardium kalbin iç tabakasıdır."
+   "D": "Myocardium kalp duvarının orta katıdır.",
+   "E": "Endocardium kalbin iç tabakasıdır."
   }
  },
  {
@@ -815,21 +921,21 @@
   "src": "Komite slaytı",
   "stem": "Pericardium fibrosum ile ilgili hangisi yanlıştır?",
   "o": [
-   "Fibröz yapıdadır",
-   "Elastik bir tabakadır",
-   "Sağlam bir tabakadır",
    "En dışta bulunur",
-   "Büyük damarların kalbe yakın kısımlarını sarar"
+   "Fibröz yapıdadır",
+   "Sağlam bir tabakadır",
+   "Büyük damarların kalbe yakın kısımlarını sarar",
+   "Elastik bir tabakadır"
   ],
   "why": "Pericardium fibrosum en dışta bulunan, sağlam, elastik olmayan fibröz bir tabakadır.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Doğru: adı buradan gelir.",
+   "A": "Doğru: seröz tabaka onun içindedir.",
+   "B": "Doğru: adı buradan gelir.",
    "C": "Doğru: kalbi korur.",
-   "D": "Doğru: seröz tabaka onun içindedir.",
-   "E": "Doğru: damar köklerini içine alır."
+   "D": "Doğru: damar köklerini içine alır."
   }
  },
  {
@@ -841,21 +947,21 @@
   "src": "Komite slaytı",
   "stem": "Pericardium fibrosum alt tarafta hangi yapıya kaynaşmıştır?",
   "o": [
-   "Diaphragma'nın centrum tendineum'u",
-   "Vertebralar",
-   "Sternum'un arka yüzü",
    "Pleura mediastinalis",
-   "Damarların tunica adventitia'sı"
+   "Damarların tunica adventitia'sı",
+   "Sternum'un arka yüzü",
+   "Diaphragma'nın centrum tendineum'u",
+   "Vertebralar"
   ],
   "why": "Alt tarafta diaphragma'nın centrum tendineum'u üzerine oturmuş ve buraya kaynaşmıştır.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Arka tarafta tutunduğu yerdir.",
+   "A": "Yan komşusudur, tutunma yeri olarak verilmez.",
+   "B": "Üst tarafta karıştığı yapıdır.",
    "C": "Ön tarafta tutunduğu yerdir.",
-   "D": "Yan komşusudur, tutunma yeri olarak verilmez.",
-   "E": "Üst tarafta karıştığı yapıdır."
+   "E": "Arka tarafta tutunduğu yerdir."
   }
  },
  {
@@ -867,20 +973,20 @@
   "src": "Komite slaytı",
   "stem": "Pericardium fibrosum'un tutunma yeri – yön eşleştirmelerinden hangisi yanlıştır?",
   "o": [
+   "Yukarı – damarların tunica adventitia'sı",
+   "Yukarı – sternum'un arka yüzü",
    "Aşağı – centrum tendineum",
    "Ön – sternum'un arka yüzü",
-   "Yukarı – sternum'un arka yüzü",
-   "Yukarı – damarların tunica adventitia'sı",
    "Arka – vertebralar"
   ],
   "why": "Yukarıda damarların tunica adventitia'sına karışır; sternum'un arka yüzüne önde tutunur.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Doğru: diaphragma ile kaynaşır.",
-   "B": "Doğru: önde sternuma tutunur.",
-   "D": "Doğru: büyük damarların dış tabakasına karışır.",
+   "A": "Doğru: büyük damarların dış tabakasına karışır.",
+   "C": "Doğru: diaphragma ile kaynaşır.",
+   "D": "Doğru: önde sternuma tutunur.",
    "E": "Doğru: arkada omurlara tutunur."
   }
  },
@@ -893,21 +999,21 @@
   "src": "Komite slaytı",
   "stem": "Pericardium'un sternum, omurlar ve diaphragma'ya bağlanmasının sonucu hangisidir?",
   "o": [
+   "Kalbin kendi kendine uyarı oluşturması",
    "Kapakların tek yönlü çalışması",
    "Kalbin normal pozisyonunun korunması",
-   "Kalbin sürtünmesinin önlenmesi",
-   "Kalbin kendi kendine uyarı oluşturması",
-   "Kalp duvarının beslenmesi"
+   "Kalp duvarının beslenmesi",
+   "Kalbin sürtünmesinin önlenmesi"
   ],
   "why": "Bu bağlantılardan dolayı pericardium, kalbin normal pozisyonunu korur.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Kapakçık ve chorda tendinea'larla ilgilidir.",
-   "C": "Bunu liquor pericardii sağlar.",
-   "D": "İletim sisteminin özelliğidir.",
-   "E": "Koroner arterlerin görevidir."
+   "A": "İletim sisteminin özelliğidir.",
+   "B": "Kapakçık ve chorda tendinea'larla ilgilidir.",
+   "D": "Koroner arterlerin görevidir.",
+   "E": "Bunu liquor pericardii sağlar."
   }
  },
  {
@@ -919,20 +1025,20 @@
   "src": "Komite slaytı",
   "stem": "Pericardium serosum'un yaprakları nerede bulunur?",
   "o": [
-   "Parietal: kalbin üzerinde; visceral: fibröz pericardium'un içinde",
-   "Parietal: endocardium'un altında; visceral: myocardium'un içinde",
-   "Parietal ve visceral: ikisi de diaphragma'da",
    "Parietal: fibröz pericardium'un içinde; visceral: kalbin üzerinde",
+   "Parietal ve visceral: ikisi de diaphragma'da",
+   "Parietal: endocardium'un altında; visceral: myocardium'un içinde",
+   "Parietal: kalbin üzerinde; visceral: fibröz pericardium'un içinde",
    "Parietal ve visceral: ikisi de kalbin üzerinde"
   ],
   "why": "Lamina parietalis fibröz perikardın iç yüzüne yapışıktır; lamina visceralis (epicardium) kalbi sıkıca sarar.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "İki yaprak yer değiştirmiştir.",
-   "B": "Seröz yapraklar kalp duvarının dışındadır.",
-   "C": "Diaphragma'ya fibröz tabaka kaynaşır.",
+   "B": "Diaphragma'ya fibröz tabaka kaynaşır.",
+   "C": "Seröz yapraklar kalp duvarının dışındadır.",
+   "D": "İki yaprak yer değiştirmiştir.",
    "E": "Parietal yaprak fibröz perikarda yapışıktır."
   }
  },
@@ -945,21 +1051,21 @@
   "src": "Komite slaytı",
   "stem": "Cavitas pericardiaca hangi iki yapı arasındadır?",
   "o": [
-   "Endocardium ile myocardium",
-   "Pleura mediastinalis ile pericardium fibrosum",
-   "Epicardium ile myocardium",
    "Pericardium fibrosum ile lamina parietalis",
-   "Lamina parietalis ile lamina visceralis"
+   "Epicardium ile myocardium",
+   "Pleura mediastinalis ile pericardium fibrosum",
+   "Lamina parietalis ile lamina visceralis",
+   "Endocardium ile myocardium"
   ],
   "why": "Cavitas pericardiaca, lamina parietalis ve lamina visceralis arasındadır.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Kalp duvarının iç tabakalarıdır.",
-   "B": "Cavitas pericardiaca pericardium'un içindedir.",
-   "C": "Komşu duvar tabakalarıdır, boşluk içermez.",
-   "D": "Bu ikisi birbirine yapışıktır, aralık yoktur."
+   "A": "Bu ikisi birbirine yapışıktır, aralık yoktur.",
+   "B": "Komşu duvar tabakalarıdır, boşluk içermez.",
+   "C": "Cavitas pericardiaca pericardium'un içindedir.",
+   "E": "Kalp duvarının iç tabakalarıdır."
   }
  },
  {
@@ -971,20 +1077,20 @@
   "src": "Komite slaytı",
   "stem": "Cavitas pericardiaca'da normalde bulunan sıvı miktarı ne kadardır?",
   "o": [
-   "500-700 cm³",
-   "100-150 cm³",
    "250-500 cm³",
    "20-30 cm³",
+   "500-700 cm³",
+   "100-150 cm³",
    "2-3 cm³"
   ],
   "why": "Bu aralık içinde az miktarda liquor pericardii (20-30 cm³) bulunur.",
   "bolum": "Pericardium",
   "akilda": "Pericardium|**Fibrosum**: en dış, sağlam, **elastik değil** · altta **centrum tendineum**, üstte **tunica adventitia**, önde **sternum**, arkada **vertebralar** · **Serosum**: **lamina parietalis** (fibröze yapışık) + **lamina visceralis = epicardium** · Arada **cavitas pericardiaca**: **20-30 cm³** liquor",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Kalbin hacmi olarak verilen değerdir (cc).",
-   "B": "Normalin çok üstündedir; hastalıkta görülebilir.",
-   "C": "Pericardium hastalıklarında ulaşabileceği miktardır.",
+   "A": "Pericardium hastalıklarında ulaşabileceği miktardır.",
+   "C": "Kalbin hacmi olarak verilen değerdir (cc).",
+   "D": "Normalin çok üstündedir; hastalıkta görülebilir.",
    "E": "Verilen değerin onda biridir."
   }
  },
@@ -997,21 +1103,21 @@
   "src": "Komite slaytı",
   "stem": "Omuz, boyun ve sırtta da hissedilen, ani başlayan keskin göğüs ağrısı en çok hangisini düşündürür?",
   "o": [
-   "Dextrocardi",
-   "Perikardit",
    "Kardiyak tamponad",
+   "Atriyal septal defekt",
+   "Dextrocardi",
    "Mitral kapak prolapsusu",
-   "Atriyal septal defekt"
+   "Perikardit"
   ],
   "why": "Perikardit, perikardın iltihaplanmasıdır; ani başlayan keskin göğüs ağrısı omuz, boyun ve sırtta da hissedilebilir.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Yerleşim anomalisidir.",
-   "C": "Sıvının kalbe basmasıdır; tablo ağrı değil basıyla tanımlanır.",
-   "D": "Karakteristik üfürüm ve yorgunlukla tanınır.",
-   "E": "Atriumlar arası açıklıktır, ani ağrı tarif edilmez."
+   "A": "Sıvının kalbe basmasıdır; tablo ağrı değil basıyla tanımlanır.",
+   "B": "Atriumlar arası açıklıktır, ani ağrı tarif edilmez.",
+   "C": "Yerleşim anomalisidir.",
+   "D": "Karakteristik üfürüm ve yorgunlukla tanınır."
   }
  },
  {
@@ -1023,20 +1129,20 @@
   "src": "Komite slaytı",
   "stem": "Kardiyak tamponadın tanımı hangisidir?",
   "o": [
-   "Koroner arterin trombüsle tıkanması",
    "Mitral kapağın sarkması",
    "Artan perikard sıvısının kalbe basması",
    "Kalp kasının kalınlaşması",
+   "Koroner arterin trombüsle tıkanması",
    "Perikardın iltihaplanması"
   ],
   "why": "Fibröz zar genişleyemediğinden sıvı kalbe basınç yapar; bu duruma kardiyak tamponad denir.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Myokard infarktüsüne yol açar.",
-   "B": "Mitral kapak prolapsusudur.",
-   "D": "Hipertrofidir.",
+   "A": "Mitral kapak prolapsusudur.",
+   "C": "Hipertrofidir.",
+   "D": "Myokard infarktüsüne yol açar.",
    "E": "Perikardittir; sıvı artışına neden olabilir."
   }
  },
@@ -1049,21 +1155,21 @@
   "src": "Komite slaytı",
   "stem": "Perikard boşluğunda biriken sıvının kalbe basınç yapmasının nedeni hangisidir?",
   "o": [
-   "Sinus coronarius'un tıkanması",
-   "Endocardium'un kalınlaşması",
    "Lamina visceralis'in kalbe yapışık olması",
-   "Diaphragma'nın yukarı çıkması",
-   "Fibröz pericardium'un genişleyememesi"
+   "Endocardium'un kalınlaşması",
+   "Fibröz pericardium'un genişleyememesi",
+   "Sinus coronarius'un tıkanması",
+   "Diaphragma'nın yukarı çıkması"
   ],
   "why": "Fibröz zar genişleyemediğinden, sıvı kalbe basınç yapar.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Kalbin venöz dönüşüyle ilgilidir.",
+   "A": "Bu normal bir durumdur, basınç nedeni değildir.",
    "B": "İç tabaka ile ilgisi yoktur.",
-   "C": "Bu normal bir durumdur, basınç nedeni değildir.",
-   "D": "Tamponadın tanımında yer almaz."
+   "D": "Kalbin venöz dönüşüyle ilgilidir.",
+   "E": "Tamponadın tanımında yer almaz."
   }
  },
  {
@@ -1075,21 +1181,21 @@
   "src": "Komite slaytı",
   "stem": "Liquor pericardii'nin görevi hangisidir?",
   "o": [
-   "Kalp çalışırken sürtünmeyi engellemek",
    "Kalbi sternuma sabitlemek",
-   "Uyarıyı ventriküllere iletmek",
    "Kapakların geri kaçırmasını önlemek",
-   "Kalp kasını beslemek"
+   "Kalp kasını beslemek",
+   "Uyarıyı ventriküllere iletmek",
+   "Kalp çalışırken sürtünmeyi engellemek"
   ],
   "why": "Kalbin çalışması sırasında sürtünmesini engelleyen sıvı liquor pericardii'dir.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Pericardium fibrosum'un bağlantıları sağlar.",
-   "C": "İletim sistemi yapar.",
-   "D": "Kapak ve chorda tendinea'ların işidir.",
-   "E": "Bu görev koroner arterlerindir."
+   "A": "Pericardium fibrosum'un bağlantıları sağlar.",
+   "B": "Kapak ve chorda tendinea'ların işidir.",
+   "C": "Bu görev koroner arterlerindir.",
+   "D": "İletim sistemi yapar."
   }
  },
  {
@@ -1101,21 +1207,21 @@
   "src": "Komite slaytı",
   "stem": "Kardiyak tamponadda perikard boşluğundaki sıvının iğneyle boşaltılması işlemi hangisidir?",
   "o": [
-   "Koroner anjiyoplasti",
+   "Perikardiyosentez",
    "Sinus transversus klempi",
-   "Stent yerleştirme",
    "Koroner bypass",
-   "Perikardiyosentez"
+   "Stent yerleştirme",
+   "Koroner anjiyoplasti"
   ],
   "why": "Kardiyak tamponad olursa yapılır; perikard boşluğu içindeki sıvı dışarı çıkartılır.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Daralan koroner damarın mekanik olarak genişletilmesidir.",
    "B": "Büyük damarların cerrahi sırasında bağlanmasıdır.",
-   "C": "Damar duvarına destek veren çelik kafesin takılmasıdır.",
-   "D": "Tıkanıklığın ötesine damar köprüsü kurulmasıdır."
+   "C": "Tıkanıklığın ötesine damar köprüsü kurulmasıdır.",
+   "D": "Damar duvarına destek veren çelik kafesin takılmasıdır.",
+   "E": "Daralan koroner damarın mekanik olarak genişletilmesidir."
   }
  },
  {
@@ -1127,21 +1233,21 @@
   "src": "Komite slaytı",
   "stem": "Perikardiyosentezde iğne nereden girilir?",
   "o": [
-   "Sol 5. ya da 6. interkostal aralık, sternuma yakın",
    "Sağ 5. ya da 6. interkostal aralık, sternuma yakın",
    "Sağ 2. interkostal aralık, sternuma yakın",
-   "Sol 2. interkostal aralık, sternuma yakın",
-   "Sol 5. interkostal aralık, orta hattın 7-9 cm solu"
+   "Sol 5. interkostal aralık, orta hattın 7-9 cm solu",
+   "Sol 5. ya da 6. interkostal aralık, sternuma yakın",
+   "Sol 2. interkostal aralık, sternuma yakın"
   ],
   "why": "Sol 5. ya da 6. interkostal aralıktan, sternuma yakın yerden iğne ile girilir.",
   "bolum": "Perikardit, tamponad ve perikardiyosentez",
   "akilda": "Perikard hastalıkları|**Perikardit**: ani, keskin göğüs ağrısı (omuz, boyun, sırt) · Sıvı **250-500 cm³** olabilir; fibröz zar **genişlemez** → kalbe bası = **kardiyak tamponad** · Tedavi: **perikardiyosentez** — **sol 5. ya da 6. interkostal** aralık, sternuma yakın · Ağrı **parietal** yapraktan (**n. phrenicus**), sternum arkasında",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Taraf yanlıştır; solda girilir.",
-   "C": "Aort kapağının dinleme yeridir.",
-   "D": "Pulmoner kapağın dinleme yeridir.",
-   "E": "Mitral odağıdır (apex)."
+   "A": "Taraf yanlıştır; solda girilir.",
+   "B": "Aort kapağının dinleme yeridir.",
+   "C": "Mitral odağıdır (apex).",
+   "E": "Pulmoner kapağın dinleme yeridir."
   }
  },
  {
@@ -1179,21 +1285,21 @@
   "src": "Komite slaytı",
   "stem": "Pericardium çıkmazları hangi yapraklar arasındaki geçiş yerinde oluşur?",
   "o": [
-   "Pleura parietalis – pleura visceralis",
    "Lamina visceralis – lamina parietalis",
-   "Epicardium – myocardium",
+   "Lamina parietalis – pericardium fibrosum",
    "Endocardium – epicardium",
-   "Lamina parietalis – pericardium fibrosum"
+   "Epicardium – myocardium",
+   "Pleura parietalis – pleura visceralis"
   ],
   "why": "Büyük damarların kalbe yakın yerlerinde lamina visceralis'in lamina parietalis'e atladığı yerde oluşur.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Akciğer zarının yapraklarıdır.",
-   "C": "Kalp duvarının tabakalarıdır.",
-   "D": "Aralarında myocardium vardır.",
-   "E": "Bunlar birbirine yapışıktır."
+   "B": "Bunlar birbirine yapışıktır.",
+   "C": "Aralarında myocardium vardır.",
+   "D": "Kalp duvarının tabakalarıdır.",
+   "E": "Akciğer zarının yapraklarıdır."
   }
  },
  {
@@ -1207,19 +1313,19 @@
   "o": [
    "V. cava inferior'un arkası, diaphragma'nın üstü",
    "Sol atriumun arkası, oesophagus'un önü",
-   "Aorta ve truncus pulmonalis'in arkası, v. cava superior'un önü",
    "Aorta ile truncus pulmonalis'in arası, conus arteriosus'un önü",
-   "Aorta ve truncus pulmonalis'in önü, v. cava superior'un arkası"
+   "Aorta ve truncus pulmonalis'in önü, v. cava superior'un arkası",
+   "Aorta ve truncus pulmonalis'in arkası, v. cava superior'un önü"
   ],
   "why": "Aorta ve truncus pulmonalis'in arkasında, v. cava superior'un önündedir.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "V. cava inferior, sinus obliquus'un sağ alt sınırıdır.",
    "B": "Sinus obliquus pericardii'nin yeridir.",
-   "D": "Sinüs iki arterin arasında değil arkasındadır.",
-   "E": "Ön-arka ilişkisi terstir."
+   "C": "Sinüs iki arterin arasında değil arkasındadır.",
+   "D": "Ön-arka ilişkisi terstir."
   }
  },
  {
@@ -1231,21 +1337,21 @@
   "src": "Komite slaytı",
   "stem": "Kalbe giren arterlerle venleri birbirinden ayıran pericardium çıkmazı hangisidir?",
   "o": [
-   "Sinus obliquus pericardii",
-   "Cavitas pericardiaca",
    "Haller çıkmazı",
    "Sinus transversus pericardii",
-   "Sinus coronarius"
+   "Sinus coronarius",
+   "Cavitas pericardiaca",
+   "Sinus obliquus pericardii"
   ],
   "why": "Sinus transversus pericardii arterler ile venleri ayırır.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Sol atriumun arkasındaki çıkmazdır.",
-   "B": "Çıkmazların içinde bulunduğu genel boşluktur.",
-   "C": "Sinus obliquus'un diğer adıdır.",
-   "E": "Çıkmaz değil, kalbin en büyük venidir."
+   "A": "Sinus obliquus'un diğer adıdır.",
+   "C": "Çıkmaz değil, kalbin en büyük venidir.",
+   "D": "Çıkmazların içinde bulunduğu genel boşluktur.",
+   "E": "Sol atriumun arkasındaki çıkmazdır."
   }
  },
  {
@@ -1257,21 +1363,21 @@
   "src": "Komite slaytı",
   "stem": "Sinus transversus pericardii'ye sokulan işaret parmağının önünde ve arkasında ne kalır?",
   "o": [
+   "Önde v. cava superior, arkada aorta ve truncus pulmonalis",
    "Önde v. pulmonalis dextra, arkada v. cava inferior",
-   "Önde sol atrium, arkada oesophagus",
-   "Önde sternum, arkada aorta ascendens",
    "Önde aorta ve truncus pulmonalis, arkada v. cava superior",
-   "Önde v. cava superior, arkada aorta ve truncus pulmonalis"
+   "Önde sternum, arkada aorta ascendens",
+   "Önde sol atrium, arkada oesophagus"
   ],
   "why": "Parmağın önünde aorta ve truncus pulmonalis, arkasında v. cava superior kalır.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Sinus obliquus'un sınırlarıdır.",
-   "B": "Sinus obliquus'un komşularıdır.",
-   "C": "Parmak pericardium boşluğundadır, sternum önde kalan komşu değildir.",
-   "E": "Ön ve arka yer değiştirmiştir."
+   "A": "Ön ve arka yer değiştirmiştir.",
+   "B": "Sinus obliquus'un sınırlarıdır.",
+   "D": "Parmak pericardium boşluğundadır, sternum önde kalan komşu değildir.",
+   "E": "Sinus obliquus'un komşularıdır."
   }
  },
  {
@@ -1283,21 +1389,21 @@
   "src": "Komite slaytı",
   "stem": "Kalp cerrahisinde büyük damarların bağlanıp dolaşımın durdurulduğu düzey hangi çıkmaza göre belirlenir?",
   "o": [
-   "Sinus transversus pericardii",
-   "Sinus obliquus pericardii",
-   "Sinus coronarius",
    "Sulcus terminalis",
-   "Sulcus coronarius"
+   "Sinus coronarius",
+   "Sulcus coronarius",
+   "Sinus transversus pericardii",
+   "Sinus obliquus pericardii"
   ],
   "why": "Bu çıkmazın hizasının üstünde büyük damarlar bağlanır ve cerrahi işlem yapılır.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Sol atriumun arkasındadır; büyük arterlere ulaşmaz.",
-   "C": "Kalbin venöz kanını toplayan vendir.",
-   "D": "Sağ atriumun dış yüzündedir.",
-   "E": "Kalbin dış yüzündeki oluktur."
+   "A": "Sağ atriumun dış yüzündedir.",
+   "B": "Kalbin venöz kanını toplayan vendir.",
+   "C": "Kalbin dış yüzündeki oluktur.",
+   "E": "Sol atriumun arkasındadır; büyük arterlere ulaşmaz."
   }
  },
  {
@@ -1309,21 +1415,21 @@
   "src": "Komite slaytı",
   "stem": "Haller çıkmazı hangisidir?",
   "o": [
-   "Fossa ovalis",
+   "Sinus obliquus pericardii",
    "Sinus transversus pericardii",
-   "Cavitas pericardiaca",
    "Sinus coronarius",
-   "Sinus obliquus pericardii"
+   "Fossa ovalis",
+   "Cavitas pericardiaca"
   ],
   "why": "Sinus obliquus pericardii'nin diğer adı Haller çıkmazıdır.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Septum interatriale'deki çukurdur.",
    "B": "Büyük arterlerin arkasındaki çıkmazdır.",
-   "C": "İki seröz yaprak arasındaki boşluğun tümüdür.",
-   "D": "Kalbin venöz kanını sağ atriuma taşır."
+   "C": "Kalbin venöz kanını sağ atriuma taşır.",
+   "D": "Septum interatriale'deki çukurdur.",
+   "E": "İki seröz yaprak arasındaki boşluğun tümüdür."
   }
  },
  {
@@ -1335,21 +1441,21 @@
   "src": "Komite slaytı",
   "stem": "Apex cordis kaldırılıp kalbin altında yukarı ve sağa ilerlenirse hangi boşluğun arkasında sinus obliquus görülür?",
   "o": [
-   "Sağ atrium",
    "Aorta ascendens",
-   "Sol atrium",
+   "Sağ atrium",
+   "Sağ ventrikül",
    "Sol ventrikül",
-   "Sağ ventrikül"
+   "Sol atrium"
   ],
   "why": "Apex cordis kaldırılıp yukarı ve sağa ilerlenirse sol atriumun arkasında bu çıkmaz görülür.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Sağ tarafta v. cava inferior ve v. pulmonalis dextra sınırı oluşturur.",
-   "B": "Arkasında sinus transversus bulunur.",
-   "D": "Apex tarafındadır; çıkmaz daha yukarıdadır.",
-   "E": "Kalbin ön yüzünü yapar."
+   "A": "Arkasında sinus transversus bulunur.",
+   "B": "Sağ tarafta v. cava inferior ve v. pulmonalis dextra sınırı oluşturur.",
+   "C": "Kalbin ön yüzünü yapar.",
+   "D": "Apex tarafındadır; çıkmaz daha yukarıdadır."
   }
  },
  {
@@ -1362,19 +1468,19 @@
   "stem": "Sinus obliquus pericardii'nin komşuluğu ile ilgili hangisi yanlıştır?",
   "o": [
    "Sol-üst – v. pulmonalis sinistra",
-   "Ön – oesophagus",
-   "Sağ-üst – v. pulmonalis dextra",
    "Arka – oesophagus",
+   "Sağ-üst – v. pulmonalis dextra",
+   "Ön – oesophagus",
    "Sağ-alt – v. cava inferior"
   ],
   "why": "Arkada oesophagus bulunur; çıkmazın önünde sol atrium vardır.",
   "bolum": "Pericardium çıkmazları",
   "akilda": "Pericardium sinüsleri|**Sinus transversus**: **aorta + truncus pulmonalis'in arkası**, **VCS'nin önü**; arterleri venlerden ayırır; cerrahide klemp yeri · **Sinus obliquus (Haller)**: **sol atriumun arkası**; sol-üst **v. pulmonalis sinistra**, sağ-üst **v. pulmonalis dextra**, sağ-alt **VCI**, arkada **oesophagus**",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Doğru: sol akciğer venleri sınır yapar.",
+   "B": "Doğru: çıkmazın arkasında yemek borusu vardır.",
    "C": "Doğru: sağ akciğer venleri sınır yapar.",
-   "D": "Doğru: çıkmazın arkasında yemek borusu vardır.",
    "E": "Doğru: alt ana ven sağ alttadır."
   }
  },
@@ -1388,19 +1494,19 @@
   "stem": "Parietal pericardium'u besleyen a. pericardiacophrenica ve a. musculophrenica hangi arterden çıkar?",
   "o": [
    "Aorta thoracica",
-   "A. subclavia (doğrudan)",
    "A. coronaria dextra",
    "A. thoracica interna",
+   "A. subclavia (doğrudan)",
    "A. coronaria sinistra"
   ],
   "why": "A. subclavia'dan çıkan a. thoracica interna'nın dalları a. pericardiacophrenica ve a. musculophrenica'dır.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "A. bronchialis, oesophagea ve phrenica superior'u verir.",
-   "B": "Arada a. thoracica interna vardır.",
-   "C": "Visceral pericardium'u besler.",
+   "B": "Visceral pericardium'u besler.",
+   "D": "Arada a. thoracica interna vardır.",
    "E": "Visceral pericardium'u besleyen diğer koroner arterdir."
   }
  },
@@ -1413,21 +1519,21 @@
   "src": "Komite slaytı",
   "stem": "Parietal pericardium'a dal veren arterlerden hangisi aorta thoracica'dan çıkar?",
   "o": [
-   "A. thoracica interna",
    "A. pericardiacophrenica",
+   "A. phrenica superior",
    "A. coronaria sinistra",
    "A. musculophrenica",
-   "A. phrenica superior"
+   "A. thoracica interna"
   ],
   "why": "Aorta thoracica'dan çıkan a. bronchialis, a. oesophagea ve a. phrenica superior'dan dallar gelir.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "A. subclavia'dan çıkar.",
-   "B": "A. thoracica interna'nın dalıdır.",
+   "A": "A. thoracica interna'nın dalıdır.",
    "C": "Aorta ascendens'ten çıkar ve visceral yaprağı besler.",
-   "D": "A. thoracica interna'nın diğer dalıdır."
+   "D": "A. thoracica interna'nın diğer dalıdır.",
+   "E": "A. subclavia'dan çıkar."
   }
  },
  {
@@ -1440,20 +1546,20 @@
   "stem": "Parietal pericardium'un venleri nereye açılır?",
   "o": [
    "V. pulmonalis ve sol atrium",
-   "V. azygos ve v. thoracica interna",
    "Sinus coronarius",
+   "V. cordis magna ve v. cordis media",
    "V. cava inferior ve v. hepatica",
-   "V. cordis magna ve v. cordis media"
+   "V. azygos ve v. thoracica interna"
   ],
   "why": "Parietal pericardium'un venleri v. azygos ve v. thoracica interna'ya açılır.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Akciğerden gelen temiz kanın yoludur.",
-   "C": "Visceral pericardium venlerinin açıldığı yerdir.",
-   "D": "Parietal pericardium için tarif edilmez.",
-   "E": "Kalbin kendi venleridir."
+   "B": "Visceral pericardium venlerinin açıldığı yerdir.",
+   "C": "Kalbin kendi venleridir.",
+   "D": "Parietal pericardium için tarif edilmez."
   }
  },
  {
@@ -1466,20 +1572,46 @@
   "stem": "Pericardium ağrısını taşıyan sinir hangisidir?",
   "o": [
    "N. laryngeus recurrens",
-   "N. intercostalis",
    "N. phrenicus",
    "N. vagus",
-   "Truncus sympathicus"
+   "Truncus sympathicus",
+   "N. intercostalis"
   ],
   "why": "Parietal pericardium'un siniri n. phrenicus'tan gelir ve duyusunu alır.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Pericardium'un siniri olarak verilmez.",
-   "B": "Pericardium duyusunu alan sinir değildir.",
-   "D": "Visceral pericardium'a gelir; bu yaprakta duyu siniri yoktur.",
-   "E": "Visceral yaprağa gelir, ağrı duyusu taşıdığı söylenmez."
+   "C": "Visceral pericardium'a gelir; bu yaprakta duyu siniri yoktur.",
+   "D": "Visceral yaprağa gelir, ağrı duyusu taşıdığı söylenmez.",
+   "E": "Pericardium duyusunu alan sinir değildir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 75,
+  "hl": "N. phrenicus; V. pericardiaco: phrenica",
+  "tag": "fakulte",
+  "src": "2024-25 Kurul 1, S22",
+  "stem": "Pericardium ile ilgili aşağıdaki ifadelerden hangisi doğru değildir?",
+  "o": [
+   "Sinus transversus pericardii, aorta ascendens'in arkasındadır.",
+   "Sinus obliquus pericardii, basis cordis ile oesophagus arasındadır.",
+   "Nervus phrenicus'lar, pericardium serosum üzerinde seyreder.",
+   "Lamina visceralis pericardii, koroner arterler tarafından beslenir.",
+   "Sol 5. ve 6. intercostal aralıklardan sternum kenarından girilerek pericard sıvısı alınır."
+  ],
+  "why": "Şekilde n. phrenicus, a. ve v. pericardiacophrenica ile birlikte pericardium fibrosum'un dışından iner; serosum üzerinde seyretmez.",
+  "bolum": "Pericardium'un damar ve sinirleri",
+  "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
+  "a": "C",
+  "x": {
+   "A": "Doğru: aorta ve truncus pulmonalis'in arkası, v. cava superior'un önüdür.",
+   "B": "Doğru: çıkmazın arkasında oesophagus bulunur.",
+   "D": "Doğru: a. coronaria dextra ve sinistra besler.",
+   "E": "Doğru: perikardiyosentezin giriş yeridir."
   }
  },
  {
@@ -1491,20 +1623,20 @@
   "src": "Komite slaytı",
   "stem": "Pericardium ağrısı hangi yapraktan kaynaklanır ve nerede hissedilir?",
   "o": [
-   "Parietal yaprak; sternum'un arkası",
+   "Visceral yaprak; sağ omuz",
    "Epicardium; karın üst bölümü",
    "Visceral yaprak; sternum'un arkası",
-   "Visceral yaprak; sağ omuz",
+   "Parietal yaprak; sternum'un arkası",
    "Parietal yaprak; sol meme başının altı"
   ],
   "why": "Ağrı parietal yapraktan kaynaklanır ve sternum'un arkasında hissedilir.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Hem yaprak hem yer yanlıştır.",
    "B": "Epicardium visceral yapraktır, duyusu yoktur.",
    "C": "Visceral yaprakta duyu siniri bulunmaz.",
-   "D": "Hem yaprak hem yer yanlıştır.",
    "E": "Yaprak doğru, yer apex cordis'in yeridir."
   }
  },
@@ -1518,8 +1650,8 @@
   "stem": "Visceral pericardium ile ilgili hangisi doğrudur?",
   "o": [
    "Venleri sinus coronarius'a açılır",
-   "Arterleri a. thoracica interna'dan gelir",
    "Ağrıya en duyarlı yapraktır",
+   "Arterleri a. thoracica interna'dan gelir",
    "Venleri v. azygos'a açılır",
    "Siniri n. phrenicus'tur"
   ],
@@ -1528,8 +1660,8 @@
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
   "a": "A",
   "x": {
-   "B": "Parietal pericardium'un beslenmesidir.",
-   "C": "Bu yaprakta duyu siniri bulunmaz.",
+   "B": "Bu yaprakta duyu siniri bulunmaz.",
+   "C": "Parietal pericardium'un beslenmesidir.",
    "D": "Parietal pericardium'un venöz drenajıdır.",
    "E": "N. phrenicus parietal yaprağın siniridir."
   }
@@ -1543,20 +1675,20 @@
   "src": "Komite slaytı",
   "stem": "Visceral pericardium'un sinirleri hangileridir?",
   "o": [
-   "N. laryngeus recurrens ve n. vagus",
-   "N. intercostalis ve n. phrenicus",
    "N. phrenicus ve n. vagus",
+   "N. laryngeus recurrens ve n. vagus",
    "N. vagus ve truncus sympathicus",
+   "N. intercostalis ve n. phrenicus",
    "N. phrenicus ve truncus sympathicus"
   ],
   "why": "Visceral pericardium'un sinirleri n. vagus ve truncus sympathicus'tan gelir.",
   "bolum": "Pericardium'un damar ve sinirleri",
   "akilda": "Pericardium: damar ve sinir|**Parietal**: a. thoracica interna → **a. pericardiacophrenica, a. musculophrenica**; aorta thoracica → a. bronchialis, oesophagea, phrenica superior · ven: **v. azygos, v. thoracica interna** · sinir: **n. phrenicus** (ağrı buradan) · **Visceral**: **aa. coronariae**, **sinus coronarius**, **n. vagus + truncus sympathicus**; **duyusu yok**",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Yalnız n. vagus doğrudur.",
-   "B": "Visceral yaprağın sinirleri değildir.",
-   "C": "N. phrenicus parietal pericardium'undur.",
+   "A": "N. phrenicus parietal pericardium'undur.",
+   "B": "Yalnız n. vagus doğrudur.",
+   "D": "Visceral yaprağın sinirleri değildir.",
    "E": "N. phrenicus parietal yaprağın duyusunu alır."
   }
  },
@@ -1569,47 +1701,47 @@
   "src": "Komite slaytı",
   "stem": "Myokard infarktüsünün tanımı hangisidir?",
   "o": [
-   "Perikard sıvısının kalbe basması",
-   "Perikardın ani iltihabı",
    "Lokal iskemiye bağlı kalp kası nekrozu",
+   "Kalp kasının basınca bağlı kalınlaşması",
    "Mitral kapağın atriuma sarkması",
-   "Kalp kasının basınca bağlı kalınlaşması"
+   "Perikardın ani iltihabı",
+   "Perikard sıvısının kalbe basması"
   ],
   "why": "Koroner arterlerdeki trombüs veya emboli sonucu oluşan obstrüksiyonun neden olduğu lokal iskemiden kaynaklanan kalp kası nekrozudur.",
   "bolum": "Koroner hastalıklar ve girişimler",
   "akilda": "Koroner hastalık|**MI**: koronerde **trombüs/emboli** → vazospazm/obstrüksiyon → **iskemi** → kalp kası **nekrozu** · **Bypass**: **a. thoracica interna, a. radialis, v. saphena magna / parva** ile tıkanıklığın **distaline** köprü · **Anjiyoplasti**: darlığın mekanik genişletilmesi · **Stent**: ağ şeklinde çelik kafes",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Kardiyak tamponaddır.",
-   "B": "Perikardittir.",
-   "D": "Mitral kapak prolapsusudur.",
-   "E": "Hipertrofidir, nekroz değildir."
+   "B": "Hipertrofidir, nekroz değildir.",
+   "C": "Mitral kapak prolapsusudur.",
+   "D": "Perikardittir.",
+   "E": "Kardiyak tamponaddır."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_kalp2",
   "p": 88,
-  "hl": "a. thoracica interna, a. radialis, v. saphena magna",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner bypassta köprü damarı olarak kullanıldığı belirtilmeyen damar hangisidir?",
+  "hl": "a. thoracica interna, a. radialis, v. saphena magna, v. saphena parva",
+  "tag": "fakulte",
+  "src": "2023-24 Kurul 1, S9",
+  "stem": "By-pass işlemlerinde aşağıdaki damarlardan hangisi sık kullanılır?",
   "o": [
-   "A. radialis",
-   "V. saphena magna",
-   "A. thoracica interna",
-   "V. saphena parva",
-   "V. azygos"
+   "V. facialis",
+   "V. basilica",
+   "V. femoralis",
+   "V. tibialis anterior",
+   "V. saphena magna"
   ],
-  "why": "A. thoracica interna, a. radialis, v. saphena magna ve v. saphena parva kullanılır.",
+  "why": "Koroner bypassta köprü damarı olarak a. thoracica interna, a. radialis, v. saphena magna ve v. saphena parva kullanılır; köprü tıkanıklığın distaline bağlanır.",
   "bolum": "Koroner hastalıklar ve girişimler",
   "akilda": "Koroner hastalık|**MI**: koronerde **trombüs/emboli** → vazospazm/obstrüksiyon → **iskemi** → kalp kası **nekrozu** · **Bypass**: **a. thoracica interna, a. radialis, v. saphena magna / parva** ile tıkanıklığın **distaline** köprü · **Anjiyoplasti**: darlığın mekanik genişletilmesi · **Stent**: ağ şeklinde çelik kafes",
   "a": "E",
   "x": {
-   "A": "Ön koldan alınan köprü arteridir.",
-   "B": "Alt taraftan alınan köprü venidir.",
-   "C": "Köprü için kullanılan arterdir.",
-   "D": "Alt taraftan alınan diğer köprü venidir."
+   "A": "Yüz venidir, köprü damarı olarak alınmaz.",
+   "B": "Kol venidir; koldan köprü için a. radialis alınır.",
+   "C": "Alt ekstremitenin derin venidir; köprü için yüzeyel venler seçilir.",
+   "D": "Bacağın derin venidir, kullanılan damarlar arasında değildir."
   }
  },
  {
@@ -1622,19 +1754,19 @@
   "stem": "Koroner bypassta köprü tıkanıklığın neresine bağlanır?",
   "o": [
    "Tam üzerine",
-   "Distaline",
    "Proksimaline",
    "Sinus coronarius'a",
+   "Distaline",
    "Truncus pulmonalis'e"
   ],
   "why": "Aorta'dan veya koroner arterlerden, tıkanıklığın distaline köprü yapılarak kan akışı sağlanır.",
   "bolum": "Koroner hastalıklar ve girişimler",
   "akilda": "Koroner hastalık|**MI**: koronerde **trombüs/emboli** → vazospazm/obstrüksiyon → **iskemi** → kalp kası **nekrozu** · **Bypass**: **a. thoracica interna, a. radialis, v. saphena magna / parva** ile tıkanıklığın **distaline** köprü · **Anjiyoplasti**: darlığın mekanik genişletilmesi · **Stent**: ağ şeklinde çelik kafes",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Tıkalı bölgeye bağlamak akımı sağlamaz.",
-   "C": "Köprü kanı tıkanıklığın ötesine ulaştırmalıdır.",
-   "D": "Köprü arteriyel tarafa yapılır.",
+   "B": "Köprü kanı tıkanıklığın ötesine ulaştırmalıdır.",
+   "C": "Köprü arteriyel tarafa yapılır.",
    "E": "Köprü aorta'dan veya koroner arterden yapılır."
   }
  },
@@ -1647,21 +1779,21 @@
   "src": "Komite slaytı",
   "stem": "Koroner anjiyoplasti hangi işlemdir?",
   "o": [
-   "Tıkanıklığın ötesine damar köprüsü kurulması",
    "Perikard sıvısının boşaltılması",
-   "Darlığın mekanik olarak genişletilmesi",
+   "Damarın çelik kafesle desteklenmesi",
+   "Tıkanıklığın ötesine damar köprüsü kurulması",
    "Büyük damarların bağlanması",
-   "Damarın çelik kafesle desteklenmesi"
+   "Darlığın mekanik olarak genişletilmesi"
   ],
   "why": "Koroner anjiyoplasti, darlık bölgesinin mekanik olarak genişletilmesidir.",
   "bolum": "Koroner hastalıklar ve girişimler",
   "akilda": "Koroner hastalık|**MI**: koronerde **trombüs/emboli** → vazospazm/obstrüksiyon → **iskemi** → kalp kası **nekrozu** · **Bypass**: **a. thoracica interna, a. radialis, v. saphena magna / parva** ile tıkanıklığın **distaline** köprü · **Anjiyoplasti**: darlığın mekanik genişletilmesi · **Stent**: ağ şeklinde çelik kafes",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Koroner bypasstır.",
-   "B": "Perikardiyosentezdir.",
-   "D": "Kalp cerrahisinde sinus transversus düzeyinde yapılır.",
-   "E": "Stent yerleştirmedir; anjiyoplastinin yerine geçmiştir."
+   "A": "Perikardiyosentezdir.",
+   "B": "Stent yerleştirmedir; anjiyoplastinin yerine geçmiştir.",
+   "C": "Koroner bypasstır.",
+   "D": "Kalp cerrahisinde sinus transversus düzeyinde yapılır."
   }
  },
  {
@@ -1673,21 +1805,21 @@
   "src": "Komite slaytı",
   "stem": "Günümüzde anjiyoplasti yerine daha çok kullanılan yöntem hangisidir?",
   "o": [
-   "V. saphena magna çıkarılması",
-   "Lig. arteriosum'un kesilmesi",
-   "Perikardiyosentez",
    "Sinus transversus klempi",
-   "Stent yerleştirilmesi"
+   "Perikardiyosentez",
+   "Stent yerleştirilmesi",
+   "V. saphena magna çıkarılması",
+   "Lig. arteriosum'un kesilmesi"
   ],
   "why": "Damar duvarına mekanik destek olan ağ şeklinde çelik kafesler (stent) yerleştirilmektedir.",
   "bolum": "Koroner hastalıklar ve girişimler",
   "akilda": "Koroner hastalık|**MI**: koronerde **trombüs/emboli** → vazospazm/obstrüksiyon → **iskemi** → kalp kası **nekrozu** · **Bypass**: **a. thoracica interna, a. radialis, v. saphena magna / parva** ile tıkanıklığın **distaline** köprü · **Anjiyoplasti**: darlığın mekanik genişletilmesi · **Stent**: ağ şeklinde çelik kafes",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bypass için damar hazırlanmasıdır.",
-   "B": "Koroner darlıkla ilgisi yoktur.",
-   "C": "Tamponadda sıvı boşaltma işlemidir.",
-   "D": "Açık kalp cerrahisinin bir basamağıdır."
+   "A": "Açık kalp cerrahisinin bir basamağıdır.",
+   "B": "Tamponadda sıvı boşaltma işlemidir.",
+   "D": "Bypass için damar hazırlanmasıdır.",
+   "E": "Koroner darlıkla ilgisi yoktur."
   }
  },
  {
@@ -1699,21 +1831,21 @@
   "src": "Komite slaytı",
   "stem": "Kalbin çalışmasını vücudun ihtiyacına göre ayarlayan sistem hangisidir?",
   "o": [
-   "Kalp iskeleti",
-   "Otonom sinir sistemi",
-   "İstemli motor sinirler",
    "N. phrenicus",
-   "Purkinje lifleri"
+   "Otonom sinir sistemi",
+   "Purkinje lifleri",
+   "İstemli motor sinirler",
+   "Kalp iskeleti"
   ],
   "why": "Kalbin çalışmasının vücudun ihtiyaçlarına göre ayarlanması otonom sinir sistemi tarafından kontrol edilir.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
   "a": "B",
   "x": {
-   "A": "Kas liflerine tutunma yeri sağlar.",
-   "C": "Kalbe sempatik ve parasempatik lifler gelir.",
-   "D": "Parietal pericardium'un duyusunu alır.",
-   "E": "Uyarıyı ventrikül duvarına dağıtır, ihtiyaca göre ayar yapmaz."
+   "A": "Parietal pericardium'un duyusunu alır.",
+   "C": "Uyarıyı ventrikül duvarına dağıtır, ihtiyaca göre ayar yapmaz.",
+   "D": "Kalbe sempatik ve parasempatik lifler gelir.",
+   "E": "Kas liflerine tutunma yeri sağlar."
   }
  },
  {
@@ -1725,21 +1857,21 @@
   "src": "Komite slaytı",
   "stem": "Kalp kasını iskelet kasından ayıran özellik hangisidir?",
   "o": [
-   "Kendi kendine uyarı oluşturması",
-   "Sinirsiz hiç çalışamaması",
-   "Çizgili yapıda olmaması",
+   "Yalnız parasempatik lifler alması",
    "Tek tabakalı olması",
-   "Yalnız parasempatik lifler alması"
+   "Kendi kendine uyarı oluşturması",
+   "Çizgili yapıda olmaması",
+   "Sinirsiz hiç çalışamaması"
   ],
   "why": "Kalp kası kendi kendine uyartı oluşturabilir ve bu uyartıyı iletebilir.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Tüm sinirlerden arındırılsa bile çalışır.",
-   "C": "Kalp kası da çizgilidir.",
-   "D": "Atriumda iki, ventrikülde üç tabakalıdır.",
-   "E": "Hem sempatik hem parasempatik lif alır."
+   "A": "Hem sempatik hem parasempatik lif alır.",
+   "B": "Atriumda iki, ventrikülde üç tabakalıdır.",
+   "D": "Kalp kası da çizgilidir.",
+   "E": "Tüm sinirlerden arındırılsa bile çalışır."
   }
  },
  {
@@ -1752,19 +1884,19 @@
   "stem": "Tüm sinir bağlantıları kesilen (nakledilen) bir kalp için hangisi beklenir?",
   "o": [
    "Yalnız atriumları kasılır",
+   "Çalışır ama ihtiyacı karşılayamaz",
    "Yalnız ventrikülleri kasılır",
    "Hemen durur",
-   "Çalışır ama ihtiyacı karşılayamaz",
    "Eskisi gibi ihtiyaca tam uyum sağlar"
   ],
   "why": "Kalp, gelen bütün sinirlerden arındırılsa bile çalışır fakat vücudun ihtiyacını karşılayamaz.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Uyarı His demetiyle ventriküllere de ulaşır.",
-   "B": "Uyarı atriumdaki düğümden başlar.",
-   "C": "Uyarıyı kendi düğümleri oluşturur, durmaz.",
+   "C": "Uyarı atriumdaki düğümden başlar.",
+   "D": "Uyarıyı kendi düğümleri oluşturur, durmaz.",
    "E": "Uyumu sağlayan otonom sinirlerdir."
   }
  },
@@ -1777,21 +1909,21 @@
   "src": "Komite slaytı",
   "stem": "Nodus sinoatrialis nerede bulunur?",
   "o": [
-   "Sol atriumun arka duvarında",
+   "V. cava superior'un sağ atriuma açıldığı yerde",
    "Sinus coronarius deliğinin yakınında",
-   "Septum interventriculare'de",
    "V. cava inferior'un sağ atriuma açıldığı yerde",
-   "V. cava superior'un sağ atriuma açıldığı yerde"
+   "Sol atriumun arka duvarında",
+   "Septum interventriculare'de"
   ],
   "why": "Nodus sinoatrialis, v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda bulunur.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Her iki düğüm de sağ atriumdadır.",
    "B": "Nodus atrioventricularis'in yeridir.",
-   "C": "Crus dextrum ve sinistrum'un bulunduğu bölmedir.",
-   "D": "Üst duvarda değil, altta kalır."
+   "C": "Üst duvarda değil, altta kalır.",
+   "D": "Her iki düğüm de sağ atriumdadır.",
+   "E": "Crus dextrum ve sinistrum'un bulunduğu bölmedir."
   }
  },
  {
@@ -1805,19 +1937,19 @@
   "o": [
    "Crus dextrum",
    "Fasciculus atrioventricularis",
+   "Nodus atrioventricularis",
    "Nodus sinuatrialis",
-   "Ostium sinus coronarii",
-   "Nodus atrioventricularis"
+   "Ostium sinus coronarii"
   ],
   "why": "Nodus sinuatrialis, v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda bulunur.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Septum interventriculare'den sağ ventriküle dağılır.",
    "B": "Nodus atrioventricularis'ten başlayıp septum interventriculare'ye iner.",
-   "D": "V. cava superior'un ağzından uzaktadır, yanında nodus atrioventricularis bulunur.",
-   "E": "Septum interatriale'de, sinus coronarius deliğinin yakınındadır."
+   "C": "Septum interatriale'de, sinus coronarius deliğinin yakınındadır.",
+   "E": "V. cava superior'un ağzından uzaktadır, yanında nodus atrioventricularis bulunur."
   }
  },
  {
@@ -1829,21 +1961,21 @@
   "src": "Komite slaytı",
   "stem": "Nodus sinoatrialis dakikada yaklaşık kaç uyarı oluşturur?",
   "o": [
-   "20-30",
-   "70-80",
    "250-500",
+   "40-50",
    "100-120",
-   "40-50"
+   "20-30",
+   "70-80"
   ],
   "why": "Bu düğüm dakikada 70-80 uyartı oluşturarak kalbin kasılmasını sağlar.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Perikard sıvısının normal miktarıdır (cm³).",
-   "C": "Hastalıkta perikard sıvısının miktarıdır (cm³).",
-   "D": "Verilen değerin üzerindedir.",
-   "E": "Slaytta verilen değerin altındadır."
+   "A": "Hastalıkta perikard sıvısının miktarıdır (cm³).",
+   "B": "Slaytta verilen değerin altındadır.",
+   "C": "Verilen değerin üzerindedir.",
+   "D": "Perikard sıvısının normal miktarıdır (cm³)."
   }
  },
  {
@@ -1855,21 +1987,21 @@
   "src": "1988 Sonbahar",
   "stem": "Nodus atrioventricularis (AV) kalpte hangi oluşumun içinde bulunur?",
   "o": [
-   "Trabecula septomarginalis",
+   "Crista supraventricularis",
    "Crista terminalis",
-   "Septum interventriculare",
    "Septum interatriale",
-   "Crista supraventricularis"
+   "Trabecula septomarginalis",
+   "Septum interventriculare"
   ],
   "why": "Nodus atrioventricularis, sinus coronarius'un sağ atriuma açıldığı delik yakınında septum interatriale'de bulunur.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "İçinden crus dextrum lifleri geçer.",
+   "A": "Sağ ventrikülün iç yüzündeki kabartıdır.",
    "B": "Sağ atriumun iç yüzündeki çıkıntıdır.",
-   "C": "His demetinin ulaşıp iki bacağa ayrıldığı yerdir.",
-   "E": "Sağ ventrikülün iç yüzündeki kabartıdır."
+   "D": "İçinden crus dextrum lifleri geçer.",
+   "E": "His demetinin ulaşıp iki bacağa ayrıldığı yerdir."
   }
  },
  {
@@ -1881,21 +2013,21 @@
   "src": "Komite slaytı",
   "stem": "His demetinin crus dextrum ve crus sinistrum'a ayrıldığı yer neresidir?",
   "o": [
-   "Septum interventriculare",
    "Septum interatriale",
+   "Septum interventriculare",
    "Conus arteriosus",
-   "Sağ atriumun üst duvarı",
-   "Apex cordis"
+   "Apex cordis",
+   "Sağ atriumun üst duvarı"
   ],
   "why": "Lifler septum interventriculare'ye ulaşır, burada crus dextrum ve sinistrum'a ayrılır.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Nodus atrioventricularis'in bulunduğu yerdir.",
+   "A": "Nodus atrioventricularis'in bulunduğu yerdir.",
    "C": "Sağ ventrikülün huni şeklindeki bölümüdür.",
-   "D": "Nodus sinoatrialis'in yeridir.",
-   "E": "Kalbin tepesidir; ayrılma septumda olur."
+   "D": "Kalbin tepesidir; ayrılma septumda olur.",
+   "E": "Nodus sinoatrialis'in yeridir."
   }
  },
  {
@@ -1922,6 +2054,58 @@
    "B": "His demeti AV düğümden sonradır.",
    "D": "Crura, His demetinin iki ayağıdır; ondan sonra gelir.",
    "E": "Purkinje lifleri en son basamaktır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 95,
+  "hl": "AV düğümüne gelir",
+  "tag": "fakulte",
+  "src": "2024-25 Kurul 1, S33",
+  "stem": "Sinoatriyal (SA) düğümde başlayan elektriksel uyarının ventriküllere iletilmesini sağlayan aşağıdakilerden hangisidir?",
+  "o": [
+   "Sinoatriyal (SA) düğüm",
+   "Purkinje lifleri",
+   "Atriyoventriküler (AV) düğüm",
+   "İnterkale disk yapı",
+   "Gap-junction kavşaklar"
+  ],
+  "why": "Uyarı atrium kasları boyunca yayılıp AV düğümüne gelir; buradan His demeti aracılığıyla ventriküllere iletilir.",
+  "bolum": "Kalbin iletim sistemi",
+  "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
+  "a": "C",
+  "x": {
+   "A": "Uyarının başladığı yerdir, ventriküle aktaran yer değildir.",
+   "B": "Uyarı ventriküle ulaştıktan sonra ventrikül duvarında yayar.",
+   "D": "Kas hücreleri arasındaki bağlantıdır; atriumdan ventriküle geçiş yolu değildir.",
+   "E": "Komşu hücreler arasında geçiş sağlar, iletim sisteminin düğümü değildir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 95,
+  "hl": "Purkinje liflerine iletilir ve böylece tüm kalbe yayılmış olur",
+  "tag": "fakulte",
+  "src": "2024-25 Kurul 1, S20",
+  "stem": "Aşağıda belirtilen hücre tiplerinden hangisi kalbin elektriksel uyarılarını iletmekle sorumludur?",
+  "o": [
+   "Fibroblastlar",
+   "Endotel hücreleri",
+   "Purkinje hücreleri",
+   "Plateletler (Trombositler)",
+   "Plazma hücreleri"
+  ],
+  "why": "Crus dextrum ve sinistrum uyarıyı ventrikül duvarındaki Purkinje liflerine iletir; uyarı böylece tüm kalbe yayılır.",
+  "bolum": "Kalbin iletim sistemi",
+  "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
+  "a": "C",
+  "x": {
+   "A": "Bağ dokusu hücreleridir, uyarı iletmez.",
+   "B": "Damar ve boşlukların iç yüzünü döşer.",
+   "D": "Kan hücresidir; iletim sisteminde yer almaz.",
+   "E": "Kan-doku kökenli savunma hücresidir, kalp kası hücresi değildir."
   }
  },
  {
@@ -1959,21 +2143,21 @@
   "src": "Komite slaytı",
   "stem": "İletim sistemi düğümlerini oluşturan hücreler hangileridir?",
   "o": [
-   "Endocardium hücreleri",
    "Düz kas hücreleri",
+   "Fibröz iskelet hücreleri",
    "Otonom sinir hücreleri",
    "Farklılaşmış kas hücreleri",
-   "Fibröz iskelet hücreleri"
+   "Endocardium hücreleri"
   ],
   "why": "Bu düğümleri oluşturan hücreler farklılaşmış kalp kası hücreleridir.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
   "a": "D",
   "x": {
-   "A": "İç yüzü döşer ve kapakları yapar.",
-   "B": "Kalp kası yalnız çalışması bakımından düz kasa benzer.",
+   "A": "Kalp kası yalnız çalışması bakımından düz kasa benzer.",
+   "B": "Kalp iskeleti kasa tutunma yeri verir.",
    "C": "Sinirler düğümü ayarlar, oluşturmaz.",
-   "E": "Kalp iskeleti kasa tutunma yeri verir."
+   "E": "İç yüzü döşer ve kapakları yapar."
   }
  }
 ]

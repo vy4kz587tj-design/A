@@ -99,9 +99,14 @@ class K:
     def stem(self, n, q):
         st = [(q["stem"], "LSB", BLK)]
         ind = max(15, tw(f"{n}.", "LSB", 9.2) + 6)
-        self.need(self.h(st, 9.2, 11.8, ind) + sum(self.h([(o, "LS", BLK)], 9.0, 12.4, ind + 16) for o in q["o"][:5]) + 12)
+        fig = None
+        if q.get("fig"):     # soru şekli: kökün altına, sütun içinde ortalı
+            fig = ImageReader(os.path.join(slss.ROOT, q["fig"])); fw, fh = fig.getSize(); k = min((CW - ind) / fw, 170 / fh); fw, fh = fw * k, fh * k
+        self.need(self.h(st, 9.2, 11.8, ind) + sum(self.h([(o, "LS", BLK)], 9.0, 12.4, ind + 16) for o in q["o"][:5]) + 12 + (fh + 8 if fig else 0))
         self.para(st, 9.2, 11.8, indent=ind, lead=(f"{n}.", "LSB", BLK, 0))
         self.y -= 4
+        if fig:
+            self.c.drawImage(fig, self.x() + ind + (CW - ind - fw) / 2, self.y - fh, fw, fh, mask="auto"); self.y -= fh + 8
         for i, o in enumerate(q["o"][:5]):
             self.para([(o, "LS", BLK)], 9.0, 12.4, indent=ind + 16, lead=(f"{'ABCDE'[i]})", "LS", BLK, ind + 2))
         self.y -= 8

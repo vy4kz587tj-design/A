@@ -9,6 +9,7 @@ Gerekçe, çeldiricinin kendi satırında durur; sıra kayması olamaz. Biçim (
   - yanlış şık :: neden yanlış / gerçekte nedir      (4 satır)
   = slayt cümlesi / açıklama
   ! dikkat edilecek nokta (isteğe bağlı)
+  % slides/ek/dosya.png                  kökün altına basılacak soru şekli (isteğe bağlı; dosya repoda değil)
 Kullanım: python3 -I bin/soru.py <deste>...   ("sorunlu 0" olmadan kitap basılmaz)"""
 import os, sys, re, json, random, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -39,6 +40,7 @@ def oku(deck):
                 s, _, g = x[2:].partition("::"); sik.append(s.strip()); ger.append(g.strip())
             elif x[:2] == "= ": why.append(x[2:].strip())
             elif x[:2] == "! ": trap.append(x[2:].strip())
+            elif x[:2] == "% ": q["fig"] = x[2:].strip()
             else: kok.append(x.strip())
         kok = "\n".join(kok); q["_sabit"] = kok.startswith("~"); q["stem"] = kok.lstrip("~ ").strip()
         if dog is None or len(sik) != 5: hata.append(f"s{q['p']} şık sayısı {len(sik)}, doğru {'yok' if dog is None else 'var'}: {q['stem'][:60]}"); continue
@@ -69,6 +71,7 @@ def denetle(deck, qs):
         e = []; d = H.index(q["a"]); o = q["o"]
         if q["p"] not in ay: e.append(f"slayt {q['p']} kitaba girmiyor")
         elif q["hl"] != "-" and slss.match(W[q["p"] - 1][2], q["hl"])[0] < 0.6: s, pg = slss.locate(deck, q["p"], q["hl"]); e.append(f"hl {q['p']}. slaytta yok (en iyi {s:.2f}, s{pg}): {q['hl'][:40]}")
+        if q.get("fig") and not os.path.exists(os.path.join(KOK, q["fig"])): e.append("soru şekli yok: " + q["fig"])
         if len({slss.fold(x) for x in o}) < 5: e.append("aynı şık iki kez")
         if not q["why"]: e.append("açıklama yok")
         for h, g in q["x"].items():
