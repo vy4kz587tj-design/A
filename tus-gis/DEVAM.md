@@ -286,3 +286,8 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   PDF yazı katmanı çöpe gidiyordu (hi_ozmide'de hl eşleşmeleri bu yüzden tutmuyordu). Artık yalnız yazı katmanı
   olmayan sayfalar OCR'lanır. Deste önbelleği değişince `idx/slwords/<deste>.json` ve `.g.json` silinip yeniden üretilir.
 - Yeni yardımcı: `/tmp/.../ekacik.py <deste>` benzeri akış — `=` açıklaması yoksa slayt metninden hl'yi içeren cümle eklenir.
+- 22.12 — `hi_bagirsak` (İnce ve Kalın Bağırsak, 40 slayt) bitti: 104 soru, sorunlu 0, dağılım 20/21/21/21/21,
+  doğru şık belirgin uzun %8, her soruda KODLA, kayıplı slayt 0; şekil slaytlarına (15,16,23,32) `-` hl ile soru.
+  Çıkmışlar: 2025-26 Final S47 (muskularis eksterna içte sirküler dışta longitudinal — sınavın işaretlediği cevap d)
+  ve TUS 2021 Sonbahar (GALT/Peyer → M hücresi; `qb/all_tt.json` bu soruya "A/Paneth" yazıyor, OCR'lı anahtar yanlış).
+  TUS 2006 İlkbahar S3 (Paneth) alınmadı: şıkları OCR'da bozuk ve "fagositoz yapan" ifadesi slaytta yok.
