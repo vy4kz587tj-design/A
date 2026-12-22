@@ -27,17 +27,49 @@ _mem = {}
 def words(deck):
     """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
     if deck in _mem: return _mem[deck]
-    key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); out = []
-    if taze(key, deck):
-        _mem[deck] = json.load(open(key)); return _mem[deck]
-    # pdftotext -bbox: pdfplumber bazı PDF'lerde her sayfaya tüm destenin kelimelerini veriyordu (k1_mb_konak1: 1438/sayfa)
+    key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); gkey = os.path.join(WCACHE, deck + ".g.json")
+    if taze(gkey, deck):
+        _mem[deck] = json.load(open(gkey)); return _mem[deck]
+    out = json.load(open(key)) if taze(key, deck) else _oku_kelime(src, key)
+    # zeminle aynı renkte duran gizli yazı (web'den yapışmış "Yükleniyor…" gibi) kelime sayılmaz: fosforu boş yere kutu çiziyordu
+    import pypdfium2
+    pdf = pypdfium2.PdfDocument(src); oc = ocr_sayfa(deck)
+    for i, p in enumerate(out, 1):
+        if i in oc or not p[2]: continue
+        im = pdf[i - 1].render(scale=1.0).to_pil().convert("RGB"); p[2] = [w for w in p[2] if sum(c.isalnum() for c in w["text"]) < 2 or gorunur(im, im.width / p[0], w, p[2])]
+    json.dump(out, open(gkey, "w"), ensure_ascii=False); _mem[deck] = out
+    return out
+
+
+def gorunur(im, k, w, ws=()):
+    """kelimenin orta kuşağında zeminden ayrılan bir şey var mı (kutusuna taşan komşu kelimeler sayılmaz)"""
+    h = w["bottom"] - w["top"]; x, y = max(0, int(w["x0"] * k)), max(0, int((w["top"] + 0.2 * h) * k)); x1, y1 = max(int(w["x1"] * k) + 1, x + 2), max(int((w["top"] + 0.75 * h) * k), y + 2)
+    b = im.crop((x, y, x1, y1)); kom = [v for v in ws if v is not w and v["x0"] < w["x1"] and v["x1"] > w["x0"] and v["top"] < w["bottom"] and v["bottom"] > w["top"]]
+    if kom:
+        z = b.getcolors(b.width * b.height); z = max(z)[1]; kap = 0
+        for v in kom:
+            q = (max(0, int(v["x0"] * k) - 1 - x), max(0, int(v["top"] * k) - 1 - y), min(b.width, int(v["x1"] * k) + 2 - x), min(b.height, int(v["bottom"] * k) + 2 - y))
+            if q[2] > q[0] and q[3] > q[1]: b.paste(z, q); kap += (q[2] - q[0]) * (q[3] - q[1])
+        if kap > 0.7 * b.width * b.height: return True      # geriye bakılacak yer kalmadı: görünür say
+    return max(u - a for a, u in b.getextrema()) > 14
+
+
+_ktm = {}
+def katman(src):
+    """PDF'in kendi yazı katmanı: [[pw, ph, kelimeler]]. pdftotext -bbox: pdfplumber bazı PDF'lerde her sayfaya tüm destenin kelimelerini veriyordu (k1_mb_konak1: 1438/sayfa)"""
+    if src in _ktm: return _ktm[src]
     import html as _h
-    xml = subprocess.run(["pdftotext", "-bbox", src, "-"], capture_output=True, text=True).stdout
+    out = []; xml = subprocess.run(["pdftotext", "-bbox", src, "-"], capture_output=True, text=True).stdout
     for pgm in re.finditer(r'<page width="([\d.]+)" height="([\d.]+)">(.*?)</page>', xml, re.S):
         ws = [{"text": _h.unescape(t), "x0": float(a), "top": float(b), "x1": float(c), "bottom": float(d)}
               for a, b, c, d, t in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>', pgm.group(3))
               if _h.unescape(t).strip()]
         out.append([float(pgm.group(1)), float(pgm.group(2)), ws])
+    _ktm[src] = out; return out
+
+
+def _oku_kelime(src, key):
+    out = [list(p) for p in katman(src)]
     if sum(len(p[2]) for p in out) < 20 * len(out):   # görsel slayt -> OCR
         out = _ocr(src, out)
     else:                                              # karışık deste: yalnız resim sayfalarını OCR'la
@@ -48,7 +80,7 @@ def words(deck):
             need = set()
         only = {i for i, p in enumerate(out, 1) if i in need or len(p[2]) < 8}
         if only: out = _ocr(src, out, only)
-    json.dump(out, open(key, "w"), ensure_ascii=False); _mem[deck] = out
+    json.dump(out, open(key, "w"), ensure_ascii=False)
     return out
 
 _ocrm = {}
@@ -60,12 +92,15 @@ def ocr_sayfa(deck):
     return _ocrm[deck]
 
 _rz = {}; RCACHE = os.path.join(ROOT, "idx", "slresim"); os.makedirs(RCACHE, exist_ok=True)
-RSUR = 9        # resim yazısı okumasının sürümü: okuma değişince artır, önbellek yenilenir
+RSUR = 10        # resim yazısı okumasının sürümü: okuma değişince artır, önbellek yenilenir
 SESLI = re.compile(r"[aeıioöuüâîû]", re.I)
 
-def _resim_ocr(a):
-    """slayttaki resimlerin (tablo, şema) içinde duran yazılar. Aynı yazı birkaç biçimde okunur: sayfa görüntüsü (düz, keskin, sabit ve yerel eşikli) ve
-    resmin kendi oranındaki hâli (slaytta enine çekilmiş tablo); birinin kaçırdığını öbürü tamamlar. n = kaç okumada görüldü, d = koyu yazı"""
+OKUMA = ((330, "keskin"), (330, 110), (220, 80), (330, "yerel"))       # sayfa görüntüsünden okumalar
+
+
+def _resim_ocr(a, ayri=False):
+    """slayttaki resimlerin (tablo, şema) içinde duran yazılar. Aynı yazı birkaç biçimde okunur: önce resmin kendi pikselleri kendi oranında (slaytta enine
+    çekilmiş tablo düzgün okunur), sonra sayfa görüntüsü (OKUMA); birinin kaçırdığını öbürü tamamlar. n = kaç okumada görüldü, d = koyu yazı"""
     import tempfile, pypdfium2, pypdfium2.raw as R
     from PIL import ImageChops, ImageFilter
     src, i, pw, ph, ws, tam = a; pg = pypdfium2.PdfDocument(src)[i - 1]; gw, gh = pg.get_size(); K, dog = [(0, 0, pw, ph)] if tam else [], []
@@ -80,10 +115,10 @@ def _resim_ocr(a):
     if not K: return i, []
     ust = lambda w, v: min(w["x1"], v["x1"]) > max(w["x0"], v["x0"]) and min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]) > 0.3 * (w["bottom"] - w["top"])
     yerel = lambda im, r: ImageChops.subtract(im.filter(ImageFilter.BoxBlur(r)), im).point(lambda v: 0 if v > 28 else 255)
-    def oku(im, sx, sy, x0, y0, koyu):
+    def oku(im, sx, sy, x0, y0, koyu, psm=11):
         with tempfile.TemporaryDirectory() as td:
             g = td + "/p.png"; im.save(g)
-            try: tsv = subprocess.run(["tesseract", g, "-", "-l", "tur", "--psm", "11", "tsv"], capture_output=True, text=True, timeout=120, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
+            try: tsv = subprocess.run(["tesseract", g, "-", "-l", "tur", "--psm", str(psm), "tsv"], capture_output=True, text=True, timeout=120, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
             except subprocess.TimeoutExpired: return []
         yeni = []
         for ln in tsv.splitlines()[1:]:
@@ -93,24 +128,39 @@ def _resim_ocr(a):
             cx, cy = (w["x0"] + w["x1"]) / 2, (w["top"] + w["bottom"]) / 2
             if any(q[0] < cx < q[2] and q[1] < cy < q[3] for q in K) and not any(ust(w, v) for v in ws): yeni.append(w)
         return yeni
+    syf = {}
+    def gorunur(w, im, sx, sy, q):      # resmin bu yeri slaytta gerçekten görünüyor mu (üstü başka yazı ya da kutuyla örtülmüş olabilir)
+        if not syf: syf["im"] = pg.render(scale=144 / 72 * pw / gw).to_pil().convert("L")
+        ob = (max(8, int((w["x1"] - w["x0"]) * 1.2)), max(6, int((w["bottom"] - w["top"]) * 1.2))); az = lambda g, k: list(g.crop(tuple(int(v) for v in k)).filter(ImageFilter.GaussianBlur(1)).resize(ob, 1).tobytes())
+        A = az(syf["im"], (w["x0"] * 2, w["top"] * 2, w["x1"] * 2 + 1, w["bottom"] * 2 + 1)); B = az(im, ((w["x0"] - q[0]) * sx, (w["top"] - q[1]) * sy, (w["x1"] - q[0]) * sx + 1, (w["bottom"] - q[1]) * sy + 1))
+        n = len(A); ma, mb = sum(A) / n, sum(B) / n; sa, sb = sum((v - ma) ** 2 for v in A), sum((v - mb) ** 2 for v in B)
+        return sa > 0 and sb > 0 and sum((x - ma) * (y - mb) for x, y in zip(A, B)) / (sa * sb) ** 0.5 > 0.5
     def okumalar():
         for o, q in dog:                                     # resmin kendi pikselleri, kendi oranında
             try: im = o.get_bitmap(render=False).to_pil().convert("L")
             except Exception: continue
-            en, boy = im.size; k = min(2.5, 3000 / max(en, boy))
-            if en * boy < 9000 or im.resize((1, 1), 0).getextrema()[0] < 0: continue
-            im = im.resize((max(1, int(en * k)), max(1, int(boy * k))), 1); sx, sy = im.width / (q[2] - q[0]), im.height / (q[3] - q[1])
-            yield oku(im, sx, sy, q[0], q[1], 0); yield oku(yerel(im, max(8, int(12 * k))), sx, sy, q[0], q[1], 1)
-        for dpi, on in ((220, "duz"), (330, "keskin"), (330, 110), (330, 50), (220, 80), (330, "yerel")):
+            en, boy = im.size; k = min(3, 3200 / max(en, boy))
+            if en * boy < 9000: continue
+            ob = lambda k: im.resize((max(1, int(en * k)), max(1, int(boy * k))), 1)
+            for ad, k, psm in (("k6", k, 6), ("k11", min(2, k), 11), ("y11", min(2, k), 11)):
+                g = ob(k); g = yerel(g, max(8, int(12 * k))) if ad == "y11" else g.filter(ImageFilter.UnsharpMask(3, 150, 0)); sx, sy = g.width / (q[2] - q[0]), g.height / (q[3] - q[1])
+                yield ad, [w for w in oku(g, sx, sy, q[0], q[1], int(ad == "y11"), psm) if gorunur(w, g, sx, sy, q)]
+        for dpi, on in OKUMA:
             im = pg.render(scale=dpi / 72 * pw / gw).to_pil().convert("L")
             if on == "keskin": im = im.filter(ImageFilter.UnsharpMask(2, 200, 0))
             elif on == "yerel": im = yerel(im, dpi // 12)                                                      # soluk ya da renkli yazı
             elif on != "duz": im = im.point(lambda v: 0 if v < on else 255)                                    # koyu yazı: 110 açık zeminde, 50-80 fotoğraf üstünde
-            yield oku(im, dpi / 72, dpi / 72, 0, 0, int(on not in ("duz", "keskin")))
+            yield f"{dpi}{on}", oku(im, dpi / 72, dpi / 72, 0, 0, int(on not in ("duz", "keskin")))
+    if ayri: return i, list(okumalar())
+    return i, _okuma_birles(y for _, y in okumalar())
+
+
+def _okuma_birles(okumalar):
+    ust = lambda w, v: min(w["x1"], v["x1"]) > max(w["x0"], v["x0"]) and min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]) > 0.3 * (w["bottom"] - w["top"])
     out = []
-    for yeni in okumalar():
+    for yeni in okumalar:
         for w in yeni:
-            es = [v for v in out if ust(w, v) or ust(v, w)]
+            w = dict(w); es = [v for v in out if ust(w, v) or ust(v, w)]
             for v in es:
                 v["n"] += 1; v["d"] |= w["d"]; h, y = v["bottom"] - v["top"], w["bottom"] - w["top"]
                 if 0.45 * h < y < h and _norm(v["text"]) == _norm(w["text"]): v.update(top=w["top"], bottom=w["bottom"])      # dar kutu: yanındaki çizimi içine almasın
@@ -118,7 +168,8 @@ def _resim_ocr(a):
             elif w["c"] >= 60 and all(w["x0"] < v["x0"] + 3 and w["x1"] > v["x1"] - 3 for v in es) and (w["x1"] - w["x0"] > 1.15 * sum(v["x1"] - v["x0"] for v in es) or len(es) > 1 and w["c"] >= min(v["c"] for v in es)):      # öncekiler kelimenin parçasıymış
                 w["n"] = max(v["n"] for v in es); w["d"] = max(v["d"] for v in es); out = [v for v in out if v not in es] + [w]
             elif len(es) == 1 and w["c"] > es[0]["c"] + 15 and len(w["text"]) >= len(es[0]["text"]): w["n"] = es[0]["n"]; w["d"] = es[0]["d"]; out[out.index(es[0])] = w
-    return i, out
+    return out
+
 
 def _guvenli(ws, yerel=()):
     """OCR kelimelerinden gerçek yazı olanlar: okunaklı kelimeler + onların satırındaki bitişik, daha az okunaklı komşular"""
@@ -127,7 +178,13 @@ def _guvenli(ws, yerel=()):
     al = [w for w in ws if SESLI.search(w["text"]) and harf(w) > 2 and (w["c"] >= 80 or w["n"] > 1 and w["c"] >= (45 if harf(w) > 3 else 60))]; kal = [w for w in ws if w not in al]
     yakin = lambda w, v: v is not w and (min(v["bottom"], w["bottom"]) > max(v["top"], w["top"]) and max(v["x0"], w["x0"]) - min(v["x1"], w["x1"]) < 1.6 * h(w) or
                                          min(v["x1"], w["x1"]) > max(v["x0"], w["x0"]) and max(v["top"], w["top"]) - min(v["bottom"], w["bottom"]) < 1.2 * h(w))
-    al = [w for w in al if w["c"] >= 75 or any(yakin(w, v) for v in al) or any(yakin(w, v) for v in yerel)]; n = len(al)      # tek başına duran belirsiz okuma = çizim
+    med = lambda L: sorted(L)[len(L) // 2] if L else 0
+    iyi = [w for w in al if w["c"] >= 80 and harf(w) > 3]; mh, mo = med([h(w) for w in iyi]), med([(w["x1"] - w["x0"]) / h(w) / len(w["text"]) for w in iyi])      # resimdeki okunaklı yazının boyu ve harf eni
+    def bicim(w):      # okunamasa da yazı biçiminde: boyu, harf eni ve harf oranı okunaklı kelimeler gibi
+        return len(iyi) > 3 and harf(w) > 3 and harf(w) >= 0.8 * len(w["text"]) and SESLI.search(w["text"]) and 0.7 < h(w) / mh < 1.45 and 0.7 < (w["x1"] - w["x0"]) / h(w) / len(w["text"]) / mo < 1.4
+    bel = [w for w in al if not (w["c"] >= 75 or any(yakin(w, v) for v in al) or any(yakin(w, v) for v in yerel) or w["n"] > 2 and bicim(w))]      # tek başına duran belirsiz okuma = çizim
+    al = [w for w in al if w not in bel]; kal += bel; n = len(al)
+    zy = [w for w in kal if w["n"] > 1 and bicim(w)]; al += [w for w in zy if any(yakin(w, v) for v in zy + al)]; kal = [w for w in kal if w not in al]
     ek = al
     while ek:
         yeni = [w for w in kal if any(0.55 < h(w) / h(v) < 1.7 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * min(h(v), h(w)) and
@@ -152,6 +209,16 @@ def resim_yazi(deck):
         al, n = _guvenli(ws, [] if int(i) in oc else words(deck)[int(i) - 1][2])
         gv = sorted(w["c"] for w in al[:n])
         if n >= 5 and gv[n // 2] >= 78 or (int(i) in oc and n >= 15): out[int(i)] = al
+    # elle düzeltme (qb/ekyazi.json): {deste: {sayfa: {"sil": [[x0,üst,x1,alt]...], "ekle": [[yazı,x0,üst,x1,alt]...]}}} pt; okunamayan etiket / yanlış okuma
+    try: ek = json.load(open(os.path.join(ROOT, "qb", "ekyazi.json"), encoding="utf-8")).get(deck, {})
+    except OSError: ek = {}
+    for i, e in ek.items():
+        ic = lambda w: any(k[0] <= (w["x0"] + w["x1"]) / 2 <= k[2] and k[1] <= (w["top"] + w["bottom"]) / 2 <= k[3] for k in e.get("sil", []) + [x[1:] for x in e.get("ekle", [])])
+        L = out[int(i)] = [w for w in out.get(int(i), []) if not ic(w)]
+        for x in e.get("ekle", []):
+            w = dict(zip(("text", "x0", "top", "x1", "bottom"), x), c=95, n=9, d=0)      # aynı satırdaki sağ komşusunun önüne girer: ifade araması kelime sırasına bakar
+            sag = [j for j, v in enumerate(L) if v["x0"] >= w["x1"] - 2 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * (w["bottom"] - w["top"])]
+            L.insert(min(sag, key=lambda j: L[j]["x0"]) if sag else len(L), w)
     _rz[deck] = out; return out
 
 def _ocr(src, pages, only=None):
@@ -485,12 +552,15 @@ def _parcalar(ws):
             if bos < 2.2 * h and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and bos > 0.5 * h): cur.append(w)
             else: out.append(cur); cur = [w]; sag.append((w["x0"], w["top"]))
         out.append(cur)
+    hizali = lambda w, h, yon: any(abs(x - w["x0"]) < 0.1 * h and 0.5 * h < (t - w["top"]) * yon < 1.7 * h for x, t in sag)
     son = []                                # sütun arası dar satır: komşu satırlardaki sağ sütun başlangıcıyla hizalıysa orası da bölünür
     for c in out:
         cur = [c[0]]
         for w in c[1:]:
             h = w["bottom"] - w["top"]
-            if w["x0"] - cur[-1]["x1"] > 0.9 * h and any(abs(x - w["x0"]) < 0.4 * h and 0 < abs(t - w["top"]) < 3.2 * h for x, t in sag): son.append(cur); cur = [w]
+            bos = w["x0"] - cur[-1]["x1"]
+            if bos > 0.9 * h and any(abs(x - w["x0"]) < 0.4 * h and 0 < abs(t - w["top"]) < 3.2 * h for x, t in sag): son.append(cur); cur = [w]
+            elif bos > 0.15 * h and hizali(w, h, 1) and hizali(w, h, -1): son.append(cur); cur = [w]      # araları çok dar iki sütun: hem üst hem alt satırda sağ sütun tam burada başlıyor
             else: cur.append(w)
         son.append(cur)
     return son

@@ -5,7 +5,7 @@ slaytın özgün sayfası + sarı fosfor + 4 renkli altçizgi ile doldurur. Form
 geçsin PDF'te bir kez yer alır.
 Fosfor: zemin renkliyse/koyuysa önce karışım modlarıyla beyaza çekilir, sonra Multiply ile sarı. Yazı koyu kalır.
 Çok ağır sayfalar (binlerce küçük resim) telefonda takılır: onlar 300 dpi resim olarak girer."""
-import os, sys, io, json, collections, subprocess
+import os, re, sys, io, json, collections, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pikepdf
 from pikepdf import Name, Dictionary, Array
@@ -144,13 +144,18 @@ def _ocr_temiz(im, k, ws):
     return [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)]
 
 
+SITE = re.compile(r"www|https?:|\.(com|org|net|gov)|^\d+$", re.I)
 def isaret(deck, p, im=None):
     """fosfor + altçizgi PDF komutları (nokta, sol-alt köken). Zemin beyaz değilse önce beyaza çekilir:
     açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); en son sarı Multiply."""
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
     ws = [w for w in ws if not slss.sayfa_no(w, pw, ph)]
     rz = slss.resim_yazi(deck).get(p, [])
-    if oc and (rz or len(ws) < 25): ws = []      # görsel slayt: çok okumalı metin (rz) kullanılır; tek tük yazı (site adı, etiket) fosforlanmaz
+    if oc and (rz or len(ws) < 25):      # görsel slayt: başlık gibi gerçek yazı PDF'in kendi katmanından (yeri kesin), resim içi yazı çok okumalı rz'den; tek tük site adı fosforlanmaz
+        ws = [w for w in slss.katman(os.path.join(slss.SLIDES, deck + ".pdf"))[p - 1][2] if not slss.sayfa_no(w, pw, ph) and not SITE.search(w["text"])]; oc = False
+        kes = lambda w, v: max(0, min(w["x1"], v["x1"]) - max(w["x0"], v["x0"])) * max(0, min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]))
+        im = im or _ham(deck, p, 72); ws = [w for w in ws if slss.gorunur(im, im.width / pw, w, ws)]
+        rz = [w for w in rz if not any(kes(w, v) > 0.15 * (w["x1"] - w["x0"]) * (w["bottom"] - w["top"]) for v in ws)]
     if not ws and not rz: return ""
     im = im or _ham(deck, p, 72); k = im.width / pw
     if rz: im2 = _ham(deck, p, 144); rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
@@ -159,6 +164,8 @@ def isaret(deck, p, im=None):
     for grup, ince in ((ws, oc), (rz, True)):
         if not grup: continue
         for x0, y0, x1, y1 in slss._segments(grup, 1.0):
+            ic = [w for w in grup if x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1]
+            if not any(c.isalnum() for w in ic for c in w["text"]): grup = [w for w in grup if w not in ic]; continue      # yazıdan uzakta tek başına duran madde işareti çizilmez
             hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
             r = "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); sar.append(r)
             if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): z, ters = _zemin_koyu(im2, im2.width / pw, b), False
@@ -182,13 +189,59 @@ def _resim_form(dst, deck, p, pw, ph, dpi=300):
     return x, "q %.3f 0 0 %.3f 0 0 cm /Fx Do Q" % (pw, ph)
 
 
+def sade(src, sp):
+    """sayfada görünmeyen çizimleri at (True: değişti). Uzun sayfadan bölünmüş PDF'lerde her sayfa bütün slaytların resim ve yazısını taşıyor, boş kırpma
+    alanıyla gizliyor (k1_mb_konak2: yazı slaytı 1,5 MB resim). Görünüm değişmez; dosya küçülür, açılış hızlanır"""
+    mb = [float(v) for v in sp.mediabox]; ky = sp.obj.get("/Resources"); xo = (ky.get("/XObject") if ky is not None else None) or {}
+    try: ops = list(pikepdf.parse_content_stream(sp))
+    except Exception: return False
+    car = lambda m, n: (m[0] * n[0] + m[1] * n[2], m[0] * n[1] + m[1] * n[3], m[2] * n[0] + m[3] * n[2], m[2] * n[1] + m[3] * n[3], m[4] * n[0] + m[5] * n[2] + n[4], m[4] * n[1] + m[5] * n[3] + n[5])
+    nok = lambda m, x, y: (m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5])
+    kes = lambda a, b: (max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3]))
+    bos = lambda k: k[2] - k[0] < 0.01 or k[3] - k[1] < 0.01
+    kutu = lambda P: (min(p[0] for p in P), min(p[1] for p in P), max(p[0] for p in P), max(p[1] for p in P))
+    cik, yig = [], []; m = (1, 0, 0, 1, 0, 0); kl = tuple(mb); yol = []; w = False; at = None; ats = 0; den = []
+    for o in ops:
+        op = str(o.operator); v = o.operands
+        if at is not None:                       # kırpma alanı boş: eşleşen Q'ya kadar hiçbir şey görünmez
+            ats += 1
+            if op == "q": at += 1
+            elif op == "Q":
+                if at == 0: at = None; cik += den; den = []; m, kl = yig.pop(); cik.append(o); yol = []
+                else: at -= 1
+            elif op in ("BDC", "BMC"): den.append(o)      # etiket ayraçlarının dengesi korunur
+            elif op == "EMC":
+                if den and str(den[-1].operator) != "EMC": den.pop()
+                else: den.append(o)
+            continue
+        if op == "q": yig.append((m, kl))
+        elif op == "Q": m, kl = yig.pop() if yig else (m, kl)
+        elif op == "cm": m = car([float(x) for x in v], m)
+        elif op == "re": x, y, e, b = (float(q) for q in v); yol += [nok(m, *p) for p in ((x, y), (x + e, y), (x, y + b), (x + e, y + b))]
+        elif op in ("m", "l", "c", "v", "y"): s = [float(q) for q in v]; yol += [nok(m, s[i], s[i + 1]) for i in range(0, len(s), 2)]
+        elif op in ("W", "W*"): w = True
+        elif op in ("n", "f", "F", "f*", "S", "s", "B", "B*", "b", "b*"):
+            if w: kl = kes(kl, kutu(yol)) if yol else (0, 0, 0, 0)
+            yol = []; w = False
+            if yig and bos(kl): cik.append(o); at = 0; continue
+        elif op == "Do" and v:
+            x = xo.get(str(v[0]))
+            if x is not None and x.get("/Subtype") == "/Image" and bos(kes(kl, kutu([nok(m, a, b) for a in (0, 1) for b in (0, 1)]))): ats += 1; continue
+        cik.append(o)
+    if not ats: return False
+    c = pikepdf.unparse_content_stream(cik); sp.obj["/Contents"] = src.make_stream(c)
+    ad = {str(o.operands[0]) for o in cik if str(o.operator) == "Do"}
+    if xo: sp.obj["/Resources"] = Dictionary({**dict(ky.items()), "/XObject": Dictionary({k: x for k, x in xo.items() if k in ad})})
+    return True
+
+
 def _isaret_is(a): return a[1], isaret(*a)
 
 def isaretler(deck, ps):
     """sayfaların işaret komutları; paralel hesaplanır, slayt ya da kod değişene dek idx/isaret/ önbelleğinden gelir"""
     import concurrent.futures as cf
     kl = os.path.join(slss.ROOT, "idx", "isaret"); os.makedirs(kl, exist_ok=True); f = os.path.join(kl, deck + ".json")
-    iz = [int(os.path.getmtime(x)) for x in (os.path.join(slss.SLIDES, deck + ".pdf"), __file__, slss.__file__)]
+    iz = [int(os.path.getmtime(x)) if os.path.exists(x) else 0 for x in (os.path.join(slss.SLIDES, deck + ".pdf"), __file__, slss.__file__, os.path.join(slss.ROOT, "qb", "ekyazi.json"))]
     try: d = json.load(open(f)); d = d if d.get("iz") == iz else {}
     except Exception: d = {}
     d.setdefault("iz", iz); eks = [p for p in ps if str(p) not in d]
@@ -217,7 +270,7 @@ def gom(yol, deck, cikti=None, on="SL"):
         if sn[p - 1] > AGIR:
             fx, ic = _resim_form(dst, deck, p, pw, ph); agir.append(p)
         else:
-            mb = [float(v) for v in sp.trimbox]
+            sade(src, sp); mb = [float(v) for v in sp.trimbox]
             fx = dst.copy_foreign(sp.as_form_xobject())
             ic = "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
         yal = dst.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic).encode())       # yalın slayt (beyaz tahtanın orta panosu da bunu kullanır)

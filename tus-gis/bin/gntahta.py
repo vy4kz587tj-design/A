@@ -8,7 +8,7 @@ Dosya biçimi (kullanıcının GoodNotes'tan dışa aktardığı tahtalardan ç�
   attachments/<id>  tek sayfalık PDF
 Kullanıcıya ait klasör kimliği repoda değil: slides/ek/gn_klasor (yoksa alan yazılmaz).
 Kullanım: python3 -I bin/gntahta.py <deste>   (önce bin/kitap.py <deste>)"""
-import io, os, random, struct, sys, time, uuid, zipfile
+import io, os, random, re, struct, sys, time, uuid, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pikepdf
 from pikepdf import Array, Dictionary
@@ -45,8 +45,19 @@ def tek(src, i, tur, kutu):
     d = pikepdf.new(); w, h = kutu[2] - kutu[0], kutu[3] - kutu[1]; pg = d.add_blank_page(page_size=(w, h))
     if tur in "SY": ob = T.slayt_formu(src.pages[i])[tur == "Y"]; ic = "/F Do"
     else: ob = src.pages[i].as_form_xobject(); ic = "%.4f %.4f %.4f rg 0 0 %.2f %.2f re f q 1 0 0 1 %.3f %.3f cm /F Do Q" % (*T.GRI, w, h, -kutu[0], -kutu[1])
-    pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=d.copy_foreign(ob))); pg.obj["/Contents"] = d.make_stream(ic.encode())
+    F = d.copy_foreign(ob); buda(F, set()); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=F)); pg.obj["/Contents"] = d.make_stream(ic.encode())
     return kaydet(fontkirp.kirp(d))
+
+
+def buda(ob, gor):
+    """form içindeki kullanılmayan resimleri kaynak listesinden çıkar: bazı slaytlar başka slaytların resimlerini de listeliyor, tek sayfalık parçada boş yere yer tutuyor"""
+    if ob.objgen in gor: return
+    gor.add(ob.objgen); res = ob.get("/Resources"); xo = res.get("/XObject") if res is not None else None
+    if not xo: return
+    ad = {a.decode("latin1") for a in re.findall(rb"/([^\s/<>\[\](){}%]+)\s+Do\b", ob.read_bytes())}
+    kal = {k: v for k, v in xo.items() if k[1:] in ad or "#" in k}; ob["/Resources"] = Dictionary({**dict(res.items()), "/XObject": Dictionary(kal)})
+    for v in kal.values():
+        if v.get("/Subtype") == "/Form": buda(v, gor)
 
 
 def kaydet(d):

@@ -5,7 +5,7 @@ Gerekçe, çeldiricinin kendi satırında durur; sıra kayması olamaz. Biçim (
   @ KODLA başlığı | madde · madde        sonraki soruların KODLA kutusu ve spot kartı (yeni # ya da @ gelene dek)
   7 | slayttan birebir ifade | tus:2016 Eylül      sayfa | hl | (isteğe bağlı) etiket:kaynak
       hl: "ilk ifade … son ifade" = listenin tamamı çerçevelenir; "-" = şekil slaytının tamamı;
-          "-@x0,y0,x1,y1" = slaytın o bölgesi (yüzde; '/' yan yana, '+' alt alta birden çok bölge),
+          "-@x0,y0,x1,y1" = slaytın o bölgesi (yüzde; '/' yan yana, '+' alt alta, '*' alt alta aynı ölçek),
           "-@…;x0,y0,x1,y1" ya da "-@…;=ifade" = bölge içinde kırmızı çerçeve
   Soru kökü? (birden çok satır olabilir; ~ ile başlarsa şıklar karıştırılmaz)
   + doğru şık
@@ -77,7 +77,7 @@ def denetle(deck, qs):
         e = []; d = H.index(q["a"]); o = q["o"]
         if q["p"] not in ay: e.append(f"slayt {q['p']} kitaba girmiyor")
         elif q["hl"][:2] == "-@":
-            if not re.fullmatch(r"-@D([+/]D)*(;(D|=.+))?".replace("D", r"[\d.]+(?:,[\d.]+){3}"), q["hl"].replace(" ", "")): e.append("bölge okunamadı: " + q["hl"])
+            if not re.fullmatch(r"-@D([+*/]D)*(;(D|=.+))?".replace("D", r"[\d.]+(?:,[\d.]+){3}"), q["hl"].replace(" ", "")): e.append("bölge okunamadı: " + q["hl"])
             elif ";=" in q["hl"] and not slss.metin_kutu(W[q["p"] - 1][2] + slss.resim_yazi(deck).get(q["p"], []), q["hl"].split(";=")[1], *W[q["p"] - 1][:2]): e.append("çerçeve metni slaytta yok: " + q["hl"])
         elif "…" in q["hl"]:
             if not slss._aralik(W[q["p"] - 1][2], q["hl"]): e.append(f"aralık {q['p']}. slaytta yok: {q['hl'][:60]}")

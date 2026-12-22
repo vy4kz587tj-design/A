@@ -263,11 +263,11 @@ class K:
             kut = (x + SOL, yy + 0.5, x + SOL + 4 + sag, y - 11)
         else:
             satir, cer = [[(P[1], P[2], P[1] + w / P[0], P[3])]] if P else [[(0, 0, pw, ph)]], P[4] if P else None; sinir, zemin = self.yarim(q["deck"], pg, pw, fr, *satir[0][0]) if P else (pw, (1, 1, 1))
-            if q["hl"][:2] == "-@":      # şekil slaytı: bölgeler yüzde; '+' alt alta, '/' yan yana; ';' sonrası kırmızı çerçeve
+            if q["hl"][:2] == "-@":      # şekil slaytı: bölgeler yüzde; '+' alt alta, '*' alt alta aynı ölçekte (etiket + açıklama), '/' yan yana; ';' sonrası kırmızı çerçeve
                 yz = lambda t: tuple(float(v) / 100 * (pw, ph)[i % 2] for i, v in enumerate(t.split(",")))
                 ws = ws + slss.resim_yazi(q["deck"]).get(pg, []); B, _, F = q["hl"][2:].partition(";"); cer = None if not F else slss.metin_kutu(ws, F[1:], pw, ph) if F[0] == "=" else yz(F)
-                satir = [[yz(t) for t in r.split("/")] for r in B.split("+")]
-            olc = [(w - 6 * (len(r) - 1)) / sum(b[2] - b[0] for b in r) for r in satir]; boy = [max(b[3] - b[1] for b in r) * k for r, k in zip(satir, olc)]
+                satir = [[yz(t) for t in r.split("/")] for r in re.split(r"[+*]", B)]
+            olc = [(w - 6 * (len(r) - 1)) / sum(b[2] - b[0] for b in r) for r in satir]; olc = [min(olc)] * len(olc) if "*" in q["hl"][:2] + q["hl"][2:].partition(";")[0] and q["hl"][:2] == "-@" else olc; boy = [max(b[3] - b[1] for b in r) * k for r, k in zip(satir, olc)]
             h = sum(boy) + 5 * (len(satir) - 1); self.need(h + bh + 4); x = self.x(); y = yy = self.y; kut = None
             c.setFillColorRGB(*zemin); c.rect(x, y - h, w, h, stroke=0, fill=1)
             simge = [{"x0": v[0], "top": v[1], "x1": v[2], "bottom": v[3]} for v in _simgeler(q["deck"], pg)]
