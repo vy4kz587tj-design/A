@@ -103,7 +103,7 @@
   "x": {
    "B": "Konağa zarar vermeden yaşar.",
    "C": "Konağa yararlı bakteridir.",
-   "D": "Normal floranın hastalık yapmayan üyesi değildir.",
+   "D": "Flora üyesi değildir; sağlıklı kişide de hastalık yapar.",
    "E": "Bölgeye kısa süre yerleşen mikroorganizmadır."
   }
  },
@@ -299,6 +299,33 @@
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
+  "p": 8,
+  "hl": "Bakteriosidin salgılarlar … Serotonin hormonu oluşumunu sağlarlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aşağıdakilerden hangisi normal floranın konağa sağladığı yararlardan değildir?",
+  "o": [
+   "Serotonin oluşumunu sağlaması",
+   "Bakteriyosin salgılaması",
+   "Besin emilimini sağlaması",
+   "Fırsatçı enfeksiyon oluşturması",
+   "K ve B vitamini sentezlemesi"
+  ],
+  "why": "Flora bakteriyosin salgılar, K ve B vitamini sentezler, besin emilimini ve serotonin oluşumunu sağlar.",
+  "kod": "Floradan konağa **KEBAP S**ofrası: **K** ve **B** vitamini, **E**milim, **Ba**kteriyosin, **P**atojenle yarış, **S**erotonin.",
+  "bolum": "Normal floranın tanımı ve önemi",
+  "akilda": "Normal flora|**Sağlıklı vücutta zarar vermeden yaşayan** mikroorganizma topluluğu · Üyeler: **bakteri** (çoğunluk), mantar, protozoon, virüs · **Kalıcı flora** kaldırılsa da eski sayısına döner; **geçici flora** kısa süre kalır · **Fırsatçı = oportünist = potansiyel patojen** · Yararı: yerleşme yarışı, **K ve B vitamini**, bakteriyosin, **kısa zincirli yağ asidi** (SSS), **serotonin** · Etkileyenler: yaş, cinsiyet, beslenme, doğum şekli, hijyen",
+  "a": "D",
+  "x": {
+   "A": "Doğru: floranın katkısıyla oluşan hormondur.",
+   "B": "Doğru: patojenleri baskılayan maddedir.",
+   "C": "Doğru: besinlerin absorpsiyonuna katılır.",
+   "E": "Doğru: konağın kullandığı vitaminlerdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota1",
   "p": 9,
   "hl": "Alt solunum yolları (bronşiol ve alveoller)",
   "tag": "slayt",
@@ -306,21 +333,21 @@
   "stem": "Aşağıdaki bölgelerden hangisi normalde mikrobiyota içermez?",
   "o": [
    "Üretra mukozası",
-   "Burun",
-   "Deri",
    "Alveol",
-   "Ağız boşluğu"
+   "Ağız boşluğu",
+   "Deri",
+   "Burun"
   ],
   "why": "Bronşiyol ve alveoller normal koşullarda sterildir.",
   "kod": "**AL**veol **AL**ttadır: üst solunum yolu floralı, alt solunum yolu steril.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Dışa yakın kısmında flora bulunur.",
-   "B": "Difteroid ve streptokok florası vardır.",
-   "C": "Koagülaz negatif stafilokoklar hâkimdir.",
-   "E": "En kompleks floranın bulunduğu bölgedir."
+   "C": "En kompleks floranın bulunduğu bölgedir.",
+   "D": "Koagülaz negatif stafilokoklar hâkimdir.",
+   "E": "Difteroid ve streptokok florası vardır."
   }
  },
  {
@@ -359,22 +386,22 @@
   "src": "Komite slaytı",
   "stem": "Hangi örneğin kültüründe üreme normal floraya bağlanamaz?",
   "o": [
-   "Dışkı örneği",
    "Beyin omurilik sıvısı",
-   "Deri sürüntüsü",
    "Vajina sürüntüsü",
-   "Boğaz sürüntüsü"
+   "Deri sürüntüsü",
+   "Boğaz sürüntüsü",
+   "Dışkı örneği"
   ],
   "why": "Kan, idrar, BOS, plevra, periton ve perikart sıvıları normalde sterildir.",
   "kod": "**BOS = BOŞ**: içinde mikrop yok, üreme varsa kontaminasyon deyip geçme.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Kolonda gram başına 10¹² bakteri vardır.",
+   "B": "Laktobasil ağırlıklı flora bulunur.",
    "C": "Cildin hiçbir bölgesi steril değildir.",
-   "D": "Laktobasil ağırlıklı flora bulunur.",
-   "E": "Boğazda viridans streptokok ve Neisseria florası vardır."
+   "D": "Boğazda viridans streptokok ve Neisseria florası vardır.",
+   "E": "Kolonda gram başına 10¹² bakteri vardır."
   }
  },
  {
@@ -386,22 +413,22 @@
   "src": "Komite slaytı",
   "stem": "Kültüründe üreme olmayan steril bölgelerde son genetik çalışmalar neyi göstermiştir?",
   "o": [
-   "Bakteriyosin üretimini",
-   "Kısa zincirli yağ asitlerini",
-   "Mikroorganizma genomlarını",
+   "Diş plağı benzeri film tabakasını",
    "Kalıcı flora kolonilerini",
-   "Diş plağı benzeri film tabakasını"
+   "Bakteriyosin üretimini",
+   "Mikroorganizma genomlarını",
+   "Kısa zincirli yağ asitlerini"
   ],
   "why": "Kan, BOS ve plevra gibi steril kabul edilen bölgelerde genomlar gösterilmiştir.",
   "kod": "Steril bölgede **canlı yok, kimlik var**: kültür boş, genom görünür.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Flora içeren bölgelerdeki bakterilerin işlevidir.",
-   "B": "Bağırsaktaki fermentasyonun ürünüdür.",
-   "D": "Bu bölgelerin kültüründe üreme olmaz.",
-   "E": "Diş yüzeyine özgü yapıdır."
+   "A": "Diş yüzeyine özgü yapıdır.",
+   "B": "Bu bölgelerin kültüründe üreme olmaz.",
+   "C": "Flora içeren bölgelerdeki bakterilerin işlevidir.",
+   "E": "Bağırsaktaki fermentasyonun ürünüdür."
   }
  },
  {
@@ -434,62 +461,89 @@
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
+  "p": 12,
+  "hl": "-@0.6,86.2,25.8,99.4;1,86.8,25.2,92.8",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Bakterileri filumlara ayırmak için hangi genin dizilimi karşılaştırılır?",
+  "o": [
+   "Taşıyıcı RNA",
+   "5S ribozomal RNA",
+   "16S ribozomal RNA",
+   "23S ribozomal RNA",
+   "18S ribozomal RNA"
+  ],
+  "why": "Ana bakteri filumları 16S ribozomal RNA gen dizilimleri karşılaştırılarak belirlenir.",
+  "kod": "Bakteri **16**'lık küçük, ökaryot **18**'ini doldurmuş yetişkin: **16S** bakteri, **18S** ökaryot.",
+  "bolum": "Steril bölgeler ve bakteri grupları",
+  "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
+  "a": "C",
+  "x": {
+   "A": "Aminoasit taşır; filum ayrımında kullanılmaz.",
+   "B": "Çok kısadır; filum ayrımında kullanılmaz.",
+   "D": "Bakteri ribozomunun büyük alt birimindedir.",
+   "E": "Mantar gibi ökaryotların ribozomundadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota1",
   "p": 11,
-  "hl": "-@3,21,18,28.5/54.6,51.3,85,60.5;54.9,51.8,81.5,60.1",
+  "hl": "-@3,21,34.6,28.6*54,51.2,85.6,60.6;54.6,51.6,82.4,60.2",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Enterobacteriaceae ailesi hangi filumda yer alır?",
   "o": [
+   "Bacteroidetes",
    "Proteobacteria",
-   "Chlamydiae",
-   "Firmicutes",
    "Actinobacteria",
-   "Bacteroidetes"
+   "Chlamydiae",
+   "Firmicutes"
   ],
   "why": "Escherichia, Klebsiella, Proteus ve Salmonella'nın ailesi Enterobacteriaceae, Gammaproteobacteria sınıfındadır.",
   "kod": "Köprü **Proteus**: adı **Proteo**bacteria'dan, soyadı **Entero**bacteriaceae.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Chlamydiaceae ailesini içerir.",
-   "C": "Staphylococcaceae ve Clostridiaceae bu filumdadır.",
-   "D": "Corynebacteriaceae ve Mycobacteriaceae bu filumdadır.",
-   "E": "Gram negatif zorunlu anaeropları içerir."
+   "A": "Gram negatif zorunlu anaeropları içerir.",
+   "C": "Corynebacteriaceae ve Mycobacteriaceae bu filumdadır.",
+   "D": "Chlamydiaceae ailesini içerir.",
+   "E": "Staphylococcaceae ve Clostridiaceae bu filumdadır."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
   "p": 11,
-  "hl": "-@3,83.5,18,90.5/54.6,84,85,91;54.8,85.2,72.2,88",
+  "hl": "-@3,83.4,34.6,90.4*54,84,85.6,91.2;54.7,85,72.4,88",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aşağıdaki ailelerden hangisi Firmicutes filumunda yer almaz?",
   "o": [
-   "Enterococcaceae",
-   "Clostridiaceae",
-   "Streptococcaceae",
    "Corynebacteriaceae",
-   "Staphylococcaceae"
+   "Clostridiaceae",
+   "Enterococcaceae",
+   "Staphylococcaceae",
+   "Streptococcaceae"
   ],
   "why": "Corynebacteriaceae Actinobacteria filumundadır.",
   "kod": "Staf, Strep, Enterokok, Basil, Klostridi aynı **firma**da çalışır (**Firm**icutes); **Cory** ise **act**ördür (**Act**inobacteria).",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Streptococcaceae ile aynı takımdadır.",
    "B": "Clostridia sınıfındadır, Firmicutes üyesidir.",
-   "C": "Lactobacillales takımındadır, Firmicutes üyesidir.",
-   "E": "Bacillales takımındadır, Firmicutes üyesidir."
+   "C": "Streptococcaceae ile aynı takımdadır.",
+   "D": "Bacillales takımındadır, Firmicutes üyesidir.",
+   "E": "Lactobacillales takımındadır, Firmicutes üyesidir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
   "p": 11,
-  "hl": "-@3,83.5,18,90.5/54.6,84,85,91;70.2,87.3,84.2,90.3",
+  "hl": "-@3,83.4,34.6,90.4*54,84,85.6,91.2;70,87.4,84.4,90.6",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aile – filum eşleştirmelerinden hangisi yanlıştır?",
@@ -521,22 +575,22 @@
   "src": "Komite slaytı",
   "stem": "Firmicutes üyelerinin genel özelliği hangisidir?",
   "o": [
+   "Gram negatif ve zorunlu anaerop olmaları",
    "Yalnız ağız boşluğunda bulunmaları",
-   "Gram negatif ve fakültatif anaerop olmaları",
-   "Gram pozitif hücre duvarı taşımaları",
    "DNA'larında G+C oranının yüksek olması",
-   "Gram negatif ve zorunlu anaerop olmaları"
+   "Gram negatif ve fakültatif anaerop olmaları",
+   "Gram pozitif hücre duvarı taşımaları"
   ],
   "why": "Firmicutes genellikle Gram pozitif hücre duvarına sahiptir; Bacillus, Clostridia ve Mollicutes bu gruptadır.",
   "kod": "**Firm** = sağlam: sağlam duvarlı → Gram **pozitif**.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Deri, kolon ve vajinada da bulunurlar.",
-   "B": "Proteobacteria grubunun özelliğidir.",
-   "D": "Actinobacteria grubunun özelliğidir.",
-   "E": "Bacteroides grubunun özelliğidir."
+   "A": "Bacteroides grubunun özelliğidir.",
+   "B": "Deri, kolon ve vajinada da bulunurlar.",
+   "C": "Actinobacteria grubunun özelliğidir.",
+   "D": "Proteobacteria grubunun özelliğidir."
   }
  },
  {
@@ -548,22 +602,22 @@
   "src": "Komite slaytı",
   "stem": "Gram negatif, zorunlu anaerop, sporsuz olan ve genellikle mutual yaşayan bakteri grubu hangisidir?",
   "o": [
-   "Bacteroides",
-   "Bifidobacterium",
+   "Proteus",
    "Klebsiella",
    "Clostridium",
-   "Proteus"
+   "Bacteroides",
+   "Bifidobacterium"
   ],
   "why": "Bacteroides nadiren enfeksiyon yapar; içlerinden B. fragilis fırsatçı patojendir.",
   "kod": "Bacter**O**ides'in **O**'su sıfırdır: oksijen **0**, spor **0**; Gram'ı da eksi.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Gram pozitif Actinobacteria üyesidir.",
-   "C": "Fakültatif anaerop Proteobacteria üyesidir.",
-   "D": "Firmicutes grubundadır, Gram pozitif duvarlıdır.",
-   "E": "Fakültatif anaeroptur ve sık enfeksiyon yapar."
+   "A": "Fakültatif anaeroptur ve sık enfeksiyon yapar.",
+   "B": "Fakültatif anaerop Proteobacteria üyesidir.",
+   "C": "Firmicutes grubundadır, Gram pozitif duvarlıdır.",
+   "E": "Gram pozitif Actinobacteria üyesidir."
   }
  },
  {
@@ -575,10 +629,10 @@
   "src": "Komite slaytı",
   "stem": "Bacteroides fragilis ile ilgili hangisi yanlıştır?",
   "o": [
-   "Gram negatiftir",
-   "Spor oluşturur",
    "Kalın bağırsakta bulunur",
+   "Spor oluşturur",
    "Fırsatçı patojendir",
+   "Gram negatiftir",
    "Zorunlu anaeroptur"
   ],
   "why": "Bacteroides grubu sporsuzdur.",
@@ -587,9 +641,9 @@
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
   "a": "B",
   "x": {
-   "A": "Doğru: Bacteroides grubundandır.",
-   "C": "Doğru: kolon florasının üyesidir.",
-   "D": "Doğru: grubun hastalık yapabilen üyesidir.",
+   "A": "Doğru: kolon florasının üyesidir.",
+   "C": "Doğru: grubun hastalık yapabilen üyesidir.",
+   "D": "Doğru: Bacteroides grubundandır.",
    "E": "Doğru: oksijensiz ortamda yaşar."
   }
  },
@@ -602,22 +656,22 @@
   "src": "Komite slaytı",
   "stem": "DNA'sında G+C içeriği yüksek olan Gram pozitif bakteri hangisidir?",
   "o": [
+   "Mycobacterium",
    "Helicobacter",
    "Bacteroides",
-   "Escherichia",
    "Staphylococcus",
-   "Mycobacterium"
+   "Escherichia"
   ],
   "why": "Actinobacteria, G+C içeriği yüksek Gram pozitif bakterilerdir; Mycobacterium bu gruptadır.",
   "kod": "**A**ctino = **A**rtı Gram + **A**rtmış G+C. Myco**bacterium** ve Coryne**bacterium** bu ailede.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Gram negatiftir, sık enfeksiyon yapan gruptandır.",
-   "B": "Gram negatif zorunlu anaeroptur.",
-   "C": "Gram negatif Proteobacteria üyesidir.",
-   "D": "Gram pozitiftir ama Firmicutes grubundadır."
+   "B": "Gram negatiftir, sık enfeksiyon yapan gruptandır.",
+   "C": "Gram negatif zorunlu anaeroptur.",
+   "D": "Gram pozitiftir ama Firmicutes grubundadır.",
+   "E": "Gram negatif Proteobacteria üyesidir."
   }
  },
  {
@@ -629,9 +683,9 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi Actinobacteria üyesi değildir?",
   "o": [
+   "Propionibacterium",
    "Corynebacterium",
    "Klebsiella",
-   "Propionibacterium",
    "Bifidobacterium",
    "Nocardia"
   ],
@@ -639,10 +693,10 @@
   "kod": "Proteobacteria **PEK H**asta eder: **P**roteus, **E**. coli, **K**lebsiella, **H**elicobacter.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Deri florasında difteroidlerle birlikte bulunur.",
-   "C": "Deri florasında da bulunan üyedir.",
+   "A": "Deri florasında da bulunan üyedir.",
+   "B": "Deri florasında difteroidlerle birlikte bulunur.",
    "D": "Sindirim sistemi kommensali olan üyedir.",
    "E": "G+C içeriği yüksek Gram pozitif üyedir."
   }
@@ -656,22 +710,22 @@
   "src": "Komite slaytı",
   "stem": "Proteobacteria ile ilgili hangisi yanlıştır?",
   "o": [
-   "Üyeleri Gram pozitiftir",
    "Fakültatif anaerop üyeleri vardır",
+   "Üyeleri sık enfeksiyon yapar",
    "Helicobacter bu gruptadır",
-   "Nonpatojen üyeleri vardır",
-   "Üyeleri sık enfeksiyon yapar"
+   "Enterobacteriaceae ailesini içerir",
+   "Üyeleri Gram pozitiftir"
   ],
   "why": "Proteobacteria Gram negatif, fakültatif anaerop bakterilerdir.",
   "kod": "Prot**e**obacteria'daki **e** = **e**ksi: Gram negatif; sık enfeksiyon yaparlar.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Doğru: grubun genel özelliğidir.",
+   "A": "Doğru: grubun genel özelliğidir.",
+   "B": "Doğru: Escherichia coli ve Proteus örnektir.",
    "C": "Doğru: Klebsiella ile aynı filumdadır.",
-   "D": "Doğru: hem patojen hem nonpatojen üye içerir.",
-   "E": "Doğru: Escherichia coli ve Proteus örnektir."
+   "D": "Doğru: Gammaproteobacteria sınıfındadır."
   }
  },
  {
@@ -683,22 +737,22 @@
   "src": "Komite slaytı",
   "stem": "Vücudun hangi bölgesinde Actinobacteria payı en yüksektir?",
   "o": [
-   "Özefagus",
+   "Ağız",
+   "Vajina",
    "Kolon",
    "Deri",
-   "Ağız",
-   "Vajina"
+   "Özefagus"
   ],
   "why": "Deride en büyük pay Actinobacteria'nındır; onu Firmicutes ve Proteobacteria izler.",
   "kod": "**A**ctino = **A**kne: Propionibacterium **acnes** deride oturur, derinin en büyük dilimi onların.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Firmicutes ilk, Bacteroidetes ikinci sıradadır.",
-   "B": "Firmicutes ve Bacteroidetes baskındır.",
-   "D": "Büyük çoğunluk Firmicutes grubudur.",
-   "E": "Firmicutes baskındır."
+   "A": "Büyük çoğunluk Firmicutes grubudur.",
+   "B": "Firmicutes baskındır.",
+   "C": "Firmicutes ve Bacteroidetes baskındır.",
+   "E": "Firmicutes ilk, Bacteroidetes ikinci sıradadır."
   }
  },
  {
@@ -737,22 +791,22 @@
   "src": "Komite slaytı",
   "stem": "Kolon mikrobiyotasının neredeyse tamamını oluşturan iki filum hangileridir?",
   "o": [
-   "Actinobacteria ve Proteobacteria",
    "Firmicutes ve Proteobacteria",
+   "Actinobacteria ve Bacteroidetes",
+   "Actinobacteria ve Proteobacteria",
    "Verrucomicrobia ve Firmicutes",
-   "Firmicutes ve Bacteroidetes",
-   "Actinobacteria ve Bacteroidetes"
+   "Firmicutes ve Bacteroidetes"
   ],
   "why": "Kolonda Firmicutes ve Bacteroidetes birbirine yakın oranlarda baskındır.",
   "kod": "Kolon **FB** sahasıdır: **F**irmicutes + **B**acteroidetes pastayı ikiye böler.",
   "bolum": "Steril bölgeler ve bakteri grupları",
   "akilda": "Steril bölgeler ve bakteri grupları|**Normalde steril**: kan, idrar, BOS, bronşiyol ve alveol, plevra, periton, perikart · **Firmicutes**: Gram (+) duvar; Bacillus, Clostridia, Mollicutes · **Bacteroides**: Gram (−), **zorunlu anaerop**, sporsuz; **B. fragilis** fırsatçı · **Actinobacteria**: **G+C yüksek** Gram (+); Corynebacterium, Mycobacterium, Bifidobacterium · **Proteobacteria**: Gram (−) fakültatif anaerop, **sık enfeksiyon**; E. coli, Proteus, Klebsiella",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "İkisi de derideki payı yüksek gruplardır.",
-   "B": "Proteobacteria kolonda azınlıktadır.",
-   "C": "Verrucomicrobia sık gruplardandır ama kolona hâkim değildir.",
-   "E": "Actinobacteria en çok deride bulunur."
+   "A": "Proteobacteria kolonda azınlıktadır.",
+   "B": "Actinobacteria en çok deride bulunur.",
+   "C": "İkisi de derideki payı yüksek gruplardır.",
+   "D": "Verrucomicrobia sık gruplardandır ama kolona hâkim değildir."
   }
  },
  {
@@ -765,21 +819,21 @@
   "stem": "Derinin normal florası ile ilgili hangisi yanlıştır?",
   "o": [
    "Geçici flora içerir",
-   "Kalıcı flora kıvrım yerlerindedir",
-   "Yıkama ile tümüyle yok olmaz",
+   "Bazı deri bölgeleri sterildir",
    "Dış çevre ile ilişkilidir",
-   "Bazı deri bölgeleri sterildir"
+   "Kalıcı flora kıvrım yerlerindedir",
+   "Yıkama ile tümüyle yok olmaz"
   ],
   "why": "Cildin hiçbir bölgesi steril değildir.",
   "kod": "Deride **steril santim yok**; **K**alıcı flora **K**ıvrımda saklanır.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Doğru: kalıcı flora ile birlikte bulunur.",
-   "B": "Doğru: bu bölgelerde sınırlı kalmıştır.",
-   "C": "Doğru: azalır, hızla tamamlanır.",
-   "D": "Doğru: bu yüzden geçici mikroorganizma taşır."
+   "C": "Doğru: bu yüzden geçici mikroorganizma taşır.",
+   "D": "Doğru: bu bölgelerde sınırlı kalmıştır.",
+   "E": "Doğru: azalır, hızla tamamlanır."
   }
  },
  {
@@ -791,22 +845,22 @@
   "src": "Komite slaytı",
   "stem": "Derideki aerop bakterilerin yaklaşık %90'ını hangisi oluşturur?",
   "o": [
+   "Koagülaz negatif stafilokoklar",
    "Staphylococcus aureus",
    "Difteroid basiller",
    "Alfa hemolitik streptokoklar",
-   "Koliform basiller",
-   "Koagülaz negatif stafilokoklar"
+   "Koliform basiller"
   ],
   "why": "Derinin aerop florasının %90'ı koagülaz negatif stafilokoktur.",
   "kod": "**KNS** = **K**alabalık **N**üfu**S**: derideki aeropların %90'ı.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Deri florasında daha seyrektir.",
-   "B": "Deride bulunur ama çoğunluk değildir.",
-   "C": "Boğaz florasında sık görülür.",
-   "D": "Kolondaki fakültatif anaeroplardır."
+   "B": "Deri florasında daha seyrektir.",
+   "C": "Deride bulunur ama çoğunluk değildir.",
+   "D": "Boğaz florasında sık görülür.",
+   "E": "Kolondaki fakültatif anaeroplardır."
   }
  },
  {
@@ -818,22 +872,22 @@
   "src": "Komite slaytı",
   "stem": "Deri florasının aşağıdaki üyelerinden hangisi mantardır?",
   "o": [
+   "Peptococcus",
    "Propionibacterium",
    "Malassezia furfur",
-   "Corynebacterium",
-   "Peptococcus",
-   "Clostridium"
+   "Clostridium",
+   "Corynebacterium"
   ],
   "why": "Deride mantar olarak Candida türleri ve Malassezia furfur bulunur.",
   "kod": "**Mala**ssezia deriye **mala**yla sıvanmış **mantar**dır; yanındaki ikinci mantar Candida.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Actinobacteria grubundan bakteridir.",
-   "C": "G+C içeriği yüksek Gram pozitif bakteridir.",
-   "D": "Derinin bakteri florasındandır.",
-   "E": "Deride seyrek bulunan Firmicutes üyesidir."
+   "A": "Derinin bakteri florasındandır.",
+   "B": "Actinobacteria grubundan bakteridir.",
+   "D": "Deride seyrek bulunan Firmicutes üyesidir.",
+   "E": "G+C içeriği yüksek Gram pozitif bakteridir."
   }
  },
  {
@@ -845,22 +899,22 @@
   "src": "Komite slaytı",
   "stem": "Deri florasında daha seyrek görülen bakteri hangisidir?",
   "o": [
-   "Koagülaz negatif stafilokok",
-   "Difteroid basil",
-   "Propionibacterium",
    "Staphylococcus aureus",
-   "Corynebacterium"
+   "Koagülaz negatif stafilokok",
+   "Propionibacterium",
+   "Corynebacterium",
+   "Difteroid basil"
   ],
   "why": "S. aureus ve Clostridium türleri deride daha seyrektir.",
   "kod": "**Aureus = altın**: deride altın **nadir** bulunur.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Aerop deri bakterilerinin çoğunluğudur.",
-   "B": "Derinin yanı sıra burunda da sık görülür.",
+   "B": "Aerop deri bakterilerinin çoğunluğudur.",
    "C": "Derinin olağan üyesidir.",
-   "E": "Deride sık bulunan Gram pozitif çomaktır."
+   "D": "Deride sık bulunan Gram pozitif çomaktır.",
+   "E": "Derinin yanı sıra burunda da sık görülür."
   }
  },
  {
@@ -872,22 +926,22 @@
   "src": "Komite slaytı",
   "stem": "Elini antiseptikle sertçe yıkayan sağlık çalışanının deri florasında ne beklenir?",
   "o": [
-   "Azalır, hızla tamamlanır",
-   "Hiç etkilenmez",
    "Tümüyle yok olur",
    "Yalnız mantarlardan oluşur",
-   "Kalıcı olarak azalır"
+   "Hiç etkilenmez",
+   "Kalıcı olarak azalır",
+   "Azalır, hızla tamamlanır"
   ],
   "why": "Sert yıkama ve antiseptik kalıcı florayı azaltır ama tümüyle uzaklaştıramaz; flora hızla tamamlanır.",
   "kod": "El yıkamak floraya **saç tıraşıdır**: kısalır, kökü kalır, hızla uzar.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Üye sayısı geçici olarak azalır.",
-   "C": "Antiseptik kalıcı florayı tamamen uzaklaştıramaz.",
-   "D": "Bakteriler de yeniden çoğalır.",
-   "E": "Kalıcı flora eski sayısına döner."
+   "A": "Antiseptik kalıcı florayı tamamen uzaklaştıramaz.",
+   "B": "Bakteriler de yeniden çoğalır.",
+   "C": "Üye sayısı geçici olarak azalır.",
+   "D": "Kalıcı flora eski sayısına döner."
   }
  },
  {
@@ -899,10 +953,10 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi burun florasında sık görülen bakterilerden değildir?",
   "o": [
-   "Difteroidler",
+   "Hemoliz yapmayan stafilokoklar",
    "Gram negatif koklar",
    "Spiroketler",
-   "Hemoliz yapmayan stafilokoklar",
+   "Difteroidler",
    "Streptokoklar"
   ],
   "why": "Spiroketler ağız florasında ve ilerlemiş diş plağında bulunur.",
@@ -911,9 +965,9 @@
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
   "a": "C",
   "x": {
-   "A": "Burunda ve deride sık görülür.",
+   "A": "Burun florasının olağan üyesidir.",
    "B": "Üst solunum yolunun sık üyeleridir.",
-   "D": "Burun florasının olağan üyesidir.",
+   "D": "Burunda ve deride sık görülür.",
    "E": "Burun ve boğazda bulunur."
   }
  },
@@ -926,22 +980,22 @@
   "src": "Komite slaytı",
   "stem": "Boğaz kültüründe üreyen hangi streptokok normal flora üyesi sayılmaz?",
   "o": [
+   "B grubu beta hemolitik streptokok",
+   "A grubu beta hemolitik streptokok",
    "Viridans streptokok",
    "Alfa hemolitik streptokok",
-   "Hemolitik olmayan streptokok",
-   "B grubu beta hemolitik streptokok",
-   "A grubu beta hemolitik streptokok"
+   "Hemolitik olmayan streptokok"
   ],
   "why": "Boğaz florasında beta hemolitik streptokoklardan A grubu dışındakiler bulunur.",
   "kod": "**A** grubu = **A**larm: boğazda çıkarsa flora deme.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Boğazın sık flora üyesidir.",
-   "B": "Boğaz florasında sık görülür.",
-   "C": "Farenks ve trakea florasında bulunur.",
-   "D": "A grubu dışındaki beta hemolitikler florada olabilir."
+   "A": "A grubu dışındaki beta hemolitikler florada olabilir.",
+   "C": "Boğazın sık flora üyesidir.",
+   "D": "Boğaz florasında sık görülür.",
+   "E": "Farenks ve trakea florasında bulunur."
   }
  },
  {
@@ -953,22 +1007,49 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi boğaz florasında sık görülen bakterilerden değildir?",
   "o": [
-   "Koliform basil",
-   "Koagülaz negatif stafilokok",
-   "Haemophilus",
    "Neisseria",
-   "Peptostreptococcus"
+   "Koagülaz negatif stafilokok",
+   "Peptostreptococcus",
+   "Koliform basil",
+   "Haemophilus"
   ],
   "why": "Koliform basiller kalın bağırsak florasındadır.",
   "kod": "**Koli**form **kol**on içindir; boğazda işi yok.",
   "bolum": "Deri ve üst solunum yolu florası",
   "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
+  "a": "D",
+  "x": {
+   "A": "Boğaz, farenks ve trakeada sık görülür.",
+   "B": "Deride olduğu gibi boğazda da bulunur.",
+   "C": "Boğazdaki anaerop koktur.",
+   "E": "Boğazın sık üyelerindendir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota1",
+  "p": 22,
+  "hl": "Hemolitik olmayan streptokoklar … Neisseria türleri",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Farenks ve trakea florasında sık görülen Gram negatif bakteri hangisidir?",
+  "o": [
+   "Neisseria",
+   "Proteus",
+   "Escherichia",
+   "Klebsiella",
+   "Bacteroides"
+  ],
+  "why": "Farenks ve trakeada Neisseria ile alfa hemolitik ve hemolitik olmayan streptokoklar sık görülür.",
+  "kod": "Farenks **HAN**ının üç müşterisi: **H**emolitik olmayan streptokok, **A**lfa hemolitik streptokok, **N**eisseria.",
+  "bolum": "Deri ve üst solunum yolu florası",
+  "akilda": "Deri ve üst solunum yolu|**Cildin hiçbir bölgesi steril değildir**; yıkama kalıcı florayı yok edemez · Kalıcı flora **kıvrım yerlerinde** sınırlı · Aerop deri bakterilerinin **%90'ı koagülaz negatif stafilokok** · Seyrek: **S. aureus**, Clostridium · Mantar: **Candida, Malassezia furfur** · Burun: difteroid, Gram (−) kok · Boğaz: **alfa hemolitik streptokok**, Neisseria, Haemophilus · Beta hemolitiklerden **A grubu dışındakiler** florada olabilir",
   "a": "A",
   "x": {
-   "B": "Deride olduğu gibi boğazda da bulunur.",
-   "C": "Boğazın sık üyelerindendir.",
-   "D": "Boğaz, farenks ve trakeada sık görülür.",
-   "E": "Boğazdaki anaerop koktur."
+   "B": "Kalın bağırsağın aerop üyelerindendir.",
+   "C": "Kolonda ve üretranın dışa yakın kısmında bulunur.",
+   "D": "Kalın bağırsak florasının üyesidir.",
+   "E": "Ağızda ve kolonda bulunan zorunlu anaeroptur."
   }
  },
  {
@@ -980,22 +1061,22 @@
   "src": "Komite slaytı",
   "stem": "Vücuttaki mikrobiyota ile ilgili hangisi yanlıştır?",
   "o": [
-   "Virüs ve mantarları içerir",
-   "Bakteri sayısı insan hücresinden azdır",
    "Büyük bölümünü bakteriler oluşturur",
+   "Sindirim sisteminde binden fazla tür vardır",
    "Protozoonlar bulunabilir",
-   "Sindirim sisteminde binden fazla tür vardır"
+   "Bakteri sayısı insan hücresinden azdır",
+   "Virüs ve mantarları içerir"
   ],
   "why": "İnsandaki bakteri sayısı hücre sayısının 10 katıdır.",
   "kod": "Bir sen, **on** bakteri: hücrenin **10** katı, **1500+** tür, payı **%99**.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Doğru: bakteriler dışında bunlar da vardır.",
-   "C": "Doğru: bakterilerin payı %99'dur.",
-   "D": "Doğru: floranın parazit üyeleridir.",
-   "E": "Doğru: 1500'den fazla farklı tür bulunur."
+   "A": "Doğru: bakterilerin payı %99'dur.",
+   "B": "Doğru: 1500'den fazla farklı tür bulunur.",
+   "C": "Doğru: floranın parazit üyeleridir.",
+   "E": "Doğru: bakteriler dışında bunlar da vardır."
   }
  },
  {
@@ -1007,22 +1088,49 @@
   "src": "Komite slaytı",
   "stem": "Flora açısından en kompleks ve heterojen bölge hangisidir?",
   "o": [
-   "Mide",
-   "Vajina",
-   "Ağız boşluğu",
    "Deri",
-   "Özefagus"
+   "Ağız boşluğu",
+   "Vajina",
+   "Özefagus",
+   "Mide"
   ],
   "why": "Ağız boşluğu en kompleks ve heterojen mikropların bulunduğu bölgedir.",
   "kod": "Ağız **pazar yeridir**: en kalabalık, en karışık bölge.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
+  "a": "B",
+  "x": {
+   "A": "Koagülaz negatif stafilokoklar ağırlıktadır.",
+   "C": "Laktobasiller floraya hâkimdir.",
+   "D": "Yalnız tükürük ve besinle taşınanlar bulunur.",
+   "E": "Asit pH bakteri sayısını en azda tutar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota1",
+  "p": 35,
+  "hl": "Oral kavitede 300-500 özgün bakteriyel tür mevcut",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ağız boşluğunda yaklaşık kaç özgün bakteri türü bulunur?",
+  "o": [
+   "3-5",
+   "30-50",
+   "300-500",
+   "3000-5000",
+   "30.000-50.000"
+  ],
+  "why": "Oral kavitede 300-500 özgün bakteri türü vardır.",
+  "kod": "Dişini günde **3-5** kez fırçala: ağızda **3-5** yüz tür var.",
+  "bolum": "Ağız florası ve diş plağı",
+  "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
   "a": "C",
   "x": {
-   "A": "Asit pH bakteri sayısını en azda tutar.",
-   "B": "Laktobasiller floraya hâkimdir.",
-   "D": "Koagülaz negatif stafilokoklar ağırlıktadır.",
-   "E": "Yalnız tükürük ve besinle taşınanlar bulunur."
+   "A": "Yalnız diş yüzeyine ilk yapışan streptokokların tür sayısı kadardır.",
+   "B": "En kompleks flora için düşük kalır.",
+   "D": "Sindirim sisteminin tümünde bile tür sayısı 1500 dolayındadır.",
+   "E": "Vücudun hiçbir bölgesinde bu kadar tür tanımlanmamıştır."
   }
  },
  {
@@ -1036,20 +1144,20 @@
   "o": [
    "Yalnız viridans streptokoklar",
    "Aerobik stafilokoklar",
+   "Difteroidler ve spiroketler",
    "Laktobasiller ve mantarlar",
-   "Gram negatifler ve anaeroplar",
-   "Difteroidler ve spiroketler"
+   "Gram negatifler ve anaeroplar"
   ],
   "why": "Protezlilerde Gram negatif bakteriler ve anaeroplar artar.",
   "kod": "Protez altı **kapalı kutu**: hava girmez → **anaerop** ve Gram negatif artar.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Ağız florasının ilk kalıcı üyesidir.",
    "B": "Diş çıkmadan önceki florada görülür.",
-   "C": "Laktobasil diş çıkınca floraya katılır.",
-   "E": "Difteroid dişsiz bebek florasındadır."
+   "C": "Difteroid dişsiz bebek florasındadır.",
+   "D": "Laktobasil diş çıkınca floraya katılır."
   }
  },
  {
@@ -1061,22 +1169,22 @@
   "src": "Komite slaytı",
   "stem": "Yenidoğanda ağız florasının ilk kalıcı üyesi hangisidir?",
   "o": [
+   "Spiroketler",
+   "Anaerobik laktobasiller",
    "Viridans streptokoklar",
    "Fusiform basiller",
-   "Bakteroidesler",
-   "Anaerobik laktobasiller",
-   "Spiroketler"
+   "Bakteroidesler"
   ],
   "why": "Viridans streptokoklar doğumdan saatler sonra kalıcı floranın ilk üyesi olur.",
   "kod": "Bebek ağlayınca ağzı **V** gibi açılır: ilk ve kalıcı üye **V**iridans.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Dişler çıkınca floraya katılır.",
-   "C": "Dişle birlikte gelen anaeroplardır.",
-   "D": "Dişlerin çıkmasıyla yerleşir.",
-   "E": "Plak geliştikten sonra eklenir."
+   "A": "Plak geliştikten sonra eklenir.",
+   "B": "Dişlerin çıkmasıyla yerleşir.",
+   "D": "Dişler çıkınca floraya katılır.",
+   "E": "Dişle birlikte gelen anaeroplardır."
   }
  },
  {
@@ -1088,22 +1196,22 @@
   "src": "Komite slaytı",
   "stem": "Henüz dişi çıkmamış bebeğin ağız florasında hangisi beklenir?",
   "o": [
+   "Fusiform basil",
    "Bakteroides",
    "Aerobik stafilokok",
    "Anaerobik laktobasil",
-   "Anaerobik streptokok",
-   "Fusiform basil"
+   "Anaerobik streptokok"
   ],
   "why": "Dişlerden önce aerobik stafilokoklar, Gram negatif diplokoklar ve difteroidler görülür.",
   "kod": "Dişsiz ağız **hava alır** → **aerob**ik stafilokok; diş çıkınca aralar havasız → anaeroplar gelir.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Dişler çıkınca floraya girer.",
-   "C": "Diş çıktıktan sonra yer alır.",
-   "D": "Diş çevresindeki oksijensiz ortamda çoğalır.",
-   "E": "Erişkinde ve dişli ağızda bulunur."
+   "A": "Erişkinde ve dişli ağızda bulunur.",
+   "B": "Dişler çıkınca floraya girer.",
+   "D": "Diş çıktıktan sonra yer alır.",
+   "E": "Diş çevresindeki oksijensiz ortamda çoğalır."
   }
  },
  {
@@ -1116,21 +1224,21 @@
   "stem": "Tükürük antibakteriyel madde içerdiği hâlde ağzı mikroorganizma yerleşimine uygun kılan nedir?",
   "o": [
    "Dişlerde bakteri tutunamaması",
-   "Kalıcı floranın bulunmaması",
-   "Laktobasillerin hâkim olması",
    "Besin artıkları ve epitel parçaları",
-   "Ortam pH'ının 2 olması"
+   "Laktobasillerin hâkim olması",
+   "Ortam pH'ının 2 olması",
+   "Kalıcı floranın bulunmaması"
   ],
   "why": "Besin artıkları ve epitel hücre parçaları ağzı yerleşime uygun ortam yapar.",
   "kod": "Tükürük **bekçi**, artıklar **rüşvet**: besin artığı ve epitel kırığı mikrobu içeri sokar.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Glikoprotein filmi tutunmayı kolaylaştırır.",
-   "B": "Ağızda kalıcı flora doğumdan sonra kurulur.",
    "C": "Vajina florasının özelliğidir.",
-   "E": "Midenin özelliğidir, bakteriyi azaltır."
+   "D": "Midenin özelliğidir, bakteriyi azaltır.",
+   "E": "Ağızda kalıcı flora doğumdan sonra kurulur."
   }
  },
  {
@@ -1142,22 +1250,22 @@
   "src": "Komite slaytı",
   "stem": "Sezaryenle doğan bebeğin ağız mikrobiyomunda baskın olması beklenen hangisidir?",
   "o": [
-   "Sneathia",
    "Bacteroides",
-   "Staphylococcus",
+   "Prevotella",
+   "Sneathia",
    "Lactobacillus",
-   "Prevotella"
+   "Staphylococcus"
   ],
   "why": "Sezaryende Staphylococcus, Corynebacterium, Veillonella ve Propionibacterium baskındır.",
   "kod": "**S**ezaryen → **S**taphylococcus; vajinal doğum → vajenin **L**'si, **L**actobacillus.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Normal doğumda bebeğe geçen türlerdendir.",
-   "B": "Lactobacillus ile birlikte vajinal doğumda görülür.",
-   "D": "Vajinal doğumda baskındır.",
-   "E": "Vajinal yolla doğan bebekte baskın gruptandır."
+   "A": "Lactobacillus ile birlikte vajinal doğumda görülür.",
+   "B": "Vajinal yolla doğan bebekte baskın gruptandır.",
+   "C": "Normal doğumda bebeğe geçen türlerdendir.",
+   "D": "Vajinal doğumda baskındır."
   }
  },
  {
@@ -1170,21 +1278,21 @@
   "stem": "Plasenta mikrobiyomu gebenin hangi bölgesinin mikrobiyomuna daha çok benzer?",
   "o": [
    "Bağırsak",
-   "Deri",
    "Burun",
-   "Vajina",
-   "Ağız"
+   "Deri",
+   "Ağız",
+   "Vajina"
   ],
   "why": "Plasenta mikrobiyomu annenin bağırsağına değil, ağız mikrobiyomuna yakındır.",
   "kod": "Annenin **ağzının tadı** plasentaya geçer: plasenta ağza benzer, bağırsağa değil.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Benzerliğin bağırsakla olmadığı özellikle belirtilir.",
-   "B": "Stafilokok ağırlıklı floradır.",
-   "C": "Difteroid ve stafilokok içerir.",
-   "D": "Doğum sırasında bebeğe geçen floradır."
+   "B": "Difteroid ve stafilokok içerir.",
+   "C": "Stafilokok ağırlıklı floradır.",
+   "E": "Doğum sırasında bebeğe geçen floradır."
   }
  },
  {
@@ -1196,36 +1304,36 @@
   "src": "Komite slaytı",
   "stem": "Süt dişleri çıkan çocuğun ağız florasında hangisi baskınlaşır?",
   "o": [
-   "Candida",
-   "Veillonella",
    "Streptococcus mutans",
    "Gemella",
-   "Rothia"
+   "Candida",
+   "Rothia",
+   "Veillonella"
   ],
   "why": "Süt dişleri ile birlikte S. mutans ve Fusobacteria baskın olur.",
   "kod": "Diş çıktı, **mut**ans **mut**lu: tutunacağı yüzeyi buldu.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Erken dönemde yerleşen mantardır.",
-   "B": "İlk 3 ayın erken yerleşenlerindendir.",
-   "D": "3-6. aylarda yerleşen ikinci gruptandır.",
-   "E": "Haemophilus ile birlikte dişsiz dönemde yerleşir."
+   "B": "3-6. aylarda yerleşen ikinci gruptandır.",
+   "C": "Erken dönemde yerleşen mantardır.",
+   "D": "Haemophilus ile birlikte dişsiz dönemde yerleşir.",
+   "E": "İlk 3 ayın erken yerleşenlerindendir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
   "p": 27,
-  "hl": "-@48,47,89,71+48,86,89,94;=low saliva flow",
+  "hl": "-@48,47,89,74+48,86,89,94;=low saliva flow",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi ağız florasının dengesini disbiyoz yönüne kaydırır?",
   "o": [
-   "Beslenmenin dengeli olması",
-   "Konak savunmasının sağlam olması",
    "Diş plağının düzenli temizlenmesi",
+   "Konak savunmasının sağlam olması",
+   "Beslenmenin dengeli olması",
    "Ağız hijyeninin sürdürülmesi",
    "Tükürük akışının azalması"
   ],
@@ -1235,9 +1343,9 @@
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
   "a": "E",
   "x": {
-   "A": "Kötü beslenme disbiyoza yol açar.",
+   "A": "Yetersiz plak kontrolü dengeyi bozar.",
    "B": "Savunma bozulursa disbiyoz gelişir.",
-   "C": "Yetersiz plak kontrolü dengeyi bozar.",
+   "C": "Kötü beslenme disbiyoza yol açar.",
    "D": "Dengeyi koruyan etkenlerdendir."
   }
  },
@@ -1250,11 +1358,11 @@
   "src": "Komite slaytı",
   "stem": "Diş yüzeyinde bakterilerin yapışmasını kolaylaştıran ince film tabakasını oluşturan madde hangisidir?",
   "o": [
-   "Laktik asit",
-   "Asidik glikoprotein",
-   "Fusobacterium matriksi",
    "Kısa zincirli yağ asidi",
-   "Bakteriyosin"
+   "Asidik glikoprotein",
+   "Bakteriyosin",
+   "Bakteriyel matriks",
+   "Laktik asit"
   ],
   "why": "Tükürükteki asidik glikoproteinler diş yüzeyinde birkaç mikronluk film oluşturur.",
   "kod": "**Gliko** = yapışkan **şeker**: dişi bantlar, bakteri üstüne yapışır.",
@@ -1262,10 +1370,10 @@
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
   "a": "B",
   "x": {
-   "A": "Diş çürüğünde rol oynar.",
-   "C": "Plak kalınlaştıktan sonra eklenir.",
-   "D": "Bağırsaktaki fermentasyon ürünüdür.",
-   "E": "Diğer bakterileri baskılar."
+   "A": "Bağırsaktaki fermentasyon ürünüdür.",
+   "C": "Diğer bakterileri baskılar.",
+   "D": "Film oluştuktan sonra streptokoklar tarafından yapılır.",
+   "E": "Diş çürüğünde rol oynar."
   }
  },
  {
@@ -1277,22 +1385,22 @@
   "src": "Komite slaytı",
   "stem": "Diş yüzeyindeki glikoprotein tabakaya ilk yapışıp çoğalabilen bakteri hangisidir?",
   "o": [
-   "Streptococcus sanguis",
    "Fusobacterium",
    "Koagülaz negatif stafilokok",
-   "Spiroket",
-   "Koliform basil"
+   "Streptococcus sanguis",
+   "Koliform basil",
+   "Spiroket"
   ],
   "why": "Tabakaya yalnız S. sanguis, S. mutans, S. sobrinus ve S. mitis gibi streptokoklar yapışabilir.",
   "kod": "Dişe ilk **SMS**'i atanlar: **S**anguis, **M**utans, **S**obrinus (bir de **M**itis).",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Plak gelişince streptokok matriksine katılır.",
-   "C": "Derinin baskın bakterisidir.",
-   "D": "Plağa en son eklenir.",
-   "E": "Kolon florasının üyesidir."
+   "A": "Plak gelişince streptokok matriksine katılır.",
+   "B": "Derinin baskın bakterisidir.",
+   "D": "Kolon florasının üyesidir.",
+   "E": "Plağa en son eklenir."
   }
  },
  {
@@ -1331,9 +1439,9 @@
   "src": "Komite slaytı",
   "stem": "Diş çürüğünde rol oynayan laktik asit bakterisi hangisidir?",
   "o": [
-   "Spiroketler",
-   "Haemophilus",
    "Difteroidler",
+   "Haemophilus",
+   "Spiroketler",
    "Streptococcus mutans",
    "Fusobacterium"
   ],
@@ -1343,9 +1451,9 @@
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
   "a": "D",
   "x": {
-   "A": "İlerlemiş plakta yer alır.",
+   "A": "Diş çıkmadan önceki florada bulunur.",
    "B": "Boğaz florasında sık görülür.",
-   "C": "Diş çıkmadan önceki florada bulunur.",
+   "C": "İlerlemiş plakta yer alır.",
    "E": "Plağa katılır, çürükteki laktik asit bakterisi değildir."
   }
  },
@@ -1358,22 +1466,22 @@
   "src": "Komite slaytı",
   "stem": "Gingival plakta anaerop bakterilerin hâkim olmasını hangisi sağlar?",
   "o": [
-   "Glikoprotein filminin yüzeyi kaplaması",
    "Fakültatif anaeropların oksijeni kullanması",
+   "Tükürüğün besin maddesi içermesi",
    "Laktik asidin diş yüzeyini aşındırması",
    "Epitel hücrelerinin ağza dökülmesi",
-   "Tükürüğün besin maddesi içermesi"
+   "Glikoprotein filminin yüzeyi kaplaması"
   ],
   "why": "Fakültatif anaeroplar oksijeni tüketir; oksijen azalınca anaeroplar hâkim olur.",
   "kod": "**Fakültatif** odanın havasını bitirir, **anaerop** gelip oturur.",
   "bolum": "Ağız florası ve diş plağı",
   "akilda": "Ağız florası ve diş plağı|**Ağız, floranın en kompleks ve heterojen bölgesidir** · İlk kalıcı üye: **viridans streptokok** · Diş çıkmadan **önce** aerop stafilokok; **sonra** anaerop streptokok, laktobasil, fusiform basil · Protezde Gram (−) ve anaerop artar · Plak sırası: tükürük **glikoproteini** → **streptokok** (S. sanguis, S. mutans) → **Fusobacterium** → **spiroket** · Çürük: laktik asit yapan **S. mutans, S. sobrinus** · Fakültatifler oksijeni tüketir → **anaerop hâkimiyeti**",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Film bakterinin yapışmasını kolaylaştırır.",
+   "B": "Besin tüm bakterilere yarar, oksijeni azaltmaz.",
    "C": "Çürük oluşumuyla ilgilidir.",
    "D": "Ağzı yerleşime uygun ortam yapar.",
-   "E": "Besin tüm bakterilere yarar, oksijeni azaltmaz."
+   "E": "Film bakterinin yapışmasını kolaylaştırır."
   }
  },
  {
@@ -1385,22 +1493,22 @@
   "src": "Komite slaytı",
   "stem": "Florası yalnız tükürük ve besinle taşınan mikroorganizmalardan oluşan bölüm hangisidir?",
   "o": [
-   "Ağız",
    "Mide",
-   "Özefagus",
+   "Ağız",
    "İnce bağırsak",
-   "Kolon"
+   "Kolon",
+   "Özefagus"
   ],
   "why": "Özefagusta flora yoğunluğu azdır; yalnız tükürük ve besinle taşınanlar bulunur.",
   "kod": "Özefagus **asansördür**: kendi sakini yok, yalnız tükürük ve besinle geçen yolcu var.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Kendi kalıcı florası vardır.",
-   "B": "Asit pH'ta yaşayabilen az sayıda bakteri vardır.",
-   "D": "Gram başına 10⁸ bakteri içerir.",
-   "E": "Gram başına 10¹² bakteri içerir."
+   "A": "Asit pH'ta yaşayabilen az sayıda bakteri vardır.",
+   "B": "Kendi kalıcı florası vardır.",
+   "C": "Gram başına 10⁸ bakteri içerir.",
+   "D": "Gram başına 10¹² bakteri içerir."
   }
  },
  {
@@ -1412,11 +1520,11 @@
   "src": "Komite slaytı",
   "stem": "Midede mikroorganizma sayısının en az düzeyde kalmasının nedeni hangisidir?",
   "o": [
+   "Ortamın oksijensiz olması",
    "Epitelin sürekli yenilenmesi",
    "Laktobasillerin hâkim olması",
-   "Yüzeyin glikoproteinle kaplanması",
    "pH'ın yaklaşık 2 olması",
-   "Ortamın oksijensiz olması"
+   "Yüzeyin glikoproteinle kaplanması"
   ],
   "why": "Mide sıvısının ortalama pH'ı 2'dir; bu da bakteri sayısını en azda tutar.",
   "kod": "Midede **2** kuralı: pH **2** → bakteri 10**²**–10³.",
@@ -1424,10 +1532,10 @@
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
   "a": "D",
   "x": {
-   "A": "Mide florasını azaltan asit ortamdır.",
-   "B": "Vajina florasının özelliğidir.",
-   "C": "Diş yüzeyinde görülür.",
-   "E": "Kolonda anaeropların çoğalmasını sağlar."
+   "A": "Kolonda anaeropların çoğalmasını sağlar.",
+   "B": "Mide florasını azaltan asit ortamdır.",
+   "C": "Vajina florasının özelliğidir.",
+   "E": "Diş yüzeyinde görülür."
   }
  },
  {
@@ -1439,9 +1547,9 @@
   "src": "Komite slaytı",
   "stem": "Yalnız anne sütü ile beslenen bebeğin bağırsak florasında hangisi baskındır?",
   "o": [
-   "Laktobasil",
    "Koliform bakteri",
    "Enterococcus",
+   "Laktobasil",
    "Candida",
    "Fusobacterium"
   ],
@@ -1449,10 +1557,10 @@
   "kod": "**Lakto** = süt: anne sütü → **lakto**basil.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Mama ile beslenen bebekte hâkimdir.",
-   "C": "Erişkin kolonunun aerop üyelerindendir.",
+   "A": "Mama ile beslenen bebekte hâkimdir.",
+   "B": "Erişkin kolonunun aerop üyelerindendir.",
    "D": "Kalın bağırsakta bulunabilen mantardır.",
    "E": "Erişkin kolonunun anaeroplarındandır."
   }
@@ -1466,22 +1574,22 @@
   "src": "Komite slaytı",
   "stem": "Mama ile beslenen bebeğin bağırsak florası ile ilgili hangisi doğrudur?",
   "o": [
-   "Gram pozitif koklar hâkimdir",
    "Yalnız laktobasil içerir",
-   "Bakteri içermez, sterildir",
+   "Koliform bakteriler hâkimdir",
+   "Gram pozitif koklar hâkimdir",
    "Laktik asit streptokokları hâkimdir",
-   "Koliform bakteriler hâkimdir"
+   "Bakteri içermez, sterildir"
   ],
   "why": "Mama alan bebekte flora karışıktır; laktobasil az, Gram negatif basiller özellikle koliformlar hâkimdir.",
   "kod": "Mama **koliyle** gelir → **koli**form hâkim olur.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Hâkim olanlar Gram negatif basillerdir.",
-   "B": "Laktobasil azdır, flora karışıktır.",
-   "C": "Bağırsakta karışık flora vardır.",
-   "D": "Anne sütü alan bebekte bulunur."
+   "A": "Laktobasil azdır, flora karışıktır.",
+   "C": "Hâkim olanlar Gram negatif basillerdir.",
+   "D": "Anne sütü alan bebekte bulunur.",
+   "E": "Bağırsakta karışık flora vardır."
   }
  },
  {
@@ -1547,22 +1655,22 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi intestinal floranın metabolik değil koruyucu etkisidir?",
   "o": [
+   "İmmün sistemin uyarılması",
+   "Sindirilemeyen yapıların fermentasyonu",
    "Vitamin sentezi",
    "Zararlı maddelerin sindirimi",
-   "Enerji üretimi",
-   "İmmün sistemin uyarılması",
-   "Sindirilemeyen yapıların fermentasyonu"
+   "Enerji üretimi"
   ],
   "why": "Koruyucu etkiler immün sistemin uyarılması, antimikrobiyal etki ve patojenlere karşı fiziksel bariyerdir.",
   "kod": "Bağırsağı **ABİ** korur: **A**ntimikrobiyal etki, **B**ariyer, **İ**mmün uyarı. Kalanlar (vitamin, sindirim, enerji) mutfak işidir.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "K ve B vitamini üretilen metabolik etkidir.",
-   "B": "Metabolizma başlığı altındaki etkidir.",
-   "C": "Konağa besin kaynağı sağlayan metabolik etkidir.",
-   "E": "Kısa zincirli yağ asidi oluşturan metabolik etkidir."
+   "B": "Kısa zincirli yağ asidi oluşturan metabolik etkidir.",
+   "C": "K ve B vitamini üretilen metabolik etkidir.",
+   "D": "Metabolizma başlığı altındaki etkidir.",
+   "E": "Konağa besin kaynağı sağlayan metabolik etkidir."
   }
  },
  {
@@ -1574,29 +1682,29 @@
   "src": "Komite slaytı",
   "stem": "Kalın bağırsak florasının büyük çoğunluğunu hangisi oluşturur?",
   "o": [
+   "Candida türleri",
+   "Anaerop bakteriler",
    "Fakültatif anaeroplar",
    "Aerop Gram negatif basiller",
-   "Anaerop bakteriler",
-   "Enterokoklar",
-   "Candida türleri"
+   "Enterokoklar"
   ],
   "why": "Kalın bağırsaktaki bakterilerin çoğu anaeroptur; küçük bir kısmı fakültatif anaeroptur.",
   "kod": "Kolon **havasız tüneldir**: sakinlerinin çoğu **anaerop**.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Koliformları içeren küçük bölümdür.",
-   "B": "Bulunur ama çoğunluk değildir.",
-   "D": "Aerop üyeler arasındadır, azınlıktadır.",
-   "E": "Florada bulunan mantardır."
+   "A": "Florada bulunan mantardır.",
+   "C": "Koliformları içeren küçük bölümdür.",
+   "D": "Bulunur ama çoğunluk değildir.",
+   "E": "Aerop üyeler arasındadır, azınlıktadır."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota1",
-  "p": 38,
-  "hl": "anaerobik bakteriler, küçük bir kısmı … Clostridium türleri",
+  "p": 36,
+  "hl": "-@61,38,91,82;64.8,41.2,76.5,64.4",
   "tag": "fakulte",
   "src": "2021-22 Bütünleme, S102 ve 2022-23 Bütünleme, S103",
   "stem": "Kolonda en fazla bulunan bakteri grubu hangisidir?",
@@ -1607,14 +1715,14 @@
    "Acinetobacter",
    "Bifidobacterium"
   ],
-  "why": "Kalın bağırsaktaki bakterilerin çoğu anaeroptur; anaeropların başında Bacteroides gelir.",
-  "trap": "13. slaytın grafiğinde Firmicutes payı hafif önde görünür; sınavda cevap Bacteroides kabul edildi.",
+  "why": "Sağlıklı bağırsakta en büyük dilim %36 ile Bacteroides'tir; kolondaki anaeropların başında da o gelir.",
+  "trap": "Filumlar karşılaştırılırsa Firmicutes hafif öndedir; sınavda cevap Bacteroides kabul edildi.",
   "kod": "**Ba**ğırsakta **Ba**cteroides.",
   "bolum": "Bağırsak florası",
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
   "a": "B",
   "x": {
-   "A": "Kolon grafiğinde payı yüksektir; ancak sınavda kabul edilen yanıt değildir.",
+   "A": "Payı üç ayrı cinse bölünür; hiçbiri Bacteroides kadar değildir.",
    "C": "Kolonda payı azdır; deride baskındır.",
    "D": "Kolon florasının çoğunluğu arasında sayılmaz.",
    "E": "Bağırsağın kommensalidir; çoğunluğu oluşturmaz."
@@ -1629,10 +1737,10 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi kalın bağırsağın anaerop bakterilerinden değildir?",
   "o": [
-   "Bacteroides",
-   "Lactobacillus",
-   "Fusobacterium",
    "Clostridium",
+   "Lactobacillus",
+   "Bacteroides",
+   "Fusobacterium",
    "Enterococcus"
   ],
   "why": "Enterococcus; Gram negatif basiller, koliformlar ve Proteus ile birlikte aerop üyelerdendir.",
@@ -1641,10 +1749,10 @@
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
   "a": "E",
   "x": {
-   "A": "Gram negatif zorunlu anaeroptur.",
+   "A": "Kolonun Gram pozitif duvarlı anaerobudur.",
    "B": "Anaerop üyeler arasında da sayılır.",
-   "C": "Ağızda ve kolonda bulunan anaeroptur.",
-   "D": "Kolonun Gram pozitif duvarlı anaerobudur."
+   "C": "Gram negatif zorunlu anaeroptur.",
+   "D": "Ağızda ve kolonda bulunan anaeroptur."
   }
  },
  {
@@ -1684,9 +1792,9 @@
   "stem": "Obez farelerin bağırsak mikrobiyotasında hangi değişiklik görülür?",
   "o": [
    "Firmicutes artar, Bacteroidetes azalır",
-   "Firmicutes ve Bacteroidetes azalır",
-   "Firmicutes azalır, Bacteroidetes artar",
    "Firmicutes ve Bacteroidetes değişmez",
+   "Firmicutes azalır, Bacteroidetes artar",
+   "Firmicutes ve Bacteroidetes azalır",
    "Firmicutes ve Bacteroidetes artar"
   ],
   "why": "Obez farelerde Firmicutes artmış, Bacteroidetes azalmıştır.",
@@ -1695,10 +1803,37 @@
   "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
   "a": "A",
   "x": {
-   "B": "Firmicutes artar.",
+   "B": "İkisinin oranı obezitede bozulur.",
    "C": "Değişimin yönü terstir.",
-   "D": "İkisinin oranı obezitede bozulur.",
+   "D": "Firmicutes artar.",
    "E": "Bacteroidetes azalır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota1",
+  "p": 40,
+  "hl": "Bacteroidetes’in … daha az",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Firmicutes'in Bacteroidetes'ten farkı hangisidir?",
+  "o": [
+   "Obez farelerin bağırsağında sayısının azalması",
+   "Kolonda hiç bulunmaması, deride baskın olması",
+   "Gram negatif duvar taşıması ve sporsuz olması",
+   "Lipit ve karbonhidrat enzim genlerinin fazla olması",
+   "Konağın gıda emilimini ve işlemesini iyileştirmesi"
+  ],
+  "why": "Bacteroidetes'in lipit ve karbonhidrat metabolizmasıyla ilgili enzim genleri Firmicutes'ten azdır.",
+  "kod": "Üç **F** birlikte gezer: **F**irmicutes, **F**azla enzim geni, **F**azla kilo.",
+  "bolum": "Bağırsak florası",
+  "akilda": "Bağırsak florası|**Bakteri sayısı distale gidildikçe artar**: mide **10³** < ince bağırsak **10⁸** < kolon **10¹²**/g · Kolonda çoğunluk **anaerop**: Bacteroides, Fusobacterium, Clostridium · **Anne sütü → laktobasil**; mama → karışık flora, koliform hâkim · Özefagus: yalnız tükürük ve besinle taşınanlar · Mide pH'ı **2** · **Obez** farede **Firmicutes ↑, Bacteroidetes ↓** · Koruyucu etki: immün uyarı, antimikrobiyal etki, bariyer",
+  "a": "D",
+  "x": {
+   "A": "Obez farede Firmicutes artar, Bacteroidetes azalır.",
+   "B": "Kolonun iki baskın filumundan biridir.",
+   "C": "Bacteroides grubunun özelliğidir.",
+   "E": "Bacteroidetes için gösterilen etkidir."
   }
  },
  {
@@ -1737,22 +1872,22 @@
   "src": "Komite slaytı",
   "stem": "İdrar yolunun dışa yakın kısmında bulunan ve idrar yolu enfeksiyonu yapabilen Gram negatif basil hangisidir?",
   "o": [
+   "Candida",
    "Koagülaz negatif stafilokok",
    "Escherichia coli",
    "Lactobacillus",
-   "Corynebacterium",
-   "Candida"
+   "Corynebacterium"
   ],
   "why": "Üretranın dışa yakın kısmındaki Gram negatif bakteriler idrar yolu enfeksiyonu yapabilir.",
   "kod": "**Koli** kapıda bekler: E. **coli** idrar yolunun ağzında durur, yukarı çıkarsa enfeksiyon yapar.",
   "bolum": "Ürogenital sistem ve göz florası",
   "akilda": "Ürogenital ve göz florası|**İdrar kesesi her iki cinste sterildir** · Üretranın **dışa yakın** kısmı: KNS, Corynebacterium, Lactobacillus, **E. coli** · Vajen: **doğumda** laktobasil → **birkaç hafta sonra pH nötr**, karışık flora → **pubertede yeniden laktobasil**, pH asit · Normal vajen: laktobasil, **B grubu streptokok**, Gardnerella vaginalis, Candida · **Konjonktiva**: difteroid, stafilokok, streptokok",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Gram pozitif koktur.",
-   "C": "Gram pozitiftir, vajende koruyucudur.",
-   "D": "Gram pozitif çomaktır.",
-   "E": "Bakteri değil, mantardır."
+   "A": "Bakteri değil, mantardır.",
+   "B": "Gram pozitif koktur.",
+   "D": "Gram pozitiftir, vajende koruyucudur.",
+   "E": "Gram pozitif çomaktır."
   }
  },
  {
@@ -1791,22 +1926,22 @@
   "src": "Komite slaytı",
   "stem": "Pubertede vajen pH'ını asitleştirerek enfeksiyonlardan koruyan flora üyesi hangisidir?",
   "o": [
-   "Candida",
-   "Koagülaz negatif stafilokok",
-   "Gardnerella vaginalis",
+   "Laktobasil",
    "B grubu streptokok",
-   "Laktobasil"
+   "Gardnerella vaginalis",
+   "Candida",
+   "Koagülaz negatif stafilokok"
   ],
   "why": "Puberteyle laktobasiller floraya hâkim olur, pH asitleşir ve enfeksiyondan korur.",
   "kod": "**Lakto**basil kapıyı **asitle** kilitler: pH düşer, enfeksiyon giremez.",
   "bolum": "Ürogenital sistem ve göz florası",
   "akilda": "Ürogenital ve göz florası|**İdrar kesesi her iki cinste sterildir** · Üretranın **dışa yakın** kısmı: KNS, Corynebacterium, Lactobacillus, **E. coli** · Vajen: **doğumda** laktobasil → **birkaç hafta sonra pH nötr**, karışık flora → **pubertede yeniden laktobasil**, pH asit · Normal vajen: laktobasil, **B grubu streptokok**, Gardnerella vaginalis, Candida · **Konjonktiva**: difteroid, stafilokok, streptokok",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Vajen florasındaki mantardır.",
-   "B": "Deride hâkim olan bakteridir.",
+   "B": "Vajende görülen Gram pozitif koktur.",
    "C": "Normal florada bulunur ama hâkim değildir.",
-   "D": "Vajende görülen Gram pozitif koktur."
+   "D": "Vajen florasındaki mantardır.",
+   "E": "Deride hâkim olan bakteridir."
   }
  },
  {
@@ -1899,22 +2034,22 @@
   "src": "Komite slaytı",
   "stem": "Konjonktiva florasında sık görülen bakteri hangisidir?",
   "o": [
-   "Difteroid",
-   "Spiroket",
-   "Laktobasil",
+   "Fusiform basil",
    "Koliform basil",
-   "Fusiform basil"
+   "Laktobasil",
+   "Spiroket",
+   "Difteroid"
   ],
   "why": "Konjonktivada difteroidler, stafilokoklar ve streptokoklar sık görülür.",
   "kod": "Göze **D**amla **S**ık **S**ık: **D**ifteroid, **S**tafilokok, **S**treptokok.",
   "bolum": "Ürogenital sistem ve göz florası",
   "akilda": "Ürogenital ve göz florası|**İdrar kesesi her iki cinste sterildir** · Üretranın **dışa yakın** kısmı: KNS, Corynebacterium, Lactobacillus, **E. coli** · Vajen: **doğumda** laktobasil → **birkaç hafta sonra pH nötr**, karışık flora → **pubertede yeniden laktobasil**, pH asit · Normal vajen: laktobasil, **B grubu streptokok**, Gardnerella vaginalis, Candida · **Konjonktiva**: difteroid, stafilokok, streptokok",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Ağız florasında ve diş plağında bulunur.",
+   "A": "Erişkin ağız florasındadır.",
+   "B": "Kalın bağırsakta bulunur.",
    "C": "Vajende hâkimdir.",
-   "D": "Kalın bağırsakta bulunur.",
-   "E": "Erişkin ağız florasındadır."
+   "D": "Ağız florasında ve diş plağında bulunur."
   }
  },
  {
@@ -1953,22 +2088,22 @@
   "src": "Komite slaytı",
   "stem": "Propionibacterium acnes hangi bölgenin normal florasındadır?",
   "o": [
+   "Boğaz",
    "Burun",
-   "Kalın bağırsak",
-   "Vajina",
    "Deri",
-   "Boğaz"
+   "Vajina",
+   "Kalın bağırsak"
   ],
   "why": "Deri florasında Staphylococcus epidermidis, Propionibacterium acnes ve Pityrosporum ovale bulunur.",
   "kod": "**Acnes** = akne = **deri**.",
   "bolum": "Ürogenital sistem ve göz florası",
   "akilda": "Ürogenital ve göz florası|**İdrar kesesi her iki cinste sterildir** · Üretranın **dışa yakın** kısmı: KNS, Corynebacterium, Lactobacillus, **E. coli** · Vajen: **doğumda** laktobasil → **birkaç hafta sonra pH nötr**, karışık flora → **pubertede yeniden laktobasil**, pH asit · Normal vajen: laktobasil, **B grubu streptokok**, Gardnerella vaginalis, Candida · **Konjonktiva**: difteroid, stafilokok, streptokok",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Staphylococcus ve Corynebacterium türleri bulunur.",
-   "B": "Bacteroides ve Escherichia coli bulunur.",
-   "C": "Lactobacillus ve Gardnerella bulunur.",
-   "E": "Haemophilus ve Neisseria türleri bulunur."
+   "A": "Haemophilus ve Neisseria türleri bulunur.",
+   "B": "Staphylococcus ve Corynebacterium türleri bulunur.",
+   "D": "Lactobacillus ve Gardnerella bulunur.",
+   "E": "Bacteroides ve Escherichia coli bulunur."
   }
  }
 ]

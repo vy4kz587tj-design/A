@@ -67,6 +67,17 @@ def _zemin_koyu(im, k, b):
     return [sum(v[c] for v in gr) / len(gr) / 255 for c in range(3)]
 
 
+YAK = 0.3            # ColorBurn kaynağı: küçüldükçe soluk yazı koyulaşır, beyaz zemin beyaz kalır
+def _soluk(im, k, w, z, ters):
+    """sarının altında okunmayacak kadar açık renkli kelime mi (turuncu, sarı, açık gri)? Zemini beyaza çekilmiş ve sarıyla çarpılmış hâli benzetilir"""
+    if not any(c.isalnum() for c in w["text"]): return False
+    px = list(im.crop((max(0, int(w["x0"] * k)), max(0, int(w["top"] * k)), min(im.width, int(w["x1"] * k) + 1), min(im.height, int(w["bottom"] * k) + 1))).get_flattened_data())
+    if not px: return False
+    par = lambda c: [min(1, (1 - v / 255 if ters else v / 255) / max(q, 0.06)) for v, q in zip(c, z)]
+    L = lambda c: 0.2126 * (c[0] * SARI[0]) ** 2.2 + 0.7152 * (c[1] * SARI[1]) ** 2.2
+    return (L((1, 1)) + 0.05) / (sorted(L(par(c)) for c in px)[int(0.03 * len(px))] + 0.05) < 2.2
+
+
 def _daralt(im, k, w, ort):
     """OCR kutusu yanındaki çizimi de almışsa (olağandışı yüksek) yazının durduğu şeride indir: koyu piksel taşıyan sütunu en çok olan pencere"""
     h = w["bottom"] - w["top"]
@@ -148,7 +159,7 @@ def _ocr_temiz(im, k, ws):
 SITE = re.compile(r"www|https?:|\.(com|org|net|gov)|^\d+$", re.I)
 def isaret(deck, p, im=None):
     """fosfor + altçizgi PDF komutları (nokta, sol-alt köken). Zemin beyaz değilse önce beyaza çekilir:
-    açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); en son sarı Multiply."""
+    açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); açık renkli kelime ColorBurn ile koyulaşır; en son sarı Multiply."""
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
     ws = [w for w in ws if not slss.sayfa_no(w, pw, ph)]
     rz = slss.resim_yazi(deck).get(p, [])
@@ -161,7 +172,7 @@ def isaret(deck, p, im=None):
     im = im or _ham(deck, p, 72); k = im.width / pw
     if rz: im2 = _ham(deck, p, 144); rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
     if oc and ws: ws = _ocr_temiz(im, k, ws)
-    sar, ter, bey = [], [], []; d = _Cizgi(ph)
+    sar, ter, bey, yak = [], [], [], []; d = _Cizgi(ph); im3 = _ham(deck, p, 144) if ws and not oc else None
     for grup, ince in ((ws, oc), (rz, True)):
         if not grup: continue
         for x0, y0, x1, y1 in slss._segments(grup, 1.0):
@@ -173,11 +184,13 @@ def isaret(deck, p, im=None):
             else: z, ters = _zemin(im, k, b)
             if ters: ter.append(r); z = [1 - v for v in z]
             if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
+            if im3 and grup is ws: yak += ["%.2f %.2f %.2f %.2f re" % (w["x0"] - 0.4, ph - w["bottom"], w["x1"] - w["x0"] + 0.8, w["bottom"] - w["top"]) for w in ic if _soluk(im3, im3.width / pw, w, z, ters)]
         slss._line4(d, grup, OLC, ince=ince)
     if not sar: return ""
     out = ["q"]
     if ter: out += ["/GSf gs 1 1 1 rg"] + [r + " f" for r in ter]
     if bey: out += ["/GSd gs"] + bey
+    if yak: out += ["/GSb gs %.2f %.2f %.2f rg" % (YAK, YAK, YAK)] + [r + " f" for r in yak]
     out += ["/GSm gs", "%.3f %.3f %.3f rg" % SARI] + [r + " f" for r in sar] + ["/GSn gs", *d.op, "Q"]
     return "\n".join(out)
 
@@ -279,7 +292,7 @@ def gom(yol, deck, cikti=None, on="SL"):
         ob.write(("/Yx Do\n" + isa[p]).encode())
         ob["/BBox"] = Array([0, 0, pw, ph])
         ob["/Resources"] = Dictionary(XObject=Dictionary(Yx=yal), ExtGState=Dictionary(
-            GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),
+            GSb=Dictionary(Type=Name.ExtGState, BM=Name.ColorBurn), GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),
             GSn=Dictionary(Type=Name.ExtGState, BM=Name.Normal)))
     dst.save(cikti or yol, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
     return len(form), agir
