@@ -1798,26 +1798,52 @@
   "sec": "full",
   "deck": "k1_an_kalp2",
   "p": 92,
+  "hl": "V. cava superior’un sağ atriuma açıldığı yerde",
+  "tag": "tus",
+  "src": "2026 Sonbahar",
+  "stem": "Adlî vaka için yapılan otopside kalbin ön yüzünde, vena cava superior'un sağ atrium'a açıldığı alandan kesi yapılarak sağ atrium içine ulaşılıyor. Bu işlem esnasında aşağıdakilerden hangisinin zarar görme olasılığı diğerlerine göre daha yüksektir?",
+  "o": [
+   "Crus dextrum",
+   "Fasciculus atrioventricularis",
+   "Nodus sinuatrialis",
+   "Ostium sinus coronarii",
+   "Nodus atrioventricularis"
+  ],
+  "why": "Nodus sinuatrialis, v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda bulunur.",
+  "bolum": "Kalbin iletim sistemi",
+  "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
+  "a": "C",
+  "x": {
+   "A": "Septum interventriculare'den sağ ventriküle dağılır.",
+   "B": "Nodus atrioventricularis'ten başlayıp septum interventriculare'ye iner.",
+   "D": "V. cava superior'un ağzından uzaktadır, yanında nodus atrioventricularis bulunur.",
+   "E": "Septum interatriale'de, sinus coronarius deliğinin yakınındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp2",
+  "p": 92,
   "hl": "dakikada 70-80 uyartı oluşturarak",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Nodus sinoatrialis dakikada yaklaşık kaç uyarı oluşturur?",
   "o": [
-   "100-120",
-   "250-500",
+   "20-30",
    "70-80",
-   "40-50",
-   "20-30"
+   "250-500",
+   "100-120",
+   "40-50"
   ],
   "why": "Bu düğüm dakikada 70-80 uyartı oluşturarak kalbin kasılmasını sağlar.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Verilen değerin üzerindedir.",
-   "B": "Hastalıkta perikard sıvısının miktarıdır (cm³).",
-   "D": "Slaytta verilen değerin altındadır.",
-   "E": "Perikard sıvısının normal miktarıdır (cm³)."
+   "A": "Perikard sıvısının normal miktarıdır (cm³).",
+   "C": "Hastalıkta perikard sıvısının miktarıdır (cm³).",
+   "D": "Verilen değerin üzerindedir.",
+   "E": "Slaytta verilen değerin altındadır."
   }
  },
  {
@@ -1829,21 +1855,21 @@
   "src": "1988 Sonbahar",
   "stem": "Nodus atrioventricularis (AV) kalpte hangi oluşumun içinde bulunur?",
   "o": [
+   "Trabecula septomarginalis",
+   "Crista terminalis",
    "Septum interventriculare",
    "Septum interatriale",
-   "Crista terminalis",
-   "Crista supraventricularis",
-   "Trabecula septomarginalis"
+   "Crista supraventricularis"
   ],
   "why": "Nodus atrioventricularis, sinus coronarius'un sağ atriuma açıldığı delik yakınında septum interatriale'de bulunur.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "His demetinin ulaşıp iki bacağa ayrıldığı yerdir.",
-   "C": "Sağ atriumun iç yüzündeki çıkıntıdır.",
-   "D": "Sağ ventrikülün iç yüzündeki kabartıdır.",
-   "E": "İçinden crus dextrum lifleri geçer."
+   "A": "İçinden crus dextrum lifleri geçer.",
+   "B": "Sağ atriumun iç yüzündeki çıkıntıdır.",
+   "C": "His demetinin ulaşıp iki bacağa ayrıldığı yerdir.",
+   "E": "Sağ ventrikülün iç yüzündeki kabartıdır."
   }
  },
  {
@@ -1855,20 +1881,20 @@
   "src": "Komite slaytı",
   "stem": "His demetinin crus dextrum ve crus sinistrum'a ayrıldığı yer neresidir?",
   "o": [
-   "Sağ atriumun üst duvarı",
-   "Conus arteriosus",
-   "Septum interatriale",
    "Septum interventriculare",
+   "Septum interatriale",
+   "Conus arteriosus",
+   "Sağ atriumun üst duvarı",
    "Apex cordis"
   ],
   "why": "Lifler septum interventriculare'ye ulaşır, burada crus dextrum ve sinistrum'a ayrılır.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Nodus sinoatrialis'in yeridir.",
-   "B": "Sağ ventrikülün huni şeklindeki bölümüdür.",
-   "C": "Nodus atrioventricularis'in bulunduğu yerdir.",
+   "B": "Nodus atrioventricularis'in bulunduğu yerdir.",
+   "C": "Sağ ventrikülün huni şeklindeki bölümüdür.",
+   "D": "Nodus sinoatrialis'in yeridir.",
    "E": "Kalbin tepesidir; ayrılma septumda olur."
   }
  },
@@ -1933,21 +1959,21 @@
   "src": "Komite slaytı",
   "stem": "İletim sistemi düğümlerini oluşturan hücreler hangileridir?",
   "o": [
-   "Farklılaşmış kas hücreleri",
-   "Otonom sinir hücreleri",
-   "Fibröz iskelet hücreleri",
+   "Endocardium hücreleri",
    "Düz kas hücreleri",
-   "Endocardium hücreleri"
+   "Otonom sinir hücreleri",
+   "Farklılaşmış kas hücreleri",
+   "Fibröz iskelet hücreleri"
   ],
   "why": "Bu düğümleri oluşturan hücreler farklılaşmış kalp kası hücreleridir.",
   "bolum": "Kalbin iletim sistemi",
   "akilda": "İletim sistemi|**Nodus sinoatrialis**: VCS'nin sağ atriuma açıldığı yer, **üst duvar**; **70-80/dk** · **Nodus atrioventricularis**: **septum interatriale**, sinus coronarius deliği yakını · **His demeti** → septum interventriculare → **crus dextrum + sinistrum** → **Purkinje** · Sinirler kesilse de kalp **kendi uyarısıyla** çalışır, ama ihtiyacı karşılayamaz",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Sinirler düğümü ayarlar, oluşturmaz.",
-   "C": "Kalp iskeleti kasa tutunma yeri verir.",
-   "D": "Kalp kası yalnız çalışması bakımından düz kasa benzer.",
-   "E": "İç yüzü döşer ve kapakları yapar."
+   "A": "İç yüzü döşer ve kapakları yapar.",
+   "B": "Kalp kası yalnız çalışması bakımından düz kasa benzer.",
+   "C": "Sinirler düğümü ayarlar, oluşturmaz.",
+   "E": "Kalp iskeleti kasa tutunma yeri verir."
   }
  }
 ]

@@ -22,10 +22,9 @@ _mem = {}
 def words(deck):
     """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
     if deck in _mem: return _mem[deck]
-    key = os.path.join(WCACHE, deck + ".json")
-    if os.path.exists(key):
+    key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); out = []
+    if os.path.exists(key) and (not os.path.exists(src) or os.path.getmtime(key) >= os.path.getmtime(src)):   # slayt değiştiyse yeniden oku
         _mem[deck] = json.load(open(key)); return _mem[deck]
-    src = os.path.join(SLIDES, deck + ".pdf"); out = []
     # pdftotext -bbox: pdfplumber bazı PDF'lerde her sayfaya tüm destenin kelimelerini veriyordu (k1_mb_konak1: 1438/sayfa)
     import html as _h
     xml = subprocess.run(["pdftotext", "-bbox", src, "-"], capture_output=True, text=True).stdout
