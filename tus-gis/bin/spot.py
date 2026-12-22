@@ -3,7 +3,7 @@
    El yazısı font, kareli zemin, mor başlık kutusu, mavi maddeler.
 Kullanım: python3 -I bin/spot.py <deste>
 """
-import os, re, sys, json, glob
+import io, os, re, sys, json, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reportlab.pdfgen import canvas as rcanvas
 from reportlab.pdfbase import pdfmetrics
@@ -185,9 +185,18 @@ def kod_kart(c, x, ust, w, alt, K):
 
 
 def kur(deste, yol=None):
-    ders, konu = P.DECKS[deste]; kk = kartlar(deste); K = kodlar(deste)
+    """son sayfada birkaç kodlama yalnız kalıyorsa kodlama yazısı en çok %9 küçültülüp o sayfa kaldırılır"""
+    ders, konu = P.DECKS[deste]; yol = yol or os.path.join(KOK, "out", f"{ders} - {konu} - spot kartlar.pdf"); sec = 1.0; n, dolu = _ciz(deste, io.BytesIO(), 1.0)
+    if n > 1 and dolu < 0.35: sec = next((o for o in (0.97, 0.94, 0.91) if _ciz(deste, io.BytesIO(), o)[0] < n), 1.0)
+    _ciz(deste, yol, sec); print(f"{yol}: {len(kartlar(deste))} kart, {os.path.getsize(yol) / 1e6:.1f} MB"); return yol
+
+
+def _ciz(deste, yol, oran):
+    """kartları yol'a basar -> (sayfa sayısı, son sayfanın doluluğu)"""
+    global KP, KS
+    KP, KS = 9.6 * oran, 12.4 * oran; ders, konu = P.DECKS[deste]; kk = kartlar(deste); K = kodlar(deste)
     W, H = 551.6, 777.6; M = 34; ARA = 14; KW = (W - 2 * M - ARA) / 2; UST = H - 64; ALT = 30   # kitapla aynı sayfa boyu
-    yol = yol or os.path.join(KOK, "out", f"{ders} - {konu} - spot kartlar.pdf"); c = rcanvas.Canvas(yol, pagesize=(W, H))
+    c = rcanvas.Canvas(yol, pagesize=(W, H))
     def baslik():
         t = f"{P.U(konu)} · SPOT KARTLAR" + (" VE KODLAR" if K else ""); pt = min(13, 13 * (W - 2 * M) / pdfmetrics.stringWidth(t, "LSB", 13))
         c.setFont("LSB", pt); c.setFillColorRGB(*KIRMIZI); c.drawCentredString(W / 2, H - 42, t)
@@ -208,7 +217,7 @@ def kur(deste, yol=None):
         kart_ciz(c, M + j * (KW + ARA), kol[j] - h, KW, b_, m_, p_); kol[j] -= h + ARA
     doldur()
     while K: c.showPage(); baslik(); kol = [UST, UST]; doldur()
-    c.showPage(); c.save(); print(f"{yol}: {len(kk)} kart, {os.path.getsize(yol) / 1e6:.1f} MB"); return yol
+    n = c.getPageNumber(); c.showPage(); c.save(); return n, sum(UST - k for k in kol) / (2 * (UST - ALT))
 
 
 if __name__ == "__main__":

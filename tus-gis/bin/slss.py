@@ -2,7 +2,7 @@
 """Slayt SS: slayt sayfasında ifadeyi bul, sarı fosfor + lacivert kutu + lacivert ok + kırmızı alt çizgi, kırp."""
 import os, re, json, math, hashlib, subprocess, unicodedata
 import pdfplumber
-from PIL import Image, ImageDraw, ImageChops
+from PIL import Image, ImageDraw, ImageChops, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLIDES = os.path.join(ROOT, "slides")
@@ -209,17 +209,25 @@ def resim_yazi(deck):
         al, n = _guvenli(ws, [] if int(i) in oc else words(deck)[int(i) - 1][2])
         gv = sorted(w["c"] for w in al[:n])
         if n >= 5 and gv[n // 2] >= 78 or (int(i) in oc and n >= 15): out[int(i)] = al
-    # elle düzeltme (qb/ekyazi.json): {deste: {sayfa: {"sil": [[x0,üst,x1,alt]...], "ekle": [[yazı,x0,üst,x1,alt]...]}}} pt; okunamayan etiket / yanlış okuma
+    # elle düzeltme (qb/ekyazi.json): {deste: {sayfa: {"sil": [[x0,üst,x1,alt]...], "ekle": [[yazı,x0,üst,x1,alt(,1: resim/gölge üstünde koyu yazı)]...]}}} pt; yazı birkaç kelimeyse kutu kelimelere bölünür
     try: ek = json.load(open(os.path.join(ROOT, "qb", "ekyazi.json"), encoding="utf-8")).get(deck, {})
     except OSError: ek = {}
     for i, e in ek.items():
-        ic = lambda w: any(k[0] <= (w["x0"] + w["x1"]) / 2 <= k[2] and k[1] <= (w["top"] + w["bottom"]) / 2 <= k[3] for k in e.get("sil", []) + [x[1:] for x in e.get("ekle", [])])
+        ic = lambda w: any(k[0] <= (w["x0"] + w["x1"]) / 2 <= k[2] and k[1] <= (w["top"] + w["bottom"]) / 2 <= k[3] for k in e.get("sil", []) + [x[1:5] for x in e.get("ekle", [])])
         L = out[int(i)] = [w for w in out.get(int(i), []) if not ic(w)]
-        for x in e.get("ekle", []):
-            w = dict(zip(("text", "x0", "top", "x1", "bottom"), x), c=95, n=9, d=0)      # aynı satırdaki sağ komşusunun önüne girer: ifade araması kelime sırasına bakar
+        for x in (y for z in e.get("ekle", []) for y in _kelimele(z)):
+            w = dict(zip(("text", "x0", "top", "x1", "bottom"), x), c=95, n=9, d=x[5], e=1)      # aynı satırdaki sağ komşusunun önüne girer: ifade araması kelime sırasına bakar
             sag = [j for j, v in enumerate(L) if v["x0"] >= w["x1"] - 2 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * (w["bottom"] - w["top"])]
             L.insert(min(sag, key=lambda j: L[j]["x0"]) if sag else len(L), w)
     _rz[deck] = out; return out
+
+def _kelimele(z):
+    """[yazı, x0, üst, x1, alt(, d)] -> kelime kelime; genişlik harf enlerine göre paylaştırılır"""
+    yz, x0, u, x1, a = z[:5]; d = z[5] if len(z) > 5 else 0; k = yz.split()
+    if len(k) < 2: return [[yz, x0, u, x1, a, d]]
+    fn = ImageFont.truetype("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", 40); o = (x1 - x0) / fn.getlength(yz); out, on = [], ""
+    for w in k: s = x0 + fn.getlength(on) * o; out.append([w, s, u, s + fn.getlength(w) * o, a, d]); on += w + " "
+    return out
 
 def _ocr(src, pages, only=None):
     """görsel slaytları tesseract ile okur (4 paralel, sayfa başına tek iş parçacığı)"""

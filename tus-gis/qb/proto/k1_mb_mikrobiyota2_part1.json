@@ -3,7 +3,7 @@
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 3,
-  "hl": "-",
+  "hl": "-@12,21,88.6,99.6;12.4,56.5,37.2,65.2",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Mikrobiyotanın toplam ağırlığı beyne göre nasıldır?",
@@ -15,8 +15,9 @@
    "Yaklaşık onda biridir"
   ],
   "why": "Mikrobiyota 6 pound, beyin 3 pound olarak karşılaştırılır.",
+  "kod": "Terazide mikrobiyota **6**, beyin **3** pound: bağırsak kalabalığı beynin **iki katı**.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
   "a": "B",
   "x": {
    "A": "Mikrobiyota 6, beyin 3 pounddur.",
@@ -40,9 +41,10 @@
    "Göz",
    "Ürogenital sistem"
   ],
-  "why": "Gastrointestinal sistem yaklaşık 10^14 bakteri içerir.",
+  "why": "Gastrointestinal sistem yaklaşık 10¹⁴ bakteri içerir.",
+  "kod": "En büyük kim? **GİS**: **G**eniş, **İ**ri, **S**ayıca çok.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
   "a": "A",
   "x": {
    "B": "Kalıcı florası kıvrım yerlerinde sınırlıdır.",
@@ -54,27 +56,163 @@
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
+  "p": 4,
+  "hl": "GİS ~10 14 kadar bakteri içerir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Gastrointestinal sistemde toplam yaklaşık kaç bakteri bulunur?",
+  "o": [
+   "10³",
+   "10¹⁴",
+   "10¹²",
+   "10¹⁰",
+   "10⁴"
+  ],
+  "why": "Gastrointestinal sistem yaklaşık 10¹⁴ kadar bakteri içerir.",
+  "kod": "**14** Şubat kalabalığı: bağırsakta **10¹⁴** bakteri.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "B",
+  "x": {
+   "A": "Midede mililitredeki üst sınırdır.",
+   "C": "Kolonda mililitredeki üst sınırdır.",
+   "D": "İleumda mililitredeki üst sınırdır.",
+   "E": "Duodenumda mililitredeki üst sınırdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 4,
+  "hl": "-@38,1,50.5,34.5/38,64,50.5,97.5;40.4,78,50.1,96.8",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Vajen mikrobiyotasında en büyük payı hangi bakteri oluşturur?",
+  "o": [
+   "Lactobacillus",
+   "Bacteroidetes",
+   "Streptococcus",
+   "Corynebacterium",
+   "Propionibacterium"
+  ],
+  "why": "Vajendeki payın büyük bölümü Firmicutes şubesinden Lactobacillus'a aittir.",
+  "kod": "Vajen **La**ktik asit ister, **La**ctobacillus getirir.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "A",
+  "x": {
+   "B": "Dışkıda en büyük paya sahiptir.",
+   "C": "Diş eti çevresinde belirgindir.",
+   "D": "Burun ve derideki Actinobacteria üyesidir.",
+   "E": "Burun ve deride öne çıkar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 5,
+  "hl": "-@43,38,81,97;53,57,70.8,79.3",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Bağırsakta genellikle bulunan altı bakteri şubesinden biri olmayan hangisidir?",
+  "o": [
+   "Proteobacteria",
+   "Spirochaetes",
+   "Fusobacteria",
+   "Verrucomicrobia",
+   "Bacteroidetes"
+  ],
+  "why": "Bağırsakta genellikle Bacteroidetes, Firmicutes, Actinobacteria, Proteobacteria, Verrucomicrobia ve Fusobacteria bulunur.",
+  "kod": "**B**ağırsak **F**lorasının **A**ltı **P**artneri **V**ar, **F**azlası yok: baş harfler altı şubedir.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "B",
+  "x": {
+   "A": "Koliform bakterilerin de bulunduğu şubedir.",
+   "C": "Ağızda ve bağırsakta bulunur.",
+   "D": "Bağırsaktaki altı şubeden biridir.",
+   "E": "Dışkı mikrobiyotasının en büyük bölümünü oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 5,
+  "hl": "-@16.5,71,44,97;18.4,79.8,30.8,86.6",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnsan mikrobiyomunun gen sayısı için hangisi doğrudur?",
+  "o": [
+   "1000'den fazladır",
+   "Yaklaşık 23.000'dir",
+   "1.000.000'dan fazladır",
+   "50'den fazladır",
+   "10-100 trilyondur"
+  ],
+  "why": "İnsan genomu 23.000, insan mikrobiyomu 1.000.000'dan fazla gen içerir.",
+  "kod": "**Mi**krobiyom = **mi**lyon gen. İnsan 23 binde kalır.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "C",
+  "x": {
+   "A": "Bağırsaktaki farklı tür sayısıdır.",
+   "B": "İnsan genomundaki gen sayısıdır.",
+   "D": "Bilinen bakteri şubesi sayısıdır.",
+   "E": "Mikroorganizma sayısıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 5,
+  "hl": "-@43,38,81,97;45,46,75,58",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnsan bağırsak mikrobiyotası ile ilgili hangisi yanlıştır?",
+  "o": [
+   "Bilinen bütün bakteri şubelerini içerir",
+   "Gen sayısı insan genomunu aşar",
+   "Mantar ve virüsler de bulunur",
+   "1000'den fazla tür barındırır",
+   "10-100 trilyon mikroorganizma içerir"
+  ],
+  "why": "Bilinen 50'den fazla bakteri şubesinin genellikle yalnız altısı bağırsakta bulunur.",
+  "kod": "50 şube başvurdu, bağırsak yalnız **6**'sını işe aldı.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "A",
+  "x": {
+   "B": "Doğru: bir milyondan fazla gen taşır.",
+   "C": "Doğru: yalnız bakterilerden oluşmaz.",
+   "D": "Doğru: tür çeşitliliği çok yüksektir.",
+   "E": "Doğru: sayıca çok büyük bir topluluktur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
   "p": 6,
   "hl": "ikinci beyin olarak adlandırılmakta",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Bağırsağa ikinci beyin denmesinin nedeni hangisidir?",
   "o": [
-   "Beyinden daha küçük ve hafif olması",
-   "Doğumdan sonra gelişmeye başlaması",
+   "Kan-beyin bariyerine komşu olması",
    "Yalnız otonom sinirlerle çalışması",
-   "Çok sayıda bakteri ve sinir hücresi içermesi",
-   "Kan-beyin bariyerine komşu olması"
+   "Doğumdan sonra gelişmeye başlaması",
+   "Beyinden daha küçük ve hafif olması",
+   "Bol bakteri ve sinir hücresi içermesi"
   ],
   "why": "Bağırsak mikrobiyotası en çok sayıda bakteri ve sinir hücresi bulundurduğu için ikinci beyin olarak adlandırılır.",
+  "kod": "Beyin = **sinir** + kalabalık nüfus. Bağırsakta ikisi de var: **ikinci beyin**.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
-  "a": "D",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "E",
   "x": {
-   "A": "Mikrobiyota beyinden ağırdır.",
-   "B": "Mikrobiyota intrauterin dönemde oluşmaya başlar.",
-   "C": "Santral sinir sistemi ile iki yönlü iletişimi vardır.",
-   "E": "Bağırsağın kendi intestinal bariyeri vardır."
+   "A": "Bağırsağın kendi intestinal bariyeri vardır.",
+   "B": "Santral sinir sistemi ile iki yönlü iletişimi vardır.",
+   "C": "Mikrobiyota intrauterin dönemde oluşmaya başlar.",
+   "D": "Mikrobiyota beyinden ağırdır."
   }
  },
  {
@@ -86,21 +224,22 @@
   "src": "Komite slaytı",
   "stem": "Bağırsak mikrobiyotası ne zaman oluşmaya başlar?",
   "o": [
-   "Anne sütü alınınca",
    "Dişler çıkınca",
+   "Doğum anında",
+   "Anne sütü alınınca",
    "İntrauterin dönemde",
-   "Puberte ile",
-   "Doğum anında"
+   "Puberte ile"
   ],
   "why": "İntrauterin dönemde başlar; doğum şekli ve beslenme ile şekillenerek zamanla olgunlaşır.",
+  "kod": "Flora bebeği **anne karnında** karşılar; doğum şekli ve beslenme onu büyütür.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
-  "a": "C",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "D",
   "x": {
-   "A": "Beslenme, başlamış olan mikrobiyotayı olgunlaştırır.",
-   "B": "Diş çıkması ağız florasını değiştirir.",
-   "D": "Pubertede vajen florası değişir.",
-   "E": "Doğum şekli yalnız şekillenmesini etkiler."
+   "A": "Diş çıkması ağız florasını değiştirir.",
+   "B": "Doğum şekli yalnız şekillenmesini etkiler.",
+   "C": "Beslenme, başlamış olan mikrobiyotayı olgunlaştırır.",
+   "E": "Pubertede vajen florası değişir."
   }
  },
  {
@@ -112,20 +251,21 @@
   "src": "Komite slaytı",
   "stem": "Bağırsak mikrobiyotası ile ilgili hangisi yanlıştır?",
   "o": [
-   "Zamanla olgunlaşır",
-   "Bileşimi bütün insanlarda aynıdır",
-   "Gizli bir organ sayılır",
    "Beslenme ile şekillenir",
+   "Bileşimi herkeste aynıdır",
+   "Zamanla olgunlaşır",
+   "Gizli bir organ sayılır",
    "Karmaşık bir ekosistemdir"
   ],
   "why": "Mikrobiyotanın önemli özelliği, bileşiminde konağa spesifik türlerin bulunmasıdır.",
+  "kod": "Mikrobiyota **parmak izi** gibidir: herkeste başka.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
   "a": "B",
   "x": {
-   "A": "Doğru: oluşumu intrauterin dönemde başlar.",
-   "C": "Doğru: gelişim ve savunmada yer alır.",
-   "D": "Doğru: doğum şekli de şekillendirir.",
+   "A": "Doğru: doğum şekli de şekillendirir.",
+   "C": "Doğru: oluşumu intrauterin dönemde başlar.",
+   "D": "Doğru: gelişim ve savunmada yer alır.",
    "E": "Doğru: çok sayıda tür birlikte yaşar."
   }
  },
@@ -138,21 +278,22 @@
   "src": "Komite slaytı",
   "stem": "Midenin normal florasından kalkan uyarılar neyi etkiler?",
   "o": [
-   "Proteaz ve gastrik asit salgısını",
    "Suyun emilimini",
+   "İmmünolojik yanıtı",
+   "Proteaz ve asit salgısını",
    "Karbonhidratın sindirimini",
-   "Besinlerin emilimini",
-   "İmmünolojik yanıtı"
+   "Besinlerin emilimini"
   ],
   "why": "Her segmentteki mikrobiyotanın işlevi o bölümün görevine göre şekillenir.",
+  "kod": "Mide florası mideye kendi işini hatırlatır: **asit** ve **proteaz**.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
-  "a": "A",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "C",
   "x": {
-   "B": "Kolondan çıkan uyarılarla sağlanır.",
-   "C": "Kolondan çıkan uyarıların etkisidir.",
-   "D": "İnce bağırsaktan kalkan uyarıların etkisidir.",
-   "E": "İnce bağırsak uyarılarının sonucudur."
+   "A": "Kolondan çıkan uyarılarla sağlanır.",
+   "B": "İnce bağırsak uyarılarının sonucudur.",
+   "D": "Kolondan çıkan uyarıların etkisidir.",
+   "E": "İnce bağırsaktan kalkan uyarıların etkisidir."
   }
  },
  {
@@ -171,8 +312,9 @@
    "Kolon – proteaz salgısı"
   ],
   "why": "Kolondan çıkan uyarılar karbonhidrat sindirimi ve suyun emilimine neden olur.",
+  "kod": "**K**olon **k**arbonhidratı sindirir, **s**uyu **s**ünger gibi çeker.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
   "a": "D",
   "x": {
    "A": "Mide uyarıları proteaz ve asit salgısını etkiler.",
@@ -185,33 +327,34 @@
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 9,
-  "hl": "-",
+  "hl": "-@50.5,82,76,98.4;51,82.6,75.5,91.3",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Sindirim kanalında distale doğru gidildikçe hangisi azalır?",
+  "stem": "Sindirim kanalında proksimalden distale doğru gidildikçe hangi değişiklik olur?",
   "o": [
-   "Tür çeşitliliği",
-   "pH",
-   "Oksijen",
-   "Bakteri yükü",
-   "Anaerop bakteri oranı"
+   "Bakteri yükü ve pH artar",
+   "Oksijen ve pH azalır",
+   "Bakteri yükü ve oksijen artar",
+   "Antimikrobiyal madde ve pH artar",
+   "Bakteri yükü ve oksijen azalır"
   ],
   "why": "Distale doğru bakteri yükü ve pH artar; oksijen ve antimikrobiyal maddeler azalır.",
+  "kod": "Aşağı indikçe **nüfus** ve **pH** artar, **hava** (oksijen) biter.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
-  "a": "C",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "A",
   "x": {
-   "A": "Kolonda en fazla tür bulunur.",
-   "B": "Mideden kolona doğru yükselir.",
-   "D": "Distale doğru artar.",
-   "E": "Oksijen azaldıkça anaeroplar çoğalır."
+   "B": "pH, mideden kolona doğru yükselir.",
+   "C": "Oksijen distale doğru azalır.",
+   "D": "Antimikrobiyal maddeler azalır.",
+   "E": "Bakteri yükü kolonda en yüksektir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 9,
-  "hl": "-",
+  "hl": "-@19.8,53.4,29.8,57.7/39.2,56.1,49.2,60.4*39.2,72.7,49.2,77.0/30.5,89.9,40.5,94.2",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Sindirim kanalında bakteri yoğunluğu ile ilgili,\nI. Midede en azdır.\nII. Kolonda en çoktur.\nIII. İleumda duodenumdakinden azdır.\nifadelerinden hangileri doğrudur?",
@@ -222,15 +365,97 @@
    "II ve III",
    "I, II ve III"
   ],
-  "why": "Mide 10^3'ten az, duodenum 10^3-10^4, ileum 10^8-10^10, kolon 10^11-10^12 bakteri/ml içerir.",
+  "why": "Mide 10³'ten az, duodenum 10³-10⁴, ileum 10⁶-10¹⁰, kolon 10¹¹-10¹² bakteri/ml içerir.",
+  "kod": "Bağırsak merdiveninin üst basamakları: mide **3**, duodenum **4**, ileum **10**, kolon **12**.",
   "bolum": "Bağırsak mikrobiyotasının özellikleri",
-  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Distale doğru bakteri yükü ve **pH artar**, oksijen azalır",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
   "a": "C",
   "x": {
    "A": "II de doğrudur; kolon en yoğun bölümdür.",
-   "B": "I de doğrudur; midede 10^3'ten azdır.",
+   "B": "I de doğrudur; midede 10³'ten azdır.",
    "D": "III yanlıştır; ileum duodenumdan yoğundur.",
    "E": "III yanlış olduğu için olmaz."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 9,
+  "hl": "-@51.5,36,91,53.5;52.8,36.8,63,46.4",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnce bağırsakta baskın olan bakteri aileleri hangileridir?",
+  "o": [
+   "Prevotellaceae ve Ruminococcaceae",
+   "Rikenellaceae ve Bacteroidaceae",
+   "Lachnospiraceae ve Ruminococcaceae",
+   "Lactobacillaceae ve Enterobacteriaceae",
+   "Bacteroidaceae ve Prevotellaceae"
+  ],
+  "why": "İnce bağırsakta Lactobacillaceae ve Enterobacteriaceae, kolonda Bacteroidaceae, Prevotellaceae, Rikenellaceae, Lachnospiraceae ve Ruminococcaceae baskındır.",
+  "kod": "**İnce** bağırsak **LE**ziz yemeği emer: **L**actobacillaceae, **E**nterobacteriaceae.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "D",
+  "x": {
+   "A": "Biri kolon içeriğinde, öteki kıvrımlar arasındadır.",
+   "B": "İkisi de kolonda baskın ailelerdendir.",
+   "C": "Kolonun kıvrımları arasında yerleşir.",
+   "E": "Kolon içeriğinde baskındır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 9,
+  "hl": "-@27,52,49.5,71;39.2,56,48.8,68.8",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Midede bulunan mikroorganizmalardan biri olmayan hangisidir?",
+  "o": [
+   "Mantar",
+   "Streptokok",
+   "Bacteroides",
+   "Stafilokok",
+   "Laktobasil"
+  ],
+  "why": "Bacteroides ağız, ileum ve kolondadır; midede streptokok, stafilokok, laktobasil ve bazı mantarlar bulunur.",
+  "kod": "Mide **S**ıcak **S**ütlaç, **L**okum, **M**uhallebi sever: **S**treptokok, **S**tafilokok, **L**aktobasil, **M**antar.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "C",
+  "x": {
+   "A": "Bazı mantar türleri midede görülür.",
+   "B": "Az sayıda da olsa midede vardır.",
+   "D": "Midenin seyrek florasındandır.",
+   "E": "Mide ve duodenumda bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 9,
+  "hl": "-@27,69,49.5,88;39.2,72,48.3,86.2",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Duodenumda bulunmayıp ileumda bulunan bakteri grubu hangisidir?",
+  "o": [
+   "Koliform bakteriler",
+   "Laktobasiller",
+   "Peptostreptokoklar",
+   "Stafilokoklar",
+   "Streptokoklar"
+  ],
+  "why": "İleumda koliform bakteriler, Bacteroides, Bifidobacterium ve Clostridium bulunur.",
+  "kod": "İleumda **BBC** canlı yayını: **B**acteroides, **B**ifidobacterium, **C**oliform; konuk **C**lostridium.",
+  "bolum": "Bağırsak mikrobiyotasının özellikleri",
+  "akilda": "Bağırsak mikrobiyotası|**Sindirim sisteminde doğal bulunan mikroorganizmaların tamamı**; çeşitlilik ve yoğunlukta en büyük, **~10¹⁴ bakteri** · Çok bakteri + çok sinir hücresi = **ikinci beyin**, gizli organ · **İntrauterin** dönemde başlar; doğum şekli ve beslenmeyle olgunlaşır · Uyarılar: mide → **proteaz ve asit**, ince bağırsak → **emilim, immün etki**, kolon → **karbonhidrat sindirimi, su emilimi** · Yoğunluk (/ml): mide **<10³**, duodenum **10³-10⁴**, ileum **10⁶-10¹⁰**, kolon **10¹¹-10¹²** · Distale doğru bakteri yükü ve **pH artar**; oksijen ve antimikrobiyal madde azalır · **1 milyondan fazla gen** (insan 23 bin), 1000'den fazla tür, **6 şube**",
+  "a": "A",
+  "x": {
+   "B": "Duodenumda da vardır.",
+   "C": "Ağız florasında bulunur.",
+   "D": "Mide ve duodenumda bulunur.",
+   "E": "Duodenum florasındandır."
   }
  },
  {
@@ -242,21 +467,22 @@
   "src": "Komite slaytı",
   "stem": "Bağırsak-beyin aksı ile ilgili hangisi yanlıştır?",
   "o": [
-   "Isı regülasyonunu etkiler",
-   "Motor koordinasyonu etkiler",
-   "Metabolitler aracılık eder",
+   "Duygulanımı etkiler",
    "Yalnız beyinden bağırsağa işler",
-   "Duygulanımı etkiler"
+   "Metabolitler aracılık eder",
+   "Motor koordinasyonu etkiler",
+   "Isı regülasyonunu etkiler"
   ],
   "why": "Bağırsak-beyin aksındaki nöral akım iki taraflıdır.",
+  "kod": "Bağırsak-beyin hattı **telefon**dur, hoparlör değil: **iki taraf** da konuşur.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Doğru: aksın düzenlediği işlevlerdendir.",
-   "B": "Doğru: otonom işlevlerle birlikte düzenler.",
+   "A": "Doğru: davranış ve bilişi de etkiler.",
    "C": "Doğru: enterik nöronlar üzerinden santral nöronları etkiler.",
-   "E": "Doğru: davranış ve bilişi de etkiler."
+   "D": "Doğru: otonom işlevlerle birlikte düzenler.",
+   "E": "Doğru: aksın düzenlediği işlevlerdendir."
   }
  },
  {
@@ -268,47 +494,103 @@
   "src": "Komite slaytı",
   "stem": "Bağırsak mikrobiyotası santral sinir sistemindeki nöronları hangi yolla etkiler?",
   "o": [
-   "Beyindeki nöronların yerini alarak",
-   "Metabolitleri ile enterik nöronlar üzerinden",
-   "Lenfatik damarlarla beyne bakteri taşıyarak",
    "Kan-beyin bariyerini tümüyle kaldırarak",
-   "Yalnız mide asidini azaltarak"
+   "Yalnız mide asidini azaltarak",
+   "Lenfatik damarlarla beyne bakteri taşıyarak",
+   "Beyindeki nöronların yerini alarak",
+   "Metabolitleri ile enterik nöronlar üzerinden"
   ],
   "why": "Mikrobiyota metabolitler üretir, enterik nöronlar üzerinden santral sinir sistemini etkiler.",
+  "kod": "Bakteri mektubu (**metabolit**) yazar, **enterik nöron** postacıdır, beyin okur.",
+  "bolum": "Mikrobiyotanın görevleri",
+  "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
+  "a": "E",
+  "x": {
+   "A": "Yağ asitleri bariyeri etkiler, ortadan kaldırmaz.",
+   "B": "Mide uyarıları asit salgısını etkiler.",
+   "C": "Etki nöral yolla ve metabolitlerle olur.",
+   "D": "Bakteri nöronun yerine geçmez, onu etkiler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 10,
+  "hl": "Mikrobiyota ve konağın simbiyotik ilişkileri … sindirimi ve immün cevabın olgunlaşmasını",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mikrobiyota ile konağın simbiyotik ilişkisi hangisini sağlar?",
+  "o": [
+   "Villusların küntleşmesini",
+   "İmmün yanıtın olgunlaşmasını",
+   "Mikrobiyota çeşitliliğinin azalmasını",
+   "Sıkı bağlantıların bozulmasını",
+   "Bakteriyel translokasyonu"
+  ],
+  "why": "Simbiyotik ilişki kompleks karbonhidratların sindirimini ve immün yanıtın olgunlaşmasını sağlar.",
+  "kod": "**Sim**biyoz: iki komşu **sim**idi bölüşür; bakteri karbonhidratı yer, bağışıklık büyür.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
   "a": "B",
   "x": {
-   "A": "Bakteri nöronun yerine geçmez, onu etkiler.",
-   "C": "Etki nöral yolla ve metabolitlerle olur.",
-   "D": "Yağ asitleri bariyeri etkiler, ortadan kaldırmaz.",
-   "E": "Mide uyarıları asit salgısını etkiler."
+   "A": "Sızdıran bağırsakta emilimi bozan değişikliktir.",
+   "C": "Disbiyoziste görülen değişikliktir.",
+   "D": "Disbiyozisin sonucudur.",
+   "E": "Geçirgen bağırsakta görülür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 11,
+  "hl": "Besin bileşenleri, bağırsak mikrobiyotası tarafından … substrat işlevi yaparlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Besin bileşenleri bağırsak mikrobiyotası için hangi işlevi görür?",
+  "o": [
+   "Küçük molekül üretiminde substrat olur",
+   "Enterik nöronlara doğrudan ileti taşır",
+   "Bakterilere karşı antikor işlevi görür",
+   "Epitel hücrelerini birbirine bağlar",
+   "Bakteri çoğalmasını önleyen peptit olur"
+  ],
+  "why": "Besin bileşenleri, çok sayıda küçük molekülün mikrobiyota tarafından üretiminde substrat işlevi yapar.",
+  "kod": "Besin **un**, bakteri **fırıncı**: undan küçük küçük moleküller pişirir.",
+  "bolum": "Mikrobiyotanın görevleri",
+  "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
+  "a": "A",
+  "x": {
+   "B": "İletiyi mikrobiyotanın metabolitleri taşır.",
+   "C": "Antikoru plazma hücresi üretir.",
+   "D": "Hücreler arasını sıkı bağlantılar kapatır.",
+   "E": "Bu görev Paneth hücresinin salgısına aittir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 12,
-  "hl": "-",
+  "hl": "-@33,43.5,72.8,88;59,51,68.2,57.6",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi mikrobiyotanın konağa ilettiği metabolitlerden değildir?",
   "o": [
-   "Sitokin",
    "Gama aminobütirik asit",
    "Vitamin",
-   "İndol",
-   "Bütirat"
+   "Sitokin",
+   "Bütirat",
+   "İndol"
   ],
   "why": "Sitokin ve kemokinler konağın immün hücrelerinden gelen iletişim molekülleridir.",
+  "kod": "**Si**tokin ve **ke**mokin konağın sesi; bütirat, indol ve GABA bakterinin sesi.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Mikrobiyota kaynaklı sinyal molekülüdür.",
-   "C": "Mikrobiyotanın konağa sağladığı üründür.",
-   "D": "Mikrobiyotanın ürettiği metabolittir.",
-   "E": "Asetat ve propiyonat ile birlikte üretilir."
+   "A": "Mikrobiyota kaynaklı sinyal molekülüdür.",
+   "B": "Mikrobiyotanın konağa sağladığı üründür.",
+   "D": "Asetat ve propiyonat ile birlikte üretilir.",
+   "E": "Mikrobiyotanın ürettiği metabolittir."
   }
  },
  {
@@ -321,46 +603,102 @@
   "stem": "Aşağıdakilerden hangisi bağırsak mikrobiyotasının görevlerinden değildir?",
   "o": [
    "Enerji üretmek",
-   "Patojene karşı bariyer olmak",
    "Vitamin sentezlemek",
+   "Patojene karşı bariyer olmak",
    "Peristaltizmi durdurmak",
    "İmmün sistemi uyarmak"
   ],
   "why": "Mikrobiyota bağırsak peristaltizmine katkı sağlar.",
+  "kod": "Mikrobiyota bağırsağa **gaz verir**, fren yapmaz: peristaltizm durmaz.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
   "a": "D",
   "x": {
    "A": "Posanın fermentasyonu ile sağlanır.",
-   "B": "Fiziksel engel oluşturur.",
-   "C": "Folat ve K vitamini üretilir.",
+   "B": "Folat ve K vitamini üretilir.",
+   "C": "Fiziksel engel oluşturur.",
    "E": "Sürekli uyarı görevlerindendir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
+  "p": 13,
+  "hl": "Vitamin sentezi … Bağırsak peristaltizmine katkısı var",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Gastrointestinal sistem mikrobiyotasının görevleri ile ilgili,\nI. Vitamin sentezler.\nII. İmmün sistemi baskılar.\nIII. Enerji üretir.\nIV. Patojenlere karşı fiziksel bariyer olur.\nifadelerinden hangileri doğrudur?",
+  "o": [
+   "I ve II",
+   "I ve III",
+   "II ve IV",
+   "I, III ve IV",
+   "I, II, III ve IV"
+  ],
+  "why": "Mikrobiyota vitamin sentezler, enerji üretir, patojene bariyer olur ve immün sistemi sürekli uyarır.",
+  "kod": "Flora **VESPA** sürer, yanında **İB**o: **V**itamin, **E**nerji, **S**indirim, **P**eristaltizm, **A**ntimikrobiyal etki, **İ**mmün uyarı, **B**ariyer.",
+  "bolum": "Mikrobiyotanın görevleri",
+  "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
+  "a": "D",
+  "x": {
+   "A": "II yanlıştır; immün sistem sürekli uyarılır.",
+   "B": "IV de doğrudur.",
+   "C": "II yanlış, I ve III doğrudur.",
+   "E": "II yanlış olduğu için dördü birden olmaz."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
   "p": 14,
-  "hl": "-",
+  "hl": "-@23,39,79,88.5;58,58.5,79,63.5",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Bağırsakta patojenlerin baskın hâle gelmesi hangisine yol açar?",
   "o": [
-   "Karsinojen üretimi",
-   "Bitkisel polisakkaritin yıkılması",
    "Folat üretimi",
    "Epitel onarımının uyarılması",
-   "Vücut yağ deposunun düzenlenmesi"
+   "Vücut yağ deposunun düzenlenmesi",
+   "Bitkisel polisakkaritin yıkılması",
+   "Karsinojen üretimi"
   ],
   "why": "Patojenler sepsis, enflamasyon, karaciğer hasarı, karsinojen üretimi, ishal veya kabızlık yapar.",
+  "kod": "Terazi **pato**jene kayarsa bağırsak **pat**lar: sepsis, iltihap, karaciğer hasarı, **karsinojen**.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Kommensallerin sindirime katkısıdır.",
-   "C": "Kommensal bakterilerin yararıdır.",
-   "D": "Kommensaller bariyeri bu yolla korur.",
-   "E": "Kommensallerin metabolik görevidir."
+   "A": "Kommensal bakterilerin yararıdır.",
+   "B": "Kommensaller bariyeri bu yolla korur.",
+   "C": "Kommensallerin metabolik görevidir.",
+   "D": "Kommensallerin sindirime katkısıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 14,
+  "hl": "-@23,39,79,88.5;23.4,58.5,45,63",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aşağıdakilerden hangisi bağırsaktaki kommensal bakterilerin yararlarındandır?",
+  "o": [
+   "Karaciğerde hasar yapmak",
+   "Enflamasyonu başlatmak",
+   "Karsinojen madde üretmek",
+   "İshal veya kabızlık yapmak",
+   "Folat ve K vitamini üretmek"
+  ],
+  "why": "Kommensaller folat, K vitamini ve kısa zincirli yağ asidi üretir; patojenin üremesini engeller.",
+  "kod": "**Kom**mensal = iyi **kom**şu: elinde **folat** ve **K** vitaminiyle gelir.",
+  "bolum": "Mikrobiyotanın görevleri",
+  "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
+  "a": "E",
+  "x": {
+   "A": "Patojenler baskınsa görülür.",
+   "B": "Patojen bakterilerin etkisidir.",
+   "C": "Dengenin patojene kaymasıyla olur.",
+   "D": "Patojen baskınlığında ortaya çıkar."
   }
  },
  {
@@ -372,21 +710,22 @@
   "src": "Komite slaytı",
   "stem": "Kalın bağırsak bakterilerinin posayı fermente etmesiyle oluşan kısa zincirli yağ asidi hangisidir?",
   "o": [
-   "İndol",
-   "Bakteriyosin",
+   "Folat",
    "Bütirat",
+   "Bakteriyosin",
    "Serotonin",
-   "Folat"
+   "İndol"
   ],
   "why": "Posanın fermentasyonu ile gaz ve bütirat, asetat, propiyonat oluşur.",
+  "kod": "Posadan **BAP** projesi çıkar: **B**ütirat, **A**setat, **P**ropiyonat.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Mikrobiyota metabolitidir, yağ asidi değildir.",
-   "B": "Probiyotik bakterilerin salgısıdır.",
+   "A": "Mikrobiyotanın sentezlediği vitamindir.",
+   "C": "Probiyotik bakterilerin salgısıdır.",
    "D": "Yağ asidi değil, hormondur.",
-   "E": "Mikrobiyotanın sentezlediği vitamindir."
+   "E": "Mikrobiyota metabolitidir, yağ asidi değildir."
   }
  },
  {
@@ -398,21 +737,22 @@
   "src": "Komite slaytı",
   "stem": "Kalın bağırsak bakterileri enerjilerini neyden sağlar?",
   "o": [
-   "Safra asitlerinin parçalanmasından",
-   "Üst bağırsakta sindirilmeyen posadan",
-   "Kolon epitelinin glikojeninden",
+   "Midede salgılanan proteazlardan",
    "İnce bağırsaktan emilen glikozdan",
-   "Midede salgılanan proteazlardan"
+   "Kolon epitelinin glikojeninden",
+   "Üst bağırsakta sindirilmeyen posadan",
+   "Safra asitlerinin parçalanmasından"
   ],
   "why": "Kalın bağırsak bakterileri üst bağırsakta sindirilmeyen posayı kullanır.",
+  "kod": "Kolon bakterisi **artık** yer: yukarıda sindirilmeyen **posa** onun sofrası.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Probiyotikler safra asitlerine dayanıklıdır.",
+   "A": "Proteaz midenin sindirim salgısıdır.",
+   "B": "Emilen besin lümende kalmaz.",
    "C": "Kaynak konağın epiteli değil, besin artığıdır.",
-   "D": "Emilen besin lümende kalmaz.",
-   "E": "Proteaz midenin sindirim salgısıdır."
+   "E": "Probiyotikler safra asitlerine dayanıklıdır."
   }
  },
  {
@@ -424,21 +764,22 @@
   "src": "Komite slaytı",
   "stem": "Kolon bakterilerinin ürettiği kısa zincirli yağ asitlerinin beyinle ilgili etkisi hangi yapı üzerinedir?",
   "o": [
-   "Motor korteks",
-   "Enterik ganglion",
-   "Hipofiz bezi",
+   "Kan-beyin bariyeri",
    "Beyin omurilik sıvısı",
-   "Kan-beyin bariyeri"
+   "Hipofiz bezi",
+   "Enterik ganglion",
+   "Motor korteks"
   ],
   "why": "Bütirat, asetat ve propiyonat kan-beyin bariyeri üzerine etkilidir.",
+  "kod": "Yağ asidinin zinciri **kısa**, kolu **uzun**: kan-beyin bariyerine kadar uzanır.",
   "bolum": "Mikrobiyotanın görevleri",
   "akilda": "Mikrobiyotanın görevleri|**Bağırsak-beyin aksı**: **iki taraflı** nöral akım; otonom işlev, motor koordinasyon, duygulanım, ısı, davranış, biliş · **Kolon bakterisi + sindirilmeyen posa** → gaz ve **kısa zincirli yağ asitleri** (**bütirat, asetat, propiyonat**) → kan-beyin bariyeri · Görevler: vitamin (folat, K), enerji, immün uyarı, patojene bariyer, **peristaltizme katkı** · Patojen baskınsa: sepsis, enflamasyon, karaciğer hasarı, **karsinojen**",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Motor koordinasyonu bağırsak-beyin aksı etkiler.",
-   "B": "Bağırsak duvarındadır, beyinde değildir.",
+   "B": "Normalde steril sıvıdır.",
    "C": "Etki bariyer üzerinedir.",
-   "D": "Normalde steril sıvıdır."
+   "D": "Bağırsak duvarındadır, beyinde değildir.",
+   "E": "Motor koordinasyonu bağırsak-beyin aksı etkiler."
   }
  },
  {
@@ -451,20 +792,21 @@
   "stem": "Aşağıdakilerden hangisi intestinal bariyerin elemanlarından değildir?",
   "o": [
    "Bağırsak epiteli",
+   "Mukus",
    "Kan-beyin bariyeri",
    "Bakteriyel ürünler",
-   "Mikrobiyota",
-   "Mukus"
+   "Mikrobiyota"
   ],
   "why": "İntestinal bariyer epitel, mikrobiyota, mukus, bakteriyel ürünler, metabolitler ve immünolojik bariyerden oluşur.",
+  "kod": "Bağırsak duvarının tuğlaları **EMİM**: **E**pitel, **M**ukus, **İ**mmün bariyer, **M**ikrobiyota. Beyin duvarı başka şehirde.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "B",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "C",
   "x": {
    "A": "Hücreleri sıkı bağlantı kurar.",
-   "C": "Metabolitlerle birlikte bariyere katılır.",
-   "D": "Patojene karşı bariyerin üyesidir.",
-   "E": "Epitelin üzerindeki koruyucu elemandır."
+   "B": "Epitelin üzerindeki koruyucu elemandır.",
+   "D": "Metabolitlerle birlikte bariyere katılır.",
+   "E": "Patojene karşı bariyerin üyesidir."
   }
  },
  {
@@ -476,21 +818,22 @@
   "src": "Komite slaytı",
   "stem": "Bariyer elemanlarından birindeki bozukluğun intestinal geçirgenliği artırmasına ne ad verilir?",
   "o": [
-   "Disbiyozis",
-   "Simbiyozis",
    "Bakteriyel translokasyon",
-   "Geçirgen bağırsak",
-   "Homeostazis"
+   "Simbiyozis",
+   "Disbiyozis",
+   "Homeostazis",
+   "Geçirgen bağırsak"
   ],
   "why": "Bariyer elemanlarından birindeki anormallik geçirgenliği artırır; buna geçirgen (sızdıran) bağırsak denir.",
+  "kod": "Duvar delinirse adı **geçirgen bağırsak**, delikten bakteri geçerse adı **translokasyon**.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "D",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "E",
   "x": {
-   "A": "Mikroorganizma oranlarındaki dengesizliktir.",
+   "A": "Bakterilerin lümenden kaçmasıdır.",
    "B": "Mikrobiyota ile konağın birlikte yaşamasıdır.",
-   "C": "Bakterilerin lümenden kaçmasıdır.",
-   "E": "Dokudaki dengenin korunmasıdır."
+   "C": "Mikroorganizma oranlarındaki dengesizliktir.",
+   "D": "Dokudaki dengenin korunmasıdır."
   }
  },
  {
@@ -502,21 +845,22 @@
   "src": "Komite slaytı",
   "stem": "Kommensal bakterilerin ürünleriyle birlikte bağırsak lümeninden kaçmasına ne ad verilir?",
   "o": [
-   "Geçirgen bağırsak",
-   "Kolonizasyon",
    "Bakteriyel translokasyon",
+   "Geçirgen bağırsak",
+   "Disbiyozis",
    "Bakteriyel fermentasyon",
-   "Disbiyozis"
+   "Kolonizasyon"
   ],
   "why": "Geçirgen bağırsakta kommensaller lümenden kaçar ve enflamasyona neden olabilir.",
+  "kod": "**Trans**lokasyon = **trans**fer: bakteri lümenden dokuya transfer olur.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "C",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "A",
   "x": {
-   "A": "Translokasyona zemin hazırlayan durumdur.",
-   "B": "Bakterinin bir bölgeye yerleşip çoğalmasıdır.",
+   "B": "Translokasyona zemin hazırlayan durumdur.",
+   "C": "Bakteri oranlarının bozulmasıdır.",
    "D": "Posadan gaz ve yağ asidi oluşturulmasıdır.",
-   "E": "Bakteri oranlarının bozulmasıdır."
+   "E": "Bakterinin bir bölgeye yerleşip çoğalmasıdır."
   }
  },
  {
@@ -528,21 +872,22 @@
   "src": "Komite slaytı",
   "stem": "Mikrobiyota içindeki mikroorganizmaların oranındaki dengesizliğe ne ad verilir?",
   "o": [
-   "Disbiyozis",
-   "Translokasyon",
-   "Enflamasyon",
    "Kommensalizm",
-   "Homeostazis"
+   "Disbiyozis",
+   "Homeostazis",
+   "Enflamasyon",
+   "Translokasyon"
   ],
   "why": "Disbiyozis, mikrobiyota içindeki mikroorganizmaların oranındaki dengesizliktir.",
+  "kod": "**Dis**biyozis: florada **dis**iplin bozuldu, oranlar karıştı.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "A",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "B",
   "x": {
-   "B": "Bakterinin lümen dışına geçmesidir.",
-   "C": "Translokasyonun yol açtığı yanıttır.",
-   "D": "Konağa zarar vermeden birlikte yaşamadır.",
-   "E": "Dengenin sürdürülmesidir."
+   "A": "Konağa zarar vermeden birlikte yaşamadır.",
+   "C": "Dengenin sürdürülmesidir.",
+   "D": "Translokasyonun yol açtığı yanıttır.",
+   "E": "Bakterinin lümen dışına geçmesidir."
   }
  },
  {
@@ -561,8 +906,9 @@
    "Sıkı bağlantı bozulması – geçirgen bağırsak – translokasyon – enflamasyon"
   ],
   "why": "Disbiyozis hücreler arası sıkı bağlantıları bozar, bağırsak geçirgenleşir, translokasyon ve sürekli enflamasyon gelişir.",
+  "kod": "**S**öz **G**ümüş, **T**edbir **E**lmas: **S**ıkı bağ bozulur, **G**eçirgenleşir, **T**ranslokasyon, **E**nflamasyon.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "E",
   "x": {
    "A": "Translokasyon geçirgenlik artınca olur.",
@@ -580,21 +926,22 @@
   "src": "Komite slaytı",
   "stem": "Bağırsak lümenindeki bakteri ve toksinlerin geçişini normalde engelleyen epitel yapısı hangisidir?",
   "o": [
-   "Enterik nöronlar",
-   "Bakteriyel ürünler",
    "Villuslar",
-   "Goblet hücreleri",
-   "Sıkı bağlantılar"
+   "Bakteriyel ürünler",
+   "Sıkı bağlantılar",
+   "Enterik nöronlar",
+   "Goblet hücreleri"
   ],
   "why": "Normalde sıkı bağlantılar bakteri, toksin ve ürünlerin geçişine izin vermez; disbiyoziste bozulurlar.",
+  "kod": "**Sıkı** bağlantı = **sıkı** çekilmiş fermuar: açılmadıkça bakteri geçemez.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "E",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "C",
   "x": {
-   "A": "Santral sinir sistemi ile iletişimi sağlar.",
+   "A": "Besinlerin emilim yüzeyidir.",
    "B": "Bariyere katılır ama hücreler arası yapı değildir.",
-   "C": "Besinlerin emilim yüzeyidir.",
-   "D": "Mukus salgılar, hücreler arasını kapatmaz."
+   "D": "Santral sinir sistemi ile iletişimi sağlar.",
+   "E": "Mukus salgılar, hücreler arasını kapatmaz."
   }
  },
  {
@@ -606,20 +953,21 @@
   "src": "Komite slaytı",
   "stem": "Sızdıran bağırsakta mikrobiyal translokasyonun görüldüğü uzak organ hangisidir?",
   "o": [
+   "Rektum",
    "Duodenum",
    "Çekum",
-   "Rektum",
    "Böbrek",
    "İleum"
   ],
   "why": "Sızdıran bağırsakta böbrek ve pankreas gibi uzak dokulara mikrobiyal translokasyon gözlenir.",
+  "kod": "Kaçak bakteri **BP**'den yakıt alır: **B**öbrek, **P**ankreas.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "D",
   "x": {
-   "A": "Sindirim kanalının içindedir.",
-   "B": "Bağırsağın kendi bölümüdür, uzak organ değildir.",
-   "C": "Kalın bağırsağın son bölümüdür.",
+   "A": "Kalın bağırsağın son bölümüdür.",
+   "B": "Sindirim kanalının içindedir.",
+   "C": "Bağırsağın kendi bölümüdür, uzak organ değildir.",
    "E": "Translokasyonun başladığı bağırsak bölümüdür."
   }
  },
@@ -632,21 +980,103 @@
   "src": "Komite slaytı",
   "stem": "Sızdıran bağırsakta lümenden konağa giren yabancı antijenler neyi tetikler?",
   "o": [
+   "Otoimmün hastalıkları",
    "Probiyotik çoğalmasını",
    "Sıkı bağlantı oluşumunu",
-   "Otoimmün hastalıkları",
    "Mikrobiyota çeşitliliğini",
    "Besin emiliminin artmasını"
   ],
   "why": "Yabancı antijenler lokal ve sistemik otoimmün hastalıkları tetikler.",
+  "kod": "Yabancı içeri sızınca asker şaşırır, **kendine** ateş eder: **oto**immün.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
-  "a": "C",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "A",
   "x": {
-   "A": "Probiyotikler besinle alınan yararlı bakterilerdir.",
-   "B": "Sıkı bağlantı sağlıklı bağırsakta vardır.",
+   "B": "Probiyotikler besinle alınan yararlı bakterilerdir.",
+   "C": "Sıkı bağlantı sağlıklı bağırsakta vardır.",
    "D": "Disbiyoziste çeşitlilik azalır.",
    "E": "Villus küntleşir, emilim bozulur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 18,
+  "hl": "-@24,81,54,100;25.8,83.6,43.2,94",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Bağırsak mukusunun yapısındaki müsini hangi hücre salgılar?",
+  "o": [
+   "Plazma hücresi",
+   "Goblet hücresi",
+   "T hücresi",
+   "M hücresi",
+   "Paneth hücresi"
+  ],
+  "why": "Goblet hücresinin salgıladığı müsinler epitelin üzerindeki mukusu oluşturur.",
+  "kod": "**Goblet** = kadeh: içinden **mukus** taşar.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "B",
+  "x": {
+   "A": "Lamina propriada IgA üretir.",
+   "C": "Lamina propriada bulunan lenfosittir.",
+   "D": "Peyer plağının üzerinde yer alır.",
+   "E": "Antimikrobiyal peptit salgılar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 18,
+  "hl": "-@24,58,54,76;25.8,66,43,73.5",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Bağırsak epitelinde antimikrobiyal peptit salgılayan hücre hangisidir?",
+  "o": [
+   "Dendritik hücre",
+   "M hücresi",
+   "Enterosit",
+   "Paneth hücresi",
+   "Goblet hücresi"
+  ],
+  "why": "Paneth hücresi lümene antimikrobiyal peptit salarak bariyere katılır.",
+  "kod": "**Pan**eth = **pan**zer: mikroba **peptit** mermisi atar.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "D",
+  "x": {
+   "A": "Lamina propriadaki bağışıklık hücresidir.",
+   "B": "Peyer plağını örten epitel hücresidir.",
+   "C": "Komşusuyla sıkı bağlantı kuran hücredir.",
+   "E": "Müsin salgılar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 18,
+  "hl": "-@8,46,54,76;10.8,64,22.5,73.8",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Lamina propriada IgA üreten hücre hangisidir?",
+  "o": [
+   "Goblet hücresi",
+   "Paneth hücresi",
+   "Plazma hücresi",
+   "T hücresi",
+   "Dendritik hücre"
+  ],
+  "why": "IgA, lamina propriadaki plazma hücresinden gelir.",
+  "kod": "**P**lazma hücresi IgA'yı **p**ompalar.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "C",
+  "x": {
+   "A": "Müsin salgılayan epitel hücresidir.",
+   "B": "Antimikrobiyal peptit salgılar.",
+   "D": "Hücresel bağışıklığın lenfositidir.",
+   "E": "Antikor üretmez, lamina propriada bulunur."
   }
  },
  {
@@ -660,26 +1090,27 @@
   "o": [
    "Oranlar değişir, çeşitlilik artar",
    "Oranlar aynı kalır, çeşitlilik artar",
-   "Oranlar aynı kalır, çeşitlilik azalır",
    "Oranlar ve çeşitlilik aynı kalır",
+   "Oranlar aynı kalır, çeşitlilik azalır",
    "Oranlar değişir, çeşitlilik azalır"
   ],
   "why": "Disbiyozis bakterilerin oranını değiştirir ve çeşitliliği azaltır.",
+  "kod": "Disbiyozis bozuk meyve salatası: **oran değişir**, **çeşit azalır**.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "E",
   "x": {
    "A": "Çeşitlilik azalır.",
    "B": "İki değişiklik de ters verilmiştir.",
-   "C": "Bakterilerin oranı da bozulur.",
-   "D": "Bu, sağlıklı mikrobiyotanın durumudur."
+   "C": "Bu, sağlıklı mikrobiyotanın durumudur.",
+   "D": "Bakterilerin oranı da bozulur."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 20,
-  "hl": "-",
+  "hl": "-@19,0,81,100;19.5,60.6,80.8,99.6",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Disbiyozisin yol açtığı immün dengesizlik,\nI. Metabolik sendrom\nII. Santral sinir sistemi bozukluğu\nIII. Kardiyovasküler hastalık\ngelişimlerinden hangilerine neden olabilir?",
@@ -691,14 +1122,69 @@
    "I, II ve III"
   ],
   "why": "Anormal mikrobiyota immün dengesizlik yapar; metabolik, sinirsel ve kardiyovasküler hastalıklar gelişir.",
+  "kod": "**M**aç **K**aybı **S**inir yapar: **M**etabolik, **K**ardiyovasküler, **S**antral sinir sistemi.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "E",
   "x": {
    "A": "II ve III de bu yolla gelişebilir.",
    "B": "Ateroskleroz da sonuçlar arasındadır.",
    "C": "Duygulanım ve biliş bozukluğu da görülür.",
    "D": "Obezite, diyabet ve insülin direnci de görülür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 20,
+  "hl": "-@19,58,81,100;61,61,80.8,99.6",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Disbiyozise bağlı metabolik sendromda görülen bozukluklardan biri olmayan hangisidir?",
+  "o": [
+   "Karaciğer hastalığı",
+   "İnsülin direnci",
+   "Ateroskleroz",
+   "Obezite",
+   "Diyabet"
+  ],
+  "why": "Ateroskleroz, disbiyozise bağlı kardiyovasküler hastalıklar grubundadır.",
+  "kod": "Metabolik **KODİ**: **K**araciğer, **O**bezite, **D**iyabet, **İ**nsülin direnci. Damar sertliği **kalbin** işi.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "C",
+  "x": {
+   "A": "Metabolik bozukluklar arasındadır.",
+   "B": "Metabolik sendromun bileşenidir.",
+   "D": "Metabolik sendrom içinde yer alır.",
+   "E": "İnsülin direnciyle birlikte görülür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 20,
+  "hl": "-@0,0,64,38;0.2,23.3,19,36.5",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Normal mikrobiyota immün sistemde hangisini sağlar?",
+  "o": [
+   "Bağışıklığın baskılanması",
+   "İmmün dengesizlik",
+   "Otoimmün yanıt",
+   "Sürekli enflamasyon",
+   "Homeostazis"
+  ],
+  "why": "Normal mikrobiyota immün homeostazis, disbiyozis ise immün dengesizlik oluşturur.",
+  "kod": "**Hom**eostazis = evde (**home**) huzur: normal flora varsa bağışıklık sakindir.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "E",
+  "x": {
+   "A": "Mikrobiyota immün sistemi sürekli uyarır.",
+   "B": "Anormal mikrobiyotanın sonucudur.",
+   "C": "Sızdıran bağırsakta tetiklenir.",
+   "D": "Translokasyon sonucu gelişir."
   }
  },
  {
@@ -712,19 +1198,20 @@
   "o": [
    "Peristaltizmin hızlanması",
    "Villusların küntleşmesi",
+   "Posanın fermente edilmesi",
    "Kolondan su emiliminin artması",
-   "Mide asidinin azalması",
-   "Posanın fermente edilmesi"
+   "Mide asidinin azalması"
   ],
   "why": "Sızdıran bağırsakta villuslar küntleşir; diyette yeterli olsa da vitamin ve mineral emilemez.",
+  "kod": "Villus halının **tüyüdür**: körelirse vitamin tutunamaz.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "B",
   "x": {
    "A": "Mikrobiyota peristaltizme katkı sağlar.",
-   "C": "Su emilimi vitamin eksikliği yapmaz.",
-   "D": "Mide florasının uyarıları asit salgısını etkiler.",
-   "E": "Yağ asidi oluşturan yararlı olaydır."
+   "C": "Yağ asidi oluşturan yararlı olaydır.",
+   "D": "Su emilimi vitamin eksikliği yapmaz.",
+   "E": "Mide florasının uyarıları asit salgısını etkiler."
   }
  },
  {
@@ -738,19 +1225,20 @@
   "o": [
    "Non alkolik yağlanma",
    "Çölyak hastalığı",
-   "Multipl skleroz",
+   "Aterosklerotik kalp hastalığı",
    "Romatoid artrit",
-   "Aterosklerotik kalp hastalığı"
+   "Multipl skleroz"
   ],
   "why": "Non alkolik karaciğer yağlanması geçirgen bağırsağın etkileri arasındadır.",
+  "kod": "Karaciğer **alkolsüz** yağlanır: suç şişede değil, sızan bağırsakta.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "A",
   "x": {
    "B": "Listede vardır ama bağırsağın otoimmün hastalığıdır.",
-   "C": "Sinir sistemini tutan otoimmün hastalıktır.",
+   "C": "Damar hastalığıdır.",
    "D": "Eklemleri tutan otoimmün hastalıktır.",
-   "E": "Damar hastalığıdır."
+   "E": "Sinir sistemini tutan otoimmün hastalıktır."
   }
  },
  {
@@ -769,8 +1257,9 @@
    "I, II, III ve IV"
   ],
   "why": "Bunlara otoimmün hepatit de eklenir; ayrıca tip 1 ve tip 2 diyabet, alerji ve obezite görülür.",
+  "kod": "**ROM SaÇ**: **R**omatoid artrit, **O**toimmün hepatit, **M**ultipl skleroz, **S**LE, **Ç**ölyak.",
   "bolum": "İntestinal bariyer ve geçirgen bağırsak",
-  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
   "a": "E",
   "x": {
    "A": "III ve IV de otoimmün gruptadır.",
@@ -782,27 +1271,55 @@
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
+  "p": 24,
+  "hl": "Enflamatuar bağırsak hastalığı … Aterosklerotik kalp hastalıkları",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Geçirgen bağırsağın etkileri arasında yer almayan hangisidir?",
+  "o": [
+   "Alerji",
+   "Tip 1 diyabet",
+   "Aterosklerotik kalp hastalığı",
+   "Orak hücreli anemi",
+   "Psikiyatrik hastalıklar"
+  ],
+  "why": "Geçirgen bağırsak otoimmün hastalıklar, diyabet, alerji, psikiyatrik hastalıklar, obezite, karaciğer yağlanması ve aterosklerozla ilişkilidir.",
+  "kod": "Bağırsak sızarsa **ODAK** dağılır: **O**toimmün-**O**bezite, **D**iyabet, **A**lerji-**A**teroskleroz, **K**araciğer yağlanması.",
+  "bolum": "İntestinal bariyer ve geçirgen bağırsak",
+  "akilda": "Bariyer ve geçirgen bağırsak|**İntestinal bariyer**: epitel, mikrobiyota, mukus, bakteri ürünleri, metabolitler, immün bariyer · Birinde bozukluk → **geçirgen (sızdıran) bağırsak** · **Disbiyozis**: mikroorganizma **oranlarında dengesizlik**, çeşitlilik azalır · **Sıra**: disbiyozis → **sıkı bağlantı bozulur** → geçirgen bağırsak → **translokasyon** → sürekli enflamasyon → hastalık · **Bakteriyel translokasyon**: kommensalin lümenden kaçması; uzak doku: **böbrek, pankreas** · Villus küntleşir → vitamin ve mineral eksikliği · **Goblet** → müsin, **Paneth** → antimikrobiyal peptit, **plazma hücresi** → IgA",
+  "a": "D",
+  "x": {
+   "A": "Geçirgenliğin bağışıklıkla ilgili etkisidir.",
+   "B": "Tip 2 diyabetle birlikte ilişkilidir.",
+   "C": "Geçirgenliğin uzak etkilerindendir.",
+   "E": "Bağırsak ile beyin iki yönlü iletişir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
   "p": 25,
   "hl": "Çok temiz ortamda büyümek",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi gastrointestinal mikrobiyotayı olumsuz etkilemez?",
   "o": [
+   "Prebiyotikten fakir beslenmek",
    "Anne sütü almak",
    "Çok temiz ortamda büyümek",
-   "Sezaryen ile doğmak",
    "Toksik madde almak",
-   "Prebiyotikten fakir beslenmek"
+   "Sezaryen ile doğmak"
   ],
   "why": "Olumsuz etki eden, anne sütü almamaktır.",
+  "kod": "**Anne sütü** floranın ilk mayasıdır; olumsuz olan onu **almamak**.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Mikroorganizmayla karşılaşma azalır.",
-   "C": "Doğum şekli mikrobiyotayı olumsuz etkileyebilir.",
+   "A": "Yararlı bakterinin kaynağı azalır.",
+   "C": "Mikroorganizmayla karşılaşma azalır.",
    "D": "Mikrobiyotayı bozan etkenlerdendir.",
-   "E": "Yararlı bakterinin kaynağı azalır."
+   "E": "Doğum şekli mikrobiyotayı olumsuz etkileyebilir."
   }
  },
  {
@@ -815,20 +1332,48 @@
   "stem": "Mikrobiyotayı olumsuz etkileyen beslenme biçimi hangisidir?",
   "o": [
    "Lif ve prebiyotikten zengin besinler",
-   "Ev yoğurdu ve kefir tüketimi",
    "Yer elması ve soğan tüketimi",
    "Glisemik indeksi yüksek karbonhidrat",
-   "Fermente ürünlerin düzenli alınması"
+   "Fermente ürünlerin düzenli alınması",
+   "Ev yoğurdu ve kefir tüketimi"
   ],
   "why": "Glisemik indeksi yüksek karbonhidrat ve probiyotik-prebiyotikten fakir beslenme olumsuz etkiler.",
+  "kod": "**Şeker hızlı** yükselir, flora **hızlı** düşer: glisemik indeksi yüksek olan bozar.",
+  "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
+  "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
+  "a": "C",
+  "x": {
+   "A": "Yararlı bakterinin çoğalmasını sağlar.",
+   "B": "Prebiyotik besinlerdir.",
+   "D": "Mikrobiyotayı düzeltmek için önerilir.",
+   "E": "Yararlı bakteri içeren besinlerdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 25,
+  "hl": "Gebelikte yanlış beslenme … Çok temiz ortamda büyümek",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Gastrointestinal mikrobiyotayı olumsuz etkileyenler,\nI. Gebelikte yanlış beslenme\nII. Sezaryen ile doğum\nIII. Fermente besin tüketimi\nIV. Çok temiz ortamda büyüme\nhangileridir?",
+  "o": [
+   "I ve II",
+   "II ve III",
+   "I, II ve III",
+   "I, II ve IV",
+   "II, III ve IV"
+  ],
+  "why": "Gebelikte yanlış beslenme, sezaryen, anne sütü almamak ve çok temiz ortamda büyümek olumsuz etkiler.",
+  "kod": "Florayı **SAT**an üçlü: **S**ezaryen, **A**nne sütü yokluğu, aşırı **T**emizlik.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
   "a": "D",
   "x": {
-   "A": "Yararlı bakterinin çoğalmasını sağlar.",
-   "B": "Yararlı bakteri içeren besinlerdir.",
-   "C": "Prebiyotik besinlerdir.",
-   "E": "Mikrobiyotayı düzeltmek için önerilir."
+   "A": "IV de olumsuz etkiler.",
+   "B": "III mikrobiyotayı destekler.",
+   "C": "III yararlı bakteri kaynağıdır.",
+   "E": "III olumsuz değildir, I eksiktir."
   }
  },
  {
@@ -837,24 +1382,52 @@
   "p": 26,
   "hl": "Lactobacillus asidophilus, L.casei, Enterococcus faecium",
   "tag": "fakulte",
-  "src": "2024-25 GİS",
+  "src": "2024-25 GİS komitesi",
   "stem": "Günümüzde probiyotik olarak kullanılan anaerop bakteriler aşağıdakilerden hangisidir?",
   "o": [
    "Pseudomonas ve Proteus",
-   "Clostridium ve Bacteroides",
    "Staphylococcus ve Streptococcus",
+   "Lactobacillus ve Bifidobacterium",
    "E. coli ve Enterococcus",
-   "Lactobacillus ve Bifidobacterium"
+   "Clostridium ve Bacteroides"
   ],
   "why": "Yararlı bakteri olarak Lactobacillus acidophilus, L. casei, Enterococcus faecium ve Bifidobacterium içeren besinler önerilir.",
+  "kod": "Probiyotik kabında **LB** yazar: \"**L**ütfen **B**itir\" = **L**actobacillus, **B**ifidobacterium.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Proteus sık enfeksiyon yapan bakteridir.",
-   "B": "Kolonun anaerop florasındandır, probiyotik değildir.",
-   "C": "Deri ve boğaz florasında bulunan koklardır.",
-   "D": "E. coli probiyotik olarak kullanılmaz."
+   "A": "Yararlı bakteri olarak besinlerde kullanılmaz.",
+   "B": "Deri ve boğaz florasında bulunan koklardır.",
+   "D": "E. coli probiyotik olarak önerilmez.",
+   "E": "Kolonun anaerop florasındandır, probiyotik değildir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 26,
+  "hl": "Lactobacillus asidophilus, L.casei, Enterococcus faecium",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fermente besinlerle alınması önerilen yararlı bakterilerden biri olmayan hangisidir?",
+  "o": [
+   "Bifidobacterium",
+   "Lactobacillus acidophilus",
+   "Enterococcus faecium",
+   "Staphylococcus aureus",
+   "Lactobacillus casei"
+  ],
+  "why": "Fermente besinlerle L. acidophilus, L. casei, Enterococcus faecium ve Bifidobacterium alınması önerilir.",
+  "kod": "Yararlı bakteri **LEB**lebi gibi yenir: **L**actobacillus, **E**nterococcus faecium, **B**ifidobacterium.",
+  "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
+  "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
+  "a": "D",
+  "x": {
+   "A": "Kolonda da bulunan yararlı bakteridir.",
+   "B": "Fermente besinlerdeki yararlı bakterilerdendir.",
+   "C": "Yararlı bakteri olarak önerilen enterokoktur.",
+   "E": "Önerilen iki laktobasilden biridir."
   }
  },
  {
@@ -866,20 +1439,21 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi probiyotik bakteri içeren fermente besinlerden değildir?",
   "o": [
-   "Tarhana",
-   "Ev turşusu",
    "Yer elması",
    "Kefir",
+   "Ev turşusu",
+   "Tarhana",
    "Boza"
   ],
   "why": "Yer elması prebiyotik besindir; sindirilemeyen lif içerir.",
+  "kod": "**Yer** elması **yer**den çıkar, mayalanmaz: **pre**biyotik.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Fermente besinler arasındadır.",
-   "B": "Fermente edilerek hazırlanır.",
-   "D": "Yararlı bakteri içeren fermente besindir.",
+   "B": "Yararlı bakteri içeren fermente besindir.",
+   "C": "Fermente edilerek hazırlanır.",
+   "D": "Fermente besinler arasındadır.",
    "E": "Fermente içecektir."
   }
  },
@@ -892,47 +1466,76 @@
   "src": "Komite slaytı",
   "stem": "Bir bakterinin probiyotik sayılması için hangi özelliği taşıması gerekmez?",
   "o": [
-   "Bakteriyosin salgılaması",
-   "Spor oluşturması",
-   "Mide asidine dayanıklı olması",
    "İnsan kaynaklı olması",
-   "Safra asitlerine dayanıklı olması"
+   "Mide asidine dayanıklı olması",
+   "Bakteriyosin salgılaması",
+   "Safra asitlerine dayanıklı olması",
+   "Spor oluşturması"
   ],
   "why": "Probiyotik; insan kaynaklı, safra ve mide asidine dayanıklı, canlı kalabilen, bakteriyosin salgılayan bakteridir.",
+  "kod": "**İ**yi **S**avaşçı **M**ideden **C**anlı çıkar, **B**akteriyosin atar: **İ**nsan kaynaklı, **S**afra ve **M**ide asidine dayanıklı. Spor gerekmez.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Zararlı bakterileri baskılar.",
-   "C": "Bağırsağa canlı ulaşması için gerekir.",
-   "D": "Probiyotik tanımının parçasıdır.",
-   "E": "Sindirim kanalında canlı kalmasını sağlar."
+   "A": "Probiyotik tanımının parçasıdır.",
+   "B": "Bağırsağa canlı ulaşması için gerekir.",
+   "C": "Zararlı bakterileri baskılar.",
+   "D": "Sindirim kanalında canlı kalmasını sağlar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 27,
+  "hl": "kanalında canlı kalabilen bakteriyosin salgılayan bakterilere",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Probiyotik bakterilerin salgıladığı antimikrobiyal madde hangisidir?",
+  "o": [
+   "Müsin",
+   "Proteaz",
+   "Endotoksin",
+   "Bakteriyosin",
+   "Kemokin"
+  ],
+  "why": "Probiyotikler sindirim kanalında canlı kalabilen, bakteriyosin salgılayan bakterilerdir.",
+  "kod": "Bakteriyo**sin**: rakip bakteriyi **sin**dirir.",
+  "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
+  "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
+  "a": "D",
+  "x": {
+   "A": "Goblet hücresinin salgısıdır.",
+   "B": "Midenin sindirim salgısıdır.",
+   "C": "Gram negatif bakterinin duvarından açığa çıkar.",
+   "E": "Konak hücrelerinin iletişim molekülüdür."
   }
  },
  {
   "sec": "full",
   "deck": "k1_mb_mikrobiyota2",
   "p": 28,
-  "hl": "-",
+  "hl": "-@4,20.5,94.5,99.5;8,42,26,49.8",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi probiyotiklerin yararlarından değildir?",
   "o": [
    "Sindirime yardım etmeleri",
-   "Besinle alınabilmeleri",
+   "Bağırsak hareketini düzenlemeleri",
    "Bağırsakta ölerek lif oluşturmaları",
-   "Zararlı bakterinin çoğalmasını önlemeleri",
-   "Bağırsak hareketini düzenlemeleri"
+   "Besinle alınabilmeleri",
+   "Zararlı bakterinin çoğalmasını önlemeleri"
   ],
   "why": "Probiyotikler bağırsağa canlı ulaşır.",
+  "kod": "Probiyotik bağırsağa **canlı yayın** yapar; ölüsü işe yaramaz.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
   "a": "C",
   "x": {
    "A": "Besinlerin sindirimini kolaylaştırır.",
-   "B": "Fermente ürünlerle alınır.",
-   "D": "Bağırsakta patojeni baskılar.",
-   "E": "Dışkılamayı iyileştirir."
+   "B": "Dışkılamayı iyileştirir.",
+   "D": "Fermente ürünlerle alınır.",
+   "E": "Bağırsakta patojeni baskılar."
   }
  },
  {
@@ -944,21 +1547,49 @@
   "src": "Komite slaytı",
   "stem": "Prebiyotik nedir?",
   "o": [
-   "Yararlı bakteriyi çoğaltan sindirilemeyen lif",
+   "Mide asidine dayanıklı canlı bakteri",
    "Probiyotik ve lifin birlikte bulunduğu ürün",
    "Bakterinin salgıladığı antimikrobiyal madde",
-   "Mide asidine dayanıklı canlı bakteri",
-   "Posadan oluşan kısa zincirli yağ asidi"
+   "Posadan oluşan kısa zincirli yağ asidi",
+   "Yararlı bakteriyi çoğaltan sindirilemeyen lif"
   ],
   "why": "Prebiyotikler, yararlı bakterilerin kolonda üremesini sağlayan sindirilemeyen lifli gıda parçalarıdır.",
+  "kod": "**Pre** = ön hazırlık, bakterinin **yemeği** (lif). **Pro** = bakterinin **kendisi**.",
+  "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
+  "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
+  "a": "E",
+  "x": {
+   "A": "Probiyotiğin tanımıdır.",
+   "B": "Simbiyotik üründür.",
+   "C": "Bakteriyosindir.",
+   "D": "Fermentasyon ürünüdür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_mikrobiyota2",
+  "p": 29,
+  "hl": "bakterilerin kolonda üremesini sağlayan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Prebiyotikler yararlı bakterilerin hangi bölümde üremesini sağlar?",
+  "o": [
+   "Kolon",
+   "Duodenum",
+   "Mide",
+   "Ağız",
+   "Özofagus"
+  ],
+  "why": "Sindirilemeyen lif kolona ulaşır ve yararlı bakterilerin orada üremesini sağlar.",
+  "kod": "Lif yolcusu son durakta iner: **kolon**.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
   "a": "A",
   "x": {
-   "B": "Simbiyotik üründür.",
-   "C": "Bakteriyosindir.",
-   "D": "Probiyotiğin tanımıdır.",
-   "E": "Fermentasyon ürünüdür."
+   "B": "Lif burada kalmaz, kolona kadar ulaşır.",
+   "C": "Bakteri yoğunluğu en az olan bölümdür.",
+   "D": "Sindirilemeyen lif ağızda parçalanmaz.",
+   "E": "Besinin geçip gittiği bölümdür."
   }
  },
  {
@@ -970,21 +1601,22 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdaki besinlerden hangisi prebiyotiktir?",
   "o": [
+   "Boza",
+   "Soğan",
    "Kefir",
    "Peynir",
-   "Ev yoğurdu",
-   "Soğan",
-   "Boza"
+   "Ev yoğurdu"
   ],
   "why": "Yer elması ve soğan prebiyotik besinlerdir.",
+  "kod": "Toprak altı ikilisi: **soğan** ve **yer elması** = **pre**biyotik lif.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Yararlı bakteri içeren probiyotik besindir.",
-   "B": "Fermente süt ürünüdür.",
-   "C": "Laktobasil içeren probiyotik besindir.",
-   "E": "Fermente içecektir, probiyotiktir."
+   "A": "Fermente içecektir, probiyotiktir.",
+   "C": "Yararlı bakteri içeren probiyotik besindir.",
+   "D": "Fermente süt ürünüdür.",
+   "E": "Laktobasil içeren probiyotik besindir."
   }
  },
  {
@@ -997,20 +1629,21 @@
   "stem": "Simbiyotik ürün neyi içerir?",
   "o": [
    "Bakteriyosin ve vitamini",
-   "Probiyotik ve prebiyotiği",
    "Lif ve kısa zincirli yağ asidini",
+   "Yalnız canlı bakteriyi",
    "Yalnız lifli gıdayı",
-   "Yalnız canlı bakteriyi"
+   "Probiyotik ve prebiyotiği"
   ],
   "why": "Simbiyotik, probiyotik ve prebiyotik kombinasyonudur.",
+  "kod": "**Sim**biyotik = **sim**etrik paket: bir yanda **pro**, bir yanda **pre**.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bakterinin ürettiği maddelerdir.",
-   "C": "Yağ asidi fermentasyonla oluşur.",
-   "D": "Bu, prebiyotiktir.",
-   "E": "Bu, probiyotiktir."
+   "B": "Yağ asidi fermentasyonla oluşur.",
+   "C": "Bu, probiyotiktir.",
+   "D": "Bu, prebiyotiktir."
   }
  },
  {
@@ -1022,21 +1655,22 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdakilerden hangisi prebiyotiklerin faydalarından değildir?",
   "o": [
+   "Bağırsak geçirgenliğini artırmak",
    "Sindirimin iyi çalışmasını sağlamak",
-   "Vücutta iltihabı azaltmak",
-   "Bağırsak hücrelerini düzenlemek",
    "İmmün sistemi güçlendirmek",
-   "Bağırsak geçirgenliğini artırmak"
+   "Bağırsak hücrelerini düzenlemek",
+   "Vücutta iltihabı azaltmak"
   ],
   "why": "Geçirgenlik artışı disbiyozisin sonucudur; prebiyotikler sindirimi ve immün sistemi destekler.",
+  "kod": "Prebiyotik duvarı **örer**, delmez: geçirgenlik artmaz.",
   "bolum": "Mikrobiyotayı etkileyenler, probiyotik ve prebiyotik",
   "akilda": "Probiyotik ve prebiyotik|**Probiyotik** = canlı **bakteri**: safra ve mide asidine dayanıklı, **bakteriyosin** salgılar (**Lactobacillus, Bifidobacterium**, Enterococcus faecium) · **Prebiyotik** = sindirilemeyen **lifli gıda** (yer elması, soğan); kolonda yararlı bakteriyi çoğaltır · **Simbiyotik** = ikisi birlikte · Fermente besin: kefir, ev yoğurdu, turşu, tarhana, boza · Olumsuz: **sezaryen**, anne sütü almamak, çok temiz ortam, liften fakir beslenme",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Lifli gıdanın yararıdır.",
-   "B": "Prebiyotiklerin yararları arasındadır.",
-   "C": "Epitel üzerindeki olumlu etkidir.",
-   "D": "Prebiyotiklerin bilinen yararıdır."
+   "B": "Lifli gıdanın yararıdır.",
+   "C": "Prebiyotiklerin bilinen yararıdır.",
+   "D": "Epitel üzerindeki olumlu etkidir.",
+   "E": "Prebiyotiklerin yararları arasındadır."
   }
  }
 ]

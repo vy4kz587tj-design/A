@@ -137,11 +137,12 @@ def _renk_kirp(im, k, w):
 
 
 def _ocr_temiz(im, k, ws):
-    """OCR kelimelerinden çizim, ok ve renk karelerini at"""
+    """OCR kelimelerinden çizim, ok ve renk karelerini at; elle verilen kutulara (qb/ekyazi.json) dokunma"""
+    el = [w for w in ws if w.get("e")]; ws = [w for w in ws if not w.get("e")]
     uz = sorted(w["bottom"] - w["top"] for w in ws if len(w["text"].strip()) > 3) or [12]; ort = uz[len(uz) // 2]
     ws = [w for w in ws if _yazi_mi(w, ws, ort)]
     if ws and "d" in ws[0]: ws = [_daralt(im, k, w, ort) for w in ws]
-    return [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)]
+    return [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)] + el
 
 
 SITE = re.compile(r"www|https?:|\.(com|org|net|gov)|^\d+$", re.I)
