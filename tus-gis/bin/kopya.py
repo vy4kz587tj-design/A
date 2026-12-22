@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import slss
 KL = os.path.join(slss.ROOT, "idx", "kopya"); os.makedirs(KL, exist_ok=True)
 
+# aynı şeklin üstünde başka açıklama taşıdığı için kopya sayılmaması gereken slaytlar
+AYRI = {"k1_fz_sesler": {14}}
+
 def kopyalar(deck):
     f = os.path.join(KL, deck + ".json")
     if slss.taze(f, deck): return {int(k): v for k, v in json.load(open(f)).items()}
@@ -26,9 +29,11 @@ def kopyalar(deck):
             if i in out: continue
             A, B = kel[i], kel[j]; ort = len(A & B) / max(1, min(len(A), len(B))); g = r(im[i], im[j])
             es = len(A & B) / max(1, len(A | B))
-            if (es > 0.9 and len(A | B) >= 15) or (es > 0.8 and len(A | B) >= 5 and g > 0.55) or (es > 0.55 and ort > 0.9 and g > 0.9) or g > 0.985:
+            # görüntüsü bir, yazısı başka olan slayt kopya değil (aynı şeklin üstünde farklı açıklama: S1 ve S2 odakları)
+            if (es > 0.9 and len(A | B) >= 15) or (es > 0.8 and len(A | B) >= 5 and g > 0.55) or (es > 0.55 and ort > 0.9 and g > 0.9) or (g > 0.985 and (es > 0.5 or len(A | B) < 5)):
                 out[j] = i; break
     out = {j + 1: i + 1 for j, i in out.items()}
+    for p in AYRI.get(deck, ()): out.pop(p, None)
     json.dump(out, open(f, "w")); return out
 
 if __name__ == "__main__":
