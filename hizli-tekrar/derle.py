@@ -6,6 +6,7 @@
 
 Spot satırı:  slayt | başlık | gövde        gövdede " // " alt satır, " ~~ " sonrası kodlama
 Tablolu spot: slayt | başlık | [tablo] Sütun :: Terim; açıklama // Terim; açıklama ;; Sütun :: ...
+Slayt alanı:  "60" veya "60, 61"; kaynağın slayt numarası yoksa "-"
 Slayt metni:  KLASOR/<konu>.txt, sayfa başları "=== SLAYT 12 ===" (telifli olduğu için depoda yok)
 """
 import argparse, collections, hashlib, json, pathlib, re, sys
@@ -93,7 +94,9 @@ def denetle(konu, spotlar, slayt):
         if not slayt: continue
         nolar = [int(x) for x in re.findall(r"\d+", s["slayt"])]
         if any(n not in slayt for n in nolar): sorun.append(f"{yer} olmayan slayt no {s['slayt']}")
-        yakin = " ".join(slayt.get(n + d, "") for n in nolar for d in (-1, 0, 1)); tum = " ".join(slayt.values())
+        tum = " ".join(slayt.values())
+        # Slayt numarası olmayan metinde (Hemostaz) alan "-" yazılır, bütün metinle karşılaştırılır
+        yakin = " ".join(slayt.get(n + d, "") for n in nolar for d in (-1, 0, 1)) if nolar else tum
         k = kelimeler(s["govde"].removeprefix("[tablo]")) or kelimeler(s["baslik"])
         kok = lambda w: w if w.isdigit() or len(w) < 6 else w[:max(4, len(w) - 3)]
         yok = [w for w in k if kok(w) not in yakin]
@@ -122,7 +125,7 @@ def main():
                     # Kimlik içerikten gelir: sıra değişse de favoriler doğru spotu gösterir
                     kid = hashlib.sha1(f"{konu}|{s['baslik']}|{s['govde']}".encode()).hexdigest()[:7]
                     kimlik[kid] += 1
-                    satirlar.append([ad_, kid, s["slayt"], s["baslik"], s["govde"]] + ([s["kod"]] if s["kod"] else []))
+                    satirlar.append([ad_, kid, s["slayt"].strip("-"), s["baslik"], s["govde"]] + ([s["kod"]] if s["kod"] else []))
             if konular: dersler.append({"id": d["id"], "ad": d["ad"], "renk": d["renk"], **({} if d["renk"] == BIYOKIMYA else {"nokta": 1}), "konular": konular})
         if dersler: menu.append({"id": k["id"], "ad": k["ad"], "alt": k["alt"], "renk": k["renk"], "dersler": dersler})
     ikiz = [x for x, n in kimlik.items() if n > 1]
