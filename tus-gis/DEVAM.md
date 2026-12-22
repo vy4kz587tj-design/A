@@ -291,3 +291,7 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   Çıkmışlar: 2025-26 Final S47 (muskularis eksterna içte sirküler dışta longitudinal — sınavın işaretlediği cevap d)
   ve TUS 2021 Sonbahar (GALT/Peyer → M hücresi; `qb/all_tt.json` bu soruya "A/Paneth" yazıyor, OCR'lı anahtar yanlış).
   TUS 2006 İlkbahar S3 (Paneth) alınmadı: şıkları OCR'da bozuk ve "fagositoz yapan" ifadesi slaytta yok.
+- 22.12 — `hi_tukpank` (Tükürük Bezleri ve Pankreas, 55 slayt) bitti: 81 soru, sorunlu 0, dağılım 16/16/16/17/16,
+  doğru şık belirgin uzun %13, her soruda KODLA, kayıplı slayt 0; şekil slaytlarına (4,7,13,20,33,40,41,48,49,50,52,54)
+  `-` hl ile soru. Çıkmış soru YOK: fakülte finalinde tükürük/pankreas histolojisi sorusu yok (S148 insülin salgı
+  mekanizması = fizyoloji, slaytta karşılığı yok), TUS havuzundaki eşleşmeler anatomi ya da fizyoloji.
