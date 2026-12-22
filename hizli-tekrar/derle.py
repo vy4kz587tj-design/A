@@ -8,12 +8,22 @@ Spot satırı:  slayt | başlık | gövde        gövdede " // " alt satır, " ~
 Tablolu spot: slayt | başlık | [tablo] Sütun :: Terim; açıklama // Terim; açıklama ;; Sütun :: ...
 Slayt alanı:  "60" veya "60, 61"; kaynağın slayt numarası yoksa "-"
 Slayt metni:  KLASOR/<konu>.txt, sayfa başları "=== SLAYT 12 ===" (telifli olduğu için depoda yok)
+
+Soru (sorular/<konu>.txt):
+  ? slayt | çıktığı sınavlar | soru kökü        kökte " // " alt satır (I, II, III öncülleri); çıkmadıysa "-"
+  + doğru şık
+  - yanlış şık (dört tane)
+  = açıklama
+Sınav kısaltması: K23 = 2023-24 kurul, F = final, B = bütünleme, X = yılı yazılı olmayan kurul sınavı
+Şıkların sırası derlerken karıştırılır; "I ve II" ya da sayı gibi şıklar kendi sırasında kalır.
 """
 import argparse, collections, hashlib, json, pathlib, re, sys
 from konular import BIYOKIMYA, KURULLAR, METIN
 
 KOK = pathlib.Path(__file__).resolve().parent
 YASAK = re.compile(r"slayta göre|hocaya göre|yukarıdaki|aşağıdaki|hepsi doğru", re.I)
+SORU_YASAK = re.compile(r"slayt|hocaya göre|yukarıdaki(lerin)? hepsi|hiçbiri|hepsi doğru", re.I)
+SINAV = re.compile(r"^(K2[1-4]|F2[1-3]|B2[1-3]|X)$")
 # Mikrobiyolojide ilaç ve tedavi sorulmuyor
 ILAC = re.compile(r"antibiyotik tedavi|tedavi(si|de|sinde)\b|profilaksi|penisilin|vankomisin|eritromisin|tetrasiklin|sefalosporin|seftriakson|"
                   r"gentamisin|siprofloksasin|rifampi|metronidazol|klindamisin|doksisiklin|metisilin|oksasilin|makrolid", re.I)
@@ -106,21 +116,87 @@ def denetle(konu, spotlar, slayt):
     return sorun
 
 
+def soru_oku(konu):
+    yol = KOK / "sorular" / f"{konu}.txt"
+    if not yol.exists(): return []
+    sorular, s = [], None
+    for no, satir in enumerate(yol.read_text(encoding="utf-8").splitlines(), 1):
+        satir = satir.strip()
+        if not satir or satir.startswith("#"): continue
+        im, metin = satir[0], satir[1:].strip()
+        if im == "?":
+            parca = [p.strip() for p in metin.split("|", 2)]
+            if len(parca) != 3 or not all(parca): sys.exit(f"{yol.name}:{no}: '? slayt | sınavlar | kök' biçiminde değil")
+            s = {"satir": no, "slayt": parca[0], "cikti": [] if parca[1] == "-" else parca[1].split(),
+                 "kok": re.sub(r"\s*//\s*", "\n", parca[2]), "dogru": None, "yanlis": [], "acik": ""}
+            sorular.append(s)
+        elif not s or im not in "+-=": sys.exit(f"{yol.name}:{no}: tanınmayan satır: {satir[:60]}")
+        elif im == "+": s["dogru"] = metin if s["dogru"] is None else sys.exit(f"{yol.name}:{no}: ikinci doğru şık")
+        elif im == "-": s["yanlis"].append(metin)
+        else: s["acik"] = metin
+    for s in sorular:
+        if s["dogru"] is None or len(s["yanlis"]) != 4 or not s["acik"]: sys.exit(f"{yol.name}:{s['satir']}: 1 doğru, 4 yanlış şık ve açıklama olmalı")
+        s["id"] = hashlib.sha1(f"{konu}|{s['kok']}|{s['dogru']}".encode()).hexdigest()[:7]
+        siklar = [s["dogru"]] + s["yanlis"]
+        roma = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
+        oncul = [[roma[r] for r in re.findall(r"\b(?:IV|V|I{1,3})\b", x)] for x in siklar]
+        if all(re.fullmatch(r"(Yalnız )?(IV|V|I{1,3})((, | ve )(IV|V|I{1,3}))*", x) for x in siklar): anahtar = {x: (len(o), o) for x, o in zip(siklar, oncul)}
+        elif all(re.match(r"%?\d", x) for x in siklar): anahtar = {x: float(re.search(r"\d+(?:,\d+)?", x)[0].replace(",", ".")) for x in siklar}
+        else: anahtar = {x: hashlib.sha1((s["id"] + x).encode()).hexdigest() for x in siklar}
+        s["sik"] = sorted(siklar, key=anahtar.get)
+    return sorular
+
+
+def soru_denetle(konu, sorular, slayt):
+    sorun, gorulen = [], {}
+    for s in sorular:
+        yer, metin = f"{konu} soru:{s['satir']}", " ".join([s["kok"], *s["sik"], s["acik"]])
+        if len(set(map(sade, s["sik"]))) != 5: sorun.append(f"{yer} aynı şık iki kez")
+        if len(s["kok"]) > 420: sorun.append(f"{yer} kök uzun ({len(s['kok'])})")
+        if max(map(len, s["sik"])) > 120: sorun.append(f"{yer} şık uzun ({max(map(len, s['sik']))})")
+        if not 15 <= len(s["acik"]) <= 300: sorun.append(f"{yer} açıklama uzunluğu {len(s['acik'])}")
+        if SORU_YASAK.search(metin): sorun.append(f"{yer} yasak ifade: {SORU_YASAK.search(metin)[0]}")
+        if konu.startswith(("mb_", "k1_mb_")) and ILAC.search(metin): sorun.append(f"{yer} ilaç/tedavi: {ILAC.search(metin)[0]}")
+        if any(not SINAV.match(x) for x in s["cikti"]): sorun.append(f"{yer} sınav kısaltması: {s['cikti']}")
+        a = sade(s["kok"])
+        if a in gorulen: sorun.append(f"{yer} aynı kök (satır {gorulen[a]})")
+        gorulen[a] = s["satir"]
+        if not slayt: continue
+        nolar = [int(x) for x in re.findall(r"\d+", s["slayt"])]
+        if any(n not in slayt for n in nolar): sorun.append(f"{yer} olmayan slayt no {s['slayt']}")
+        tum = " ".join(slayt.values())
+        yakin = " ".join(slayt.get(n + d, "") for n in nolar for d in (-1, 0, 1)) if nolar else tum
+        # Olumsuz kökte doğru şık slaytta geçmez; orada açıklama karşılaştırılır
+        olumsuz = re.search(r"yanlış|değildir|yoktur|dışında|\w+m[ae]z(dı|lar|ler)?\?", s["kok"])
+        k = kelimeler(s["acik"] if olumsuz or re.search(r"\bI\b", s["dogru"]) else s["dogru"] + " " + s["acik"])
+        kok = lambda w: w if w.isdigit() or len(w) < 6 else w[:max(4, len(w) - 3)]
+        yok = [w for w in k if kok(w) not in yakin]
+        if k and len(yok) / len(k) > .6:
+            sorun.append(f"{yer} slaytla örtüşme %{round(100 - 100 * len(yok) / len(k))}, destede de yok: {[w for w in yok if kok(w) not in tum][:7]} | {s['kok'][:60]!r}")
+    uzun = sum(len(s["dogru"]) > 1.15 * max(map(len, s["yanlis"])) for s in sorular)
+    if len(sorular) >= 6 and uzun / len(sorular) > .3: sorun.append(f"{konu}: {uzun}/{len(sorular)} soruda doğru şık belirgin biçimde en uzun")
+    return sorun
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--slayt"); ap.add_argument("--soru"); ap.add_argument("--konu"); a = ap.parse_args()
-    satirlar, menu, kimlik, sorunlar = [], [], collections.Counter(), []
+    satirlar, sorular, menu, kimlik, sorunlar = [], [], [], collections.Counter(), []
     for k in KURULLAR:
         dersler = []
         for d in k["dersler"]:
             konular = []
             for konu, ad in d["konular"]:
-                spotlar = oku(konu)
+                spotlar, soru = oku(konu), soru_oku(konu)
                 if not spotlar: continue
                 if not a.konu or a.konu == konu:
                     kaynak = slaytlar(a.slayt, konu) if a.slayt else None
+                    sorunlar += soru_denetle(konu, soru, kaynak)
                     sorunlar += denetle(konu, spotlar, ek_kaynak(a.soru, konu, kaynak) if a.soru else kaynak)
                 ad_ = konu.replace("_", "-")  # sayfa adresinde alt çizgi kullanılamıyor
-                konular.append({"id": ad_, "ad": ad, "sayi": len(spotlar)})
+                konular.append({"id": ad_, "ad": ad, "sayi": len(spotlar), **({"soru": len(soru)} if soru else {})})
+                for x in soru:
+                    kimlik[x["id"]] += 1
+                    sorular.append([ad_, x["id"], x["slayt"].strip("-"), x["kok"], x["sik"], x["sik"].index(x["dogru"]), x["acik"], " ".join(x["cikti"])])
                 for s in spotlar:
                     # Kimlik içerikten gelir: sıra değişse de favoriler doğru spotu gösterir
                     kid = hashlib.sha1(f"{konu}|{s['baslik']}|{s['govde']}".encode()).hexdigest()[:7]
@@ -132,6 +208,7 @@ def main():
     if ikiz: sorunlar.append(f"aynı kimlik: {ikiz}")
     kisa = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
     (KOK / "spotlar.json").write_text("[\n" + ",\n".join(map(kisa, satirlar)) + "\n]\n", encoding="utf-8")
+    if sorular: (KOK / "sorular.json").write_text("[\n" + ",\n".join(map(kisa, sorular)) + "\n]\n", encoding="utf-8")
     sayfa = KOK / "index.html"
     yeni, n = re.subn(r'(<script type="application/json" id="konular">).*?(</script>)',
                       lambda m: m[1] + kisa(menu).replace("<", "\\u003c") + m[2], sayfa.read_text(encoding="utf-8"), count=1, flags=re.S)
@@ -140,7 +217,9 @@ def main():
     print("\n".join(sorunlar))
     for k in menu:
         print(f"{k['ad']}: " + ", ".join(f"{d['ad']} {sum(t['sayi'] for t in d['konular'])}" for d in k["dersler"]))
-    print(f"toplam {len(satirlar)} spot, {len(sorunlar)} uyarı")
+        if any("soru" in t for d in k["dersler"] for t in d["konular"]):
+            print("  soru: " + ", ".join(f"{d['ad']} {sum(t.get('soru', 0) for t in d['konular'])}" for d in k["dersler"]))
+    print(f"toplam {len(satirlar)} spot, {len(sorular)} soru, {len(sorunlar)} uyarı")
 
 
 if __name__ == "__main__":
