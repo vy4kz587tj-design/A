@@ -193,8 +193,8 @@
   "x": {
    "A": "Slaytta yoktur",
    "B": "Lenf yolu ayrıdır",
-   "C": "Venöz kapillerlerdir",
-   "E": "Arteriyel taraf besini getirendir"
+   "C": "Arteriyel taraf besini getirendir",
+   "E": "Venöz kapillerlerdir"
   },
   "akilda": "KAN DOLAŞIMININ AKIŞI|**Kalp**: dolaşım sisteminin temel organı, **mekanik etki** ile kanı vücuda dağıtır · **Arter → kapiller**: kılcal damar duvarı **çok ince** → kan ile doku arasında **gaz ve madde alışverişi** · **Venöz kapiller → küçük ven → büyük ven → kalp**",
   "deck": "k1_an_kalp"
@@ -217,8 +217,8 @@
   "hl": "Bu küçük venler aralarında",
   "x": {
    "B": "Arterler kalpten çıkar",
-   "C": "Kılcal damarlar venlerden önce gelir",
-   "D": "Büyük venleri oluştururlar",
+   "C": "Büyük venleri oluştururlar",
+   "D": "Kılcal damarlar venlerden önce gelir",
    "E": "Lenf kapilleri ayrı sistemdir"
   },
   "akilda": "KAN DOLAŞIMININ AKIŞI|**Kalp**: dolaşım sisteminin temel organı, **mekanik etki** ile kanı vücuda dağıtır · **Arter → kapiller**: kılcal damar duvarı **çok ince** → kan ile doku arasında **gaz ve madde alışverişi** · **Venöz kapiller → küçük ven → büyük ven → kalp**",
@@ -266,10 +266,10 @@
   "p": 4,
   "hl": "lenf kapillerleri tarafından alınır",
   "x": {
-   "A": "Lenf kapilleridir",
-   "B": "Venöz kapiller sıvının bir kısmını alır",
-   "C": "Arteriyel kapiller sıvıyı verir",
-   "D": "Bunlar kalbin venleridir"
+   "A": "Venöz kapiller sıvının bir kısmını alır",
+   "B": "Arteriyel kapiller sıvıyı verir",
+   "C": "Bunlar kalbin venleridir",
+   "D": "Lenf kapilleridir"
   },
   "akilda": "LENF DOLAŞIMI|**Neden**: doku sıvısının **tamamı** venöz kapillerle geri alınamaz · **Lenf kapilleri**: bir uçları **kapalı** başlar, kalan sıvıyı + **büyük moleküllü bileşikleri** alır · **Yol**: küçük → büyük lenf damarı → **lenf düğümleri** → sonunda **venlere** açılır",
   "deck": "k1_an_kalp"
@@ -416,10 +416,10 @@
   "p": 5,
   "hl": "Pericardium’un sağında ve",
   "x": {
-   "A": "Oesophagus arkadadır",
-   "B": "Diaphragma alttadır",
+   "A": "Slaytta yoktur",
+   "B": "Oesophagus arkadadır",
    "C": "Akciğerlerdir",
-   "D": "Slaytta yoktur"
+   "D": "Diaphragma alttadır"
   },
   "akilda": "KALBİN YERİ|**Kese**: pericardium, **mediastinum medius**'ta · **Şekil**: tabanı **yukarıda**, tepesi **aşağıda** koni · **Komşu**: sağ-sol **akciğerler** · ön **sternum + 3.-6. kıkırdak kaburgalar** · alt **diaphragma** · arka **oesophagus, aorta thoracica, n. vagus**",
   "deck": "k1_an_kalp"
@@ -441,9 +441,9 @@
   "p": 5,
   "hl": "önünde",
   "x": {
-   "A": "Diaphragma alttadır",
-   "B": "Bunlar arkadadır",
-   "C": "Akciğerler yanlardadır",
+   "A": "Akciğerler yanlardadır",
+   "B": "Diaphragma alttadır",
+   "C": "Bunlar arkadadır",
    "E": "Sternum ve kıkırdak kaburgalardır"
   },
   "akilda": "KALBİN YERİ|**Kese**: pericardium, **mediastinum medius**'ta · **Şekil**: tabanı **yukarıda**, tepesi **aşağıda** koni · **Komşu**: sağ-sol **akciğerler** · ön **sternum + 3.-6. kıkırdak kaburgalar** · alt **diaphragma** · arka **oesophagus, aorta thoracica, n. vagus**",
@@ -466,10 +466,10 @@
   "p": 5,
   "hl": "altında",
   "x": {
-   "A": "Diaphragma'dır",
-   "B": "Akciğerler yanlardadır",
-   "D": "Sternum öndedir",
-   "E": "Oesophagus arkadadır"
+   "A": "Sternum öndedir",
+   "B": "Diaphragma'dır",
+   "D": "Oesophagus arkadadır",
+   "E": "Akciğerler yanlardadır"
   },
   "akilda": "KALBİN YERİ|**Kese**: pericardium, **mediastinum medius**'ta · **Şekil**: tabanı **yukarıda**, tepesi **aşağıda** koni · **Komşu**: sağ-sol **akciğerler** · ön **sternum + 3.-6. kıkırdak kaburgalar** · alt **diaphragma** · arka **oesophagus, aorta thoracica, n. vagus**",
   "deck": "k1_an_kalp"
@@ -768,8 +768,8 @@
   "x": {
    "B": "Slaytta yoktur",
    "C": "Slaytta yoktur",
-   "D": "Sistemik dolaşım %84'tür",
-   "E": "Kalp ve pulmoner dolaşımdır"
+   "D": "Kalp ve pulmoner dolaşımdır",
+   "E": "Sistemik dolaşım %84'tür"
   },
   "akilda": "KAN MİKTARI|**Erişkin**: vücut ağırlığının **%6-8**'i kadar kan (yaklaşık **5 litre**) · **Dağılım**: **%84** sistemik dolaşımda, **%16** kalp ve pulmoner dolaşımda",
   "deck": "k1_an_kalp"
@@ -1016,10 +1016,10 @@
   "p": 14,
   "hl": "direk komşuluk yapan bölümüne absolut",
   "x": {
-   "A": "Rölatif matite dört nokta ile belirlenir",
-   "B": "Bu kalbin ön yüzünün adıdır",
-   "C": "Projeksiyon kalbin göğüsteki yeridir",
-   "D": "Absolut matitedir"
+   "A": "Projeksiyon kalbin göğüsteki yeridir",
+   "B": "Bu kalbin bulunduğu mediastinum bölümüdür",
+   "C": "Bu kalbin ön yüzünün adıdır",
+   "D": "Rölatif matite dört nokta ile belirlenir"
   },
   "akilda": "ABSOLUT (MUTLAK) MATİTE SAHASI|**Tanım**: kalbin göğüs ön duvarı ile **direkt komşuluk** yapan bölümü · kalbin **ön yüzünün** göğüs ön duvarı ile **doğrudan** komşuluk yapan bölümünün **iz düşümü**",
   "deck": "k1_an_kalp"
@@ -1366,9 +1366,9 @@
   "p": 23,
   "hl": "Kalp boşluklarının iç yüzünü döşeyen",
   "x": {
-   "A": "Bu epicardium'dur",
-   "C": "Bu myocardium'dur",
-   "D": "Bu kalbin iskeletidir",
+   "A": "Bu myocardium'dur",
+   "C": "Bu kalbin iskeletidir",
+   "D": "Bu epicardium'dur",
    "E": "Bu endocardium'dur"
   },
   "akilda": "KALP DUVARI|**3 tabakalı**, içten dışa: **Endocardium** → **Myocardium** → **Pericardium** (epicardium)",
@@ -1417,9 +1417,9 @@
   "hl": "Kalbin en kalın tabakası",
   "x": {
    "B": "Pericardium kalbin kesesidir",
-   "C": "Myocardium orta kattadır",
-   "D": "Epicardium seröz yapraktır",
-   "E": "Endocardium ince bir zardır"
+   "C": "Endocardium ince bir zardır",
+   "D": "Myocardium orta kattadır",
+   "E": "Epicardium seröz yapraktır"
   },
   "akilda": "MYOCARDIUM|**En kalın** tabaka, kalp duvarının **orta** katı · **Yapı**: çizgili kasa benzer, **çalışma**: düz kasa benzer · **Atrium**: iki tabakalı ve ince · **Ventrikül**: üç tabakalı ve kalın · **Sol ventrikül** sağdan kalın: sağ akciğere, sol **tüm vücuda** kan gönderir",
   "deck": "k1_an_kalp"
@@ -1442,9 +1442,9 @@
   "hl": "Kalp kası yapı itibariyle çizgili kasa",
   "x": {
    "A": "Yapı çizgili kasa benzer",
-   "B": "Tersidir",
+   "B": "Yapı çizgili, çalışma düzdür",
    "C": "Çalışma düz kasa benzer",
-   "E": "Yapı çizgili, çalışma düzdür"
+   "E": "Tersidir"
   },
   "akilda": "MYOCARDIUM|**En kalın** tabaka, kalp duvarının **orta** katı · **Yapı**: çizgili kasa benzer, **çalışma**: düz kasa benzer · **Atrium**: iki tabakalı ve ince · **Ventrikül**: üç tabakalı ve kalın · **Sol ventrikül** sağdan kalın: sağ akciğere, sol **tüm vücuda** kan gönderir",
   "deck": "k1_an_kalp"
@@ -1566,10 +1566,10 @@
   "p": 25,
   "hl": "ventrikülleri saran kas tabakası lifleri",
   "x": {
-   "B": "İki tabaka atriumdadır",
+   "B": "Atrium lifleri devamı değildir",
    "C": "İki tabaka atriumdadır",
    "D": "Devamıdır",
-   "E": "Atrium lifleri devamı değildir"
+   "E": "İki tabaka atriumdadır"
   },
   "akilda": "KAS LİFLERİNİN DEVAMLILIĞI|**Atrium ↔ ventrikül** kas tabakası birbirinin devamı **değil** → ayrı ayrı çalışabilirler · **Sağ ↔ sol atrium** lifleri bile devamı **değil** · **Ventrikülleri** saran lifler **birbirinin devamı** · **Atrium kası**: yüzeyel lifler **her iki** atriumu, derin lifler **sadece bir** atriumu sarar",
   "deck": "k1_an_kalp"
@@ -1666,10 +1666,10 @@
   "p": 26,
   "hl": "Kalp iskeletinden başlayan kas lifleri dış tabakada",
   "x": {
-   "A": "Sirküler olan orta tabakadır",
+   "A": "Longitudinaldir",
    "B": "Slaytta yoktur",
    "C": "Slaytta yoktur",
-   "D": "Longitudinaldir"
+   "D": "Sirküler olan orta tabakadır"
   },
   "akilda": "VENTRİKÜL KASI|**Sol ventrikül duvarı** sağ tarafın **3 katı** kalınlığında, **3 tabakalı**, lifleri birbirinin **devamı** · **Lif seyri**: dış tabaka **longitudinal** (tepeye doğru) → orta tabaka **sirküler** → iç tabaka yine **longitudinal**, **kalp iskeletinde** son bulur",
   "deck": "k1_an_kalp"
@@ -1693,8 +1693,8 @@
   "x": {
    "A": "Slaytta yoktur",
    "C": "Slaytta yoktur",
-   "D": "Sirkülerdir",
-   "E": "Longitudinal olan dış ve iç tabakadır"
+   "D": "Longitudinal olan dış ve iç tabakadır",
+   "E": "Sirkülerdir"
   },
   "akilda": "VENTRİKÜL KASI|**Sol ventrikül duvarı** sağ tarafın **3 katı** kalınlığında, **3 tabakalı**, lifleri birbirinin **devamı** · **Lif seyri**: dış tabaka **longitudinal** (tepeye doğru) → orta tabaka **sirküler** → iç tabaka yine **longitudinal**, **kalp iskeletinde** son bulur",
   "deck": "k1_an_kalp"
@@ -1741,9 +1741,9 @@
   "p": 133,
   "hl": "Pericardium serozumun kalbin üzerini örten",
   "x": {
-   "B": "Serosum'un yaprağıdır",
+   "B": "Fibrosum dış tabakadır",
    "C": "Bu myocardium'dur",
-   "D": "Fibrosum dış tabakadır",
+   "D": "Serosum'un yaprağıdır",
    "E": "Bu endocardium'dur"
   },
   "akilda": "VENTRİKÜL KASI|**Sol ventrikül duvarı** sağ tarafın **3 katı** kalınlığında, **3 tabakalı**, lifleri birbirinin **devamı** · **Lif seyri**: dış tabaka **longitudinal** (tepeye doğru) → orta tabaka **sirküler** → iç tabaka yine **longitudinal**, **kalp iskeletinde** son bulur",
@@ -1766,10 +1766,10 @@
   "p": 28,
   "hl": "Kalbe giren ve çıkan damarların kalbe yakın bölümlerini",
   "x": {
-   "A": "Damarlar da içindedir",
-   "C": "Damarların kalbe yakın kısmı da içindedir",
-   "D": "Akciğer içinde değildir",
-   "E": "Oesophagus arkadadır"
+   "A": "Damarların kalbe yakın kısmı da içindedir",
+   "C": "Damarlar da içindedir",
+   "D": "Oesophagus arkadadır",
+   "E": "Akciğer içinde değildir"
   },
   "akilda": "PERICARDIUM: YERİ|**Tanım**: kalbi ve kalbe giren-çıkan damarların kalbe yakın bölümlerini içine alan **torba** şeklindeki örtü · **Yer**: **corpus sterni** arkasında · **2.-6. kıkırdak kaburgalar** arasında · **T5-T8** omurların önünde",
   "deck": "k1_an_kalp"
@@ -1791,10 +1791,10 @@
   "p": 28,
   "hl": "Pericardium corpus sterni’nin arkasında",
   "x": {
-   "A": "Processus xiphoideus alttadır",
-   "B": "Corpus sterni arkasıdır",
+   "A": "Corpus sterni arkasıdır",
+   "B": "Manubrium üsttedir",
    "C": "Pericardium sternumun arkasındadır",
-   "D": "Manubrium üsttedir"
+   "D": "Processus xiphoideus alttadır"
   },
   "akilda": "PERICARDIUM: YERİ|**Tanım**: kalbi ve kalbe giren-çıkan damarların kalbe yakın bölümlerini içine alan **torba** şeklindeki örtü · **Yer**: **corpus sterni** arkasında · **2.-6. kıkırdak kaburgalar** arasında · **T5-T8** omurların önünde",
   "deck": "k1_an_kalp"
@@ -1866,10 +1866,10 @@
   "p": 29,
   "hl": "Akciğer ön kenarları",
   "x": {
-   "B": "Aorta thoracica arkadadır",
-   "C": "N. vagus dexter arkadadır",
-   "D": "Oesophagus arkadadır",
-   "E": "Akciğer ön kenarları öndedir"
+   "B": "N. vagus dexter arkadadır",
+   "C": "Akciğer ön kenarları öndedir",
+   "D": "Aorta thoracica arkadadır",
+   "E": "Oesophagus arkadadır"
   },
   "akilda": "PERICARDIUM KOMŞULUKLARI|**Ön**: corpus sterni · **2.-6. kıkırdak costa** arka yüzü · **akciğer ön kenarları** · **Arka**: oesophagus · aorta thoracica · **n. vagus dexter** · **Yan**: **n. phrenicus** · a. pericardiacophrenica · radix pulmonis · pleura mediastinalis · **Alt**: diaphragma",
   "deck": "k1_an_kalp"
@@ -1891,9 +1891,9 @@
   "p": 29,
   "hl": "N.vagus dexter",
   "x": {
-   "A": "Diaphragma alttadır",
+   "A": "Bunlar yanlardadır",
    "B": "Bunlar öndedir",
-   "D": "Bunlar yanlardadır",
+   "D": "Diaphragma alttadır",
    "E": "Bu üçü arkadadır"
   },
   "akilda": "PERICARDIUM KOMŞULUKLARI|**Ön**: corpus sterni · **2.-6. kıkırdak costa** arka yüzü · **akciğer ön kenarları** · **Arka**: oesophagus · aorta thoracica · **n. vagus dexter** · **Yan**: **n. phrenicus** · a. pericardiacophrenica · radix pulmonis · pleura mediastinalis · **Alt**: diaphragma",
@@ -1917,8 +1917,8 @@
   "hl": "N.phrenicus",
   "x": {
    "A": "Bu dördü yanlardadır",
-   "B": "Bunlar öndedir",
-   "C": "Diaphragma alttadır",
+   "B": "Diaphragma alttadır",
+   "C": "Bunlar öndedir",
    "D": "Bunlar arkadadır"
   },
   "akilda": "PERICARDIUM KOMŞULUKLARI|**Ön**: corpus sterni · **2.-6. kıkırdak costa** arka yüzü · **akciğer ön kenarları** · **Arka**: oesophagus · aorta thoracica · **n. vagus dexter** · **Yan**: **n. phrenicus** · a. pericardiacophrenica · radix pulmonis · pleura mediastinalis · **Alt**: diaphragma",
@@ -1941,10 +1941,10 @@
   "p": 31,
   "hl": "Altta",
   "x": {
-   "B": "Corpus sterni öndedir",
-   "C": "Oesophagus arkadadır",
-   "D": "Radix pulmonis yandadır",
-   "E": "Diaphragma alttadır"
+   "B": "Radix pulmonis yandadır",
+   "C": "Corpus sterni öndedir",
+   "D": "Diaphragma alttadır",
+   "E": "Oesophagus arkadadır"
   },
   "akilda": "PERICARDIUM KOMŞULUKLARI|**Ön**: corpus sterni · **2.-6. kıkırdak costa** arka yüzü · **akciğer ön kenarları** · **Arka**: oesophagus · aorta thoracica · **n. vagus dexter** · **Yan**: **n. phrenicus** · a. pericardiacophrenica · radix pulmonis · pleura mediastinalis · **Alt**: diaphragma",
   "deck": "k1_an_kalp"
@@ -2343,8 +2343,8 @@
   "x": {
    "A": "Slaytta yoktur",
    "B": "Slaytta yoktur",
-   "C": "Parlak olan endocardium'dur",
-   "D": "Mattır"
+   "C": "Mattır",
+   "D": "Parlak olan endocardium'dur"
   },
   "akilda": "PERICARDIUM FIBROSUM|**Tutunma**: sadece **v. cava inferior'a tutunmaz**, orada doğrudan **diaphragma'ya** tutunur · **Görev**: kalbin **ani genişlemesini engeller**; devamlı basınç altında ancak **%35** kadar genişleyebilir · **Hacim**: boş kabul edilirse **500-800 cm³** · **Dış yüz**: **mat** · yukarıda büyük damarların **adventisiyası** olarak devam eder · tabanı **diaphragma** ile kaynaşır",
   "deck": "k1_an_kalp"
@@ -2391,10 +2391,10 @@
   "p": 135,
   "hl": "Tabanı diaphragma üzerine oturur",
   "x": {
-   "A": "Oesophagus arkadadır",
+   "A": "Diaphragma ile kaynaşır",
    "B": "Akciğerler yanlardadır",
-   "D": "Diaphragma ile kaynaşır",
-   "E": "Sternum öndedir"
+   "D": "Sternum öndedir",
+   "E": "Oesophagus arkadadır"
   },
   "akilda": "PERICARDIUM FIBROSUM|**Tutunma**: sadece **v. cava inferior'a tutunmaz**, orada doğrudan **diaphragma'ya** tutunur · **Görev**: kalbin **ani genişlemesini engeller**; devamlı basınç altında ancak **%35** kadar genişleyebilir · **Hacim**: boş kabul edilirse **500-800 cm³** · **Dış yüz**: **mat** · yukarıda büyük damarların **adventisiyası** olarak devam eder · tabanı **diaphragma** ile kaynaşır",
   "deck": "k1_an_kalp"
@@ -2441,10 +2441,10 @@
   "p": 136,
   "hl": "Lamina visceralis kalbin üzerini",
   "x": {
-   "A": "Fibröz perikardın iç yüzünü lamina parietalis örter",
-   "C": "İç yüzü döşeyen endocardium'dur",
-   "D": "Kalbi örter, epicardium'dur",
-   "E": "Bu fibröz tabakadır"
+   "A": "İç yüzü döşeyen endocardium'dur",
+   "C": "Bu fibröz tabakadır",
+   "D": "Fibröz perikardın iç yüzünü lamina parietalis örter",
+   "E": "Kalbi örter, epicardium'dur"
   },
   "akilda": "PERICARDIUM SEROSUM|**İnce, seröz** zar; **iki tabaka**: **lamina visceralis** (kalbin üzerini örter = **epicardium**) + **lamina parietalis** (fibröz perikardın **iç yüzünü** örter) · aralarındaki boşluk = **cavitas pericardiaca**, içindeki sıvı = **liquor pericardii**",
   "deck": "k1_an_kalp"
@@ -2468,8 +2468,8 @@
   "x": {
    "A": "Slaytta yoktur",
    "B": "Burayı endocardium döşer",
-   "C": "Kalbin üzerini lamina visceralis örter",
-   "D": "Fibröz perikardın iç yüzüdür"
+   "C": "Fibröz perikardın iç yüzüdür",
+   "D": "Kalbin üzerini lamina visceralis örter"
   },
   "akilda": "PERICARDIUM SEROSUM|**İnce, seröz** zar; **iki tabaka**: **lamina visceralis** (kalbin üzerini örter = **epicardium**) + **lamina parietalis** (fibröz perikardın **iç yüzünü** örter) · aralarındaki boşluk = **cavitas pericardiaca**, içindeki sıvı = **liquor pericardii**",
   "deck": "k1_an_kalp"
@@ -2617,8 +2617,8 @@
   "hl": "Pericardium fibrosum",
   "x": {
    "A": "Slaytta yoktur",
-   "C": "N. vagus serosum'un PS lifidir",
-   "D": "N. phrenicus'tur",
+   "C": "N. phrenicus'tur",
+   "D": "N. vagus serosum'un PS lifidir",
    "E": "Bu S liflerin kaynağıdır"
   },
   "akilda": "PERICARDIUM'UN DAMAR VE SİNİRLERİ|**Arterler**: a. pericardiacophrenica + a. musculophrenica (**a. thoracica interna**'dan) · aa. bronchiales · aa. oesophageales · a. phrenica superior · **koroner arterler** (lamina visceralis'e) · **Venler**: v. azygos · v. pericardiacophrenica · v. thoracica interna · **Sinirler**: fibrosum = **n. phrenicus**, serosum = **otonom** (PS: n. vagus, S: truncus sympathicus)",
@@ -2641,9 +2641,9 @@
   "p": 36,
   "hl": "Otonom sinir sistemi",
   "x": {
-   "B": "Slaytta otonom denir",
+   "B": "N. phrenicus fibrosum'un siniridir",
    "C": "Slaytta yoktur",
-   "D": "N. phrenicus fibrosum'un siniridir",
+   "D": "Slaytta otonom denir",
    "E": "Otonomdur"
   },
   "akilda": "PERICARDIUM'UN DAMAR VE SİNİRLERİ|**Arterler**: a. pericardiacophrenica + a. musculophrenica (**a. thoracica interna**'dan) · aa. bronchiales · aa. oesophageales · a. phrenica superior · **koroner arterler** (lamina visceralis'e) · **Venler**: v. azygos · v. pericardiacophrenica · v. thoracica interna · **Sinirler**: fibrosum = **n. phrenicus**, serosum = **otonom** (PS: n. vagus, S: truncus sympathicus)",
@@ -2842,9 +2842,9 @@
   "hl": "Eğer kardiyak tamponat",
   "x": {
    "B": "Kardiyak tamponattır",
-   "C": "Bu kapak hastalığıdır",
+   "C": "Bu koroner tıkanmasıdır",
    "D": "Bu septum defektidir",
-   "E": "Bu koroner tıkanmasıdır"
+   "E": "Bu kapak hastalığıdır"
   },
   "akilda": "PERİKARD GİRİŞİMLERİ|**Parasentez / perikardiyosentez**: **sol 5. ve 6. interkostal aralıktan**, **sternum kenarından** girilerek perikard sıvısı alınır · **Endikasyon**: **kardiyak tamponad**",
   "deck": "k1_an_kalp"
@@ -2866,10 +2866,10 @@
   "p": 45,
   "hl": "Perikard boşluğu içindeki",
   "x": {
-   "A": "Sıvının çıkarılmasıdır",
-   "B": "Bu koroner anjiografidir",
-   "C": "Slaytta yoktur",
-   "D": "Slaytta yoktur"
+   "A": "Slaytta yoktur",
+   "B": "Slaytta yoktur",
+   "C": "Sıvının çıkarılmasıdır",
+   "D": "Bu koroner anjiografidir"
   },
   "akilda": "PERİKARD GİRİŞİMLERİ|**Parasentez / perikardiyosentez**: **sol 5. ve 6. interkostal aralıktan**, **sternum kenarından** girilerek perikard sıvısı alınır · **Endikasyon**: **kardiyak tamponad**",
   "deck": "k1_an_kalp"
@@ -2917,9 +2917,9 @@
   "hl": "transvers yönde bulunduğu",
   "x": {
    "A": "Burası sinus obliquus'tur",
-   "C": "Oblik olan diğer çıkmazdır",
+   "C": "Slaytta transvers denir",
    "D": "Transvers yöndür",
-   "E": "Slaytta transvers denir"
+   "E": "Oblik olan diğer çıkmazdır"
   },
   "akilda": "SINUS TRANSVERSUS PERICARDII|**Yer**: aorta ve truncus pulmonalis'in **arkasında**, v. cava superior'un **önünde** · işaret parmağı **transvers** yönde · **Cerrahi önem**: bu hizanın **üstünde büyük damarlar bağlanır**, dolaşım durdurulup cerrahi işlem yapılır",
   "deck": "k1_an_kalp"
@@ -2942,9 +2942,9 @@
   "hl": "Bu hizasının",
   "x": {
    "A": "Büyük damarlar bağlanır",
-   "B": "Bu perikardiyosentezdir",
+   "B": "Bu koroner anjiografidir",
    "D": "Slaytta yoktur",
-   "E": "Bu koroner anjiografidir"
+   "E": "Bu perikardiyosentezdir"
   },
   "akilda": "SINUS TRANSVERSUS PERICARDII|**Yer**: aorta ve truncus pulmonalis'in **arkasında**, v. cava superior'un **önünde** · işaret parmağı **transvers** yönde · **Cerrahi önem**: bu hizanın **üstünde büyük damarlar bağlanır**, dolaşım durdurulup cerrahi işlem yapılır",
   "deck": "k1_an_kalp"
@@ -2991,10 +2991,10 @@
   "p": 42,
   "hl": "Parmağımız yukarıda",
   "x": {
-   "A": "V. cava superior sinus transversus ile ilgilidir",
-   "B": "Bunlar sinus transversus'un sınırlarıdır",
-   "C": "Yön ters verilmiştir",
-   "E": "Yukarıda pulmoner venler, aşağıda VCI'dir"
+   "A": "Yukarıda pulmoner venler, aşağıda VCI'dir",
+   "B": "Yön ters verilmiştir",
+   "C": "Bunlar sinus transversus'un sınırlarıdır",
+   "E": "V. cava superior sinus transversus ile ilgilidir"
   },
   "akilda": "SINUS OBLIQUUS PERICARDII|**Yapılış**: kalbin **tepesi yukarı kaldırılır**, işaret parmağı kalbin **altından yukarı-sağa** sokulur, parmak bir **çıkmaza** girer · **Sınır**: yukarıda **vv. pulmonales**, aşağıda **v. cava inferior**",
   "deck": "k1_an_kalp"
@@ -3041,8 +3041,8 @@
   "p": 43,
   "hl": "ipek hışırtı sesi",
   "x": {
-   "A": "İpek hışırtısıdır",
-   "B": "Üfürüm mitral prolapsusta görülür",
+   "A": "Üfürüm mitral prolapsusta görülür",
+   "B": "İpek hışırtısıdır",
    "C": "Slaytta yoktur",
    "E": "Slaytta yoktur"
   },

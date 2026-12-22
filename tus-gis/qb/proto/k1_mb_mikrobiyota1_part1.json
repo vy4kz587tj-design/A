@@ -41,10 +41,10 @@
   "p": 4,
   "hl": "mikroorganizma topluluğuna ‘’normal flora (mikrobiyota)’’ denir.",
   "x": {
-   "A": "Hastalık bulgusu olmadan patojen taşımaktır",
+   "A": "Floranın işlevlerinden biridir, topluluğun adı değildir",
    "B": "Gizli enfeksiyon tablosudur",
-   "C": "Flora üyelerinin bağışıklık baskılanınca kazandığı özelliktir",
-   "E": "Floranın işlevlerinden biridir, topluluğun adı değildir"
+   "C": "Hastalık bulgusu olmadan patojen taşımaktır",
+   "E": "Flora üyelerinin bağışıklık baskılanınca kazandığı özelliktir"
   },
   "akilda": "MİKROBİYOTA = ZARARSIZ KOMŞU|Sağlıklı vücutta **zarar vermeden** yaşayan mo. topluluğu · **Geçici + kalıcı** flora · Kalıcı flora silinse de **kısa sürede eski sayısına** döner (ör. **iyotla silme**) · Geçici üyeler **kalıcı flora azalınca** hastalık yapabilir",
   "deck": "k1_mb_mikrobiyota1"
@@ -319,8 +319,8 @@
   "x": {
    "A": "Koruyucudur",
    "B": "Koruyucudur",
-   "C": "Koruyucudur",
-   "E": "Floranın işlevidir"
+   "C": "Floranın işlevidir",
+   "E": "Koruyucudur"
   },
   "akilda": "FLORANIN 4 ÜYESİ: B-M-P-V|**Bakteri** (çok sayıda, çeşitli) · **Mantar** (maya + küf) · **Parazit** (protozoon) · **Virüs** · Bağışıklık baskılanınca → **Oportünist = Fırsatçı = Potansiyel patojen**",
   "deck": "k1_mb_mikrobiyota1"
@@ -1142,8 +1142,8 @@
   "p": 12,
   "hl": "Deri ve mukoza",
   "x": {
-   "A": "Kan steril bölgedir",
-   "B": "Plevra steril bölgedir",
+   "A": "Plevra steril bölgedir",
+   "B": "Kan steril bölgedir",
    "C": "Vücut boşluk sıvısıdır; floralı bölgeler arasında yoktur",
    "E": "İdrar steril bölgedir"
   },
@@ -1592,8 +1592,8 @@
   "p": 16,
   "hl": "Mikrobiyotada yoğun bulunan bakterilerin dağılımları",
   "x": {
-   "B": "Kolon pastasında Bacteroidetes en büyük iki dilimden biridir",
-   "C": "Kolonda 10¹²/g ile en yüksek yük vardır",
+   "B": "Kolonda 10¹²/g ile en yüksek yük vardır",
+   "C": "Kolon pastasında Bacteroidetes en büyük iki dilimden biridir",
    "D": "Flora prebiyotik fermentasyonuyla kısa zincirli yağ asidi üretir (slayt 10)",
    "E": "NF mo.ları konakları ile simbiyotik yaşar (slayt 10)"
   },
@@ -2142,9 +2142,9 @@
   "p": 20,
   "hl": "Cildin hiç bir bölgesi steril değil.",
   "x": {
-   "B": "Geçici de vardır",
+   "B": "Kalıcı da vardır",
    "C": "Kıvrım yerlerinde sınırlıdır",
-   "D": "Kalıcı da vardır",
+   "D": "Geçici de vardır",
    "E": "Ters"
   },
   "akilda": "DERİ: STERİL YER YOK|Cildin **hiçbir bölgesi steril değil** · **Kalıcı + geçici** flora · Kalıcı flora **kıvrım yerlerinde** sınırlı",
@@ -2718,8 +2718,8 @@
   "p": 27,
   "hl": "Tükürükte hem mikroplar için besleyici maddeler bulunur hem",
   "x": {
-   "B": "Antibakteriyel madde de vardır",
-   "C": "Slaytta verilmemiştir",
+   "B": "Slaytta verilmemiştir",
+   "C": "Antibakteriyel madde de vardır",
    "D": "Slaytta verilmemiştir",
    "E": "Besleyici madde de vardır"
   },
@@ -4468,10 +4468,10 @@
   "p": 47,
   "hl": "Koagülaz negatif stafilokoklar (KNS), Corynebacterium,",
   "x": {
-   "B": "Gram negatif basil örneğidir",
+   "B": "Sayılmıştır",
    "C": "Sayılmıştır",
    "D": "Sayılmıştır",
-   "E": "Sayılmıştır"
+   "E": "Gram negatif basil örneğidir"
   },
   "akilda": "MESANE STERİL, UÇLAR FLORALI|**İdrar kesesi steril** (kadın + erkek) · Dışa yakın idrar yolu: **KNS, Corynebacterium, Lactobacillus, Gram(−) basil (E. coli)** · **Gram(−)lar idrar yolu enfeksiyonu** yapabilir",
   "deck": "k1_mb_mikrobiyota1"
@@ -6193,8 +6193,8 @@
   "p": 45,
   "hl": "Flora ve obezite",
   "x": {
-   "A": "Şemada yaş yoktur",
-   "B": "Göreceli miktar gösterilmiştir",
+   "A": "Göreceli miktar gösterilmiştir",
+   "B": "Şemada yaş yoktur",
    "C": "Bacteroidetes daha yüksektir",
    "E": "Eşit değildir"
   },

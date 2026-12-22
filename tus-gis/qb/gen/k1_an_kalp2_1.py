@@ -16,7 +16,7 @@ F(46, "Apex cordis",
   "Slayta göre apex cordis hangi yapı tarafından oluşturulur?",
   ["Ventriculus sinister", "Ventriculus dexter", "Atrium sinistrum", "Atrium dextrum", "Auricula sinistra"],
   "**Apex cordis (ventriculus sinister tarafından oluşturulur).**",
-  ["Sol ventriküldür", "Sağ ventrikül margo acutus'u oluşturur", "Sol atrium tabanı oluşturur", "Sağ atrium sağ kenarı oluşturur"], None, K46)
+  ["Sol ventriküldür", "Sol atrium tabanı oluşturur", "Sağ atrium sağ kenarı oluşturur", "Sağ ventrikül margo acutus'u oluşturur"], None, K46)
 F(46, "Sol 5.interkostal aralıkta orta hattan 8",
   "Slayta göre apex cordis nerede bulunur?",
   ["Sol 5. interkostal aralıkta orta hattan 8 cm dışarıda",
@@ -40,12 +40,12 @@ F(50, "Basis cordis atrium",
    "Her iki atriumun eşit bölümleri tarafından oluşturulur",
    "Yalnızca auricula sinistra tarafından oluşturulur"],
   "**Basis cordis atrium sinistrum'un tümü ve atrium dextrum'un da küçük bir bölümü tarafından oluşturulur.**",
-  ["Sol atriumun tümüdür", "Taraflar ters verilmiştir", "Ventriküller tepeyi oluşturur", "Eşit değildir"], None, K46)
+  ["Taraflar ters verilmiştir", "Ventriküller tepeyi oluşturur", "Sol atriumun tümüdür", "Eşit değildir"], None, K46)
 F(51, "Kalbin tepesine apex cordis",
   "Slayta göre kalbin tepesine ne ad verilir?",
   ["Apex cordis", "Basis cordis", "Margo acutus", "Facies sternocostalis", "Incisura apicis cordis"],
   "**Kalbin tepesine apex cordis denir.**",
-  ["Apex cordis'tir", "Basis taban demektir", "Bu bir kenardır", "Bu bir yüzdür"], None, K46)
+  ["Basis taban demektir", "Apex cordis'tir", "Bu bir kenardır", "Bu bir yüzdür"], None, K46)
 F(51, "sol meme başının altında",
   "Slayta göre apex cordis hangi anatomik işaretin altında bulunur?",
   ["Sol meme başının altında", "Sağ meme başının altında", "Processus xiphoideus'un altında",
@@ -57,7 +57,7 @@ F(51, "Apex cordis sol",
   ["Sol akciğer ve plevra ile", "Sağ akciğer ve plevra ile", "Diaphragma ile",
    "Oesophagus ve aorta thoracica ile", "Yalnızca pericardium fibrosum ile"],
   "**Apex cordis sol akciğer ve plevra ile örtülmüştür.**",
-  ["Sol akciğer ve plevradır", "Sol taraftadır", "Diaphragma alt yüzle komşudur", "Bunlar arka komşuluktur"], None, K46)
+  ["Sol akciğer ve plevradır", "Diaphragma alt yüzle komşudur", "Sol taraftadır", "Bunlar arka komşuluktur"], None, K46)
 F(51, "Kalbin tabanına basis cordis",
   "Slayta göre basis cordis hangi yönlere doğru bakar?",
   ["Arkaya, sağa ve yukarı doğru", "Öne, sola ve aşağı doğru",
@@ -98,12 +98,12 @@ F(53, "keskin kenar (margo acutus)",
   "Slayta göre kalbin keskin kenarı (margo acutus) hangi yapı tarafından oluşturulur?",
   ["Ventriculus dexter", "Ventriculus sinister", "Atrium dextrum", "Atrium sinistrum", "Auricula sinistra"],
   "**Keskin kenar (margo acutus) ventriculus dexter tarafından oluşturulur.**",
-  ["Sağ ventriküldür", "Sol ventrikül künt kenarı oluşturur", "Sağ atrium sağ kenarı oluşturur", "Sol atrium üst kenarı oluşturur"], None, K49)
+  ["Sağ ventriküldür", "Sağ atrium sağ kenarı oluşturur", "Sol atrium üst kenarı oluşturur", "Sol ventrikül künt kenarı oluşturur"], None, K49)
 F(53, "künt kenar (margo optusus)",
   "Slayta göre kalbin künt kenarı (margo obtusus) hangi yapı tarafından oluşturulur?",
   ["Ventriculus sinister", "Ventriculus dexter", "Atrium sinistrum", "Atrium dextrum", "Auricula dextra"],
   "**Künt kenar (margo optusus) ventriculus sinister tarafından oluşturulur.**",
-  ["Sol ventriküldür", "Sağ ventrikül keskin kenarı oluşturur", "Sol atrium üst kenarı oluşturur", "Sağ atrium sağ kenarı oluşturur"], None, K49)
+  ["Sol ventriküldür", "Sol atrium üst kenarı oluşturur", "Sağ atrium sağ kenarı oluşturur", "Sağ ventrikül keskin kenarı oluşturur"], None, K49)
 F(51, "diaphragma ile komşu",
   "Slayta göre kalbin diaphragma ile komşu olan alt yüzüne ne ad verilir?",
   ["Facies diaphragmatica", "Facies sternocostalis", "Facies pulmonalis",
@@ -161,7 +161,7 @@ F(55, "incisura apicis cordis",
    "Sulcus terminalis'in iç yüzde yaptığı çıkıntı ile",
    "Anulus fibrosus'ların trigonum fibrosum ile birleşmesiyle"],
   "**Bu iki oluk apex cordisin sağında birleşerek incisura apicis cordis'i oluşturur.**",
-  ["Sağında birleşirler", "Sağında birleşirler", "Bu oluklar değildir", "Bu crista terminalis'tir"], None, K55)
+  ["Sağında birleşirler", "Sağında birleşirler", "Bu crista terminalis'tir", "Bu oluklar değildir"], None, K55)
 F(55, "fac.sternocostalis’te",
   "Slayta göre sulcus interventricularis anterior kalbin hangi yüzünde bulunur?",
   ["Facies sternocostalis", "Facies diaphragmatica", "Facies pulmonalis dextra",
@@ -197,7 +197,7 @@ F(56, "aşağıda kalan büyük",
   "Slayta göre facies pulmonalis sinister'in aşağıda kalan büyük bölümünü hangi yapı oluşturur?",
   ["Ventriculus sinister", "Atrium sinistrum", "Auricula sinistra", "Ventriculus dexter", "Atrium dextrum"],
   "**Facies pulmonalis sinister aşağıda kalan büyük bölümünü ise ventriculus sinister oluşturur.**",
-  ["Sol ventriküldür", "Sol atrium yukarıdaki küçük bölümdedir", "Auricula yukarıdadır", "Sağ taraf değildir"], None, K56)
+  ["Sol ventriküldür", "Auricula yukarıdadır", "Sağ taraf değildir", "Sol atrium yukarıdaki küçük bölümdedir"], None, K56)
 
 K58 = "KALP BOŞLUKLARI|**4 boşluk** · **Tepeye yakın**: ventriculus **dexter** + ventriculus **sinister** · **Tabana yakın**: atrium **dextrum** + atrium **sinistrum** · **Septum interventriculare**: pars **muscularis** + pars **membranacea** (burada açıklık kalırsa **VSD**) · **Septum interatriale**: iki atriumu ayırır"
 F(58, "Kalp",
@@ -213,7 +213,7 @@ F(58, "Bunların tepeye yakın",
    "Conus arteriosus ve sinus coronarius",
    "Sinus transversus ve sinus obliquus"],
   "**Bunların tepeye yakın olanlarına ventrikül (ventriculus dexter ve ventriculus sinister) denir.**",
-  ["Tepeye yakın olan ventriküldür", "Atrium tabana yakındır", "Bunlar atriumların çıkıntılarıdır", "Bunlar boşluk değildir"], None, K58)
+  ["Atrium tabana yakındır", "Tepeye yakın olan ventriküldür", "Bunlar atriumların çıkıntılarıdır", "Bunlar boşluk değildir"], None, K58)
 F(60, "Tabana yakın olanlarına atrium",
   "Slayta göre kalbin tabana yakın olan boşluklarına ne ad verilir?",
   ["Atrium (atrium dextrum ve atrium sinistrum)",
@@ -222,7 +222,7 @@ F(60, "Tabana yakın olanlarına atrium",
    "Conus arteriosus ve trabecula carnea",
    "Fossa ovalis ve limbus fossa ovalis"],
   "**Tabana yakın olanlarına atrium (atrium dextrum ve atrium sinistrum) denir.**",
-  ["Tabana yakın olan atriumdur", "Ventrikül tepeye yakındır", "Bunlar atriumların çıkıntılarıdır", "Bunlar boşluk değildir"], None, K58)
+  ["Ventrikül tepeye yakındır", "Tabana yakın olan atriumdur", "Bunlar atriumların çıkıntılarıdır", "Bunlar boşluk değildir"], None, K58)
 F(61, "İki",
   "Slayta göre iki ventrikülü birbirinden ayıran bölmeye ne ad verilir?",
   ["Septum interventriculare", "Septum interatriale", "Septum atrioventriculare",
@@ -333,7 +333,7 @@ F(67, "crista terminalis",
   ["Crista terminalis", "Crista supraventricularis", "Limbus fossa ovalis",
    "Trabecula septomarginalis", "Musculi pectinati"],
   "**Bu oluğun iç yüzde yapmış olduğu çıkıntıya crista terminalis denir.**",
-  ["Crista terminalis'tir", "Bu sağ ventrikülde iki ostium arasındadır", "Bu fossa ovalis kenarıdır", "Bu bir köprü yapıdır"], None, K65)
+  ["Crista terminalis'tir", "Bu fossa ovalis kenarıdır", "Bu sağ ventrikülde iki ostium arasındadır", "Bu bir köprü yapıdır"], None, K65)
 F(68, "cep şeklindeki",
   "Slayta göre atriumların öne doğru yaptıkları cep şeklindeki çıkıntılara ne ad verilir?",
   ["Auricula", "Conus arteriosus", "Sinus coronarius", "Fossa ovalis", "Trabecula carnea"],
@@ -346,7 +346,7 @@ F(70, "Ön tarafta sağ akciğerin",
   ["Sağ akciğerin mediastinal yüzünün ön kısmı ile", "Sol akciğerin mediastinal yüzünün ön kısmı ile",
    "Sol atrium ile", "V. pulmonalis dextra ile", "Truncus pulmonalis ve aorta ascendens ile"],
   "**Atrium dextrum komşulukları: Ön tarafta sağ akciğerin mediastinal yüzünün ön kısmı ile komşudur.**",
-  ["Sağ akciğerdir", "Sağ taraftadır", "Sol atrium arka-soldadır", "Bu arka-sağdadır"], None, K70)
+  ["Sağ akciğerdir", "Sol atrium arka-soldadır", "Sağ taraftadır", "Bu arka-sağdadır"], None, K70)
 F(70, "hilus pulmonis’in",
   "Slayta göre atrium dextrum dış tarafta ne ile komşudur?",
   ["Hilus pulmonis'in önünde kalan sağ akciğerin mediastinal yüzü ile",
@@ -360,20 +360,20 @@ F(70, "Arka-sol tarafta sol atrium",
   ["Sol atrium ile", "Sağ akciğer ile", "V. pulmonalis dextra ile",
    "Truncus pulmonalis ile", "Aorta ascendens ile"],
   "**Arka-sol tarafta sol atrium ile komşudur.**",
-  ["Sol atriumdur", "Sağ akciğer ön ve dış taraftadır", "Bu arka-sağdadır", "Bu iç taraftadır"], None, K70)
+  ["Sağ akciğer ön ve dış taraftadır", "Sol atriumdur", "Bu arka-sağdadır", "Bu iç taraftadır"], None, K70)
 F(70, "Arka-sağ tarafta v.pulmonalis",
   "Slayta göre atrium dextrum arka-sağ tarafta ne ile komşudur?",
   ["V. pulmonalis dextra ile", "V. pulmonalis sinistra ile", "Sol atrium ile",
    "Aorta ascendens ile", "V. cava inferior ile"],
   "**Arka-sağ tarafta v.pulmonalis dextra ile komşudur.**",
-  ["V. pulmonalis dextra'dır", "Sağ taraftadır", "Sol atrium arka-soldadır", "Bu iç taraftadır"], None, K70)
+  ["V. pulmonalis dextra'dır", "Sol atrium arka-soldadır", "Sağ taraftadır", "Bu iç taraftadır"], None, K70)
 F(70, "İç tarafta truncus pulmonalis",
   "Slayta göre atrium dextrum iç tarafta hangi yapılarla komşudur?",
   ["Truncus pulmonalis ve aorta ascendens ile", "V. cava superior ve v. cava inferior ile",
    "Sol atrium ve auricula sinistra ile", "Sağ akciğer ve pleura ile",
    "Oesophagus ve aorta thoracica ile"],
   "**İç tarafta truncus pulmonalis ve aorta asscendens ile konşudur.**",
-  ["Bu ikisidir", "Bunlar sağ atriuma açılır", "Sol atrium arka-soldadır", "Sağ akciğer ön ve dış taraftadır"], None, K70)
+  ["Bu ikisidir", "Sol atrium arka-soldadır", "Sağ akciğer ön ve dış taraftadır", "Bunlar sağ atriuma açılır"], None, K70)
 
 K74 = "ATRIUM DEXTRUM'A AÇILAN DAMARLAR|**1. V. cava superior** → ostium vena cava superioris · **2. V. cava inferior** → ostium vena cava inferioris, **rudimenter kapağı** var · **3. Sinus coronarius** → kalbin venöz kanının **%60**'ı, ostium sinus coronarius + **valvula sinus coronarii** · **4. Foramina venorum minimarum** → kalan **%40**, **v. cordis minima**'ların ağızları"
 F(74, "ostium vena cava superioris",
@@ -381,14 +381,14 @@ F(74, "ostium vena cava superioris",
   ["Ostium vena cava superioris", "Ostium vena cava inferioris", "Ostium sinus coronarius",
    "Foramina venorum minimarum", "Ostium atrioventriculare dextrum"],
   "**V.cava superior: Kalbe açılan deliğine ostium vena cava superioris denir.**",
-  ["Ostium vena cava superioris'tir", "Bu VCI'nin deliğidir", "Bu sinus coronarius'un deliğidir", "Bunlar en küçük venlerin ağızlarıdır"], None, K74)
+  ["Ostium vena cava superioris'tir", "Bu sinus coronarius'un deliğidir", "Bu VCI'nin deliğidir", "Bunlar en küçük venlerin ağızlarıdır"], None, K74)
 F(74, "Rudimenter kapağı vardır",
   "Slayta göre v. cava inferior'un kalbe açılan deliği için hangisi doğrudur?",
   ["Rudimenter kapağı vardır", "Hiç kapağı yoktur",
    "Üç adet semilunar kapağı vardır", "İki adet cuspisi vardır",
    "Musculi pectinati ile kapanır"],
   "**V.cava inferior: Kalbe açılan deliğine ostium vena cava inferioris denir. Rudimenter kapağı vardır.**",
-  ["Rudimenter kapağı vardır", "Kapağı vardır", "Semilunar kapaklar arter ağzındadır", "Cuspisler AV kapaklardadır"], None, K74)
+  ["Rudimenter kapağı vardır", "Semilunar kapaklar arter ağzındadır", "Kapağı vardır", "Cuspisler AV kapaklardadır"], None, K74)
 F(74, "venöz kanın yaklaşık %60’ını",
   "Slayta göre sinus coronarius kalbin venöz kanının yüzde kaçını sağ atriuma getirir?",
   ["%60", "%40", "%50", "%80", "%100"],
@@ -399,7 +399,7 @@ F(74, "valvula",
   ["Valvula sinus coronarii", "Valvula foraminis ovalis", "Valvula semilunaris anterior",
    "Valva atrioventricularis dextra", "Valvula venae cavae inferioris"],
   "**Atrium dextruma açılan deliğine ostium sinus coronarius ve bu deliğin ağzında bulunan kapakçığa valvula sinus coronarii denir.**",
-  ["Valvula sinus coronarii'dir", "Bu fossa ovalis ile ilgilidir", "Bu truncus pulmonalis ağzındadır", "Bu triküspit kapaktır"], None, K74)
+  ["Bu fossa ovalis ile ilgilidir", "Valvula sinus coronarii'dir", "Bu truncus pulmonalis ağzındadır", "Bu triküspit kapaktır"], None, K74)
 F(74, "Foramina venorum minimarum",
   "Slayta göre foramina venorum minimarum hangi venlerin ağızlarıdır ve ne kadar kan taşır?",
   ["V. cordis minima'ların ağızlarıdır; venöz kanın %40'ını taşır",
@@ -435,7 +435,7 @@ F(77, "ATRIAL SEPTAL DEFEKT",
    "Valvula sinus coronarii'nin yetersizliğidir; sinus venosus'un embriyolojik artığıdır",
    "Crista terminalis'in gelişmemesidir; sulcus terminalis'in embriyolojik artığıdır"],
   "**Bazen bu fossa ve limbus arasında bir açıklık kalır. Foramen ovalenin embriyolojik artığı olan bu açıklığa ASD denir.**",
-  ["Fossa-limbus arası ve foramen ovaledir", "Pars membranacea VSD'dir", "Foramen ovale artığıdır", "Slaytta yoktur"], None, K77)
+  ["Pars membranacea VSD'dir", "Fossa-limbus arası ve foramen ovaledir", "Foramen ovale artığıdır", "Slaytta yoktur"], None, K77)
 
 K78 = "VENTRICULUS DEXTER|**Ön-üst yüzü konveks**, facies sternocostalis'in büyük bölümünü oluşturur · ön yüzü **pericardium aracılığıyla** göğüs ön duvarı ile örtülü · sol yukarıda küçük bölüm **sol plevra + sol akciğer ön kenarı** ile komşu · **alt yüzü düz**, **diafragma** ile komşu · **Sol üst** bölümünde huni şeklindeki yer **conus arteriosus** · **Duvar: 3-4 mm** (sol ventrikül 3 misli = **12 mm**)"
 F(78, "Ön-üst yüzü konvekstir",
@@ -449,14 +449,14 @@ F(78, "Ön yüzü pericardium aracılığı ile",
    "Doğrudan diaphragma ile", "Pleura aracılığı ile oesophagus ile",
    "Doğrudan sağ atrium ile"],
   "**Ön yüzü pericardium aracılığı ile göğüs ön duvarıyla örtülüdür.**",
-  ["Göğüs ön duvarıdır", "Sol akciğer sol yukarıdaki küçük bölümle komşudur", "Diaphragma alt yüzle komşudur", "Slaytta yoktur"], None, K78)
+  ["Göğüs ön duvarıdır", "Diaphragma alt yüzle komşudur", "Sol akciğer sol yukarıdaki küçük bölümle komşudur", "Slaytta yoktur"], None, K78)
 F(78, "Sol yukarıda kalan küçük bir",
   "Slayta göre ventriculus dexter'in sol yukarıda kalan küçük bölümü ne ile komşudur?",
   ["Sol plevra ve sol akciğerin ön kenarı ile", "Sağ plevra ve sağ akciğerin ön kenarı ile",
    "Diaphragma ve karaciğer ile", "Oesophagus ve aorta thoracica ile",
    "Sol atrium ve auricula sinistra ile"],
   "**Sol yukarıda kalan küçük bir bölümü sol plevra ve sol akciğerin ön kenarı ile komşudur.**",
-  ["Sol plevra ve sol akciğerdir", "Sol taraftadır", "Diaphragma alt yüzle komşudur", "Bunlar arka komşuluktur"], None, K78)
+  ["Sol plevra ve sol akciğerdir", "Diaphragma alt yüzle komşudur", "Sol taraftadır", "Bunlar arka komşuluktur"], None, K78)
 F(78, "Alt yüzü düz",
   "Slayta göre ventriculus dexter'in alt yüzü nasıldır ve ne ile komşudur?",
   ["Düzdür ve diafragma ile komşudur", "Konvekstir ve diafragma ile komşudur",
@@ -564,14 +564,14 @@ F(89, "diastolde kapanır",
   ["Diastolde", "Sistolde", "Hem sistol hem diastolde",
    "Yalnızca derin inspiryumda", "Yalnızca ekspiryumda"],
   "**Delik 3 cm çapında olup diastolde kapanır.**",
-  ["Diastolde kapanır", "Sistolde AV kapaklar kapanır", "Slaytta diastol denir", "Slaytta diastol denir"], None, K89)
+  ["Sistolde AV kapaklar kapanır", "Diastolde kapanır", "Slaytta diastol denir", "Slaytta diastol denir"], None, K89)
 F(89, "3 adettir",
   "Slayta göre ostium trunci pulmonalis'te kaç adet valvula semilunaris bulunur ve bunlar hangileridir?",
   ["3 adet: anterior, dextra, sinistra", "2 adet: anterior ve posterior",
    "3 adet: anterior, posterior, septalis", "4 adet: anterior, posterior, dextra, sinistra",
    "2 adet: dextra ve sinistra"],
   "**Bu delikte valvula semilunaris'ler bulunur. 3 adettir: 1. Valvula semilunaris ant. 2. Valvula semilunaris dext. 3. Valvula semilunaris sinist.**",
-  ["3 adettir", "İki cuspis mitral kapaktadır", "Septalis papiller kastır", "Slaytta 3 denir"], None, K89)
+  ["3 adettir", "Septalis papiller kastır", "İki cuspis mitral kapaktadır", "Slaytta 3 denir"], None, K89)
 
 K90 = "VENTRICULUS DEXTER İÇ YAPISI|**Atrium**: m. pectinati — **ventrikül**: **trabecula carnea** · **3 papiller kas**: m. papillaris **anterior, posterior, septalis** · **Chorda tendinea**: papiller kaslardan başlar, **cuspis**lere tutunur · **Trabecula septomarginalis (moderatör bant)** içinde iletim yollarından **crus dextrum** lifleri geçer"
 F(90, "Atriumlarda m.pectinati",
@@ -594,7 +594,7 @@ F(90, "3 tane papiller kas vardır",
    "4 tane: m. papillaris anterior, posterior, septalis ve marginalis",
    "2 tane: m. papillaris septalis ve lateralis"],
   "**3 tane papiller kas vardır. (M.papillaris anterior ve posterior, septalis).**",
-  ["3 tanedir", "İki papiller kas sol ventriküldedir", "Lateralis slaytta yoktur", "Slaytta 3 denir"], None, K90)
+  ["3 tanedir", "İki papiller kas sol ventriküldedir", "Slaytta 3 denir", "Lateralis slaytta yoktur"], None, K90)
 F(90, "Chorda tendinea’lar papiller",
   "Slayta göre chorda tendinea'lar nereden başlar ve nereye tutunur?",
   ["Papiller kaslardan başlar, cuspislere tutunur",
@@ -667,7 +667,7 @@ F(96, "duvar kalınlığı sağ",
    "Sağ ventrikül ile aynı, 3-4 mm", "Sağ ventrikülden 4 kat daha fazla, 14-16 mm",
    "Sağ ventrikülün yarısı kadar, 2 mm"],
   "**Duvar kalınlığı sağ ventrikülde 3 kat daha fazladır (8-12 mm).**",
-  ["3 kat ve 8-12 mm'dir", "Slaytta 3 kat denir", "Sağ ventrikül 3-4 mm'dir", "Slaytta 3 kat denir"], None, K96)
+  ["3 kat ve 8-12 mm'dir", "Sağ ventrikül 3-4 mm'dir", "Slaytta 3 kat denir", "Slaytta 3 kat denir"], None, K96)
 F(96, "Sol akciğerin facies",
   "Slayta göre ventriculus sinister ne ile komşudur ve arada hangi yapılar bulunur?",
   ["Sol akciğerin facies mediastinalis'i ile; arada plevra, pericardium ve sol n. phrenicus bulunur",
@@ -707,14 +707,14 @@ F(100, "İki adet m.papillaris bulunur",
    "Üç adet: m. papillaris anterior, posterior ve lateralis",
    "Dört adet: m. papillaris anterior, posterior, septalis ve marginalis"],
   "**İki adet m.papillaris bulunur (m.papillaris anterior ve posterior).**",
-  ["İki adettir", "Üç papiller kas sağ ventriküldedir", "Septalis sağ ventriküldedir", "Slaytta iki denir"], None, K100)
+  ["İki adettir", "Üç papiller kas sağ ventriküldedir", "Slaytta iki denir", "Septalis sağ ventriküldedir"], None, K100)
 F(100, "Ostium aorta",
   "Slayta göre ostium aorta'da hangi kapak ve kaç kapakçık bulunur?",
   ["Valva aorta; 3 adet semilunar kapakçık", "Valva aorta; 2 adet semilunar kapakçık",
    "Valva mitralis; 2 adet cuspis", "Valva trunci pulmonalis; 3 adet semilunar kapakçık",
    "Valva atrioventricularis sinistra; 3 adet cuspis"],
   "**Ostium aorta: bu delikte valva aorta adı verilen 3 adet semilunar kapakçık bulunur.**",
-  ["Valva aorta ve 3 kapakçıktır", "Sayı üçtür", "İki cuspis mitral kapaktadır", "Bu truncus pulmonalis ağzındadır"], None, K100)
+  ["Valva aorta ve 3 kapakçıktır", "Sayı üçtür", "Bu truncus pulmonalis ağzındadır", "İki cuspis mitral kapaktadır"], None, K100)
 F(104, "iki parçalı bir kapak",
   "Slayta göre sol atrium ile sol ventrikül arasındaki delikte hangi kapak bulunur?",
   ["İki parçalı valva atrioventriculare sinistra (biküspit: mitral kapak)",

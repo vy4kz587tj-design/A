@@ -384,7 +384,7 @@ F(13, "Sığır vebası virüsü",
    "Kuduz virüsü – heterolog enfeksiyon", "Treponema pallidum – homolog enfeksiyon",
    "Mycobacterium tuberculosis – heterolog enfeksiyon"],
   "**Kızamık virüsü – insanda kızamık** slaytta HOMOLOG enfeksiyon örneğidir.",
-  ["Doğru: yalnız sığırda veba", "Doğru: köpek ve insan", "Doğru: yalnız insanda sifiliz", "Doğru: insan ve sığır"], None, K13)
+  ["Doğru: insan ve sığır", "Doğru: yalnız sığırda veba", "Doğru: köpek ve insan", "Doğru: yalnız insanda sifiliz"], None, K13)
 
 K14 = "ÖZGÜL = SADIK, ÖZGÜL OLMAYAN = BUKALEMUN|**Özgül** (daima aynı hastalık): **S. typhi, B. anthracis, kızamık**. **Özgül olmayan** (giriş kapısı + organ + konak durumuna göre değişir): **Stafilokok, Streptokok, Haemophilus, Covid-19** → kod '**SSHC**'."
 F(14, "Özgül etken: Daima aynı tip hastalığı oluşturan etken.",
@@ -553,9 +553,6 @@ F(18, "Fırsatçı patojen (Potansiyel patojen = Opportunist): Normalde",
   "Bir mikroorganizmanın “konağın bağışıklığı baskılandığı zaman hastalık yapabilme yeteneğine” ne denir?",
   ["Virulans", "Patojenlik", "Oportunistik", "Saprofitik", "Toksijenik"],
   "**Fırsatçı patojen (Potansiyel patojen = Opportunist): Normalde ... immün sistemi iyi çalışan kişide hastalık oluşturamayan fakat savunma mekanizmasında herhangi bir yetersizlik nedeniyle ... hastalık oluşturan mikroorganizma.**",
-  ["Virülans enfeksiyon dozu ile ters ilişkili genel hastalık yapma gücüdür; bağışıklık baskılanmasına özgü değildir",
-   "Patojenlik genel hastalık yapabilme özelliğidir",
-   "Saprofit konaksız, hazır organik besinle beslenir",
-   "Toksijenite toksin üretimidir"],
+  ["Patojenlik genel hastalık yapabilme özelliğidir", "Virülans enfeksiyon dozu ile ters ilişkili genel hastalık yapma gücüdür; bağışıklık baskılanmasına özgü değildir", "Saprofit konaksız, hazır organik besinle beslenir", "Toksijenite toksin üretimidir"],
   "Tuzak: 'Hastalık yapabilme yeteneği' kalıbına takılıp patojenlik/virülans seçmek; anahtar kelime 'bağışıklık baskılandığında'.",
   K18, a="C", tag="fakulte", src="Arel Dönem II Kurul 1 (15.10.2021), S70", shuf=False)

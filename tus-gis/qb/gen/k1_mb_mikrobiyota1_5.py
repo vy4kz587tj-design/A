@@ -185,7 +185,7 @@ F(45, T45,
   "Slayttaki 'Flora ve obezite' şemasına göre Firmicutes/Bacteroidetes oranı hangi durumda daha yüksektir?",
   ["Obez bireylerde", "Zayıf (lean) bireylerde", "İkisinde eşittir", "Şemada oran gösterilmemiştir", "Yalnız çocuklarda"],
   "**Şema – Obese: Firmicute yüksek, Bacteroidetes çok düşük; Lean: Bacteroidetes daha yüksek.**",
-  ["Bacteroidetes daha yüksektir", "Eşit değildir", "Göreceli miktar gösterilmiştir", "Şemada yaş yoktur"], None, K45)
+  ["Bacteroidetes daha yüksektir", "Eşit değildir", "Şemada yaş yoktur", "Göreceli miktar gösterilmiştir"], None, K45)
 F(32, "(S.sanguis, S.mutans, S.sobrinus ve S.mitis) yapışarak çoğalabilir.",
   "Slayta göre hem diş yüzeyindeki glikoprotein tabakaya yapışabilen hem de diş çürümelerinde rol alan türler hangileridir?",
   ["S. mutans ve S. sobrinus", "S. sanguis ve S. mitis", "Fusobacterium ve spiroketler", "S. sanguis ve Fusobacterium", "S. mitis ve spiroketler"],

@@ -63,14 +63,14 @@ F(108, "Semilunar kapaklar ise pulmoner",
    "Koroner arterlerdeki kanın aortaya geri dönmesini önlemek",
    "Sinus coronarius'taki kanın kalp venlerine geri dönmesini önlemek"],
   "**Semilunar kapaklar ise pulmoner arter ve aortadaki kanın ventriküllere geri dönmesini önler.**",
-  ["Ventriküle geri dönüşü önler", "Bu valvula sinus coronarii ile ilgilidir", "Bu AV kapakların görevidir", "Slaytta yoktur"], None, K108)
+  ["Ventriküle geri dönüşü önler", "Bu AV kapakların görevidir", "Slaytta yoktur", "Bu valvula sinus coronarii ile ilgilidir"], None, K108)
 F(108, "daha kalın ve daha güçlüdür",
   "Slayta göre hangi semilunar kapak daha kalın ve daha güçlüdür?",
   ["Sol taraftaki aortik semilunar kapak", "Sağ taraftaki pulmoner semilunar kapak",
    "Her iki kapak da eşit kalınlıktadır", "Mitral kapağın anterior cuspisi",
    "Triküspit kapağın septal cuspisi"],
   "**Sol taraftaki aortik semilunar kapak daha kalın ve daha güçlüdür.**",
-  ["Aortik olandır", "Pulmoner olan daha incedir", "Eşit değildir", "Bu bir AV kapaktır"], None, K108)
+  ["Pulmoner olan daha incedir", "Aortik olandır", "Eşit değildir", "Bu bir AV kapaktır"], None, K108)
 F(108, "Sağ semilunar kapak ise pulmoner arter",
   "Slayta göre sağ semilunar kapak nerededir ve hangi adı alır?",
   ["Pulmoner arter ile sağ ventrikül arasındadır ve pulmoner semilunar kapak adını alır",
@@ -100,7 +100,7 @@ F(109, "Bunlar chorda tendinea içermez",
    "Papiller kaslara bağlanırlar", "Musculi pectinati içerirler",
    "Trabecula carnea ile desteklenirler"],
   "**Bunlar chorda tendinea içermez.**",
-  ["İçermezler", "İçermezler", "Papiller kaslar AV kapaklara bağlanır", "Bunlar atriumlardadır"], None, K108)
+  ["İçermezler", "Papiller kaslar AV kapaklara bağlanır", "İçermezler", "Bunlar atriumlardadır"], None, K108)
 
 K112 = "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**"
 F(112, "Bir kalp siklusu 0.83 sn",
@@ -193,7 +193,7 @@ F(117, "karın ve alt tarafın kirli kanını",
   ["Karın ve alt tarafın", "Baş, boyun ve üst tarafın",
    "Göğüs ve üst tarafın", "Yalnızca kalbin", "Yalnızca akciğerlerin"],
   "**Karın ve alt tarafın kirli kanını toplayan v. cava inferior açılır.**",
-  ["Karın ve alt taraftır", "Burası VCS'nin alanıdır", "Göğüs VCS'nin alanıdır", "Burası sinus coronarius'un alanıdır"], None, K117)
+  ["Karın ve alt taraftır", "Göğüs VCS'nin alanıdır", "Burası VCS'nin alanıdır", "Burası sinus coronarius'un alanıdır"], None, K117)
 F(117, "kalbin kirli kanını toplayan sinus",
   "Slayta göre kalbin kendi kirli kanını toplayarak sağ atriuma açılan yapı hangisidir?",
   ["Sinus coronarius", "V. cava superior", "V. cava inferior", "V. azygos", "V. pulmonalis dextra"],
@@ -203,7 +203,7 @@ F(118, "Sağ ventrikülden akciğerlere kirli kan",
   "Slayta göre sağ ventrikülden akciğerlere kirli kan götüren damar hangisidir?",
   ["Truncus pulmonalis", "Aorta", "V. pulmonalis", "V. cava superior", "Sinus coronarius"],
   "**Sağ ventrikülden akciğerlere kirli kan götüren truncus pulmonalis çıkar.**",
-  ["Truncus pulmonalis'tir", "Aorta sol ventrikülden çıkar", "Bu sol atriuma açılır", "Bu sağ atriuma açılır"], None, K117)
+  ["Aorta sol ventrikülden çıkar", "Truncus pulmonalis'tir", "Bu sol atriuma açılır", "Bu sağ atriuma açılır"], None, K117)
 F(118, "Sol atriuma akciğerlerden temiz kan",
   "Slayta göre sol atriuma akciğerlerden temiz kan getiren damarlar hangileridir ve kaç tanedir?",
   ["4 adet v. pulmonalis", "2 adet v. pulmonalis", "4 adet a. pulmonalis",
@@ -223,7 +223,7 @@ F(119, "Küçük ve büyük dolaşım",
    "Hücreler arasında kalan sıvının lenf kapillerlerince alınıp lenf düğümlerinden geçtikten sonra venlere dökülmesidir",
    "V. cava superior ile gelen kirli kanın foramen ovale aracılığıyla sağ atriumdan sol atriuma geçmesidir"],
   "**Küçük dolaşım: Sağ ventrikülden çıkan truncus pulmonalis aracılığı ile kirli kanın akciğerlere gidip orada temizlendikten sonra v. pulmonalisler aracılığı ile sol atriuma gelmesine küçük dolaşım denir.**",
-  ["Bu küçük dolaşımdır", "Bu büyük dolaşımdır", "Bu koroner dolaşımdır", "Bu lenf dolaşımıdır"], None, K117)
+  ["Bu küçük dolaşımdır", "Bu koroner dolaşımdır", "Bu büyük dolaşımdır", "Bu lenf dolaşımıdır"], None, K117)
 
 K144 = "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**"
 F(144, "otonom sinir sistemi tarafından kontrol",
@@ -256,7 +256,7 @@ F(144, "bütün sinirlerden arındırılsa",
    "Yalnızca atriumları çalışır, ventrikülleri durur",
    "Yalnızca sol kalbi çalışır, sağ kalbi durur"],
   "**Kalp kendisine gelen bütün sinirlerden arındırılsa bile bu özelliği sayesinde çalışır fakat vücudun ihtiyacını karşılayamaz.**",
-  ["Çalışır ama yetmez", "Durmaz, çalışır", "İhtiyacı karşılayamaz", "Slaytta yoktur"], None, K144)
+  ["Çalışır ama yetmez", "İhtiyacı karşılayamaz", "Durmaz, çalışır", "Slaytta yoktur"], None, K144)
 F(144, "Kalpte uyartı oluşturan iki düğüm",
   "Slayta göre kalpte uyartı oluşturan iki düğüm hangileridir?",
   ["Nodus sinoatrialis ve nodus atrioventricularis",
@@ -315,7 +315,7 @@ F(146, "fasciculus atrioventricularis",
    "Chorda tendinea; papiller kaslara ulaşır",
    "Trabecula septomarginalis; crista supraventricularis'e ulaşır"],
   "**Buradan başlayan lifler (fasciculus atrioventricularis: His huzmesi) septum interventriculere'ye ulaşır.**",
-  ["His huzmesi ve interventriküler septumdur", "İnteratriyal septum düğümün bulunduğu yerdir", "Crus dextrum His demetinin bacağıdır", "Bunlar kapakçıklara gider"], None, K146)
+  ["His huzmesi ve interventriküler septumdur", "Crus dextrum His demetinin bacağıdır", "İnteratriyal septum düğümün bulunduğu yerdir", "Bunlar kapakçıklara gider"], None, K146)
 F(146, "crus",
   "Slayta göre septum interventriculare'de His huzmesi hangi iki bacağa ayrılır?",
   ["Crus dextrum ve crus sinistrum", "Crus anterius ve crus posterius",
@@ -361,7 +361,7 @@ F(150, "aortun başlangıç",
    "A. thoracica interna'dan; a. pericardiacophrenica ve a. musculophrenica",
    "Aorta thoracica'dan; aa. bronchiales ve aa. oesophageales"],
   "**Kalp aortun başlangıç kısmından çıkan koroner arterler (a. coronaria dextra ve a. coronaria sinistra) tarafından beslenir.**",
-  ["Aortun başlangıcıdır", "Başlangıç kısmıdır, arcus değil", "Bunlar akciğere gider", "Bunlar pericardium'u besler"], None, K150)
+  ["Başlangıç kısmıdır, arcus değil", "Aortun başlangıcıdır", "Bunlar akciğere gider", "Bunlar pericardium'u besler"], None, K150)
 
 K151 = "A. CORONARIA DEXTRA|**Başlangıç**: aortun **sağ sinus aorta**'sından (sağ kapakçığında) · **Seyir**: **truncus pulmonalis ile auricula dextra arasında**, sulcus coronarius içinde sağa doğru → **sulcus interventricularis posterior** → **r. interventricularis posterior (PDA)** olarak kalbin tepesine kadar · **Dalları**: r. marginalis dexter, r. nodi sinoatrialis, rr. atriales, r. nodi atrioventricularis, r. coni arteriosi"
 F(151, "sağ sinus aorta",
@@ -372,26 +372,26 @@ F(151, "sağ sinus aorta",
    "Aorta thoracica'nın ilk dalı olarak",
    "Truncus brachiocephalicus'un dalı olarak"],
   "**A. coronaria dextra: Aortun başlangıç kısmından (aortun sağ kapakçığında bulunan sağ sinus aorta) doğar.**",
-  ["Sağ sinus aortadır", "Sol sinus sol koroneri verir", "Arcus değil başlangıçtır", "Slaytta yoktur"], None, K151)
+  ["Sağ sinus aortadır", "Arcus değil başlangıçtır", "Sol sinus sol koroneri verir", "Slaytta yoktur"], None, K151)
 F(151, "Truncus pulmonalis ve auricula dextra",
   "Slayta göre a. coronaria dextra hangi yapılar arasında seyreder?",
   ["Truncus pulmonalis ve auricula dextra arasında", "Aorta ascendens ve auricula sinistra arasında",
    "V. cava superior ve aorta ascendens arasında", "Truncus pulmonalis ve v. cava superior arasında",
    "Oesophagus ve aorta thoracica arasında"],
   "**Truncus pulmonalis ve auricula dextra arasında sulcus coronarius içerisinde sağa doğru ilerler.**",
-  ["Bu ikisi arasıdır", "Auricula sinistra sol koronerle ilgilidir", "Slaytta yoktur", "Slaytta yoktur"], None, K151)
+  ["Auricula sinistra sol koronerle ilgilidir", "Bu ikisi arasıdır", "Slaytta yoktur", "Slaytta yoktur"], None, K151)
 F(151, "r. interventricularis",
   "Slayta göre a. coronaria dextra sulcus interventricularis posterior'da hangi dal olarak devam eder?",
   ["R. interventricularis posterior (PDA)", "R. interventricularis anterior (LAD)",
    "R. circumflexus", "R. marginalis sinister", "R. atrialis intermedius"],
   "**Bu olukta r. interventricularis posterior (PDA) olarak kalbin tepesine kadar uzanır.**",
-  ["Posteriordur (PDA)", "Anterior sol koronerin dalıdır", "Bu sol koronerin dalıdır", "Bu sol koronerin dalıdır"], None, K151)
+  ["Anterior sol koronerin dalıdır", "Posteriordur (PDA)", "Bu sol koronerin dalıdır", "Bu sol koronerin dalıdır"], None, K151)
 F(151, "r.marginalis dexter",
   "Slayta göre a. coronaria dextra'nın dalları arasında hangisi yer alır?",
   ["R. marginalis dexter", "R. marginalis sinister", "R. circumflexus",
    "R. interventricularis anterior", "R. atrialis intermedius"],
   "**Dalları: r.marginalis dexter, r.nodi sinoatrialis, rr.atriales, r. nodi atrioventricularis, r.coni arteriosi.**",
-  ["Marginalis dexter sağındır", "Marginalis sinister sol koronerin dalıdır", "Circumflexus sol koronerin dalıdır", "LAD sol koronerin dalıdır"], None, K151)
+  ["Marginalis sinister sol koronerin dalıdır", "Circumflexus sol koronerin dalıdır", "Marginalis dexter sağındır", "LAD sol koronerin dalıdır"], None, K151)
 
 K152 = "A. CORONARIA DEXTRA'nın BESLEDİĞİ ALANLAR|**Atrium dextrum** · **ventriculus dexter'in büyük bölümü** · ventriculus sinister'in **bir kısmı** · septum interventriculare'nin **bir kısmı** · **nodus sinuatrialis (%60)** · **nodus atrioventricularis (%80)**"
 F(152, "Nodus sinuatrialis",
@@ -412,7 +412,7 @@ F(152, "Ventriculus dexterin büyük",
    "Yalnızca ventriculus sinister'in tamamını",
    "Her iki ventrikülün yalnızca apeks bölgesini"],
   "**A. coronaria dextra'nın beslediği alanlar: Ventriculus dexterin büyük bölümü, Ventriculus sinister'in bir kısmı.**",
-  ["Sağın büyük bölümüdür", "Bu sol koronerin alanıdır", "Sol ventrikülün de bir kısmını besler", "Sağın büyük bölümünü besler"], None, K152)
+  ["Sağın büyük bölümüdür", "Bu sol koronerin alanıdır", "Sağın büyük bölümünü besler", "Sol ventrikülün de bir kısmını besler"], None, K152)
 F(152, "Atrium dextrum",
   "Slayta göre a. coronaria dextra hangi atriumu besler?",
   ["Atrium dextrum", "Atrium sinistrum", "Her iki atriumu da",
@@ -434,7 +434,7 @@ F(153, "Auricula sinistra’nın altında",
    "Truncus pulmonalis'in arkasında", "V. cava superior'un önünde",
    "Sinus coronarius'un içinde"],
   "**Auricula sinistra'nın altında biraz ilerler ve iki ana dala ayrılır.**",
-  ["Auricula sinistra altıdır", "Auricula dextra sağ koronerle ilgilidir", "Burası sinus transversus'tur", "Burası sinus transversus'tur"], None, K153)
+  ["Auricula dextra sağ koronerle ilgilidir", "Auricula sinistra altıdır", "Burası sinus transversus'tur", "Burası sinus transversus'tur"], None, K153)
 F(153, "R. interventricularis anterior, sulcus",
   "Slayta göre r. interventricularis anterior (LAD) nerede ve nereye kadar ilerler?",
   ["Sulcus interventricularis anterior içerisinde kalbin tepesine kadar",
@@ -461,13 +461,13 @@ F(154, "r.lateralis",
    "R. nodi atrioventricularis, r. coni arteriosi, r. posterior ventriculi sinistri",
    "R. sinuatrialis, r. circumflexus, r. interventricularis posterior"],
   "**r. interventricularis anterior (LAD) dalları: r.coni arteriosi, r.lateralis (diagonal dal), rr.interventricularis septales.**",
-  ["Bunlar LAD dallarıdır", "Bunlar r. circumflexus dallarıdır", "Bunlar sağ koroner dallarıdır", "Bunlar karışık verilmiştir"], None, K153)
+  ["Bunlar LAD dallarıdır", "Bunlar sağ koroner dallarıdır", "Bunlar karışık verilmiştir", "Bunlar r. circumflexus dallarıdır"], None, K153)
 F(154, "r.marginalis sinister",
   "Slayta göre r. circumflexus'un dalları arasında hangisi yer alır?",
   ["R. marginalis sinister", "R. marginalis dexter", "R. lateralis (diagonal dal)",
    "Rr. interventricularis septales", "R. nodi atrioventricularis"],
   "**r. circumflexus dalları: rr.atrioventriculares, r.marginalis sinister, r.atrialis intermedius, r.posterior ventriculi sinistri, r.sinuatrialis.**",
-  ["Marginalis sinister soldur", "Marginalis dexter sağ koronerin dalıdır", "Bu LAD'nin dalıdır", "Bu LAD'nin dalıdır"], None, K153)
+  ["Marginalis dexter sağ koronerin dalıdır", "Marginalis sinister soldur", "Bu LAD'nin dalıdır", "Bu LAD'nin dalıdır"], None, K153)
 
 K155 = "A. CORONARIA SINISTRA'nın BESLEDİĞİ ALANLAR|**Atrium sinistrum** · **ventriculus sinister'in büyük bölümü** · ventriculus dexter'in **bir kısmı** · **AV demet ve His demeti** (kalbin ileti sistemi) · **nodus sinuatrialis (%40)**"
 F(155, "AV demet ve his",
@@ -489,7 +489,7 @@ F(155, "Ventriculus sinisterin büyük",
    "Yalnızca ventriculus dexter'in tamamını",
    "Her iki ventrikülün yalnızca taban bölgesini"],
   "**A. coronaria sinistra'nın beslediği alanlar: Ventriculus sinisterin büyük bölümü, Ventriculus dexter'in bir kısmı.**",
-  ["Solun büyük bölümüdür", "Bu sağ koronerin alanıdır", "Sağ ventrikülün de bir kısmını besler", "Solun büyük bölümünü besler"], None, K155)
+  ["Solun büyük bölümüdür", "Bu sağ koronerin alanıdır", "Solun büyük bölümünü besler", "Sağ ventrikülün de bir kısmını besler"], None, K155)
 F(155, "Atrium sinistrum",
   "Slayta göre a. coronaria sinistra hangi atriumu besler?",
   ["Atrium sinistrum", "Atrium dextrum", "Her iki atriumu da",
@@ -578,19 +578,19 @@ F(161, "v. cordis magna",
   ["V. cordis magna", "V. cordis parva", "V. cordis media",
    "V. cordis minima", "Sinus coronarius"],
   "**V. interventricularis anterior (v. cordis magna).**",
-  ["V. cordis magna'dır", "Parva sağ koroner vendir", "Media arka interventriküler vendir", "Minima en küçük venlerdir"], None, K161)
+  ["Parva sağ koroner vendir", "Media arka interventriküler vendir", "Minima en küçük venlerdir", "V. cordis magna'dır"], None, K161)
 F(161, "v. cordis parva",
   "Slayta göre v. coronaria dextra'nın diğer adı nedir?",
   ["V. cordis parva", "V. cordis magna", "V. cordis media",
    "V. cordis minima", "V. marginalis dextra"],
   "**V. coronaria dextra (v. cordis parva).**",
-  ["V. cordis parva'dır", "Magna ön interventriküler vendir", "Media arka interventriküler vendir", "Minima en küçük venlerdir"], None, K161)
+  ["Magna ön interventriküler vendir", "Media arka interventriküler vendir", "Minima en küçük venlerdir", "V. cordis parva'dır"], None, K161)
 F(161, "v. cordis media",
   "Slayta göre v. interventricularis posterior'un diğer adı nedir?",
   ["V. cordis media", "V. cordis magna", "V. cordis parva",
    "V. cordis minima", "Sinus coronarius"],
   "**V. interventricularis posterior (v. cordis media) adını alır.**",
-  ["V. cordis media'dır", "Magna ön interventriküler vendir", "Parva sağ koroner vendir", "Minima en küçük venlerdir"], None, K161)
+  ["Magna ön interventriküler vendir", "Parva sağ koroner vendir", "Minima en küçük venlerdir", "V. cordis media'dır"], None, K161)
 
 K162 = "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven"
 F(162, "Bu venlerin büyük kısmı sinus coronarius",
@@ -632,7 +632,7 @@ F(163, "v. coronaria sinistra olarak devam",
    "V. cordis minima olarak devam eder ve kalp boşluklarına açılır",
    "V. azygos olarak devam eder ve v. cava superior'a açılır"],
   "**Sulcus coronarius'a geldiğinde v. coronaria sinistra olarak devam eder ve sinus coronarius'a açılır.**",
-  ["V. coronaria sinistra'dır", "Dextra sağ taraftadır", "Media arka oluktadır", "Minimae doğrudan boşluklara açılır"], None, K162)
+  ["Dextra sağ taraftadır", "Media arka oluktadır", "V. coronaria sinistra'dır", "Minimae doğrudan boşluklara açılır"], None, K162)
 F(163, "Sulcus coronarius’un sağ tarafında",
   "Slayta göre v. coronaria dextra (v. cordis parva) nerede uzanır ve nereye açılır?",
   ["Sulcus coronarius'un sağ tarafında uzanarak sinus coronarius'a açılır",
@@ -666,7 +666,7 @@ F(165, "üst 5 torakal",
    "Alt 5 torakal medulla spinalis segmentlerinden", "Üst 2 lumbal medulla spinalis segmentlerinden",
    "Sakral medulla spinalis segmentlerinden"],
   "**Sempatikleri truncus sympathicus (presinaptik lifler üst 5 torakal medulla spinalis segmentlerinden).**",
-  ["Üst 5 torakaldir", "Servikal değil torakaldir", "Üst torakaldir", "Slaytta yoktur"], None, K165)
+  ["Servikal değil torakaldir", "Üst 5 torakaldir", "Üst torakaldir", "Slaytta yoktur"], None, K165)
 F(165, "paravertebral ganglionlardan",
   "Slayta göre kalbe gelen sempatik postsinaptik lifler nereden çıkar?",
   ["Servikal ve üst torakal paravertebral ganglionlardan",
@@ -689,7 +689,7 @@ F(165, "Kalp atım hızı yavaşlar",
    "N. vagus ile gelir; kalp atım hızı artar", "N. phrenicus ile gelir; kalp atım hızı yavaşlar",
    "Plexus cardiacus ile gelir; kalp atım hızı artar"],
   "**Parasempatik (N.Vagus): Kalp atım hızı yavaşlar.**",
-  ["N. vagus ve yavaşlamadır", "Bu sempatik liflerin yoludur", "Artıran sempatiktir", "N. phrenicus perikardın siniridir"], None, K165)
+  ["N. vagus ve yavaşlamadır", "Bu sempatik liflerin yoludur", "N. phrenicus perikardın siniridir", "Artıran sempatiktir"], None, K165)
 
 K166 = "KALBİN YANSIYAN AĞRISI|**Yer**: **sol üst ekstremitede** hissedilir · **sol omuz** ve sol üst ekstremitenin **iç tarafında** ağrı · **Mekanizma**: **n. intercostobrachialis** yayılım sahası ve **T1-T3** medulla spinalis segmentleri"
 F(166, "Kalbin ağrısı sol üst",
@@ -713,7 +713,7 @@ F(166, "N.intercostabrachialis",
    "N. medianus yayılım sahası ve C6-C8 medulla spinalis segmentleri",
    "N. ulnaris yayılım sahası ve T2-T4 medulla spinalis segmentleri"],
   "**N.intercostabrachialis yayılım sahası ve t1-t3 medulla spinalis segmentlerinden kalbin ağrısı yansıyan ağrıya sebep olur.**",
-  ["Bu sinir ve T1-T3'tür", "N. phrenicus perikard ağrısını taşır", "Slaytta yoktur", "Slaytta yoktur"], None, K166)
+  ["N. phrenicus perikard ağrısını taşır", "Bu sinir ve T1-T3'tür", "Slaytta yoktur", "Slaytta yoktur"], None, K166)
 
 K167 = "EKOKARDİYOGRAFİ|**Tanım**: kalbin **pozisyon ve hareketlerinin ultrasonografik dalgalarla** görüntülenmesi · **Perikardiyal efüzyon** tespit edilir · **Doppler eko**: doppler USG tekniği ile **kardiyak defektler** tespit edilebilir"
 F(167, "ultrasonografik",
@@ -724,7 +724,7 @@ F(167, "ultrasonografik",
    "Kalbin elektriksel faaliyetinin elektrotlarla kayıt edilmesidir",
    "Kalp kapakçıklarının kapanma seslerinin steteskopla dinlenmesidir"],
   "**Ekokardiyografi: Kalbin pozisyon ve hareketlerinin ultrasonografik dalgalarla görüntülenmesi.**",
-  ["Ultrasonografiktir", "Bu koroner anjiografidir", "Bu perikardiyosentezdir", "Slaytta yoktur"], None, K167)
+  ["Bu koroner anjiografidir", "Ultrasonografiktir", "Bu perikardiyosentezdir", "Slaytta yoktur"], None, K167)
 F(167, "Perikardyal efüzyon",
   "Slayta göre ekokardiyografi ile hangi durum tespit edilir?",
   ["Perikardiyal efüzyon", "Koroner arter darlığının derecesi",

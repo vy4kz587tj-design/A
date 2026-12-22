@@ -51,14 +51,14 @@ F(3, "dokulardaki artık ürünleri",
   ["Venöz kılcal damarlara", "Arteriyel kılcal damarlara", "Lenf düğümlerine",
    "Doğrudan sağ atriuma", "Doğrudan aortaya"],
   "**Bünyesindeki besini ve oksijeni dokulara bırakan kan, aynı zamanda dokulardaki artık ürünleri de alarak venöz kılcal damarlara geçer.**",
-  ["Venöz kapillerlerdir", "Arteriyel taraf besini getirendir", "Lenf yolu ayrıdır", "Slaytta yoktur"], None, K02)
+  ["Arteriyel taraf besini getirendir", "Venöz kapillerlerdir", "Lenf yolu ayrıdır", "Slaytta yoktur"], None, K02)
 F(3, "Bu küçük venler aralarında",
   "Slayta göre küçük venler aralarında birleşerek ne oluşturur?",
   ["Daha büyük venleri oluşturarak kanı kalbe getirirler", "Kılcal damarları oluşturarak kanı dokuya dağıtırlar",
    "Lenf kapillerlerini oluşturarak lenfi toplarlar", "Arterleri oluşturarak kanı vücuda dağıtırlar",
    "Sinus coronarius'u oluşturarak kanı aortaya verirler"],
   "**Bu küçük venler aralarında birleşerek daha büyük venleri oluşturarak kanı kalbe getirirler.**",
-  ["Büyük venleri oluştururlar", "Kılcal damarlar venlerden önce gelir", "Lenf kapilleri ayrı sistemdir", "Arterler kalpten çıkar"], None, K02)
+  ["Kılcal damarlar venlerden önce gelir", "Büyük venleri oluştururlar", "Lenf kapilleri ayrı sistemdir", "Arterler kalpten çıkar"], None, K02)
 
 K03 = "LENF DOLAŞIMI|**Neden**: doku sıvısının **tamamı** venöz kapillerle geri alınamaz · **Lenf kapilleri**: bir uçları **kapalı** başlar, kalan sıvıyı + **büyük moleküllü bileşikleri** alır · **Yol**: küçük → büyük lenf damarı → **lenf düğümleri** → sonunda **venlere** açılır"
 F(4, "venöz kapillerler",
@@ -74,7 +74,7 @@ F(4, "lenf kapillerleri tarafından alınır",
    "Her iki ucu açık olan arteriyel kapillerler", "Kalbin kendi venleri olan vv. cardiacae minimae",
    "Pericardium serosum'un lamina visceralis'i"],
   "**Hücreler arasında kalan bu sıvı ve büyük moleküllü bileşikler bir uçları kapalı olarak başlayan lenf kapillerleri tarafından alınır.**",
-  ["Lenf kapilleridir", "Venöz kapiller sıvının bir kısmını alır", "Arteriyel kapiller sıvıyı verir", "Bunlar kalbin venleridir"], None, K03)
+  ["Venöz kapiller sıvının bir kısmını alır", "Arteriyel kapiller sıvıyı verir", "Bunlar kalbin venleridir", "Lenf kapilleridir"], None, K03)
 F(4, "lenf düğümlerine uğrayarak ilerler",
   "Slayta göre lenf damarları yolu boyunca nereye uğrayarak ilerler?",
   ["Çeşitli lenf düğümlerine", "Kalbin boşluklarına", "Pericardium boşluğuna",
@@ -110,18 +110,18 @@ F(5, "Pericardium’un sağında ve",
   "Slayta göre pericardium'un sağında ve solunda hangi oluşum bulunur?",
   ["Akciğerler", "Böbrekler", "Diaphragma", "Oesophagus", "Aorta thoracica"],
   "**Pericardium'un sağında ve solunda akciğerler bulunur.**",
-  ["Akciğerlerdir", "Slaytta yoktur", "Diaphragma alttadır", "Oesophagus arkadadır"], None, K05)
+  ["Akciğerlerdir", "Diaphragma alttadır", "Oesophagus arkadadır", "Slaytta yoktur"], None, K05)
 F(5, "önünde",
   "Slayta göre pericardium'un önünde hangi oluşumlar bulunur?",
   ["Sternum ve 3.-6. kıkırdak kaburgalar", "Oesophagus ve aorta thoracica",
    "Diaphragma ve n. vagus", "Akciğerler ve pleura", "T5-T8 omurlar ve n. vagus"],
   "**Pericardium'un önünde sternum ve 3.-6. kıkırdak kaburgalar bulunur.**",
-  ["Sternum ve kıkırdak kaburgalardır", "Bunlar arkadadır", "Diaphragma alttadır", "Akciğerler yanlardadır"], None, K05)
+  ["Sternum ve kıkırdak kaburgalardır", "Diaphragma alttadır", "Akciğerler yanlardadır", "Bunlar arkadadır"], None, K05)
 F(5, "altında",
   "Slayta göre pericardium'un altında hangi oluşum bulunur?",
   ["Diaphragma", "Sternum", "Oesophagus", "Akciğerler", "N. vagus"],
   "**Pericardium'un altında diaphragma bulunur.**",
-  ["Diaphragma'dır", "Sternum öndedir", "Oesophagus arkadadır", "Akciğerler yanlardadır"], None, K05)
+  ["Sternum öndedir", "Oesophagus arkadadır", "Akciğerler yanlardadır", "Diaphragma'dır"], None, K05)
 F(5, "arkasında ise",
   "Slayta göre pericardium'un arkasında hangi oluşumlar bulunur?",
   ["Oesophagus, aorta thoracica ve n. vagus", "Sternum, 3.-6. kıkırdak kaburgalar ve pleura",
@@ -196,7 +196,7 @@ F(7, "%16 kalp",
   ["Kalp ve pulmoner dolaşımda", "Sistemik dolaşımda", "Lenf damarlarında",
    "Pericardium boşluğunda", "Karaciğer ve dalakta"],
   "**Bu kanın %84 sistemik dolaşımda, %16 kalp ve pulmoner dolaşımda bulunur.**",
-  ["Kalp ve pulmoner dolaşımdır", "Sistemik dolaşım %84'tür", "Slaytta yoktur", "Slaytta yoktur"], None, K07)
+  ["Sistemik dolaşım %84'tür", "Kalp ve pulmoner dolaşımdır", "Slaytta yoktur", "Slaytta yoktur"], None, K07)
 
 K09 = "KALBİN ÖLÇÜLERİ|**Yerleşim**: **2/3**'ü orta hattın **solunda**, **1/3**'ü **sağında** · **Boyut**: **12 cm** boy, **9 cm** genişlik, **6 cm** kalınlık · **Ağırlık**: erkek **300 gr**, kadın **250 gr** · **Hacim**: **500-700 cc**"
 F(9, "orta hattın",
@@ -272,7 +272,7 @@ F(14, "direk komşuluk yapan bölümüne absolut",
   ["Absolut (mutlak) matite sahası", "Rölatif (izafi) matite sahası", "Kalbin projeksiyonu",
    "Facies sternocostalis", "Mediastinum medius"],
   "**Kalbin göğüs ön duvarı ile direk komşuluk yapan bölümüne absolut: mutlak matite sahası denir.**",
-  ["Absolut matitedir", "Rölatif matite dört nokta ile belirlenir", "Projeksiyon kalbin göğüsteki yeridir", "Bu kalbin ön yüzünün adıdır"], None, K14)
+  ["Rölatif matite dört nokta ile belirlenir", "Projeksiyon kalbin göğüsteki yeridir", "Bu kalbin ön yüzünün adıdır", "Bu kalbin bulunduğu mediastinum bölümüdür"], None, K14)
 F(15, "kalbin ön yüzünün göğüs ön duvarı",
   "Slayta göre absolut (mutlak) matite sahası neyin iz düşümüdür?",
   ["Kalbin ön yüzünün göğüs ön duvarı ile doğrudan komşuluk yapan bölümünün",
@@ -392,7 +392,7 @@ F(23, "Kalp boşluklarının iç yüzünü döşeyen",
    "Kalp deliklerinin etrafındaki dört anulus fibrosus ile trigonum fibrosum'lardan oluşan iskelettir",
    "Kalbi ve kalbe giren-çıkan damarların başlangıç kısmını saran iki tabakalı serofibröz kesedir"],
   "**Endocardium: Kalp boşluklarının iç yüzünü döşeyen ve kalp kapakçıklarını oluşturan ince, düz ve parlak bir zardır.**",
-  ["Bu endocardium'dur", "Bu myocardium'dur", "Bu epicardium'dur", "Bu kalbin iskeletidir"], None, K20)
+  ["Bu endocardium'dur", "Bu kalbin iskeletidir", "Bu myocardium'dur", "Bu epicardium'dur"], None, K20)
 F(23, "kalp kapakçıklarını oluşturan",
   "Slayta göre kalp kapakçıklarını hangi tabaka oluşturur?",
   ["Endocardium", "Myocardium", "Epicardium", "Pericardium fibrosum", "Anulus fibrosus"],
@@ -406,7 +406,7 @@ F(24, "Kalbin en kalın tabakası",
    "Epicardium; kalp duvarının dış katını oluşturur", "Pericardium fibrosum; kesenin dış katını oluşturur",
    "Pericardium serosum; kesenin iç katını oluşturur"],
   "**Myocardium: Kalbin en kalın tabakası olup kalp duvarının orta katını oluşturur.**",
-  ["Myocardium orta kattadır", "Endocardium ince bir zardır", "Epicardium seröz yapraktır", "Pericardium kalbin kesesidir"], None, K24)
+  ["Endocardium ince bir zardır", "Epicardium seröz yapraktır", "Myocardium orta kattadır", "Pericardium kalbin kesesidir"], None, K24)
 F(24, "Kalp kası yapı itibariyle çizgili kasa",
   "Slayta göre kalp kası yapı ve çalışma bakımından hangi kaslara benzer?",
   ["Yapı itibariyle çizgili kasa, çalışması bakımından düz kasa benzer",
@@ -415,7 +415,7 @@ F(24, "Kalp kası yapı itibariyle çizgili kasa",
    "Hem yapı hem çalışma bakımından düz kasa benzer",
    "Yapı itibariyle düz kasa, çalışması bakımından iskelet kasına benzer"],
   "**Kalp kası yapı itibariyle çizgili kasa, ancak çalışması bakımından düz kasa benzer.**",
-  ["Yapı çizgili, çalışma düzdür", "Tersidir", "Çalışma düz kasa benzer", "Yapı çizgili kasa benzer"], None, K24)
+  ["Tersidir", "Yapı çizgili, çalışma düzdür", "Çalışma düz kasa benzer", "Yapı çizgili kasa benzer"], None, K24)
 F(24, "Kalp kası atriumlarda iki tabakalı",
   "Slayta göre kalp kasının atrium ve ventriküllerdeki tabaka sayısı ve kalınlığı nasıldır?",
   ["Atriumlarda iki tabakalı ve ince, ventriküllerde üç tabakalı ve daha kalındır",
@@ -458,7 +458,7 @@ F(25, "ventrikülleri saran kas tabakası lifleri",
    "Yalnızca yüzeyel tabakada bulunur", "Yalnızca derin tabakada bulunur",
    "Atrium lifleriyle doğrudan devam eder"],
   "**Oysaki ventrikülleri saran kas tabakası lifleri bir birlerinin devamıdır.**",
-  ["Devamıdır", "Atrium lifleri devamı değildir", "İki tabaka atriumdadır", "İki tabaka atriumdadır"], None, K25)
+  ["Devamıdır", "İki tabaka atriumdadır", "İki tabaka atriumdadır", "Atrium lifleri devamı değildir"], None, K25)
 F(25, "Yüzeyel",
   "Slayta göre atriumları saran kas tabakasında yüzeyel ve derin liflerin dağılımı nasıldır?",
   ["Yüzeyel lifler her iki atriumu, derin lifler sadece bir atriumu sarar",
@@ -488,12 +488,12 @@ F(26, "Kalp iskeletinden başlayan kas lifleri dış tabakada",
    "Oblik olarak tabana doğru uzanır", "Transvers olarak septuma doğru uzanır",
    "Spiral olarak papiller kaslara uzanır"],
   "**Kalp iskeletinden başlayan kas lifleri dış tabakada longitudinal (sarı) olarak tepeye doğru uzanır.**",
-  ["Longitudinaldir", "Sirküler olan orta tabakadır", "Slaytta yoktur", "Slaytta yoktur"], None, K26)
+  ["Sirküler olan orta tabakadır", "Longitudinaldir", "Slaytta yoktur", "Slaytta yoktur"], None, K26)
 F(26, "sirküler",
   "Slayta göre kalbin orta kas tabakasını oluşturan lifler nasıl seyreder?",
   ["Sirküler şekilde", "Longitudinal şekilde", "Oblik şekilde", "Transvers şekilde", "Spiral şekilde"],
   "**Bu liflerin bir kısmı sirküler (siyah) şekilde seyreder ve orta tabakayı oluşturur.**",
-  ["Sirkülerdir", "Longitudinal olan dış ve iç tabakadır", "Slaytta yoktur", "Slaytta yoktur"], None, K26)
+  ["Longitudinal olan dış ve iç tabakadır", "Sirkülerdir", "Slaytta yoktur", "Slaytta yoktur"], None, K26)
 F(26, "iç tabakayı oluşturacak şekilde longitudinal",
   "Slayta göre kalbin iç kas tabakasını oluşturan lifler nerede son bulur?",
   ["Kalp iskeletinde", "Papiller kaslarda", "Trabecula carnea'da",
@@ -508,7 +508,7 @@ F(133, "Pericardium serozumun kalbin üzerini örten",
    "Kalp duvarının orta katını oluşturan kas tabakasıdır",
    "Kalp deliklerinin etrafındaki fibröz halkadır"],
   "**Epicardium: Pericardium serozumun kalbin üzerini örten yaprağıdır.**",
-  ["Serosum'un yaprağıdır", "Fibrosum dış tabakadır", "Bu endocardium'dur", "Bu myocardium'dur"], None, K26)
+  ["Fibrosum dış tabakadır", "Serosum'un yaprağıdır", "Bu endocardium'dur", "Bu myocardium'dur"], None, K26)
 
 K28 = "PERICARDIUM: YERİ|**Tanım**: kalbi ve kalbe giren-çıkan damarların kalbe yakın bölümlerini içine alan **torba** şeklindeki örtü · **Yer**: **corpus sterni** arkasında · **2.-6. kıkırdak kaburgalar** arasında · **T5-T8** omurların önünde"
 F(28, "Kalbe giren ve çıkan damarların kalbe yakın bölümlerini",
@@ -519,14 +519,14 @@ F(28, "Kalbe giren ve çıkan damarların kalbe yakın bölümlerini",
    "Kalbi ve oesophagus'un thoracica bölümünü",
    "Kalbi ve diaphragma'nın merkezi tendonunu"],
   "**Kalbe giren ve çıkan damarların kalbe yakın bölümlerini ve kalbi içine alan torba şeklindeki örtüye pericardium denir.**",
-  ["Damarların kalbe yakın kısmı da içindedir", "Damarlar da içindedir", "Akciğer içinde değildir", "Oesophagus arkadadır"], None, K28)
+  ["Damarlar da içindedir", "Damarların kalbe yakın kısmı da içindedir", "Oesophagus arkadadır", "Akciğer içinde değildir"], None, K28)
 F(28, "Pericardium corpus sterni’nin arkasında",
   "Slayta göre pericardium nerede bulunur?",
   ["Corpus sterni'nin arkasında", "Manubrium sterni'nin arkasında",
    "Processus xiphoideus'un arkasında", "Corpus sterni'nin önünde",
    "Claviculaların arkasında"],
   "**YERİ: Pericardium corpus sterni'nin arkasındadır.**",
-  ["Corpus sterni arkasıdır", "Manubrium üsttedir", "Processus xiphoideus alttadır", "Pericardium sternumun arkasındadır"], None, K28)
+  ["Manubrium üsttedir", "Processus xiphoideus alttadır", "Corpus sterni arkasıdır", "Pericardium sternumun arkasındadır"], None, K28)
 F(28, "2 - 6 kıkırdak kaburgaların arasında",
   "Slayta göre pericardium kaçıncı kıkırdak kaburgalar arasında bulunur?",
   ["2.-6. kıkırdak kaburgalar", "1.-4. kıkırdak kaburgalar", "3.-7. kıkırdak kaburgalar",
@@ -544,7 +544,7 @@ F(29, "Akciğer ön kenarları",
   "Slayta göre pericardium'un ön komşulukları arasında hangisi yer alır?",
   ["Akciğer ön kenarları", "Oesophagus", "Aorta thoracica", "N. vagus dexter", "Diaphragma"],
   "**Pericardium komşulukları: Ön: Corpus sterni, 2.-6. kıkırdak costa arka yüzü, akciğer ön kenarları.**",
-  ["Akciğer ön kenarları öndedir", "Oesophagus arkadadır", "Aorta thoracica arkadadır", "N. vagus dexter arkadadır"], None, K29)
+  ["Oesophagus arkadadır", "Aorta thoracica arkadadır", "N. vagus dexter arkadadır", "Akciğer ön kenarları öndedir"], None, K29)
 F(29, "N.vagus dexter",
   "Slayta göre pericardium'un arka komşulukları hangileridir?",
   ["Oesophagus, aorta thoracica ve n. vagus dexter",
@@ -553,7 +553,7 @@ F(29, "N.vagus dexter",
    "Diaphragma, pleura mediastinalis ve akciğerler",
    "Trachea, thymus ve v. cava superior"],
   "**Pericardium komşulukları: Arka: Oesephagus, Aorta thoracica, N.vagus dexter.**",
-  ["Bu üçü arkadadır", "Bunlar öndedir", "Bunlar yanlardadır", "Diaphragma alttadır"], None, K29)
+  ["Bu üçü arkadadır", "Bunlar öndedir", "Diaphragma alttadır", "Bunlar yanlardadır"], None, K29)
 F(31, "N.phrenicus",
   "Slayta göre pericardium'un yanlardaki komşulukları hangileridir?",
   ["N. phrenicus, a. pericardiacophrenica, radix pulmonis ve pleura mediastinalis",
@@ -562,12 +562,12 @@ F(31, "N.phrenicus",
    "Diaphragma, oesophagus, aorta thoracica ve n. vagus dexter",
    "V. cava superior, v. cava inferior, aorta ascendens ve truncus pulmonalis"],
   "**Pericardium komşulukları: Yanlarda: N.phrenicus, A.pericardiacophrenica, Radix pulmonis, Pleura mediastinalis.**",
-  ["Bu dördü yanlardadır", "Bunlar arkadadır", "Bunlar öndedir", "Diaphragma alttadır"], None, K29)
+  ["Bu dördü yanlardadır", "Bunlar arkadadır", "Diaphragma alttadır", "Bunlar öndedir"], None, K29)
 F(31, "Altta",
   "Slayta göre pericardium'un alttaki komşusu hangisidir?",
   ["Diaphragma", "Oesophagus", "Corpus sterni", "Radix pulmonis", "Pleura mediastinalis"],
   "**Pericardium komşulukları: Altta: Diaphragma.**",
-  ["Diaphragma alttadır", "Oesophagus arkadadır", "Corpus sterni öndedir", "Radix pulmonis yandadır"], None, K29)
+  ["Oesophagus arkadadır", "Corpus sterni öndedir", "Radix pulmonis yandadır", "Diaphragma alttadır"], None, K29)
 
 K32 = "PERICARDIUM: TABAKALAR|**İki tabakalı serofibröz torba** · **Pericardium fibrosum**: dışta, fibröz · **Pericardium serosum**: içte, seröz · **Dış yaprak** kalbe giren-çıkan damarlara **girdikleri yerde tutunarak** kalbi torba gibi sarar · **Sadece v. cava inferior'a tutunmaz**"
 F(32, "İki tabakalı serofibröz bir torba",
@@ -676,7 +676,7 @@ F(135, "Dış yüzü mat",
   ["Mat görünüşlüdür", "Parlak görünüşlüdür", "Saydam görünüşlüdür",
    "Pürtüklü ve kırmızı görünüşlüdür", "Sarımtırak ve yağlı görünüşlüdür"],
   "**Dış yüzü mat görünüşlüdür.**",
-  ["Mattır", "Parlak olan endocardium'dur", "Slaytta yoktur", "Slaytta yoktur"], None, K135)
+  ["Parlak olan endocardium'dur", "Mattır", "Slaytta yoktur", "Slaytta yoktur"], None, K135)
 F(135, "Yukarıda Büyük damarların",
   "Slayta göre fibröz perikard yukarıda ne olarak devam eder?",
   ["Büyük damarların adventisiyası olarak", "Akciğeri saran pleura mediastinalis olarak",
@@ -690,7 +690,7 @@ F(135, "Tabanı diaphragma üzerine oturur",
    "Oesophagus üzerine oturur ve onunla kaynaşır", "Akciğer üzerine oturur ve onunla kaynaşır",
    "Omurlar üzerine oturur ve onlarla kaynaşır"],
   "**Tabanı diaphragma üzerine oturur ve onunla kaynaşır.**",
-  ["Diaphragma ile kaynaşır", "Sternum öndedir", "Oesophagus arkadadır", "Akciğerler yanlardadır"], None, K135)
+  ["Sternum öndedir", "Oesophagus arkadadır", "Diaphragma ile kaynaşır", "Akciğerler yanlardadır"], None, K135)
 
 K136 = "PERICARDIUM SEROSUM|**İnce, seröz** zar; **iki tabaka**: **lamina visceralis** (kalbin üzerini örter = **epicardium**) + **lamina parietalis** (fibröz perikardın **iç yüzünü** örter) · aralarındaki boşluk = **cavitas pericardiaca**, içindeki sıvı = **liquor pericardii**"
 F(136, "lamina",
@@ -708,13 +708,13 @@ F(136, "Lamina visceralis kalbin üzerini",
    "Fibröz perikardın dış yüzünü örter ve adventisia adını alır",
    "Kalp kapakçıklarını örter ve anulus fibrosus adını alır"],
   "**Lamina visceralis kalbin üzerini örter ve epicardium adını alır.**",
-  ["Kalbi örter, epicardium'dur", "Fibröz perikardın iç yüzünü lamina parietalis örter", "İç yüzü döşeyen endocardium'dur", "Bu fibröz tabakadır"], None, K136)
+  ["Fibröz perikardın iç yüzünü lamina parietalis örter", "İç yüzü döşeyen endocardium'dur", "Bu fibröz tabakadır", "Kalbi örter, epicardium'dur"], None, K136)
 F(136, "Lamina parietalis ise fibröz",
   "Slayta göre lamina parietalis neyi örter?",
   ["Fibröz perikardın iç yüzünü", "Kalbin üzerini", "Kalp boşluklarının iç yüzünü",
    "Akciğerlerin mediastinal yüzünü", "Diaphragma'nın üst yüzünü"],
   "**Lamina parietalis ise fibröz perikardın iç yüzünü örter.**",
-  ["Fibröz perikardın iç yüzüdür", "Kalbin üzerini lamina visceralis örter", "Burayı endocardium döşer", "Slaytta yoktur"], None, K136)
+  ["Kalbin üzerini lamina visceralis örter", "Fibröz perikardın iç yüzüdür", "Burayı endocardium döşer", "Slaytta yoktur"], None, K136)
 F(136, "boşluğa",
   "Slayta göre lamina visceralis ve lamina parietalis arasındaki boşluğun adı nedir?",
   ["Cavitas pericardiaca", "Cavitas pleuralis", "Sinus transversus pericardii",
@@ -752,13 +752,13 @@ F(36, "Pericardium fibrosum",
   "Slayta göre pericardium fibrosum'un siniri hangisidir?",
   ["N. phrenicus", "N. vagus", "Truncus sympathicus", "N. intercostalis", "Plexus cardiacus"],
   "**Pericardium'un sinirleri: Pericardium fibrosum: N.phrenicus.**",
-  ["N. phrenicus'tur", "N. vagus serosum'un PS lifidir", "Bu S liflerin kaynağıdır", "Slaytta yoktur"], None, K34)
+  ["N. vagus serosum'un PS lifidir", "N. phrenicus'tur", "Bu S liflerin kaynağıdır", "Slaytta yoktur"], None, K34)
 F(36, "Otonom sinir sistemi",
   "Slayta göre pericardium serosum hangi sinir sistemi tarafından innerve edilir?",
   ["Otonom sinir sistemi", "Somatik sinir sistemi", "Yalnızca n. phrenicus",
    "Yalnızca n. intercostalis", "Yalnızca plexus brachialis"],
   "**Pericardium serosum: Otonom sinir sistemi tarafından innerve edilir.**",
-  ["Otonomdur", "Slaytta otonom denir", "N. phrenicus fibrosum'un siniridir", "Slaytta yoktur"], None, K34)
+  ["Otonomdur", "N. phrenicus fibrosum'un siniridir", "Slaytta otonom denir", "Slaytta yoktur"], None, K34)
 F(36, "N.vagus",
   "Slayta göre pericardium serosum'a gelen parasempatik lifler hangi sinirden gelir?",
   ["N. vagus", "Truncus sympathicus", "N. phrenicus", "N. intercostalis", "N. splanchnicus major"],
@@ -813,7 +813,7 @@ F(45, "Eğer kardiyak tamponat",
    "Mitral kapak prolapsusu olursa", "Ventriküler septal defekt olursa",
    "Atrial septal defekt olursa"],
   "**Perikardiyosentez: Eğer kardiyak tamponat olursa bu işlem yapılır.**",
-  ["Kardiyak tamponattır", "Bu koroner tıkanmasıdır", "Bu kapak hastalığıdır", "Bu septum defektidir"], None, K37)
+  ["Kardiyak tamponattır", "Bu kapak hastalığıdır", "Bu koroner tıkanmasıdır", "Bu septum defektidir"], None, K37)
 F(45, "Perikard boşluğu içindeki",
   "Slayta göre perikardiyosentez nedir?",
   ["Perikard boşluğu içindeki sıvının dışarı çıkartılmasıdır",
@@ -822,7 +822,7 @@ F(45, "Perikard boşluğu içindeki",
    "Koroner arterlerin radyoopak madde ile görüntülenmesidir",
    "Kalbin ultrasonografik dalgalarla görüntülenmesidir"],
   "**Perikardiyosentez: Perikard boşluğu içindeki sıvının dışarı çıkartılması.**",
-  ["Sıvının çıkarılmasıdır", "Slaytta yoktur", "Slaytta yoktur", "Bu koroner anjiografidir"], None, K37)
+  ["Slaytta yoktur", "Sıvının çıkarılmasıdır", "Bu koroner anjiografidir", "Slaytta yoktur"], None, K37)
 
 K39 = "SINUS TRANSVERSUS PERICARDII|**Yer**: aorta ve truncus pulmonalis'in **arkasında**, v. cava superior'un **önünde** · işaret parmağı **transvers** yönde · **Cerrahi önem**: bu hizanın **üstünde büyük damarlar bağlanır**, dolaşım durdurulup cerrahi işlem yapılır"
 F(39, "aorta ve truncus pulmonalis’in arkasında",
@@ -840,7 +840,7 @@ F(39, "transvers yönde bulunduğu",
    "İşaret parmağının oblik yönde bulunması", "Parmağın kalbin tepesinde kalması",
    "Parmağın v. cava inferior'a değmesi"],
   "**İşaret parmağımızın transvers yönde bulunduğu yer.**",
-  ["Transvers yöndür", "Slaytta transvers denir", "Oblik olan diğer çıkmazdır", "Burası sinus obliquus'tur"], None, K39)
+  ["Transvers yöndür", "Oblik olan diğer çıkmazdır", "Slaytta transvers denir", "Burası sinus obliquus'tur"], None, K39)
 F(40, "Bu hizasının",
   "Slayta göre sinus transversus pericardii'nin cerrahi önemi nedir?",
   ["Bu hizanın üstünde büyük damarlar bağlanır ve dolaşım durdurulup cerrahi işlemler yapılır",
@@ -849,7 +849,7 @@ F(40, "Bu hizasının",
    "Bu hizadan elektrot yerleştirilerek kalbin iletim sistemi doğrudan uyarılır",
    "Bu hizada kalbin tepe kısmı yukarı kaldırılarak kalp kapakçıkları onarılır"],
   "**Sinus transversus pericardii: Cerrahi önemi: Bu hizasının üstünde büyük damarlar bağlanır ve dolaşım durdurulup cerrahi işlemler yapılır.**",
-  ["Büyük damarlar bağlanır", "Bu perikardiyosentezdir", "Bu koroner anjiografidir", "Slaytta yoktur"], None, K39)
+  ["Büyük damarlar bağlanır", "Bu koroner anjiografidir", "Bu perikardiyosentezdir", "Slaytta yoktur"], None, K39)
 
 K42 = "SINUS OBLIQUUS PERICARDII|**Yapılış**: kalbin **tepesi yukarı kaldırılır**, işaret parmağı kalbin **altından yukarı-sağa** sokulur, parmak bir **çıkmaza** girer · **Sınır**: yukarıda **vv. pulmonales**, aşağıda **v. cava inferior**"
 F(42, "kalbin tepe kısmını yukarı",
@@ -869,7 +869,7 @@ F(42, "Parmağımız yukarıda",
    "Yukarıda v. cava inferior'a, aşağıda vv. pulmonales'e",
    "Yukarıda sinus coronarius'a, aşağıda v. cordis magna'ya"],
   "**Parmağımız yukarıda v.pulmanislere aşağıda v.cava inferior'a değer.**",
-  ["Yukarıda pulmoner venler, aşağıda VCI'dir", "V. cava superior sinus transversus ile ilgilidir", "Bunlar sinus transversus'un sınırlarıdır", "Yön ters verilmiştir"], None, K42)
+  ["V. cava superior sinus transversus ile ilgilidir", "Yukarıda pulmoner venler, aşağıda VCI'dir", "Yön ters verilmiştir", "Bunlar sinus transversus'un sınırlarıdır"], None, K42)
 
 K43 = "PERİKARDİT ve EFÜZYON|**Perikardit**: perikardın **iltihaplanması**, belirti **göğüs ağrısı**, steteskopla **ipek hışırtı sesi** · **Perikardiyal efüzyon**: perikard boşluğuna **sıvı birikmesi** → kalp baskılanır, etkili çalışamaz → **kardiyak tamponat**"
 F(43, "Perikardın iltihaplanması",
@@ -886,7 +886,7 @@ F(43, "ipek hışırtı sesi",
   ["İpek hışırtı sesi", "Karakteristik üfürüm (murmur)", "Çift vuru sesi",
    "Metalik klik sesi", "Ral sesi"],
   "**Steteskopla dinlendiğinde ipek hışırtı sesi duyulur.**",
-  ["İpek hışırtısıdır", "Üfürüm mitral prolapsusta görülür", "Slaytta yoktur", "Slaytta yoktur"], None, K43)
+  ["Üfürüm mitral prolapsusta görülür", "İpek hışırtısıdır", "Slaytta yoktur", "Slaytta yoktur"], None, K43)
 F(43, "Perikardiyal efüzyon perikard boşluğuna sıvı",
   "Slayta göre perikardiyal efüzyonun sonucu nedir?",
   ["Kalp baskılanır, etkili çalışamaz ve sonuçta kardiyak tamponat oluşur",

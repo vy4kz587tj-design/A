@@ -32,7 +32,7 @@ F(21, "1. Etken (Enfeksiyon ajanı = Mikroorganizma = Mikrop):",
   "Slayta göre 'etken' teriminin eş anlamlıları arasında hangisi yoktur?",
   ["Vektör", "Enfeksiyon ajanı", "Mikroorganizma", "Mikrop", "Hepsi eş anlamlıdır"],
   "**1. Etken (Enfeksiyon ajanı = Mikroorganizma = Mikrop).** Vektör taşıyıcı canlıdır.",
-  ["Eş anlamlıdır", "Eş anlamlıdır", "Eş anlamlıdır", "Vektör eş anlamlı değildir"], None, K21, shuf=False)
+  ["Eş anlamlıdır", "Eş anlamlıdır", "Vektör eş anlamlı değildir", "Eş anlamlıdır"], None, K21, shuf=False)
 F(21, "•Virüs, bakteri (riketsiya, klamidya dahil), mantar ve parazitler.",
   "Etkenler sayılırken slaytta bakteri grubuna dahil edildiği belirtilenler hangileridir?",
   ["Riketsiya ve klamidya", "Prion ve viroid", "Maya ve küf", "Helmint ve artropot", "Protozoon ve amip"],
@@ -62,7 +62,7 @@ F(22, "1. Aselüler (Hücresiz)",
   "Aşağıdakilerden hangisi aselüler (hücresiz) enfeksiyon etkenlerinden biri değildir?",
   ["Klamidya", "Prion", "Viroid", "Virüs", "Hepsi aselülerdir"],
   "**1. Aselüler (Hücresiz): Prion, Viroid, Virüs. 2. Tek hücreliler: Prokaryotlar ... Klamidya ...**",
-  ["Aselülerdir", "Aselülerdir", "Aselülerdir", "Klamidya tek hücreli prokaryottur"], None, K22, shuf=False)
+  ["Aselülerdir", "Aselülerdir", "Klamidya tek hücreli prokaryottur", "Aselülerdir"], None, K22, shuf=False)
 F(22, "Virüs (20 - 300nm)",
   "Slayta göre virüslerin boyutu hangi aralıktadır?",
   ["20 – 300 nm", "<5 nm", "200 – 2000 nm", ">2000 nm", "5 – 20 nm"],

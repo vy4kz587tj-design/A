@@ -221,7 +221,7 @@ F(39, "bekletildiğinde toksin özelliği kaybolur, antijenik özelliği kalır.
   ["Toksin özelliği kaybolur, antijenik özelliği kalır", "Hem toksik hem antijenik özellik kaybolur", "Toksik özellik artar, antijenik özellik kaybolur",
    "Yalnızca antijenik özellik kaybolur", "Hiçbir özelliği değişmez"],
   "**...bekletildiğinde toksin özelliği kaybolur, antijenik özelliği kalır.**",
-  ["Antijenik özellik kalır", "Ters", "Toksik özellik gider", "Değişir"], None, K39)
+  ["Antijenik özellik kalır", "Toksik özellik gider", "Ters", "Değişir"], None, K39)
 F(39, " Aşı olarak kullanılan bu maddeye toksoit (anatoksin) denir.",
   "Slayta göre toksik özelliği kaybolup antijenik özelliği kalan maddeye ne denir?",
   ["Toksoit (anatoksin)", "Ekzotoksin", "Endotoksin", "Siderofor", "Hemolizin"],

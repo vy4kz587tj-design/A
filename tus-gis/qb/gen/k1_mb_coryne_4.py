@@ -56,7 +56,7 @@ F(44, " Katalaz pozitif",
   ["Katalaz pozitif, eskülin hidrolizi pozitif", "Katalaz negatif, eskülin hidrolizi negatif", "Katalaz pozitif, eskülin hidrolizi negatif",
    "Katalaz negatif, eskülin hidrolizi pozitif", "İkisi de slaytta verilmemiştir"],
   "**Katalaz pozitif ... Eskülin hidrolizi pozitif.**",
-  ["İkisi de pozitif", "Eskülin de pozitif", "Katalaz da pozitif", "Verilmiştir"], None, K44)
+  ["Eskülin de pozitif", "Katalaz da pozitif", "Verilmiştir", "İkisi de pozitif"], None, K44)
 F(44, " CAMP testi pozitif",
   "Slayta göre L. monocytogenes'te CAMP testi nasıldır?",
   ["Pozitif", "Negatif", "Değişken", "Yapılamaz", "Slaytta verilmemiştir"],
@@ -273,7 +273,7 @@ F(55, "yaymalarda Gram boyama",
   "Slayta göre klinik örnek yaymalarında Listeria'nın Gram boyanması nasıldır?",
   ["Değişkenlik gösterir", "Her zaman tipik Gram pozitif çomaktır", "Her zaman Gram negatiftir", "Hiç boyanmaz", "Aside dirençli boyanır"],
   "**Klinik örneklerden hazırlanan yaymalarda Gram boyama değişkenlik gösterir.**",
-  ["Değişkendir", "Gram pozitiftir", "Boyanır", "C. diphtheriae'de de boyanmaz"], None, K55)
+  ["Değişkendir", "Gram pozitiftir", "C. diphtheriae'de de boyanmaz", "Boyanır"], None, K55)
 F(55, "difteroid, kok veya diplokok",
   "Slayta göre Listeria klinik örnek yaymalarında hangi görünümlerde olabilir?",
   ["Difteroid, kok veya diplokok", "Yalnızca uzun filamanlı", "Yalnızca golf sopası", "Yalnızca spor içeren çomak", "Yalnızca clue cell"],

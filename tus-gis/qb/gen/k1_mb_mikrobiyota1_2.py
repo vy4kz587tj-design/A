@@ -74,8 +74,7 @@ F(16, T16,
   ["Deride en fazla Proteobacterler bulunur.", "Kolonda en fazla Bacterioides bulunur.", "En fazla mikroorganizma yükü barsaklarda bulunur.",
    "Barsak mikrobiyotasında bulunan probiyotikler kısa zincirli yağ asitleri üretirler.", "İnsan-mikrobiyota arasındaki ilişki simbiyotiktir."],
   "**Şema – Skin (48): en büyük dilim Actinobacteria'dır; Proteobacteria daha küçük paydadır.** Kolonda Bacteroidetes ile Firmicutes baskındır; bakteri sayısı distale gittikçe artar (kolon 10¹²/g).",
-  ["Kolon pastasında Bacteroidetes en büyük iki dilimden biridir", "Kolonda 10¹²/g ile en yüksek yük vardır",
-   "Flora prebiyotik fermentasyonuyla kısa zincirli yağ asidi üretir (slayt 10)", "NF mo.ları konakları ile simbiyotik yaşar (slayt 10)"],
+  ["Kolonda 10¹²/g ile en yüksek yük vardır", "Kolon pastasında Bacteroidetes en büyük iki dilimden biridir", "Flora prebiyotik fermentasyonuyla kısa zincirli yağ asidi üretir (slayt 10)", "NF mo.ları konakları ile simbiyotik yaşar (slayt 10)"],
   None, K16, a="A", tag="fakulte", src="Arel Dönem II Kurul (20.10.2023), S74 (DÖÇ-21)", shuf=False)
 F(16, T16, "Slayttaki dağılım şemasında en fazla filotip sayısı (195) ile gösterilen bölge hangisidir?",
   ["Kolon", "Ağız", "Deri", "Özefagus", "Mide"],
@@ -192,7 +191,7 @@ F(20, "Cildin hiç bir bölgesi steril değil.",
   ["Cildin hiçbir bölgesi steril değildir", "Derinin büyük bölümü sterildir", "Deride yalnız geçici flora bulunur",
    "Deride yalnız kalıcı flora bulunur", "Kalıcı flora yalnız avuç içinde bulunur"],
   "**Cildin hiç bir bölgesi steril değil. Deride kalıcı ve geçici flora bulunur.**",
-  ["Ters", "Kalıcı da vardır", "Geçici de vardır", "Kıvrım yerlerinde sınırlıdır"], None, K20)
+  ["Ters", "Geçici de vardır", "Kalıcı da vardır", "Kıvrım yerlerinde sınırlıdır"], None, K20)
 
 K21 = "DERİ AEROBUNUN %90'I = KNS|**KNS** (aerobun **%90**'ı) · **Difteroid basil** · Corynebacterium · Propionibacterium · Peptococcus · **Gram(+) sporlu basil** · **α-hemolitik strep** · **Saprofit mikobakteri** · **Koliform** · **Seyrek: S. aureus + Clostridium** · Mantar: **Candida**"
 F(21, "Derideki aerop bakterilerin %90’ı koagülaz negatif",

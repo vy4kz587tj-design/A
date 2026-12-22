@@ -53,7 +53,7 @@ F(38, "• Sağlam portörlük",
   "Aşağıdakilerden hangisi slaytta sayılan portörlük çeşitlerinden biri değildir?",
   ["Vektör portörlüğü", "Kuluçka dönemi portörlüğü", "Nekahat dönemi portörlüğü", "Sağlam portörlük", "Hepsi sayılmıştır"],
   "**Portör ... Üç çeşittir: Kuluçka dönemi portörlüğü, Nekahat (iyileşme) dönemi portörlüğü, Sağlam portörlük.**",
-  ["Sayılmıştır", "Sayılmıştır", "Sayılmıştır", "Vektör portörlüğü sayılmamıştır"], None, K38, shuf=False)
+  ["Sayılmıştır", "Sayılmıştır", "Vektör portörlüğü sayılmamıştır", "Sayılmıştır"], None, K38, shuf=False)
 F(38, "Rezervuar neler olabilir?",
   "Slayta göre aşağıdakilerden hangisi rezervuar olabilecekler arasında sayılmamıştır?",
   ["Antiserum", "Etkenle bulaşmış eşya", "Kanalizasyon", "Hasta insan / hayvan", "Portör"],
@@ -233,12 +233,12 @@ F(45, "Hasta kişi ile doğrudan temas / aynı odada bulunma",
   "Hasta kişi ile doğrudan temas ya da aynı odada bulunma ile oluşan bulaşma hangisidir?",
   ["Direkt bulaşma", "İndirekt-cansız bulaşma", "İndirekt-canlı-mekanik bulaşma", "İndirekt-canlı-biyolojik bulaşma", "Vektörle bulaşma"],
   "**Direkt bulaşma: Hasta kişi ile doğrudan temas / aynı odada bulunma; ÜSYE'larında Flügge damlacıkları ... virüsün solunması.**",
-  ["Cansız aracı gerekir", "Canlı aracı mekanik taşır", "Etken aracı canlıda evrim geçirir", "Vektör indirekt-canlı bulaşmadır"], None, K45)
+  ["Cansız aracı gerekir", "Canlı aracı mekanik taşır", "Vektör indirekt-canlı bulaşmadır", "Etken aracı canlıda evrim geçirir"], None, K45)
 F(45, "Biyolojik",
   "Slayttaki sınıflamaya göre indirekt-canlı bulaşma hangi iki alt tipe ayrılır?",
   ["Mekanik ve biyolojik", "Cansız ve canlı", "Direkt ve indirekt", "Lokal ve genel", "Ekzojen ve endojen"],
   "**İndirekt bulaşma: Cansız; Canlı → Mekanik, Biyolojik.**",
-  ["İndirekt bulaşmanın iki ana koludur", "Bulaşmanın iki ana tipidir", "Enfeksiyonun yayılım tipidir", "Enfeksiyonun kaynağına göre tiplerdir"], None, K45)
+  ["Bulaşmanın iki ana tipidir", "İndirekt bulaşmanın iki ana koludur", "Enfeksiyonun yayılım tipidir", "Enfeksiyonun kaynağına göre tiplerdir"], None, K45)
 F(45, "İndirekt bulaşma:",
   "Bulaşma şekilleri ile ilgili;\nI. Flügge damlacıklarının solunması direkt bulaşmadır.\nII. İndirekt bulaşma cansız ve canlı olarak ikiye ayrılır.\nIII. İndirekt-canlı bulaşma mekanik ve biyolojik olabilir.\nifadelerinden hangileri doğrudur?",
   ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"],

@@ -28,7 +28,7 @@ F(35, "Konak savunma mekanizmalarının",
   ["Özgül konak savunma mekanizmaları", "Özgül olmayan konak savunma mekanizmaları", "Doğal direnç mekanizmaları",
    "Morfolojik bütünlük", "Normal flora"],
   "**Şema: Özgül olmayan konak savunma mekanizmaları → Birinci ve İkinci savunma hattı; Özgül konak savunma mekanizmaları → Üçüncü savunma hattı.**",
-  ["1. ve 2. hattır", "Özgül olmayan mekanizmaların diğer adıdır", "Özgül olmayan savunmaya aittir", "Özgül olmayan savunmaya aittir"],
+  ["Özgül olmayan mekanizmaların diğer adıdır", "1. ve 2. hattır", "Özgül olmayan savunmaya aittir", "Özgül olmayan savunmaya aittir"],
   "Tuzak: Hat sayısını kategoriyle karıştırmak: 2 hat özgül olmayan, 1 hat özgül.", K34)
 F(35, "kategorileri",
   "Slayttaki şemaya göre özgül olmayan konak savunma mekanizmaları hangi savunma hatlarını kapsar?",
@@ -120,7 +120,7 @@ F(40, "Solunum sistemi",
   "Slayttaki solunum sistemi şemasında alveolar keseyi (alveolar sac) besleyen damar yapısı hangisidir?",
   ["Pulmoner kapiller", "Diyafram", "Primer bronş", "Larinks", "Terminal bronşiyol"],
   "**Şemada alveolar kese (alveolar sac) çevresinde pulmonary capillary (pulmoner kapiller) gösterilmiştir.**",
-  ["Kas yapısıdır", "Larinks girişindeki yapıdır", "Üst hava yoludur", "Hava yoludur"], None, K39)
+  ["Kas yapısıdır", "Üst hava yoludur", "Larinks girişindeki yapıdır", "Hava yoludur"], None, K39)
 
 K41 = "GİS SAVUNMASI 7'Lİ|**Mikrobiyotanın EN YOĞUN** olduğu sistem. **Tükürük** (antimikrobiyal) · **mide asit pH** · **pankreatik enzim** · **safra + intestinal salgı** · **flora** · **epitel dökülmesi** · **IgA**."
 F(41, "•GİS, mikrobiyotanın en yoğun",
@@ -233,7 +233,7 @@ F(50, "•Lenfatik sistem bulunmaz.",
   "Slayta göre santral sinir sisteminde bulunmayan yapı hangisidir?",
   ["Lenfatik sistem", "Kan-beyin bariyeri", "Sıkı bağlantılar", "Metabolik bariyer", "Kapiller"],
   "**Santral sinir sistemi (SSS): En önemli korunma fonksiyonudur. Lenfatik sistem bulunmaz.**",
-  ["Bulunur", "Bulunur (tight junction)", "Bulunur (enzim bariyeri)", "Bulunur"], None, K50)
+  ["Bulunur (enzim bariyeri)", "Bulunur", "Bulunur (tight junction)", "Bulunur"], None, K50)
 F(50, "•Kan-beyin bariyeri normal koşullarda mo.ların geçmesine izin",
   "Slayta göre kan-beyin bariyeri normal koşullarda mikroorganizmalar için nasıl davranır?",
   ["Geçmesine izin vermez", "Serbestçe geçmesine izin verir", "Yalnız virüslerin geçişine izin verir",

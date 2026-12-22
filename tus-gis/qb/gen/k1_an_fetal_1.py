@@ -24,7 +24,7 @@ F(1, "Plesentadaki fetal kan v.umbilicalis",
   ["Temiz kan", "Kirli kan", "Yalnızca lenf sıvısı",
    "Oksijenden fakir karışık kan", "Yalnızca plazma"],
   "**V. umbilicalis: Plesentadaki fetal kan v.umbilicalis ile fetüse gelir. Temiz kan taşır.**",
-  ["Temiz kandır", "Kirli kanı a. umbilicalis taşır", "Slaytta yoktur", "Slaytta yoktur"], None, K01)
+  ["Kirli kanı a. umbilicalis taşır", "Temiz kandır", "Slaytta yoktur", "Slaytta yoktur"], None, K01)
 F(1, "intrauterin hayatta 2 adettir",
   "Slayta göre v. umbilicalis intrauterin hayatta kaç adettir ve sonra ne olur?",
   ["2 adettir; sonra sağ taraftaki kaybolur ve sol v. umbilicalis kalır",
@@ -40,7 +40,7 @@ F(1, "A. iliaca interna’nın dalıdır",
    "A. iliaca interna'nın dalıdır; temiz kan taşır", "Aorta descendens'in doğrudan dalıdır; temiz kan taşır",
    "A. vesicalis superior'un dalıdır; karışık kan taşır"],
   "**A. umbilicalis: A. iliaca interna'nın dalıdır. Kirli kan taşır.**",
-  ["A. iliaca interna ve kirli kandır", "İnterna'dır, externa değil", "Kirli kan taşır", "A. iliaca interna'nın dalıdır"], None, K01)
+  ["İnterna'dır, externa değil", "A. iliaca interna ve kirli kandır", "Kirli kan taşır", "A. iliaca interna'nın dalıdır"], None, K01)
 
 K07 = "V. UMBILICALIS KANININ YOLLARI|**1**: kanın **büyük kısmı** **v. porta hepatis**'in kanı ile birlikte karaciğere girer → dağıldıktan sonra **v. hepatica**'larla **v. cava inferior**'a · **2**: bir kısmı **v. porta ile birleşmeden** direkt karaciğere girer → yine v. hepatica'larla VCI'ye · **3**: geriye kalan kısım **ductus venosus** ile **karaciğere uğramadan** direkt **v. cava inferior**'a"
 F(7, "v. porta",
@@ -54,14 +54,14 @@ F(7, "v. hepatica’lar aracılığı ile v. cava inferior’a",
    "V. porta hepatis aracılığı ile v. cava inferior'a", "Ductus venosus aracılığı ile v. cava superior'a",
    "A. umbilicalis'ler aracılığı ile plasentaya"],
   "**Bu kan karaciğer içerisinde dağıldıktan sonra v. hepatica'lar aracılığı ile v. cava inferior'a taşınır.**",
-  ["V. hepatica ve VCI'dir", "VCS değil VCI'dir", "V. porta kanı karaciğere getirir", "Ductus venosus karaciğeri atlatır"], None, K07)
+  ["V. hepatica ve VCI'dir", "V. porta kanı karaciğere getirir", "Ductus venosus karaciğeri atlatır", "VCS değil VCI'dir"], None, K07)
 F(7, "direkt olarak karaciğere girer",
   "Slayta göre v. umbilicalis kanının bir kısmı karaciğere nasıl girer?",
   ["V. porta hepatis ile birleşmeden direkt olarak", "V. porta hepatis ile birleştikten sonra",
    "Ductus venosus üzerinden geri dönerek", "V. hepatica'lar üzerinden geriye doğru",
    "V. cava inferior üzerinden geriye doğru"],
   "**Kanın bir kısmı v. porta hepatis ile birleşmeden direkt olarak karaciğere girer.**",
-  ["Birleşmeden girer", "Büyük kısmı birleşerek girer", "Ductus venosus karaciğeri atlatır", "Bunlar karaciğerden çıkan venlerdir"], None, K07)
+  ["Birleşmeden girer", "Ductus venosus karaciğeri atlatır", "Büyük kısmı birleşerek girer", "Bunlar karaciğerden çıkan venlerdir"], None, K07)
 F(7, "ductus venosus aracılığı",
   "Slayta göre v. umbilicalis kanının geriye kalan kısmı hangi yapı aracılığıyla ve nasıl taşınır?",
   ["Ductus venosus ile karaciğere uğramadan direkt olarak v. cava inferior'a",
@@ -94,14 +94,14 @@ F(12, "V. cava superiorun getirdiği kirli kan",
    "Ductus venosus yoluyla karaciğere", "Ductus arteriosus yoluyla aortaya",
    "Doğrudan sol ventriküle"],
   "**V. cava superiorun getirdiği kirli kan doğrudan sağ ventriküle geçer.**",
-  ["Doğrudan sağ ventrikülüdür", "Bu VCI kanının yoludur", "Ductus venosus VCI'ye açılır", "Bu aorta-pulmoner geçittir"], None, K12)
+  ["Doğrudan sağ ventrikülüdür", "Ductus venosus VCI'ye açılır", "Bu VCI kanının yoludur", "Bu aorta-pulmoner geçittir"], None, K12)
 F(12, "foramen ovale yoluyla sol atrium’a",
   "Slayta göre v. cava inferior'un getirdiği temiz kan hangi yolla nereye geçer?",
   ["Foramen ovale yoluyla sol atriuma", "Foramen ovale yoluyla sağ ventriküle",
    "Ductus arteriosus yoluyla aortaya", "Ductus venosus yoluyla karaciğere",
    "Doğrudan sağ ventriküle"],
   "**V. cava inferior'un getirdiği temiz kan foramen ovale yoluyla sol atrium'a geçer.**",
-  ["Foramen ovale ve sol atriumdur", "Sol atriuma geçer", "Bu aorta-pulmoner geçittir", "Ductus venosus VCI'ye açılır"], None, K12)
+  ["Foramen ovale ve sol atriumdur", "Sol atriuma geçer", "Ductus venosus VCI'ye açılır", "Bu aorta-pulmoner geçittir"], None, K12)
 F(12, "septum interatriale’nin gelişmesiyle",
   "Slayta göre fetal hayatta sağ atriumdaki kanların kısmen karışması neye bağlıdır?",
   ["Septum interatriale'nin gelişmesine", "Septum interventriculare'nin gelişmesine",
@@ -145,7 +145,7 @@ F(13, "Bu kan alt extremiteye",
    "Karaciğere; v. porta hepatis ile birlikte tamamına",
    "Kalp kasına; aortun başlangıcındaki koroner arterlere"],
   "**Bu kan alt extremiteye karın ve pelvis içerisindeki organlara gider.**",
-  ["Alt ekstremite, karın ve pelvistir", "Burası arcus aorta kanının gittiği yerdir", "Fetal akciğerler devrede değildir", "Slaytta yoktur"], None, K13)
+  ["Burası arcus aorta kanının gittiği yerdir", "Alt ekstremite, karın ve pelvistir", "Fetal akciğerler devrede değildir", "Slaytta yoktur"], None, K13)
 F(13, "a. umbilicalisler aracılığı ile plasentaya",
   "Slayta göre aorta descendens'teki kanın bir kısmı hangi damarlarla ve niçin plasentaya geri döner?",
   ["A. umbilicalis'ler ile temizlenmek üzere", "V. umbilicalis ile temizlenmek üzere",
@@ -163,7 +163,7 @@ F(14, "solunumun başlaması, akciğerlerin",
    "Pulmoner damar direncinin artması ve akciğer kanının azalması",
    "A. umbilicalis'lerin genişlemesi ve plasenta kanının artması"],
   "**Doğumda plasenta'nın yeni doğan ile bağlantısının kesilmesi sonucu solunumun başlaması, akciğerlerin hava ile dolması gerçekleşir.**",
-  ["Solunum başlar", "Ductus venosus kapanır", "Sol atrium basıncı yükselir", "Pulmoner direnç düşer"], None, K14)
+  ["Ductus venosus kapanır", "Sol atrium basıncı yükselir", "Pulmoner direnç düşer", "Solunum başlar"], None, K14)
 F(14, "sol atrium basıncı yükselir",
   "Slayta göre doğumdan sonra sol atrium basıncının yükselmesinin nedeni nedir?",
   ["Akciğerlerden kalbe dönen kan miktarının artması", "Akciğerlerden kalbe dönen kan miktarının azalması",
@@ -202,7 +202,7 @@ F(15, "pulmoner damar direncinin önemli",
    "Her iki atriumdaki basıncı eşit hale getirir",
    "Ductus arteriosus'un genişlemesine neden olur"],
   "**Akciğerlerdeki pulmoner damar direncinin önemli ölçüde düşmesi, sağ atriumdaki sistolik kan basıncını, sol atriumdakinden daha düşük hale dönüştürür.**",
-  ["Sağ atrium basıncı düşer", "Tersidir", "Slaytta yoktur", "Slaytta yoktur"], None, K15)
+  ["Tersidir", "Slaytta yoktur", "Sağ atrium basıncı düşer", "Slaytta yoktur"], None, K15)
 F(15, "şiddetli ağlama nöbetlerinde geri",
   "Slayta göre basınç farkına bağlı fizyolojik kapanma yenidoğanlarda hangi durumda geri dönüşümlüdür ve sonucu nedir?",
   ["Şiddetli ağlama nöbetlerinde; bebeğin siyanotik tablolara girmesine neden olur",
@@ -222,7 +222,7 @@ F(15, "fossa ovalis oluşur",
   ["Fossa ovalis", "Limbus fossa ovalis", "Crista terminalis",
    "Lig. arteriosum", "Lig. venosum"],
   "**Septum interatriale ile kapağın kaynaşması sonucu, fossa ovalis oluşur.**",
-  ["Fossa ovalis'tir", "Bu fossanın kenarıdır", "Bu sulcus terminalis'in çıkıntısıdır", "Bu ductus arteriosus artığıdır"], None, K15)
+  ["Fossa ovalis'tir", "Bu sulcus terminalis'in çıkıntısıdır", "Bu fossanın kenarıdır", "Bu ductus arteriosus artığıdır"], None, K15)
 F(15, "%10-15 sıklıkta",
   "Slayta göre foramen ovale'de anatomik kapanmanın olmama sıklığı nedir?",
   ["%10-15", "%25", "%9", "%0,01-0,02", "%50"],
@@ -248,7 +248,7 @@ F(16, "yaklaşık 1-3 aylık bir süre",
   ["Yaklaşık 1-3 ay", "Yaklaşık 1-3 hafta", "Yaklaşık 2-5 gün",
    "Yaklaşık birkaç dakika", "Yaklaşık 1 yıl"],
   "**Ductus arteriosus'un anatomik olarak tam kapanabilmesi için yaklaşık 1-3 aylık bir süre gerekir.**",
-  ["1-3 aydır", "Hafta değil aydır", "Bu v. umbilicalis için geçerlidir", "Bu a. umbilicalis için geçerlidir"], None, K16)
+  ["Hafta değil aydır", "1-3 aydır", "Bu v. umbilicalis için geçerlidir", "Bu a. umbilicalis için geçerlidir"], None, K16)
 F(16, "doğumdan birkaç dakika sonra damar",
   "Slayta göre a. umbilicalis'lerin kapanması ne zaman ve nasıl gerçekleşir?",
   ["Doğumdan birkaç dakika sonra damar duvarındaki düz kasların kasılması sonucu",
@@ -266,7 +266,7 @@ F(16, "lig. umbilicale mediale",
    "Göbekten a. vesicalis superior'a kadar olan bölümü kapanır; lig. venosum'u oluşturur",
    "Yalnızca göbeğe en yakın 1 cm'lik bölümü kapanır; lig. arteriosum'u oluşturur"],
   "**Arterin göbekten a. vesicalis superior'a kadar olan bölümü kapanır; lig. umbilicale mediale'yi oluştururlar.**",
-  ["A. vesicalis superior'a kadardır", "Sınır a. vesicalis superior'dur", "Tamamı kapanmaz", "Oluşan bağ farklıdır"], None, K16)
+  ["A. vesicalis superior'a kadardır", "Tamamı kapanmaz", "Sınır a. vesicalis superior'dur", "Oluşan bağ farklıdır"], None, K16)
 F(21, "Geri kalan bölümü açık",
   "Slayta göre a. umbilicalis'in geri kalan bölümü için hangisi doğrudur?",
   ["Açık kalır", "Tamamen kapanır", "Lig. venosum'a dönüşür",
@@ -283,7 +283,7 @@ F(17, "doğumdan 2-5 gün sonra kapanır",
    "Doğumdan 1-3 ay sonra; lig. arteriosum'u oluşturur",
    "Doğumdan birkaç ay sonra; lig. umbilicale mediale'yi oluşturur"],
   "**V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis'i oluşturur.**",
-  ["2-5 gün ve lig. teres hepatistir", "Lig. venosum ductus venosus artığıdır", "Birkaç dakika a. umbilicalis içindir", "1-3 ay ductus arteriosus içindir"], None, K17)
+  ["Lig. venosum ductus venosus artığıdır", "Birkaç dakika a. umbilicalis içindir", "2-5 gün ve lig. teres hepatistir", "1-3 ay ductus arteriosus içindir"], None, K17)
 F(17, "lig. venosum denilen yapı",
   "Slayta göre ductus venosus'un kapanmasıyla hangi yapı oluşur?",
   ["Lig. venosum", "Lig. teres hepatis", "Lig. arteriosum",
@@ -305,7 +305,7 @@ F(17, "sol kalp daha kuvvetlidir",
    "Sol atrium basıncının doğumdan sonra düşmesi",
    "Ductus arteriosus'un doğumdan sonra genişlemesi"],
   "**Doğumdan sonra küçük ve büyük dolaşımların sağ ve sol kalbe yapacakları direnç farklı olacağından sol kalp daha kuvvetlidir.**",
-  ["Direnç farkıdır", "Doğumdan sonra küçük dolaşıma katılır", "Normalde kapanır", "Basınç yükselir"], None, K17)
+  ["Doğumdan sonra küçük dolaşıma katılır", "Direnç farkıdır", "Normalde kapanır", "Basınç yükselir"], None, K17)
 
 K18 = "PATENT DUCTUS ARTERIOSUS (PDA)|**Tanım**: ductus arteriosus'un doğumdan sonra **açık kalması** · **Yer**: **aorta descendens ile sol a. pulmonalis arasında** · **Intrauterin işlev**: **a. pulmonalis'ten aortaya** kan geçişi; doğumdan sonra **gittikçe daralarak** kapanır · **Sonuç**: aortadaki **yüksek basınçlı kan a. pulmonalis'e** geçer → **pulmoner kan dolaşımının basıncı yükselir** · **Tedavi**: cerrahi olarak **kesilip bağlanmalıdır**"
 F(18, "doğumdan sonra açık kalmasıdır",
@@ -355,7 +355,7 @@ F(18, "tek başına",
    "Yalnızca septum interatriale defekti (ASD) ile birlikte, tek başına olmadan bulunur",
    "Yalnızca dekstrokardi ve situs inversus totalis ile birlikte, tek başına olmadan bulunur"],
   "**Ductus arteriosus'un kapanmaması tek başına konjenital bir anomali olabileceği gibi, diğer anomalilerle birlikte de bulunabilir.**",
-  ["İkisi de olabilir", "Birlikte de bulunabilir", "Yalnızca Fallot ile değildir", "Yalnızca ASD ile değildir"], None, K18)
+  ["İkisi de olabilir", "Yalnızca Fallot ile değildir", "Birlikte de bulunabilir", "Yalnızca ASD ile değildir"], None, K18)
 
 K23 = "ATRİAL SEPTAL DEFEKT (ASD)|**Normalde**: doğumdan sonra **septum primum ve septum secundum** hiçbir delik bırakmayacak şekilde kaynaşır (foramen ovale kapanır) · **ASD**: **%25** sıklıkta septum interatriale'de **küçük bir açıklık** kalır · **küçük ASD klinik önem taşımaz**; **geniş ASD**: sol atriumdaki **oksijenize kan sağ atriuma** geçer → klinik bulgu · **Pulmoner aşırı yüklenme** → sağ atrium, sağ ventrikül ve truncus pulmonalis'te **dilatasyon**"
 F(23, "septum primum ve septum secundum",
@@ -408,7 +408,7 @@ F(27, "pars muscularis’inden ayrı olarak gelişir",
    "Septum primum'dan devam ederek gelişir", "Septum secundum'dan devam ederek gelişir",
    "Anulus fibrosus'lardan uzanarak gelişir"],
   "**Septum interventriculare'nin pars membranacea'sı pars muscularis'inden ayrı olarak gelişir.**",
-  ["Ayrı gelişir", "Ayrı gelişir, birlikte değil", "Bunlar atrium septumudur", "Bunlar atrium septumudur"], None, K27)
+  ["Ayrı gelişir, birlikte değil", "Ayrı gelişir", "Bunlar atrium septumudur", "Bunlar atrium septumudur"], None, K27)
 F(27, "foramen interventriculare’nin",
   "Slayta göre pars membranacea gelişim sürecinde neyin kapanmasıyla şekillenir ve VSD nasıl ortaya çıkar?",
   ["Foramen interventriculare'nin kapanmasıyla şekillenir; bu deliğin kapanmaması ile VSD ortaya çıkar",
@@ -417,7 +417,7 @@ F(27, "foramen interventriculare’nin",
    "Ductus venosus'un kapanmasıyla şekillenir; bunun kapanmaması ile VSD ortaya çıkar",
    "Septum primum'un kapanmasıyla şekillenir; bunun kapanmaması ile VSD ortaya çıkar"],
   "**Embriyolojik kökeni nedeniyle, pars membranacea gelişim sürecinde foramen interventriculare'nin kapanmasıyla şekillenir. Bu deliğin kapanmaması ile ventriküler septal defekt (VSD) ortaya çıkar.**",
-  ["Foramen interventriculare'dir", "Foramen ovale atriumlar arasındadır", "Bu aorta-pulmoner geçittir", "Bu karaciğeri atlatan geçittir"], None, K27)
+  ["Foramen ovale atriumlar arasındadır", "Foramen interventriculare'dir", "Bu aorta-pulmoner geçittir", "Bu karaciğeri atlatan geçittir"], None, K27)
 F(27, "İzole VSD’ler konjenital kalp",
   "Slayta göre izole VSD'ler konjenital kalp hastalıklarının tümü içinde hangi sıklıkta görülür?",
   ["Yaklaşık %25", "Yaklaşık %9", "Yaklaşık %10-15",
@@ -476,7 +476,7 @@ F(32, "a. pulmonalis stenozu",
   ["A. pulmonalis stenozu", "Aorta stenozu", "Mitral kapak stenozu",
    "Triküspit kapak stenozu", "V. cava inferior stenozu"],
   "**Bu anomalide 1-a. pulmonalis stenozu bulunur.**",
-  ["A. pulmonalis stenozudur", "Aorta sağdan çıkar, darlık yoktur", "Slaytta yoktur", "Slaytta yoktur"], None, K32)
+  ["Aorta sağdan çıkar, darlık yoktur", "A. pulmonalis stenozudur", "Slaytta yoktur", "Slaytta yoktur"], None, K32)
 F(32, "aorta’nın sağdan çıkması",
   "Slayta göre Fallot tetralojisinde aorta ile ilgili bulgu nedir?",
   ["Aorta'nın sağdan çıkması", "Aorta'nın soldan çıkması",
@@ -490,7 +490,7 @@ F(32, "sağ ventriküldeki yüksek",
    "Sol atriumdaki yüksek basınç", "Pulmoner damar direncinin düşmesi",
    "Aortadaki düşük basınç"],
   "**Bu anomalide 4-sağ ventriküldeki yüksek basınç nedeniyle sağ ventrikül hipertrofisi görülür.**",
-  ["Sağ ventriküldeki yüksek basınçtır", "Sağ ventrikül söz konusudur", "Sağ taraf etkilenir", "Direnç düşmesi doğumda olur"], None, K32)
+  ["Sağ ventriküldeki yüksek basınçtır", "Sağ ventrikül söz konusudur", "Direnç düşmesi doğumda olur", "Sağ taraf etkilenir"], None, K32)
 
 K34 = "FALLOT TETRALOJİSİ: KLİNİK|**Bulgular**: **morarma**, **kilo kaybı**, **fiziksel aktivitede bulunamama** · **Çömelme**: tipik olarak **efor sırasında veya sonrasında solunum yetmezliği** nedeniyle çocuk **çömelme pozisyonunda** kalmayı tercih eder · **Mekanizma**: çömelerek **karın içi venlerindeki kanın geri dönüşü artırılır** + **alt ekstremite arterlerinin bükülmesi** ile **sistemik arteriyel dayanıklılık** sağlanır · **Tedavi**: cerrahi"
 F(34, "morarma, kilo kaybı",

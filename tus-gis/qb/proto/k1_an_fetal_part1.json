@@ -92,9 +92,9 @@
   "hl": "Plesentadaki fetal kan v.umbilicalis",
   "x": {
    "B": "Slaytta yoktur",
-   "C": "Temiz kandır",
+   "C": "Kirli kanı a. umbilicalis taşır",
    "D": "Slaytta yoktur",
-   "E": "Kirli kanı a. umbilicalis taşır"
+   "E": "Temiz kandır"
   },
   "akilda": "FETAL DOLAŞIM|**Tanım**: anne karnında embriyo ve fetüsün beslenmesini sağlayan kan dolaşımı · madde alışverişi **göbek kordonu** ile · **Göbek kordonu**: **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz kan**; intrauterin hayatta **2 adet**, sonra **sağ taraftaki kaybolur**, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli kan** taşır",
   "deck": "k1_an_fetal"
@@ -141,9 +141,9 @@
   "p": 1,
   "hl": "A. iliaca interna’nın dalıdır",
   "x": {
-   "A": "A. iliaca interna ve kirli kandır",
+   "A": "İnterna'dır, externa değil",
    "B": "Kirli kan taşır",
-   "D": "İnterna'dır, externa değil",
+   "D": "A. iliaca interna ve kirli kandır",
    "E": "A. iliaca interna'nın dalıdır"
   },
   "akilda": "FETAL DOLAŞIM|**Tanım**: anne karnında embriyo ve fetüsün beslenmesini sağlayan kan dolaşımı · madde alışverişi **göbek kordonu** ile · **Göbek kordonu**: **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz kan**; intrauterin hayatta **2 adet**, sonra **sağ taraftaki kaybolur**, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli kan** taşır",
@@ -191,10 +191,10 @@
   "p": 7,
   "hl": "v. hepatica’lar aracılığı ile v. cava inferior’a",
   "x": {
-   "A": "Ductus venosus karaciğeri atlatır",
-   "B": "V. porta kanı karaciğere getirir",
+   "A": "VCS değil VCI'dir",
+   "B": "Ductus venosus karaciğeri atlatır",
    "C": "V. hepatica ve VCI'dir",
-   "E": "VCS değil VCI'dir"
+   "E": "V. porta kanı karaciğere getirir"
   },
   "akilda": "V. UMBILICALIS KANININ YOLLARI|**1**: kanın **büyük kısmı** **v. porta hepatis**'in kanı ile birlikte karaciğere girer → dağıldıktan sonra **v. hepatica**'larla **v. cava inferior**'a · **2**: bir kısmı **v. porta ile birleşmeden** direkt karaciğere girer → yine v. hepatica'larla VCI'ye · **3**: geriye kalan kısım **ductus venosus** ile **karaciğere uğramadan** direkt **v. cava inferior**'a",
   "deck": "k1_an_fetal"
@@ -217,9 +217,9 @@
   "hl": "direkt olarak karaciğere girer",
   "x": {
    "B": "Bunlar karaciğerden çıkan venlerdir",
-   "C": "Büyük kısmı birleşerek girer",
+   "C": "Ductus venosus karaciğeri atlatır",
    "D": "Birleşmeden girer",
-   "E": "Ductus venosus karaciğeri atlatır"
+   "E": "Büyük kısmı birleşerek girer"
   },
   "akilda": "V. UMBILICALIS KANININ YOLLARI|**1**: kanın **büyük kısmı** **v. porta hepatis**'in kanı ile birlikte karaciğere girer → dağıldıktan sonra **v. hepatica**'larla **v. cava inferior**'a · **2**: bir kısmı **v. porta ile birleşmeden** direkt karaciğere girer → yine v. hepatica'larla VCI'ye · **3**: geriye kalan kısım **ductus venosus** ile **karaciğere uğramadan** direkt **v. cava inferior**'a",
   "deck": "k1_an_fetal"
@@ -316,9 +316,9 @@
   "p": 12,
   "hl": "V. cava superiorun getirdiği kirli kan",
   "x": {
-   "A": "Bu VCI kanının yoludur",
+   "A": "Ductus venosus VCI'ye açılır",
    "B": "Bu aorta-pulmoner geçittir",
-   "C": "Ductus venosus VCI'ye açılır",
+   "C": "Bu VCI kanının yoludur",
    "E": "Doğrudan sağ ventrikülüdür"
   },
   "akilda": "FETAL DOLAŞIM ÖZETİ|**1**: **plasenta** fetustan gelen venöz kanı **oksijen ve besin** yönünden zenginleştirir · **2**: v. umbilicalis kanının **büyük çoğunluğu karaciğerden geçerek** VCI'ye ulaşır → bu yüzden **karaciğer fötal hayatın ilk dönemlerinde oldukça büyüktür** · **3**: **VCS**'nin getirdiği **kirli** kan **doğrudan sağ ventriküle**, **VCI**'nin getirdiği **temiz** kan **foramen ovale** ile **sol atriuma** geçer; septum interatriale gelişince kanlar **kısmen karışır**",
@@ -341,9 +341,9 @@
   "p": 12,
   "hl": "foramen ovale yoluyla sol atrium’a",
   "x": {
-   "A": "Ductus venosus VCI'ye açılır",
+   "A": "Bu aorta-pulmoner geçittir",
    "B": "Sol atriuma geçer",
-   "D": "Bu aorta-pulmoner geçittir",
+   "D": "Ductus venosus VCI'ye açılır",
    "E": "Foramen ovale ve sol atriumdur"
   },
   "akilda": "FETAL DOLAŞIM ÖZETİ|**1**: **plasenta** fetustan gelen venöz kanı **oksijen ve besin** yönünden zenginleştirir · **2**: v. umbilicalis kanının **büyük çoğunluğu karaciğerden geçerek** VCI'ye ulaşır → bu yüzden **karaciğer fötal hayatın ilk dönemlerinde oldukça büyüktür** · **3**: **VCS**'nin getirdiği **kirli** kan **doğrudan sağ ventriküle**, **VCI**'nin getirdiği **temiz** kan **foramen ovale** ile **sol atriuma** geçer; septum interatriale gelişince kanlar **kısmen karışır**",
@@ -491,10 +491,10 @@
   "p": 13,
   "hl": "Bu kan alt extremiteye",
   "x": {
-   "B": "Burası arcus aorta kanının gittiği yerdir",
+   "B": "Alt ekstremite, karın ve pelvistir",
    "C": "Slaytta yoktur",
    "D": "Fetal akciğerler devrede değildir",
-   "E": "Alt ekstremite, karın ve pelvistir"
+   "E": "Burası arcus aorta kanının gittiği yerdir"
   },
   "akilda": "FETAL DOLAŞIM ÖZETİ (devam)|**4**: plasentadaki temiz kan v. umbilicalis ile gelir, **VCI ve v. portae hepatis**'teki venöz kanla **karışır**; büyük bölümü **arcus aortaya** geçerek **baş, boyun ve üst ekstremiteye** gider · **5**: **aorta descendens**'teki kanın **büyük çoğunluğu truncus pulmonalis**'ten, az kısmı **arcus aortae**'den gelir; **daha az besin ve oksijen** içerir; **alt ekstremite, karın ve pelvis** organlarına gider; bir kısmı **a. umbilicalis**'lerle plasentaya **geri döner**",
   "deck": "k1_an_fetal"
@@ -541,10 +541,10 @@
   "p": 14,
   "hl": "solunumun başlaması, akciğerlerin",
   "x": {
-   "B": "Sol atrium basıncı yükselir",
-   "C": "Pulmoner direnç düşer",
-   "D": "Solunum başlar",
-   "E": "Ductus venosus kapanır"
+   "B": "Pulmoner direnç düşer",
+   "C": "Solunum başlar",
+   "D": "Ductus venosus kapanır",
+   "E": "Sol atrium basıncı yükselir"
   },
   "akilda": "DOĞUMDAN SONRAKİ DEĞİŞİKLİKLER|**Doğumda**: plasenta bağlantısı kesilir → **solunum başlar**, akciğerler **hava ile dolar** · akciğerlerden kalbe dönen kan artar → **sol atrium basıncı yükselir** → **foramen ovale üzerindeki kapakçık sağa itilerek delik kapanır** · foramen ovale kapanınca sağ atriuma gelen kanın **tümü** sağ ventriküle ve **akciğerlere** gönderilir",
   "deck": "k1_an_fetal"
@@ -666,10 +666,10 @@
   "p": 15,
   "hl": "pulmoner damar direncinin önemli",
   "x": {
-   "B": "Sağ atrium basıncı düşer",
+   "B": "Tersidir",
    "C": "Slaytta yoktur",
-   "D": "Slaytta yoktur",
-   "E": "Tersidir"
+   "D": "Sağ atrium basıncı düşer",
+   "E": "Slaytta yoktur"
   },
   "akilda": "FORAMEN OVALE'NİN KAPANMASI|**İki aşamada** gerçekleşir · **Fizyolojik**: pulmoner damar direncinin düşmesi → sağ atrium **sistolik** basıncı sol atriumdakinden **daha düşük**; şiddetli **ağlama nöbetlerinde geri dönüşümlü** → bebek **siyanotik** tablolara girer · **Anatomik**: **birkaç ay** sonra tam kapanma; septum interatriale ile kapağın kaynaşması → **fossa ovalis**; **%10-15** sıklıkta anatomik kapanma **olmaz**",
   "deck": "k1_an_fetal"
@@ -742,8 +742,8 @@
   "hl": "fossa ovalis oluşur",
   "x": {
    "A": "Bu ductus arteriosus artığıdır",
-   "B": "Bu fossanın kenarıdır",
-   "D": "Bu sulcus terminalis'in çıkıntısıdır",
+   "B": "Bu sulcus terminalis'in çıkıntısıdır",
+   "D": "Bu fossanın kenarıdır",
    "E": "Fossa ovalis'tir"
   },
   "akilda": "FORAMEN OVALE'NİN KAPANMASI|**İki aşamada** gerçekleşir · **Fizyolojik**: pulmoner damar direncinin düşmesi → sağ atrium **sistolik** basıncı sol atriumdakinden **daha düşük**; şiddetli **ağlama nöbetlerinde geri dönüşümlü** → bebek **siyanotik** tablolara girer · **Anatomik**: **birkaç ay** sonra tam kapanma; septum interatriale ile kapağın kaynaşması → **fossa ovalis**; **%10-15** sıklıkta anatomik kapanma **olmaz**",
@@ -841,10 +841,10 @@
   "p": 16,
   "hl": "yaklaşık 1-3 aylık bir süre",
   "x": {
-   "A": "Hafta değil aydır",
+   "A": "1-3 aydır",
    "B": "Bu v. umbilicalis için geçerlidir",
    "C": "Bu a. umbilicalis için geçerlidir",
-   "D": "1-3 aydır"
+   "D": "Hafta değil aydır"
   },
   "akilda": "DUCTUS ARTERIOSUS ve A. UMBILICALIS'in KAPANMASI|**Ductus arteriosus**: doğumdan sonra **solunumun başlaması** ile **büzülerek** kapanır → yerine **lig. arteriosum (Botalli)** kalır; anatomik tam kapanma **1-3 ay** · **A. umbilicalis**: kapanma doğumdan **birkaç dakika** sonra, damar duvarındaki **düz kasların kasılması** ile; göbekten **a. vesicalis superior**'a kadar olan bölüm kapanır → **lig. umbilicale mediale**; geri kalan bölüm **açık kalır**",
   "deck": "k1_an_fetal"
@@ -892,8 +892,8 @@
   "hl": "lig. umbilicale mediale",
   "x": {
    "A": "A. vesicalis superior'a kadardır",
-   "B": "Sınır a. vesicalis superior'dur",
-   "C": "Tamamı kapanmaz",
+   "B": "Tamamı kapanmaz",
+   "C": "Sınır a. vesicalis superior'dur",
    "E": "Oluşan bağ farklıdır"
   },
   "akilda": "DUCTUS ARTERIOSUS ve A. UMBILICALIS'in KAPANMASI|**Ductus arteriosus**: doğumdan sonra **solunumun başlaması** ile **büzülerek** kapanır → yerine **lig. arteriosum (Botalli)** kalır; anatomik tam kapanma **1-3 ay** · **A. umbilicalis**: kapanma doğumdan **birkaç dakika** sonra, damar duvarındaki **düz kasların kasılması** ile; göbekten **a. vesicalis superior**'a kadar olan bölüm kapanır → **lig. umbilicale mediale**; geri kalan bölüm **açık kalır**",
@@ -942,9 +942,9 @@
   "hl": "doğumdan 2-5 gün sonra kapanır",
   "x": {
    "A": "1-3 ay ductus arteriosus içindir",
-   "B": "2-5 gün ve lig. teres hepatistir",
-   "C": "Lig. venosum ductus venosus artığıdır",
-   "D": "Birkaç dakika a. umbilicalis içindir"
+   "B": "Lig. venosum ductus venosus artığıdır",
+   "C": "Birkaç dakika a. umbilicalis içindir",
+   "D": "2-5 gün ve lig. teres hepatistir"
   },
   "akilda": "V. UMBILICALIS, DUCTUS VENOSUS ve KALBİN GELİŞİMİ|**V. umbilicalis**: doğumdan **2-5 gün** sonra kapanır → **lig. teres hepatis** · **Ductus venosus** kapanınca → **lig. venosum** · **Fetal dönemde** sağ kalp **büyük dolaşıma** katıldığından **sağ ventrikül de sol ventrikül kadar gelişmiştir** · **Doğumdan sonra** küçük ve büyük dolaşımların direnci farklı olacağından **sol kalp daha kuvvetlidir**",
   "deck": "k1_an_fetal"
@@ -1016,10 +1016,10 @@
   "p": 17,
   "hl": "sol kalp daha kuvvetlidir",
   "x": {
-   "A": "Doğumdan sonra küçük dolaşıma katılır",
+   "A": "Direnç farkıdır",
    "B": "Basınç yükselir",
    "C": "Normalde kapanır",
-   "D": "Direnç farkıdır"
+   "D": "Doğumdan sonra küçük dolaşıma katılır"
   },
   "akilda": "V. UMBILICALIS, DUCTUS VENOSUS ve KALBİN GELİŞİMİ|**V. umbilicalis**: doğumdan **2-5 gün** sonra kapanır → **lig. teres hepatis** · **Ductus venosus** kapanınca → **lig. venosum** · **Fetal dönemde** sağ kalp **büyük dolaşıma** katıldığından **sağ ventrikül de sol ventrikül kadar gelişmiştir** · **Doğumdan sonra** küçük ve büyük dolaşımların direnci farklı olacağından **sol kalp daha kuvvetlidir**",
   "deck": "k1_an_fetal"
@@ -1167,9 +1167,9 @@
   "hl": "tek başına",
   "x": {
    "A": "İkisi de olabilir",
-   "B": "Yalnızca Fallot ile değildir",
+   "B": "Birlikte de bulunabilir",
    "D": "Yalnızca ASD ile değildir",
-   "E": "Birlikte de bulunabilir"
+   "E": "Yalnızca Fallot ile değildir"
   },
   "akilda": "PATENT DUCTUS ARTERIOSUS (PDA)|**Tanım**: ductus arteriosus'un doğumdan sonra **açık kalması** · **Yer**: **aorta descendens ile sol a. pulmonalis arasında** · **Intrauterin işlev**: **a. pulmonalis'ten aortaya** kan geçişi; doğumdan sonra **gittikçe daralarak** kapanır · **Sonuç**: aortadaki **yüksek basınçlı kan a. pulmonalis'e** geçer → **pulmoner kan dolaşımının basıncı yükselir** · **Tedavi**: cerrahi olarak **kesilip bağlanmalıdır**",
   "deck": "k1_an_fetal"
@@ -1342,8 +1342,8 @@
   "hl": "pars muscularis’inden ayrı olarak gelişir",
   "x": {
    "B": "Bunlar atrium septumudur",
-   "C": "Ayrı gelişir, birlikte değil",
-   "D": "Ayrı gelişir",
+   "C": "Ayrı gelişir",
+   "D": "Ayrı gelişir, birlikte değil",
    "E": "Bunlar atrium septumudur"
   },
   "akilda": "VENTRİKÜLER SEPTAL DEFEKT (VSD)|**Tanım**: septum interventriculare'nin açık kalması, **daha nadir**; **pars membranacea**'nın kapanma defekti · pars membranacea, pars muscularis'ten **ayrı olarak gelişir** · gelişim sürecinde **foramen interventriculare**'nin kapanmasıyla şekillenir; **bu deliğin kapanmaması** ile VSD ortaya çıkar · **İzole VSD**: konjenital kalp hastalıklarının tümü içinde yaklaşık **%25**",
@@ -1367,9 +1367,9 @@
   "hl": "foramen interventriculare’nin",
   "x": {
    "A": "Bu aorta-pulmoner geçittir",
-   "C": "Foramen ovale atriumlar arasındadır",
+   "C": "Foramen interventriculare'dir",
    "D": "Bu karaciğeri atlatan geçittir",
-   "E": "Foramen interventriculare'dir"
+   "E": "Foramen ovale atriumlar arasındadır"
   },
   "akilda": "VENTRİKÜLER SEPTAL DEFEKT (VSD)|**Tanım**: septum interventriculare'nin açık kalması, **daha nadir**; **pars membranacea**'nın kapanma defekti · pars membranacea, pars muscularis'ten **ayrı olarak gelişir** · gelişim sürecinde **foramen interventriculare**'nin kapanmasıyla şekillenir; **bu deliğin kapanmaması** ile VSD ortaya çıkar · **İzole VSD**: konjenital kalp hastalıklarının tümü içinde yaklaşık **%25**",
   "deck": "k1_an_fetal"
@@ -1592,8 +1592,8 @@
   "hl": "a. pulmonalis stenozu",
   "x": {
    "A": "Slaytta yoktur",
-   "B": "Aorta sağdan çıkar, darlık yoktur",
-   "C": "A. pulmonalis stenozudur",
+   "B": "A. pulmonalis stenozudur",
+   "C": "Aorta sağdan çıkar, darlık yoktur",
    "D": "Slaytta yoktur"
   },
   "akilda": "FALLOT TETRALOJİSİ|**Sıklık**: toplumda **%9** · **Yakınma**: **siyanoz ve nefes darlığı** · **Dört bileşen**: **1** a. pulmonalis **stenozu** · **2** septum interventriculare'nin **açık kalması** · **3** aorta'nın **sağdan çıkması** · **4** sağ ventriküldeki **yüksek basınç** nedeniyle **sağ ventrikül hipertrofisi**",
@@ -1641,10 +1641,10 @@
   "p": 32,
   "hl": "sağ ventriküldeki yüksek",
   "x": {
-   "A": "Sağ taraf etkilenir",
+   "A": "Direnç düşmesi doğumda olur",
    "B": "Sağ ventrikül söz konusudur",
    "C": "Sağ ventriküldeki yüksek basınçtır",
-   "E": "Direnç düşmesi doğumda olur"
+   "E": "Sağ taraf etkilenir"
   },
   "akilda": "FALLOT TETRALOJİSİ|**Sıklık**: toplumda **%9** · **Yakınma**: **siyanoz ve nefes darlığı** · **Dört bileşen**: **1** a. pulmonalis **stenozu** · **2** septum interventriculare'nin **açık kalması** · **3** aorta'nın **sağdan çıkması** · **4** sağ ventriküldeki **yüksek basınç** nedeniyle **sağ ventrikül hipertrofisi**",
   "deck": "k1_an_fetal"

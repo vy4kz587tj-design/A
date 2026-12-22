@@ -115,7 +115,7 @@ F(47, "Koagülaz negatif stafilokoklar (KNS), Corynebacterium,",
   "Slaytta idrar yollarının dışarıya yakın kısımlarını sıklıkla kaplayan bakteriler arasında hangisi sayılmamıştır?",
   ["Neisseria türleri", "Koagülaz negatif stafilokoklar", "Corynebacterium", "Lactobacillus türleri", "Escherichia coli"],
   "**İdrar yollarının dışarıya yakın olan kısımları sıklıkla: KNS, Corynebacterium, Lactobacillus türleri ve Gram-negatif basillerle (E.coli) kaplanmıştır.**",
-  ["Sayılmıştır", "Sayılmıştır", "Sayılmıştır", "Gram negatif basil örneğidir"], None, K47)
+  ["Gram negatif basil örneğidir", "Sayılmıştır", "Sayılmıştır", "Sayılmıştır"], None, K47)
 F(47, "Gram-negatif bakteriler, idrar yollarında enfeksiyona neden",
   "Slayta göre idrar yollarının dış kısmındaki florada bulunan hangi grup idrar yolu enfeksiyonuna neden olabilir?",
   ["Gram negatif bakteriler", "Koagülaz negatif stafilokoklar", "Corynebacterium türleri", "Lactobacillus türleri", "Difteroidler"],

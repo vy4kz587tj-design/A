@@ -74,12 +74,12 @@ F(7, "Bir enfeksiyon hastalığının seyrinde olabilen dönemler",
   "Slayttaki şemada hastalık döneminden sonra olası sonuçlar arasında hangisi gösterilmemiştir?",
   ["Prodrom", "İyileşme dönemi", "Kısıtlılık", "Ölüm", "Hepsi gösterilmiştir"],
   "**Hastalık Dönemi → İyileşme Dönemi / Kısıtlılık / Ölüm.** Prodrom hastalık döneminden ÖNCE gelir.",
-  ["Gösterilmiştir", "Gösterilmiştir", "Gösterilmiştir", "Prodrom bir sonuç değildir"], None, K7, shuf=False)
+  ["Gösterilmiştir", "Gösterilmiştir", "Prodrom bir sonuç değildir", "Gösterilmiştir"], None, K7, shuf=False)
 F(7, "Bir enfeksiyon hastalığının seyrinde olabilen dönemler",
   "Slayttaki şemada patojene maruziyetten hemen sonra gelen dönem hangisidir?",
   ["İnkübasyon dönemi", "Prodrom dönemi", "Hastalık dönemi", "İyileşme dönemi", "Kısıtlılık"],
   "**Patojene Maruziyet → İnkübasyon Dönemi (kuluçka süresi) → Prodrom Dönemi → Hastalık Dönemi.**",
-  ["İnkübasyondan sonra gelir", "Prodromdan sonra gelir", "Hastalık döneminden sonra gelir", "Hastalık döneminden sonra gelir"], None, K7)
+  ["İnkübasyondan sonra gelir", "Hastalık döneminden sonra gelir", "Prodromdan sonra gelir", "Hastalık döneminden sonra gelir"], None, K7)
 
 K9 = "5 AŞAMA: 'GİR-TUT-KOLONİ-YAY-HASAR'|1 **Giriş** · 2 **Tutunma (adherens)** · 3 **Kolonizasyon** · 4 **Yayılma ve invazyon** · 5 **Doku-hücre hasarı**. Sonuç: **iyileşme** (bağışık olur/olmaz) · **taşıyıcılık** · **kronikleşme** · **ölüm**."
 F(9, "2. Tutunma (adherens)",
@@ -138,7 +138,7 @@ F(11, "Çeşitli vücut sistemlerinin epitel yüzeylerine yapışan mo.lar",
   "Slayta göre epitel yüzeylerine yapışan mikroorganizmaların hastalık oluşturabilmek için yapması gerekenler arasında hangisi yoktur?",
   ["Toksoid forma dönüşebilme", "Buralarda çoğalabilme", "Bazen derin dokulara ulaşabilme", "Hücreleri istila edebilme", "Hepsi sayılmıştır"],
   "**Epitel yüzeylerine yapışan mo.lar hastalık oluşturabilmek için: buralarda çoğalabilme, bazen derin dokulara ulaşabilme, hücreleri istila edebilmedir.**",
-  ["Sayılmıştır", "Sayılmıştır", "Sayılmıştır", "Toksoid forma dönüşme ekzotoksinin özelliğidir"], None, K11, shuf=False)
+  ["Sayılmıştır", "Sayılmıştır", "Toksoid forma dönüşme ekzotoksinin özelliğidir", "Sayılmıştır"], None, K11, shuf=False)
 F(11, "için gerekli biyokimyasal yapılanmasına",
   "Slayta göre hastalık oluşturma süreci mikroorganizmanın hangi özelliklerine bağlıdır?",
   ["Üremek için biyokimyasal yapılanmasına ve savunmaya karşı koyup kaçabilmesine", "Yalnız boyutuna ve şekline",
@@ -157,7 +157,7 @@ F(12, "Virülans, mo.",
   ["Mo. ile konak arasındaki etkileşim; konağın da birçok özelliğine bağlı", "Yalnız mo.ya ait, konaktan bağımsız bir özellik",
    "Yalnız konağa ait bir savunma özelliği", "Mo.nın konaktan çıkış yolu", "Konağın antikor düzeyi"],
   "**Virülans, mo. – konak arasındaki etkileşimdir ve konağın da birçok özelliğine bağlıdır.**",
-  ["Slayt konağa da bağlı olduğunu söyler", "Virülans mo.nın konakla etkileşimidir", "Çıkış yolu zincir halkasıdır", "Antikor düzeyi konak savunmasıdır"],
+  ["Virülans mo.nın konakla etkileşimidir", "Slayt konağa da bağlı olduğunu söyler", "Çıkış yolu zincir halkasıdır", "Antikor düzeyi konak savunmasıdır"],
   "Tuzak: Virülansı sadece mikroba ait bir sabit sanmak.", K12)
 F(12, "Konak savunma sistemi ile kendisini hem mo.ya hem de",
   "Slayta göre konak savunma sistemi kendisini neye karşı korur?",
@@ -302,7 +302,7 @@ F(16, "Endotoksinler (LPS)",
   "Slayttaki virülans faktörleri listesinde toksinler başlığı altında sayılmayan hangisidir?",
   ["Lizozim", "Ekzotoksinler", "Endotoksinler (LPS)", "Peptidoglikan", "Hepsi sayılmıştır"],
   "**Toksinler: Ekzotoksinler, Endotoksinler (LPS), Peptidoglikan.** Lizozim konağın savunma enzimidir.",
-  ["Sayılmıştır", "Sayılmıştır", "Sayılmıştır", "Lizozim sayılmamıştır"], None, K16, shuf=False)
+  ["Sayılmıştır", "Sayılmıştır", "Lizozim sayılmamıştır", "Sayılmıştır"], None, K16, shuf=False)
 F(16, "Fagositoz ve immün cevaptan",
   "Slaytta 'fagositoz ve immün cevaptan kaçış' başlığı altında verilen virülans faktörleri hangileridir?",
   ["Antifagositik faktörler ve hücre içi üreme", "Gaz ve asit üretimi", "Ekzotoksin ve endotoksin salınımı",
@@ -394,7 +394,7 @@ F(20, "Ör: S.pneumonia’nın kapsüllü formları ciddi alt solunum yolları",
   ["Kapsüllüler ciddi alt SYE yapar; kapsülsüzler üst SY florasında bulunur", "Kapsülsüzler ciddi alt SYE yapar; kapsüllüler florada bulunur",
    "İkisi de yalnız üst SY florasında bulunur", "İkisi de eşit derecede virülandır", "Kapsüllüler yalnız deride hastalık yapar"],
   "**Ör: S. pneumoniae'nın kapsüllü formları ciddi alt solunum yolları enf.larına yol açarken kapsülsüz formları üst solunum yolları normal florasında bulunur.**",
-  ["Ters verilmiştir", "Kapsüllüler hastalık yapar", "Kapsüllüler daha virülandır", "Slaytta deri geçmez"],
+  ["Ters verilmiştir", "Slaytta deri geçmez", "Kapsüllüler daha virülandır", "Kapsüllüler hastalık yapar"],
   "Tuzak: Kapsüllü/kapsülsüz formların yerini değiştirmek.", K20)
 F(20, "enf.larına yol açarken kapsülsüz formları üst solunum yolları",
   "Antifagositik faktörler ile ilgili;\nI. Kapsül mo.yu fagositozdan korur.\nII. Kapsülsüz S. pneumoniae üst solunum yolu florasında bulunabilir.\nIII. Kapsüllü mo.lar az virülandır.\nifadelerinden hangileri doğrudur?",

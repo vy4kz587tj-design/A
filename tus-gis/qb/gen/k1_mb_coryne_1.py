@@ -41,7 +41,7 @@ F(3, "Gruba “korineform (lobut şeklinde) bakteriler” denir.",
   "Slayta göre aerop sporsuz Gram pozitif çomaklar grubuna ne ad verilir?",
   ["Korineform (lobut şeklinde) bakteriler", "Aktinomisetler", "Mikobakteriler", "Spiroketler", "Aside dirençli boyanan mikobakteriler"],
   "**Gruba 'korineform (lobut şeklinde) bakteriler' denir.**",
-  ["Slaytta yoktur", "Aside dirençli boyanır; bu grup boyanmaz", "Slaytta yoktur", "Slaytta yoktur"], None, K3)
+  ["Slaytta yoktur", "Slaytta yoktur", "Slaytta yoktur", "Aside dirençli boyanır; bu grup boyanmaz"], None, K3)
 F(3, "önemli ve sık görülen",
   "Slayta göre korineform bakteriler grubunun en önemli ve sık görülen cinsi hangisidir?",
   ["Corynebacterium", "Listeria", "Gardnerella", "Erysipelothrix", "Rhodococcus"],
@@ -59,7 +59,7 @@ F(4, "diaminopimelik asit (meso-DAP) ve kısa zincirli mikolik asitler",
   "Slayta göre Corynebacterium hücre duvarındaki mikolik asitler nasıldır?",
   ["Kısa zincirli", "Uzun zincirli", "Dallanmış ve çok uzun", "Hiç bulunmaz", "Yalnızca kapsülde bulunur"],
   "**...meso-diaminopimelik asit (meso-DAP) ve kısa zincirli mikolik asitler içerir.**",
-  ["Uzun zincir mikobakterilerdedir", "Slaytta yoktur", "Bulunur", "Duvardadır"], None, K4)
+  ["Uzun zincir mikobakterilerdedir", "Slaytta yoktur", "Duvardadır", "Bulunur"], None, K4)
 F(4, "kısa zincirlere sahip Corynebacterium boyanmaz.",
   "Corynebacterium'un aside dirençli boyanmamasının slayttaki nedeni hangisidir?",
   ["Mikolik asitlerinin kısa zincirli olması", "Hücre duvarında hiç mikolik asit bulunmaması", "Kalın bir kapsülünün olması",
@@ -294,7 +294,7 @@ F(12, "bir polipeptittir",
   ["A ve B ünitelerinden oluşan tek bir polipeptit", "Birbirinden bağımsız beş alt ünite", "Lipid ve şekerden oluşan bir kompleks",
    "Yalnızca A ünitesinden oluşan peptit", "İki ayrı plazmid ürünü olan iki protein"],
   "**Toksin molekülü A, B ünitelerden oluşan tek bir polipeptittir ve üç bölgesi fonksiyoneldir.**",
-  ["Slaytta yoktur", "Protein yapıdadır", "B ünitesi de vardır", "Faj kökenlidir"], None, K12)
+  ["Slaytta yoktur", "B ünitesi de vardır", "Faj kökenlidir", "Protein yapıdadır"], None, K12)
 F(12, "A ünitesi; katalitik bölgeyi içerir ve TOKSİKtir.",
   "Slayta göre difteri toksininin A ünitesi için hangisi doğrudur?",
   ["Katalitik bölgeyi içerir ve toksiktir", "Reseptöre bağlanma bölgesini içerir", "Translokasyon bölgesini içerir",

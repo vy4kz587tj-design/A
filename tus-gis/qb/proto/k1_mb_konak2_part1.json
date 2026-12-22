@@ -271,8 +271,8 @@
   "x": {
    "B": "Gösterilmiştir",
    "C": "Gösterilmiştir",
-   "D": "Gösterilmiştir",
-   "E": "Prodrom bir sonuç değildir"
+   "D": "Prodrom bir sonuç değildir",
+   "E": "Gösterilmiştir"
   },
   "akilda": "SEYİR: MARUZİYET → İNKÜBASYON → PRODROM → HASTALIK → 3 SON|**İnkübasyon = kuluçka süresi**. Son: **iyileşme / kısıtlılık / ölüm**. Kod: '**M-İ-P-H**' = '**Mİ** **P**aHalı?'",
   "deck": "k1_mb_konak2"
@@ -294,9 +294,9 @@
   "p": 7,
   "hl": "Bir enfeksiyon hastalığının seyrinde olabilen dönemler",
   "x": {
-   "A": "Prodromdan sonra gelir",
+   "A": "Hastalık döneminden sonra gelir",
    "B": "İnkübasyondan sonra gelir",
-   "C": "Hastalık döneminden sonra gelir",
+   "C": "Prodromdan sonra gelir",
    "D": "Hastalık döneminden sonra gelir"
   },
   "akilda": "SEYİR: MARUZİYET → İNKÜBASYON → PRODROM → HASTALIK → 3 SON|**İnkübasyon = kuluçka süresi**. Son: **iyileşme / kısıtlılık / ölüm**. Kod: '**M-İ-P-H**' = '**Mİ** **P**aHalı?'",
@@ -523,8 +523,8 @@
   "x": {
    "B": "Sayılmıştır",
    "C": "Sayılmıştır",
-   "D": "Sayılmıştır",
-   "E": "Toksoid forma dönüşme ekzotoksinin özelliğidir"
+   "D": "Toksoid forma dönüşme ekzotoksinin özelliğidir",
+   "E": "Sayılmıştır"
   },
   "akilda": "EPİTELDEN SONRA 3 ADIM: ÇOĞAL – DERİNE İN – İSTİLA ET|Hastalık süreci 2 şeye bağlı: **beslenip üremek için biyokimyasal yapılanma** + **savunmaya karşı koyma / kaçma** yeteneği.",
   "deck": "k1_mb_konak2"
@@ -596,9 +596,9 @@
   "p": 12,
   "hl": "Virülans, mo.",
   "x": {
-   "A": "Slayt konağa da bağlı olduğunu söyler",
+   "A": "Virülans mo.nın konakla etkileşimidir",
    "B": "Antikor düzeyi konak savunmasıdır",
-   "D": "Virülans mo.nın konakla etkileşimidir",
+   "D": "Slayt konağa da bağlı olduğunu söyler",
    "E": "Çıkış yolu zincir halkasıdır"
   },
   "trap": "Tuzak: Virülansı sadece mikroba ait bir sabit sanmak.",
@@ -1201,8 +1201,8 @@
   "x": {
    "B": "Sayılmıştır",
    "C": "Sayılmıştır",
-   "D": "Sayılmıştır",
-   "E": "Lizozim sayılmamıştır"
+   "D": "Lizozim sayılmamıştır",
+   "E": "Sayılmıştır"
   },
   "akilda": "VİRÜLANS 8'Lİ: 'A-İ-Y-K-E-T-A-D'|**A**dezyon · **İ**nvazyon · **Y**an ürünler (gaz, asit) · **K**açış (antifagositik, hücre içi üreme) · **E**nzimler (**agresinler**, **IgA proteaz**) · **T**oksinler (ekzo, **endo=LPS**, peptidoglikan) · **A**ntijenik farklılık · **D**irenç.",
   "deck": "k1_mb_konak2"
@@ -1601,9 +1601,9 @@
   "hl": "Ör: S.pneumonia’nın kapsüllü formları ciddi alt solunum yolları",
   "x": {
    "A": "Kapsüllüler daha virülandır",
-   "B": "Kapsüllüler hastalık yapar",
+   "B": "Slaytta deri geçmez",
    "D": "Ters verilmiştir",
-   "E": "Slaytta deri geçmez"
+   "E": "Kapsüllüler hastalık yapar"
   },
   "trap": "Tuzak: Kapsüllü/kapsülsüz formların yerini değiştirmek.",
   "akilda": "KAPSÜL = YAĞMURLUK (FAGOSİT TUTAMAZ)|Savunmanın **en başı fagositoz**; **kapsül** korur → **kapsüllü = çok virülan**. **S. pneumoniae**: **kapsüllü → ciddi ALT SYE**, **kapsülsüz → ÜST SY florası**.",
@@ -2253,10 +2253,10 @@
   "p": 26,
   "hl": "•Gram-negatif bakterilerin hücre duvarı",
   "x": {
-   "A": "Endotoksin yalnız Gram (–)'lerde vardır",
-   "B": "Slaytta verilmemiştir",
+   "A": "Bu ekzotoksin için geçerlidir",
+   "B": "Endotoksin yalnız Gram (–)'lerde vardır",
    "C": "Slaytta verilmemiştir",
-   "D": "Bu ekzotoksin için geçerlidir"
+   "D": "Slaytta verilmemiştir"
   },
   "trap": "Tuzak: 'Hem Gram (+) hem Gram (–)' ekzotoksinin özelliğidir.",
   "akilda": "ENDOTOKSİN = 'LPS-LİPİT A, İÇERİDEKİ DÜŞMAN'|**Gram (–)** duvarı **LPS**; etkili kısım **lipit A**. Bakteri **parçalanırken/ürerken** çıkar. **Kromozomal**. **Zayıf antijen, toksoit OLMAZ**. **Spesifik reseptör YOK**, **hepsi aynı mekanizma**. Etki: **IL-1 → ATEŞ**, lökopeni-lökositoz, **DIC**, iskemi, hemorajik nekroz, döküntü, **endotoksemik ŞOK**.",
@@ -2780,10 +2780,10 @@
   "p": 28,
   "hl": "Isıya dayanıksızdır. 60oC üzeri harap olur.",
   "x": {
-   "B": "Endotoksinin etkili kısmıdır",
-   "C": "Endotoksin yapısıdır",
+   "B": "60°C'de toksik etkisi kaybolmaz",
+   "C": "Endotoksinin etkili kısmıdır",
    "D": "Slaytta bu bağlamda verilmemiştir",
-   "E": "60°C'de toksik etkisi kaybolmaz"
+   "E": "Endotoksin yapısıdır"
   },
   "trap": "Tuzak: 'Protein = ısıya dayanıksız' mantığını unutmak.",
   "akilda": "EKZO vs ENDO: 60°C TESTİ|**Ekzo**: canlıdan salınır · G(+) ve G(–) · **polipeptit** · **60°C üzeri harap** · güçlü antijen, **yüksek antitoksin** · **toksoit olur** · µg altı öldürücü · reseptöre bağlanır · **ateş yok** · ekstrakromozomal. **Endo**: G(–) duvarı · **lipit A** · **60°C'de bozulmaz** · zayıf immunojen · toksoit olmaz · **orta toksik (10-100 µg)** · reseptör yok · **IL-1 ile ateş** · kromozomal.",
@@ -2806,10 +2806,10 @@
   "p": 28,
   "hl": "Antijenik özelliği var. Yüksek titrede antitoksin",
   "x": {
-   "A": "Endotoksin yapısıdır",
+   "A": "Endotoksinin parçasıdır",
    "B": "Ekzotoksin uyarır",
-   "C": "Zayıf immunojendir",
-   "E": "Endotoksinin parçasıdır"
+   "C": "Endotoksin yapısıdır",
+   "E": "Zayıf immunojendir"
   },
   "akilda": "EKZO vs ENDO: 60°C TESTİ|**Ekzo**: canlıdan salınır · G(+) ve G(–) · **polipeptit** · **60°C üzeri harap** · güçlü antijen, **yüksek antitoksin** · **toksoit olur** · µg altı öldürücü · reseptöre bağlanır · **ateş yok** · ekstrakromozomal. **Endo**: G(–) duvarı · **lipit A** · **60°C'de bozulmaz** · zayıf immunojen · toksoit olmaz · **orta toksik (10-100 µg)** · reseptör yok · **IL-1 ile ateş** · kromozomal.",
   "deck": "k1_mb_konak2"
@@ -2856,9 +2856,9 @@
   "p": 28,
   "hl": "Sadece Gram (–) bakterilerde vardır.",
   "x": {
-   "A": "Ekzotoksin alt tipidir",
+   "A": "İkisi de yapar",
    "C": "Ekzotoksin alt tipidir",
-   "D": "İkisi de yapar",
+   "D": "Ekzotoksin alt tipidir",
    "E": "Ekzotoksin alt tipidir"
   },
   "akilda": "EKZO vs ENDO: 60°C TESTİ|**Ekzo**: canlıdan salınır · G(+) ve G(–) · **polipeptit** · **60°C üzeri harap** · güçlü antijen, **yüksek antitoksin** · **toksoit olur** · µg altı öldürücü · reseptöre bağlanır · **ateş yok** · ekstrakromozomal. **Endo**: G(–) duvarı · **lipit A** · **60°C'de bozulmaz** · zayıf immunojen · toksoit olmaz · **orta toksik (10-100 µg)** · reseptör yok · **IL-1 ile ateş** · kromozomal.",
@@ -2958,8 +2958,8 @@
   "x": {
    "A": "Endotoksinin parçasıdır",
    "B": "Slaytta bu bağlamda geçmez",
-   "D": "Toksoit hale dönmez",
-   "E": "Endotoksin yapısıdır"
+   "D": "Endotoksin yapısıdır",
+   "E": "Toksoit hale dönmez"
   },
   "akilda": "EKZO vs ENDO: 60°C TESTİ|**Ekzo**: canlıdan salınır · G(+) ve G(–) · **polipeptit** · **60°C üzeri harap** · güçlü antijen, **yüksek antitoksin** · **toksoit olur** · µg altı öldürücü · reseptöre bağlanır · **ateş yok** · ekstrakromozomal. **Endo**: G(–) duvarı · **lipit A** · **60°C'de bozulmaz** · zayıf immunojen · toksoit olmaz · **orta toksik (10-100 µg)** · reseptör yok · **IL-1 ile ateş** · kromozomal.",
   "deck": "k1_mb_konak2"
@@ -3033,8 +3033,8 @@
   "hl": "toksoit forma dönüşür. Bu form, aşılamada",
   "x": {
    "A": "Endotoksin özelliği",
-   "B": "Ekzotoksin 60°C üzeri harap olur",
-   "C": "Ekzotoksin sıklıkla ekstrakromozomal genlerle yönetilir",
+   "B": "Ekzotoksin sıklıkla ekstrakromozomal genlerle yönetilir",
+   "C": "Ekzotoksin 60°C üzeri harap olur",
    "E": "Her biri farklı klinik tabloya neden olur"
   },
   "akilda": "EKZO vs ENDO: 60°C TESTİ|**Ekzo**: canlıdan salınır · G(+) ve G(–) · **polipeptit** · **60°C üzeri harap** · güçlü antijen, **yüksek antitoksin** · **toksoit olur** · µg altı öldürücü · reseptöre bağlanır · **ateş yok** · ekstrakromozomal. **Endo**: G(–) duvarı · **lipit A** · **60°C'de bozulmaz** · zayıf immunojen · toksoit olmaz · **orta toksik (10-100 µg)** · reseptör yok · **IL-1 ile ateş** · kromozomal.",
@@ -3760,10 +3760,10 @@
   "p": 35,
   "hl": "Konak savunma mekanizmalarının",
   "x": {
-   "B": "Özgül olmayan mekanizmaların diğer adıdır",
+   "B": "1. ve 2. hattır",
    "C": "Özgül olmayan savunmaya aittir",
    "D": "Özgül olmayan savunmaya aittir",
-   "E": "1. ve 2. hattır"
+   "E": "Özgül olmayan mekanizmaların diğer adıdır"
   },
   "trap": "Tuzak: Hat sayısını kategoriyle karıştırmak: 2 hat özgül olmayan, 1 hat özgül.",
   "akilda": "3 SAVUNMA HATTI = YERLEŞİK ORDU|**1. ve 2. hat = ÖZGÜL OLMAYAN** (doğal direnç) · **3. hat = ÖZGÜL**. Ordu benzetmesi: konak savunması **üç hatlı yerleşik bir ordu**.",
@@ -4163,9 +4163,9 @@
   "hl": "Solunum sistemi",
   "x": {
    "A": "Hava yoludur",
-   "C": "Üst hava yoludur",
+   "C": "Larinks girişindeki yapıdır",
    "D": "Kas yapısıdır",
-   "E": "Larinks girişindeki yapıdır"
+   "E": "Üst hava yoludur"
   },
   "akilda": "SOLUNUM SAVUNMASI 8'Lİ|Burundan **alveole**. **Flora, silyalı epitel, mukus, öksürme-hapşırma, lizozim, IgA, alveolar makrofaj, doku histiyositi**. Kod: '**SİL-MUK-ÖKS** yukarıda, **MAKROFAJ** aşağıda'.",
   "deck": "k1_mb_konak2"
@@ -4662,9 +4662,9 @@
   "p": 50,
   "hl": "•Lenfatik sistem bulunmaz.",
   "x": {
-   "A": "Bulunur (tight junction)",
-   "B": "Bulunur",
-   "C": "Bulunur (enzim bariyeri)",
+   "A": "Bulunur",
+   "B": "Bulunur (enzim bariyeri)",
+   "C": "Bulunur (tight junction)",
    "D": "Bulunur"
   },
   "akilda": "SSS = KALE|**En önemli korunma**; **lenfatik sistem YOK**; **kan-beyin bariyeri** normalde mo. geçirmez. KBB: zararlıyı durdurur, **besini geçirir**; kilit: **fiziksel = tight junction (sıkı bağlantı)** + **metabolik = enzim**.",

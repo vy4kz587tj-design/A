@@ -41,10 +41,10 @@
   "p": 46,
   "hl": "Apex cordis",
   "x": {
-   "A": "Sol atrium tabanı oluşturur",
-   "C": "Sağ atrium sağ kenarı oluşturur",
+   "A": "Sağ atrium sağ kenarı oluşturur",
+   "C": "Sağ ventrikül margo acutus'u oluşturur",
    "D": "Sol ventriküldür",
-   "E": "Sağ ventrikül margo acutus'u oluşturur"
+   "E": "Sol atrium tabanı oluşturur"
   },
   "akilda": "BASIS ve APEX CORDIS|**Basis cordis**: büyük bölümü **atrium sinistrum**, küçük bölümü **atrium dextrum** · arkaya, sağa ve **yukarı** bakar · **Apex cordis**: **ventriculus sinister** tarafından · sol **5. interkostal aralık**, orta hattan **8-10 cm** dışta, sol meme başının altında · **sol akciğer ve plevra** ile örtülü · **bebek ve çocuklarda** daha **yukarıda ve dışta**",
   "deck": "k1_an_kalp2"
@@ -116,9 +116,9 @@
   "p": 50,
   "hl": "Basis cordis atrium",
   "x": {
-   "A": "Taraflar ters verilmiştir",
-   "B": "Sol atriumun tümüdür",
-   "C": "Ventriküller tepeyi oluşturur",
+   "A": "Ventriküller tepeyi oluşturur",
+   "B": "Taraflar ters verilmiştir",
+   "C": "Sol atriumun tümüdür",
    "D": "Eşit değildir"
   },
   "akilda": "BASIS ve APEX CORDIS|**Basis cordis**: büyük bölümü **atrium sinistrum**, küçük bölümü **atrium dextrum** · arkaya, sağa ve **yukarı** bakar · **Apex cordis**: **ventriculus sinister** tarafından · sol **5. interkostal aralık**, orta hattan **8-10 cm** dışta, sol meme başının altında · **sol akciğer ve plevra** ile örtülü · **bebek ve çocuklarda** daha **yukarıda ve dışta**",
@@ -141,9 +141,9 @@
   "p": 51,
   "hl": "Kalbin tepesine apex cordis",
   "x": {
-   "A": "Apex cordis'tir",
+   "A": "Basis taban demektir",
    "B": "Bu bir kenardır",
-   "D": "Basis taban demektir",
+   "D": "Apex cordis'tir",
    "E": "Bu bir yüzdür"
   },
   "akilda": "BASIS ve APEX CORDIS|**Basis cordis**: büyük bölümü **atrium sinistrum**, küçük bölümü **atrium dextrum** · arkaya, sağa ve **yukarı** bakar · **Apex cordis**: **ventriculus sinister** tarafından · sol **5. interkostal aralık**, orta hattan **8-10 cm** dışta, sol meme başının altında · **sol akciğer ve plevra** ile örtülü · **bebek ve çocuklarda** daha **yukarıda ve dışta**",
@@ -192,9 +192,9 @@
   "hl": "Apex cordis sol",
   "x": {
    "A": "Bunlar arka komşuluktur",
-   "B": "Diaphragma alt yüzle komşudur",
+   "B": "Sol taraftadır",
    "C": "Sol akciğer ve plevradır",
-   "E": "Sol taraftadır"
+   "E": "Diaphragma alt yüzle komşudur"
   },
   "akilda": "BASIS ve APEX CORDIS|**Basis cordis**: büyük bölümü **atrium sinistrum**, küçük bölümü **atrium dextrum** · arkaya, sağa ve **yukarı** bakar · **Apex cordis**: **ventriculus sinister** tarafından · sol **5. interkostal aralık**, orta hattan **8-10 cm** dışta, sol meme başının altında · **sol akciğer ve plevra** ile örtülü · **bebek ve çocuklarda** daha **yukarıda ve dışta**",
   "deck": "k1_an_kalp2"
@@ -341,9 +341,9 @@
   "p": 53,
   "hl": "keskin kenar (margo acutus)",
   "x": {
-   "A": "Sol atrium üst kenarı oluşturur",
-   "B": "Sol ventrikül künt kenarı oluşturur",
-   "D": "Sağ atrium sağ kenarı oluşturur",
+   "A": "Sol ventrikül künt kenarı oluşturur",
+   "B": "Sağ atrium sağ kenarı oluşturur",
+   "D": "Sol atrium üst kenarı oluşturur",
    "E": "Sağ ventriküldür"
   },
   "akilda": "KALBİN YÜZLERİ ve KENARLARI|**Üç yüz**: facies **sternocostalis** (ön) · facies **diaphragmatica** (alt) · facies **pulmonalis** (akciğerlere bakan) · **Dört kenar**: margo **dexter** · margo **inferior** (= margo **acutus**) · margo **sinistra** · margo **superior** (= margo **obtusus**)",
@@ -366,9 +366,9 @@
   "p": 53,
   "hl": "künt kenar (margo optusus)",
   "x": {
-   "B": "Sağ ventrikül keskin kenarı oluşturur",
-   "C": "Sol atrium üst kenarı oluşturur",
-   "D": "Sağ atrium sağ kenarı oluşturur",
+   "B": "Sol atrium üst kenarı oluşturur",
+   "C": "Sağ atrium sağ kenarı oluşturur",
+   "D": "Sağ ventrikül keskin kenarı oluşturur",
    "E": "Sol ventriküldür"
   },
   "akilda": "KALBİN YÜZLERİ ve KENARLARI|**Üç yüz**: facies **sternocostalis** (ön) · facies **diaphragmatica** (alt) · facies **pulmonalis** (akciğerlere bakan) · **Dört kenar**: margo **dexter** · margo **inferior** (= margo **acutus**) · margo **sinistra** · margo **superior** (= margo **obtusus**)",
@@ -567,9 +567,9 @@
   "hl": "incisura apicis cordis",
   "x": {
    "A": "Sağında birleşirler",
-   "B": "Bu crista terminalis'tir",
+   "B": "Bu oluklar değildir",
    "C": "Sağında birleşirler",
-   "D": "Bu oluklar değildir"
+   "D": "Bu crista terminalis'tir"
   },
   "akilda": "KALBİN OLUKLARI|**Sulcus coronarius**: ventriküller ile atriumlar arasında · **Sulcus interventricularis anterior**: **facies sternocostalis**'te · **posterior**: **facies diaphragmatica**'da · İkisi **apex cordis'in sağında** birleşerek **incisura apicis cordis**'i oluşturur",
   "deck": "k1_an_kalp2"
@@ -691,10 +691,10 @@
   "p": 56,
   "hl": "aşağıda kalan büyük",
   "x": {
-   "A": "Sağ taraf değildir",
+   "A": "Sol atrium yukarıdaki küçük bölümdedir",
    "C": "Sol ventriküldür",
-   "D": "Auricula yukarıdadır",
-   "E": "Sol atrium yukarıdaki küçük bölümdedir"
+   "D": "Sağ taraf değildir",
+   "E": "Auricula yukarıdadır"
   },
   "akilda": "FACIES PULMONALIS|**Dextra**: daha **dar**, **sağ atrium** tarafından · **Sinistra**: yukarıdaki **küçük** bölüm **atrium sinistrum + auricula sinistra**, aşağıdaki **büyük** bölüm **ventriculus sinister**",
   "deck": "k1_an_kalp2"
@@ -742,9 +742,9 @@
   "hl": "Bunların tepeye yakın",
   "x": {
    "A": "Bunlar boşluk değildir",
-   "B": "Atrium tabana yakındır",
+   "B": "Tepeye yakın olan ventriküldür",
    "D": "Bunlar atriumların çıkıntılarıdır",
-   "E": "Tepeye yakın olan ventriküldür"
+   "E": "Atrium tabana yakındır"
   },
   "akilda": "KALP BOŞLUKLARI|**4 boşluk** · **Tepeye yakın**: ventriculus **dexter** + ventriculus **sinister** · **Tabana yakın**: atrium **dextrum** + atrium **sinistrum** · **Septum interventriculare**: pars **muscularis** + pars **membranacea** (burada açıklık kalırsa **VSD**) · **Septum interatriale**: iki atriumu ayırır",
   "deck": "k1_an_kalp2"
@@ -768,8 +768,8 @@
   "x": {
    "B": "Bunlar boşluk değildir",
    "C": "Bunlar atriumların çıkıntılarıdır",
-   "D": "Ventrikül tepeye yakındır",
-   "E": "Tabana yakın olan atriumdur"
+   "D": "Tabana yakın olan atriumdur",
+   "E": "Ventrikül tepeye yakındır"
   },
   "akilda": "KALP BOŞLUKLARI|**4 boşluk** · **Tepeye yakın**: ventriculus **dexter** + ventriculus **sinister** · **Tabana yakın**: atrium **dextrum** + atrium **sinistrum** · **Septum interventriculare**: pars **muscularis** + pars **membranacea** (burada açıklık kalırsa **VSD**) · **Septum interatriale**: iki atriumu ayırır",
   "deck": "k1_an_kalp2"
@@ -1167,9 +1167,9 @@
   "hl": "crista terminalis",
   "x": {
    "A": "Crista terminalis'tir",
-   "B": "Bu fossa ovalis kenarıdır",
+   "B": "Bu sağ ventrikülde iki ostium arasındadır",
    "D": "Bu bir köprü yapıdır",
-   "E": "Bu sağ ventrikülde iki ostium arasındadır"
+   "E": "Bu fossa ovalis kenarıdır"
   },
   "akilda": "ATRIUM DEXTRUM|**Şekil**: **küp** · kalbin **sağ-üst** tarafında · **Arka üst** bölümüne **v. cava superior**, **arka alt** bölümüne **v. cava inferior** açılır · **Auricula dextra**: ön üst bölümde **sola doğru** uzanan çıkıntı, iç yüzünde **musculi pectinati** · **Sulcus terminalis** dış duvarda → iç yüzde **crista terminalis**",
   "deck": "k1_an_kalp2"
@@ -1216,9 +1216,9 @@
   "p": 70,
   "hl": "Ön tarafta sağ akciğerin",
   "x": {
-   "B": "Sağ taraftadır",
+   "B": "Sol atrium arka-soldadır",
    "C": "Sağ akciğerdir",
-   "D": "Sol atrium arka-soldadır",
+   "D": "Sağ taraftadır",
    "E": "Bu arka-sağdadır"
   },
   "akilda": "ATRIUM DEXTRUM KOMŞULUKLARI|**Ön**: sağ akciğerin mediastinal yüzünün **ön** kısmı · **Dış**: **hilus pulmonis'in önünde** kalan sağ akciğer mediastinal yüzü · **Arka-sol**: **sol atrium** · **Arka-sağ**: **v. pulmonalis dextra** · **İç**: **truncus pulmonalis ve aorta ascendens**",
@@ -1266,10 +1266,10 @@
   "p": 70,
   "hl": "Arka-sol tarafta sol atrium",
   "x": {
-   "A": "Sağ akciğer ön ve dış taraftadır",
+   "A": "Sol atriumdur",
    "B": "Bu arka-sağdadır",
    "C": "Bu iç taraftadır",
-   "E": "Sol atriumdur"
+   "E": "Sağ akciğer ön ve dış taraftadır"
   },
   "akilda": "ATRIUM DEXTRUM KOMŞULUKLARI|**Ön**: sağ akciğerin mediastinal yüzünün **ön** kısmı · **Dış**: **hilus pulmonis'in önünde** kalan sağ akciğer mediastinal yüzü · **Arka-sol**: **sol atrium** · **Arka-sağ**: **v. pulmonalis dextra** · **İç**: **truncus pulmonalis ve aorta ascendens**",
   "deck": "k1_an_kalp2"
@@ -1291,9 +1291,9 @@
   "p": 70,
   "hl": "Arka-sağ tarafta v.pulmonalis",
   "x": {
-   "A": "Sol atrium arka-soldadır",
+   "A": "Sağ taraftadır",
    "B": "V. pulmonalis dextra'dır",
-   "D": "Sağ taraftadır",
+   "D": "Sol atrium arka-soldadır",
    "E": "Bu iç taraftadır"
   },
   "akilda": "ATRIUM DEXTRUM KOMŞULUKLARI|**Ön**: sağ akciğerin mediastinal yüzünün **ön** kısmı · **Dış**: **hilus pulmonis'in önünde** kalan sağ akciğer mediastinal yüzü · **Arka-sol**: **sol atrium** · **Arka-sağ**: **v. pulmonalis dextra** · **İç**: **truncus pulmonalis ve aorta ascendens**",
@@ -1316,10 +1316,10 @@
   "p": 70,
   "hl": "İç tarafta truncus pulmonalis",
   "x": {
-   "A": "Bunlar sağ atriuma açılır",
+   "A": "Sol atrium arka-soldadır",
    "B": "Bu ikisidir",
-   "C": "Sağ akciğer ön ve dış taraftadır",
-   "D": "Sol atrium arka-soldadır"
+   "C": "Bunlar sağ atriuma açılır",
+   "D": "Sağ akciğer ön ve dış taraftadır"
   },
   "akilda": "ATRIUM DEXTRUM KOMŞULUKLARI|**Ön**: sağ akciğerin mediastinal yüzünün **ön** kısmı · **Dış**: **hilus pulmonis'in önünde** kalan sağ akciğer mediastinal yüzü · **Arka-sol**: **sol atrium** · **Arka-sağ**: **v. pulmonalis dextra** · **İç**: **truncus pulmonalis ve aorta ascendens**",
   "deck": "k1_an_kalp2"
@@ -1341,8 +1341,8 @@
   "p": 74,
   "hl": "ostium vena cava superioris",
   "x": {
-   "B": "Bu sinus coronarius'un deliğidir",
-   "C": "Bu VCI'nin deliğidir",
+   "B": "Bu VCI'nin deliğidir",
+   "C": "Bu sinus coronarius'un deliğidir",
    "D": "Ostium vena cava superioris'tir",
    "E": "Bunlar en küçük venlerin ağızlarıdır"
   },
@@ -1366,8 +1366,8 @@
   "p": 74,
   "hl": "Rudimenter kapağı vardır",
   "x": {
-   "A": "Semilunar kapaklar arter ağzındadır",
-   "C": "Kapağı vardır",
+   "A": "Kapağı vardır",
+   "C": "Semilunar kapaklar arter ağzındadır",
    "D": "Cuspisler AV kapaklardadır",
    "E": "Rudimenter kapağı vardır"
   },
@@ -1417,9 +1417,9 @@
   "hl": "valvula",
   "x": {
    "B": "Bu triküspit kapaktır",
-   "C": "Valvula sinus coronarii'dir",
+   "C": "Bu fossa ovalis ile ilgilidir",
    "D": "Bu truncus pulmonalis ağzındadır",
-   "E": "Bu fossa ovalis ile ilgilidir"
+   "E": "Valvula sinus coronarii'dir"
   },
   "akilda": "ATRIUM DEXTRUM'A AÇILAN DAMARLAR|**1. V. cava superior** → ostium vena cava superioris · **2. V. cava inferior** → ostium vena cava inferioris, **rudimenter kapağı** var · **3. Sinus coronarius** → kalbin venöz kanının **%60**'ı, ostium sinus coronarius + **valvula sinus coronarii** · **4. Foramina venorum minimarum** → kalan **%40**, **v. cordis minima**'ların ağızları",
   "deck": "k1_an_kalp2"
@@ -1516,8 +1516,8 @@
   "p": 77,
   "hl": "ATRIAL SEPTAL DEFEKT",
   "x": {
-   "A": "Fossa-limbus arası ve foramen ovaledir",
-   "C": "Pars membranacea VSD'dir",
+   "A": "Pars membranacea VSD'dir",
+   "C": "Fossa-limbus arası ve foramen ovaledir",
    "D": "Foramen ovale artığıdır",
    "E": "Slaytta yoktur"
   },
@@ -1567,9 +1567,9 @@
   "hl": "Ön yüzü pericardium aracılığı ile",
   "x": {
    "B": "Slaytta yoktur",
-   "C": "Diaphragma alt yüzle komşudur",
+   "C": "Sol akciğer sol yukarıdaki küçük bölümle komşudur",
    "D": "Göğüs ön duvarıdır",
-   "E": "Sol akciğer sol yukarıdaki küçük bölümle komşudur"
+   "E": "Diaphragma alt yüzle komşudur"
   },
   "akilda": "VENTRICULUS DEXTER|**Ön-üst yüzü konveks**, facies sternocostalis'in büyük bölümünü oluşturur · ön yüzü **pericardium aracılığıyla** göğüs ön duvarı ile örtülü · sol yukarıda küçük bölüm **sol plevra + sol akciğer ön kenarı** ile komşu · **alt yüzü düz**, **diafragma** ile komşu · **Sol üst** bölümünde huni şeklindeki yer **conus arteriosus** · **Duvar: 3-4 mm** (sol ventrikül 3 misli = **12 mm**)",
   "deck": "k1_an_kalp2"
@@ -1591,8 +1591,8 @@
   "p": 78,
   "hl": "Sol yukarıda kalan küçük bir",
   "x": {
-   "A": "Diaphragma alt yüzle komşudur",
-   "B": "Sol taraftadır",
+   "A": "Sol taraftadır",
+   "B": "Diaphragma alt yüzle komşudur",
    "C": "Sol plevra ve sol akciğerdir",
    "D": "Bunlar arka komşuluktur"
   },
@@ -1966,9 +1966,9 @@
   "p": 89,
   "hl": "diastolde kapanır",
   "x": {
-   "A": "Sistolde AV kapaklar kapanır",
+   "A": "Diastolde kapanır",
    "C": "Slaytta diastol denir",
-   "D": "Diastolde kapanır",
+   "D": "Sistolde AV kapaklar kapanır",
    "E": "Slaytta diastol denir"
   },
   "akilda": "OSTIUM TRUNCI PULMONALIS|**Çap**: **3 cm** · **diastolde** kapanır · **3 adet valvula semilunaris**: **anterior**, **dextra**, **sinistra**",
@@ -1991,10 +1991,10 @@
   "p": 89,
   "hl": "3 adettir",
   "x": {
-   "A": "Septalis papiller kastır",
+   "A": "İki cuspis mitral kapaktadır",
    "B": "3 adettir",
    "C": "Slaytta 3 denir",
-   "E": "İki cuspis mitral kapaktadır"
+   "E": "Septalis papiller kastır"
   },
   "akilda": "OSTIUM TRUNCI PULMONALIS|**Çap**: **3 cm** · **diastolde** kapanır · **3 adet valvula semilunaris**: **anterior**, **dextra**, **sinistra**",
   "deck": "k1_an_kalp2"
@@ -2067,8 +2067,8 @@
   "hl": "3 tane papiller kas vardır",
   "x": {
    "A": "İki papiller kas sol ventriküldedir",
-   "B": "Lateralis slaytta yoktur",
-   "C": "Slaytta 3 denir",
+   "B": "Slaytta 3 denir",
+   "C": "Lateralis slaytta yoktur",
    "D": "3 tanedir"
   },
   "akilda": "VENTRICULUS DEXTER İÇ YAPISI|**Atrium**: m. pectinati — **ventrikül**: **trabecula carnea** · **3 papiller kas**: m. papillaris **anterior, posterior, septalis** · **Chorda tendinea**: papiller kaslardan başlar, **cuspis**lere tutunur · **Trabecula septomarginalis (moderatör bant)** içinde iletim yollarından **crus dextrum** lifleri geçer",
@@ -2316,8 +2316,8 @@
   "p": 96,
   "hl": "duvar kalınlığı sağ",
   "x": {
-   "A": "Sağ ventrikül 3-4 mm'dir",
-   "C": "Slaytta 3 kat denir",
+   "A": "Slaytta 3 kat denir",
+   "C": "Sağ ventrikül 3-4 mm'dir",
    "D": "3 kat ve 8-12 mm'dir",
    "E": "Slaytta 3 kat denir"
   },
@@ -2442,9 +2442,9 @@
   "hl": "İki adet m.papillaris bulunur",
   "x": {
    "A": "Üç papiller kas sağ ventriküldedir",
-   "C": "Septalis sağ ventriküldedir",
+   "C": "Slaytta iki denir",
    "D": "İki adettir",
-   "E": "Slaytta iki denir"
+   "E": "Septalis sağ ventriküldedir"
   },
   "akilda": "VENTRICULUS SINISTER İÇ YÜZÜ|**Ostium atrioventriculare sinistrum**: sağdakinden **daha küçük**, **ikili kapak** (**mitral** = valva atrioventricularis sinistra), **cuspis anterior + posterior** · **Chorda tendinea**: sağa göre **daha kalın ve az sayıda** · **2 adet m. papillaris** (anterior, posterior) · **Ostium aorta**: **valva aorta**, **3 semilunar** kapakçık",
   "deck": "k1_an_kalp2"
@@ -2466,8 +2466,8 @@
   "p": 100,
   "hl": "Ostium aorta",
   "x": {
-   "A": "Bu truncus pulmonalis ağzındadır",
-   "B": "İki cuspis mitral kapaktadır",
+   "A": "İki cuspis mitral kapaktadır",
+   "B": "Bu truncus pulmonalis ağzındadır",
    "C": "Sayı üçtür",
    "D": "Valva aorta ve 3 kapakçıktır"
   },

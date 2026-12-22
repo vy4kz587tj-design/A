@@ -153,7 +153,7 @@ F(64, " İyileşme kendiliğinden olabileceği gibi",
   "Slayta göre erizipeloid lezyonunun iyileşmesi için hangisi doğrudur?",
   ["Kendiliğinden olabilir", "Mutlaka cerrahi gerekir", "Hiçbir zaman iyileşmez", "Yalnızca aşı ile iyileşir", "Trakeostomi gerektirir"],
   "**İyileşme kendiliğinden olabileceği gibi...**",
-  ["Slaytta yoktur", "İyileşir", "Slaytta yoktur", "Difteri komplikasyonuyla ilgilidir"], None, K64)
+  ["Slaytta yoktur", "Slaytta yoktur", "İyileşir", "Difteri komplikasyonuyla ilgilidir"], None, K64)
 F(64, "morumsu olarak görülür.",
   "Domuz çiftliğinde çalışan bir kişide parmakta ağrılı, kaşıntılı, kabarık kenarlı morumsu bir lezyon var ve süpürasyon görülmüyor. Slaytlara göre en olası etken hangisidir?",
   ["Erysipelothrix", "Listeria monocytogenes", "Corynebacterium diphtheriae", "Gardnerella vaginalis", "Arcanobacterium"],

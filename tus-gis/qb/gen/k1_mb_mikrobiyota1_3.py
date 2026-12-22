@@ -33,7 +33,7 @@ F(27, "Tükürükte hem mikroplar için besleyici maddeler bulunur hem",
   ["Hem besleyici hem de antibakteriyel etki gösteren maddeler bulunur", "Yalnız antibakteriyel etki gösteren maddeler bulunur",
    "Yalnız mikroplar için besleyici maddeler bulunur", "Steril olup hiçbir madde içermez", "Yalnız sindirim enzimleri ve mukus bulunur; besleyici değildir"],
   "**Tükürükte hem mikroplar için besleyici maddeler bulunur hem de antibakteriyel etki gösteren maddeler bulunur.**",
-  ["Besleyici madde de vardır", "Antibakteriyel madde de vardır", "Slaytta verilmemiştir", "Slaytta verilmemiştir"], None, K27)
+  ["Besleyici madde de vardır", "Slaytta verilmemiştir", "Antibakteriyel madde de vardır", "Slaytta verilmemiştir"], None, K27)
 F(27, "ve anaeroplar artar.",
   "Slayta göre protez kullananlarda ağız florasında hangi bakteriler artar?",
   ["Gram negatif bakteriler ve anaeroplar", "Gram pozitif koklar ve aeroplar", "Laktobasiller ve maya mantarları",

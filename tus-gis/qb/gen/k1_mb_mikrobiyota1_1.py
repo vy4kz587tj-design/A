@@ -12,8 +12,7 @@ F(4, "mikroorganizma topluluğuna ‘’normal flora (mikrobiyota)’’ denir."
   "Sağlıklı insan vücudunda organizmaya zarar vermeden yaşayan mikroorganizma topluluğuna ne ad verilir?",
   ["Normal flora (mikrobiyota)", "Fırsatçı patojen topluluğu", "Kolonizasyon direnci", "Taşıyıcılık", "Latent enfeksiyon"],
   "**Sağlıklı insan vücudunda organizmaya zarar vermeden yaşayan mikroorganizma topluluğuna 'normal flora (mikrobiyota)' denir.**",
-  ["Flora üyelerinin bağışıklık baskılanınca kazandığı özelliktir", "Floranın işlevlerinden biridir, topluluğun adı değildir",
-   "Hastalık bulgusu olmadan patojen taşımaktır", "Gizli enfeksiyon tablosudur"], None, K4)
+  ["Hastalık bulgusu olmadan patojen taşımaktır", "Flora üyelerinin bağışıklık baskılanınca kazandığı özelliktir", "Floranın işlevlerinden biridir, topluluğun adı değildir", "Gizli enfeksiyon tablosudur"], None, K4)
 F(4, "Organizmada geçici ve kalıcı flora bulunur.",
   "Slayta göre organizmada hangi flora tipleri bulunur?",
   ["Geçici ve kalıcı flora", "Yalnız kalıcı flora", "Yalnız geçici flora", "Steril ve patojen flora", "Zorunlu ve fırsatçı patojen flora"],
@@ -76,7 +75,7 @@ F(5, "kullanımı veya bağışıklık sisteminin baskılanması durumunda bu",
   ["Bağışıklık sisteminin baskılanması", "Kalıcı floranın artması", "Bakteriyel interferansın güçlenmesi",
    "Derinin asit pH'sının korunması", "Serotonin oluşumunun artması"],
   "**... bağışıklık sisteminin baskılanması durumunda bu mo.lar fırsatçı patojen olabilirler.**",
-  ["Koruyucudur", "Koruyucudur", "Koruyucudur", "Floranın işlevidir"], None, K5)
+  ["Floranın işlevidir", "Koruyucudur", "Koruyucudur", "Koruyucudur"], None, K5)
 
 K6 = "5 FİLUM: 'Fİ-BA-AC-VE-PRO'|**Fi**rmicutes · **Ba**cteroides · **Ac**tinobacteria · **Ve**rrucomicrobia · **Pro**teobacteria · Çoğu **kommensal**; yok olunca **zararlılar** yerleşir · İmmün sistem en yoğun **GİS**'te"
 F(6, "bakteriler oluşturur.",
@@ -263,7 +262,7 @@ F(12, "Deri ve mukoza",
   "Hangi vücut bölgesinde normal flora bulunur?",
   ["Kan dolaşımı", "Plevra sıvısı", "Eklem sıvısı", "Dış kulak yolu", "İdrar"],
   "**İnsan Vücudunda Mikrobiyota İçeren Bölgeler: Deri ve mukoza, Ağız ve devamı (GİS), Burun ve devamı (solunum sist.), Vagen-üretra mukozaları.** Dış kulak yolu deri ile kaplıdır; kan, plevra ve idrar steril bölgeler listesindedir.",
-  ["Kan steril bölgedir", "Plevra steril bölgedir", "Vücut boşluk sıvısıdır; floralı bölgeler arasında yoktur", "İdrar steril bölgedir"],
+  ["Plevra steril bölgedir", "Kan steril bölgedir", "Vücut boşluk sıvısıdır; floralı bölgeler arasında yoktur", "İdrar steril bölgedir"],
   None, K12, a="D", tag="fakulte", src="Arel Dönem II Kurul 1 (15.10.2021), S78", shuf=False)
 F(12, "İnsan Vücudunda Mikrobiyota İçeren Bölgeler",
   "Slaytta insan vücudunda mikrobiyota içeren bölgeler arasında hangisi yoktur?",

@@ -132,7 +132,7 @@ F(30, "İnsan kaynaklı olan safra asitleri ve mide asidine dayanıklı sindirim
   ["Probiyotikler bakteri, prebiyotikler sindirilemeyen lifli gıda parçasıdır", "Probiyotikler sindirilemeyen lifli gıda parçası, prebiyotikler bakteridir",
    "İkisi de bakteriyosin salgılayan bakteridir", "Her ikisi de faydalı bakterileri besleyen sindirilemeyen lifli gıda parçasıdır", "Prebiyotikler mide asidine dayanıklı bakteridir"],
   "**...bakteriyosin salgılayan bakterilere probiyotik denir (slayt 30). Prebiyotikler → faydalı bakterilerin kolonda üremesini sağlayan sindirilemeyen lifli gıda parçalarıdır (slayt 32).**",
-  ["Ters", "Prebiyotik bakteri değildir", "Probiyotik gıda parçası değildir", "Prebiyotik bakteri değildir"], None, K30)
+  ["Probiyotik gıda parçası değildir", "Ters", "Prebiyotik bakteri değildir", "Prebiyotik bakteri değildir"], None, K30)
 F(30, "İnsan kaynaklı olan safra asitleri ve mide asidine dayanıklı sindirim",
   "Probiyotiklerin bağırsağa canlı ulaşabilmesi slayt 30'daki hangi özellikleriyle açıklanır?",
   ["Safra asitlerine ve mide asidine dayanıklı olmaları", "Bakteriyosin salgılamaları", "Sindirilemeyen lifli gıda parçası olmaları",
@@ -170,7 +170,7 @@ F(19, "bağırsak --- translokasyon --- sürekli enflamasyon --- hastalıklara",
   "Slayttaki disbiyosis zincirinde sürekli enflamasyondan hemen önce gelen basamak hangisidir?",
   ["Translokasyon", "Geçirgen bağırsak", "Sıkı bağlantıların bozulması", "Disbiyosis", "Hastalıklara davet"],
   "**...geçirgen bağırsak --- translokasyon --- sürekli enflamasyon --- hastalıklara davet.**",
-  ["Translokasyondan öncedir", "Geçirgen bağırsaktan öncedir", "Zincirin başıdır", "Son basamaktır"], None, K19)
+  ["Geçirgen bağırsaktan öncedir", "Translokasyondan öncedir", "Zincirin başıdır", "Son basamaktır"], None, K19)
 F(32, "prebiyotik kombinasyonları.",
   "Slayta göre simbiyotik bir ürün için hangi bileşim uygundur?",
   ["Kefir + yer elması", "Soğan + yer elması", "Kefir + boza", "Ev turşusu + tarhana", "Şıra + boza"],
@@ -201,7 +201,7 @@ F(22, "cognition/pa",
   "Bağırsak-beyin aksının etkilediği 'duygulanım' disbiyosis şemasında hangi başlıkla ilişkilidir?",
   ["SSS bozukluğu (emosyonel disfonksiyon)", "Metabolik sendrom", "Kardiyovasküler hastalıklar (ateroskleroz)", "İmmün homeostaz (normal mikrobiyota)", "Karaciğer hastalıkları"],
   "**Dysbiosis → CNS disruption: Emotional dysfunction, cognition/pain modulation (slayt 22).** Slayt 12: aks duygulanımı etkiler.",
-  ["Obezite, diyabet...", "Ateroskleroz", "Normal mikrobiyotanın sonucudur", "Metabolik sendrom altında"], None, K22)
+  ["Metabolik sendrom altında", "Ateroskleroz", "Normal mikrobiyotanın sonucudur", "Obezite, diyabet..."], None, K22)
 F(20, "otoimmun hastalıkları",
   "Sızdıran bağırsağı olan bir hastada bağırsak lümeninden konağa giren patojen mikroorganizmaların hem lokal hem sistemik otoimmün tablo oluşturduğu düşünülüyor. Slayta göre bu tablonun başlangıç mekanizması hangisidir?",
   ["Yabancı antijenlerin bağırsak lümeninden konağa girmesi", "Mide florasının proteaz salgısını artırması", "Prebiyotiklerin faydalı bakterileri çoğaltması",
@@ -238,4 +238,4 @@ F(25, "Oxygen/nitrogen",
   "İletişim şemasında oksijen/azot türevi bileşikler hangi tarafta gösterilmiştir?",
   ["Konak hücrelerinin ürünleri arasında", "Mikrobiyota metabolitleri arasında", "Probiyotik besinler arasında", "Prebiyotik gıdalar arasında", "Şemada gösterilmemiştir"],
   "**Host: Cytokines, Chemokines, Oxygen/nitrogen derived compounds, Peptides, Neurotransmitters, Antimicrobial compounds, Hormones.**",
-  ["Mikrobiyota: asetat, bütirat, propiyonat, indol", "Şemada yoktur", "Şemada yoktur", "Gösterilmiştir"], None, K25)
+  ["Mikrobiyota: asetat, bütirat, propiyonat, indol", "Şemada yoktur", "Gösterilmiştir", "Şemada yoktur"], None, K25)

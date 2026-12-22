@@ -55,7 +55,7 @@ F(14, "Bağırsak mikroplarının sağlık ve hastalıkta",
   ["Sağlık ve hastalıkta önemli rolü olduğunu", "Yalnızca hastalıkta rol oynadığını", "Yalnızca sağlıkta rol oynadığını",
    "Hiçbir fizyolojik rolü olmadığını", "Yalnızca çocuklukta rol oynadığını"],
   "**Bağırsak mikroplarının sağlık ve hastalıkta önemli rolü olduğuna dair ortaya çıkan kanıtlar.**",
-  ["Sağlıkta da", "Hastalıkta da", "Ters", "Slaytta yoktur"], None, K14)
+  ["Hastalıkta da", "Sağlıkta da", "Ters", "Slaytta yoktur"], None, K14)
 F(23, "Bowel diseases",
   "Bağırsak mikrobiyal dengesini gösteren görselde (slayt 23) denge bozulduğunda ilişkilendirilen hastalık grupları hangileridir?",
   ["Bağırsak hastalıkları ve kronik hastalık", "Yalnızca konjenital anomaliler", "Kırıklar ve travmalar", "Kromozom anomalileri", "Yalnızca akut zehirlenmeler"],
@@ -309,7 +309,7 @@ F(19, "bağırsak --- translokasyon --- sürekli enflamasyon --- hastalıklara",
   "Slayttaki disbiyosis zincirinde 'hastalıklara davet' basamağından hemen önce hangisi yer alır?",
   ["Sürekli enflamasyon", "Translokasyon", "Geçirgen bağırsak", "Sıkı bağlantıların bozulması", "Disbiyosis"],
   "**...translokasyon --- sürekli enflamasyon --- hastalıklara davet.**",
-  ["Enflamasyondan öncedir", "Translokasyondan öncedir", "Geçirgen bağırsaktan öncedir", "Zincirin başıdır"], None, K19)
+  ["Enflamasyondan öncedir", "Geçirgen bağırsaktan öncedir", "Translokasyondan öncedir", "Zincirin başıdır"], None, K19)
 F(19, "Bariyer ve Nöroendokrin Organ Olarak Bağırsak",
   "Slayt 19'un başlığında bağırsak hangi iki rolüyle tanımlanmıştır?",
   ["Bariyer ve nöroendokrin organ", "Sindirim ve boşaltım organı", "Endokrin ve ekzokrin bez", "Lenfoid ve hematopoetik organ", "Depo ve filtre organı"],
@@ -359,7 +359,7 @@ F(21, T21,
   ["Bakteri oranları değişir, çeşitlilik azalır", "Bakteri oranları sabit kalır, çeşitlilik artar", "Bakteri oranları değişir, çeşitlilik artar",
    "Bakteri oranları sabit kalır, çeşitlilik azalır", "Ne oranlar ne de çeşitlilik değişir"],
   "**Disbiyosiste, mikrobiyotadaki bakterilerin oranları değişir ve çeşitlilik azalır.**",
-  ["Ters", "Çeşitlilik azalır", "Oranlar değişir", "İkisi de değişir"], None, K21)
+  ["Ters", "Çeşitlilik azalır", "İkisi de değişir", "Oranlar değişir"], None, K21)
 F(21, T21,
   "Slayta göre disbiyosiste mikrobiyotadaki çeşitlilik nasıl değişir?",
   ["Azalır", "Artar", "Değişmez", "Önce artar sonra sabitlenir", "Yalnızca mantarlarda artar"],

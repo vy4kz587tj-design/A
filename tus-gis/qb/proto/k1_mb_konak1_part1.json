@@ -224,10 +224,10 @@
   "p": 4,
   "hl": "c. Parazitizim: Bir taraf yarar sağlarken diğer taraf zarar görür.",
   "x": {
-   "A": "Besinini konaktan sağlar (haksız kazanç) — parazit tanımına uyar",
-   "B": "Konağa zarar vererek yaşar — slayttaki parazitizm tanımı",
-   "C": "Konağın içinde/üzerinde yaşayarak korunur — parazit tanımına uyar",
-   "D": "Konağın besinine ortak olur — besinlerini konaktan sağlar"
+   "A": "Konağa zarar vererek yaşar — slayttaki parazitizm tanımı",
+   "B": "Konağın içinde/üzerinde yaşayarak korunur — parazit tanımına uyar",
+   "C": "Konağın besinine ortak olur — besinlerini konaktan sağlar",
+   "D": "Besinini konaktan sağlar (haksız kazanç) — parazit tanımına uyar"
   },
   "trap": "'Değildir' sorusu: dört şık parazitin tanımını verir; tek uymayan 'sadece kendinden küçük' kısıtıdır.",
   "akilda": "PARAZİT = 3 Z: Zemin + Zahire + Zarar|Konakta yaşar (**zemin**), konaktan beslenir (**zahire**), konağa **zarar** verir. Boyut şartı **YOK** → 'sadece küçük canlılara' = tuzak.",
@@ -1512,10 +1512,10 @@
   "p": 13,
   "hl": "Sığır vebası virüsü",
   "x": {
-   "A": "Doğru: yalnız insanda sifiliz",
-   "B": "Doğru: yalnız sığırda veba",
-   "C": "Doğru: köpek ve insan",
-   "E": "Doğru: insan ve sığır"
+   "A": "Doğru: köpek ve insan",
+   "B": "Doğru: insan ve sığır",
+   "C": "Doğru: yalnız sığırda veba",
+   "E": "Doğru: yalnız insanda sifiliz"
   },
   "akilda": "HOMOLOG = TEK TÜR, HETEROLOG = ÇOK TÜR|**HOMO**=aynı → tek türde: **T. pallidum–sifiliz, kızamık (insan), sığır vebası (sığır)**. **HETERO**=farklı → farklı türlerde aynı hastalık: **TB (insan+sığır), kuduz (köpek+insan)**.",
   "deck": "k1_mb_konak1"
@@ -2164,8 +2164,8 @@
   "p": 18,
   "hl": "Fırsatçı patojen (Potansiyel patojen = Opportunist): Normalde",
   "x": {
-   "A": "Virülans enfeksiyon dozu ile ters ilişkili genel hastalık yapma gücüdür; bağışıklık baskılanmasına özgü değildir",
-   "B": "Patojenlik genel hastalık yapabilme özelliğidir",
+   "A": "Patojenlik genel hastalık yapabilme özelliğidir",
+   "B": "Virülans enfeksiyon dozu ile ters ilişkili genel hastalık yapma gücüdür; bağışıklık baskılanmasına özgü değildir",
    "D": "Saprofit konaksız, hazır organik besinle beslenir",
    "E": "Toksijenite toksin üretimidir"
   },
@@ -2293,8 +2293,8 @@
   "x": {
    "B": "Eş anlamlıdır",
    "C": "Eş anlamlıdır",
-   "D": "Eş anlamlıdır",
-   "E": "Vektör eş anlamlı değildir"
+   "D": "Vektör eş anlamlı değildir",
+   "E": "Eş anlamlıdır"
   },
   "akilda": "ETKENİN 6 SİLAHI: 'PaVi-ToEn-TrAn'|**Pa**tojen olmak, **Vi**rülans · **To**ksijenite, **En**feksiyözite (bulaşıcılık) · **Tr**opizm (yönelim), **An**tijenite. Etken = ajan = mo. = mikrop; bakteriye **riketsiya + klamidya dahil**.",
   "deck": "k1_mb_konak1"
@@ -2419,8 +2419,8 @@
   "x": {
    "B": "Aselülerdir",
    "C": "Aselülerdir",
-   "D": "Aselülerdir",
-   "E": "Klamidya tek hücreli prokaryottur"
+   "D": "Klamidya tek hücreli prokaryottur",
+   "E": "Aselülerdir"
   },
   "akilda": "BOYUT MERDİVENİ: 5 – 300 – 2000|**Aselüler**: prion **<5**, viroid **<5**, virüs **20-300 nm** · **Prokaryot 200-2000 nm** (klamidya, mikoplazma, riketsiya, bakteri) · **Ökaryot >2000 nm** (maya, protozoon). Çok hücreli: **küf, helmint, artropot**. 1 nm = **10⁻⁹ m**.",
   "deck": "k1_mb_konak1"
@@ -4559,8 +4559,8 @@
   "x": {
    "B": "Sayılmıştır",
    "C": "Sayılmıştır",
-   "D": "Sayılmıştır",
-   "E": "Vektör portörlüğü sayılmamıştır"
+   "D": "Vektör portörlüğü sayılmamıştır",
+   "E": "Sayılmıştır"
   },
   "akilda": "PORTÖR'ÜN 3 ZAMANI: ÖNCE – SONRA – HİÇ|**Kuluçka** (hastalıktan **önce**) · **Nekahat** = **iyileşme** (hastalıktan **sonra**) · **Sağlam** (**hiç** hastalanmadan). Rezervuar 4'lü: **eşya/yiyecek – su/hava/toprak/kanalizasyon – hasta insan/hayvan – portör**.",
   "deck": "k1_mb_konak1"
@@ -5310,10 +5310,10 @@
   "p": 45,
   "hl": "Hasta kişi ile doğrudan temas / aynı odada bulunma",
   "x": {
-   "A": "Etken aracı canlıda evrim geçirir",
+   "A": "Vektör indirekt-canlı bulaşmadır",
    "B": "Canlı aracı mekanik taşır",
    "C": "Cansız aracı gerekir",
-   "D": "Vektör indirekt-canlı bulaşmadır"
+   "D": "Etken aracı canlıda evrim geçirir"
   },
   "akilda": "DİREKT = YÜZ YÜZE, İNDİREKT = ARACI|**Direkt**: hasta ile **doğrudan temas / aynı oda**; ÜSYE'de **Flügge damlacıkları** (tükürük). **İndirekt**: **cansız** veya **canlı** → canlı da **mekanik / biyolojik**.",
   "deck": "k1_mb_konak1"
@@ -5335,8 +5335,8 @@
   "p": 45,
   "hl": "Biyolojik",
   "x": {
-   "A": "Bulaşmanın iki ana tipidir",
-   "C": "İndirekt bulaşmanın iki ana koludur",
+   "A": "İndirekt bulaşmanın iki ana koludur",
+   "C": "Bulaşmanın iki ana tipidir",
    "D": "Enfeksiyonun yayılım tipidir",
    "E": "Enfeksiyonun kaynağına göre tiplerdir"
   },

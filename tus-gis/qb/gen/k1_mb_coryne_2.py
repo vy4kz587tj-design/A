@@ -109,7 +109,7 @@ F(18, "Bakteri doku invazyonu yapmaz, yayılmaz ve kana karışmaz.",
    "Kan ve serum içeren zengin besiyerlerinde ürerler.",
    "İnvazyon göstererek hastalık oluştururlar."],
   "**Bakteri doku invazyonu yapmaz, yayılmaz ve kana karışmaz. Toksinin lokal sitotoksik etkisi psödomembranları oluşturur.**",
-  ["Slayt 8: morfoloji", "Slayt 8: X, V, Y, Çin harfleri", "Slayt 10: Babes-Ernst granülleri", "Slayt 9: serumlu bsy.de iyi ürer"],
+  ["Slayt 8: X, V, Y, Çin harfleri", "Slayt 10: Babes-Ernst granülleri", "Slayt 8: morfoloji", "Slayt 9: serumlu bsy.de iyi ürer"],
   None, K18, a="E", tag="fakulte", src="15.10.2021, S79", shuf=False)
 
 K19 = "PSÖDOMEMBRAN = N-N-E-F-B|Tabana **sıkıca yapışık**, kaldırınca **kanar** · Zar büyüklüğü ↔ **şiddet** · Yer: **tonsil, farinks, burun** · İçerik:\n1. **N**ötrofil\n2. **N**ekrotik doku\n3. **E**ritrosit\n4. **F**ibrin\n5. **B**akteri"
@@ -214,7 +214,7 @@ F(22, "Okülomotor paralizi; şaşılık, görme bozuklukları",
   "Slayta göre difteride okülomotor paralizinin bulguları hangileridir?",
   ["Şaşılık ve görme bozuklukları", "Besin ve suyun burundan gelmesi", "Solunum felci", "Ses kısıklığı ve krup", "Boğa boynu"],
   "**Okülomotor paralizi; şaşılık, görme bozuklukları.**",
-  ["Yumuşak damak felci", "İnterkostal paralizi", "Larinks difterisi", "Lenf bezi büyümesi"], None, K22)
+  ["İnterkostal paralizi", "Yumuşak damak felci", "Larinks difterisi", "Lenf bezi büyümesi"], None, K22)
 F(22, "İnterkostal kasların paralizi ile solunum felçleri",
   "Slayta göre difteride solunum felcinin nedeni hangisidir?",
   ["İnterkostal kasların paralizisi", "Okülomotor paralizi", "Yumuşak damak paralizisi", "Myokardit", "Böbrek nekrozu"],
@@ -286,7 +286,7 @@ F(24, "Bu görünüm, C. diphtheriae'ye özgül değil ve preparatların",
   ["C. diphtheriae'ye özgül değildir, yorumu tecrübe gerektirir", "Yalnızca C. diphtheriae'de görülür, kesin tanı koydurur",
    "Toksin üretimini kanıtlar", "Yalnızca Listeria'da görülür", "Hiçbir bakteride görülmez"],
   "**Bu görünüm, C. diphtheriae'ye özgül değil ve preparatların yorumlanması teknik tecrübe gerektirir.**",
-  ["Ters", "Toksijenite testi gerekir", "Slaytta yoktur", "Görülür"], None, K24)
+  ["Ters", "Toksijenite testi gerekir", "Görülür", "Slaytta yoktur"], None, K24)
 
 K25 = "DİFTERİ ÖRNEĞİ = BOĞAZ-NAZOFARİNKS-BURUN-DERİ|Yöntemler: **kültür, biyotiplendirme + toksijenite testi, PCR, moleküler tiplendirme**"
 F(25, "Nazofarinksten sürüntü",

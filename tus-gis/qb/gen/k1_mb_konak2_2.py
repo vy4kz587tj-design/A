@@ -88,7 +88,7 @@ F(26, "•Gram-negatif bakterilerin hücre duvarı",
   "Endotoksinler slayta göre hangi bakterilerin hücre duvarı yapısında bulunur?",
   ["Gram negatif bakteriler", "Gram pozitif bakteriler", "Hem Gram pozitif hem Gram negatif bakteriler", "Yalnız kapsüllü bakteriler", "Yalnız sporlu bakteriler"],
   "**Endotoksinlerin özellikleri: Gram-negatif bakterilerin hücre duvarı lipopolisakkarit yp.dır (LPS).**",
-  ["Endotoksin yalnız Gram (–)'lerde vardır", "Bu ekzotoksin için geçerlidir", "Slaytta verilmemiştir", "Slaytta verilmemiştir"],
+  ["Bu ekzotoksin için geçerlidir", "Slaytta verilmemiştir", "Endotoksin yalnız Gram (–)'lerde vardır", "Slaytta verilmemiştir"],
   "Tuzak: 'Hem Gram (+) hem Gram (–)' ekzotoksinin özelliğidir.", K26)
 F(26, "etkisi olan LPS kompleksin lipit A",
   "Endotoksinin etkili kısmı slayta göre hangisidir?",
@@ -206,13 +206,13 @@ F(28, "Isıya dayanıksızdır. 60oC üzeri harap olur.",
   "Slayttaki tabloya göre 60°C üzerinde harap olan toksin hangisidir?",
   ["Ekzotoksin", "Endotoksin", "Lipit A", "LPS", "Peptidoglikan"],
   "**Ekzotoksinler: Isıya dayanıksızdır. 60°C üzeri harap olur. Endotoksinler: Kısmen dayanıklıdır. 60°C üzeri ısıtma ile toksik etkisi kaybolmaz.**",
-  ["60°C'de toksik etkisi kaybolmaz", "Endotoksinin etkili kısmıdır", "Endotoksin yapısıdır", "Slaytta bu bağlamda verilmemiştir"],
+  ["Endotoksin yapısıdır", "60°C'de toksik etkisi kaybolmaz", "Endotoksinin etkili kısmıdır", "Slaytta bu bağlamda verilmemiştir"],
   "Tuzak: 'Protein = ısıya dayanıksız' mantığını unutmak.", K28)
 F(28, "Antijenik özelliği var. Yüksek titrede antitoksin",
   "Slayttaki tabloya göre yüksek titrede antitoksin yapımını uyaran toksin hangisidir?",
   ["Ekzotoksin", "Endotoksin", "Lipit A", "LPS", "Hiçbiri"],
   "**Ekzotoksinler: Antijenik özelliği var. Yüksek titrede antitoksin yapımını uyarır. Endotoksinler: Zayıf immunojendir.**",
-  ["Zayıf immunojendir", "Endotoksinin parçasıdır", "Endotoksin yapısıdır", "Ekzotoksin uyarır"], None, K28)
+  ["Endotoksin yapısıdır", "Zayıf immunojendir", "Endotoksinin parçasıdır", "Ekzotoksin uyarır"], None, K28)
 F(28, "Orta derecede toksiktir. 10-100 mikrogramı",
   "Slayttaki tabloya göre 10-100 mikrogramı hayvanlar için öldürücü olan ve orta derecede toksik kabul edilen toksin hangisidir?",
   ["Endotoksin", "Ekzotoksin", "Tetanoz toksini", "Difteri toksini", "Botulinum toksini"],
@@ -222,7 +222,7 @@ F(28, "Sadece Gram (–) bakterilerde vardır.",
   "Slayttaki tabloya göre yalnız Gram negatif bakterilerde bulunan toksin hangisidir?",
   ["Endotoksin", "Ekzotoksin", "Enterotoksin", "Nörotoksin", "Sitotoksin"],
   "**Endotoksinler: Sadece Gram (–) bakterilerde vardır. Ekzotoksinler: Gram (+) ve (–) bakteriler tarafından yapılır.**",
-  ["İkisi de yapar", "Ekzotoksin alt tipidir", "Ekzotoksin alt tipidir", "Ekzotoksin alt tipidir"], None, K28)
+  ["Ekzotoksin alt tipidir", "İkisi de yapar", "Ekzotoksin alt tipidir", "Ekzotoksin alt tipidir"], None, K28)
 F(28, "Polipeptit yapıdadır.",
   "Slayttaki tabloya göre ekzotoksin ve endotoksin karşılaştırmasında hangisi doğrudur?",
   ["Ekzotoksin polipeptit, endotoksin LPS (lipit A) yapıdadır", "Ekzotoksin LPS, endotoksin polipeptit yapıdadır",
@@ -244,7 +244,7 @@ F(28, "Formalin, ısı ve asit ile muamelede toksik olmayan",
   "Slayttaki tabloya göre formalin, ısı ve asit ile muamele edildiğinde aşılamada kullanılan forma dönüşen toksin hangisidir?",
   ["Ekzotoksin", "Endotoksin", "LPS", "Lipit A", "Peptidoglikan"],
   "**Ekzotoksinler: Formalin, ısı ve asit ile muamelede toksik olmayan toksoit forma dönüşür. Bu form, aşılamada kullanılırlar.**",
-  ["Toksoit hale dönmez", "Endotoksin yapısıdır", "Endotoksinin parçasıdır", "Slaytta bu bağlamda geçmez"], None, K28)
+  ["Endotoksin yapısıdır", "Toksoit hale dönmez", "Endotoksinin parçasıdır", "Slaytta bu bağlamda geçmez"], None, K28)
 # ÇIKMIŞ — Arel Dönem II Final 2025-26, S86 (DÖÇ-11); cevap D
 F(28, "Genellikle konakta ateş yapmaz.",
   "Ekzotoksinler için hangi ifade doğrudur?",
@@ -269,8 +269,7 @@ F(28, "toksoit forma dönüşür. Bu form, aşılamada",
   ["Gram (–) hücrelerin hücre duvarı yapısında bulunur.", "Isıya dayanıklıdır", "Kromozomal genlerle aktarılır",
    "Toksoid formu aşıda kullanılır", "Her zaman aynı klinik tabloyu yaparlar"],
   "**Ekzotoksinler: Formalin, ısı ve asit ile muamelede toksik olmayan toksoit forma dönüşür. Bu form, aşılamada kullanılırlar.**",
-  ["Endotoksin özelliği", "Ekzotoksin 60°C üzeri harap olur", "Ekzotoksin sıklıkla ekstrakromozomal genlerle yönetilir",
-   "Her biri farklı klinik tabloya neden olur"],
+  ["Endotoksin özelliği", "Ekzotoksin sıklıkla ekstrakromozomal genlerle yönetilir", "Ekzotoksin 60°C üzeri harap olur", "Her biri farklı klinik tabloya neden olur"],
   None, K28, a="D", tag="fakulte", src="Arel Dönem II Kurul 1 (15.10.2021), S71", shuf=False)
 
 K29 = "EKZOTOKSİN ÜÇLÜSÜ: BAĞIRSAK – SİNİR – HÜCRE|**Entero**: **adenilat siklaz ↑** → lümene sıvı-elektrolit (V. cholerae, ETEC, S. aureus, C. perfringens, **C. difficile toksin A**, Shiga) · **Nöro**: MSS+periferik, **kas spazmı** (C. tetani, C. botulinum) · **Sito**: **protein sentezi inhibe** → hücre ölümü (C. diphtheriae, **P. aeruginosa ekzotoksin A**, C. perfringens alfa, **C. difficile toksin B**, B. pertussis). Kod: **A = Akıntı (entero), B = Bozan (sito)**."
