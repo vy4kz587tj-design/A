@@ -18,12 +18,17 @@ def fold(t):
 
 def _norm(w): return fold(re.sub(r"[^\w]", "", w))
 
+def taze(onbellek, deck):
+    """önbellek dosyası slayttan yeni mi? (slayt değişince eski metin/kopya/süre kaydı kullanılmasın)"""
+    src = os.path.join(SLIDES, deck + ".pdf")
+    return os.path.exists(onbellek) and (not os.path.exists(src) or os.path.getmtime(onbellek) >= os.path.getmtime(src))
+
 _mem = {}
 def words(deck):
     """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
     if deck in _mem: return _mem[deck]
     key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); out = []
-    if os.path.exists(key) and (not os.path.exists(src) or os.path.getmtime(key) >= os.path.getmtime(src)):   # slayt değiştiyse yeniden oku
+    if taze(key, deck):
         _mem[deck] = json.load(open(key)); return _mem[deck]
     # pdftotext -bbox: pdfplumber bazı PDF'lerde her sayfaya tüm destenin kelimelerini veriyordu (k1_mb_konak1: 1438/sayfa)
     import html as _h

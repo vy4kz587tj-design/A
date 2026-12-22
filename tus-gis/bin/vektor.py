@@ -30,7 +30,7 @@ class _Cizgi:
 def sureler(deck):
     """slayt başına çizim süresi (sn), önbellekli"""
     f = os.path.join(SURE, deck + ".json")
-    if os.path.exists(f): return json.load(open(f))
+    if slss.taze(f, deck): return json.load(open(f))
     import time, pypdfium2
     pdf = pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf")); out = []
     for i in range(len(pdf)):
@@ -129,7 +129,7 @@ def gom(yol, deck, cikti=None, on="SL"):
             mb = [float(v) for v in sp.trimbox]
             fx = dst.copy_foreign(sp.as_form_xobject())
             ic = "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
-        ob.write(("1 1 1 rg 0 0 %.3f %.3f re f\n" % (pw, ph) + ic + "\n" + isa[p]).encode())
+        ob.write(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic + "\n" + isa[p]).encode())
         ob["/BBox"] = Array([0, 0, pw, ph])
         ob["/Resources"] = Dictionary(XObject=Dictionary(Fx=fx), ExtGState=Dictionary(
             GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),

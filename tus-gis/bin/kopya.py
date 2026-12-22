@@ -9,7 +9,7 @@ KL = os.path.join(slss.ROOT, "idx", "kopya"); os.makedirs(KL, exist_ok=True)
 
 def kopyalar(deck):
     f = os.path.join(KL, deck + ".json")
-    if os.path.exists(f): return {int(k): v for k, v in json.load(open(f)).items()}
+    if slss.taze(f, deck): return {int(k): v for k, v in json.load(open(f)).items()}
     import pypdfium2
     pdf = pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf"))
     im, kel = [], []
