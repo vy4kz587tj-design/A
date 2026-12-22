@@ -11,6 +11,7 @@ Slayt metni:  KLASOR/<konu>.txt, sayfa başları "=== SLAYT 12 ===" (telifli old
 
 Soru (sorular/<konu>.txt):
   ? slayt | çıktığı sınavlar | soru kökü        kökte " // " alt satır (I, II, III öncülleri); çıkmadıysa "-"
+  ! resim.webp                                 görselli soruysa (gorsel/ klasöründen; telifli olduğu için depoda yok)
   + doğru şık
   - yanlış şık (dört tane)
   = açıklama
@@ -27,6 +28,10 @@ SINAV = re.compile(r"^(K2[1-4]|F2[1-3]|B2[1-3]|X)$")
 # Mikrobiyolojide ilaç ve tedavi sorulmuyor
 ILAC = re.compile(r"antibiyotik tedavi|tedavi(si|de|sinde)\b|profilaksi|penisilin|vankomisin|eritromisin|tetrasiklin|sefalosporin|seftriakson|"
                   r"gentamisin|siprofloksasin|rifampi|metronidazol|klindamisin|doksisiklin|metisilin|oksasilin|makrolid", re.I)
+
+
+def sinav_adi(k):
+    return "Yılı yazılı olmayan kurul" if k == "X" else f"20{k[1:]}-{int(k[1:]) + 1} {dict(K='Kurul Sınavı', F='Final', B='Bütünleme')[k[0]]}"
 
 
 def sade(s):
@@ -130,9 +135,10 @@ def soru_oku(konu):
             s = {"satir": no, "slayt": parca[0], "cikti": [] if parca[1] == "-" else parca[1].split(),
                  "kok": re.sub(r"\s*//\s*", "\n", parca[2]), "dogru": None, "yanlis": [], "acik": ""}
             sorular.append(s)
-        elif not s or im not in "+-=": sys.exit(f"{yol.name}:{no}: tanınmayan satır: {satir[:60]}")
+        elif not s or im not in "+-=!": sys.exit(f"{yol.name}:{no}: tanınmayan satır: {satir[:60]}")
         elif im == "+": s["dogru"] = metin if s["dogru"] is None else sys.exit(f"{yol.name}:{no}: ikinci doğru şık")
         elif im == "-": s["yanlis"].append(metin)
+        elif im == "!": s["gorsel"] = metin
         else: s["acik"] = metin
     for s in sorular:
         if s["dogru"] is None or len(s["yanlis"]) != 4 or not s["acik"]: sys.exit(f"{yol.name}:{s['satir']}: 1 doğru, 4 yanlış şık ve açıklama olmalı")
@@ -158,7 +164,11 @@ def soru_denetle(konu, sorular, slayt):
         if SORU_YASAK.search(metin): sorun.append(f"{yer} yasak ifade: {SORU_YASAK.search(metin)[0]}")
         if konu.startswith(("mb_", "k1_mb_")) and ILAC.search(metin): sorun.append(f"{yer} ilaç/tedavi: {ILAC.search(metin)[0]}")
         if any(not SINAV.match(x) for x in s["cikti"]): sorun.append(f"{yer} sınav kısaltması: {s['cikti']}")
-        a = sade(s["kok"])
+        resim = s.get("gorsel")
+        if resim and not re.fullmatch(r"[a-z0-9-]+\.webp", resim): sorun.append(f"{yer} görsel adı: {resim}")
+        elif resim and (KOK / "gorsel").is_dir() and not (KOK / "gorsel" / resim).exists(): sorun.append(f"{yer} görsel dosyası yok: {resim}")
+        if not resim and re.search(r"resim|şemada|kesitte .*gösterilen|görülen", s["kok"], re.I): sorun.append(f"{yer} görsel satırı unutulmuş olabilir: {s['kok'][:60]}")
+        a = sade(s["kok"]) + (resim or "")
         if a in gorulen: sorun.append(f"{yer} aynı kök (satır {gorulen[a]})")
         gorulen[a] = s["satir"]
         if not slayt: continue
@@ -193,10 +203,11 @@ def main():
                     sorunlar += soru_denetle(konu, soru, kaynak)
                     sorunlar += denetle(konu, spotlar, ek_kaynak(a.soru, konu, kaynak) if a.soru else kaynak)
                 ad_ = konu.replace("_", "-")  # sayfa adresinde alt çizgi kullanılamıyor
-                konular.append({"id": ad_, "ad": ad, "sayi": len(spotlar), **({"soru": len(soru)} if soru else {})})
+                konular.append({"id": ad_, "ad": ad, "sayi": len(spotlar), **({"soru": len(soru)} if soru else {}),
+                                **({"gorsel": n} if (n := sum("gorsel" in x for x in soru)) else {})})
                 for x in soru:
                     kimlik[x["id"]] += 1
-                    sorular.append([ad_, x["id"], x["slayt"].strip("-"), x["kok"], x["sik"], x["sik"].index(x["dogru"]), x["acik"], " ".join(x["cikti"])])
+                    sorular.append([ad_, x["id"], x["slayt"].strip("-"), x["kok"], x["sik"], x["sik"].index(x["dogru"]), x["acik"], " ".join(x["cikti"])] + ([x["gorsel"]] if "gorsel" in x else []))
                 for s in spotlar:
                     # Kimlik içerikten gelir: sıra değişse de favoriler doğru spotu gösterir
                     kid = hashlib.sha1(f"{konu}|{s['baslik']}|{s['govde']}".encode()).hexdigest()[:7]
@@ -213,12 +224,17 @@ def main():
     yeni, n = re.subn(r'(<script type="application/json" id="konular">).*?(</script>)',
                       lambda m: m[1] + kisa(menu).replace("<", "\\u003c") + m[2], sayfa.read_text(encoding="utf-8"), count=1, flags=re.S)
     assert n == 1
+    # Çıkmış sınavlar yalnız özel yayında durur (cikmis.json depoda yok); dosya varsa sınav listesi sayfaya yazılır
+    if (KOK / "cikmis.json").exists():
+        sayac = collections.Counter(x[0] for x in json.loads((KOK / "cikmis.json").read_text(encoding="utf-8")))
+        yeni, n = re.subn(r'(<script type="application/json" id="sinavlar">).*?(</script>)', lambda m: m[1] + kisa([[x, sinav_adi(x), y] for x, y in sayac.items()]) + m[2], yeni, count=1)
+        assert n == 1
     sayfa.write_text(yeni, encoding="utf-8")
     print("\n".join(sorunlar))
     for k in menu:
         print(f"{k['ad']}: " + ", ".join(f"{d['ad']} {sum(t['sayi'] for t in d['konular'])}" for d in k["dersler"]))
         if any("soru" in t for d in k["dersler"] for t in d["konular"]):
-            print("  soru: " + ", ".join(f"{d['ad']} {sum(t.get('soru', 0) for t in d['konular'])}" for d in k["dersler"]))
+            print("  soru (görselli): " + ", ".join(f"{d['ad']} {sum(t.get('soru', 0) for t in d['konular'])} ({sum(t.get('gorsel', 0) for t in d['konular'])})" for d in k["dersler"]))
     print(f"toplam {len(satirlar)} spot, {len(sorular)} soru, {len(sorunlar)} uyarı")
 
 

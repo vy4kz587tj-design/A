@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Hızlı Tekrar</title>
-<meta name="claude:search" content="Tıp fakültesi kurul dersleri için telefonda açılan hızlı tekrar uygulaması. Ders ve konu seçilir, slaytlardan yazılmış kısa spot bilgiler numaralı listeden ya da tek tek kartlardan okunur; karşılaştırmalar tablolu kartta. Kaldığın yeri ve favori spotları hatırlar. Mor başlıklı spot bilgi kartları, bilgi kartı, flashcard, anatomi, fizyoloji, histoloji, embriyoloji, biyokimya, mikrobiyoloji.">
+<meta name="claude:search" content="Tıp fakültesi kurul dersleri için telefonda açılan hızlı tekrar uygulaması. Ders ve konu seçilir, slaytlardan yazılmış kısa spot bilgiler kartlardan okunur; karşılaştırmalar tablolu kartta. Çıkabilecek Sorular, resimli Görsel Sorular ve Çıkmış Sorular açıklamalı çözülür, yanlışlar yeniden sorulur. Favorileri ve kaldığın yeri hatırlar. Spot bilgi, bilgi kartı, flashcard, soru bankası, test, kurul ve final sınavı, anatomi, fizyoloji, histoloji, embriyoloji, biyokimya, mikrobiyoloji.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#9c27b0">
 <style>
@@ -126,6 +126,49 @@ main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior
 .tablo li+li{margin-top:9px}
 .tablo li::before{left:5px;top:.5em}
 .tablo .iki th:first-child{width:52.2%}
+/* ---- soru kartı ---- */
+.konu i{margin-left:auto;padding-left:12px;font-style:normal;font-weight:500;white-space:nowrap}
+.ders i{display:block;margin-top:4px;font-style:normal;font-weight:500;font-size:var(--p);letter-spacing:0}
+.soru .araclar{height:108px}
+.soru .kart{padding:12px 11px 13px;font-size:calc(13.4px*var(--fs));line-height:1.36;letter-spacing:0}
+.soru .kart h2{text-align:left;color:#000;font-size:inherit;line-height:inherit;font-weight:600}
+.soru .kart h2 u{text-underline-offset:2.5px}
+.onculler{margin:7px 0 0;padding:0;list-style:none}
+.kart .onculler li{margin-top:3px}
+.kart .onculler li::before{content:none}
+.cikti{width:fit-content;max-width:100%;margin:0 0 9px;padding:4px 10px;border-radius:12px;background:#fff0c9;color:#6a4500;font-size:calc(11.2px*var(--fs));font-weight:600;line-height:1.3}
+.resim{position:relative;display:block;width:100%;min-height:80px;margin:0 0 11px;border:1px solid #ddd;border-radius:12px;overflow:hidden;background:#fff}
+.resim img{display:block;width:100%;max-height:min(42vh,430px);object-fit:contain}
+.resim svg{position:absolute;right:7px;bottom:7px;width:30px;height:30px;padding:5px;border-radius:50%;background:rgba(33,33,33,.62);color:#fff}
+.resim.yok{padding:26px 16px;text-align:center;color:#555}
+.siklar{margin-top:11px}
+.sik{width:100%;min-height:44px;display:flex;align-items:flex-start;gap:9px;margin-top:7px;padding:10px 11px;border:1px solid #e6c9eb;border-radius:14px;background:#fff}
+.siklar.kisa{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.kisa .sik{margin:0;padding:10px 4px;justify-content:center;gap:6px;position:relative}
+.kisa .sik em{width:auto}.kisa .sik span{flex:none;font-weight:600}
+.kisa .sik svg{position:absolute;right:0;top:-6px;width:18px;height:18px;padding:2px;border-radius:50%;background:#fff}
+.sik em{flex:none;width:17px;font-style:normal;font-weight:700;color:var(--mor);text-align:center}
+.sik span{flex:1}
+.sik small{display:block;margin-top:2px;font-size:calc(11.8px*var(--fs));color:#4a4a4a}
+.sik svg{margin-top:-1px}
+.sik:not([disabled]):active{background:#f6ecf8}
+.sik[disabled]{cursor:default}
+.sik.dogru{background:#e6f6ea;border-color:#00a63d}.sik.dogru em,.sik.dogru svg{color:#00802f}
+.sik.yanlis{background:#fdeaeb;border-color:var(--kirmizi)}.sik.yanlis em,.sik.yanlis svg{color:#c2121a}
+.acik{scroll-margin-bottom:42px;margin-top:11px;padding:10px 12px;border-radius:14px;background:#f3e5f5}
+.acik p{margin:0}.acik p+p{margin-top:8px}
+.sonuc{text-align:center}
+.sonuc h2{text-align:center!important}
+.sonuc strong{display:block;margin:12px 0 2px;font-size:38px;line-height:1.1;color:var(--mor);letter-spacing:0}
+.sonuc p{margin:0 0 16px}
+.sonuc .dugme{margin:0 3px 9px}
+.test{display:flex;flex-wrap:wrap;gap:8px 10px;margin-bottom:4px}
+.test .dugme{margin:0}
+#buyuk{position:fixed;inset:0;z-index:25;background:#111;color:#fff}
+#buyuk .tuval{position:absolute;inset:0;overflow:auto;display:grid;touch-action:pan-x pan-y;overscroll-behavior:contain}
+#buyuk img{width:100%;margin:auto;display:block;background:#fff}
+#buyuk button{position:absolute;right:max(10px,env(safe-area-inset-right,0px));top:calc(10px + var(--ust));width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.62)}
+
 footer{flex:none;position:relative;height:calc(48px + var(--alt));color:#fff}
 footer .cubuk{position:absolute;inset:0 0 var(--alt);display:flex}
 footer .cubuk::before,footer .cubuk::after{content:"";flex:1;background:#e040fb}
@@ -166,39 +209,61 @@ footer .hata.dolu{background:var(--kirmizi)}
 <div id="app"><div class="ekran ana"><header><h1>Hoş geldin!</h1></header><main><div class="icerik"><p class="bos">Açılıyor…</p></div></main></div></div>
 <div id="kenar"></div>
 <link rel="stylesheet" href="yazi.css">
-<script type="application/json" id="konular">[{"id":"k1","ad":"1. Kurul","alt":"Dolaşım sistemi ve mikrobiyoloji","renk":"#7700c6","dersler":[{"id":"k1-an","ad":"Anatomi","renk":"#7744ec","nokta":1,"konular":[{"id":"k1-an-thorax","ad":"Thorax Duvarı ve Anatomisi","sayi":31},{"id":"k1-an-kalp","ad":"Kalbin Dış Yüzü, Boşlukları ve Kapakları","sayi":79},{"id":"k1-an-kalp2","ad":"Kalbin İzdüşümü, Duvarı ve İletim Sistemi","sayi":56},{"id":"k1-an-kalp3","ad":"Koroner Dolaşım ve Büyük Damarlar","sayi":53},{"id":"k1-an-fetal","ad":"Fetal Dolaşım ve Kalp Anomalileri","sayi":51},{"id":"k1-an-arter1","ad":"Arterler 1: Aorta, Baş ve Boyun","sayi":55},{"id":"k1-an-arter2","ad":"Arterler 2: Üst Ekstremite, Göğüs, Karın","sayi":62},{"id":"k1-an-arter3","ad":"Arterler 3: Pelvis ve Alt Ekstremite","sayi":40},{"id":"k1-an-ven","ad":"Venler","sayi":75},{"id":"k1-an-lenf","ad":"Lenfatik Dolaşım","sayi":62}]},{"id":"k1-mb","ad":"Mikrobiyoloji","renk":"#c311b6","nokta":1,"konular":[{"id":"k1-mb-konak1","ad":"Konak-Parazit İlişkileri I","sayi":65},{"id":"k1-mb-konak2","ad":"Konak-Parazit İlişkileri II","sayi":59},{"id":"k1-mb-mikrobiyota1","ad":"Mikrobiyota I","sayi":68},{"id":"k1-mb-mikrobiyota2","ad":"Mikrobiyota II","sayi":44},{"id":"k1-mb-staf","ad":"Stafilokoklar","sayi":65},{"id":"k1-mb-strep","ad":"Streptokoklar","sayi":63},{"id":"k1-mb-coryne","ad":"Aerop Sporsuz Gram Pozitif Çomaklar","sayi":70},{"id":"k1-mb-bacillus","ad":"Aerop Sporlu Gram Pozitif Çomak","sayi":50},{"id":"k1-mb-lab","ad":"Laboratuvar Araç ve Gereçleri","sayi":28}]}]},{"id":"k3","ad":"3. Kurul","alt":"Sindirim sistemi ve metabolizma","renk":"#00b98b","dersler":[{"id":"k3-an","ad":"Anatomi","renk":"#7744ec","nokta":1,"konular":[{"id":"an-agiz","ad":"Ağız Boşluğu ve Tükürük Bezleri","sayi":72,"soru":17},{"id":"an-dil","ad":"Dil ve Diş","sayi":56,"soru":14},{"id":"an-pharynx","ad":"Pharynx ve Oesophagus","sayi":63,"soru":15},{"id":"an-karin","ad":"Karın Kasları ve İnguinal Kanal","sayi":66,"soru":19},{"id":"an-mide","ad":"Mide","sayi":42,"soru":12},{"id":"an-bagirsak","ad":"Bağırsaklar","sayi":81,"soru":19},{"id":"an-karaciger","ad":"Karaciğer ve Safra Yolları","sayi":66,"soru":18},{"id":"an-pankreas","ad":"Pankreas ve Dalak","sayi":58,"soru":16},{"id":"an-periton","ad":"Periton","sayi":40,"soru":12},{"id":"an-arter","ad":"Karın Arterleri ve Portal Dolaşım","sayi":35,"soru":13}]},{"id":"k3-fz","ad":"Fizyoloji","renk":"#2e4ee7","nokta":1,"konular":[{"id":"fz-yapi","ad":"Sindirim Sisteminin Yapısı ve Organizasyonu","sayi":36},{"id":"fz-motilite","ad":"Gastrointestinal Motilite","sayi":50},{"id":"fz-salgi","ad":"Sindirim Kanalının Salgıları","sayi":40},{"id":"fz-sindirim","ad":"Sindirim","sayi":46},{"id":"fz-emilim","ad":"Emilim","sayi":38},{"id":"fz-beslenme","ad":"Beslenmenin Düzenlenmesi","sayi":35}]},{"id":"k3-hi","ad":"Histoloji Embriyoloji","renk":"#009f1f","nokta":1,"konular":[{"id":"hi-sindirim","ad":"Sindirim Sistemi ve Ağız Boşluğu","sayi":41},{"id":"hi-ozmide","ad":"Özefagus ve Mide","sayi":26},{"id":"hi-bagirsak","ad":"İnce ve Kalın Bağırsak","sayi":31},{"id":"hi-tukpank","ad":"Tükürük Bezleri ve Pankreas","sayi":24},{"id":"hi-kcsafra","ad":"Karaciğer ve Safra Kesesi","sayi":35},{"id":"hi-gelisim","ad":"Sindirim Sisteminin Gelişimi","sayi":52}]},{"id":"k3-bk","ad":"Biyokimya","renk":"#ff5b00","konular":[{"id":"bk-karb","ad":"Karbonhidrat Metabolizması","sayi":123,"soru":49},{"id":"bk-lipit","ad":"Lipit Metabolizması ve Obezite","sayi":112},{"id":"bk-protein","ad":"Protein Metabolizması","sayi":68},{"id":"bk-hemostaz","ad":"Hemostaz","sayi":26}]},{"id":"k3-mb","ad":"Mikrobiyoloji","renk":"#c311b6","nokta":1,"konular":[{"id":"mb-enterik","ad":"Enterik Gram Negatif Bakteriler","sayi":46},{"id":"mb-salmonella","ad":"Salmonella ve Shigella","sayi":41},{"id":"mb-kivrik","ad":"Kıvrık Gram Negatif Çomaklar","sayi":42},{"id":"mb-nonferm","ad":"Nonfermentatif Gram Negatifler","sayi":26},{"id":"mb-kucuk","ad":"Aerop Gram Negatif Küçük Basiller","sayi":34},{"id":"mb-neisseria","ad":"Neisseria ve Moraxella","sayi":30},{"id":"mb-anaerob-gn","ad":"Fakültatif Anaerop Gram Negatif Basiller","sayi":31}]}]}]</script>
+<script type="application/json" id="sinavlar">[["K24","2024-25 Kurul Sınavı",83],["K23","2023-24 Kurul Sınavı",79],["K22","2022-23 Kurul Sınavı",78],["K21","2021-22 Kurul Sınavı",79],["F23","2023-24 Final",23],["B23","2023-24 Bütünleme",25],["F22","2022-23 Final",32],["B22","2022-23 Bütünleme",33],["F21","2021-22 Final",26],["B21","2021-22 Bütünleme",28],["X","Yılı yazılı olmayan kurul",83]]</script>
+<script type="application/json" id="konular">[{"id":"k1","ad":"1. Kurul","alt":"Dolaşım sistemi ve mikrobiyoloji","renk":"#7700c6","dersler":[{"id":"k1-an","ad":"Anatomi","renk":"#7744ec","nokta":1,"konular":[{"id":"k1-an-thorax","ad":"Thorax Duvarı ve Anatomisi","sayi":31},{"id":"k1-an-kalp","ad":"Kalbin Dış Yüzü, Boşlukları ve Kapakları","sayi":79},{"id":"k1-an-kalp2","ad":"Kalbin İzdüşümü, Duvarı ve İletim Sistemi","sayi":56},{"id":"k1-an-kalp3","ad":"Koroner Dolaşım ve Büyük Damarlar","sayi":53},{"id":"k1-an-fetal","ad":"Fetal Dolaşım ve Kalp Anomalileri","sayi":51},{"id":"k1-an-arter1","ad":"Arterler 1: Aorta, Baş ve Boyun","sayi":55},{"id":"k1-an-arter2","ad":"Arterler 2: Üst Ekstremite, Göğüs, Karın","sayi":62},{"id":"k1-an-arter3","ad":"Arterler 3: Pelvis ve Alt Ekstremite","sayi":40},{"id":"k1-an-ven","ad":"Venler","sayi":75},{"id":"k1-an-lenf","ad":"Lenfatik Dolaşım","sayi":62}]},{"id":"k1-mb","ad":"Mikrobiyoloji","renk":"#c311b6","nokta":1,"konular":[{"id":"k1-mb-konak1","ad":"Konak-Parazit İlişkileri I","sayi":65},{"id":"k1-mb-konak2","ad":"Konak-Parazit İlişkileri II","sayi":59},{"id":"k1-mb-mikrobiyota1","ad":"Mikrobiyota I","sayi":68},{"id":"k1-mb-mikrobiyota2","ad":"Mikrobiyota II","sayi":44},{"id":"k1-mb-staf","ad":"Stafilokoklar","sayi":65},{"id":"k1-mb-strep","ad":"Streptokoklar","sayi":63},{"id":"k1-mb-coryne","ad":"Aerop Sporsuz Gram Pozitif Çomaklar","sayi":70},{"id":"k1-mb-bacillus","ad":"Aerop Sporlu Gram Pozitif Çomak","sayi":50},{"id":"k1-mb-lab","ad":"Laboratuvar Araç ve Gereçleri","sayi":28}]}]},{"id":"k3","ad":"3. Kurul","alt":"Sindirim sistemi ve metabolizma","renk":"#00b98b","dersler":[{"id":"k3-an","ad":"Anatomi","renk":"#7744ec","nokta":1,"konular":[{"id":"an-agiz","ad":"Ağız Boşluğu ve Tükürük Bezleri","sayi":72,"soru":17},{"id":"an-dil","ad":"Dil ve Diş","sayi":56,"soru":14},{"id":"an-pharynx","ad":"Pharynx ve Oesophagus","sayi":63,"soru":15},{"id":"an-karin","ad":"Karın Kasları ve İnguinal Kanal","sayi":66,"soru":19},{"id":"an-mide","ad":"Mide","sayi":42,"soru":12},{"id":"an-bagirsak","ad":"Bağırsaklar","sayi":81,"soru":19},{"id":"an-karaciger","ad":"Karaciğer ve Safra Yolları","sayi":66,"soru":18},{"id":"an-pankreas","ad":"Pankreas ve Dalak","sayi":58,"soru":16},{"id":"an-periton","ad":"Periton","sayi":40,"soru":12},{"id":"an-arter","ad":"Karın Arterleri ve Portal Dolaşım","sayi":35,"soru":13}]},{"id":"k3-fz","ad":"Fizyoloji","renk":"#2e4ee7","nokta":1,"konular":[{"id":"fz-yapi","ad":"Sindirim Sisteminin Yapısı ve Organizasyonu","sayi":36},{"id":"fz-motilite","ad":"Gastrointestinal Motilite","sayi":50},{"id":"fz-salgi","ad":"Sindirim Kanalının Salgıları","sayi":40},{"id":"fz-sindirim","ad":"Sindirim","sayi":46},{"id":"fz-emilim","ad":"Emilim","sayi":38},{"id":"fz-beslenme","ad":"Beslenmenin Düzenlenmesi","sayi":35}]},{"id":"k3-hi","ad":"Histoloji Embriyoloji","renk":"#009f1f","nokta":1,"konular":[{"id":"hi-sindirim","ad":"Sindirim Sistemi ve Ağız Boşluğu","sayi":41,"soru":23,"gorsel":13},{"id":"hi-ozmide","ad":"Özefagus ve Mide","sayi":26,"soru":30,"gorsel":22},{"id":"hi-bagirsak","ad":"İnce ve Kalın Bağırsak","sayi":31},{"id":"hi-tukpank","ad":"Tükürük Bezleri ve Pankreas","sayi":24},{"id":"hi-kcsafra","ad":"Karaciğer ve Safra Kesesi","sayi":35},{"id":"hi-gelisim","ad":"Sindirim Sisteminin Gelişimi","sayi":52}]},{"id":"k3-bk","ad":"Biyokimya","renk":"#ff5b00","konular":[{"id":"bk-karb","ad":"Karbonhidrat Metabolizması","sayi":123,"soru":49},{"id":"bk-lipit","ad":"Lipit Metabolizması ve Obezite","sayi":112},{"id":"bk-protein","ad":"Protein Metabolizması","sayi":68},{"id":"bk-hemostaz","ad":"Hemostaz","sayi":26}]},{"id":"k3-mb","ad":"Mikrobiyoloji","renk":"#c311b6","nokta":1,"konular":[{"id":"mb-enterik","ad":"Enterik Gram Negatif Bakteriler","sayi":46},{"id":"mb-salmonella","ad":"Salmonella ve Shigella","sayi":41},{"id":"mb-kivrik","ad":"Kıvrık Gram Negatif Çomaklar","sayi":42},{"id":"mb-nonferm","ad":"Nonfermentatif Gram Negatifler","sayi":26},{"id":"mb-kucuk","ad":"Aerop Gram Negatif Küçük Basiller","sayi":34},{"id":"mb-neisseria","ad":"Neisseria ve Moraxella","sayi":30},{"id":"mb-anaerob-gn","ad":"Fakültatif Anaerop Gram Negatif Basiller","sayi":31}]}]}]</script>
 <script>
 "use strict";
 /* ---------- veri ---------- */
-// Konu listesi sayfanın içinde (hemen çizilsin), spotların kendisi spotlar.json içinde:
-// her satır [konu, kimlik, slayt, başlık, gövde, kodlama]
-const KURULLAR = JSON.parse(document.getElementById("konular").textContent);
-const KONU = {}, SPOT = {};
+// Konu listesi sayfanın içinde (hemen çizilsin), içerik ayrı dosyalarda. Satırlar:
+// spotlar.json [konu, kimlik, slayt, başlık, gövde, kodlama]
+// sorular.json [konu, kimlik, slayt, kök, şıklar, doğru, açıklama, çıktığı sınavlar, görsel]
+// cikmis.json  [sınav, ders, no, kök, şıklar, doğru, açıklama, kodlama, şık notları, görsel]   (şıkkı bilinmeyende doğru = cevabın kendisi)
+const oku = id => JSON.parse(document.getElementById(id).textContent);
+const KURULLAR = oku("konular"), SINAVLAR = oku("sinavlar"); // sınavlar: [kimlik, ad, soru sayısı]
+const KONU = {}, SPOT = {}, SORU = {}, CIKMIS = [];
 for (const k of KURULLAR) for (const d of k.dersler) for (const t of d.konular)
-  KONU[t.id] = { ...t, renk: d.renk, ders: d, kurul: k, spotlar: [] };
+  KONU[t.id] = { ...t, renk: d.renk, ders: d, kurul: k, spotlar: [], sorular: [] };
+const DERSLER = KURULLAR.flatMap(k => k.dersler), dersBul = id => DERSLER.find(d => d.id === id);
 
-let veri = null, veriHazir = false;
-function yukle() {
-  return veri ??= fetch("spotlar.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(satirlar => {
+const VERI = {
+  spotlar: satirlar => {
     for (const [konu, id, slayt, baslik, govde, kod] of satirlar) {
       if (!KONU[konu]) continue;
       const s = { id, konu, slayt, baslik, govde, kod, no: KONU[konu].spotlar.length + 1 };
       if (govde.startsWith("[tablo]")) tabloCoz(s);
       KONU[konu].spotlar.push(s); SPOT[id] = s;
     }
-    veriHazir = true;
-  }).catch(h => { veri = null; throw h; });
+  },
+  sorular: satirlar => {
+    for (const [konu, id, slayt, kok, sik, dogru, acik, cikti, gorsel] of satirlar) {
+      if (!KONU[konu]) continue;
+      const s = { id, konu, slayt, kok, sik, dogru, acik, cikti, gorsel, no: KONU[konu].sorular.length + 1 };
+      s.yol = `soru-${konu}-${s.no}`; s.yer = `${KONU[konu].ad}, ${s.no}. soru`; KONU[konu].sorular.push(s); SORU[id] = s;
+    }
+  },
+  cikmis: satirlar => {
+    const sayac = {};
+    for (const [sinav, ders, no, kok, sik, dogru, acik, kod, notlar, gorsel] of satirlar) {
+      const s = { id: `${sinav}-${no}`, sinav, ders, kok, sik, dogru, acik, kod, notlar, gorsel, no };
+      sayac[sinav] = (sayac[sinav] || 0) + 1; s.yol = `cikmis-${sinav}-${sayac[sinav]}`; s.yer = `${SINAVLAR.find(x => x[0] === sinav)[1]}, ${no}. soru`;
+      CIKMIS.push(s); SORU[s.id] = s;
+    }
+  }
+}, hazir = {}, sozler = {};
+function yukle(ad) {
+  return sozler[ad] ??= fetch(ad + ".json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(x => { VERI[ad](x); hazir[ad] = true; }).catch(h => { sozler[ad] = null; throw h; });
 }
 // Tablolu spotun gövdesi: "[tablo] Sütun :: madde ⏎ madde ;; Sütun :: madde"
 function tabloCoz(s) {
   s.tablo = s.govde.slice(7).split(";;").map(k => { const [ad, m] = k.split("::"); return [ad.trim(), m.split("\n").map(x => x.trim()).filter(Boolean)]; });
   s.govde = s.tablo.map(([ad, m]) => `${ad}: ${m.join(" / ")}`).join("\n");
 }
-yukle().catch(() => { /* hata, spot açılırken ekranda gösterilir */ });
+yukle("spotlar").then(() => yukle("sorular")).catch(() => { /* hata, spot açılırken ekranda gösterilir */ });
 
 /* ---------- hatırlananlar ---------- */
 const ANAHTAR = "hizli-tekrar-1";
-const hafiza = Object.assign({ fav: [], hata: [], yer: {}, karisik: {}, son: null, yazi: 1, uyari: true }, (() => {
+const hafiza = Object.assign({ fav: [], hata: [], yer: {}, karisik: {}, son: null, yazi: 1, uyari: true, sfav: [], cevap: {}, test: null, devam: null }, (() => {
   try { return JSON.parse(localStorage.getItem(ANAHTAR)) || {}; } catch { return {}; }
 })());
 function kaydet() { try { localStorage.setItem(ANAHTAR, JSON.stringify(hafiza)); } catch { /* gizli sekme: yalnız bu açılış */ } }
@@ -228,6 +293,11 @@ const IKON = {
   karisik: ["0 0 24 24", "M10.59 9.17 5.41 4 4 5.41l5.17 5.17zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4zm.33 9.41-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04z"],
   oynat: ["0 0 24 24", "M8 5v14l11-7z"],
   kitap: ["0 0 24 24", "M21 5a11 11 0 0 0-3.5-.5c-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5a11.7 11.7 0 0 0-3.5-.5c-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5z"],
+  soru: ["0 0 24 24", "M11 18h2v-2h-2zm1-16a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm0-14a4 4 0 0 0-4 4h2a2 2 0 1 1 4 0c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5a4 4 0 0 0-4-4z"],
+  resim: ["0 0 24 24", "M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 16H5V5h14zm-5.04-6.71-2.75 3.54-1.96-2.36L6.5 17h11z"],
+  gecmis: ["0 0 24 24", "M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6a7 7 0 1 1 2.06 4.94l-1.42 1.42A9 9 0 1 0 13 3zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8z"],
+  onay: ["0 0 24 24", "M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"],
+  buyut: ["0 0 24 24", "M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm2.5-4h-2v2H9v-2H7V9h2V7h1v2h2z"],
   kopya: ["0 0 24 24", "M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"]
 };
 function ikon(ad, boy = 24) {
@@ -258,7 +328,8 @@ function bildirimKapat(hemen = false) {
 
 /* ---------- gezinme ---------- */
 // Yol adları (yalnız harf, rakam, tire): ana, kurul-k1, ders-k1-an, konu-<konu>, spot-<konu>-<no>, favoriler, favori-<no>,
-// isaretliler, karisik, karisik-<kapsam>, ara
+// isaretliler, karisik, karisik-<kapsam>, ara; sorular, sorular-<ders>, soru-<konu>-<no>, gorseller, gorsel-<ders>-<no>,
+// cikmis, cikmis-<sınav ya da ders>-<no>, test, sfavoriler, sfavori-<no>
 let yol = "", derinlik = 0, donus = 0, gecmisVar = true, kaydirma = {}, yigin = [], sessiz = false;
 const adresYolu = () => decodeURIComponent(location.hash.slice(1)) || "ana";
 function git(yeni, { yerine = false } = {}) {
@@ -283,7 +354,7 @@ function yon(y, e) { const s = sessiz || e?.hasUAVisualTransition; sessiz = fals
 addEventListener("popstate", e => {
   const yeni = e.state?.yeni || adresYolu(), eski = derinlik;
   derinlik = e.state?.derinlik ?? 0; donus++;
-  hatirla(); menuKapat(); ciz(yeni, yon(derinlik < eski ? "geri" : "ileri", e));
+  hatirla(); menuKapat(); kucult(); ciz(yeni, yon(derinlik < eski ? "geri" : "ileri", e));
 });
 function ustYol(y) {
   const k = KONU[y.slice(5)];
@@ -291,6 +362,11 @@ function ustYol(y) {
   if (y.startsWith("konu-") && k) return "ders-" + k.ders.id;
   if (y.startsWith("ders-")) return "kurul-" + y.slice(5).split("-")[0];
   if (y.startsWith("favori-")) return "favoriler";
+  if (y.startsWith("soru-")) return "sorular-" + KONU[y.slice(5, y.lastIndexOf("-"))]?.ders.id;
+  if (y.startsWith("sorular-") || y === "test") return "sorular";
+  if (y.startsWith("gorsel-")) return "gorseller";
+  if (y.startsWith("cikmis-")) return "cikmis";
+  if (y.startsWith("sfavori-")) return "sfavoriler";
   if (y.startsWith("karisik-")) return "karisik";
   return "ana";
 }
@@ -302,17 +378,21 @@ function cubuk(baslik, menu = true) {
     <h1 class="hap"><span>${kacir(baslik)}</span></h1>
     ${menu ? `<button class="ikon sagda" data-is="menu" aria-label="Menü">${ikon("menu")}</button>` : ""}</header>`;
 }
-const toplam = konular => konular.reduce((t, k) => t + k.sayi, 0);
+const toplam = (konular, alan = "sayi") => konular.reduce((t, k) => t + (k[alan] || 0), 0);
 const say = n => n.toLocaleString("tr");
 
 function anaEkran() {
   const son = hafiza.son && KONU[hafiza.son], kart = (is, renk, ad, alt, ik) =>
     `<button class="afis" style="background:${renk}" data-git="${is}"><span><b>${kacir(ad)}</b><small>${kacir(alt)}</small></span>${ikon(ik, 34)}</button>`;
-  const tum = KURULLAR.flatMap(k => k.dersler).flatMap(d => d.konular);
+  const tum = DERSLER.flatMap(d => d.konular), soru = toplam(tum, "soru"), gorsel = toplam(tum, "gorsel");
+  const devam = hafiza.devam || son && { yol: `spot-${son.id}-${hafiza.yer[son.id] || 1}`, ad: `${son.ad}, ${hafiza.yer[son.id] || 1}. spot` };
   return `<header><h1>Hoş geldin!</h1><button class="ara-hap" data-git="ara">${ikon("ara", 22)}Spotlarda ara</button></header>
     <main><div class="icerik">
-    ${son ? kart(`spot-${son.id}-${hafiza.yer[son.id] || 1}`, "#2e4ee7", "Kaldığın yerden devam et", `${son.ad}, ${hafiza.yer[son.id] || 1}. spot`, "oynat") : ""}
+    ${devam ? kart(devam.yol, "#2e4ee7", "Kaldığın yerden devam et", devam.ad, "oynat") : ""}
     ${KURULLAR.map(k => kart("kurul-" + k.id, k.renk, k.ad, k.alt, "kitap")).join("")}
+    ${soru ? kart("sorular", "#e25100", "Çıkabilecek Sorular", `Konu konu ${say(soru)} soru, açıklamalı`, "soru") : ""}
+    ${gorsel ? kart("gorseller", "#00812f", "Görsel Sorular", `${say(gorsel)} resimli soru: kesit, şema, çizim`, "resim") : ""}
+    ${SINAVLAR.length ? kart("cikmis", "#c311b6", "Çıkmış Sorular", `${say(SINAVLAR.reduce((t, x) => t + x[2], 0))} soru: kurul, final, bütünleme`, "gecmis") : ""}
     ${kart("karisik", "#db2c62", "Karışık Tekrar", `${say(toplam(tum))} spot arasından rastgele`, "karisik")}
     ${kart("favoriler", "#2a2049", "Favori Spotlarım", hafiza.fav.length ? `${say(hafiza.fav.length)} spot` : "Yıldızladıkların burada toplanır", "yildiz")}
     </div></main>`;
@@ -323,11 +403,11 @@ function kurulEkrani(id) {
     `<button class="ders" style="background:${d.renk}" data-git="ders-${d.id}">${kacir(d.ad)}</button>`).join("")}</div></div></main>`;
 }
 function dersEkrani(id) {
-  const d = KURULLAR.flatMap(k => k.dersler).find(x => x.id === id); if (!d) return null;
+  const d = dersBul(id); if (!d) return null;
   return cubuk(d.ad) + `<main><div class="icerik">${d.konular.map(t =>
     `<button class="konu" style="background:${d.renk}" data-git="konu-${t.id}">${kacir(t.ad)}</button>`).join("")}</div></main>`;
 }
-const baslik = s => s.baslik + (KONU[s.konu].ders.nokta && !/[.?!:;…]$/.test(s.baslik) ? "..." : "");
+const baslik = s => s.sik ? s.kok.split("\n")[0] : s.baslik + (KONU[s.konu].ders.nokta && !/[.?!:;…]$/.test(s.baslik) ? "..." : "");
 function satir(s, no, hedef, altYazi) {
   return `<button class="satir" data-git="${hedef}"><em>${no}</em><b>${kacir(baslik(s))}${altYazi ? `<u>${kacir(altYazi)}</u>` : ""}</b>${ikon("ileri")}</button>`;
 }
@@ -335,20 +415,21 @@ function konuEkrani(id) {
   const k = KONU[id]; if (!k) return null;
   const yer = hafiza.yer[id];
   return cubuk(k.ders.ad, false) + (yer ? `<button class="bilgi" data-git="spot-${id}-${yer}">${ikon("bilgi")}${yer}. spotta kalmıştınız.</button>` : "")
-    + `<main><h2 class="yan">${kacir(k.ad)}</h2><div class="icerik" id="liste">${k.spotlar.map(s => satir(s, s.no, `spot-${id}-${s.no}`)).join("")}</div></main>`;
+    + `<main><h2 class="yan">${kacir(k.ad)}</h2><div class="icerik" id="liste">${k.soru ? `<button class="dugme" data-git="soru-${id}-${soruYeri(id)}">${ikon("soru", 20)}Bu konunun soruları (${k.soru})</button>` : ""}${k.spotlar.map(s => satir(s, s.no, `spot-${id}-${s.no}`)).join("")}</div></main>`;
 }
-function secilenler(liste) { return hafiza[liste].map(id => SPOT[id]).filter(Boolean); }
+function secilenler(liste) { return hafiza[liste].map(id => SPOT[id] || SORU[id]).filter(Boolean); }
 function favoriEkrani() {
   const f = secilenler("fav");
   return cubuk("Favori Spotlarım") + `<main><div class="icerik">${f.length
     ? f.map((s, i) => satir(s, i + 1, "favori-" + (i + 1), KONU[s.konu].ad)).join("")
     : `<p class="bos">Henüz favori spotun yok. Bir spotu okurken sol üstteki yıldıza dokun, burada birikir.</p>`}</div></main>`;
 }
+const ogeYolu = o => o.sik ? o.yol : `spot-${o.konu}-${o.no}`, ogeYeri = o => o.sik ? o.yer : `${KONU[o.konu].ad}, ${o.no}. spot`;
 function isaretliEkrani() {
   const h = secilenler("hata");
   return cubuk("Hatalı İşaretlenenler") + `<main><div class="icerik">${h.length
-    ? `<button class="dugme" data-is="kopyala">${ikon("kopya", 19)}Listeyi kopyala</button>` + h.map((s, i) => satir(s, i + 1, `spot-${s.konu}-${s.no}`, `${KONU[s.konu].ad}, ${s.no}. spot`)).join("")
-    : `<p class="bos">İşaretli spot yok. Yanlış gördüğün spotta alttaki böcek düğmesine dokun. Listeyi buradan kopyalayıp sohbete yapıştırırsan düzeltilir.</p>`}</div></main>`;
+    ? `<button class="dugme" data-is="kopyala">${ikon("kopya", 19)}Listeyi kopyala</button>` + h.map((s, i) => satir(s, i + 1, ogeYolu(s), ogeYeri(s))).join("")
+    : `<p class="bos">İşaretli spot ya da soru yok. Yanlış gördüğün kartta alttaki böcek düğmesine dokun. Listeyi buradan kopyalayıp sohbete yapıştırırsan düzeltilir.</p>`}</div></main>`;
 }
 function karisikEkrani() {
   const dugme = (is, renk, ad) => `<button class="konu" style="background:${renk}" data-git="karisik-${is}">${kacir(ad)}</button>`;
@@ -356,6 +437,72 @@ function karisikEkrani() {
     ${dugme(k.id, k.renk, "Bütün dersler")}${k.dersler.map(d => dugme(d.id, d.renk, d.ad)).join("")}`).join("")}
     ${Object.keys(hafiza.karisik).length ? `<button class="dugme" data-is="yenidenkaristir">${ikon("karisik", 19)}Yeniden karıştır</button>` : ""}</div></main>`;
 }
+/* ---------- soru ekranları ---------- */
+const cozulen = liste => liste.filter(s => s.sik.length && s.id in hafiza.cevap).length;
+const yanlislar = liste => liste.filter(s => s.sik.length && s.id in hafiza.cevap && hafiza.cevap[s.id] !== s.dogru);
+const dersSorulari = d => d.konular.flatMap(t => KONU[t.id].sorular);
+const bant = (yol, renk, ad, sag) => `<button class="konu" style="background:${renk}" data-git="${yol}">${kacir(ad)}<i>${sag}</i></button>`;
+const ilerleme = liste => { const c = cozulen(liste); return c ? `${c}/${liste.length}` : liste.length; };
+const soruYeri = konu => { const l = KONU[konu].sorular, i = l.findIndex(s => !(s.id in hafiza.cevap)); return i < 0 ? 1 : i + 1; }; // ilk çözülmemiş soru
+function testDugmeleri(kapsam, liste) {
+  const y = yanlislar(liste).length, t = hafiza.test, yarim = t && t.ids.length > Object.keys(t.cevap).length;
+  return `<div class="test"><button class="dugme" data-test="${kapsam}">${ikon("karisik", 19)}Karışık ${Math.min(20, liste.length)} soru</button>
+    ${y ? `<button class="dugme" style="background:var(--kirmizi)" data-test="${kapsam}" data-yanlis>${ikon("kapat", 19)}Yanlışlarım (${y})</button>` : ""}
+    ${yarim && kapsam !== "cikmis" ? `<button class="dugme" style="background:#2e4ee7" data-git="test">${ikon("oynat", 19)}Teste devam et (${Object.keys(t.cevap).length}/${t.ids.length})</button>` : ""}</div>`;
+}
+const kurulKurul = (alan, ciz) => KURULLAR.map(k => [k, k.dersler.filter(d => toplam(d.konular, alan))]).filter(x => x[1].length).map(([k, dersler]) => `<h2 class="grup">${kacir(k.ad)}</h2>` + ciz(dersler)).join("");
+function sorularEkrani() {
+  return cubuk("Çıkabilecek Sorular") + `<main><div class="icerik">${testDugmeleri("hepsi", Object.values(KONU).flatMap(k => k.sorular))}
+    ${kurulKurul("soru", dersler => `<div class="izgara">${dersler.map(d => `<button class="ders" style="background:${d.renk}" data-git="sorular-${d.id}"><span>${kacir(d.ad)}<i>${ilerleme(dersSorulari(d))} soru</i></span></button>`).join("")}</div>`)}</div></main>`;
+}
+function dersSoruEkrani(id) {
+  const d = dersBul(id); if (!d) return null;
+  return cubuk(d.ad) + `<main><div class="icerik">${testDugmeleri(id, dersSorulari(d))}<div class="grup"></div>${d.konular.filter(t => t.soru).map(t => bant(`soru-${t.id}-${soruYeri(t.id)}`, d.renk, t.ad, ilerleme(KONU[t.id].sorular))).join("")}</div></main>`;
+}
+const gorselSorular = d => dersSorulari(d).filter(s => s.gorsel);
+function gorsellerEkrani() {
+  return cubuk("Görsel Sorular") + `<main><div class="icerik">${testDugmeleri("gorsel", DERSLER.flatMap(gorselSorular))}
+    ${kurulKurul("gorsel", dersler => dersler.map(d => bant(`gorsel-${d.id}-1`, d.renk, d.ad, ilerleme(gorselSorular(d)))).join(""))}</div></main>`;
+}
+function cikmisEkrani() {
+  const dersler = [...new Set(CIKMIS.map(s => s.ders))], renk = ad => DERSLER.find(d => d.ad === ad)?.renk || "#2a2049";
+  return cubuk("Çıkmış Sorular") + `<main><div class="icerik">${testDugmeleri("cikmis", CIKMIS)}
+    <h2 class="grup">Sınav sınav</h2>${SINAVLAR.map(([id, ad]) => bant(`cikmis-${id}-1`, "#c311b6", ad, ilerleme(CIKMIS.filter(s => s.sinav === id)))).join("")}
+    <h2 class="grup">Ders ders</h2>${dersler.map((ad, i) => bant(`cikmis-ders${i + 1}-1`, renk(ad), ad, ilerleme(CIKMIS.filter(s => s.ders === ad)))).join("")}</div></main>`;
+}
+function soruFavoriEkrani() {
+  const f = secilenler("sfav");
+  return cubuk("Favori Sorularım") + `<main><div class="icerik">${f.length ? f.map((s, i) => satir(s, i + 1, "sfavori-" + (i + 1), s.yer)).join("")
+    : `<p class="bos">Henüz favori sorun yok. Soruyu çözerken sol üstteki yıldıza dokun, burada birikir.</p>`}</div></main>`;
+}
+// Test: saklanan bir soru listesi, cevapları baştan boş. Önce hiç çözülmemişler, sonra yanlışlar, sonra doğrular seçilir.
+function testKur(ad, liste, sinir = 20) {
+  const puan = new Map(liste.map(s => [s, Math.random() + (!(s.id in hafiza.cevap) ? 0 : hafiza.cevap[s.id] !== s.dogru ? 1 : 2)]));
+  const ids = [...liste].filter(s => s.sik.length).sort((a, b) => puan.get(a) - puan.get(b)).slice(0, sinir).map(s => s.id);
+  if (!ids.length) return;
+  hafiza.test = { ad, ids, cevap: {}, i: 0 }; kaydet(); git("test");
+}
+function testBaslat(kapsam, yanlis) {
+  const d = dersBul(kapsam);
+  const [ad, liste] = kapsam === "hepsi" ? ["Karışık Sorular", Object.values(KONU).flatMap(k => k.sorular)] : kapsam === "gorsel" ? ["Görsel Sorular", DERSLER.flatMap(gorselSorular)]
+    : kapsam === "cikmis" ? ["Çıkmış Sorular", CIKMIS] : [d.ad, dersSorulari(d)];
+  testKur(yanlis ? "Yanlışlarım" : ad, yanlis ? yanlislar(liste) : liste, yanlis ? 50 : 20);
+}
+const SONUC = { id: "sonuc", sonuc: true };
+function soruDestesi(y) {
+  const tur = y.split("-")[0], arda = y.slice(tur.length + 1, y.lastIndexOf("-")), no = parseInt(y.slice(y.lastIndexOf("-") + 1), 10) || 1;
+  const d = { tur: "soru", cevap: hafiza.cevap, i: no - 1, adres: i => `${tur}-${arda}-${i + 1}` }; let liste;
+  if (tur === "soru") { d.ad = KONU[arda]?.ders.ad; d.altAd = KONU[arda]?.ad; liste = KONU[arda]?.sorular; }
+  else if (tur === "gorsel") { const x = dersBul(arda); d.ad = "Görsel: " + x?.ad; liste = x && gorselSorular(x); }
+  else if (tur === "cikmis") {
+    const sinav = SINAVLAR.find(x => x[0] === arda), ders = [...new Set(CIKMIS.map(s => s.ders))][arda.replace("ders", "") - 1];
+    d.ad = sinav ? sinav[1] : "Çıkmış: " + ders; liste = CIKMIS.filter(s => sinav ? s.sinav === arda : s.ders === ders);
+  } else if (tur === "sfavori") { d.ad = "Favori Sorularım"; liste = secilenler("sfav"); d.adres = i => "sfavori-" + (i + 1); }
+  else if (tur === "test" && hafiza.test) { const t = hafiza.test; d.ad = t.ad; d.kayit = t; d.cevap = t.cevap; d.i = t.i; liste = t.ids.map(id => SORU[id]).filter(Boolean); d.adres = () => "test"; }
+  if (!liste?.length) return null;
+  d.spotlar = [...liste, SONUC]; d.n = liste.length; return d;
+}
+
 let sonArama = ""; try { sonArama = sessionStorage.getItem("hizli-tekrar-ara") || ""; } catch { /* önemsiz */ }
 function araEkrani() {
   return cubuk("Spot Ara") + `<main><div class="icerik"><input class="arakutu" id="arakutu" type="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false"
@@ -371,10 +518,10 @@ function aramaYap() {
 }
 
 /* ---------- spot kartları ---------- */
-let deste = null; // { ad, spotlar, i, konu }
+let deste = null; // { ad, spotlar, i, konu }; soru destesinde ayrıca tur, cevap (kimlik → işaretlenen şık), n (sonuç kartı hariç sayı), adres
 // Karışık sıra, saklanan bir tohumdan üretilir: sayfa yenilense ya da yeni spot eklense de deste aynı yerden sürer.
 function karistir(kapsam) {
-  const k = KURULLAR.find(x => x.id === kapsam), d = KURULLAR.flatMap(x => x.dersler).find(x => x.id === kapsam);
+  const k = KURULLAR.find(x => x.id === kapsam), d = dersBul(kapsam);
   if (!k && !d) return null;
   const kayit = hafiza.karisik[kapsam] ??= { tohum: Math.floor(Math.random() * 2 ** 31) };
   const puan = {}, spotlar = (d ? d.konular : k.dersler.flatMap(x => x.konular)).flatMap(t => KONU[t.id].spotlar);
@@ -383,20 +530,22 @@ function karistir(kapsam) {
   return { ad: "Karışık: " + (d || k).ad, spotlar, kayit, i: Math.max(0, spotlar.findIndex(s => s.id === kayit.spot)) };
 }
 function spotEkrani(d) {
+  const [ne, fav, favAd] = d.tur ? ["soru", "sfavoriler", "Favori Sorularım"] : ["spot", "favoriler", "Favori Spotlarım"];
   return `<header><button class="ikon sol" data-is="geri" aria-label="Geri">${ikon("geriKart")}</button><h1 class="hap"><span>${kacir(d.ad)}</span></h1>
       <div class="kucuk" id="sayac" role="status"></div></header>
     <div class="araclar"><button class="fav" data-is="fav" aria-label="Favorilere ekle"></button>
-      <button class="favgit" data-git="favoriler">${ikon("ayrac")}Favori Spotlarım</button></div>
+      <button class="favgit" data-git="${fav}">${ikon("ayrac")}${favAd}</button></div>
     <div class="kaydir" id="kaydir" tabindex="-1"><div class="ray" style="position:relative;flex:none;height:100%;width:${d.spotlar.length * 100}%"></div></div>
     <footer><div class="taban"></div><div class="cubuk"><svg viewBox="0 0 92 48" aria-hidden="true"><path d="M0 0h6c5 0 8.5 2.8 9.6 7.4C19 21.5 31 32 46 32s27-10.5 30.4-24.6C77.5 2.8 81 0 86 0h6v48H0z"/></svg></div>
-      <button class="once" data-is="once" aria-label="Önceki spot">${ikon("once")}</button>
-      <button class="hata" data-is="hata" aria-label="Bu spotu hatalı olarak işaretle"><span style="margin:auto">${ikon("bocek", 23)}</span></button>
-      <button class="sonra" data-is="sonra" aria-label="Sonraki spot">${ikon("sonra")}</button></footer>`;
+      <button class="once" data-is="once" aria-label="Önceki ${ne}">${ikon("once")}</button>
+      <button class="hata" data-is="hata" aria-label="Bu kartı hatalı olarak işaretle"><span style="margin:auto">${ikon("bocek", 23)}</span></button>
+      <button class="sonra" data-is="sonra" aria-label="Sonraki ${ne}">${ikon("sonra")}</button></footer>`;
 }
 // Yazım: "Terim: açıklama" ekranda "Terim; açıklama" olur, birden çok satır madde işaretiyle dizilir
 const terim = x => x.replace(/^([^:;]{1,60}): /, "$1; ");
 const kalin = x => { const i = x.indexOf(";"); return i < 0 ? kacir(x) : `<b>${kacir(x.slice(0, i))}</b>${kacir(x.slice(i))}`; };
 function kart(s) {
+  if (deste.tur) return soruKart(s);
   const satirlar = s.govde.split("\n").map(terim), kod = s.kod ? `<p><b>Kodlama</b>; ${kacir(s.kod)}</p>` : "";
   if (s.tablo) return `<div class="kart tablolu"><table class="tablo"><caption>${kacir(s.baslik)}</caption>
     <tr${s.tablo.length === 2 ? ` class="iki"` : ""}>${s.tablo.map(([ad]) => `<th scope="col">${kacir(ad)}</th>`).join("")}</tr>
@@ -404,9 +553,40 @@ function kart(s) {
   const metin = satirlar.length > 1 ? `<ul>${satirlar.map(x => `<li>${kacir(x)}</li>`).join("")}</ul>` : `<p>${kacir(satirlar[0])}</p>`;
   return `<div class="kart"><h2>${kacir(baslik(s))}</h2><div class="govde">${metin}${kod}</div></div>`;
 }
+const HARF = "ABCDE";
+const OLUMSUZ = /(yanlıştır|değildir|yoktur|[a-zçğıöşü]+m[ae]z(?:lar|ler)?)(?=\?)/gi;
+const cikanlar = kodlar => [["K", "kurul"], ["F", "final"], ["B", "bütünleme"]].map(([h, ad]) => [ad, kodlar.filter(k => k[0] === h).map(k => `${k.slice(1)}-${+k.slice(1) + 1}`).sort()]).filter(x => x[1].length)
+  .map(([ad, yillar]) => `${ad} ${yillar.join(", ")}`).concat(kodlar.includes("X") ? "yılı belirsiz kurul" : []).join("; "); // "K22 F22 X" → "kurul 22-23; final 22-23; yılı belirsiz kurul"
+function soruKart(s) {
+  if (s.sonuc) return sonucKart();
+  const verilen = deste.cevap[s.id], acildi = verilen !== undefined, [ilk, ...oncul] = s.kok.split("\n");
+  const etiket = s.sinav ? s.yer : s.cikti ? "Bu bilgi çıktı: " + cikanlar(s.cikti.split(" ")) : "";
+  return `<div class="kart">${etiket ? `<div class="cikti">${kacir(etiket)}</div>` : ""}
+    ${s.gorsel ? `<button class="resim" data-is="buyut" aria-label="Görseli büyüt"><img src="gorsel/${s.gorsel}" alt="Sorunun görseli" decoding="async">${ikon("buyut")}</button>` : ""}
+    <h2>${kacir(ilk).replace(OLUMSUZ, "<u>$1</u>")}</h2>${oncul.length ? `<ul class="onculler">${oncul.map(x => `<li>${kacir(x)}</li>`).join("")}</ul>` : ""}
+    <div class="siklar${s.sik.length && s.sik.every(x => x.length < 3) && !s.notlar ? " kisa" : ""}">${s.sik.map((x, i) => {
+      const d = acildi && i === s.dogru, y = acildi && i === verilen && !d, not_ = acildi && s.notlar?.[i];
+      return `<button class="sik${d ? " dogru" : y ? " yanlis" : ""}" ${acildi ? "disabled" : `data-sik="${i}"`}><em>${HARF[i]}</em><span>${kacir(x)}${d ? `<span class="yan"> (doğru cevap)</span>` : y ? `<span class="yan"> (senin cevabın, yanlış)</span>` : ""}${not_ ? `<small>${kacir(not_)}</small>` : ""}</span>${d ? ikon("onay", 20) : y ? ikon("kapat", 20) : ""}</button>`;
+    }).join("")}${s.sik.length || acildi ? "" : `<button class="dugme" data-sik="0">Cevabı göster</button>`}</div>
+    ${acildi ? `<div class="acik" tabindex="-1"><p><b>${s.sik.length ? `Doğru cevap: ${HARF[s.dogru]}` : `Cevap; ${kacir(s.dogru)}`}</b></p>${s.acik ? `<p>${kacir(s.acik)}</p>` : ""}${s.kod ? `<p><b>Kodlama</b>; ${kacir(s.kod)}</p>` : ""}</div>` : ""}</div>`;
+}
+function sonucKart() {
+  const l = deste.spotlar.filter(s => s.sik?.length), c = l.filter(s => s.id in deste.cevap), d = c.filter(s => deste.cevap[s.id] === s.dogru).length, y = c.length - d, b = l.length - c.length;
+  const dugme = (is, ik, ad, renk) => `<button class="dugme" data-is="${is}"${renk ? ` style="background:${renk}"` : ""}>${ikon(ik, 19)}${ad}</button>`;
+  return `<div class="kart sonuc"><h2>${l.length ? "Sonuç" : "Bu sınavın soruları bitti"}</h2>${l.length ? `<strong>${d} / ${l.length}</strong><p>${d} doğru, ${y} yanlış${b ? `, ${b} boş` : ""}</p>` : `<p>Şıkları kâğıtta kalmış; yalnız soru ve cevap olarak var.</p>`}
+    ${b ? dugme("bosagit", "ileri", "İlk boş soruya git", "#2e4ee7") : ""}${y ? dugme("yanlislaricoz", "kapat", "Yanlışları yeniden çöz", "var(--kirmizi)") : ""}${c.length || !l.length ? dugme("bastan", "karisik", "Baştan çöz") : ""}</div>`;
+}
+function destedeGit(i) { if (deste.kayit) deste.kayit.i = i; kaydet(); git(deste.adres(i), { yerine: true }); }
+function kartYenile() { const a = bul(`.sayfa[data-i="${deste.i}"]`); if (a) a.innerHTML = kart(deste.spotlar[deste.i]); return a; }
+function cevapla(sik) {
+  const s = deste.spotlar[deste.i]; if (s.id in deste.cevap) return;
+  deste.cevap[s.id] = sik; if (s.sik.length) hafiza.cevap[s.id] = sik; kaydet();
+  const k = kartYenile().querySelector(".acik"); k.focus({ preventScroll: true });
+  k.scrollIntoView({ block: "nearest", behavior: azHareket() ? "auto" : "smooth" });
+}
 function sayfa(i) {
   const n = deste.spotlar.length, a = document.createElement("article");
-  a.className = "sayfa"; a.dataset.i = i; a.setAttribute("aria-label", `Spot ${i + 1} / ${n}`);
+  a.className = "sayfa"; a.dataset.i = i; a.setAttribute("aria-label", deste.tur ? deste.spotlar[i].sonuc ? "Sonuç" : `Soru ${i + 1} / ${n - 1}` : `Spot ${i + 1} / ${n}`);
   a.style.cssText = `position:absolute;top:0;height:100%;left:${i * 100 / n}%;width:${100 / n}%`;
   a.innerHTML = kart(deste.spotlar[i]);
   return a;
@@ -418,16 +598,20 @@ function pencere() { // yalnız görünen kart ve komşuları sayfada durur
   for (let i = Math.max(0, deste.i - 2); i <= Math.min(deste.spotlar.length - 1, deste.i + 2); i++) if (!var_.has(i)) ray.append(sayfa(i));
 }
 function spotDurumu() {
-  const s = deste.spotlar[deste.i], n = deste.spotlar.length, f = varmi("fav", s.id), h = varmi("hata", s.id);
-  document.getElementById("sayac").textContent = `${deste.i + 1}-${n}`;
+  const s = deste.spotlar[deste.i], n = deste.spotlar.length, soru = !!deste.tur, f = varmi(soru ? "sfav" : "fav", s.id), h = varmi("hata", s.id);
+  document.getElementById("sayac").textContent = s.sonuc ? "Sonuç" : `${deste.i + 1}-${deste.n || n}`;
+  bul(".fav").hidden = bul(".hata").hidden = !!s.sonuc; if (s.sonuc) kartYenile();
   const y = bul(".fav"); y.innerHTML = ikon(f ? "yildiz" : "yildizBos", 35); y.classList.toggle("dolu", f);
   y.setAttribute("aria-label", f ? "Favorilerden çıkar" : "Favorilere ekle"); y.setAttribute("aria-pressed", f);
   const b = bul(".hata"); b.classList.toggle("dolu", h); b.setAttribute("aria-pressed", h);
   bul(".once").disabled = deste.i === 0; bul(".sonra").disabled = deste.i === n - 1;
   if (deste.gorulen !== deste.i) { deste.gorulen = deste.i; kartAni = performance.now(); }
-  if (deste.konu) {
-    hafiza.yer[deste.konu] = deste.i + 1; hafiza.son = deste.konu; kaydet();
-    yol = `spot-${deste.konu}-${deste.i + 1}`;
+  if (soru) {
+    yol = deste.adres(deste.i); if (deste.kayit) deste.kayit.i = deste.i;
+    hafiza.devam = { yol, ad: `${deste.altAd || deste.ad}, ${s.sonuc ? "sonuç" : `${deste.i + 1}. soru`}` }; kaydet();
+  } else if (deste.konu) {
+    hafiza.yer[deste.konu] = deste.i + 1; hafiza.son = deste.konu;
+    yol = `spot-${deste.konu}-${deste.i + 1}`; hafiza.devam = { yol, ad: `${KONU[deste.konu].ad}, ${deste.i + 1}. spot` }; kaydet();
   } else if (deste.kayit) { deste.kayit.spot = s.id; deste.kayit.no = deste.i + 1; kaydet(); }
   else yol = "favori-" + (deste.i + 1);
   yigin[derinlik] = yol;
@@ -454,7 +638,7 @@ let kartAni = 0;
 function kaydirSpot(adim) { // oklar: kart yerinde, anında değişir
   const k = document.getElementById("kaydir"); if (!k || !deste) return;
   const i = Math.max(0, Math.min(deste.spotlar.length - 1, deste.i + adim)); if (i === deste.i) return;
-  if (adim > 0 && hafiza.uyari && performance.now() - kartAni < 1000) return bildir("Lütfen spotu incelemeden geçmeyiniz");
+  if (adim > 0 && hafiza.uyari && !deste.tur && performance.now() - kartAni < 1000) return bildir("Lütfen spotu incelemeden geçmeyiniz");
   deste.i = i; pencere(); k.scrollTo({ left: i * k.clientWidth, behavior: "auto" }); spotDurumu();
 }
 
@@ -487,6 +671,15 @@ function hazirla(yeni) {
   else if (yeni === "favoriler") { icerik = favoriEkrani(); sinif = "liste"; }
   else if (yeni === "isaretliler") { icerik = isaretliEkrani(); sinif = "liste"; }
   else if (yeni === "karisik") icerik = karisikEkrani();
+  else if (yeni === "sorular") icerik = sorularEkrani();
+  else if (p[0] === "sorular") icerik = dersSoruEkrani(arda);
+  else if (yeni === "gorseller") icerik = gorsellerEkrani();
+  else if (yeni === "cikmis") icerik = cikmisEkrani();
+  else if (yeni === "sfavoriler") { icerik = soruFavoriEkrani(); sinif = "liste"; }
+  else if (/^(soru|gorsel|cikmis|sfavori|test)$/.test(p[0])) {
+    d = soruDestesi(yeni);
+    if (d) { d.i = Math.max(0, Math.min(d.spotlar.length - 1, d.i)); icerik = spotEkrani(d); sinif = "spot soru"; }
+  }
   else if (yeni === "ara") { icerik = araEkrani(); sinif = "liste"; }
   else if (p[0] === "spot" || p[0] === "favori" || p[0] === "karisik") {
     const no = parseInt(p[p.length - 1], 10) || 1;
@@ -504,16 +697,20 @@ function yerineGetir(kok, y) {
   const son = y.startsWith("konu-") && kok.querySelectorAll(".satir")[hafiza.yer[y.slice(5)] - 1];
   m.scrollTop = son ? son.offsetTop - m.offsetTop - (m.clientHeight - son.offsetHeight) / 2 : kaydirma[y] || 0;
 }
-const gerekli = y => !/^(ana$|kurul-|ders-|karisik$)/.test(y);
+function gerekli(y) { // ekranın ihtiyaç duyduğu, henüz inmemiş veri dosyaları
+  const t = y.split("-")[0], sinav = SINAVLAR.length ? ["cikmis"] : [];
+  return (/^(ana$|kurul-|ders-|karisik$)/.test(y) ? [] : /^(sorular|soru|gorseller|gorsel)$/.test(t) ? ["sorular"] : t === "cikmis" ? sinav
+    : /^(test|sfavoriler|sfavori)$/.test(t) ? ["sorular", ...sinav] : t === "isaretliler" ? ["spotlar", "sorular", ...sinav] : ["spotlar"]).filter(a => !hazir[a]);
+}
 async function ciz(yeni, yon = "") {
-  const benim = ++sira;
-  if (gerekli(yeni) && !veriHazir) {
+  const benim = ++sira, eksik = gerekli(yeni);
+  if (eksik.length) {
     const k = Object.values(KONU).find(t => yeni.includes("-" + t.id)), ad = cubuk(k ? k.ders.ad : "Hızlı Tekrar", false);
     const kareler = ["#0000", "#17cfb8", "#7c4dff", "#ff40db", "#c0ff57", "#fb873f"].map((r, i) => `<i style="background:${r};animation-delay:${(i * .16 - .32).toFixed(2)}s"></i>`).join("");
     deste = null; yol = yeni;
-    yerlestir({ icerik: ad + `<div class="yukle" role="status" aria-label="Spotlar yükleniyor"><div>${kareler}</div></div>`, sinif: "liste" }, yon)(); yon = "";
-    try { await yukle(); } catch {
-      if (benim === sira) yerlestir({ icerik: ad + `<main><p class="bos">Spotlar yüklenemedi. İnternetini kontrol et.</p><p style="text-align:center"><button class="dugme" data-is="yenidendene">Tekrar dene</button></p></main>`, sinif: "liste" }, "");
+    yerlestir({ icerik: ad + `<div class="yukle" role="status" aria-label="Yükleniyor"><div>${kareler}</div></div>`, sinif: "liste" }, yon)(); yon = "";
+    try { await Promise.all(eksik.map(yukle)); } catch {
+      if (benim === sira) yerlestir({ icerik: ad + `<main><p class="bos">${eksik.includes("spotlar") ? "Spotlar" : "Sorular"} yüklenemedi. İnternetini kontrol et.</p><p style="text-align:center"><button class="dugme" data-is="yenidendene">Tekrar dene</button></p></main>`, sinif: "liste" }, "");
       return;
     }
     if (benim !== sira) return;
@@ -567,21 +764,48 @@ function menuAc() {
   const sat = (is, ik, ad, sag = "") => `<button class="m" data-menu="${is}">${ikon(ik, 23)}${ad}${sag !== "" ? `<i>${sag}</i>` : ""}</button>`;
   const d = document.createElement("div"); d.id = "menu";
   d.innerHTML = `<div class="perde" data-is="menukapat"></div><div class="menu" role="dialog" aria-modal="true" aria-label="Menü">
-    ${sat("ana", "ev", "Ana sayfa")}${KURULLAR.map(k => sat("kurul-" + k.id, "kitap", kacir(k.ad))).join("")}${sat("karisik", "karisik", "Karışık Tekrar")}${sat("ara", "ara", "Spot ara")}
-    ${sat("favoriler", "yildiz", "Favori Spotlarım", hafiza.fav.length)}${sat("isaretliler", "bocek", "Hatalı işaretlenenler", hafiza.hata.length)}
+    ${sat("ana", "ev", "Ana sayfa")}${KURULLAR.map(k => sat("kurul-" + k.id, "kitap", kacir(k.ad))).join("")}${sat("sorular", "soru", "Çıkabilecek Sorular")}${sat("gorseller", "resim", "Görsel Sorular")}${SINAVLAR.length ? sat("cikmis", "gecmis", "Çıkmış Sorular") : ""}
+    ${sat("karisik", "karisik", "Karışık Tekrar")}${sat("ara", "ara", "Spot ara")}
+    ${sat("favoriler", "yildiz", "Favori Spotlarım", hafiza.fav.length)}${sat("sfavoriler", "yildiz", "Favori Sorularım", hafiza.sfav.length)}${sat("isaretliler", "bocek", "Hatalı işaretlenenler", hafiza.hata.length)}
     <button class="m" data-is="uyarianahtar" aria-pressed="${hafiza.uyari}">${ikon("bilgi", 23)}Hızlı geçiş uyarısı<i>${hafiza.uyari ? "Açık" : "Kapalı"}</i></button>
     <div class="boyut"><span>Yazı boyutu</span>${[[1, 14, "Normal"], [1.15, 17, "Büyük"], [1.3, 20, "Çok büyük"]].map(([o, b, ad]) =>
       `<button data-boyut="${o}" aria-label="${ad}" aria-pressed="${hafiza.yazi === o}" style="font-size:${b}px">A</button>`).join("")}</div></div>`;
   document.body.append(d); app.inert = true; d.querySelector(".m").focus();
 }
 function menuKapat() { const m = document.getElementById("menu"); if (m) { m.remove(); app.inert = false; menuyuAcan?.focus?.(); } }
+
+/* ---------- görseli büyütme: dokununca 2,5 kat, iki parmakla serbest ---------- */
+function buyut(kaynak) {
+  const d = document.createElement("div"); d.id = "buyuk"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Büyütülmüş görsel");
+  d.innerHTML = `<div class="tuval"><img alt="Sorunun görseli"></div><button data-is="kucult" aria-label="Kapat">${ikon("kapat", 28)}</button>`;
+  const t = d.firstChild, r = t.firstChild; r.src = kaynak; document.body.append(d); app.inert = true; d.lastChild.focus();
+  let kat = 1, tut = null, cekildi = 0;
+  const olcekle = (yeni, x, y) => { // (x, y) ekranda yerinde kalır
+    yeni = Math.max(1, Math.min(6, yeni)); const b = r.getBoundingClientRect(), fx = (x - b.left) / b.width, fy = (y - b.top) / b.height;
+    kat = yeni; r.style.width = kat * 100 + "%"; const s = r.getBoundingClientRect(); t.scrollBy(s.left + fx * s.width - x, s.top + fy * s.height - y);
+  };
+  r.addEventListener("click", e => { if (performance.now() - cekildi > 350) olcekle(kat > 1.05 ? 1 : 2.5, e.clientX, e.clientY); });
+  const ara_ = e => Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+  t.addEventListener("touchstart", e => { if (e.touches.length === 2) tut = { ara: ara_(e), kat }; }, { passive: true });
+  t.addEventListener("touchmove", e => {
+    if (!tut || e.touches.length !== 2) return; e.preventDefault(); cekildi = performance.now();
+    olcekle(tut.kat * ara_(e) / tut.ara, (e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2);
+  }, { passive: false });
+  t.addEventListener("touchend", e => { if (e.touches.length < 2) tut = null; });
+}
+function kucult() { const b = document.getElementById("buyuk"); if (b) { b.remove(); app.inert = false; bul(".resim")?.focus({ preventScroll: true }); } }
+document.addEventListener("error", e => { // inmeyen görsel: kutu dokununca yeniden dener
+  const k = e.target.closest?.(".resim"); if (k) { k.classList.add("yok"); k.dataset.is = "resimdene"; k.textContent = "Görsel yüklenemedi. Yeniden denemek için dokun."; }
+}, true);
 function yaziBoyutu() { document.documentElement.style.setProperty("--fs", hafiza.yazi); }
 
 /* ---------- dokunuşlar ---------- */
 document.addEventListener("click", async e => {
-  const h = e.target.closest("[data-git],[data-is],[data-menu],[data-boyut]"); if (!h) return;
-  const { git: yer, is, menu, boyut } = h.dataset;
+  const h = e.target.closest("[data-git],[data-is],[data-menu],[data-boyut],[data-sik],[data-test]"); if (!h) return;
+  const { git: yer, is, menu, boyut, sik, test } = h.dataset;
   if (yer) return git(yer);
+  if (sik) return cevapla(+sik);
+  if (test) return testBaslat(test, "yanlis" in h.dataset);
   if (menu) { menuKapat(); if (menu !== yol) git(menu); return; }
   if (boyut) { hafiza.yazi = +boyut; kaydet(); yaziBoyutu(); document.querySelectorAll("[data-boyut]").forEach(b => b.setAttribute("aria-pressed", b === h)); return; }
   if (is === "geri") geri();
@@ -592,17 +816,23 @@ document.addEventListener("click", async e => {
   else if (is === "bildirimkapat") bildirimKapat();
   else if (is === "yenidendene") ciz(yol);
   else if (is === "uyarianahtar") { hafiza.uyari = !hafiza.uyari; kaydet(); h.setAttribute("aria-pressed", hafiza.uyari); h.querySelector("i").textContent = hafiza.uyari ? "Açık" : "Kapalı"; }
-  else if (is === "fav") { degistir("fav", deste.spotlar[deste.i].id); spotDurumu(); }
+  else if (is === "fav") { degistir(deste.tur ? "sfav" : "fav", deste.spotlar[deste.i].id); spotDurumu(); }
+  else if (is === "buyut") buyut(h.querySelector("img").src);
+  else if (is === "kucult") kucult();
+  else if (is === "resimdene") kartYenile();
+  else if (is === "bosagit") destedeGit(deste.spotlar.findIndex(s => s.sik?.length && !(s.id in deste.cevap)));
+  else if (is === "yanlislaricoz") testKur("Yanlışlarım", deste.spotlar.filter(s => s.sik?.length && s.id in deste.cevap && deste.cevap[s.id] !== s.dogru), 100);
+  else if (is === "bastan") { for (const s of deste.spotlar) delete deste.cevap[s.id]; destedeGit(0); }
   else if (is === "hata") { bildir(degistir("hata", deste.spotlar[deste.i].id) ? "Hatalı olarak işaretlendi. Menüde listelenir." : "Hata işareti kaldırıldı"); spotDurumu(); }
   else if (is === "yenidenkaristir") { hafiza.karisik = {}; kaydet(); ciz("karisik"); bildir("Desteler yeniden karıştırıldı"); }
   else if (is === "kopyala") {
-    const metin = "Hızlı Tekrar'da hatalı işaretlediğim spotlar:\n" + secilenler("hata").map(s => `- ${KONU[s.konu].kurul.ad}, ${KONU[s.konu].ad}, spot ${s.no}${s.slayt ? ` (slayt ${s.slayt})` : ""} [${s.id}]: ${s.baslik} → ${s.govde.replace(/\n/g, " / ")}`).join("\n");
+    const metin = "Hızlı Tekrar'da hatalı işaretlediğim spotlar:\n" + secilenler("hata").map(s => s.sik ? `- Soru: ${s.yer} [${s.id}]: ${s.kok.replace(/\n/g, " / ")} → ${s.sik.length ? s.sik[s.dogru] : s.dogru}` : `- ${KONU[s.konu].kurul.ad}, ${KONU[s.konu].ad}, spot ${s.no}${s.slayt ? ` (slayt ${s.slayt})` : ""} [${s.id}]: ${s.baslik} → ${s.govde.replace(/\n/g, " / ")}`).join("\n");
     try { await navigator.clipboard.writeText(metin); bildir("Kopyalandı. Sohbete yapıştırabilirsin."); } catch { bildir("Kopyalanamadı. Ekran görüntüsü alıp gönderebilirsin."); }
   }
 });
 addEventListener("keydown", e => {
-  if (e.key === "Escape") { if (document.getElementById("menu")) menuKapat(); return; }
-  if (deste && !document.getElementById("menu") && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); kaydirSpot(e.key === "ArrowRight" ? 1 : -1); }
+  if (e.key === "Escape") { if (document.getElementById("menu")) menuKapat(); else kucult(); return; }
+  if (deste && !document.getElementById("menu") && !document.getElementById("buyuk") && (e.key === "ArrowLeft" || e.key === "ArrowRight")) { e.preventDefault(); kaydirSpot(e.key === "ArrowRight" ? 1 : -1); }
 });
 
 addEventListener("claude:export", e => e.detail.setRows("#app", Object.values(KONU).flatMap(k => k.spotlar.map(s =>
