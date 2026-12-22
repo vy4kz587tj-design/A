@@ -5,10 +5,11 @@
   python3 hizli-tekrar/derle.py --slayt KLASOR [--soru KLASOR]   ayrıca spotları slayt metinleriyle karşılaştırır
 
 Spot satırı:  slayt | başlık | gövde        gövdede " // " alt satır, " ~~ " sonrası kodlama
+Tablolu spot: slayt | başlık | [tablo] Sütun :: Terim; açıklama // Terim; açıklama ;; Sütun :: ...
 Slayt metni:  KLASOR/<konu>.txt, sayfa başları "=== SLAYT 12 ===" (telifli olduğu için depoda yok)
 """
 import argparse, collections, hashlib, json, pathlib, re, sys
-from konular import KURULLAR, METIN
+from konular import BIYOKIMYA, KURULLAR, METIN
 
 KOK = pathlib.Path(__file__).resolve().parent
 YASAK = re.compile(r"slayta göre|hocaya göre|yukarıdaki|aşağıdaki|hepsi doğru", re.I)
@@ -68,12 +69,22 @@ def kelimeler(s):
     return {k for k in re.findall(r"[a-z0-9]+", sade(s)) if len(k) >= 4 or k.isdigit()}
 
 
+def tablo_denetle(s, yer):
+    sutunlar = [c.split("::") for c in s["govde"][7:].split(";;")]
+    if not 2 <= len(sutunlar) <= 3 or any(len(c) != 2 or not c[0].strip() or not c[1].strip() for c in sutunlar):
+        sys.exit(f"{yer}: tablo '[tablo] Sütun :: madde // madde ;; Sütun :: madde' biçiminde değil")
+    return [f"{yer} tablo sütun başlığı uzun: {c[0].strip()}" for c in sutunlar if len(c[0].strip()) > 45]
+
+
 def denetle(konu, spotlar, slayt):
     sorun, gorulen = [], {}
     for s in spotlar:
         yer = f"{konu}:{s['satir']}"
         if len(s["baslik"]) > 130: sorun.append(f"{yer} başlık uzun ({len(s['baslik'])})")
-        if len(s["govde"]) > 420: sorun.append(f"{yer} gövde uzun ({len(s['govde'])})")
+        tablo = s["govde"].startswith("[tablo]")
+        if tablo: sorun += tablo_denetle(s, yer)
+        if s["baslik"].endswith(("...", "…")): sorun.append(f"{yer} üç nokta kendiliğinden ekleniyor, yazma")
+        if len(s["govde"]) > (900 if tablo else 420): sorun.append(f"{yer} gövde uzun ({len(s['govde'])})")
         if YASAK.search(s["baslik"] + s["govde"]): sorun.append(f"{yer} yasak ifade: {s['baslik'][:60]}")
         if "mb_" in konu and ILAC.search(s["baslik"] + " " + s["govde"]): sorun.append(f"{yer} ilaç/tedavi: {s['baslik'][:60]}")
         a = (sade(s["baslik"]), sade(s["govde"]))
@@ -83,7 +94,7 @@ def denetle(konu, spotlar, slayt):
         nolar = [int(x) for x in re.findall(r"\d+", s["slayt"])]
         if any(n not in slayt for n in nolar): sorun.append(f"{yer} olmayan slayt no {s['slayt']}")
         yakin = " ".join(slayt.get(n + d, "") for n in nolar for d in (-1, 0, 1)); tum = " ".join(slayt.values())
-        k = kelimeler(s["govde"]) or kelimeler(s["baslik"])
+        k = kelimeler(s["govde"].removeprefix("[tablo]")) or kelimeler(s["baslik"])
         kok = lambda w: w if w.isdigit() or len(w) < 6 else w[:max(4, len(w) - 3)]
         yok = [w for w in k if kok(w) not in yakin]
         if k and len(yok) / len(k) > .5:
@@ -112,7 +123,7 @@ def main():
                     kid = hashlib.sha1(f"{konu}|{s['baslik']}|{s['govde']}".encode()).hexdigest()[:7]
                     kimlik[kid] += 1
                     satirlar.append([ad_, kid, s["slayt"], s["baslik"], s["govde"]] + ([s["kod"]] if s["kod"] else []))
-            if konular: dersler.append({"id": d["id"], "ad": d["ad"], "renk": d["renk"], "konular": konular})
+            if konular: dersler.append({"id": d["id"], "ad": d["ad"], "renk": d["renk"], **({} if d["renk"] == BIYOKIMYA else {"nokta": 1}), "konular": konular})
         if dersler: menu.append({"id": k["id"], "ad": k["ad"], "alt": k["alt"], "renk": k["renk"], "dersler": dersler})
     ikiz = [x for x, n in kimlik.items() if n > 1]
     if ikiz: sorunlar.append(f"aynı kimlik: {ikiz}")
