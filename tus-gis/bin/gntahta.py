@@ -11,7 +11,7 @@ Kullanım: python3 -I bin/gntahta.py <deste>   (önce bin/kitap.py <deste>)"""
 import io, os, random, re, struct, sys, time, uuid, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pikepdf
-from pikepdf import Array, Dictionary
+from pikepdf import Array, Dictionary, Name
 import fontkirp, proto as P, tahta as T
 
 OLCEK = 927.6379 / T.EN                     # GoodNotes'un tahtaya koyduğu sayfa eni / dışa aktarılan PDF'teki en
@@ -46,7 +46,27 @@ def tek(src, i, tur, kutu):
     if tur in "SY": ob = T.slayt_formu(src.pages[i])[tur == "Y"]; ic = "/F Do"
     else: ob = src.pages[i].as_form_xobject(); ic = "%.4f %.4f %.4f rg 0 0 %.2f %.2f re f q 1 0 0 1 %.3f %.3f cm /F Do Q" % (*T.GRI, w, h, -kutu[0], -kutu[1])
     F = d.copy_foreign(ob); buda(F, set()); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=F)); pg.obj["/Contents"] = d.make_stream(ic.encode())
-    return kaydet(fontkirp.kirp(d))
+    out = kaydet(fontkirp.kirp(d))
+    return out if len(out) <= AGIR_EK else raster(out, w, h)
+
+
+AGIR_EK = 340_000      # bu boyutu aşan parça (fotoğraf yüklü slaytlar) rasterlanır: .goodnotes telefona sığsın
+
+
+def raster(pdf, w, h, en=1200, q=78):
+    """ağır tek sayfalık PDF -> aynı boyutta JPEG sayfa. Render poppler ile: karışım modları (fosforun ters çevirmesi) doğru çıksın"""
+    import subprocess, tempfile
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as t:
+        y = os.path.join(t, "a.pdf"); open(y, "wb").write(pdf)
+        dpi = max(60, min(200, int(en / (w / 72))))
+        subprocess.run(["pdftoppm", "-r", str(dpi), "-jpeg", "-jpegopt", "quality=%d" % q, "-singlefile", y, os.path.join(t, "o")], check=True)
+        im = Image.open(os.path.join(t, "o.jpg")).convert("RGB"); b = io.BytesIO(); im.save(b, "JPEG", quality=q, subsampling=1, optimize=True)
+    d = pikepdf.new(); pg = d.add_blank_page(page_size=(w, h))
+    x = d.make_stream(b.getvalue()); x.Type = Name.XObject; x.Subtype = Name.Image
+    x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = im.width, im.height, 8, Name.DeviceRGB, Name.DCTDecode
+    pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=x)); pg.obj["/Contents"] = d.make_stream(("q %.2f 0 0 %.2f 0 0 cm /F Do Q" % (w, h)).encode())
+    return kaydet(d)
 
 
 def buda(ob, gor):
