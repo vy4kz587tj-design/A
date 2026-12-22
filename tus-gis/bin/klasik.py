@@ -28,6 +28,18 @@ MOR = (0.42, 0.18, 0.62); MORZ = (0.955, 0.935, 1.0)  # KODLA kutusu (sarı slay
 _belge = lru_cache(4)(lambda deck: pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf")))
 _sayfa = lru_cache(256)(lambda deck, p: _belge(deck)[p - 1].render(scale=1).to_pil().convert("RGB"))      # slaydın 72 dpi görüntüsü (kesit sınırı ararken)
 
+@lru_cache(256)
+def _simgeler(deck, p):
+    """slayttaki küçük süs resimleri (x0, üst, x1, alt; pt): ok bunların üstüne binmesin"""
+    import pypdfium2.raw as R
+    pg = _belge(deck)[p - 1]; gw, gh = pg.get_size(); pw, ph, _ = slss.words(deck)[p - 1]; out = []
+    for o in pg.get_objects(max_depth=4):
+        if o.type != R.FPDF_PAGEOBJ_IMAGE: continue
+        try: l, b, r, t = o.get_bounds() if hasattr(o, "get_bounds") else o.get_pos()
+        except Exception: continue
+        if 0.0004 < (r - l) * (t - b) / (gw * gh) < 0.05: out.append((l / gw * pw, (gh - t) / gh * ph, r / gw * pw, (gh - b) / gh * ph))
+    return out
+
 NUM = re.compile(r"[ \t]*[,;]?[ \t]+(?=(?:\*\*)?(?:\d{1,2}[.)]|\d\.\d)(?:\*\*)?\s+(?:\*\*)?[A-ZÇĞİÖŞÜ])")
 def liste(t):
     """numaralı maddeleri (1. … 2. …) alt alta yaz"""
@@ -253,16 +265,17 @@ class K:
             satir, cer = [[(P[1], P[2], P[1] + w / P[0], P[3])]] if P else [[(0, 0, pw, ph)]], P[4] if P else None; sinir, zemin = self.yarim(q["deck"], pg, pw, fr, *satir[0][0]) if P else (pw, (1, 1, 1))
             if q["hl"][:2] == "-@":      # şekil slaytı: bölgeler yüzde; '+' alt alta, '/' yan yana; ';' sonrası kırmızı çerçeve
                 yz = lambda t: tuple(float(v) / 100 * (pw, ph)[i % 2] for i, v in enumerate(t.split(",")))
-                B, _, F = q["hl"][2:].partition(";"); cer = None if not F else slss.metin_kutu(ws, F[1:], pw, ph) if F[0] == "=" else yz(F)
+                ws = ws + slss.resim_yazi(q["deck"]).get(pg, []); B, _, F = q["hl"][2:].partition(";"); cer = None if not F else slss.metin_kutu(ws, F[1:], pw, ph) if F[0] == "=" else yz(F)
                 satir = [[yz(t) for t in r.split("/")] for r in B.split("+")]
             olc = [(w - 6 * (len(r) - 1)) / sum(b[2] - b[0] for b in r) for r in satir]; boy = [max(b[3] - b[1] for b in r) * k for r, k in zip(satir, olc)]
             h = sum(boy) + 5 * (len(satir) - 1); self.need(h + bh + 4); x = self.x(); y = yy = self.y; kut = None
             c.setFillColorRGB(*zemin); c.rect(x, y - h, w, h, stroke=0, fill=1)
+            simge = [{"x0": v[0], "top": v[1], "x1": v[2], "bottom": v[3]} for v in _simgeler(q["deck"], pg)]
             for r, k, by in zip(satir, olc, boy):
                 xx = x
                 for a0, a, a1, b in r:
                     s0, s1 = max(0, a0), min(pw, a1, sinir); self.dilim(pg, ph, k, xx + (s0 - a0) * k, yy, s0, a, s1, b)
-                    engel += [(xx + (v["x0"] - a0) * k, yy - (v["bottom"] - a) * k, xx + (v["x1"] - a0) * k, yy - (v["top"] - a) * k) for v in ws if v["x1"] > s0 and v["x0"] < s1 and v["bottom"] > a and v["top"] < b]
+                    engel += [(xx + (v["x0"] - a0) * k, yy - (v["bottom"] - a) * k, xx + (v["x1"] - a0) * k, yy - (v["top"] - a) * k) for v in ws + simge if v["x1"] > s0 and v["x0"] < s1 and v["bottom"] > a and v["top"] < b]
                     if cer and a <= (cer[1] + cer[3]) / 2 <= b and a0 <= (cer[0] + cer[2]) / 2 <= a1: kut = (xx + (cer[0] - a0) * k, yy - (cer[3] - a) * k, xx + (cer[2] - a0) * k, yy - (cer[1] - a) * k)
                     xx += (a1 - a0) * k + 6
                 yy -= by + 5

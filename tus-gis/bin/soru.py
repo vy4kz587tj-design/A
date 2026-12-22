@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import slss, proto
 KOK = slss.ROOT; H = "ABCDE"
 BOS = re.compile(r"^(tersi(dir)?|slayt(ta|a göre)|yanlış(tır)?|doğru değil|bu değil|öyle değil|geçmez|söylenmez|yok(tur)?)\b[^,;:]{0,14}$", re.I)
-ILAC = re.compile(r"antibiyoti|penisilin|tedavi|profilaks|sefal|vankomis|makrolid|eritromis|tetrasiklin", re.I)
+ILAC = re.compile(r"antibiyoti|penisilin|tedavi|profilaks|sefalosp|vankomis|makrolid|eritromis|tetrasiklin", re.I)
 OLUMSUZ = re.compile(r"değildir|yanlıştır|yoktur|beklenmez|olamaz|almaz|bulunmaz|görülmez|içermez|yapmaz|katılmaz|gelmez|açılmaz|sayılmaz|vermez", re.I)
 
 
@@ -78,7 +78,7 @@ def denetle(deck, qs):
         if q["p"] not in ay: e.append(f"slayt {q['p']} kitaba girmiyor")
         elif q["hl"][:2] == "-@":
             if not re.fullmatch(r"-@D([+/]D)*(;(D|=.+))?".replace("D", r"[\d.]+(?:,[\d.]+){3}"), q["hl"].replace(" ", "")): e.append("bölge okunamadı: " + q["hl"])
-            elif ";=" in q["hl"] and not slss.metin_kutu(W[q["p"] - 1][2], q["hl"].split(";=")[1], *W[q["p"] - 1][:2]): e.append("çerçeve metni slaytta yok: " + q["hl"])
+            elif ";=" in q["hl"] and not slss.metin_kutu(W[q["p"] - 1][2] + slss.resim_yazi(deck).get(q["p"], []), q["hl"].split(";=")[1], *W[q["p"] - 1][:2]): e.append("çerçeve metni slaytta yok: " + q["hl"])
         elif "…" in q["hl"]:
             if not slss._aralik(W[q["p"] - 1][2], q["hl"]): e.append(f"aralık {q['p']}. slaytta yok: {q['hl'][:60]}")
         elif q["hl"] != "-" and slss.match(W[q["p"] - 1][2], q["hl"])[0] < 0.6: s, pg = slss.locate(deck, q["p"], q["hl"]); e.append(f"hl {q['p']}. slaytta yok (en iyi {s:.2f}, s{pg}): {q['hl'][:40]}")

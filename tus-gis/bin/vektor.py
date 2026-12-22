@@ -60,6 +60,54 @@ def _zemin(im, k, b):
     return z, bool(fark) and sum(fark) > 0
 
 
+def _zemin_koyu(im, k, b):
+    """fotoğraf/şema üstündeki KOYU yazının zemini: doku yüzünden en sık renk yazının kendisi çıkabilir → parlak yarının ortalaması"""
+    e = 0.3 * (b[3] - b[1]); kut = im.crop((max(0, int((b[0] - e) * k)), int(b[1] * k), min(im.width, int((b[2] + e) * k) + 2), max(int(b[1] * k) + 2, int(b[3] * k))))
+    px = sorted(kut.get_flattened_data(), key=sum); n = len(px); gr = px[int(.6 * n):int(.88 * n) + 1]
+    return [sum(v[c] for v in gr) / len(gr) / 255 for c in range(3)]
+
+
+def _daralt(im, k, w, ort):
+    """OCR kutusu yanındaki çizimi de almışsa (olağandışı yüksek) yazının durduğu şeride indir: koyu piksel taşıyan sütunu en çok olan pencere"""
+    h = w["bottom"] - w["top"]
+    if h < 1.45 * ort: return w
+    x0, y0, x1, y1 = int(w["x0"] * k), int(w["top"] * k), int(w["x1"] * k) + 1, int(w["bottom"] * k) + 1; g = im.crop((x0, y0, x1, y1)).convert("L"); en, boy = g.size; v = list(g.get_flattened_data())
+    H = max(3, int(1.1 * ort * k)); es = min(90, sorted(v)[len(v) // 2] * 0.6); sat = [{c for c in range(en) if v[r * en + c] < es} for r in range(boy)]
+    iyi = max(range(max(1, boy - H + 1)), key=lambda r: (len(set().union(*sat[r:r + H])), sum(len(q) for q in sat[r:r + H])))
+    return dict(w, top=w["top"] + iyi / k, bottom=min(w["bottom"], w["top"] + (iyi + H) / k))
+
+
+def _tamamla(im, k, ws, yerel):
+    """OCR'ın satırda okuyamadığı kelimeler: okunan parçanın iki yanında, aynı satır şeridinde süren harf boyundaki koyu lekeler de yazıdır.
+    İnce çizgi (etiket oku) ya da şeridin dışına taşan leke (çizim, çerçeve) görülünce durulur."""
+    g = im.convert("L"); W, H = g.size; px = g.load(); ek = []
+    for p in slss._parcalar(ws):
+        if not any(w["d"] for w in p): continue
+        hs = sorted(w["bottom"] - w["top"] for w in p); h = hs[len(hs) // 2] * k; y1 = sorted(w["bottom"] for w in p)[len(p) // 2] * k; y0 = min(sorted(w["top"] for w in p)[len(p) // 2] * k, y1 - .8 * h); t = .3 * h
+        for w in p:
+            if (w["bottom"] - w["top"]) * k < .75 * h: w["top"], w["bottom"] = min(w["top"], y0 / k), max(w["bottom"], y1 / k)      # yalnız x-yüksekliğini alan kutu satır boyuna çekilir
+        a, b = max(0, int(y0 - t)), min(H - 1, int(y1 + t)); X0, X1 = int(p[0]["x0"] * k), int(p[-1]["x1"] * k)
+        ic = sorted(px[x, y] for x in range(max(0, X0), min(W, X1), 2) for y in range(int(y0), min(H, int(y1)), 2)); es = .62 * (ic[int(.8 * len(ic))] if ic else 255)
+        eng = [(int(w["x0"] * k), int(w["x1"] * k)) for w in list(ws) + list(yerel) if w not in p and min(w["bottom"] * k, y1) - max(w["top"] * k, y0) > .3 * h]
+        for yon, x in ((1, X1), (-1, X0)):
+            son, bos, run = x, 0, None
+            while 0 < x + yon < W - 1 and abs(x - son) < 14 * h:
+                x += yon
+                if any(u <= x <= v for u, v in eng): son = x if run is None and bos < .7 * h else son; break
+                sut = [y for y in range(a, b + 1) if px[x, y] < es]
+                if sut: run = (min(sut), max(sut)) if run is None else (min(run[0], *sut), max(run[1], *sut)); bos = 0 if run else bos; continue
+                if run is not None:                 # leke bitti: harf mi?
+                    if run[0] <= a or run[1] >= b: break
+                    if run[1] - run[0] >= .3 * h: son = x
+                    elif abs(x - son) > .9 * h: break
+                    run = None
+                bos += 1
+                if bos > .55 * h: break
+            if abs(son - (X1 if yon > 0 else X0)) > .35 * h:
+                u, v = sorted((son, X1 if yon > 0 else X0)); ek.append({"text": "yazı", "x0": u / k, "x1": v / k, "top": y0 / k, "bottom": y1 / k, "c": 60, "n": 1, "d": 1})
+    return ws + ek
+
+
 def _renk_kutusu(im, k, w):
     """OCR'ın kelime sandığı düz renkli kare (grafiğin renk anahtarı) mı? Fosforlanırsa rengi değişir, grafikle uyuşmaz"""
     dx, dy = 0.22 * (w["x1"] - w["x0"]), 0.22 * (w["bottom"] - w["top"])
@@ -88,27 +136,37 @@ def _renk_kirp(im, k, w):
     return dict(w, x0=w["x0"] + (n + 2) / k) if n >= 3 else w
 
 
+def _ocr_temiz(im, k, ws):
+    """OCR kelimelerinden çizim, ok ve renk karelerini at"""
+    uz = sorted(w["bottom"] - w["top"] for w in ws if len(w["text"].strip()) > 3) or [12]; ort = uz[len(uz) // 2]
+    ws = [w for w in ws if _yazi_mi(w, ws, ort)]
+    if ws and "d" in ws[0]: ws = [_daralt(im, k, w, ort) for w in ws]
+    return [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)]
+
+
 def isaret(deck, p, im=None):
     """fosfor + altçizgi PDF komutları (nokta, sol-alt köken). Zemin beyaz değilse önce beyaza çekilir:
     açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); en son sarı Multiply."""
-    pw, ph, ws = slss.words(deck)[p - 1]
-    if p in slss.ocr_sayfa(deck) and len(ws) < 25: return ""      # resimdeki tek tük yazı (site adı, etiket) fosforlanmaz
-    ws = [w for w in ws if not (w["text"].strip().isdigit() and (w["x0"] > 0.8 * pw or w["top"] > 0.9 * ph) and (w["top"] < 0.25 * ph or w["top"] > 0.85 * ph))]
-    if not ws: return ""
+    pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
+    ws = [w for w in ws if not slss.sayfa_no(w, pw, ph)]
+    rz = slss.resim_yazi(deck).get(p, [])
+    if oc and not rz and len(ws) < 25: ws = []      # resimdeki tek tük yazı (site adı, etiket) fosforlanmaz
+    if not ws and not rz: return ""
     im = im or _ham(deck, p, 72); k = im.width / pw
-    if p in slss.ocr_sayfa(deck):
-        uz = sorted(w["bottom"] - w["top"] for w in ws if len(w["text"].strip()) > 3) or [12]; ort = uz[len(uz) // 2]
-        ws = [w for w in ws if _yazi_mi(w, ws, ort)]
-        ws = [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)]
-    if not ws: return ""
-    sar, ter, bey = [], [], []
-    for x0, y0, x1, y1 in slss._segments(ws, 1.0):
-        hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
-        r = "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); sar.append(r)
-        z, ters = _zemin(im, k, b)
-        if ters: ter.append(r); z = [1 - v for v in z]
-        if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
-    d = _Cizgi(ph); slss._line4(d, ws, OLC, ince=p in slss.ocr_sayfa(deck))
+    if rz: im2 = _ham(deck, p, 144); rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
+    if oc and ws: ws = _ocr_temiz(im, k, ws)
+    sar, ter, bey = [], [], []; d = _Cizgi(ph)
+    for grup, ince in ((ws, oc), (rz, True)):
+        if not grup: continue
+        for x0, y0, x1, y1 in slss._segments(grup, 1.0):
+            hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
+            r = "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); sar.append(r)
+            if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): z, ters = _zemin_koyu(im2, im2.width / pw, b), False
+            else: z, ters = _zemin(im, k, b)
+            if ters: ter.append(r); z = [1 - v for v in z]
+            if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
+        slss._line4(d, grup, OLC, ince=ince)
+    if not sar: return ""
     out = ["q"]
     if ter: out += ["/GSf gs 1 1 1 rg"] + [r + " f" for r in ter]
     if bey: out += ["/GSd gs"] + bey
@@ -135,7 +193,7 @@ def isaretler(deck, ps):
     except Exception: d = {}
     d.setdefault("iz", iz); eks = [p for p in ps if str(p) not in d]
     if eks:
-        slss.words(deck); slss.ocr_sayfa(deck)
+        slss.words(deck); slss.ocr_sayfa(deck); slss.resim_yazi(deck)
         with cf.ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:
             for p, t in ex.map(_isaret_is, [(deck, p) for p in eks], chunksize=4): d[str(p)] = t
         json.dump(d, open(f, "w"))
