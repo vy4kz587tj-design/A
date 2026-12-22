@@ -70,15 +70,16 @@ def katman(src):
 
 def _oku_kelime(src, key):
     out = [list(p) for p in katman(src)]
-    if sum(len(p[2]) for p in out) < 20 * len(out):   # görsel slayt -> OCR
+    bos = {i for i, p in enumerate(out, 1) if len(p[2]) < 8}
+    if len(bos) == len(out):                           # hiçbir sayfanın yazı katmanı yok -> tüm deste OCR
         out = _ocr(src, out)
-    else:                                              # karışık deste: yalnız resim sayfalarını OCR'la
-        try:
+    else:                                              # karışık deste: yalnız yazı katmanı olmayan sayfaları OCR'la
+        try:                                           # (katmanı olan sayfa OCR'lanmaz: OCR metni daima daha bozuk)
             import pdf_inspector
             need = {i + 1 for i in pdf_inspector.classify_pdf(src).pages_needing_ocr}
         except Exception:
             need = set()
-        only = {i for i, p in enumerate(out, 1) if i in need or len(p[2]) < 8}
+        only = bos | {i for i in need if i in bos}
         if only: out = _ocr(src, out, only)
     json.dump(out, open(key, "w"), ensure_ascii=False)
     return out

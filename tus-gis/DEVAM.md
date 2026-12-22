@@ -276,3 +276,13 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   Yeni deste yazarken o destenin eski json'larını da taşı, sonra `soru.py` + `kitap.py` çalıştır.
 - Histoloji OCR'ları (`slss.words` + `resim_yazi`) hi_ozmide, hi_bagirsak, hi_tukpank, hi_kcsafra, hi_gelisim için hazırlandı.
   Kopya slaytlar: hi_ozmide 34=30 46=36 49=45 50=36 53=36 55=28; hi_kcsafra 36=23; diğerlerinde kopya yok.
+- 22.12 — `hi_ozmide` (Özefagus ve Mide, 66 slayt, 60 benzersiz) bitti: 114 soru, sorunlu 0, dağılım 23/23/22/23/23,
+  doğru şık belirgin uzun %5, her soruda KODLA, kayıplı slayt 0, şekil slaytlarına (2,20,21,30,32,41) `-` hl ile soru.
+  Çıkmış: 2025-26 Final S143 (pepsinojeni HCl/pariyetal hücre aktifleştirir). TUS havuzundaki mide soruları ya
+  "DUS'ta sorulmaya uygun/Orijinal" etiketli ticari sorular ya da slaytta karşılığı olmayan konular → alınmadı.
+- SLAYT HATASI (hi_ozmide s13): "Muskularis eksterna; 1/3 üst çizgili, 1/3 orta karışık, 1/3 alt çizgili kastan oluşur"
+  yazıyor; alt 1/3 DÜZ kastır. O noktadan soru sorulmadı, kullanıcıya bildirildi.
+- `bin/slss.py::_oku_kelime` düzeltildi: eskiden toplam kelime sayısı azsa TÜM destede OCR'a düşüyordu ve temiz
+  PDF yazı katmanı çöpe gidiyordu (hi_ozmide'de hl eşleşmeleri bu yüzden tutmuyordu). Artık yalnız yazı katmanı
+  olmayan sayfalar OCR'lanır. Deste önbelleği değişince `idx/slwords/<deste>.json` ve `.g.json` silinip yeniden üretilir.
+- Yeni yardımcı: `/tmp/.../ekacik.py <deste>` benzeri akış — `=` açıklaması yoksa slayt metninden hl'yi içeren cümle eklenir.
