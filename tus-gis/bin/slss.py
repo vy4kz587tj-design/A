@@ -466,16 +466,22 @@ def _line4(d, ws, s, keep=None, ince=False):
         if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
         else: rows.append([w])
     R = _roles_gram([w for g in rows for w in g]); par = {id(w): i for i, g in enumerate(_parcalar(ws)) for w in g}
+    tum = []
     for sat in rows:
         sat.sort(key=lambda w: w["x0"]); kume = [[sat[0]]]
         for w in sat[1:]:      # yan yana sütun/etiketler ayrı çizilir: çizgi fosforla aynı yerde bölünür
             v = kume[-1][-1]
             if par[id(w)] == par[id(v)] or w["x0"] - v["x1"] < 0.9 * (v["bottom"] - v["top"]): kume[-1].append(w)
             else: kume.append([w])
+        tum.append(kume)
+    for si, kume in enumerate(tum):
         for g in kume:
             r = [R.get(id(w), 1) for w in g]; h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h)); alt = sorted(w["bottom"] for w in g)
             if ince: h = sorted(w["bottom"] - w["top"] for w in g)[len(g) // 2] * s; wd = max(4, int(0.09 * h)); alt = alt[:len(alt) // 2 + 1]      # OCR kutuları oynak: ortanca alt kenar, ince çizgi
             y = alt[-1] * s + wd / 2; parca, i = [], 0
+            sik = [w["top"] + 0.14 * boy(w) for k2 in tum[si + 1:si + 3] for g2 in k2 for w in g2 if any(c.isalnum() for c in w["text"]) and w["x0"] < g[-1]["x1"] and w["x1"] > g[0]["x0"] and w["top"] > g[0]["top"] + 0.4 * boy(g[0])]
+            if sik and y + wd / 2 > min(sik) * s:      # satır arası çok dar: çizgi alttaki satırın harflerine binmez, üst satırın tabanına çekilip inceltilir
+                yb = max(min(sik) * s, alt[-1] * s - 0.12 * h); wd = max(0.05 * h, min(wd, yb - alt[-1] * s + 0.2 * h)); y = yb - wd / 2
             while i < len(g):
                 j = i
                 while j + 1 < len(g) and r[j + 1] == r[i]: j += 1
