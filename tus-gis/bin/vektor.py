@@ -91,6 +91,24 @@ def _resim_form(dst, deck, p, pw, ph, dpi=300):
     return x, "q %.3f 0 0 %.3f 0 0 cm /Fx Do Q" % (pw, ph)
 
 
+def _isaret_is(a): return a[1], isaret(*a)
+
+def isaretler(deck, ps):
+    """sayfaların işaret komutları; paralel hesaplanır, slayt ya da kod değişene dek idx/isaret/ önbelleğinden gelir"""
+    import concurrent.futures as cf
+    kl = os.path.join(slss.ROOT, "idx", "isaret"); os.makedirs(kl, exist_ok=True); f = os.path.join(kl, deck + ".json")
+    iz = [int(os.path.getmtime(x)) for x in (os.path.join(slss.SLIDES, deck + ".pdf"), __file__, slss.__file__)]
+    try: d = json.load(open(f)); d = d if d.get("iz") == iz else {}
+    except Exception: d = {}
+    d.setdefault("iz", iz); eks = [p for p in ps if str(p) not in d]
+    if eks:
+        slss.words(deck); slss.ocr_sayfa(deck)
+        with cf.ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:
+            for p, t in ex.map(_isaret_is, [(deck, p) for p in eks], chunksize=4): d[str(p)] = t
+        json.dump(d, open(f, "w"))
+    return {p: d[str(p)] for p in ps}
+
+
 def gom(yol, deck, cikti=None, on="SL"):
     """reportlab PDF'indeki boş SL<p> formlarını gerçek slaytla doldur"""
     dst = pikepdf.open(yol, allow_overwriting_input=True)
@@ -102,7 +120,7 @@ def gom(yol, deck, cikti=None, on="SL"):
     for pg in dst.pages:
         for ad, ob in (pg.obj.get("/Resources", Dictionary()).get("/XObject", Dictionary()) or {}).items():
             if ad.startswith("/FormXob." + on): form[int(ad.split(on)[-1])] = ob
-    sn = sureler(deck); agir = []
+    sn = sureler(deck); agir = []; isa = isaretler(deck, sorted(form))
     for p, ob in sorted(form.items()):
         pw, ph, _ = slss.words(deck)[p - 1]; sp = src.pages[p - 1]
         if sn[p - 1] > AGIR:
@@ -111,7 +129,7 @@ def gom(yol, deck, cikti=None, on="SL"):
             mb = [float(v) for v in sp.trimbox]
             fx = dst.copy_foreign(sp.as_form_xobject())
             ic = "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
-        ob.write(("1 1 1 rg 0 0 %.3f %.3f re f\n" % (pw, ph) + ic + "\n" + isaret(deck, p)).encode())
+        ob.write(("1 1 1 rg 0 0 %.3f %.3f re f\n" % (pw, ph) + ic + "\n" + isa[p]).encode())
         ob["/BBox"] = Array([0, 0, pw, ph])
         ob["/Resources"] = Dictionary(XObject=Dictionary(Fx=fx), ExtGState=Dictionary(
             GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),

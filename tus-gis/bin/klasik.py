@@ -109,7 +109,9 @@ class K:
     @staticmethod
     def etiket(q):
         t = q.get("tag", "slayt")
-        if t == "tus": return f"[Çıkmış TUS sorusu{(' – ' + q['src']) if q.get('src') else ''}]"
+        if t == "tus":   # yılı bilinmeyenler kaynakta "çıkmış TUS sorusu" diye yazılı: iki kez basma
+            src = q.get("src") or ""
+            return "[Çıkmış TUS sorusu" + (f" – {src}" if re.search(r"\d{4}", src) else "") + "]"
         if t == "fakulte": return f"[ÇIKMIŞ SORU{(' – ' + q['src']) if q.get('src') else ''}]"
         if t in ("banka", "kitap"): return f"[{q.get('src') or 'Soru bankası'}]"
         return "[Slayt sorusu]"
@@ -310,7 +312,8 @@ class K:
 def build(deck, ornek=None):
     ders, title = proto.DECKS[deck]
     qs = [q for q in proto.load([f"{deck}_part*.json", f"{deck}_bank*.json"]) if q["deck"] == deck]
-    full = sorted(qs, key=lambda q: (int(q.get("p", 0)), q.get("tag") not in ("fakulte", "tus")))  # her sorunun altında çözüm; çıkmış önce
+    sira = list(dict.fromkeys(q.get("bolum") for q in qs))  # konu başlıkları kaynak sırasında: aynı başlık kitapta ikiye bölünmesin
+    full = sorted(qs, key=lambda q: (sira.index(q.get("bolum")), int(q.get("p", 0)), q.get("tag") not in ("fakulte", "tus")))  # her sorunun altında çözüm; çıkmış önce
     prac = []
     nf, npr = len(full), len(prac)
     T = proto.U(title).replace(" VE ", " ve ")

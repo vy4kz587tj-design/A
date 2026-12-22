@@ -1,2352 +1,1904 @@
 [
  {
   "sec": "full",
-  "stem": "Slayta göre kalpte kaç kapakçık bulunur?",
-  "o": [
-   "2",
-   "6",
-   "4",
-   "5",
-   "3"
-  ],
-  "a": "C",
+  "deck": "k1_an_kalp3",
+  "p": 96,
+  "hl": "pars ascendens aorta kısmından çıkarlar",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Kalpte 4 kapakçık bulunur.**",
-  "p": 105,
-  "hl": "Kalpte 4 kapakçık bulunur",
+  "stem": "Koroner arterler aorta'nın hangi bölümünden çıkar?",
+  "o": [
+   "Pars ascendens aortae",
+   "Pars thoracica aortae",
+   "Pars abdominalis aortae",
+   "Arcus aortae",
+   "Truncus pulmonalis"
+  ],
+  "why": "Koroner arterler, perikard kesesi içinde yer alan pars ascendens aorta'dan çıkar.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
+  "a": "A",
   "x": {
-   "A": "Dörttür",
-   "B": "Slaytta dört denir",
-   "D": "Slaytta dört denir",
-   "E": "Slaytta dört denir"
-  },
-  "akilda": "KALBİN KAPAKÇIKLARI|**Sayı**: kalpte **4 kapakçık** · **Amaç**: kan akışının yalnızca **tek yönde** ilerlemesini sağlamak ve kanın **geriye dönüşünü engellemek** · **Mitral adı**: piskopos tacına benzemesi",
-  "deck": "k1_an_kalp3"
+   "B": "Aorta descendens'in göğüsteki bölümüdür.",
+   "C": "Aorta descendens'in karındaki bölümüdür.",
+   "D": "Truncus brachiocephalicus, sol a. carotis communis ve sol a. subclavia'yı verir.",
+   "E": "Aorta bölümü değildir; akciğere venöz kan götürür."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalp kapakçıklarının amacı nedir?",
+  "deck": "k1_an_kalp3",
+  "p": 97,
+  "hl": "başlangıcındaki şiş kısma bulbus aortae",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Pars ascendens aorta'nın başlangıcındaki şiş kısma ne ad verilir?",
   "o": [
-   "Kalpte oluşan uyartının atriumlardan ventriküllere iletilmesini sağlamak",
-   "Kan akışının yalnızca tek yönde ilerlemesini sağlamak ve geriye dönüşünü engellemek",
-   "Aortun başlangıcından çıkan koroner arterlere giden kan miktarını ayarlamak",
-   "Kan akışının kalp boşlukları arasında her iki yönde serbestçe ilerlemesini sağlamak",
-   "Kalbin kas tabakasının kasılma gücünü artırarak atım hacmini yükseltmek"
+   "Arcus aortae",
+   "Conus arteriosus",
+   "Glomera aortica",
+   "Sinus aortae",
+   "Bulbus aortae"
   ],
+  "why": "Pars ascendens aorta'nın başlangıcındaki şiş kısma bulbus aortae, içindeki 3 boşluğa sinus aortae denir.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
+  "a": "E",
+  "x": {
+   "A": "Aorta ascendens'in devamıdır.",
+   "B": "Sağ ventrikülün huni şeklindeki bölümüdür.",
+   "C": "Arcus aortae duvarına komşu küçük oluşumlardır.",
+   "D": "Bu şişliğin iç kısmındaki üç boşluktur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 97,
+  "hl": "Koroner arterler sinus valsalvae’lerden çıkarlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sinus valsalvae ile ilgili hangisi doğrudur?",
+  "o": [
+   "Sayıları ikidir",
+   "Koroner arterler buradan çıkar",
+   "Sinus transversus'un parçasıdır",
+   "Sinus coronarius'un diğer adıdır",
+   "Truncus pulmonalis'in içindedir"
+  ],
+  "why": "Bulbus aortae'nin iç kısmındaki 3 boşluğa sinus aortae (sinus valsalvae) denir; koroner arterler buradan çıkar.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
   "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp kapakçıklarının amacı kalpte kan akışının yalnızca tek yönde ilerlemesini sağlamak ve kanın geriye dönüşünü engellemektir.**",
-  "p": 105,
-  "hl": "kan",
   "x": {
-   "A": "Bu myocardium ile ilgilidir",
-   "C": "Bu iletim sistemi ile ilgilidir",
-   "D": "Tek yönlü akışı sağlar",
-   "E": "Tek yönlüdür"
-  },
-  "akilda": "KALBİN KAPAKÇIKLARI|**Sayı**: kalpte **4 kapakçık** · **Amaç**: kan akışının yalnızca **tek yönde** ilerlemesini sağlamak ve kanın **geriye dönüşünü engellemek** · **Mitral adı**: piskopos tacına benzemesi",
-  "deck": "k1_an_kalp3"
+   "A": "Bulbus aortae içinde üç sinus vardır.",
+   "C": "Sinus transversus pericardium çıkmazıdır.",
+   "D": "Sinus coronarius kalbin venöz kanını toplar.",
+   "E": "Bulbus aortae'nin iç kısmındadır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre mitral kapağa bu adın verilmesinin sebebi nedir?",
-  "o": [
-   "Köprüye benzemesi",
-   "Huni şekline benzemesi",
-   "Yarım ay şekline benzemesi",
-   "Piskopos tacına benzemesi",
-   "Tarak dişlerine benzemesi"
-  ],
-  "a": "D",
+  "deck": "k1_an_kalp3",
+  "p": 97,
+  "hl": "kalbin diastolü sırasında kan alırlar",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Mitral denmesinin sebebi psikopos tacına benzemesi.**",
-  "p": 106,
-  "hl": "tacına benzemesi",
-  "x": {
-   "A": "Bu conus arteriosus ile ilgilidir",
-   "B": "Bu m. pectinati ile ilgilidir",
-   "C": "Piskopos tacıdır",
-   "E": "Bu semilunar kapakların adıdır"
-  },
-  "akilda": "KALBİN KAPAKÇIKLARI|**Sayı**: kalpte **4 kapakçık** · **Amaç**: kan akışının yalnızca **tek yönde** ilerlemesini sağlamak ve kanın **geriye dönüşünü engellemek** · **Mitral adı**: piskopos tacına benzemesi",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre mitral kapak prolapsusunda kan nereden nereye kaçar ve bu olaya ne denir?",
+  "stem": "Koroner arterler kanı kalbin hangi döneminde alır?",
   "o": [
-   "Ventriculus sinister'den atrium sinistrum'a; rejurjitasyon",
-   "Aortadan ventriculus sinister'e; tamponat",
-   "Atrium sinistrum'dan ventriculus sinister'e; rejurjitasyon",
-   "Atrium dextrum'dan atrium sinistrum'a; şant",
-   "Ventriculus dexter'den atrium dextrum'a; rejurjitasyon"
+   "Yalnız atrium kasılması",
+   "Sistol ve diastolde eşit",
+   "Yalnız LAB sesi sırasında",
+   "Sistol",
+   "Diastol"
   ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Mitral kapak prolapsusu (MVP): Kanın ventriculus sinister den artium sinistere kaçması (rejurjitasyon).**",
-  "p": 107,
-  "hl": "Kanın ventriculus sinister den",
-  "x": {
-   "B": "Sol taraftadır",
-   "C": "Sol ventrikülden sol atriumadır",
-   "D": "Bu kardiyak tamponattır",
-   "E": "Yön ters verilmiştir"
-  },
-  "akilda": "MİTRAL KAPAK PROLAPSUSU (MVP)|**Mekanizma**: kanın **ventriculus sinister**'den **atrium sinistrum**'a kaçması = **rejurjitasyon** · **Bulgu**: steteskopla karakteristik **üfürüm (murmur)** · **Sıklık**: **kadınlarda** sık, her **20 kişide birinde** · **Yakınma**: **göğüs ağrısı ve yorgunluk** · küçük bir kısmı klinik öneme sahip",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre mitral kapak prolapsusunda steteskopla dinlemede ne duyulur?",
-  "o": [
-   "Metalik klik sesi",
-   "İpek hışırtı sesi",
-   "Çift vuru sesi",
-   "Ral sesi",
-   "Karakteristik üfürüm (murmur)"
-  ],
+  "why": "Bu arterler kalbin diastolü sırasında kan alırlar.",
+  "trap": "Vücudun diğer arterleri sistolde, koronerler DİASTOLDE dolar.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
   "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Steteskopla dinleme de karakteristik üfürüm (murmur) görülür.**",
-  "p": 107,
-  "hl": "karakteristik",
   "x": {
-   "A": "İpek hışırtısı perikarditte duyulur",
-   "B": "Üfürümdür",
-   "C": "Slaytta yoktur",
-   "D": "Slaytta yoktur"
-  },
-  "akilda": "MİTRAL KAPAK PROLAPSUSU (MVP)|**Mekanizma**: kanın **ventriculus sinister**'den **atrium sinistrum**'a kaçması = **rejurjitasyon** · **Bulgu**: steteskopla karakteristik **üfürüm (murmur)** · **Sıklık**: **kadınlarda** sık, her **20 kişide birinde** · **Yakınma**: **göğüs ağrısı ve yorgunluk** · küçük bir kısmı klinik öneme sahip",
-  "deck": "k1_an_kalp3"
+   "A": "Slaytta atrium kasılmasına bağlanmaz.",
+   "B": "Kan alımı diastol dönemindedir.",
+   "C": "LAB, ventrikül sistolünün sesidir.",
+   "D": "Ventrikül kasılırken değil, gevşerken dolarlar."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre mitral kapak prolapsusunun sıklığı nedir?",
+  "deck": "k1_an_kalp3",
+  "p": 98,
+  "hl": "DAB sesi semilunar kapakların kapanması",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "DAB sesi hangi olayla oluşur?",
   "o": [
-   "Erkeklerde sık görülür, her 20 kişide birinde",
-   "Erkeklerde sık görülür, her 5 kişide birinde",
-   "Kadınlarda sık görülür, her 20 kişide birinde",
-   "Kadınlarda sık görülür, her 100 kişide birinde",
-   "Her iki cinste eşit, her 50 kişide birinde"
+   "Semilunar kapakların kapanması",
+   "Papiller kasların gevşemesi",
+   "Semilunar kapakların açılması",
+   "Atrioventriküler kapakların açılması",
+   "Atrioventriküler kapakların kapanması"
   ],
+  "why": "Ventrikül diastolü: DAB sesi, semilunar kapakların kapanmasına aittir.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
+  "a": "A",
+  "x": {
+   "B": "Kapak sesi olarak tarif edilmez.",
+   "C": "Ses kapakların kapanmasıyla oluşur.",
+   "D": "Diastolde açılırlar ama DAB sesinin kaynağı değildir.",
+   "E": "LAB sesini oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 99,
+  "hl": "LAB sesi atriyoventrilküler kapakların kapanmasına",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ventrikül sistolünde duyulan LAB sesi hangi kapaklara aittir?",
+  "o": [
+   "Aort ve mitral",
+   "Aort ve pulmoner",
+   "Pulmoner ve triküspit",
+   "Yalnız triküspit",
+   "Triküspit ve mitral"
+  ],
+  "why": "Ventrikül sistolünde LAB sesi atrioventriküler kapakların kapanmasına aittir.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
+  "a": "E",
+  "x": {
+   "A": "Biri semilunar, diğeri atrioventrikülerdir; aynı anda kapanmaz.",
+   "B": "Diastolde kapanır ve DAB sesini verir.",
+   "C": "Farklı dönemlerde kapanırlar.",
+   "D": "Mitral kapak da birlikte kapanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 100,
+  "hl": "Sol ventrikülden başlayan aorta’dan ayrılan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Koroner arterler ile ilgili,\nI. Vasa vasorum olarak kabul edilir.\nII. Sinus valsalvae'lerden çıkar.\nIII. En çok sistolde kan alır.\nifadelerinden hangileri doğrudur?",
+  "o": [
+   "Yalnız I",
+   "Yalnız III",
+   "I ve II",
+   "II ve III",
+   "I, II ve III"
+  ],
+  "why": "Kalbi besleyen arterler (vasa vasorum) koroner arter adını alır ve diastolde kan alır.",
+  "bolum": "Koroner arterlerin çıkışı ve kalp sesleri",
+  "akilda": "Koronerlerin çıkışı|Aorta ascendens başlangıcı = **bulbus aortae**, içinde **3 sinus aortae (Valsalva)** · Koronerler sinuslardan çıkar, kanı **DİASTOLDE** alır · **LAB** = AV kapaklar kapanır (**sistol**) · **DAB** = semilunar kapaklar kapanır (**diastol**)",
   "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kadınlarda sık görülür (her 20 kişide birinde).**",
-  "p": 107,
-  "hl": "Kadınlarda sık görülür",
   "x": {
-   "A": "Kadın ve 1/20'dir",
-   "B": "Sıklık 1/20'dir",
-   "D": "Kadınlarda sıktır",
-   "E": "Kadınlarda sıktır"
-  },
-  "akilda": "MİTRAL KAPAK PROLAPSUSU (MVP)|**Mekanizma**: kanın **ventriculus sinister**'den **atrium sinistrum**'a kaçması = **rejurjitasyon** · **Bulgu**: steteskopla karakteristik **üfürüm (murmur)** · **Sıklık**: **kadınlarda** sık, her **20 kişide birinde** · **Yakınma**: **göğüs ağrısı ve yorgunluk** · küçük bir kısmı klinik öneme sahip",
-  "deck": "k1_an_kalp3"
+   "A": "II de doğrudur.",
+   "B": "III yanlıştır; kan diastolde alınır.",
+   "D": "III yanlıştır.",
+   "E": "III yanlış olduğu için üçü birden seçilemez."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre mitral kapak prolapsusu hangi yakınmalara yol açar?",
-  "o": [
-   "Karın ağrısı ve bulantı",
-   "Göğüs ağrısı ve yorgunluk",
-   "Nefes darlığı ve ödem",
-   "Ateş ve eklem ağrısı",
-   "Baş dönmesi ve bayılma"
-  ],
-  "a": "B",
+  "deck": "k1_an_kalp3",
+  "p": 102,
+  "hl": "Conus arteriosus ile auricula dextra arasında",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Göğüs ağrısı ve yorgunluk yapar.**",
-  "p": 107,
-  "hl": "Göğüs ağrısı ve yorgunluk",
-  "x": {
-   "A": "Slaytta yoktur",
-   "C": "Göğüs ağrısı ve yorgunluktur",
-   "D": "Slaytta yoktur",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "MİTRAL KAPAK PROLAPSUSU (MVP)|**Mekanizma**: kanın **ventriculus sinister**'den **atrium sinistrum**'a kaçması = **rejurjitasyon** · **Bulgu**: steteskopla karakteristik **üfürüm (murmur)** · **Sıklık**: **kadınlarda** sık, her **20 kişide birinde** · **Yakınma**: **göğüs ağrısı ve yorgunluk** · küçük bir kısmı klinik öneme sahip",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre semilunar kapakların görevi nedir?",
+  "stem": "A. coronaria dextra hangi iki yapı arasından sulcus coronarius'a girer?",
   "o": [
-   "Sinus coronarius'taki kanın kalp venlerine geri dönmesini önlemek",
-   "Koroner arterlerdeki kanın aortaya geri dönmesini önlemek",
-   "Atriumlardaki kanın venlere geri dönmesini önlemek",
-   "Pulmoner arter ve aortadaki kanın ventriküllere geri dönmesini önlemek",
-   "Ventriküllerdeki kanın atriumlara geri dönmesini önlemek"
+   "Conus arteriosus – auricula dextra",
+   "Auricula dextra – v. pulmonalis dextra",
+   "V. cava superior – aorta ascendens",
+   "Truncus pulmonalis – auricula sinistra",
+   "V. cava inferior – sinus coronarius"
   ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Semilunar kapaklar ise pulmoner arter ve aortadaki kanın ventriküllere geri dönmesini önler.**",
-  "p": 108,
-  "hl": "Semilunar kapaklar ise pulmoner",
-  "x": {
-   "A": "Bu valvula sinus coronarii ile ilgilidir",
-   "B": "Slaytta yoktur",
-   "C": "Ventriküle geri dönüşü önler",
-   "E": "Bu AV kapakların görevidir"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre hangi semilunar kapak daha kalın ve daha güçlüdür?",
-  "o": [
-   "Sol taraftaki aortik semilunar kapak",
-   "Triküspit kapağın septal cuspisi",
-   "Her iki kapak da eşit kalınlıktadır",
-   "Sağ taraftaki pulmoner semilunar kapak",
-   "Mitral kapağın anterior cuspisi"
-  ],
+  "why": "Conus arteriosus ile auricula dextra arasında, sulcus coronarius içinde sağa doğru uzanır.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sol taraftaki aortik semilunar kapak daha kalın ve daha güçlüdür.**",
-  "p": 108,
-  "hl": "daha kalın ve daha güçlüdür",
   "x": {
-   "B": "Bu bir AV kapaktır",
-   "C": "Aortik olandır",
-   "D": "Pulmoner olan daha incedir",
-   "E": "Eşit değildir"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
+   "B": "Vena sağ atriumun arka-sağ komşusudur.",
+   "C": "Sinus transversus pericardii ile ilgili bölgedir.",
+   "D": "A. coronaria sinistra'nın geçtiği yerdir.",
+   "E": "İkisi de sağ atriumun arka alt tarafındadır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre sağ semilunar kapak nerededir ve hangi adı alır?",
-  "o": [
-   "Sağ atrium ile sağ ventrikül arasındadır ve triküspit kapak adını alır",
-   "Aorta ile sol ventrikül arasındadır ve aortik semilunar kapak adını alır",
-   "Sol atrium ile sol ventrikül arasındadır ve mitral kapak adını alır",
-   "Sinus coronarius ile sağ atrium arasındadır ve valvula sinus coronarii adını alır",
-   "Pulmoner arter ile sağ ventrikül arasındadır ve pulmoner semilunar kapak adını alır"
-  ],
-  "a": "E",
+  "deck": "k1_an_kalp3",
+  "p": 102,
+  "hl": "Sağ sinus aortae’den (bazen arkadakinden) çıkar",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Sağ semilunar kapak ise pulmoner arter ve sağ ventrikül arasındadır ve pulmoner semilunar kapak adını alır.**",
-  "p": 108,
-  "hl": "Sağ semilunar kapak ise pulmoner arter",
-  "x": {
-   "A": "Bu sol taraftadır",
-   "B": "Pulmoner semilunar kapaktır",
-   "C": "Bu bir AV kapaktır",
-   "D": "Bu bir AV kapaktır"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre aorta ve truncus pulmonalis ağzındaki kapakların adları nedir?",
+  "stem": "A. coronaria dextra genellikle hangi sinus aortae'den çıkar?",
   "o": [
-   "Aortada valva trunci pulmonalis, truncus pulmonalis'te valva aortae",
-   "Her ikisinde de valva semilunaris communis",
-   "Aortada valva mitralis, truncus pulmonalis'te valva tricuspidalis",
-   "Aortada valva atrioventricularis sinistra, truncus pulmonalis'te dextra",
-   "Aortada valva aortae, truncus pulmonalis'te valva trunci pulmonalis"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Aorta'nın ağzındaki kapağa valva aortae, truncus pulmonalis'in ağzındaki kapağa valva trunci pulmonalis denir.**",
-  "p": 109,
-  "hl": "Aorta’nın ağzındaki kapağa",
-  "x": {
-   "A": "İsimler böyledir",
-   "B": "İsimler ters verilmiştir",
-   "C": "Slaytta bu isim yoktur",
-   "D": "Bunlar AV kapaklardır"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre valva aortae ve valva trunci pulmonalis kaçar semilunar kapakçık içerir?",
-  "o": [
-   "Dörder adet",
-   "Üçer adet",
-   "Birer adet",
-   "İkişer adet",
-   "Beşer adet"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu kapakların her ikisi de üçer adet semilunar kapakçık ihtiva eder.**",
-  "p": 109,
-  "hl": "üçer adet semilunar",
-  "x": {
-   "A": "İki cuspis mitral kapaktadır",
-   "C": "Slaytta üç denir",
-   "D": "Üçer adettir",
-   "E": "Slaytta üç denir"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre semilunar kapaklar için hangisi doğrudur?",
-  "o": [
-   "Papiller kaslara bağlanırlar",
-   "Trabecula carnea ile desteklenirler",
-   "Musculi pectinati içerirler",
-   "Chorda tendinea içermezler",
-   "Chorda tendinea içerirler"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bunlar chorda tendinea içermez.**",
-  "p": 109,
-  "hl": "Bunlar chorda tendinea içermez",
-  "x": {
-   "A": "Papiller kaslar AV kapaklara bağlanır",
-   "B": "Bunlar atriumlardadır",
-   "C": "İçermezler",
-   "E": "İçermezler"
-  },
-  "akilda": "SEMİLUNAR KAPAKLAR|**Görev**: **pulmoner arter ve aortadaki** kanın ventriküllere geri dönmesini önler · **Sol** taraftaki **aortik** semilunar kapak daha **kalın ve güçlü** · **Sağ** semilunar kapak pulmoner arter ile sağ ventrikül arasında = **pulmoner semilunar kapak** · Semilunar kapaklar **chorda tendinea içermez**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre bir kalp siklusu kaç saniyedir?",
-  "o": [
-   "1,50 sn",
-   "1,20 sn",
-   "0,83 sn",
-   "0,60 sn",
-   "0,45 sn"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bir kalp siklusu 0.83 sn.**",
-  "p": 112,
-  "hl": "Bir kalp siklusu 0.83 sn",
-  "x": {
-   "A": "Slaytta 0,83 verilir",
-   "B": "Slaytta 0,83 verilir",
-   "D": "Slaytta 0,83 verilir",
-   "E": "0,83 sn'dir"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nabız nasıl oluşur?",
-  "o": [
-   "Sistol sırasında aortaya şiddetle itilen kan arterler boyunca ilerleyen bir basınç dalgası meydana getirir",
-   "Sistol sırasında atriumlara dolan kan kapiller yatakta bir akış dalgası meydana getirir",
-   "Diastol sırasında koroner arterlere dolan kan bir akım dalgası meydana getirir",
-   "Sistol sırasında truncus pulmonalis'e itilen kan akciğerde bir basınç dalgası meydana getirir",
-   "Diastol sırasında aortadan geri dönen kan venler boyunca bir hacim dalgası meydana getirir"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sistol sırasında aortaya şiddetle itilen kan arterler boyunca ilerleyen bir basınç dalgası meydana getirir.**",
-  "p": 113,
-  "hl": "aortaya şiddetle itilen kan arterler",
-  "x": {
-   "B": "Sistolde olur",
-   "C": "Arterlerde olur",
-   "D": "Aortada olur",
-   "E": "Sistolde ve aortadadır"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre basınç dalgası arter duvarında ne yapar?",
-  "o": [
-   "Arter duvarını inceltir ve bu üfürüm olarak duyulur",
-   "Arter duvarını genişletir ve bu nabız olarak elle hissedilir",
-   "Arter duvarını daraltır ve bu nabız olarak elle hissedilir",
-   "Arter duvarını sertleştirir ve bu titreşim olarak hissedilir",
-   "Arter duvarını kalınlaştırır ve bu ödem olarak görülür"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Basınç dalgası arter duvarını genişletir bu nabız olarak elle hissedilir.**",
-  "p": 113,
-  "hl": "Basınç dalgası arter duvarını",
-  "x": {
-   "A": "Slaytta yoktur",
-   "C": "Genişletir",
-   "D": "Slaytta yoktur",
-   "E": "Daraltmaz, genişletir"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre basınç dalgasının hareket hızı aortada ve küçük arterlerde ne kadardır?",
-  "o": [
-   "Her ikisinde de yaklaşık 10 m/s",
-   "Aortada yaklaşık 8 m/s, küçük arterlerde 2 m/s",
-   "Aortada yaklaşık 16 m/s, küçük arterlerde 4 m/s",
-   "Aortada yaklaşık 1 m/s, küçük arterlerde 4 m/s",
-   "Aortada yaklaşık 4 m/s, küçük arterlerde 16 m/s"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Dalganın hareket hızı kan akış hızından çok daha fazla aortada yaklaşık 4 m/s, küçük arterlerde 16 m/s dir.**",
-  "p": 113,
-  "hl": "aortada yaklaşık 4 m/s",
-  "x": {
-   "A": "Slaytta 4-16 verilir",
-   "B": "Slaytta 4-16 verilir",
-   "C": "4 ve 16 m/s'dir",
-   "D": "Değerler ters verilmiştir"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nabız kuvveti ne ile tayin edilir ve neyle ilgisi yoktur?",
-  "o": [
-   "Kan akış hızı ile tayin edilir; ortalama basınçla ilgisi yoktur",
-   "Kalp atım sayısı ile tayin edilir; nabız basıncı ile ilgisi yoktur",
-   "Arter çapı ile tayin edilir; kan akış hızıyla ilgisi yoktur",
-   "Nabız basıncı ile tayin edilir; ortalama basınçla ilgisi yoktur",
-   "Ortalama basınç ile tayin edilir; nabız basıncı ile ilgisi yoktur"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Nabız kuvveti nabız basıncı ile tayın edilir. Ortalama basınçla ilgisi yoktur.**",
-  "p": 113,
-  "hl": "Nabız kuvveti nabız basıncı",
-  "x": {
-   "A": "Slaytta yoktur",
-   "B": "Tersidir",
-   "C": "Slaytta yoktur",
-   "E": "Nabız basıncıdır"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre arteriyel kan basıncının sistolik bileşeni ne sırasında meydana gelir?",
-  "o": [
-   "Kardiyak gevşeme sırasında",
-   "İzovolümetrik gevşeme sırasında",
-   "Ventriküler kontraksiyon sırasında",
-   "Atriyal gevşeme sırasında",
-   "Koroner dolum sırasında"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Arteriyel Kan Basıncı: Veniriküler kontraksiyon sırasında meydana gelir.**",
-  "p": 114,
-  "hl": "Veniriküler kontraksiyon sırasında",
-  "x": {
-   "A": "Kontraksiyon sırasındadır",
-   "B": "Slaytta yoktur",
-   "D": "Gevşeme diyastolik basınçla ilgilidir",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KALP SİKLUSU ve NABIZ|**Bir kalp siklusu 0,83 sn** · **Nabız**: sistolde aortaya şiddetle itilen kan, arterler boyunca **basınç dalgası** oluşturur → arter duvarını **genişletir**, elle hissedilir · **Dalga hızı** kan akış hızından çok fazla: **aortada ~4 m/s**, **küçük arterlerde 16 m/s** · Nabız kuvveti **nabız basıncı** ile tayin edilir; **ortalama basınçla ilgisi yoktur**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin iskeletini hangi yapılar oluşturur?",
-  "o": [
-   "Kalp deliklerinin etrafındaki 4 adet anulus fibrosus ve trigonum fibrosum dextrum ile sinistrum",
-   "Septum interventriculare'nin pars muscularis ve pars membranacea kısımları",
-   "Crista terminalis ve crista supraventricularis",
-   "Trabecula carnea ve trabecula septomarginalis",
-   "Kalp deliklerinin etrafındaki 2 adet anulus fibrosus ve trigonum fibrosum medium"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp deliklerinin etrafındaki 4 adet anulus fibrosus ve bunlar arasında bulunan trigonum fibrosum dextrum ve sinistrum kalbin iskeletini oluşturur.**",
-  "p": 115,
-  "hl": "4 adet",
-  "x": {
-   "B": "Sayı dörttür",
-   "C": "Bunlar kas kabartılarıdır",
-   "D": "Bunlar septumun kısımlarıdır",
-   "E": "4 anulus ve 2 trigonumdur"
-  },
-  "akilda": "KALBİN İSKELETİ|**Yapı**: kalp deliklerinin etrafındaki **4 adet anulus fibrosus** + aralarındaki **trigonum fibrosum dextrum ve sinistrum** · **Görev**: kalp kaslarının hem **başlangıcı** hem de **sonlanma yeri**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin iskeleti hangi görevi yapar?",
-  "o": [
-   "Kapakçıkları papiller kaslara bağlayarak görev yapar",
-   "Kalbin venöz kanını toplayarak sağ atriuma getirir",
-   "Kalp kaslarının hem başlangıcı hem de sonlanma yeri olarak görev yapar",
-   "Kalbin ani genişlemesini engelleyerek koruyucu görev yapar",
-   "Kalbe gelen uyartıyı ventriküllere ileterek görev yapar"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu iskelet kalp kaslarının hem başlangıcı hem de sonlanma yeri olarak görev yapar.**",
-  "p": 115,
-  "hl": "Bu iskelet kalp",
-  "x": {
-   "A": "Bu iletim sisteminin işidir",
-   "B": "Bu chorda tendinea'nın işidir",
-   "D": "Başlangıç ve sonlanma yeridir",
-   "E": "Bu pericardium fibrosum'un işidir"
-  },
-  "akilda": "KALBİN İSKELETİ|**Yapı**: kalp deliklerinin etrafındaki **4 adet anulus fibrosus** + aralarındaki **trigonum fibrosum dextrum ve sinistrum** · **Görev**: kalp kaslarının hem **başlangıcı** hem de **sonlanma yeri**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre arter ve ven tanımları hangisidir?",
-  "o": [
-   "Kalpten kan götüren damarlara arter, kalbe kan getiren damarlara ven denir",
-   "Kalın duvarlı damarlara arter, kapakçıklı damarlara ven denir",
-   "Akciğere giden damarlara arter, akciğerden gelen damarlara ven denir",
-   "Kalbe kan getiren damarlara arter, kalpten kan götüren damarlara ven denir",
-   "Temiz kan taşıyan damarlara arter, kirli kan taşıyan damarlara ven denir"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalpten kan götüren damarlara arter, kalbe kan getiren damarlara ven denir.**",
-  "p": 117,
-  "hl": "Kalpten kan götüren",
-  "x": {
-   "B": "Slaytta bu tanım yoktur",
-   "C": "Slaytta bu tanım yoktur",
-   "D": "Götüren arter, getiren vendir",
-   "E": "Tanımlar ters verilmiştir"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. cava superior hangi bölgelerin kirli kanını toplar?",
-  "o": [
-   "Karın ve alt tarafın",
-   "Pelvis ve alt tarafın",
-   "Yalnızca kalbin",
-   "Yalnızca akciğerlerin",
-   "Baş, boyun, üst tarafın ve göğsün"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sağ atriuma; baş, boyun, üst tarafın ve göğsün kirli kanını toplayan v. cava superior açılır.**",
-  "p": 117,
-  "hl": "toplayan v. cava superior",
-  "x": {
-   "A": "Baş-boyun-üst taraf-göğüstür",
-   "B": "Bunlar pulmoner venlerdir",
-   "C": "Burası VCI'nin alanıdır",
-   "D": "Burası sinus coronarius'un alanıdır"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. cava inferior hangi bölgelerin kirli kanını toplar?",
-  "o": [
-   "Göğüs ve üst tarafın",
-   "Yalnızca kalbin",
-   "Baş, boyun ve üst tarafın",
-   "Karın ve alt tarafın",
-   "Yalnızca akciğerlerin"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Karın ve alt tarafın kirli kanını toplayan v. cava inferior açılır.**",
-  "p": 117,
-  "hl": "karın ve alt tarafın kirli kanını",
-  "x": {
-   "A": "Göğüs VCS'nin alanıdır",
-   "B": "Burası VCS'nin alanıdır",
-   "C": "Karın ve alt taraftır",
-   "E": "Burası sinus coronarius'un alanıdır"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin kendi kirli kanını toplayarak sağ atriuma açılan yapı hangisidir?",
-  "o": [
-   "V. azygos",
+   "Ön sinus",
+   "Sağ sinus",
+   "Her üç sinus",
    "Sinus coronarius",
-   "V. cava inferior",
-   "V. cava superior",
-   "V. pulmonalis dextra"
+   "Sol sinus"
   ],
+  "why": "Sağ sinus aortae'den (bazen arkadakinden) çıkar.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin kirli kanını toplayan sinus coronarius açılır.**",
-  "p": 117,
-  "hl": "kalbin kirli kanını toplayan sinus",
   "x": {
-   "A": "Bu karın ve alt tarafın kanını getirir",
-   "C": "Bu baş-boyun-üst tarafın kanını getirir",
-   "D": "Sinus coronarius'tur",
-   "E": "Bu pericardium'un venidir"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
+   "A": "Aort kapağının sinusları sağ, sol ve arkadır.",
+   "C": "Her koroner tek sinustan çıkar.",
+   "D": "Arterin çıktığı yer değil, kalbin venidir.",
+   "E": "A. coronaria sinistra'nın çıktığı sinustur."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre sağ ventrikülden akciğerlere kirli kan götüren damar hangisidir?",
-  "o": [
-   "Aorta",
-   "Sinus coronarius",
-   "V. cava superior",
-   "Truncus pulmonalis",
-   "V. pulmonalis"
-  ],
-  "a": "D",
+  "deck": "k1_an_kalp3",
+  "p": 102,
+  "hl": "sulcus interventricularis posterior’un üst ucuna gelir",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Sağ ventrikülden akciğerlere kirli kan götüren truncus pulmonalis çıkar.**",
-  "p": 118,
-  "hl": "Sağ ventrikülden akciğerlere kirli kan",
-  "x": {
-   "A": "Aorta sol ventrikülden çıkar",
-   "B": "Bu sağ atriuma açılır",
-   "C": "Bu sol atriuma açılır",
-   "E": "Truncus pulmonalis'tir"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre sol atriuma akciğerlerden temiz kan getiren damarlar hangileridir ve kaç tanedir?",
-  "o": [
-   "4 adet v. pulmonalis",
-   "2 adet v. pulmonalis",
-   "3 adet v. pulmonalis",
-   "2 adet v. cava",
-   "4 adet a. pulmonalis"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sol atriuma akciğerlerden temiz kan getiren 4 adet v. pulmonalis açılır.**",
-  "p": 118,
-  "hl": "Sol atriuma akciğerlerden temiz kan",
-  "x": {
-   "B": "4 adet pulmoner vendir",
-   "C": "Bunlar sağ atriuma açılır",
-   "D": "Bunlar arterdir",
-   "E": "Sayı dörttür"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre sol ventrikülden çıkan ve tüm vücuda temiz kan dağıtan damar hangisidir?",
-  "o": [
-   "A. coronaria sinistra",
-   "Aorta",
-   "Truncus pulmonalis",
-   "V. cava inferior",
-   "V. pulmonalis"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sol ventrikülden tüm vücuda temiz kan dağıtan aorta çıkar.**",
-  "p": 118,
-  "hl": "Sol ventrikülden tüm vücuda temiz kan",
-  "x": {
-   "A": "Bu aortanın dalıdır",
-   "C": "Aorta'dır",
-   "D": "Bu sol atriuma açılır",
-   "E": "Bu sağ ventrikülden çıkar"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre küçük dolaşım nedir?",
-  "o": [
-   "V. cava superior ile gelen kirli kanın foramen ovale aracılığıyla sağ atriumdan sol atriuma geçmesidir",
-   "Aortun başlangıcından çıkan koroner arterlerle kalbin beslenip kirli kanın sinus coronarius ile sağ atriuma dönmesidir",
-   "Sol ventrikülden çıkan aorta ile temiz kanın tüm vücuda dağılıp kirlendikten sonra v. cava'lar ile sağ atriuma geri dönmesidir",
-   "Hücreler arasında kalan sıvının lenf kapillerlerince alınıp lenf düğümlerinden geçtikten sonra venlere dökülmesidir",
-   "Sağ ventrikülden çıkan truncus pulmonalis ile kirli kanın akciğerlere gidip temizlendikten sonra v. pulmonalisler ile sol atriuma gelmesidir"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Küçük dolaşım: Sağ ventrikülden çıkan truncus pulmonalis aracılığı ile kirli kanın akciğerlere gidip orada temizlendikten sonra v. pulmonalisler aracılığı ile sol atriuma gelmesine küçük dolaşım denir.**",
-  "p": 119,
-  "hl": "Küçük ve büyük dolaşım",
-  "x": {
-   "A": "Bu lenf dolaşımıdır",
-   "B": "Bu koroner dolaşımdır",
-   "C": "Bu küçük dolaşımdır",
-   "D": "Bu büyük dolaşımdır"
-  },
-  "akilda": "KALBE GİREN ve ÇIKAN DAMARLAR|**Arter**: kalpten kan **götüren** · **Ven**: kalbe kan **getiren** · **Sağ atriuma**: **v. cava superior** (baş, boyun, üst taraf, göğüs) · **v. cava inferior** (karın, alt taraf) · **sinus coronarius** (kalbin kirli kanı) · **Sağ ventrikülden**: **truncus pulmonalis** · **Sol atriuma**: **4 v. pulmonalis** · **Sol ventrikülden**: **aorta**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin çalışmasının vücudun ihtiyaçlarına göre ayarlanması ne tarafından kontrol edilir?",
-  "o": [
-   "Yalnızca hormonlar",
-   "Yalnızca n. phrenicus",
-   "Otonom sinir sistemi",
-   "Yalnızca plexus brachialis",
-   "Somatik sinir sistemi"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin çalışmasının vücudun ihtiyaçlarına göre ayarlanması otonom sinir sistemi tarafından kontrol edilir.**",
-  "p": 144,
-  "hl": "otonom sinir sistemi tarafından kontrol",
-  "x": {
-   "A": "Slaytta yoktur",
-   "B": "Slaytta otonom denir",
-   "D": "Bu pericardium fibrosum'un siniridir",
-   "E": "Otonomdur"
-  },
-  "akilda": "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbe hangi lifler gelir?",
-  "o": [
-   "Hem sempatik hem de parasempatik lifler",
-   "Yalnızca n. phrenicus'un duyu lifleri",
-   "Yalnızca somatik motor lifler",
-   "Yalnızca parasempatik lifler",
-   "Yalnızca sempatik lifler"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbe hem sempatik ve hem de parasempatik lifler gelir.**",
-  "p": 144,
-  "hl": "Kalbe hem sempatik",
-  "x": {
-   "B": "Slaytta yoktur",
-   "C": "Sempatik de gelir",
-   "D": "Parasempatik de gelir",
-   "E": "Her ikisi de gelir"
-  },
-  "akilda": "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalp kasının iskelet kaslarından farklı yönü nedir?",
-  "o": [
-   "Yalnızca otonom sinirlerden gelen uyartı ile kasılabilmesi",
-   "Kasılırken oksijene ve besin maddesine ihtiyaç duymaması",
-   "Kendi kendine uyartı oluşturabilmesi ve bu uyartıyı iletebilmesi",
-   "Lifleri arasında hiç bağ dokusu ve kan damarı bulunmaması",
-   "Yorulmadan sürekli gevşeyip hiç kasılmadan çalışabilmesi"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp kasının iskelet kaslarından farklı bir yönü kendi kendine uyartı oluşturabilmesi ve bu uyartıyı iletebilmesidir.**",
-  "p": 144,
-  "hl": "kendi kendine",
-  "x": {
-   "A": "Kendi uyartısını oluşturur",
-   "B": "Slaytta yoktur",
-   "D": "Slaytta yoktur",
-   "E": "Tersidir"
-  },
-  "akilda": "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalp bütün sinirlerinden arındırılırsa ne olur?",
-  "o": [
-   "Normalden daha hızlı çalışarak ihtiyacı fazlasıyla karşılar",
-   "Yalnızca atriumları çalışır, ventrikülleri durur",
-   "Tamamen durur ve hiç çalışamaz",
-   "Bu özelliği sayesinde çalışır fakat vücudun ihtiyacını karşılayamaz",
-   "Yalnızca sol kalbi çalışır, sağ kalbi durur"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp kendisine gelen bütün sinirlerden arındırılsa bile bu özelliği sayesinde çalışır fakat vücudun ihtiyacını karşılayamaz.**",
-  "p": 144,
-  "hl": "bütün sinirlerden arındırılsa",
-  "x": {
-   "A": "İhtiyacı karşılayamaz",
-   "B": "Durmaz, çalışır",
-   "C": "Çalışır ama yetmez",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalpte uyartı oluşturan iki düğüm hangileridir?",
-  "o": [
-   "Crus dextrum ve crus sinistrum",
-   "Nodus atrioventricularis ve trabecula septomarginalis",
-   "Trigonum fibrosum dextrum ve sinistrum",
-   "Nodus sinoatrialis ve fasciculus atrioventricularis",
-   "Nodus sinoatrialis ve nodus atrioventricularis"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalpte uyartı oluşturan iki düğüm (nodus sinoatrialis ve nodus atrioventricularis) bulunur.**",
-  "p": 144,
-  "hl": "Kalpte uyartı oluşturan iki düğüm",
-  "x": {
-   "A": "His huzmesi düğüm değildir",
-   "B": "Bunlar His demetinin bacaklarıdır",
-   "C": "Bu bir köprü yapıdır",
-   "D": "Bu iki düğümdür"
-  },
-  "akilda": "KALBİN İLETİM SİSTEMİ|**Kontrol**: otonom sinir sistemi; kalbe hem **sempatik** hem **parasempatik** lifler gelir · **Fark**: kalp kası **kendi kendine uyartı oluşturup iletebilir** · bütün sinirlerinden arındırılsa bile çalışır, fakat **vücudun ihtiyacını karşılayamaz** · **İki düğüm**: nodus **sinoatrialis** + nodus **atrioventricularis**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus sinoatrialis nerede bulunur?",
-  "o": [
-   "V. cava inferior'un sağ atriuma açıldığı yerde, alt duvarda",
-   "V. cava superior'un sağ atriuma açıldığı yerde, üst duvarda",
-   "Septum interventriculare'nin pars membranacea kısmında",
-   "Sinus coronarius'un sağ atriuma açıldığı delik yakınında",
-   "Septum interatriale'nin alt kısmında"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Nodus sinoatrialis: V. cava superior'un sağ atriuma açıldığı yerde, üst duvarda bulunur.**",
-  "p": 145,
-  "hl": "V. cava superior’un sağ atriuma açıldığı",
-  "x": {
-   "A": "VCS'nin açıldığı yerdir",
-   "C": "Burası AV düğümün yeridir",
-   "D": "VCI alt duvardadır",
-   "E": "Burası AV düğümün yeridir"
-  },
-  "akilda": "NODUS SINOATRIALIS (SA)|**Yer**: **v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda** · **Hız**: dakikada **70-80 uyartı** (SA düğümü kalbin dakikada **60-80** kez kasılmasını sağlar) · uyartı özelleşmiş kas lifleriyle tüm atrium kasları boyunca yayılarak **AV düğümüne** gelir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus sinoatrialis dakikada kaç uyartı oluşturur?",
-  "o": [
-   "40-50",
-   "100-120",
-   "20-30",
-   "70-80",
-   "150-160"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu düğüm dakikada 70-80 uyartı oluşturarak kalbin kasılmasını sağlar.**",
-  "p": 145,
-  "hl": "Bu düğüm dakikada 70-80 uyartı",
-  "x": {
-   "A": "70-80'dir",
-   "B": "Slaytta 70-80 verilir",
-   "C": "Slaytta 70-80 verilir",
-   "E": "Slaytta 70-80 verilir"
-  },
-  "akilda": "NODUS SINOATRIALIS (SA)|**Yer**: **v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda** · **Hız**: dakikada **70-80 uyartı** (SA düğümü kalbin dakikada **60-80** kez kasılmasını sağlar) · uyartı özelleşmiş kas lifleriyle tüm atrium kasları boyunca yayılarak **AV düğümüne** gelir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre SA düğümü kalbin dakikada kaç kez kasılmasını sağlar?",
-  "o": [
-   "60-80",
-   "40-60",
-   "100-120",
-   "30-40",
-   "80-100"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**SA düğümü, sağ atriumda bulunur ve kalbin dakikada 60-80 kez kasılmasını sağlar.**",
-  "p": 148,
-  "hl": "SA düğümü, sağ atriumda",
-  "x": {
-   "B": "60-80'dir",
-   "C": "Slaytta 60-80 verilir",
-   "D": "Slaytta 60-80 verilir",
-   "E": "Slaytta 60-80 verilir"
-  },
-  "akilda": "NODUS SINOATRIALIS (SA)|**Yer**: **v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda** · **Hız**: dakikada **70-80 uyartı** (SA düğümü kalbin dakikada **60-80** kez kasılmasını sağlar) · uyartı özelleşmiş kas lifleriyle tüm atrium kasları boyunca yayılarak **AV düğümüne** gelir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre SA düğümünden başlatılan uyarı nasıl AV düğümüne ulaşır?",
-  "o": [
-   "Koroner arterlerin duvarındaki sinir ağı aracılığıyla",
-   "Chorda tendinea'lar aracılığıyla papiller kaslar boyunca ilerleyerek",
-   "Trabecula carnea'lar aracılığıyla ventrikül duvarı boyunca yayılarak",
-   "N. vagus'un parasempatik lifleri aracılığıyla",
-   "Özelleşmiş kas lifleri aracılığıyla tüm atrium kasları boyunca yayılarak"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Buradan başlatılan uyarı özelleşmiş kas lifleri aracılığıyla tüm atrium kasları boyunca yayılarak AV düğümüne gelir.**",
-  "p": 148,
-  "hl": "özelleşmiş kas lifleri aracılığıyla",
-  "x": {
-   "A": "Bu uyartıyı yavaşlatır",
-   "B": "Özelleşmiş kas lifleridir",
-   "C": "Bunlar kapakçıklara gider",
-   "D": "Bunlar kas kabartılarıdır"
-  },
-  "akilda": "NODUS SINOATRIALIS (SA)|**Yer**: **v. cava superior'un sağ atriuma açıldığı yerde, üst duvarda** · **Hız**: dakikada **70-80 uyartı** (SA düğümü kalbin dakikada **60-80** kez kasılmasını sağlar) · uyartı özelleşmiş kas lifleriyle tüm atrium kasları boyunca yayılarak **AV düğümüne** gelir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus atrioventricularis nerede bulunur?",
-  "o": [
-   "V. cava inferior'un sağ atriuma açıldığı yerde alt duvarda",
-   "Sinus coronarius'un sağ atriuma açıldığı delik yakınında septum interatriale'de",
-   "V. cava superior'un sağ atriuma açıldığı yerde üst duvarda",
-   "Septum interventriculare'nin pars muscularis kısmında",
-   "Trabecula septomarginalis'in ventrikül duvarına tutunduğu yerde"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Nodus atrioventricularis: Sinus coronarius'un sağ atriuma açıldığı delik yakınında septum interatriale'de bulunur.**",
-  "p": 146,
-  "hl": "Sinus coronarius’un sağ atriuma",
-  "x": {
-   "A": "Burası SA düğümün yeridir",
-   "C": "Sinus coronarius yakınıdır",
-   "D": "Slaytta yoktur",
-   "E": "Burası crus dextrum liflerinin geçtiği yerdir"
-  },
-  "akilda": "NODUS ATRIOVENTRICULARIS (AV)|**Yer**: **sinus coronarius'un sağ atriuma açıldığı delik yakınında, septum interatriale**'de (sağ atriumda, septum interatriale'nin **alt** kısmında) · **Devamı**: **fasciculus atrioventricularis = His huzmesi** → septum interventriculare'ye ulaşır → **crus dextrum ve crus sinistrum** olarak iki bacağa ayrılır → kalp kasına uyartıyı dağıtır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus atrioventricularis'ten başlayan liflerin adı nedir ve nereye ulaşır?",
-  "o": [
-   "Trabecula septomarginalis; crista supraventricularis'e ulaşır",
-   "Fasciculus atrioventricularis (His huzmesi); septum interatriale'ye ulaşır",
-   "Fasciculus atrioventricularis (His huzmesi); septum interventriculare'ye ulaşır",
-   "Chorda tendinea; papiller kaslara ulaşır",
-   "Crus dextrum; doğrudan apex cordis'e ulaşır"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Buradan başlayan lifler (fasciculus atrioventricularis: His huzmesi) septum interventriculere'ye ulaşır.**",
-  "p": 146,
-  "hl": "fasciculus atrioventricularis",
-  "x": {
-   "A": "Bunlar kapakçıklara gider",
-   "B": "His huzmesi ve interventriküler septumdur",
-   "D": "İnteratriyal septum düğümün bulunduğu yerdir",
-   "E": "Crus dextrum His demetinin bacağıdır"
-  },
-  "akilda": "NODUS ATRIOVENTRICULARIS (AV)|**Yer**: **sinus coronarius'un sağ atriuma açıldığı delik yakınında, septum interatriale**'de (sağ atriumda, septum interatriale'nin **alt** kısmında) · **Devamı**: **fasciculus atrioventricularis = His huzmesi** → septum interventriculare'ye ulaşır → **crus dextrum ve crus sinistrum** olarak iki bacağa ayrılır → kalp kasına uyartıyı dağıtır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre septum interventriculare'de His huzmesi hangi iki bacağa ayrılır?",
-  "o": [
-   "Crus superius ve crus inferius",
-   "Crus septale ve crus marginale",
-   "Crus mediale ve crus laterale",
-   "Crus anterius ve crus posterius",
-   "Crus dextrum ve crus sinistrum"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Burada sağ ve sol iki bacağa (crus dextrum ve sinistrum) ayrılan lifler kalp kasına uyartıyı dağıtırlar.**",
-  "p": 146,
-  "hl": "crus",
-  "x": {
-   "A": "Slaytta bu isimler yoktur",
-   "B": "Slaytta bu isimler yoktur",
-   "C": "Slaytta bu isimler yoktur",
-   "D": "Dextrum ve sinistrumdur"
-  },
-  "akilda": "NODUS ATRIOVENTRICULARIS (AV)|**Yer**: **sinus coronarius'un sağ atriuma açıldığı delik yakınında, septum interatriale**'de (sağ atriumda, septum interatriale'nin **alt** kısmında) · **Devamı**: **fasciculus atrioventricularis = His huzmesi** → septum interventriculare'ye ulaşır → **crus dextrum ve crus sinistrum** olarak iki bacağa ayrılır → kalp kasına uyartıyı dağıtır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre AV düğümü sağ atriumda tam olarak nerede bulunur?",
-  "o": [
-   "Septum interatriale'nin üst kısmında",
-   "Auricula dextra'nın iç yüzünde",
-   "Septum interatriale'nin alt kısmında",
-   "Crista terminalis'in arka kısmında",
-   "Sulcus terminalis'in ön kısmında"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu düğüm de sağ atriumda septum interatriale'nin alt kısmında bulunur.**",
-  "p": 148,
-  "hl": "septum interatriale’nin alt",
-  "x": {
-   "A": "Alt kısmıdır",
-   "B": "Slaytta yoktur",
-   "D": "Slaytta yoktur",
-   "E": "Üst kısımda SA düğümü bulunur"
-  },
-  "akilda": "NODUS ATRIOVENTRICULARIS (AV)|**Yer**: **sinus coronarius'un sağ atriuma açıldığı delik yakınında, septum interatriale**'de (sağ atriumda, septum interatriale'nin **alt** kısmında) · **Devamı**: **fasciculus atrioventricularis = His huzmesi** → septum interventriculare'ye ulaşır → **crus dextrum ve crus sinistrum** olarak iki bacağa ayrılır → kalp kasına uyartıyı dağıtır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre uyarı AV düğümünden ventriküllere nasıl iletilir?",
-  "o": [
-   "Koroner arterler aracılığıyla",
-   "Chorda tendinea aracılığıyla",
-   "Musculi pectinati aracılığıyla",
-   "His demeti aracılığıyla",
-   "Anulus fibrosus aracılığıyla"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Uyarı buradan His demeti aracılığıyla ventriküllere iletilir.**",
-  "p": 148,
-  "hl": "His demeti aracılığıyla ventriküllere",
-  "x": {
-   "A": "Bu fibröz halkadır",
-   "B": "His demetidir",
-   "C": "Bunlar kapakçıklara gider",
-   "E": "Bunlar atriumlardadır"
-  },
-  "akilda": "NODUS ATRIOVENTRICULARIS (AV)|**Yer**: **sinus coronarius'un sağ atriuma açıldığı delik yakınında, septum interatriale**'de (sağ atriumda, septum interatriale'nin **alt** kısmında) · **Devamı**: **fasciculus atrioventricularis = His huzmesi** → septum interventriculare'ye ulaşır → **crus dextrum ve crus sinistrum** olarak iki bacağa ayrılır → kalp kasına uyartıyı dağıtır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalp ağırlığına göre kıyaslandığında kaçıncı sırada kan alan organdır?",
-  "o": [
-   "Beyinden sonra en fazla kan alan organdır",
-   "Böbrekten sonra en fazla kan alan organdır",
-   "Akciğerden sonra en fazla kan alan organdır",
-   "Karaciğerden sonra en fazla kan alan organdır",
-   "En fazla kan alan organdır"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin beslenmesi: Kalp ağırlığına göre kıyaslandığında beyinden sonra en fazla kan alan organdır.**",
-  "p": 150,
-  "hl": "beyinden sonra en fazla kan alan",
-  "x": {
-   "B": "Birinci değildir",
-   "C": "Slaytta beyin denir",
-   "D": "Slaytta beyin denir",
-   "E": "Beyinden sonra gelir"
-  },
-  "akilda": "KALBİN BESLENMESİ|Ağırlığına göre **beyinden sonra en fazla kan alan** organ · kalp **kendi içindeki kanı** beslenmek için **kullanamaz** · **Koroner arterler** aortun **başlangıç** kısmından çıkar: **a. coronaria dextra** ve **a. coronaria sinistra**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalp kendi içindeki kan için hangisi doğrudur?",
-  "o": [
-   "Yalnızca sol ventriküldeki kanı kullanır",
-   "Beslenmek için kullanamaz",
-   "Yalnızca diastolde kullanır",
-   "Beslenmek için tamamını kullanır",
-   "Yalnızca sistolde kullanır"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp kendi içindeki kanı beslenmek için kullanamaz.**",
-  "p": 150,
-  "hl": "Kalp kendi içindeki",
-  "x": {
-   "A": "Slaytta yoktur",
-   "C": "Kullanamaz",
-   "D": "Kullanamaz",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KALBİN BESLENMESİ|Ağırlığına göre **beyinden sonra en fazla kan alan** organ · kalp **kendi içindeki kanı** beslenmek için **kullanamaz** · **Koroner arterler** aortun **başlangıç** kısmından çıkar: **a. coronaria dextra** ve **a. coronaria sinistra**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbi besleyen koroner arterler nereden çıkar ve hangileridir?",
-  "o": [
-   "Arcus aorta'dan; a. coronaria dextra ve a. coronaria sinistra",
-   "Aortun başlangıç kısmından; a. coronaria dextra ve a. coronaria sinistra",
-   "Truncus pulmonalis'ten; a. pulmonalis dextra ve sinistra",
-   "Aorta thoracica'dan; aa. bronchiales ve aa. oesophageales",
-   "A. thoracica interna'dan; a. pericardiacophrenica ve a. musculophrenica"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp aortun başlangıç kısmından çıkan koroner arterler (a. coronaria dextra ve a. coronaria sinistra) tarafından beslenir.**",
-  "p": 150,
-  "hl": "aortun başlangıç",
-  "x": {
-   "A": "Başlangıç kısmıdır, arcus değil",
-   "C": "Aortun başlangıcıdır",
-   "D": "Bunlar pericardium'u besler",
-   "E": "Bunlar akciğere gider"
-  },
-  "akilda": "KALBİN BESLENMESİ|Ağırlığına göre **beyinden sonra en fazla kan alan** organ · kalp **kendi içindeki kanı** beslenmek için **kullanamaz** · **Koroner arterler** aortun **başlangıç** kısmından çıkar: **a. coronaria dextra** ve **a. coronaria sinistra**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra aortanın neresinden doğar?",
-  "o": [
-   "Aortun başlangıç kısmından, sol kapakçığında bulunan sol sinus aorta'dan",
-   "Aorta thoracica'nın ilk dalı olarak",
-   "Aortun başlangıç kısmından, sağ kapakçığında bulunan sağ sinus aorta'dan",
-   "Truncus brachiocephalicus'un dalı olarak",
-   "Arcus aorta'nın konveks yüzünden"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria dextra: Aortun başlangıç kısmından (aortun sağ kapakçığında bulunan sağ sinus aorta) doğar.**",
-  "p": 151,
-  "hl": "sağ sinus aorta",
-  "x": {
-   "A": "Sağ sinus aortadır",
-   "B": "Sol sinus sol koroneri verir",
-   "D": "Slaytta yoktur",
-   "E": "Arcus değil başlangıçtır"
-  },
-  "akilda": "A. CORONARIA DEXTRA|**Başlangıç**: aortun **sağ sinus aorta**'sından (sağ kapakçığında) · **Seyir**: **truncus pulmonalis ile auricula dextra arasında**, sulcus coronarius içinde sağa doğru → **sulcus interventricularis posterior** → **r. interventricularis posterior (PDA)** olarak kalbin tepesine kadar · **Dalları**: r. marginalis dexter, r. nodi sinoatrialis, rr. atriales, r. nodi atrioventricularis, r. coni arteriosi",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra hangi yapılar arasında seyreder?",
-  "o": [
-   "V. cava superior ve aorta ascendens arasında",
-   "Aorta ascendens ve auricula sinistra arasında",
-   "Truncus pulmonalis ve v. cava superior arasında",
-   "Oesophagus ve aorta thoracica arasında",
-   "Truncus pulmonalis ve auricula dextra arasında"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Truncus pulmonalis ve auricula dextra arasında sulcus coronarius içerisinde sağa doğru ilerler.**",
-  "p": 151,
-  "hl": "Truncus pulmonalis ve auricula dextra",
-  "x": {
-   "A": "Bu ikisi arasıdır",
-   "B": "Auricula sinistra sol koronerle ilgilidir",
-   "C": "Slaytta yoktur",
-   "D": "Slaytta yoktur"
-  },
-  "akilda": "A. CORONARIA DEXTRA|**Başlangıç**: aortun **sağ sinus aorta**'sından (sağ kapakçığında) · **Seyir**: **truncus pulmonalis ile auricula dextra arasında**, sulcus coronarius içinde sağa doğru → **sulcus interventricularis posterior** → **r. interventricularis posterior (PDA)** olarak kalbin tepesine kadar · **Dalları**: r. marginalis dexter, r. nodi sinoatrialis, rr. atriales, r. nodi atrioventricularis, r. coni arteriosi",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra sulcus interventricularis posterior'da hangi dal olarak devam eder?",
-  "o": [
-   "R. interventricularis posterior (PDA)",
-   "R. circumflexus",
-   "R. interventricularis anterior (LAD)",
-   "R. marginalis sinister",
-   "R. atrialis intermedius"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu olukta r. interventricularis posterior (PDA) olarak kalbin tepesine kadar uzanır.**",
-  "p": 151,
-  "hl": "r. interventricularis",
-  "x": {
-   "B": "Posteriordur (PDA)",
-   "C": "Anterior sol koronerin dalıdır",
-   "D": "Bu sol koronerin dalıdır",
-   "E": "Bu sol koronerin dalıdır"
-  },
-  "akilda": "A. CORONARIA DEXTRA|**Başlangıç**: aortun **sağ sinus aorta**'sından (sağ kapakçığında) · **Seyir**: **truncus pulmonalis ile auricula dextra arasında**, sulcus coronarius içinde sağa doğru → **sulcus interventricularis posterior** → **r. interventricularis posterior (PDA)** olarak kalbin tepesine kadar · **Dalları**: r. marginalis dexter, r. nodi sinoatrialis, rr. atriales, r. nodi atrioventricularis, r. coni arteriosi",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra'nın dalları arasında hangisi yer alır?",
+  "stem": "Sağ koroner arterin sulcus interventricularis posterior'da kalbin tepesine uzanan devamı hangisidir?",
   "o": [
    "R. circumflexus",
    "R. interventricularis anterior",
-   "R. marginalis sinister",
    "R. marginalis dexter",
-   "R. atrialis intermedius"
+   "R. interventricularis posterior",
+   "R. coni arteriosi"
   ],
+  "why": "Sulcus interventricularis posterior'un üst ucuna gelir ve r. interventricularis posterior olarak kalbin tepesine uzanır.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Dalları: r.marginalis dexter, r.nodi sinoatrialis, rr.atriales, r. nodi atrioventricularis, r.coni arteriosi.**",
-  "p": 151,
-  "hl": "r.marginalis dexter",
   "x": {
-   "A": "Circumflexus sol koronerin dalıdır",
-   "B": "Marginalis dexter sağındır",
-   "C": "Marginalis sinister sol koronerin dalıdır",
-   "E": "LAD sol koronerin dalıdır"
-  },
-  "akilda": "A. CORONARIA DEXTRA|**Başlangıç**: aortun **sağ sinus aorta**'sından (sağ kapakçığında) · **Seyir**: **truncus pulmonalis ile auricula dextra arasında**, sulcus coronarius içinde sağa doğru → **sulcus interventricularis posterior** → **r. interventricularis posterior (PDA)** olarak kalbin tepesine kadar · **Dalları**: r. marginalis dexter, r. nodi sinoatrialis, rr. atriales, r. nodi atrioventricularis, r. coni arteriosi",
-  "deck": "k1_an_kalp3"
+   "A": "Sol koroner arterin sulcus coronarius'taki dalıdır.",
+   "B": "Sol koroner arterin dalıdır, ön olukta seyreder.",
+   "C": "Kalbin sağ kenarında aşağı uzanır.",
+   "E": "Sağ koroner arterin ilk dalıdır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre nodus sinuatrialis'i a. coronaria dextra yüzde kaç oranında besler?",
-  "o": [
-   "%80",
-   "%100",
-   "%20",
-   "%60",
-   "%40"
-  ],
-  "a": "D",
+  "deck": "k1_an_kalp3",
+  "p": 104,
+  "hl": "A. coronaria dextra’nın başlangıcından ayrılır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**A. coronaria dextra'nın beslediği alanlar: Nodus sinuatrialis (%60).**",
-  "p": 152,
-  "hl": "Nodus sinuatrialis",
-  "x": {
-   "A": "%40 sol koronere aittir",
-   "B": "%80 AV düğüm içindir",
-   "C": "Slaytta %60 verilir",
-   "E": "%60'tır"
-  },
-  "akilda": "A. CORONARIA DEXTRA'nın BESLEDİĞİ ALANLAR|**Atrium dextrum** · **ventriculus dexter'in büyük bölümü** · ventriculus sinister'in **bir kısmı** · septum interventriculare'nin **bir kısmı** · **nodus sinuatrialis (%60)** · **nodus atrioventricularis (%80)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus atrioventricularis'i a. coronaria dextra yüzde kaç oranında besler?",
+  "stem": "Sağ koroner arterin ilk (başlangıcından ayrılan) dalı hangisidir?",
   "o": [
-   "%100",
-   "%60",
-   "%80",
-   "%40",
-   "%20"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria dextra'nın beslediği alanlar: Nodus atrioventricularis (%80).**",
-  "p": 152,
-  "hl": "Nodus atrioventricularis",
-  "x": {
-   "A": "Slaytta %80 verilir",
-   "B": "%80'dir",
-   "D": "%60 SA düğüm içindir",
-   "E": "Slaytta %80 verilir"
-  },
-  "akilda": "A. CORONARIA DEXTRA'nın BESLEDİĞİ ALANLAR|**Atrium dextrum** · **ventriculus dexter'in büyük bölümü** · ventriculus sinister'in **bir kısmı** · septum interventriculare'nin **bir kısmı** · **nodus sinuatrialis (%60)** · **nodus atrioventricularis (%80)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra ventriküllerin hangi bölümlerini besler?",
-  "o": [
-   "Yalnızca ventriculus dexter'in tamamını",
-   "Ventriculus sinister'in büyük bölümünü ve ventriculus dexter'in bir kısmını",
-   "Her iki ventrikülün yalnızca apeks bölgesini",
-   "Yalnızca ventriculus sinister'in tamamını",
-   "Ventriculus dexter'in büyük bölümünü ve ventriculus sinister'in bir kısmını"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria dextra'nın beslediği alanlar: Ventriculus dexterin büyük bölümü, Ventriculus sinister'in bir kısmı.**",
-  "p": 152,
-  "hl": "Ventriculus dexterin büyük",
-  "x": {
-   "A": "Bu sol koronerin alanıdır",
-   "B": "Sağın büyük bölümüdür",
-   "C": "Sol ventrikülün de bir kısmını besler",
-   "D": "Sağın büyük bölümünü besler"
-  },
-  "akilda": "A. CORONARIA DEXTRA'nın BESLEDİĞİ ALANLAR|**Atrium dextrum** · **ventriculus dexter'in büyük bölümü** · ventriculus sinister'in **bir kısmı** · septum interventriculare'nin **bir kısmı** · **nodus sinuatrialis (%60)** · **nodus atrioventricularis (%80)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria dextra hangi atriumu besler?",
-  "o": [
-   "Atrium dextrum",
-   "Yalnızca auricula sinistra'yı",
-   "Her iki atriumu da",
-   "Atrium sinistrum",
-   "Hiçbir atriumu beslemez"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria dextra'nın beslediği alanlar: Atrium dextrum.**",
-  "p": 152,
-  "hl": "Atrium dextrum",
-  "x": {
-   "B": "Yalnız sağı besler",
-   "C": "Sol atrium sol koronerin alanıdır",
-   "D": "Sağ atriumdur",
-   "E": "Sağ atriumu besler"
-  },
-  "akilda": "A. CORONARIA DEXTRA'nın BESLEDİĞİ ALANLAR|**Atrium dextrum** · **ventriculus dexter'in büyük bölümü** · ventriculus sinister'in **bir kısmı** · septum interventriculare'nin **bir kısmı** · **nodus sinuatrialis (%60)** · **nodus atrioventricularis (%80)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria sinistra'nın a. coronaria dextra ile karşılaştırılması nasıldır?",
-  "o": [
-   "Sağ koroner arterin bir dalıdır",
-   "Sağ koroner arterden daha büyüktür",
-   "Sağ koroner arter ile aynı büyüklüktedir",
-   "Sağ koroner arterden sonra doğar ve onun yarısı kadardır",
-   "Sağ koroner arterden daha küçüktür"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria sinistra: Aortun başlangıç kısmından doğar ve sağ koroner arterden daha büyüktür.**",
-  "p": 153,
-  "hl": "sağ",
-  "x": {
-   "A": "Aynı değildir",
-   "C": "Tersidir",
-   "D": "Dalı değildir",
-   "E": "Daha büyüktür"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria sinistra nerede biraz ilerleyerek iki ana dala ayrılır?",
-  "o": [
-   "V. cava superior'un önünde",
-   "Auricula sinistra'nın altında",
-   "Auricula dextra'nın altında",
-   "Sinus coronarius'un içinde",
-   "Truncus pulmonalis'in arkasında"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Auricula sinistra'nın altında biraz ilerler ve iki ana dala ayrılır.**",
-  "p": 153,
-  "hl": "Auricula sinistra’nın altında",
-  "x": {
-   "A": "Burası sinus transversus'tur",
-   "C": "Auricula dextra sağ koronerle ilgilidir",
-   "D": "Burası sinus transversus'tur",
-   "E": "Auricula sinistra altıdır"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre r. interventricularis anterior (LAD) nerede ve nereye kadar ilerler?",
-  "o": [
-   "Sulcus interventricularis anterior içerisinde kalbin tepesine kadar",
-   "Sulcus terminalis boyunca crista terminalis'e kadar",
-   "Sulcus interventricularis posterior içerisinde kalbin tepesine kadar",
-   "Sulcus coronarius'un sağ yarısında kalbin tepesine kadar",
-   "Sulcus coronarius'un sol yarısında posterior oluğun başlangıcına kadar"
-  ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**R. interventricularis anterior, sulcus interventricularis anterior içerisinde kalbin tepesine kadar ilerler.**",
-  "p": 153,
-  "hl": "R. interventricularis anterior, sulcus",
-  "x": {
-   "B": "Burası sağ koronerin yoludur",
-   "C": "Ön olukta tepeye kadardır",
-   "D": "Burası r. circumflexus'un yoludur",
-   "E": "Arka olukta PDA ilerler"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre r. circumflexus nerede ve nereye kadar uzanır?",
-  "o": [
-   "Sulcus terminalis boyunca v. cava inferior'a kadar",
-   "Sulcus interventricularis anterior içinde kalbin tepesine kadar",
-   "Sulcus interventricularis posterior içinde kalbin tepesine kadar",
-   "Sulcus coronarius'un sol yarısında, sulcus interventricularis posterior'un başlangıcına kadar",
-   "Sulcus coronarius'un sağ yarısında, sulcus interventricularis posterior'un başlangıcına kadar"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**R. circumflexus, sulcus coranarius'un sol yarısında sulcus interventricularis posterior'un başlangıcına kadar uzanır.**",
-  "p": 153,
-  "hl": "R. circumflexus, sulcus",
-  "x": {
-   "A": "Burası PDA'nın yoludur",
-   "B": "Sağ yarı sağ koronerindir",
-   "C": "Burası LAD'nin yoludur",
-   "E": "Sol yarıdadır"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre r. interventricularis anterior (LAD)'un dalları hangileridir?",
-  "o": [
-   "R. nodi atrioventricularis, r. coni arteriosi, r. posterior ventriculi sinistri",
-   "R. sinuatrialis, r. circumflexus, r. interventricularis posterior",
-   "R. coni arteriosi, r. lateralis (diagonal dal), rr. interventricularis septales",
-   "Rr. atrioventriculares, r. marginalis sinister, r. atrialis intermedius",
-   "R. marginalis dexter, r. nodi sinoatrialis, rr. atriales"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**r. interventricularis anterior (LAD) dalları: r.coni arteriosi, r.lateralis (diagonal dal), rr.interventricularis septales.**",
-  "p": 154,
-  "hl": "r.lateralis",
-  "x": {
-   "A": "Bunlar karışık verilmiştir",
-   "B": "Bunlar r. circumflexus dallarıdır",
-   "D": "Bunlar LAD dallarıdır",
-   "E": "Bunlar sağ koroner dallarıdır"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre r. circumflexus'un dalları arasında hangisi yer alır?",
-  "o": [
-   "R. marginalis dexter",
-   "Rr. interventricularis septales",
    "R. nodi atrioventricularis",
-   "R. lateralis (diagonal dal)",
-   "R. marginalis sinister"
+   "R. coni arteriosi",
+   "R. interventricularis posterior",
+   "R. marginalis dexter",
+   "R. nodi sinuatrialis"
   ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**r. circumflexus dalları: rr.atrioventriculares, r.marginalis sinister, r.atrialis intermedius, r.posterior ventriculi sinistri, r.sinuatrialis.**",
-  "p": 154,
-  "hl": "r.marginalis sinister",
+  "why": "R. coni arteriosi (konus arteri), a. coronaria dextra'nın başlangıcından ayrılır.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "B",
   "x": {
-   "A": "Marginalis dexter sağ koronerin dalıdır",
-   "B": "Bu LAD'nin dalıdır",
-   "C": "Bu LAD'nin dalıdır",
-   "D": "Marginalis sinister soldur"
-  },
-  "akilda": "A. CORONARIA SINISTRA|Aortun **başlangıç** kısmından doğar, sağ koroner arterden **daha büyük** · **auricula sinistra'nın altında** biraz ilerler, **iki ana dala** ayrılır: **r. interventricularis anterior (LAD)** → sulcus interventricularis anterior içinde kalbin **tepesine** kadar · **r. circumflexus** → sulcus coronarius'un **sol yarısında**, sulcus interventricularis posterior'un **başlangıcına** kadar",
-  "deck": "k1_an_kalp3"
+   "A": "PDA'dan ayrılan septal dallardan gelir.",
+   "C": "Arterin son bölümündeki daldır.",
+   "D": "Kalbin sağ kenarında, daha sonra ayrılır.",
+   "E": "Çoğunlukla ikinci daldır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbin ileti sisteminden AV demet ve His demetini hangi arter besler?",
+  "deck": "k1_an_kalp3",
+  "p": 104,
+  "hl": "«Vieusens halkası» adı verilen anastomozu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Vieusens halkasını hangi dallar oluşturur?",
+  "o": [
+   "R. circumflexus ve r. marginalis dexter",
+   "R. atrialis anastomoticus ve r. coni arteriosi",
+   "Sağ ve sol koronerin r. coni arteriosi dalları",
+   "R. interventricularis anterior ve posterior",
+   "Sağ ve sol r. nodi sinuatrialis"
+  ],
+  "why": "R. coni arteriosi, a. coronaria sinistra'dan gelen aynı isimli dal ile Vieusens halkasını yapar.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "C",
+  "x": {
+   "A": "Bu dalların böyle bir halkası tarif edilmez.",
+   "B": "İlki Kugel arteridir.",
+   "D": "İncisura apicis cordis'te anastomoz yaparlar.",
+   "E": "Düğümü besleyen dallardır, halka yapmaz."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 105,
+  "hl": "a. coronaria dextra’dan ayrılan ikinci daldır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "R. nodi sinuatrialis çoğu insanda hangi arterden ayrılır?",
   "o": [
    "A. coronaria dextra",
-   "A. coronaria sinistra",
-   "A. pericardiacophrenica",
-   "A. musculophrenica",
-   "A. phrenica superior"
+   "R. interventricularis posterior",
+   "R. circumflexus",
+   "R. interventricularis anterior",
+   "A. thoracica interna"
   ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria sinistra'nın beslediği alanlar: AV demet ve his demeti (kalbin ileti sistemi).**",
-  "p": 155,
-  "hl": "AV demet ve his",
-  "x": {
-   "A": "Sol koronerdir",
-   "C": "Sağ koroner AV düğümü %80 besler",
-   "D": "Bu pericardium'u besler",
-   "E": "Bu pericardium'u besler"
-  },
-  "akilda": "A. CORONARIA SINISTRA'nın BESLEDİĞİ ALANLAR|**Atrium sinistrum** · **ventriculus sinister'in büyük bölümü** · ventriculus dexter'in **bir kısmı** · **AV demet ve His demeti** (kalbin ileti sistemi) · **nodus sinuatrialis (%40)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre nodus sinuatrialis'i a. coronaria sinistra yüzde kaç oranında besler?",
-  "o": [
-   "%80",
-   "%20",
-   "%40",
-   "%100",
-   "%60"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria sinistra'nın beslediği alanlar: Nodus sinuatrialis (%40).**",
-  "p": 155,
-  "hl": "Nodus sinuatrialis",
-  "x": {
-   "A": "%60 sağ koronere aittir",
-   "B": "%80 AV düğüm ve sağ koronerdir",
-   "D": "Slaytta %40 verilir",
-   "E": "%40'tır"
-  },
-  "akilda": "A. CORONARIA SINISTRA'nın BESLEDİĞİ ALANLAR|**Atrium sinistrum** · **ventriculus sinister'in büyük bölümü** · ventriculus dexter'in **bir kısmı** · **AV demet ve His demeti** (kalbin ileti sistemi) · **nodus sinuatrialis (%40)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre a. coronaria sinistra ventriküllerin hangi bölümlerini besler?",
-  "o": [
-   "Ventriculus sinister'in büyük bölümünü ve ventriculus dexter'in bir kısmını",
-   "Her iki ventrikülün yalnızca taban bölgesini",
-   "Yalnızca ventriculus dexter'in tamamını",
-   "Ventriculus dexter'in büyük bölümünü ve ventriculus sinister'in bir kısmını",
-   "Yalnızca ventriculus sinister'in tamamını"
-  ],
+  "why": "Büyük çoğunlukla r. coni arteriosi'den sonra a. coronaria dextra'dan ayrılan ikinci daldır.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria sinistra'nın beslediği alanlar: Ventriculus sinisterin büyük bölümü, Ventriculus dexter'in bir kısmı.**",
-  "p": 155,
-  "hl": "Ventriculus sinisterin büyük",
   "x": {
-   "B": "Sağ ventrikülün de bir kısmını besler",
-   "C": "Solun büyük bölümünü besler",
-   "D": "Solun büyük bölümüdür",
-   "E": "Bu sağ koronerin alanıdır"
-  },
-  "akilda": "A. CORONARIA SINISTRA'nın BESLEDİĞİ ALANLAR|**Atrium sinistrum** · **ventriculus sinister'in büyük bölümü** · ventriculus dexter'in **bir kısmı** · **AV demet ve His demeti** (kalbin ileti sistemi) · **nodus sinuatrialis (%40)**",
-  "deck": "k1_an_kalp3"
+   "B": "AV düğümün dalıyla ilişkilidir.",
+   "C": "Olguların azında (%35) kaynak burasıdır.",
+   "D": "Septumun önünü besler, SA düğüme dal vermez.",
+   "E": "Kalbi değil parietal pericardium'u besler."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre a. coronaria sinistra hangi atriumu besler?",
+  "deck": "k1_an_kalp3",
+  "p": 106,
+  "hl": "septum interventriculare’nin alt bölümünü besler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "R. marginalis dexter ile ilgili hangisi doğrudur?",
   "o": [
-   "Yalnızca auricula dextra'yı",
-   "Her iki atriumu da",
+   "Nodus sinoatrialis'i besler",
+   "A. coronaria sinistra'nın dalıdır",
+   "Sulcus interventricularis anterior'da seyreder",
+   "Sol ventrikülün yan duvarını besler",
+   "Sağ ventrikülün ön duvarını besler"
+  ],
+  "why": "R. marginalis dexter kalbin sağ kenarında aşağı uzanır, sağ ventrikülün ön duvarını besler.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "E",
+  "x": {
+   "A": "Bu düğümü r. nodi sinuatrialis besler.",
+   "B": "A. coronaria dextra'nın dalıdır.",
+   "C": "Bu olukta LAD seyreder.",
+   "D": "Sol kenarda r. marginalis sinister seyreder."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 109,
+  "hl": "V. cardiaca media ile birlikte sulcus interventricularis posterior",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sulcus interventricularis posterior'da birlikte seyreden arter ve ven hangileridir?",
+  "o": [
+   "R. marginalis dexter – v. obliqua atrii sinistri",
+   "A. coronaria dextra – v. cardiaca parva",
+   "R. circumflexus – v. cardiaca media",
+   "R. interventricularis posterior – v. cardiaca media",
+   "R. interventricularis anterior – v. cardiaca magna"
+  ],
+  "why": "A. interventricularis posterior, v. cardiaca media ile birlikte sulcus interventricularis posterior'da seyreder.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "D",
+  "x": {
+   "A": "İkisi farklı taraflardadır.",
+   "B": "Sulcus coronarius'ta birlikte seyrederler.",
+   "C": "R. circumflexus'a v. cardiaca magna eşlik eder.",
+   "E": "Ön olukta birlikte seyrederler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 109,
+  "hl": "Incisura apicis cordis’te r. interventricularis anterior ile",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ön ve arka interventriküler dalların birbiriyle anastomoz yaptığı yer hangisidir?",
+  "o": [
+   "Incisura apicis cordis",
+   "Sulcus terminalis",
+   "Bulbus aortae",
+   "Conus arteriosus",
+   "Sulcus coronarius"
+  ],
+  "why": "Incisura apicis cordis'te r. interventricularis anterior ile anastomoz yapar.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "A",
+  "x": {
+   "B": "Sağ atriumun dış yüzündedir.",
+   "C": "Koronerlerin çıktığı yerdir.",
+   "D": "Vieusens halkasının bulunduğu bölgedir.",
+   "E": "R. circumflexus ve a. coronaria dextra'nın seyrettiği oluktur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 110,
+  "hl": "nodus atrioventricularis’i besler (r. nodi atrioventricularis)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Nodus atrioventricularis'i besleyen dal çoğunlukla hangi damardan ayrılan septal arterlerin en büyüğüdür?",
+  "o": [
+   "R. interventricularis anterior",
+   "R. interventricularis posterior",
+   "R. marginalis sinister",
+   "R. coni arteriosi",
+   "R. marginalis dexter"
+  ],
+  "why": "PDA'dan ayrılan septal arterlerin en büyüğü (genellikle birincisi) nodus atrioventricularis'i besler.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "B",
+  "x": {
+   "A": "Septumun ön bölümünü besler.",
+   "C": "Kalbin sol kenarında seyreder.",
+   "D": "Conus arteriosus'u besler.",
+   "E": "Sağ ventrikül duvarını besler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 114,
+  "hl": "Nodus sinuatrialis (%60)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria dextra'nın SA ve AV düğümleri besleme oranları hangisinde sırasıyla verilmiştir?",
+  "o": [
+   "%40 – %20",
+   "%100 – %100",
+   "%60 – %80",
+   "%80 – %60",
+   "%60 – %20"
+  ],
+  "why": "Nodus sinuatrialis %60, nodus atrioventricularis %80 oranında a. coronaria dextra'dan beslenir.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "C",
+  "x": {
+   "A": "Sol koroner arterin payına uyar.",
+   "B": "Her iki düğüm de bazen sol koronerden dal alır.",
+   "D": "Oranlar yer değiştirmiştir.",
+   "E": "AV düğümün çoğu da sağ koronerden beslenir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 114,
+  "hl": "A. coronaria dextra’nın beslediği alanlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria dextra'nın başlıca beslenme alanında yer almayan bölüm hangisidir?",
+  "o": [
+   "Septum interventriculare'nin bir kısmı",
+   "Ventriculus sinister'in bir kısmı",
    "Atrium dextrum",
-   "Hiçbir atriumu beslemez",
-   "Atrium sinistrum"
+   "Ventriculus dexter'in büyük bölümü",
+   "Septumun 2/3 ön parçası"
   ],
+  "why": "Septumun 2/3 ön parçasını a. coronaria sinistra besler.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**A. coronaria sinistra'nın beslediği alanlar: Atrium sinistrum.**",
-  "p": 155,
-  "hl": "Atrium sinistrum",
   "x": {
-   "A": "Yalnız solu besler",
-   "B": "Sağ atrium sağ koronerin alanıdır",
-   "C": "Sol atriumdur",
-   "D": "Sol atriumu besler"
-  },
-  "akilda": "A. CORONARIA SINISTRA'nın BESLEDİĞİ ALANLAR|**Atrium sinistrum** · **ventriculus sinister'in büyük bölümü** · ventriculus dexter'in **bir kısmı** · **AV demet ve His demeti** (kalbin ileti sistemi) · **nodus sinuatrialis (%40)**",
-  "deck": "k1_an_kalp3"
+   "A": "Septumun arka-alt bölümünü besler.",
+   "B": "Arka-alt duvarın bir kısmına dal verir.",
+   "C": "Sağ koroner arter besler.",
+   "D": "Sağ koroner arterin ana alanıdır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre koroner anjiografide nereden ve hangi damarla girilir?",
-  "o": [
-   "Boyundan a. carotis communis ile",
-   "Göğüsten a. thoracica interna ile",
-   "Kasıktan v. femoralis ile",
-   "Kasıktan a. femoralis ile",
-   "Kolddan a. brachialis ile"
-  ],
-  "a": "D",
+  "deck": "k1_an_kalp3",
+  "p": 110,
+  "hl": "Bu arterden ayrılan septal arterlerin",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Koroner anjiografi: Kasıktan a. femoralis ile katater ile girilir.**",
-  "p": 158,
-  "hl": "Kasıktan a. femoralis",
-  "x": {
-   "A": "Slaytta kasık denir",
-   "B": "Slaytta kasık denir",
-   "C": "A. femoralis'tir",
-   "E": "Arter kullanılır"
-  },
-  "akilda": "KORONER ANJİOGRAFİ|**Giriş**: **kasıktan a. femoralis** ile katater · **Yöntem**: floroskopik yöntemlerle katater koroner arterlere geldiğinde **radyoopak madde enjeksiyonu** ile koroner arterler **arteriogram** şeklinde gösterilir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre koroner anjiografide katater koroner arterlere geldiğinde ne yapılır?",
+  "stem": "A. coronaria dextra tıkanan bir hastada AV düğüm işlevinin bozulması beklenir. Bunun anatomik nedeni hangisidir?",
   "o": [
-   "Koroner arterlere kataterden doğrudan kan nakli yapılır",
-   "Perikard boşluğundaki sıvı iğne ile çekilerek dışarı çıkarılır",
-   "Ultrasonografik dalgalarla kalbin pozisyon ve hareketleri görüntülenir",
-   "Radyoopak madde enjeksiyonu ile koroner arterler arteriogram şeklinde gösterilir",
-   "Kalbin iletim sistemi katater ucundaki elektrotla uyarılır"
+   "AV düğümün %80 sağ koronerden beslenmesi",
+   "AV düğümün v. cardiaca media'ya boşalması",
+   "AV düğümün r. circumflexus üzerinde yer alması",
+   "AV düğümün sinus valsalvae içinde bulunması",
+   "AV düğümün yalnız sol koronerden beslenmesi"
   ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Folorskopik yöntemler ile katater koroner arterlere geldiğinde radyoopak madde enjeksiyonu ile koroner arterler arteriogram şeklinde gösterilir.**",
-  "p": 158,
-  "hl": "radyoopak",
-  "x": {
-   "A": "Bu perikardiyosentezdir",
-   "B": "Bu ekokardiyografidir",
-   "C": "Radyoopak madde verilir",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KORONER ANJİOGRAFİ|**Giriş**: **kasıktan a. femoralis** ile katater · **Yöntem**: floroskopik yöntemlerle katater koroner arterlere geldiğinde **radyoopak madde enjeksiyonu** ile koroner arterler **arteriogram** şeklinde gösterilir",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre myokard enfarktüsü (MI) nedir?",
-  "o": [
-   "Kalp kapakçıklarının kapanamaması sonucu gelişen klinik durumdur",
-   "Septum interatriale'de açıklık kalması sonucu gelişen klinik durumdur",
-   "Kalbin iletim sisteminin bozulması sonucu gelişen klinik durumdur",
-   "Perikard boşluğunda sıvı birikmesi sonucu gelişen klinik durumdur",
-   "Kalpte damarların tıkanması sonucu gelişen klinik durumdur"
-  ],
-  "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp krizi (myokard enfarktüsü: MI): Kalpta damarların tıkanması sonucu gelişen klinik duruma MI (myokard enfarktüsü) denir.**",
-  "p": 160,
-  "hl": "damarların tıkanması",
-  "x": {
-   "A": "Bu perikardiyal efüzyondur",
-   "B": "Slaytta yoktur",
-   "C": "Bu kapak hastalığıdır",
-   "D": "Damar tıkanmasıdır"
-  },
-  "akilda": "MYOKARD ENFARKTÜSÜ (MI)|**Tanım**: kalpte damarların **tıkanması** sonucu gelişen klinik durum · **Ağrı yeri**: **sternumun arkasında**, **sol pektoral bölgede**, **sol omuzda**, **sol kolun iç kısmında**; nadiren sağ tarafta · kalp **dokunmaya, sıcağa ve soğuğa duyarlı değildir** · **İskemide** metabolik artıkların birikmesi kalp kasındaki **ağrı reseptörlerini** uyarır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre myokard enfarktüsünde kalp ağrısı nerelerde hissedilir?",
-  "o": [
-   "Sol omuzda, sol skapula üzerinde, ensede ve sol çene kenarında",
-   "Sternumun arkasında, sol pektoral bölgede, sol omuzda ve sol kolun iç kısmında",
-   "Sırtta, skapulalar arasında, bel bölgesinde ve her iki kalçada",
-   "Sternumun arkasında, epigastriumda, göbek çevresinde ve her iki kasıkta",
-   "Sağ pektoral bölgede, sağ omuzda, sağ kolun dış kısmında ve boyunda"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp ağrısı sternumun arkasında sol pektoral bölgede, sol omuzda ve sol kolun iç kısmında hissedilir.**",
-  "p": 160,
-  "hl": "sol pektoral bölgede",
-  "x": {
-   "A": "Sternum arkası da vardır",
-   "C": "Sol taraftadır",
-   "D": "Bu dört yerdir",
-   "E": "Diğer yerler de vardır"
-  },
-  "akilda": "MYOKARD ENFARKTÜSÜ (MI)|**Tanım**: kalpte damarların **tıkanması** sonucu gelişen klinik durum · **Ağrı yeri**: **sternumun arkasında**, **sol pektoral bölgede**, **sol omuzda**, **sol kolun iç kısmında**; nadiren sağ tarafta · kalp **dokunmaya, sıcağa ve soğuğa duyarlı değildir** · **İskemide** metabolik artıkların birikmesi kalp kasındaki **ağrı reseptörlerini** uyarır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre myokard enfarktüsünde sağ tarafta ağrı görülmesi için hangisi doğrudur?",
-  "o": [
-   "Sağ tarafta hiçbir zaman ağrı görülmez",
-   "Sağ tarafta ağrı yalnızca kadınlarda görülür",
-   "Nadir de olsa sağ tarafta da ağrı görülebilir",
-   "Ağrı en sık sağ tarafta görülür",
-   "Ağrı yalnızca sağ omuzda görülür"
-  ],
-  "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Nadirde olsa sağ taraftada ağrı görülebilir.**",
-  "p": 160,
-  "hl": "Nadirde olsa",
-  "x": {
-   "A": "Nadiren görülebilir",
-   "B": "Slaytta yoktur",
-   "D": "Görülebilir",
-   "E": "En sık sol taraftadır"
-  },
-  "akilda": "MYOKARD ENFARKTÜSÜ (MI)|**Tanım**: kalpte damarların **tıkanması** sonucu gelişen klinik durum · **Ağrı yeri**: **sternumun arkasında**, **sol pektoral bölgede**, **sol omuzda**, **sol kolun iç kısmında**; nadiren sağ tarafta · kalp **dokunmaya, sıcağa ve soğuğa duyarlı değildir** · **İskemide** metabolik artıkların birikmesi kalp kasındaki **ağrı reseptörlerini** uyarır",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalp hangi uyaranlara karşı duyarlı değildir?",
-  "o": [
-   "Dokunmaya, sıcağa ve soğuğa",
-   "Yalnızca dokunmaya",
-   "Gerilmeye ve basınca",
-   "Yalnızca sıcağa",
-   "İskemiye ve metabolik artıklara"
-  ],
+  "why": "Nodus atrioventricularis %80 oranında a. coronaria dextra'dan (r. nodi atrioventricularis) beslenir.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
   "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalp dokunmaya, sıcağa ve soğuğa karşı duyarlı değildir.**",
-  "p": 160,
-  "hl": "Kalp dokunmaya, sıcağa",
   "x": {
-   "B": "Bu üçüne duyarsızdır",
-   "C": "İskemide ağrı reseptörleri uyarılır",
-   "D": "Sıcak ve soğuğa da duyarsızdır",
-   "E": "Dokunmaya da duyarsızdır"
-  },
-  "akilda": "MYOKARD ENFARKTÜSÜ (MI)|**Tanım**: kalpte damarların **tıkanması** sonucu gelişen klinik durum · **Ağrı yeri**: **sternumun arkasında**, **sol pektoral bölgede**, **sol omuzda**, **sol kolun iç kısmında**; nadiren sağ tarafta · kalp **dokunmaya, sıcağa ve soğuğa duyarlı değildir** · **İskemide** metabolik artıkların birikmesi kalp kasındaki **ağrı reseptörlerini** uyarır",
-  "deck": "k1_an_kalp3"
+   "B": "Beslenmeyi ven değil arter sağlar.",
+   "C": "Düğüm damar üzerinde değil, sağ atriumdadır.",
+   "D": "Düğüm septum interatriale'dedir.",
+   "E": "Sol koronerden beslenme yalnız “bazen” görülür."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre iskemi durumunda kalpte ağrı nasıl oluşur?",
+  "deck": "k1_an_kalp3",
+  "p": 112,
+  "hl": "-",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Şekilde a. coronaria dextra'nın dalı olarak gösterilmeyen hangisidir?",
   "o": [
-   "Perikardın n. phrenicus'tan gelen duyu lifleri gerilme sonucu uyarılır",
-   "Metabolik artıkların birikmesi sonucu kalp kasındaki ağrı reseptörleri uyarılır",
-   "Kalp kasındaki sıcaklık reseptörleri soğuma sonucu doğrudan uyarılır",
-   "Kapakçıkların endokardiyal lifleri kapanma sırasında gerilerek uyarılır",
-   "Koroner arter duvarındaki dokunma reseptörleri kan akımıyla uyarılır"
+   "R. interventricularis posterior",
+   "R. nodi sinuatrialis",
+   "R. circumflexus",
+   "R. coni arteriosi",
+   "R. marginalis dexter"
   ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**İskemi durumunda metobolik artıkların birikmesi sonucu kalp kasında blunan ağrı reseptörleri uyarılır.**",
-  "p": 160,
-  "hl": "metobolik",
+  "why": "R. circumflexus, a. coronaria sinistra'nın iki uç dalından biridir.",
+  "bolum": "A. coronaria dextra",
+  "akilda": "A. coronaria dextra (RCA)|**Sağ sinus**tan çıkar; **conus arteriosus – auricula dextra** arasından **sulcus coronarius**'a · Dallar: **r. coni arteriosi**, **r. nodi sinuatrialis** (2. dal), **r. marginalis dexter**, **r. interventricularis posterior (PDA)** · Besler: sağ atrium, sağ ventrikülün çoğu, **SA %60, AV %80** · **Vieusens halkası**: iki koni dalının anastomozu",
+  "a": "C",
   "x": {
-   "A": "Kalp sıcağa duyarsızdır",
-   "C": "Metabolik artıklar uyarır",
-   "D": "Bu perikard ağrısıdır",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "MYOKARD ENFARKTÜSÜ (MI)|**Tanım**: kalpte damarların **tıkanması** sonucu gelişen klinik durum · **Ağrı yeri**: **sternumun arkasında**, **sol pektoral bölgede**, **sol omuzda**, **sol kolun iç kısmında**; nadiren sağ tarafta · kalp **dokunmaya, sıcağa ve soğuğa duyarlı değildir** · **İskemide** metabolik artıkların birikmesi kalp kasındaki **ağrı reseptörlerini** uyarır",
-  "deck": "k1_an_kalp3"
+   "A": "Şekilde arka oluktaki dalıdır.",
+   "B": "Şekilde SA düğüme giden dalıdır.",
+   "D": "Şekilde sağ koronerin ilk dalıdır.",
+   "E": "Şekilde sağ kenar dalıdır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbin kirli kanını toplayan venlere ne ad verilir?",
+  "deck": "k1_an_kalp3",
+  "p": 115,
+  "hl": "Sağ koroner arterden daha kalındır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria sinistra ile ilgili hangisi doğrudur?",
   "o": [
+   "Conus arteriosus'un önünden geçer",
+   "Sağ sinus aortae'den çıkar",
+   "Uç dalı r. marginalis dexter'dir",
+   "Sağ koroner arterden daha kalındır",
+   "Sağ ventrikülün büyük bölümünü besler"
+  ],
+  "why": "Truncus pulmonalis'in arkasında, sol (ya da arka) sinus aortae'den çıkar; sağ koroner arterden daha kalındır.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "D",
+  "x": {
+   "A": "Truncus pulmonalis'in arkasından çıkar.",
+   "B": "Sol ya da arka sinustan çıkar.",
+   "C": "Bu dal sağ koronerindir.",
+   "E": "Sağ ventrikülün küçük bir bölümünü besler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 116,
+  "hl": "truncus pulmonalis ile auricula sinistra arasından geçip",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria sinistra hangi iki yapı arasından geçip sulcus coronarius'a ulaşır?",
+  "o": [
+   "Conus arteriosus – auricula dextra",
+   "Aorta ascendens – v. cava superior",
+   "Auricula sinistra – sol n. phrenicus",
+   "V. pulmonalis sinistra – oesophagus",
+   "Truncus pulmonalis – auricula sinistra"
+  ],
+  "why": "Truncus pulmonalis ile auricula sinistra arasından geçip sulcus coronarius'ta iki uç dalına ayrılır.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "E",
+  "x": {
+   "A": "Sağ koroner arterin yoludur.",
+   "B": "Sinus transversus'un komşularıdır.",
+   "C": "Kalbin sol yan komşuluğudur.",
+   "D": "Sinus obliquus tarafındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 116,
+  "hl": "sulcus coronarius’ta iki uç dalına ayrılır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria sinistra'nın iki uç dalı hangileridir?",
+  "o": [
+   "R. interventricularis posterior ve r. marginalis dexter",
+   "R. interventricularis anterior ve r. circumflexus",
+   "R. circumflexus ve r. coni arteriosi",
+   "R. interventricularis anterior ve posterior",
+   "R. marginalis sinister ve r. nodi sinuatrialis"
+  ],
+  "why": "LCA, sulcus coronarius'ta LAD ve r. circumflexus'a ayrılır.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "B",
+  "x": {
+   "A": "İkisi de sağ koronerin dalıdır.",
+   "C": "R. coni arteriosi uç dal değildir.",
+   "D": "Posterior sağ koronerden gelir.",
+   "E": "Bunlar r. circumflexus'un dallarıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 117,
+  "hl": "v. cardiaca magna ile birlikte sulcus interventricularis anterior",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "LAD hangi olukta ve hangi venle birlikte seyreder?",
+  "o": [
+   "Sulcus interventricularis posterior – v. cardiaca media",
+   "Sulcus interventricularis anterior – v. cardiaca magna",
+   "Sulcus interventricularis anterior – v. cardiaca media",
+   "Sulcus coronarius – v. cardiaca parva",
+   "Sulcus terminalis – v. obliqua atrii sinistri"
+  ],
+  "why": "R. interventricularis anterior, v. cardiaca magna ile birlikte sulcus interventricularis anterior'da seyreder.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "B",
+  "x": {
+   "A": "PDA'nın seyridir.",
+   "C": "Oluk doğru, ven yanlıştır.",
+   "D": "Sağ koroner arterin seyridir.",
+   "E": "Bu oluk sağ atriumdadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 117,
+  "hl": "Septum interventriculare’nin ön bölümünü besler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "LAD tıkanan bir hastada öncelikle hangi bölge iskemiye uğrar?",
+  "o": [
+   "Septum interventriculare'nin alt bölümü",
+   "Sağ ventrikülün ön duvarının büyük bölümü",
+   "Atrium dextrum",
+   "Septum interventriculare'nin ön bölümü",
+   "Nodus atrioventricularis"
+  ],
+  "why": "LAD, septum interventriculare'nin ön bölümünü besler.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "D",
+  "x": {
+   "A": "Sağ koronerin dallarınca beslenir.",
+   "B": "R. marginalis dexter besler.",
+   "C": "Rr. atriales (sağ koroner) besler.",
+   "E": "Çoğunlukla PDA'dan beslenir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 118,
+  "hl": "rr. laterales (rr. diagonales)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Rr. diagonales (laterales) hangi arterin dallarıdır?",
+  "o": [
+   "R. interventricularis anterior",
+   "R. circumflexus",
+   "R. interventricularis posterior",
+   "A. coronaria dextra (doğrudan)",
+   "R. marginalis dexter"
+  ],
+  "why": "LAD'nin dalları: r. coni arteriosi, rr. laterales (rr. diagonales), rr. interventriculares septales.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "A",
+  "x": {
+   "B": "R. marginalis sinister ve atrial dalları verir.",
+   "C": "Septal dallar ve r. nodi atrioventricularis'i verir.",
+   "D": "Diagonal dallar sol koroner sistemindedir.",
+   "E": "Sağ ventrikül marjinal dallarını verir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 119,
+  "hl": "r. marginalis sinister (kalbin sol kenarında seyreder)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin sol kenarında seyreden r. marginalis sinister hangi arterden ayrılır?",
+  "o": [
+   "R. interventricularis anterior",
+   "A. coronaria dextra",
+   "R. circumflexus",
+   "R. coni arteriosi",
+   "R. interventricularis posterior"
+  ],
+  "why": "R. circumflexus sulcus coronarius'ta sola doğru seyreder; önemli dalı r. marginalis sinister'dir.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "C",
+  "x": {
+   "A": "Dalları diagonal ve septal dallardır.",
+   "B": "Sağ kenar dalını (r. marginalis dexter) verir.",
+   "D": "Conus arteriosus'u besler.",
+   "E": "Arka oluktadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 120,
+  "hl": "Kugel’in anastomotik arteri",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kugel'in anastomotik arteri hangisidir?",
+  "o": [
+   "R. atrialis intermedius",
+   "R. nodi sinuatrialis",
+   "R. posterior ventriculi sinistri",
+   "R. coni arteriosi",
+   "R. atrialis anastomoticus"
+  ],
+  "why": "R. atrialis anastomoticus (Kugel'in anastomotik arteri), r. circumflexus'un dalıdır.",
+  "trap": "Vieusens = koni dalları; Kugel = circumflexus'un atrial dalı.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "E",
+  "x": {
+   "A": "R. circumflexus'un ayrı bir dalıdır.",
+   "B": "SA düğümü besleyen daldır.",
+   "C": "Sol ventrikülün arkasına giden daldır.",
+   "D": "Vieusens halkasını oluşturan daldır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 115,
+  "hl": "crus dextrum ile crus sinistrum’u besler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Crus dextrum ve crus sinistrum'u besleyen arter hangisidir?",
+  "o": [
+   "A. coronaria sinistra",
+   "A. musculophrenica",
+   "R. marginalis dexter",
+   "A. coronaria dextra",
+   "R. interventricularis posterior"
+  ],
+  "why": "LCA, interventriküler septumun 2/3 ön parçasını ve crus dextrum ile crus sinistrum'u besler.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "A",
+  "x": {
+   "B": "Parietal pericardium'u besler.",
+   "C": "Sağ ventrikülün ön duvarını besler.",
+   "D": "SA ve AV düğümlerin çoğunu besler, crus'ları değil.",
+   "E": "Septumun arka-alt bölümüne dal verir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 121,
+  "hl": "Nodus sinuatrialis (%40)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria sinistra'nın nodus sinuatrialis'i besleme oranı ne kadardır?",
+  "o": [
+   "%10",
+   "%40",
+   "%60",
+   "%100",
+   "%80"
+  ],
+  "why": "A. coronaria sinistra nodus sinuatrialis'in %40'ını besler.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "B",
+  "x": {
+   "A": "Verilen oranın dörtte biridir.",
+   "C": "Sağ koroner arterin SA düğümdeki payıdır.",
+   "D": "SA düğümün çoğu sağ koronerden beslenir.",
+   "E": "Sağ koroner arterin AV düğümdeki payıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 121,
+  "hl": "A. coronaria sinistra’nın beslediği alanlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. coronaria sinistra'nın besledikleri ile ilgili,\nI. Atrium sinistrum\nII. Sol ventrikülün büyük bölümü\nIII. Nodus atrioventricularis'in %80'i\nIV. Sağ ventrikülün bir kısmı\nhangileri doğrudur?",
+  "o": [
+   "I ve II",
+   "II ve III",
+   "I, II ve III",
+   "I, II ve IV",
+   "I, II, III ve IV"
+  ],
+  "why": "Nodus atrioventricularis %80 oranında a. coronaria dextra'dan beslenir.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "D",
+  "x": {
+   "A": "IV de doğrudur.",
+   "B": "III yanlıştır; AV düğümün %80'i sağ koronerdendir.",
+   "C": "III yanlıştır.",
+   "E": "III yanlış olduğu için dördü birden seçilemez."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 101,
+  "hl": "A. coronaria sinistra",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Koroner dal – ana arter eşleştirmelerinden hangisi yanlıştır?",
+  "o": [
+   "R. marginalis dexter – a. coronaria dextra",
+   "R. circumflexus – a. coronaria sinistra",
+   "R. marginalis sinister – r. circumflexus",
+   "R. interventricularis posterior – a. coronaria sinistra",
+   "R. interventricularis anterior – a. coronaria sinistra"
+  ],
+  "why": "R. interventricularis posterior (PDA) sağ koroner arterden ayrılır.",
+  "bolum": "A. coronaria sinistra",
+  "akilda": "A. coronaria sinistra (LCA)|**Daha kalın**; **sol (ya da arka) sinus**; **truncus pulmonalis – auricula sinistra** arasından geçer · 2 uç dal: **r. interventricularis anterior (LAD)** + **r. circumflexus** · Besler: sol atrium, sol ventrikülün çoğu, **septumun 2/3 önü**, **crus dextrum + sinistrum**, **SA %40** · LAD + **v. cardiaca magna**; Cx → **r. marginalis sinister**, **Kugel arteri**",
+  "a": "D",
+  "x": {
+   "A": "Doğru: sağ kenar dalıdır.",
+   "B": "Doğru: sol koronerin uç dalıdır.",
+   "C": "Doğru: sol kenar dalıdır.",
+   "E": "Doğru: LAD'dir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 123,
+  "hl": "Sulcus coronarius’un arka bölümünde, sol atriyum ile sol",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sinus coronarius nerede ve hangi yönde seyreder?",
+  "o": [
+   "Sulcus coronarius'un ön bölümü, sağdan sola",
+   "Sulcus coronarius'un arka bölümü, sağdan sola",
+   "Sulcus coronarius'un arka bölümü, soldan sağa",
+   "Sulcus interventricularis anterior, aşağıdan yukarı",
+   "Sulcus interventricularis posterior, aşağıdan yukarı"
+  ],
+  "why": "Sulcus coronarius'un arka bölümünde, sol atrium ile sol ventrikül arasında, soldan sağa seyreder.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "C",
+  "x": {
+   "A": "Hem yer hem yön yanlıştır.",
+   "B": "Yer doğru, yön terstir; sağ atriuma açılır.",
+   "D": "V. cardiaca magna'nın seyridir.",
+   "E": "V. cardiaca media'nın seyridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 125,
+  "hl": "ostium venae cavae inferioris ile ostium atrioventriculare",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ostium sinus coronarii hangi iki delik arasındadır?",
+  "o": [
+   "Ostium venarum pulmonalium – ostium atrioventriculare sinistrum",
+   "Ostium venae cavae inferioris – fossa ovalis",
+   "Ostium venae cavae superioris – ostium atrioventriculare dextrum",
+   "Ostium venae cavae inferioris – ostium atrioventriculare dextrum",
+   "Ostium trunci pulmonalis – ostium aortae"
+  ],
+  "why": "Ağzı, sağ atriumun arka duvarında ostium venae cavae inferioris ile ostium atrioventriculare dextrum arasındadır.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "D",
+  "x": {
+   "A": "Bu delikler sol atriumdadır.",
+   "B": "Fossa ovalis bir delik değildir.",
+   "C": "Üst değil, alt ana venin deliğine komşudur.",
+   "E": "Ventriküllerin çıkış delikleridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 125,
+  "hl": "Thebesian kapağı",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thebesian kapağı hangi venin ağzındadır?",
+  "o": [
+   "V. cava inferior",
+   "V. cava superior",
+   "V. cardiaca magna",
    "V. pulmonalis",
-   "Sinus coronarius",
-   "V. azygos",
-   "Vv. cardiacae minimae",
-   "V. coronaria"
+   "Sinus coronarius"
   ],
+  "why": "Ostium'da valvula sinus coronarii (Thebesian kapağı) denilen yarımay şeklinde bir kapakçık bulunur.",
+  "trap": "Thebesian KAPAĞI = sinus coronarius ağzı; Thebesian VENLERİ = vv. cardiacae minimae.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
   "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin venleri: Kalbin kirli kanını toplayan venlere v. coronaria denir.**",
-  "p": 161,
-  "hl": "Kalbin kirli kanını toplayan venlere",
   "x": {
-   "A": "Bunlar doğrudan kalp boşluklarına açılır",
-   "B": "V. coronaria'dır",
-   "C": "Bu akciğerden gelen vendir",
-   "D": "Bu venlerin döküldüğü geniş vendir"
-  },
-  "akilda": "KALBİN VENLERİ|Kalbin kirli kanını toplayan venlere **v. coronaria** denir · **Üç büyük ven**: **v. interventricularis anterior (v. cordis magna)** · **v. coronaria dextra (v. cordis parva)** · **v. interventricularis posterior (v. cordis media)**",
-  "deck": "k1_an_kalp3"
+   "A": "Ağzındaki rudimenter kapak ayrı bir yapıdır.",
+   "B": "Ağzında kapak tarif edilmez.",
+   "C": "Sinus coronarius'a açılan vendir.",
+   "D": "Ağızlarında kapakçık bulunmaz."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbin üç büyük veni hangileridir?",
+  "deck": "k1_an_kalp3",
+  "p": 124,
+  "hl": "tüm kalp venleri sinüs coronarius’a açılır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aşağıdaki venlerden hangisi sinus coronarius'a açılmaz?",
   "o": [
-   "V. cava superior, v. cava inferior, sinus coronarius",
-   "V. azygos, v. hemiazygos, v. thoracica interna",
-   "V. pericardiacophrenica, v. musculophrenica, v. marginalis dextra",
-   "V. interventricularis anterior, v. coronaria dextra, v. interventricularis posterior",
-   "Vv. pulmonales, vv. cardiacae minimae, v. obliqua atrii sinistri"
+   "Vv. cardiacae anteriores",
+   "V. cardiaca parva",
+   "V. obliqua atrii sinistri",
+   "V. cardiaca media",
+   "V. cardiaca magna"
   ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu venlerin üç tanesi büyük olup v. interventricularis anterior (v. cordis magna), v. coronaria dextra (v. cordis parva), v. interventricularis posterior (v. cordis media) adını alır.**",
-  "p": 161,
-  "hl": "üç tanesi büyük",
+  "why": "Vv. cardiacae anteriores, vv. cardiacae minimae ve sıklıkla v. marginalis dextra sinus coronarius'a açılmaz.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "A",
   "x": {
-   "A": "Bu üçü büyüktür",
-   "B": "Bunlar sağ atriuma açılan damarlardır",
-   "C": "Bunlar kalbin kendi küçük venleridir",
-   "E": "Bunlar pericardium'un venleridir"
-  },
-  "akilda": "KALBİN VENLERİ|Kalbin kirli kanını toplayan venlere **v. coronaria** denir · **Üç büyük ven**: **v. interventricularis anterior (v. cordis magna)** · **v. coronaria dextra (v. cordis parva)** · **v. interventricularis posterior (v. cordis media)**",
-  "deck": "k1_an_kalp3"
+   "B": "Sinus coronarius'a sağ ucundan açılır (a. coronaria dextra ile seyreder).",
+   "C": "Marshall venidir, sinus coronarius'a açılır.",
+   "D": "Sinus coronarius'a sağ ucundan açılır.",
+   "E": "Sinus coronarius'a sol ucundan açılır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre v. interventricularis anterior'un diğer adı nedir?",
-  "o": [
-   "V. cordis parva",
-   "Sinus coronarius",
-   "V. cordis magna",
-   "V. cordis media",
-   "V. cordis minima"
-  ],
-  "a": "C",
+  "deck": "k1_an_kalp3",
+  "p": 126,
+  "hl": "v. obliqua atrii sinistri (Marshall veni)",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**V. interventricularis anterior (v. cordis magna).**",
-  "p": 161,
-  "hl": "v. cordis magna",
-  "x": {
-   "A": "Parva sağ koroner vendir",
-   "B": "V. cordis magna'dır",
-   "D": "Media arka interventriküler vendir",
-   "E": "Minima en küçük venlerdir"
-  },
-  "akilda": "KALBİN VENLERİ|Kalbin kirli kanını toplayan venlere **v. coronaria** denir · **Üç büyük ven**: **v. interventricularis anterior (v. cordis magna)** · **v. coronaria dextra (v. cordis parva)** · **v. interventricularis posterior (v. cordis media)**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. coronaria dextra'nın diğer adı nedir?",
+  "stem": "Marshall veni hangisidir?",
   "o": [
-   "V. cordis parva",
-   "V. cordis minima",
    "V. marginalis dextra",
-   "V. cordis media",
-   "V. cordis magna"
+   "V. cardiaca parva",
+   "V. cardiaca media",
+   "V. obliqua atrii sinistri",
+   "V. cardiaca magna"
   ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**V. coronaria dextra (v. cordis parva).**",
-  "p": 161,
-  "hl": "v. cordis parva",
+  "why": "V. obliqua atrii sinistri (Marshall veni) sol atriumun arka yüzünde aşağı doğru seyreder.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "D",
   "x": {
-   "B": "Minima en küçük venlerdir",
-   "C": "V. cordis parva'dır",
-   "D": "Media arka interventriküler vendir",
-   "E": "Magna ön interventriküler vendir"
-  },
-  "akilda": "KALBİN VENLERİ|Kalbin kirli kanını toplayan venlere **v. coronaria** denir · **Üç büyük ven**: **v. interventricularis anterior (v. cordis magna)** · **v. coronaria dextra (v. cordis parva)** · **v. interventricularis posterior (v. cordis media)**",
-  "deck": "k1_an_kalp3"
+   "A": "Genellikle doğrudan sağ atriuma açılır.",
+   "B": "V. coronaria dextra adını da alır.",
+   "C": "V. interventricularis posterior adını da alır.",
+   "E": "V. cordis magna ve v. coronaria sinistra adlarını da alır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre v. interventricularis posterior'un diğer adı nedir?",
+  "deck": "k1_an_kalp3",
+  "p": 127,
+  "hl": "en büyük kalp venidir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin en büyük veni (sinus coronarius'a dökülenler içinde) hangisidir?",
   "o": [
-   "Sinus coronarius",
-   "V. cordis parva",
-   "V. cordis media",
-   "V. cordis minima",
-   "V. cordis magna"
+   "V. obliqua atrii sinistri",
+   "V. cardiaca magna",
+   "V. ventriculi sinistri posterior",
+   "V. cardiaca media",
+   "V. cardiaca parva"
   ],
+  "why": "V. cardiaca magna en büyük kalp venidir; apex cordis'te başlar.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "B",
+  "x": {
+   "A": "Sol atrium arkasındaki küçük vendir.",
+   "C": "Sol ventrikülün diaphragma yüzünü boşaltır.",
+   "D": "Arka olukta seyreder, daha küçüktür.",
+   "E": "“Parva” küçük demektir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 127,
+  "hl": "Sulcus coronarius’ta ramus circumflexus’a eşlik eder",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "V. cardiaca magna seyri boyunca sırasıyla hangi arterlere eşlik eder?",
+  "o": [
+   "R. interventricularis posterior – a. coronaria dextra",
+   "R. marginalis dexter – a. coronaria dextra",
+   "R. interventricularis anterior – r. circumflexus",
+   "R. interventricularis anterior – a. coronaria dextra",
+   "R. circumflexus – r. interventricularis posterior"
+  ],
+  "why": "Sulcus interventricularis anterior'da LAD ile yukarı seyreder, sulcus coronarius'ta r. circumflexus'a eşlik eder.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
   "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**V. interventricularis posterior (v. cordis media) adını alır.**",
-  "p": 161,
-  "hl": "v. cordis media",
   "x": {
-   "A": "V. cordis media'dır",
-   "B": "Parva sağ koroner vendir",
-   "D": "Minima en küçük venlerdir",
-   "E": "Magna ön interventriküler vendir"
-  },
-  "akilda": "KALBİN VENLERİ|Kalbin kirli kanını toplayan venlere **v. coronaria** denir · **Üç büyük ven**: **v. interventricularis anterior (v. cordis magna)** · **v. coronaria dextra (v. cordis parva)** · **v. interventricularis posterior (v. cordis media)**",
-  "deck": "k1_an_kalp3"
+   "A": "V. cardiaca media ve parva'nın komşularıdır.",
+   "B": "Sağ kenar bölgesindedir.",
+   "D": "Sulcus coronarius'ta eşlik ettiği r. circumflexus'tur.",
+   "E": "İkinci damar yanlıştır; arka olukta v. cardiaca media vardır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalp venlerinin büyük kısmı nereye açılır ve ne kadar kan taşır?",
+  "deck": "k1_an_kalp3",
+  "p": 128,
+  "hl": "a. coronaria dextra ile birlikte seyreder",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "V. cardiaca parva hangi arterle birlikte seyreder?",
   "o": [
-   "Sinus coronarius aracılığı ile atrium sinistrum'a; kirli kanın %60'ını",
-   "V. cava superior aracılığı ile atrium dextrum'a; kirli kanın %80'ini",
-   "V. azygos aracılığı ile v. cava superior'a; kirli kanın %20'sini",
-   "Doğrudan kalp boşluklarına; kirli kanın %40'ını",
-   "Sinus coronarius aracılığı ile atrium dextrum'a; kirli kanın %60'ını"
+   "R. circumflexus",
+   "R. interventricularis posterior",
+   "A. coronaria sinistra",
+   "R. interventricularis anterior",
+   "A. coronaria dextra"
   ],
+  "why": "V. cardiaca parva sulcus coronarius'un arka bölümünde a. coronaria dextra ile birlikte seyreder.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
   "a": "E",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Bu venlerin büyük kısmı sinus coronarius aracılığı ile atrium dextrum'a açılır ve kalbin kirli kanının %60'ını sağ atriuma taşır.**",
-  "p": 162,
-  "hl": "Bu venlerin büyük kısmı sinus coronarius",
   "x": {
-   "A": "Sağ atriuma ve %60'tır",
-   "B": "Bu vv. cardiacae minimae'dir",
-   "C": "Slaytta yoktur",
-   "D": "Sol atriuma değil sağ atriumadır"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
+   "A": "V. cardiaca magna'nın son bölümü eşlik eder.",
+   "B": "V. cardiaca media ile birliktedir.",
+   "C": "Dallarına v. cardiaca magna eşlik eder.",
+   "D": "V. cardiaca magna ile birliktedir."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre doğrudan kalp boşluklarına açılan venlere ne ad verilir?",
+  "deck": "k1_an_kalp3",
+  "p": 129,
+  "hl": "apex cordis’te başlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "V. cardiaca media'nın diğer adı ve seyrettiği oluk hangisidir?",
+  "o": [
+   "V. obliqua – sulcus terminalis",
+   "V. coronaria dextra – sulcus coronarius",
+   "V. coronaria sinistra – sulcus coronarius",
+   "V. interventricularis anterior – sulcus interventricularis anterior",
+   "V. interventricularis posterior – sulcus interventricularis posterior"
+  ],
+  "why": "V. cardiaca media (v. interventricularis posterior) apex cordis'te başlar, arka olukta yukarı seyreder.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "E",
+  "x": {
+   "A": "Marshall veni sol atriumun arkasındadır.",
+   "B": "V. cardiaca parva'nın adı ve oluğudur.",
+   "C": "V. cardiaca magna'nın diğer adıdır.",
+   "D": "V. cardiaca magna'nın adı ve oluğudur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 129,
+  "hl": "Sinüs coronarius’a sağ ucundan açılır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sinus coronarius'a sağ ucundan açılan venler hangileridir?",
+  "o": [
+   "V. cardiaca magna ve media",
+   "V. cardiaca parva ve media",
+   "V. cardiaca parva ve v. obliqua",
+   "V. obliqua ve v. ventriculi sinistri posterior",
+   "V. cardiaca magna ve v. obliqua"
+  ],
+  "why": "V. cardiaca parva ve v. cardiaca media sinus coronarius'a sağ ucundan açılır.",
+  "trap": "Sağ uç: Parva + Media. Sol uç: Magna, obliqua, ventriculi sinistri posterior.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "B",
+  "x": {
+   "A": "Magna sol uçtan açılır.",
+   "C": "Obliqua sol uçtan açılır.",
+   "D": "İkisi de sol uçtan açılır, sağdan değil.",
+   "E": "İkisi de sol uçtan açılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 130,
+  "hl": "Sol ventrikülün diafragmatik yüzünün venöz kanını",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sol ventrikülün diaphragma yüzünün venöz kanını toplayan ven hangisidir?",
+  "o": [
+   "V. ventriculi sinistri posterior",
+   "V. cardiaca media",
+   "V. obliqua atrii sinistri",
+   "V. cardiaca parva",
+   "Vv. cardiacae anteriores"
+  ],
+  "why": "V. ventriculi sinistri posterior, sol ventrikülün diafragmatik yüzünün venöz kanını toplar.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "A",
+  "x": {
+   "B": "Arka interventriküler olukta seyreder.",
+   "C": "Sol atriumun arka yüzündedir.",
+   "D": "Sağ atrium ile sağ ventrikül arasında seyreder.",
+   "E": "Sağ ventrikülün ön bölümünü boşaltır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 132,
+  "hl": "En fazla sağ atriyuma olmak üzere tüm kalp boşluklarına",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Vv. cardiacae minimae (Thebesian venleri) nereye açılır?",
+  "o": [
+   "Tüm boşluklara, en çok sol ventriküle",
+   "Yalnız sol ventriküle",
+   "V. cava superior'a",
+   "Tüm boşluklara, en çok sağ atriuma",
+   "Yalnız sinus coronarius'a"
+  ],
+  "why": "En fazla sağ atriuma olmak üzere tüm kalp boşluklarına açılırlar.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "D",
+  "x": {
+   "A": "En fazla açıldıkları yer sağ atriumdur.",
+   "B": "Tüm boşluklara açılırlar.",
+   "C": "Doğrudan kalp boşluklarına açılırlar.",
+   "E": "Sinus coronarius'a açılmayan gruptur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 132,
+  "hl": "miyokardiyumun kollateral dolaşımında",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kan boşluklardan miyokarda ters yönde akabildiği için kollateral dolaşımda rolü olan venler hangileridir?",
+  "o": [
+   "V. cardiaca media",
+   "V. cardiaca magna",
+   "Vv. cardiacae minimae",
+   "V. marginalis dextra",
+   "Vv. cardiacae anteriores"
+  ],
+  "why": "Kalp boşluklarından miyokarda kan taşıdıklarından, kollateral dolaşımda önemsiz de olsa rolleri vardır.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "C",
+  "x": {
+   "A": "Arka olukta, sinus coronarius'a gider.",
+   "B": "Sinus coronarius'a açılan en büyük vendir.",
+   "D": "Genellikle sağ atriuma açılır.",
+   "E": "Sağ ventrikülün ön bölümünü sağ atriuma boşaltır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 133,
+  "hl": "direkt olarak sağ atriyuma açılırlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sağ ventrikülün ön bölümünü boşaltıp doğrudan sağ atriuma açılan venler hangileridir?",
   "o": [
    "Vv. cardiacae minimae",
-   "V. coronaria dextra",
-   "V. cordis media",
-   "Sinus coronarius",
-   "V. cordis magna"
+   "V. obliqua atrii sinistri",
+   "Vv. cardiacae anteriores",
+   "V. cardiaca magna",
+   "V. cardiaca parva"
   ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Az bir kısmı doğrudan kalp boşluklarına açılır. Bu venlere vv. cardiacae minimae denilir.**",
-  "p": 162,
-  "hl": "vv.",
-  "x": {
-   "B": "Bu arka interventriküler vendir",
-   "C": "Bu ön interventriküler vendir",
-   "D": "Bu sağ koroner vendir",
-   "E": "Vv. cardiacae minimae'dir"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre sinus coronarius nerede yerleşmiştir ve kaç cm boyundadır?",
-  "o": [
-   "Sulcus interventricularis posterior içerisinde, 5 cm boyunda",
-   "Sulcus coronarius içerisinde, 2,5 cm boyunda",
-   "Sulcus terminalis içerisinde, 1,5 cm boyunda",
-   "Sulcus interventricularis anterior içerisinde, 2,5 cm boyunda",
-   "Septum interatriale içerisinde, 3,5 cm boyunda"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sinus coronarius sulcus coronarius içerisinde yerleşmiş 2.5 cm boyunda geniş bir vendir.**",
-  "p": 162,
-  "hl": "Sinus coronarius sulcus coronarius",
-  "x": {
-   "A": "Ön olukta v. cordis magna uzanır",
-   "C": "Arka olukta v. cordis media uzanır",
-   "D": "Sulcus coronarius ve 2,5 cm'dir",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. interventricularis anterior (v. cordis magna) nereden başlar ve nerede uzanır?",
-  "o": [
-   "Sulcus terminalis boyunca crista terminalis'e doğru uzanır",
-   "Kalbin tepesinden itibaren sulcus interventricularis posterior içerisinde uzanır",
-   "Septum interventriculare içerisinde apekse doğru uzanır",
-   "Kalbin tepesinden itibaren sulcus interventricularis anterior içerisinde uzanır",
-   "Sulcus coronarius'un sağ tarafında uzanır"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**V. interventricularis anterior (v. cordis magna): Kalbin tepesinden itibaren sulcus interventricularis anterior içerisinde uzanan vendir.**",
-  "p": 163,
-  "hl": "Kalbin tepesinden itibaren sulcus interventricularis",
-  "x": {
-   "A": "Burada v. cordis parva uzanır",
-   "B": "Ön oluktadır",
-   "C": "Slaytta yoktur",
-   "E": "Arka olukta v. cordis media uzanır"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. cordis magna sulcus coronarius'a geldiğinde ne olarak devam eder ve nereye açılır?",
-  "o": [
-   "V. azygos olarak devam eder ve v. cava superior'a açılır",
-   "V. cordis minima olarak devam eder ve kalp boşluklarına açılır",
-   "V. coronaria dextra olarak devam eder ve sinus coronarius'a açılır",
-   "V. coronaria sinistra olarak devam eder ve sinus coronarius'a açılır",
-   "V. cordis media olarak devam eder ve atrium dextrum'a açılır"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sulcus coronarius'a geldiğinde v. coronaria sinistra olarak devam eder ve sinus coronarius'a açılır.**",
-  "p": 163,
-  "hl": "v. coronaria sinistra olarak devam",
-  "x": {
-   "A": "Minimae doğrudan boşluklara açılır",
-   "B": "V. coronaria sinistra'dır",
-   "C": "Dextra sağ taraftadır",
-   "E": "Media arka oluktadır"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre v. coronaria dextra (v. cordis parva) nerede uzanır ve nereye açılır?",
-  "o": [
-   "Sulcus terminalis'te uzanarak v. cava superior'a açılır",
-   "Sulcus coronarius'un sol tarafında uzanarak sinus coronarius'a açılır",
-   "Sulcus coronarius'un sağ tarafında uzanarak sinus coronarius'a açılır",
-   "Sulcus interventricularis anterior'da uzanarak atrium dextrum'a açılır",
-   "Sulcus interventricularis posterior'da uzanarak atrium sinistrum'a açılır"
-  ],
+  "why": "Genellikle 2-3 vendir; sağ ventrikülün ön bölümünü drene eder ve doğrudan sağ atriuma açılır.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
   "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**V. coronaria dextra (v. cordis parva): Sulcus coronarius'un sağ tarafında uzanarak sinus cornarius'a açılır.**",
-  "p": 163,
-  "hl": "Sulcus coronarius’un sağ tarafında",
   "x": {
-   "A": "Arka olukta media uzanır",
-   "B": "Sağ taraftadır",
-   "D": "Sol taraf v. coronaria sinistra'dır",
-   "E": "Ön olukta magna uzanır"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
+   "A": "Kapiller yataktan başlar, tüm boşluklara açılır.",
+   "B": "Sol atriumun arkasından sinus coronarius'a gider.",
+   "D": "Sinus coronarius'a sol ucundan açılır.",
+   "E": "Sinus coronarius'a sağ ucundan açılır."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre v. interventricularis posterior (v. cordis media) nereden başlar ve nerede ilerler?",
-  "o": [
-   "Kalbin tepesinden başlayarak sulcus interventricularis anterior'da ilerler",
-   "Sulcus coronarius'un sağ tarafından başlayarak apekse ilerler",
-   "Septum interatriale'den başlayarak sinus coronarius'a ilerler",
-   "Kalbin tabanından başlayarak sulcus interventricularis posterior'da ilerler",
-   "Kalbin tepesinden başlayarak sulcus interventricularis posterior'da ilerler"
-  ],
-  "a": "E",
+  "deck": "k1_an_kalp3",
+  "p": 122,
+  "hl": "Üç grupta toplanır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**V. interventricularis posterior (v. cordis media): Kalbin tepesinden başlayarak sulcus interventricularis posterior'da ilerler ve sinus coronarius'a açılır.**",
-  "p": 163,
-  "hl": "sulcus interventricularis posterior’da",
+  "stem": "Kalp venleri ile ilgili,\nI. V. marginalis dextra genellikle sağ atriuma açılır.\nII. Sinus coronarius sağ atriumun ön duvarına açılır.\nIII. Vv. cardiacae anteriores genellikle 2-3 vendir.\nifadelerinden hangileri doğrudur?",
+  "o": [
+   "Yalnız I",
+   "Yalnız II",
+   "I ve II",
+   "I ve III",
+   "I, II ve III"
+  ],
+  "why": "Ostium sinus coronarii sağ atriumun arka duvarındadır.",
+  "bolum": "Kalbin venleri",
+  "akilda": "Kalbin venleri|**3 grup**: sinus coronarius'a dökülenler · **vv. cardiacae minimae (Thebesian)** → tüm boşluklar, en çok sağ atrium · **vv. cardiacae anteriores** → doğrudan **sağ atrium** · Sinus coronarius: **sol ucundan** magna, posterior ventriculi sinistri, **obliqua (Marshall)**; **sağ ucundan** parva ve media · Ağzı: **VCI deliği – sağ AV delik** arası, **Thebesian kapağı**",
+  "a": "D",
   "x": {
-   "A": "Tepeden başlar",
-   "B": "Arka olukta ilerler",
-   "C": "Slaytta yoktur",
-   "D": "Tepeden başlar, arka oluktadır"
-  },
-  "akilda": "SINUS CORONARIUS|Kalp venlerinin **büyük kısmı** sinus coronarius ile **atrium dextrum**'a açılır → kalbin kirli kanının **%60**'ını taşır · **Az bir kısmı** doğrudan kalp boşluklarına açılır = **vv. cardiacae minimae** · **Sinus coronarius**: sulcus coronarius içinde, **2,5 cm** boyunda geniş bir ven",
-  "deck": "k1_an_kalp3"
+   "A": "III de doğrudur.",
+   "B": "II yanlıştır; ağzı arka duvardadır.",
+   "C": "II yanlıştır.",
+   "E": "II yanlış olduğu için üçü birden seçilemez."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbin sinirleri arasında yer alan pleksusun adı ve bölümleri nedir?",
+  "deck": "k1_an_kalp3",
+  "p": 135,
+  "hl": "conus anteriosus ve açık olan valva trunci pulmonalis’e",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sağ kalpte kanın izlediği doğru yol hangisidir?",
   "o": [
-   "Plexus phrenicus; ön ve arka",
-   "Plexus cardiacus; yüzeyel ve derin",
-   "Plexus aorticus; üst ve alt",
-   "Plexus pulmonalis; yüzeyel ve derin",
-   "Plexus coronarius; sağ ve sol"
+   "Sağ atrium – pulmoner kapak – sağ ventrikül – triküspit – conus arteriosus",
+   "Sağ atrium – triküspit – sağ ventrikül – conus arteriosus – pulmoner kapak",
+   "Sağ atrium – mitral – sağ ventrikül – conus arteriosus – aort kapağı",
+   "Sağ ventrikül – triküspit – sağ atrium – conus arteriosus – pulmoner kapak",
+   "Sağ atrium – conus arteriosus – triküspit – sağ ventrikül – pulmoner kapak"
   ],
+  "why": "Kan sağ atriumdan triküspit kapakla sağ ventriküle dolar, conus arteriosus ve pulmoner kapaktan akciğere pompalanır.",
+  "bolum": "Kanın kalp içinde akışı",
+  "akilda": "Kan akışı|**Sağ**: VCS + VCI → sağ atrium → **triküspit** → sağ ventrikül → conus arteriosus → **pulmoner kapak** → aa. pulmonales · **Sol**: vv. pulmonales → sol atrium → **mitral** → sol ventrikül → **aort kapağı** → aorta ascendens (**önce koronerler**) · İki kalp = koordineli iki gözlü pompa",
   "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin sinirleri: Plexus cardiacus (yüzeyel ve derin).**",
-  "p": 165,
-  "hl": "Plexus cardiacus",
   "x": {
-   "A": "Slaytta bu isim yoktur",
-   "C": "Slaytta bu isim yoktur",
-   "D": "Plexus cardiacus'tur",
-   "E": "Bu akciğerin pleksusudur"
-  },
-  "akilda": "KALBİN SİNİRLERİ|**Plexus cardiacus** (yüzeyel ve derin) · **Sempatik**: truncus sympathicus — presinaptik lifler **üst 5 torakal** medulla spinalis segmentinden, postsinaptik lifler **servikal ve üst torakal paravertebral ganglionlardan** → kalp atım hızı **artar** · **Parasempatik**: **n. vagus** → kalp atım hızı **yavaşlar**",
-  "deck": "k1_an_kalp3"
+   "A": "Kapakların yeri değişmiştir.",
+   "C": "Bu iki kapak sol kalptedir.",
+   "D": "Kan atriumdan ventriküle geçer.",
+   "E": "Conus arteriosus ventrikülün çıkış yoludur."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbe gelen sempatik presinaptik lifler nereden çıkar?",
+  "deck": "k1_an_kalp3",
+  "p": 136,
+  "hl": "önce koroner arterlere verilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sol ventrikülden aorta ascendens'e atılan kan ilk olarak hangi damarlara verilir?",
   "o": [
-   "Üst 5 torakal medulla spinalis segmentlerinden",
-   "Sakral medulla spinalis segmentlerinden",
-   "Üst 2 lumbal medulla spinalis segmentlerinden",
-   "Üst 3 servikal medulla spinalis segmentlerinden",
-   "Alt 5 torakal medulla spinalis segmentlerinden"
+   "Aa. pulmonales",
+   "A. carotis communis sinistra",
+   "A. subclavia sinistra",
+   "Aa. coronariae",
+   "Truncus brachiocephalicus"
   ],
+  "why": "Kan sistemik dolaşıma dağıtılmak üzere aorta ascendens'e gönderilir (önce koroner arterlere verilir).",
+  "bolum": "Kanın kalp içinde akışı",
+  "akilda": "Kan akışı|**Sağ**: VCS + VCI → sağ atrium → **triküspit** → sağ ventrikül → conus arteriosus → **pulmoner kapak** → aa. pulmonales · **Sol**: vv. pulmonales → sol atrium → **mitral** → sol ventrikül → **aort kapağı** → aorta ascendens (**önce koronerler**) · İki kalp = koordineli iki gözlü pompa",
+  "a": "D",
+  "x": {
+   "A": "Sağ ventrikülün damarlarıdır.",
+   "B": "Arcus aortae'nin ikinci dalıdır.",
+   "C": "Arcus aortae'nin üçüncü dalıdır.",
+   "E": "Arcus aortae'nin ilk dalıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 134,
+  "hl": "iyi koordine edilmiş iki gözlü pompaya benzer",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbi işlevsel olarak sağ ve sol kalp diye ikiye ayıran yapılar hangileridir?",
+  "o": [
+   "Septum interatriale ve interventriculare",
+   "Triküspit ve mitral kapak",
+   "Sulcus coronarius ve sulcus terminalis",
+   "Aort ve pulmoner kapak",
+   "Anulus fibrosus ve trigonum fibrosum"
+  ],
+  "why": "Septum interatriale ve septum interventriculare kalbi sağ ve sol kalp olmak üzere iki ana parçaya ayırır.",
+  "bolum": "Kanın kalp içinde akışı",
+  "akilda": "Kan akışı|**Sağ**: VCS + VCI → sağ atrium → **triküspit** → sağ ventrikül → conus arteriosus → **pulmoner kapak** → aa. pulmonales · **Sol**: vv. pulmonales → sol atrium → **mitral** → sol ventrikül → **aort kapağı** → aorta ascendens (**önce koronerler**) · İki kalp = koordineli iki gözlü pompa",
   "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sempatikleri truncus sympathicus (presinaptik lifler üst 5 torakal medulla spinalis segmentlerinden).**",
-  "p": 165,
-  "hl": "üst 5 torakal",
   "x": {
-   "B": "Slaytta yoktur",
-   "C": "Üst torakaldir",
-   "D": "Servikal değil torakaldir",
-   "E": "Üst 5 torakaldir"
-  },
-  "akilda": "KALBİN SİNİRLERİ|**Plexus cardiacus** (yüzeyel ve derin) · **Sempatik**: truncus sympathicus — presinaptik lifler **üst 5 torakal** medulla spinalis segmentinden, postsinaptik lifler **servikal ve üst torakal paravertebral ganglionlardan** → kalp atım hızı **artar** · **Parasempatik**: **n. vagus** → kalp atım hızı **yavaşlar**",
-  "deck": "k1_an_kalp3"
+   "B": "Atriumu ventrikülden ayırır, sağı soldan değil.",
+   "C": "Dış yüzdeki oluklardır.",
+   "D": "Büyük damarların ağzındadır.",
+   "E": "Kalp iskeletini oluşturur."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre kalbe gelen sempatik postsinaptik lifler nereden çıkar?",
-  "o": [
-   "Üst 5 torakal medulla spinalis segmentlerinden",
-   "Plexus cardiacus'un yüzeyel bölümünden",
-   "Servikal ve üst torakal paravertebral ganglionlardan",
-   "Ganglion coeliacum ve ganglion mesentericum'dan",
-   "N. vagus'un kalp üzerindeki ganglionlarından"
-  ],
-  "a": "C",
+  "deck": "k1_an_kalp3",
+  "p": 138,
+  "hl": "Arter olmasına rağmen venöz kan taşır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Postsinaptik lifler servikal ve üst torakal paravertebral ganglionlardan çıkar.**",
-  "p": 165,
-  "hl": "paravertebral ganglionlardan",
-  "x": {
-   "A": "Paravertebral ganglionlardır",
-   "B": "Slaytta yoktur",
-   "D": "Bu presinaptik liflerin kaynağıdır",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KALBİN SİNİRLERİ|**Plexus cardiacus** (yüzeyel ve derin) · **Sempatik**: truncus sympathicus — presinaptik lifler **üst 5 torakal** medulla spinalis segmentinden, postsinaptik lifler **servikal ve üst torakal paravertebral ganglionlardan** → kalp atım hızı **artar** · **Parasempatik**: **n. vagus** → kalp atım hızı **yavaşlar**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre sempatik liflerin kalp üzerindeki etkisi nedir?",
+  "stem": "Truncus pulmonalis ile ilgili hangisi yanlıştır?",
   "o": [
-   "Kalp atım hızı yavaşlar",
-   "Yalnızca ventrikül kasılması durur",
-   "Yalnızca atrium kasılması durur",
-   "Kalp atım hızı değişmez",
-   "Kalp atım hızı artar"
+   "İki dala ayrılır",
+   "Sağ ventrikülden çıkar",
+   "Akciğerlere gider",
+   "Arcus aortae altında dallanır",
+   "Arteriyel kan taşır"
   ],
+  "why": "Arter olmasına rağmen venöz kan taşır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
   "a": "E",
+  "x": {
+   "A": "Doğru: a. pulmonalis dextra ve sinistra.",
+   "B": "Doğru: ostium trunci pulmonalis'ten başlar.",
+   "C": "Doğru: kanı oksijenlenmeye götürür.",
+   "D": "Doğru: sağ ve sol a. pulmonalis'e ayrılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 138,
+  "hl": "Arcus aorta altında iki dala ayrılır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Sempatikleri truncus sympathicus: Kalp atım hızı artar.**",
-  "p": 165,
+  "stem": "Truncus pulmonalis nerede iki dalına ayrılır?",
+  "o": [
+   "Arcus aortae'nin üstünde",
+   "Arcus aortae'nin altında",
+   "Diaphragma'nın üstünde",
+   "Bulbus aortae'nin içinde",
+   "Hilus pulmonis'te"
+  ],
+  "why": "Arcus aorta altında a. pulmonalis dextra ve sinistra'ya ayrılır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "B",
+  "x": {
+   "A": "Dallanma kemerin altındadır.",
+   "C": "Çok daha aşağıda kalır.",
+   "D": "Burada sinus valsalvae'ler bulunur.",
+   "E": "Dallanma akciğere girmeden önce olur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 143,
+  "hl": "Sol 3. kıkırdak kaburganın alt kenarı seviyesinde",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aorta ascendens hangi düzeyde başlar?",
+  "o": [
+   "Sağ 2. sternokostal eklemin üst kenarı",
+   "Sol 2. kıkırdak kaburganın sternal ucu",
+   "Sol 3. kıkırdak kaburganın alt kenarı",
+   "Sol 4. kıkırdak kaburganın tutunma yeri",
+   "4. bel omuru hizası"
+  ],
+  "why": "Sol 3. kıkırdak kaburganın alt kenarı seviyesinde, sternumun sol arka yarısında sol ventrikülden başlar.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "C",
+  "x": {
+   "A": "Arcus aortae'nin başladığı düzeydir.",
+   "B": "Aorta descendens'in başladığı düzeydir.",
+   "D": "Mitral kapağın izdüşümüdür.",
+   "E": "Aorta descendens'in bittiği düzeydir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 143,
+  "hl": "A. coronaria dextra ve sinistra bu arterin dallarıdır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aorta ascendens'in dalları hangileridir?",
+  "o": [
+   "Truncus brachiocephalicus ve a. subclavia sinistra",
+   "A. pulmonalis dextra ve sinistra",
+   "A. carotis communis dextra ve sinistra",
+   "A. coronaria dextra ve sinistra",
+   "A. bronchialis ve a. oesophagea"
+  ],
+  "why": "A. coronaria dextra ve sinistra bu arterin dallarıdır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "D",
+  "x": {
+   "A": "Arcus aortae'nin dallarıdır.",
+   "B": "Truncus pulmonalis'in dallarıdır.",
+   "C": "Sağdaki truncus brachiocephalicus'tan, soldaki arcus'tan çıkar.",
+   "E": "Aorta thoracica'nın dallarıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 145,
+  "hl": "aorta ascendens’in devamı olarak başlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortae'nin başladığı düzey hangisidir?",
+  "o": [
+   "Sağ 6. kıkırdak kaburga hizası",
+   "Sol 2. sternokostal eklemin üst kenarı",
+   "T12 omurun alt kenarı",
+   "Sol 3. kıkırdak kaburganın alt kenarı",
+   "Sağ 2. sternokostal eklemin üst kenarı"
+  ],
+  "why": "Sağ 2. sternokostal eklemin üst kenarı seviyesinde aorta ascendens'in devamı olarak başlar.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "E",
+  "x": {
+   "A": "Triküspit kapağın dinleme yeridir.",
+   "B": "Başlangıç sağ taraftadır.",
+   "C": "Arcus'un düzeyi T3-T4 çevresindedir.",
+   "D": "Aorta ascendens burada başlar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 145,
+  "hl": "Tamamı mediastinum superius’dadır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortae'nin yeri ile ilgili hangisi doğrudur?",
+  "o": [
+   "Truncus pulmonalis'in altındadır",
+   "Tamamı mediastinum superius'tadır",
+   "Tamamı mediastinum medius'tadır",
+   "Corpus sterni'nin arkasındadır",
+   "Mediastinum posterius'ta sonlanır"
+  ],
+  "why": "Tamamı mediastinum superius'ta, manubrium sterni'nin arkasındadır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "B",
+  "x": {
+   "A": "Truncus pulmonalis onun altında dallanır.",
+   "C": "Mediastinum medius'ta kalp ve pericardium bulunur.",
+   "D": "Manubrium sterni'nin arkasındadır.",
+   "E": "Tamamı mediastinum superius'ta kalır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 147,
+  "hl": "Arcus aorta’nın konveksliğinden üç dal çıkar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortae'nin dalları sağdan sola doğru hangisinde doğru sıralanmıştır?",
+  "o": [
+   "A. subclavia sinistra – a. carotis communis sinistra – truncus brachiocephalicus",
+   "Truncus brachiocephalicus – a. subclavia sinistra – a. carotis communis sinistra",
+   "Truncus brachiocephalicus – a. carotis communis sinistra – a. subclavia sinistra",
+   "A. carotis communis dextra – a. carotis communis sinistra – a. subclavia sinistra",
+   "A. subclavia dextra – truncus brachiocephalicus – a. subclavia sinistra"
+  ],
+  "why": "Sağdan sola: 1. truncus brachiocephalicus, 2. a. carotis communis sinistra, 3. a. subclavia sinistra.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "C",
+  "x": {
+   "A": "Soldan sağa sıralamadır.",
+   "B": "Son iki dal yer değiştirmiştir.",
+   "D": "Sağ carotis arcus'tan doğrudan çıkmaz.",
+   "E": "Sağ subclavia truncus brachiocephalicus'un dalıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 147,
+  "hl": "A. carotis communis dextra",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aşağıdakilerden hangisi arcus aortae'nin doğrudan dalı değildir?",
+  "o": [
+   "A. carotis communis dextra",
+   "A. subclavia sinistra",
+   "Konveks yüzden çıkan üçüncü dal",
+   "Truncus brachiocephalicus",
+   "A. carotis communis sinistra"
+  ],
+  "why": "A. carotis communis dextra ve a. subclavia dextra, truncus brachiocephalicus'un dallarıdır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "A",
+  "x": {
+   "B": "En soldaki daldır.",
+   "C": "A. subclavia sinistra'dır, doğrudan çıkar.",
+   "D": "Sağdaki ilk dalıdır.",
+   "E": "Ortadaki daldır, doğrudan arcus'tan çıkar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 147,
+  "hl": "arası discus seviyesinde arcus aorta’dan çıkar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortae'nin üç dalı hangi düzeyde çıkar?",
+  "o": [
+   "T3-T4 arası discus",
+   "C7-T1 arası discus",
+   "T4 omurun alt kenarı",
+   "T5-T8 omurları",
+   "L4 omur"
+  ],
+  "why": "Bu dallar T3-T4 arası discus seviyesinde arcus aorta'dan çıkar.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "A",
+  "x": {
+   "B": "Dallar daha aşağıda, mediastinum superius'ta çıkar.",
+   "C": "Aorta descendens'in başladığı düzeydir.",
+   "D": "Yatarken basis cordis'in düzeyidir.",
+   "E": "Aorta descendens'in bittiği düzeydir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 146,
+  "hl": "arteryel kan basıncına duyarlı baroreseptörler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortae duvarındaki baroreseptörler neye duyarlıdır?",
+  "o": [
+   "Oksijen konsantrasyonuna",
+   "Perikard sıvısının miktarına",
+   "Hidrojen iyonu konsantrasyonuna",
+   "Karbondioksit konsantrasyonuna",
+   "Arteriyel kan basıncına"
+  ],
+  "why": "Arcus aorta'nın duvarında arteriyel kan basıncına duyarlı baroreseptörler vardır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "E",
+  "x": {
+   "A": "Glomera aortica'daki kemoreseptörlerin uyaranıdır.",
+   "B": "Reseptörlerle ilişkisi yoktur.",
+   "C": "Kemoreseptörlerin algıladığı değişikliktir.",
+   "D": "Kemoreseptörlerin uyaranıdır (glomera aortica)."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 146,
+  "hl": "Glomera aortica (corpora paraaortica)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Glomera aortica'da bulunan reseptörler ve uyaranları hangisinde doğru verilmiştir?",
+  "o": [
+   "Ağrı reseptörü – kas iskemisi",
+   "Baroreseptör – düşük O₂, yüksek CO₂",
+   "Baroreseptör – yüksek kan basıncı",
+   "Kemoreseptör – düşük O₂, yüksek CO₂",
+   "Kemoreseptör – yüksek O₂, düşük CO₂"
+  ],
+  "why": "Düşük oksijen, yüksek karbondioksit ya da hidrojen iyonu konsantrasyonuna duyarlı kemoreseptörler bulunur.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "D",
+  "x": {
+   "A": "Slaytta glomera aortica için verilmez.",
+   "B": "Uyaran doğru, reseptör adı yanlıştır.",
+   "C": "Arcus aortae duvarında bulunur.",
+   "E": "Uyaranların yönü terstir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 148,
+  "hl": "4.bel omuru hizasına kadar uzanır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aorta descendens hangi düzeyler arasında uzanır?",
+  "o": [
+   "Sol 2. kıkırdak kosta – T12",
+   "Sağ 2. kıkırdak kosta – L4",
+   "Sol 2. kıkırdak kosta – L4",
+   "Sol 3. kıkırdak kosta – T4",
+   "T4 – S1"
+  ],
+  "why": "Sol 2. kıkırdak kostanın sternal ucundan 4. bel omuru hizasına kadar uzanır.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "C",
+  "x": {
+   "A": "Karında aorta abdominalis olarak devam eder.",
+   "B": "Başlangıç sol taraftadır.",
+   "D": "3. kıkırdak aorta ascendens'in başlangıcıdır.",
+   "E": "Alt sınır 4. bel omurudur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 141,
+  "hl": "Sol sinus’den a. coronaria sinistra",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aorta ile ilgili,\nI. Sol ventrikülden bulbus aortae ile başlar.\nII. Aorta thoracica ve abdominalis, aorta descendens'in bölümleridir.\nIII. Sağ sinus aortae'den a. coronaria sinistra çıkar.\nifadelerinden hangileri doğrudur?",
+  "o": [
+   "Yalnız I",
+   "Yalnız III",
+   "I ve II",
+   "I ve III",
+   "I, II ve III"
+  ],
+  "why": "Sol sinustan a. coronaria sinistra, sağ sinustan a. coronaria dextra başlar.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "C",
+  "x": {
+   "A": "II de doğrudur.",
+   "B": "III yanlıştır.",
+   "D": "III yanlıştır; sağ sinustan a. coronaria dextra çıkar.",
+   "E": "III yanlış olduğu için üçü birden seçilemez."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 143,
+  "hl": "vagina serosum arteriosum içindedir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Vagina serosum arteriosum içinde birlikte bulunan iki damar hangileridir?",
+  "o": [
+   "Arcus aortae ve truncus brachiocephalicus",
+   "Aorta ascendens ve truncus pulmonalis",
+   "Aorta descendens ve oesophagus",
+   "V. cava superior ve v. cava inferior",
+   "A. coronaria dextra ve sinistra"
+  ],
+  "why": "Truncus pulmonalis'le birlikte visceral pericardium'un oluşturduğu vagina serosum arteriosum içindedir.",
+  "bolum": "Truncus pulmonalis ve aorta",
+  "akilda": "Truncus pulmonalis ve aorta|**Tr. pulmonalis**: arter ama **venöz kan**; **arcus aortae altında** ikiye ayrılır · **Aorta ascendens**: **sol 3. kıkırdak** alt kenarı → dalları **koronerler** · **Arcus**: **sağ 2. sternokostal eklem** → **T4** (sol 2. kıkırdak); tamamı **mediastinum superius** · Dallar sağdan sola: **tr. brachiocephalicus – sol carotis communis – sol subclavia** · **Descendens**: → **L4**",
+  "a": "B",
+  "x": {
+   "A": "Perikard kılıfının dışında, mediastinum superius'tadır.",
+   "C": "Kalbin arkasındadır.",
+   "D": "Arteriyel değil venöz damarlardır.",
+   "E": "Sulcus coronarius'ta seyreder."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 150,
   "hl": "Kalp atım hızı artar",
-  "x": {
-   "A": "Artar",
-   "B": "Slaytta yoktur",
-   "C": "Değişir",
-   "D": "Yavaşlatan parasempatiktir"
-  },
-  "akilda": "KALBİN SİNİRLERİ|**Plexus cardiacus** (yüzeyel ve derin) · **Sempatik**: truncus sympathicus — presinaptik lifler **üst 5 torakal** medulla spinalis segmentinden, postsinaptik lifler **servikal ve üst torakal paravertebral ganglionlardan** → kalp atım hızı **artar** · **Parasempatik**: **n. vagus** → kalp atım hızı **yavaşlar**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre parasempatik lifler hangi sinirle gelir ve etkisi nedir?",
-  "o": [
-   "Truncus sympathicus ile gelir; kalp atım hızı yavaşlar",
-   "N. phrenicus ile gelir; kalp atım hızı yavaşlar",
-   "N. vagus ile gelir; kalp atım hızı artar",
-   "N. vagus ile gelir; kalp atım hızı yavaşlar",
-   "Plexus cardiacus ile gelir; kalp atım hızı artar"
-  ],
-  "a": "D",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Parasempatik (N.Vagus): Kalp atım hızı yavaşlar.**",
-  "p": 165,
-  "hl": "Kalp atım hızı yavaşlar",
-  "x": {
-   "A": "N. vagus ve yavaşlamadır",
-   "B": "N. phrenicus perikardın siniridir",
-   "C": "Bu sempatik liflerin yoludur",
-   "E": "Artıran sempatiktir"
-  },
-  "akilda": "KALBİN SİNİRLERİ|**Plexus cardiacus** (yüzeyel ve derin) · **Sempatik**: truncus sympathicus — presinaptik lifler **üst 5 torakal** medulla spinalis segmentinden, postsinaptik lifler **servikal ve üst torakal paravertebral ganglionlardan** → kalp atım hızı **artar** · **Parasempatik**: **n. vagus** → kalp atım hızı **yavaşlar**",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin yansıyan ağrısı nerede hissedilir?",
+  "stem": "Otonom sinirlerin kalp hızına etkisi hangisinde doğru verilmiştir?",
   "o": [
-   "Sol üst ekstremitede",
-   "Yalnızca sırtta",
-   "Yalnızca epigastriumda",
-   "Her iki alt ekstremitede",
-   "Sağ üst ekstremitede"
+   "İkisi de artırır",
+   "Sempatik yavaşlatır, n. vagus artırır",
+   "Sempatik artırır, n. vagus yavaşlatır",
+   "İkisi de yavaşlatır",
+   "Sempatik artırır, n. phrenicus yavaşlatır"
   ],
-  "a": "A",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Kalbin yansıyan ağrısı: Kalbin ağrısı sol üst eksremitede hissedilir.**",
-  "p": 166,
-  "hl": "Kalbin ağrısı sol üst",
-  "x": {
-   "B": "Slaytta yoktur",
-   "C": "Üst ekstremitededir",
-   "D": "Sol taraftadır",
-   "E": "Sol üst ekstremitedir"
-  },
-  "akilda": "KALBİN YANSIYAN AĞRISI|**Yer**: **sol üst ekstremitede** hissedilir · **sol omuz** ve sol üst ekstremitenin **iç tarafında** ağrı · **Mekanizma**: **n. intercostobrachialis** yayılım sahası ve **T1-T3** medulla spinalis segmentleri",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin yansıyan ağrısı sol üst ekstremitede tam olarak nerede hissedilir?",
-  "o": [
-   "Sol skapula üzerinde ve sol kolun arka yüzünde",
-   "Sol omuz ve sol üst ekstremitenin iç tarafında",
-   "Yalnızca sol dirsek ekleminde",
-   "Yalnızca sol el bileğinde",
-   "Sol omuz ve sol üst ekstremitenin dış tarafında"
-  ],
-  "a": "B",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Sol omuz sol üst ekstremitenin iç tarafında ağrı.**",
-  "p": 166,
-  "hl": "Sol omuz sol üst",
-  "x": {
-   "A": "Slaytta yoktur",
-   "C": "Omuz da vardır",
-   "D": "Dış taraf değildir",
-   "E": "İç taraftır"
-  },
-  "akilda": "KALBİN YANSIYAN AĞRISI|**Yer**: **sol üst ekstremitede** hissedilir · **sol omuz** ve sol üst ekstremitenin **iç tarafında** ağrı · **Mekanizma**: **n. intercostobrachialis** yayılım sahası ve **T1-T3** medulla spinalis segmentleri",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre kalbin yansıyan ağrısı hangi sinirin yayılım sahası ve hangi segmentlerle ilgilidir?",
-  "o": [
-   "N. vagus yayılım sahası ve T5-T8 medulla spinalis segmentleri",
-   "N. medianus yayılım sahası ve C6-C8 medulla spinalis segmentleri",
-   "N. phrenicus yayılım sahası ve C3-C5 medulla spinalis segmentleri",
-   "N. intercostobrachialis yayılım sahası ve T1-T3 medulla spinalis segmentleri",
-   "N. ulnaris yayılım sahası ve T2-T4 medulla spinalis segmentleri"
-  ],
-  "a": "D",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**N.intercostabrachialis yayılım sahası ve t1-t3 medulla spinalis segmentlerinden kalbin ağrısı yansıyan ağrıya sebep olur.**",
-  "p": 166,
-  "hl": "N.intercostabrachialis",
-  "x": {
-   "A": "Bu sinir ve T1-T3'tür",
-   "B": "Slaytta yoktur",
-   "C": "N. phrenicus perikard ağrısını taşır",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "KALBİN YANSIYAN AĞRISI|**Yer**: **sol üst ekstremitede** hissedilir · **sol omuz** ve sol üst ekstremitenin **iç tarafında** ağrı · **Mekanizma**: **n. intercostobrachialis** yayılım sahası ve **T1-T3** medulla spinalis segmentleri",
-  "deck": "k1_an_kalp3"
- },
- {
-  "sec": "full",
-  "stem": "Slayta göre ekokardiyografi nedir?",
-  "o": [
-   "Kalp kapakçıklarının kapanma seslerinin steteskopla dinlenmesidir",
-   "Kalbin elektriksel faaliyetinin elektrotlarla kayıt edilmesidir",
-   "Kalbin pozisyon ve hareketlerinin ultrasonografik dalgalarla görüntülenmesidir",
-   "Koroner arterlerin katater ile verilen radyoopak madde ile görüntülenmesidir",
-   "Perikard boşluğundaki sıvının iğne ile dışarı alınması işlemidir"
-  ],
+  "why": "Truncus sympathicus kalp atım hızını artırır; n. vagus (parasempatik) yavaşlatır.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
   "a": "C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "why": "**Ekokardiyografi: Kalbin pozisyon ve hareketlerinin ultrasonografik dalgalarla görüntülenmesi.**",
-  "p": 167,
-  "hl": "ultrasonografik",
   "x": {
-   "A": "Slaytta yoktur",
-   "B": "Bu perikardiyosentezdir",
-   "D": "Bu koroner anjiografidir",
-   "E": "Ultrasonografiktir"
-  },
-  "akilda": "EKOKARDİYOGRAFİ|**Tanım**: kalbin **pozisyon ve hareketlerinin ultrasonografik dalgalarla** görüntülenmesi · **Perikardiyal efüzyon** tespit edilir · **Doppler eko**: doppler USG tekniği ile **kardiyak defektler** tespit edilebilir",
-  "deck": "k1_an_kalp3"
+   "A": "N. vagus yavaşlatır.",
+   "B": "Etkiler yer değiştirmiştir.",
+   "D": "Sempatik uyarı hızı artırır.",
+   "E": "N. phrenicus kalp hızını değil diaphragma ve pericardium'u ilgilendirir."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre ekokardiyografi ile hangi durum tespit edilir?",
-  "o": [
-   "Kalbin ağrı reseptörlerinin durumu",
-   "Perikardiyal efüzyon",
-   "Kalp kasındaki metabolik artıklar",
-   "Koroner arter darlığının derecesi",
-   "Lenf damarlarının seyri"
-  ],
-  "a": "B",
+  "deck": "k1_an_kalp3",
+  "p": 150,
+  "hl": "presinaptik lifler üst 5 torakal medulla spinalis",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Perikardyal efüzyon tespit edilir.**",
-  "p": 167,
-  "hl": "Perikardyal efüzyon",
+  "stem": "Kalbin presinaptik sempatik lifleri nereden gelir?",
+  "o": [
+   "Servikal paravertebral ganglionlar",
+   "N. vagus'un çekirdeği",
+   "Sakral medulla spinalis segmentleri",
+   "Üst 5 torakal medulla spinalis segmenti",
+   "Alt 5 torakal medulla spinalis segmenti"
+  ],
+  "why": "Presinaptik lifler üst 5 torakal medulla spinalis segmentlerinden, postsinaptik lifler servikal ve üst torakal paravertebral ganglionlardan gelir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "D",
   "x": {
-   "A": "Slaytta yoktur",
-   "C": "Bu anjiografi ile gösterilir",
-   "D": "Perikardiyal efüzyondur",
-   "E": "Slaytta yoktur"
-  },
-  "akilda": "EKOKARDİYOGRAFİ|**Tanım**: kalbin **pozisyon ve hareketlerinin ultrasonografik dalgalarla** görüntülenmesi · **Perikardiyal efüzyon** tespit edilir · **Doppler eko**: doppler USG tekniği ile **kardiyak defektler** tespit edilebilir",
-  "deck": "k1_an_kalp3"
+   "A": "Postsinaptik liflerin geldiği yerdir.",
+   "B": "Parasempatik liflerin kaynağıdır.",
+   "C": "Kalbin sempatikleri torakal bölgedendir.",
+   "E": "Segmentler alt değil üst torakaldir."
+  }
  },
  {
   "sec": "full",
-  "stem": "Slayta göre doppler ekokardiyografi ile ne tespit edilebilir?",
+  "deck": "k1_an_kalp3",
+  "p": 151,
+  "hl": "Kalbin ağrısı sol üst eksremitede hissedilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalp ağrısının tipik olarak yansıdığı bölge hangisidir?",
   "o": [
-   "Kalbin iletim sisteminin lifleri",
-   "Pericardium'un lenf damarları",
-   "Koroner arterlerin dalları",
-   "Yalnızca perikardiyal efüzyon",
-   "Kardiyak defektler"
+   "Sol kalça ve sol alt extremitenin iç tarafı",
+   "Karnın sağ üst bölümü ve sırt",
+   "Sağ omuz ve sağ üst extremitenin dış tarafı",
+   "Sol omuz ve sol üst extremitenin dış tarafı",
+   "Sol omuz ve sol üst extremitenin iç tarafı"
   ],
+  "why": "Kalbin ağrısı sol omuz ve sol üst extremitenin iç tarafında hissedilir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
   "a": "E",
+  "x": {
+   "A": "Yansıma üst extremiteyedir.",
+   "B": "Kalbin yansıma alanı olarak verilmez.",
+   "C": "Yansıma sol taraftadır.",
+   "D": "Omuz doğru, extremitede iç taraf ağrır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 151,
+  "hl": "N.intercostabrachialis yayılım sahası ve t1-t3",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "why": "**Dopler eko da ise dopler usg tekniği kullanılır ve kardiyak defektler tespit edilebilir.**",
-  "p": 167,
-  "hl": "Dopler eko",
+  "stem": "Kalbin yansıyan ağrısından sorumlu sinir alanı ve medulla spinalis segmentleri hangisidir?",
+  "o": [
+   "N. vagus – üst 5 torakal",
+   "N. intercostobrachialis – T1-T3",
+   "N. laryngeus recurrens – T1-T3",
+   "N. phrenicus – C3-C5",
+   "N. intercostobrachialis – T10-T12"
+  ],
+  "why": "N. intercostobrachialis yayılım sahası ve T1-T3 segmentleri, kalbin yansıyan ağrısına neden olur.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "B",
   "x": {
-   "A": "Slaytta yoktur",
-   "B": "Slaytta yoktur",
-   "C": "Efüzyonu normal eko da gösterir",
-   "D": "Kardiyak defektlerdir"
-  },
-  "akilda": "EKOKARDİYOGRAFİ|**Tanım**: kalbin **pozisyon ve hareketlerinin ultrasonografik dalgalarla** görüntülenmesi · **Perikardiyal efüzyon** tespit edilir · **Doppler eko**: doppler USG tekniği ile **kardiyak defektler** tespit edilebilir",
-  "deck": "k1_an_kalp3"
+   "A": "Üst 5 torakal segment sempatik liflerin kaynağıdır.",
+   "C": "Segmentler doğru, sinir yanlıştır.",
+   "D": "N. phrenicus parietal pericardium'un siniridir.",
+   "E": "Sinir doğru, segmentler yanlıştır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 151,
+  "hl": "medulla spinalis segmentlerinden kalbin ağrısı yansıyan ağrıya",
+  "tag": "tus",
+  "src": "çıkmış TUS sorusu",
+  "stem": "Periferik ve viseral ağrı liflerinin medulla spinalis'in aynı segmentinde buluşması hangi ağrının oluşmasında rol oynar?",
+  "o": [
+   "Yansıyan ağrı",
+   "Kas ağrısı",
+   "Hızlı ağrı",
+   "Yüzeyel ağrı",
+   "Derin ağrı"
+  ],
+  "why": "Kalpten gelen lifler T1-T3 segmentlerinde kol derisinden gelen liflerle buluşur; ağrı sol kolda hissedilir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "A",
+  "x": {
+   "B": "Ağrının kaynağı kasın kendisidir, başka bölgeye yansıma değildir.",
+   "C": "Aynı segmentte buluşma ile açıklanmaz.",
+   "D": "Deriden kaynaklanan ağrıdır, yansıma değildir.",
+   "E": "Yerleşim derinliğini anlatır, buluşma mekanizmasını değil."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 149,
+  "hl": "Kasıktan a. femoralis ile katater ile girilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Koroner anjiyografide kateter hangi damardan girilerek koronerlere ulaştırılır?",
+  "o": [
+   "V. saphena magna",
+   "Sinus coronarius",
+   "V. femoralis",
+   "A. femoralis",
+   "A. thoracica interna"
+  ],
+  "why": "Kasıktan a. femoralis'e kateterle girilir; koronerlere ulaşınca radyoopak madde verilir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "D",
+  "x": {
+   "A": "Bypassta köprü olarak kullanılan vendir.",
+   "B": "Kalbin venöz kanını toplar.",
+   "C": "Koronerlere arter yoluyla ulaşılır.",
+   "E": "Bypassta köprü olarak kullanılan arterdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 152,
+  "hl": "Perikardyal efüzyon tespit edilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin pozisyon ve hareketlerini ultrasonografik dalgalarla gösteren ve perikardiyal efüzyonu saptayan yöntem hangisidir?",
+  "o": [
+   "Steteskopla dinleme",
+   "Perikardiyosentez",
+   "Koroner anjiyoplasti",
+   "Koroner anjiyografi",
+   "Ekokardiyografi"
+  ],
+  "why": "Ekokardiyografi, kalbin pozisyon ve hareketlerinin ultrasonografik dalgalarla görüntülenmesidir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "E",
+  "x": {
+   "A": "Kapak seslerini değerlendirir, görüntü vermez.",
+   "B": "Görüntüleme değil, sıvı boşaltma işlemidir.",
+   "C": "Darlığı genişleten girişimdir.",
+   "D": "Radyoopak madde ile koroner arterleri gösterir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_kalp3",
+  "p": 152,
+  "hl": "kardiyak defektler tespit edilebilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Doppler ekokardiyografinin klasik ekokardiyografiye eklediği yarar hangisidir?",
+  "o": [
+   "Kalp hızının yavaşlatılması",
+   "Kapak seslerinin dinlenmesi",
+   "Kardiyak defektlerin tespit edilebilmesi",
+   "Perikard sıvısının boşaltılması",
+   "Koroner arterlerin arteriogramla gösterilmesi"
+  ],
+  "why": "Doppler ekoda Doppler USG tekniği kullanılır ve kardiyak defektler tespit edilebilir.",
+  "bolum": "Kalbin sinirleri, ağrısı ve görüntüleme",
+  "akilda": "Sinirler ve yansıyan ağrı|**Plexus cardiacus** (yüzeyel + derin) · **Sempatik**: üst **5 torakal** segment; **hız ↑** · **Parasempatik (n. vagus)**: **hız ↓** · Ağrı: **sol omuz, sol üst extremitenin iç tarafı**; **n. intercostobrachialis, T1-T3** = **yansıyan ağrı** · **Eko**: ultrason, **perikardiyal efüzyon**; **Doppler**: defektler · **Koroner anjiyografi**: **a. femoralis**'ten kateter",
+  "a": "C",
+  "x": {
+   "A": "N. vagus'un etkisidir.",
+   "B": "Steteskopla yapılır.",
+   "D": "Perikardiyosentezin amacıdır.",
+   "E": "Koroner anjiyografinin yaptığıdır."
+  }
  }
 ]
