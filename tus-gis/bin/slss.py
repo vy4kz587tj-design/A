@@ -47,22 +47,36 @@ def words(deck):
     json.dump(out, open(key, "w"), ensure_ascii=False); _mem[deck] = out
     return out
 
+_ocrm = {}
+def ocr_sayfa(deck):
+    """kendi yazı katmanı olmayan (OCR'lanan) sayfa numaraları"""
+    if deck not in _ocrm:
+        t = subprocess.run(["pdftotext", os.path.join(SLIDES, deck + ".pdf"), "-"], capture_output=True, text=True).stdout.split("\f")
+        _ocrm[deck] = {i for i, x in enumerate(t, 1) if len(x.split()) < 8}
+    return _ocrm[deck]
+
 def _ocr(src, pages, only=None):
-    res = []
-    for i, (pw, ph, ws) in enumerate(pages, 1):
-        if only is not None and i not in only:
-            res.append([pw, ph, ws]); continue
-        base = os.path.join(IMG, "ocr_tmp")
-        subprocess.run(["pdftoppm", "-r", "200", "-f", str(i), "-l", str(i), "-png", "-singlefile", src, base], check=True)
-        tsv = subprocess.run(["tesseract", base + ".png", "-", "-l", "tur", "tsv"], capture_output=True, text=True).stdout
+    """görsel slaytları tesseract ile okur (4 paralel, sayfa başına tek iş parçacığı)"""
+    import tempfile
+    from concurrent.futures import ThreadPoolExecutor
+    def tek(i):
+        pw, ph, ws = pages[i - 1]
+        if only is not None and i not in only: return [pw, ph, ws]
+        with tempfile.TemporaryDirectory() as d:
+            base = os.path.join(d, "p")
+            subprocess.run(["pdftoppm", "-r", "200", "-f", str(i), "-l", str(i), "-png", "-singlefile", src, base], check=True)
+            try:
+                tsv = subprocess.run(["tesseract", base + ".png", "-", "-l", "tur", "tsv"], capture_output=True, text=True,
+                                     timeout=90, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
+            except subprocess.TimeoutExpired: return [pw, ph, ws]
         s = 200 / 72.0; new = []
         for ln in tsv.splitlines()[1:]:
             f = ln.split("\t")
-            if len(f) < 12 or not f[11].strip(): continue
+            if len(f) < 12 or not f[11].strip() or float(f[10]) < 40: continue
             l, t, w, h = (int(x) for x in f[6:10])
             new.append({"text": f[11], "x0": l / s, "x1": (l + w) / s, "top": t / s, "bottom": (t + h) / s})
-        res.append([pw, ph, new])
-    return res
+        return [pw, ph, new]
+    with ThreadPoolExecutor(4) as ex: return list(ex.map(tek, range(1, len(pages) + 1)))
 
 def match(ws, find):
     ft = [t for t in (_norm(x) for x in find.split()) if t]
@@ -100,16 +114,14 @@ def locate(deck, p, hl):
 UCOL = [(220, 25, 25), (30, 90, 220), (15, 30, 110)]  # kırmızı, mavi, lacivert kalem
 
 def _segments(ws, s):
-    """kelimeleri satırlara ve bitişik parçalara böl -> [(x0,y0,x1,y1)] px"""
-    rows = {}
-    for w in ws: rows.setdefault(round(w["top"] / 5), []).append(w)
+    """kelimeleri görsel satırlara ve bitişik parçalara böl -> [(x0,y0,x1,y1)] px; parça içinde üst/alt kenar düz"""
     out = []
-    for g in rows.values():
-        g.sort(key=lambda w: w["x0"]); cur = None
+    for g in _rows(ws):
+        cur = None
         for w in g:
             h = w["bottom"] - w["top"]
-            if cur and w["x0"] - cur[2] / s < 2.2 * h:
-                cur[2] = w["x1"] * s; cur[1] = min(cur[1], w["top"] * s); cur[3] = max(cur[3], w["bottom"] * s)
+            if cur and w["x0"] - cur[2] / s < 2.2 * h and abs((w["bottom"] - w["top"]) - (cur[3] - cur[1]) / s) < 0.6 * h:
+                cur[2] = max(cur[2], w["x1"] * s); cur[1] = min(cur[1], w["top"] * s); cur[3] = max(cur[3], w["bottom"] * s)
             else:
                 if cur: out.append(tuple(cur))
                 cur = [w["x0"] * s, w["top"] * s, w["x1"] * s, w["bottom"] * s]
@@ -497,15 +509,29 @@ def shot(deck, p, hl, dpi=300, ans="", stem=""):
     im.save(out, "JPEG", quality=88, optimize=True)
     return out, q, 1.0 if ch else 0.0
 
-if __name__ == "__main__":
-    import sys
-    print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))
+def _ok_yeri(fr, lh, ws, pw, ph):
+    """çerçeveye giden ok (kuyruk, uç): soldan/sağdan/alttan/üstten; yazının üstüne en az binen yön"""
+    L = min(max(2.4 * lh, 0.065 * pw), 0.11 * pw); b = 2.0; e = 0.22 * lh
+    yc = (fr[1] + fr[3]) / 2; xc = fr[0] + min(0.25 * (fr[2] - fr[0]), 3 * lh)
+    ad = [((fr[0] - b - L, yc), (fr[0] - b, yc)), ((fr[2] + b + L, yc), (fr[2] + b, yc)),
+          ((xc, fr[3] + b + L), (xc, fr[3] + b)), ((xc, fr[1] - b - L), (xc, fr[1] - b))]
+    iyi = []
+    for i, ((ax, ay), (bx, by)) in enumerate(ad):
+        if not (1 <= ax <= pw - 1 and 1 <= ay <= ph - 1): continue
+        x0, x1, y0, y1 = min(ax, bx) - (e if i > 1 else 0), max(ax, bx) + (e if i > 1 else 0), min(ay, by) - (e if i < 2 else 0), max(ay, by) + (e if i < 2 else 0)
+        n = sum(w["x0"] < x1 and w["x1"] > x0 and w["top"] < y1 and w["bottom"] > y0 for w in ws)
+        iyi.append((n, i, ((ax, ay), (bx, by))))
+    if iyi and min(iyi)[0] == 0: return min(iyi)[2]
+    if fr[0] < 0.14 * pw: return "oluk"      # yazıya binmeden yer yok: ok, resmin solundaki boş şeritten girer
+    if iyi: return min(iyi)[2]
+    sol, sag = fr[0] - b, pw - fr[2] - b      # çerçeve slaydı kaplıyor: kalan boşluğa sığan kısa ok
+    if max(sol, sag) > 0.02 * pw: return ((1, yc), (fr[0] - b, yc)) if sol >= sag else ((pw - 1, yc), (fr[2] + b, yc))
+    return None
 
-def full_mark(deck, p, hl, ans="", stem="", dpi=200):
-    """klasik düzen SS: slaytın TAM sayfası (fosforlu + dilbilgisi altçizgili) + cevap geometrisi (pt, üst-sol köken):
-    (jpg, sayfa, işaret, (çerçeve x0,y0,x1,y1), (ok kuyruk, uç), pw, ph). Resim slayt başına tek (PDF küçük kalır);
-    lacivert kutu ve ok PDF'e vektör çizilir."""
+def yer(deck, p, hl, ans="", stem=""):
+    """cevabın slayttaki yeri (pt, üst-sol köken): (sayfa, (çerçeve x0,y0,x1,y1) | None, (ok kuyruk, uç) | "oluk" | None, pw, ph)"""
     pages = words(deck)
+    if hl == "-": return p, None, None, pages[p - 1][0], pages[p - 1][1]      # şekil sorusu: slaytın tamamı, işaretsiz
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
     ch = _anchor(pages[q - 1][2], hl if sc >= 0.6 else "", ans, stem)
@@ -514,22 +540,25 @@ def full_mark(deck, p, hl, ans="", stem="", dpi=200):
             if r != q and 1 <= r <= len(pages):
                 ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
                 if ch: q = r; break
-    path, pw, ph = slide_full(deck, q, dpi)
-    if not ch: return path, q, 0.0, None, None, pw, ph
-    rows = _rows(ch)
-    want = _tk(hl) | _tk(ans)
+    pw, ph, ws = pages[q - 1]
+    if not ch: return q, None, None, pw, ph
+    rows = _rows(ch); want = _tk(hl) | _tk(ans)
     if want:  # kutu yalnız cevabı taşıyan satırlar (bitişik blok)
         sc_ = [len(_tk(" ".join(w["text"] for w in g)) & want) for g in rows]
         if max(sc_) > 0:
             ix = [i for i, v in enumerate(sc_) if v > 0]; rows = rows[ix[0]:ix[-1] + 1]
-    boxes = sorted(((min(w["x0"] for w in g), min(w["top"] for w in g), max(w["x1"] for w in g), max(w["bottom"] for w in g)) for g in rows), key=lambda b: (b[1], b[0]))
+    boxes = [(min(w["x0"] for w in g), min(w["top"] for w in g), max(w["x1"] for w in g), max(w["bottom"] for w in g)) for g in rows]
     lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
-    fr = (min(b[0] for b in boxes) - 0.15 * lh, min(b[1] for b in boxes) - 0.12 * lh,
-          max(b[2] for b in boxes) + 0.15 * lh, max(b[3] for b in boxes) + 0.25 * lh)
-    want = _tk(hl) | _tk(ans)
-    best = max(range(len(rows)), key=lambda i: len(_tk(" ".join(w["text"] for w in rows[i])) & want)) if want else 0
-    g = rows[best]; yc = (min(w["top"] for w in g) + max(w["bottom"] for w in g)) / 2
-    L = max(2.6 * lh, 0.08 * pw)
-    if fr[0] - L > 2: ar = ((fr[0] - 2 - L, yc), (fr[0] - 2, yc))
-    else: ar = ((min(pw - 2, fr[2] + 2 + L), yc), (fr[2] + 2, yc))
-    return path, q, 1.0, fr, ar, pw, ph
+    fr = (max(1, min(b[0] for b in boxes) - 0.15 * lh), max(1, min(b[1] for b in boxes) - 0.12 * lh),
+          min(pw - 1, max(b[2] for b in boxes) + 0.15 * lh), min(ph - 1, max(b[3] for b in boxes) + 0.25 * lh))
+    return q, fr, _ok_yeri(fr, lh, ws, pw, ph), pw, ph
+
+def full_mark(deck, p, hl, ans="", stem="", dpi=200):
+    """yer() + slaytın fosforlu resmi: (jpg, sayfa, işaret, çerçeve, ok, pw, ph)"""
+    q, fr, ar, pw, ph = yer(deck, p, hl, ans, stem)
+    path, _, _ = slide_full(deck, q, dpi)
+    return path, q, 1.0 if fr else 0.0, fr, ar, pw, ph
+
+if __name__ == "__main__":
+    import sys
+    print(shot(sys.argv[1], int(sys.argv[2]), sys.argv[3]))

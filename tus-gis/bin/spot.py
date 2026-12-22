@@ -6,8 +6,6 @@ Kullanım: python3 -I bin/spot.py <deste>
 import os, re, sys, json, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reportlab.pdfgen import canvas as rcanvas
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 import proto as P
@@ -79,6 +77,7 @@ KISALTMA = {"GİS", "TUS", "DNA", "RNA", "ATP", "ADP", "PCR", "CFU", "IgA", "IgG
 
 
 def baslik_duzelt(t):
+    if t != t.upper(): return t                # normal yazılmış başlık aynen (Latince i/ı bozulmasın)
     out = []
     for w in t.split():
         c = re.sub(r"[^A-Za-zÇĞİÖŞÜçğıöşü]", "", w)
@@ -114,94 +113,57 @@ def basligi_sigdir(bas, w, en=3):
     return T, len(sar(bas, "ELB", T, w - 18))
 
 
-def kart_ciz(c, x, y, w, h, bas, md, p, ders):
-    """TUS Analiz kartı: kalın kırmızı başlık, siyah alt başlık,
-       mor çerçeveli kutu + pembe yazı, mavi madde listesi, kareli zemin."""
-    AB, KB, MB = w * 0.052, w * 0.052, w * 0.056
-    SM = MB * 1.30
-    bas = baslik_duzelt(bas)
-    T, bl = basligi_sigdir(bas, w)
-    c.saveState()
-    c.setFillColorRGB(1, 1, 1); c.setStrokeColorRGB(*CERCEVE); c.setLineWidth(1.3)
-    c.rect(x, y, w, h, fill=1, stroke=1)
-    c.setStrokeColorRGB(*KARE); c.setLineWidth(0.45)
-    adim = w / 5.2
+def olcu(bas, md, w):
+    """kart dizgisi: puntolar, satırlar, yükseklik. İlk madde (tanım) mor kutuya, kalanı listeye"""
+    MB = w * 0.052; SM = MB * 1.30; T, _ = basligi_sigdir(baslik_duzelt(bas), w)
+    bl = sar(baslik_duzelt(bas), "ELB", T, w - 16)
+    kutu = sar(md[0], "EL", MB, w - 34) if md else []; liste = [sar(m, "EL", MB, w - w * 0.20) for m in md[1:]]
+    h = T * 0.98 + (len(bl) - 1) * T * 0.92 + MB * 1.5 + (len(kutu) * SM + MB * 0.9) + MB * 0.9 + sum(len(l) * SM + SM * 0.18 for l in liste) + 8
+    return MB, SM, T, bl, kutu, liste, h
+
+
+def kart_ciz(c, x, y, w, bas, md, p):
+    """TUS Analiz kartı: kalın kırmızı başlık, mor çerçeveli kutuda pembe anahtar cümle, mavi madde listesi, kareli zemin"""
+    MB, SM, T, bl, kutu, liste, h = olcu(bas, md, w); c.saveState()
+    c.setFillColorRGB(1, 1, 1); c.setStrokeColorRGB(*CERCEVE); c.setLineWidth(1.3); c.rect(x, y, w, h, fill=1, stroke=1)
+    c.setStrokeColorRGB(*KARE); c.setLineWidth(0.45); adim = w / 14
     gy = y + adim
-    while gy < y + h - 2:
-        c.line(x + 2, gy, x + w - 2, gy); gy += adim
+    while gy < y + h - 2: c.line(x + 2, gy, x + w - 2, gy); gy += adim
     gx = x + adim
-    while gx < x + w - 2:
-        c.line(gx, y + 2, gx, y + h - 2); gx += adim
-
-    ty = y + h - T * 0.98
-    c.setFont("ELB", T); c.setFillColorRGB(*KIRMIZI)
-    for ln in sar(bas, "ELB", T, w - 16):
-        c.drawCentredString(x + w / 2, ty, ln); ty -= T * 0.92
-    ty += T * 0.92 - AB * 2.0
-    c.setFont("EL", AB); c.setFillColorRGB(*SIYAH)
-    c.drawCentredString(x + w / 2, ty, "bilinmesi gerekenler"); ty -= AB * 2.0
-
-    c.setStrokeColorRGB(*MOR); c.setLineWidth(1.6)
-    kh = KB * 1.75
-    c.rect(x + 9, ty - KB * 0.45, w - 18, kh, fill=0, stroke=1)
-    c.setFont("EL", KB); c.setFillColorRGB(*PEMBE)
-    c.drawString(x + 15, ty, f"slayt {p}")
-    ty -= kh + MB * 0.9
-
-    c.setFillColorRGB(*MAVI)
-    for m in md:
-        satirlar = sar(m, "EL", MB, w - w * 0.22)
-        for i, ln in enumerate(satirlar):
-            if ty < y + 8:
-                break
-            if i == 0:
-                c.setFont("EL", MB * 1.25)
-                c.drawString(x + w * 0.075, ty, "•")
-            c.setFont("EL", MB)
-            c.drawString(x + w * 0.145, ty, ln); ty -= SM
+    while gx < x + w - 2: c.line(gx, y + 2, gx, y + h - 2); gx += adim
+    ty = y + h - T * 0.98; c.setFont("ELB", T); c.setFillColorRGB(*KIRMIZI)
+    for ln in bl: c.drawCentredString(x + w / 2, ty, ln); ty -= T * 0.92
+    ty += T * 0.92 - MB * 1.5; kh = len(kutu) * SM + MB * 0.5
+    c.setStrokeColorRGB(*MOR); c.setLineWidth(1.6); c.setFillColorRGB(1, 0.975, 0.99); c.rect(x + 9, ty - kh + MB * 0.55, w - 18, kh, fill=1, stroke=1)
+    c.setFillColorRGB(*PEMBE); c.setFont("EL", MB); yy = ty - MB * 0.45
+    for ln in kutu: c.drawCentredString(x + w / 2, yy, ln); yy -= SM
+    ty = ty - kh - MB * 0.75; c.setFillColorRGB(*MAVI)
+    for l in liste:
+        c.setFont("EL", MB * 1.25); c.drawString(x + w * 0.055, ty, "•"); c.setFont("EL", MB)
+        for ln in l: c.drawString(x + w * 0.115, ty, ln); ty -= SM
         ty -= SM * 0.18
-    c.restoreState()
+    c.setFont("LSR", 6.2); c.setFillColorRGB(*GRI); c.drawRightString(x + w - 5, y + 4, f"slayt {p}"); c.restoreState()
 
 
-def kur(deste):
-    ders, konu = P.DECKS[deste]
-    kk = kartlar(deste)
-    W, H = A4
-    M = 14 * mm
-    KW = (W - 2 * M - 8 * mm) / 2
-    UST = H - M - 20 * mm
-    ALT = M
-    ARA = 7 * mm
-
-    yol = os.path.join(KOK, "out", f"{ders} - {konu} - spot kartlar.pdf")
-    c = rcanvas.Canvas(yol, pagesize=A4)
-
+def kur(deste, yol=None):
+    ders, konu = P.DECKS[deste]; kk = kartlar(deste)
+    W, H = 551.6, 777.6; M = 34; ARA = 14; KW = (W - 2 * M - ARA) / 2; UST = H - 64; ALT = 30   # kitapla aynı sayfa boyu
+    yol = yol or os.path.join(KOK, "out", f"{ders} - {konu} - spot kartlar.pdf"); c = rcanvas.Canvas(yol, pagesize=(W, H))
     def baslik():
-        c.setFont("LSB", 13); c.setFillColorRGB(*KIRMIZI)
-        c.drawCentredString(W / 2, H - M - 4, f"{ders} – {konu} · SPOT KARTLAR")
-
-    baslik()
-    kol = [UST, UST]                       # iki sütunun o anki alt sınırı
-    for bas, md, p in kk:
-        AB, KB, MB = KW * 0.052, KW * 0.052, KW * 0.056
-        SM = MB * 1.30
-        T, bl = basligi_sigdir(baslik_duzelt(bas), KW)
-        ml = [len(sar(m, "EL", MB, KW - KW * 0.22)) for m in md]
-        KH = T * 0.98 + (bl - 1) * T * 0.92 + AB * 2.7 + KB * 1.75 + MB * 0.9 \
-             + sum(n * SM + SM * 0.18 for n in ml) + 8
-        j = 0 if kol[0] >= kol[1] else 1
-        if kol[j] - KH < ALT:
-            if min(kol) - KH < ALT:
-                c.showPage(); baslik(); kol = [UST, UST]; j = 0
-            else:
-                j = 1 - j
-        cx = M + j * (KW + 8 * mm)
-        cy = kol[j] - KH
-        kart_ciz(c, cx, cy, KW, KH, bas, md, p, ders)
-        kol[j] = cy - ARA
-    c.showPage(); c.save()
-    print(f"{yol}: {len(kk)} kart, {os.path.getsize(yol)/1e6:.1f} MB")
-    return yol
+        t = f"{P.U(konu)} · SPOT KARTLAR"; pt = min(13, 13 * (W - 2 * M) / pdfmetrics.stringWidth(t, "LSB", 13))
+        c.setFont("LSB", pt); c.setFillColorRGB(*KIRMIZI); c.drawCentredString(W / 2, H - 42, t)
+    baslik(); kol = [UST, UST]; kalan = list(kk)
+    while kalan:                                   # sıradaki kart sığmıyorsa sığan ilk kart öne alınır (yarım sayfa boş kalmasın)
+        j = 0 if kol[0] >= kol[1] else 1; sec = None
+        for jj in (j, 1 - j):
+            sec = next((i for i, (b_, m_, _) in enumerate(kalan) if kol[jj] - olcu(b_, m_, KW)[-1] >= ALT), None)
+            if sec is not None: j = jj; break
+        if sec is None:
+            if kol == [UST, UST]: sec = 0          # sayfadan uzun kart: yine de bas
+            else: c.showPage(); baslik(); kol = [UST, UST]; continue
+        b_, m_, p_ = kalan.pop(sec); h = olcu(b_, m_, KW)[-1]
+        kart_ciz(c, M + j * (KW + ARA), kol[j] - h, KW, b_, m_, p_); kol[j] -= h + ARA
+    c.showPage(); c.save(); print(f"{yol}: {len(kk)} kart, {os.path.getsize(yol) / 1e6:.1f} MB"); return yol
 
 
 if __name__ == "__main__":

@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+"""Destedeki kopya slaytları bulur (kullanıcı: "aynısından 2 tane varsa birini yap").
+Önce yazı (kelime kümesi), yazısı az slaytlarda küçültülmüş görüntü karşılaştırılır. -> {kopya: asıl}
+Kullanım: python3 -I bin/kopya.py <deste>..."""
+import os, sys, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import slss
+KL = os.path.join(slss.ROOT, "idx", "kopya"); os.makedirs(KL, exist_ok=True)
+
+def kopyalar(deck):
+    f = os.path.join(KL, deck + ".json")
+    if os.path.exists(f): return {int(k): v for k, v in json.load(open(f)).items()}
+    import pypdfium2
+    pdf = pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf"))
+    im, kel = [], []
+    for i, (pw, ph, ws) in enumerate(slss.words(deck)):
+        b = pdf[i].render(scale=96 / pw).to_pil().convert("L").resize((48, 36))
+        px = list(b.get_flattened_data()); o = sum(px) / len(px); im.append([v - o for v in px])
+        kel.append({w for w in (slss._norm(x["text"]) for x in ws) if len(w) > 2})
+    def r(a, b):
+        s = sum(x * y for x, y in zip(a, b)); n = (sum(x * x for x in a) * sum(y * y for y in b)) ** .5
+        return s / n if n else 1.0
+    out = {}
+    for j in range(len(im)):
+        for i in range(j):
+            if i in out: continue
+            A, B = kel[i], kel[j]; ort = len(A & B) / max(1, min(len(A), len(B))); g = r(im[i], im[j])
+            es = len(A & B) / max(1, len(A | B))
+            if (es > 0.9 and len(A | B) >= 15) or (es > 0.8 and len(A | B) >= 5 and g > 0.55) or (es > 0.55 and ort > 0.9 and g > 0.9) or g > 0.985:
+                out[j] = i; break
+    out = {j + 1: i + 1 for j, i in out.items()}
+    json.dump(out, open(f, "w")); return out
+
+if __name__ == "__main__":
+    for d in sys.argv[1:]: print(d, len(slss.words(d)), "slayt, kopya:", " ".join(f"{k}={v}" for k, v in kopyalar(d).items()))

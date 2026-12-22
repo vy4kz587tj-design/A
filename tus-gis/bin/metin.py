@@ -22,24 +22,27 @@ def ocr_pages(pdf):
 
 
 def ocr(pdf, i):
+    """tek sayfa OCR; OMP_THREAD_LIMIT=1 olmadan tesseract çok iş parçacığında dakikalarca takılıyordu"""
     with tempfile.TemporaryDirectory() as d:
         base = os.path.join(d, "p")
-        subprocess.run(["pdftoppm", "-r", "300", "-f", str(i), "-l", str(i), "-png", "-singlefile", pdf, base],
+        subprocess.run(["pdftoppm", "-r", "200", "-f", str(i), "-l", str(i), "-gray", "-singlefile", pdf, base],
                        check=True, capture_output=True)
-        return subprocess.run(["tesseract", base + ".png", "-", "-l", "tur+eng"],
-                              capture_output=True, text=True).stdout
+        try:
+            return subprocess.run(["tesseract", base + ".pgm", "-", "-l", "tur+eng"], capture_output=True, text=True,
+                                  timeout=90, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
+        except subprocess.TimeoutExpired:
+            print(f"OCR zaman aşımı: sayfa {i}", file=sys.stderr); return ""
 
 
 def pdf_pages(pdf):
     c, need = ocr_pages(pdf)
-    out = {}
-    for i in range(1, c.page_count + 1):
-        t = subprocess.run(["pdftotext", "-f", str(i), "-l", str(i), pdf, "-"],
-                           capture_output=True, text=True).stdout
-        if i in need or len(t.strip()) < 20:
-            t = ocr(pdf, i) or t
-        out[i] = t.strip()
-    return out, len(need)
+    from concurrent.futures import ThreadPoolExecutor
+    ham = subprocess.run(["pdftotext", pdf, "-"], capture_output=True, text=True).stdout.split("\f")
+    ham += [""] * (c.page_count - len(ham))
+    sec = [i for i in range(1, c.page_count + 1) if i in need or len(ham[i - 1].strip()) < 20]
+    with ThreadPoolExecutor(4) as ex: oku = dict(zip(sec, ex.map(lambda i: ocr(pdf, i), sec)))
+    out = {i: (oku.get(i) or ham[i - 1]).strip() for i in range(1, c.page_count + 1)}
+    return out, len(sec)
 
 
 def office_pages(path):

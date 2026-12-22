@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Klasik düzen (kullanıcı referansı: "ANATOMİ - Pancreas ve Dalak ... 240 soru (ss li, okla)"):
-önce fosforlu slaytlar; sonra A4 iki sütun: kırmızı kök/şık, "Doğru cevap: X) metin [etiket]", slayt cümlesi (kalın italik),
-slaytın TAM sayfası (kırmızı çerçeve + kırmızı bant "Slayt N", cevap lacivert kutu + lacivert ok);
-SS'siz sorular, cevap anahtarı tablosu ve açıklamalı cevaplar en sonda.
+önce fosforlu slaytlar; sonra iki sütun: kök/şık, slayt cümlesi, çeldirici gerekçeleri, cevap rozeti ve cevabın slayttaki yeri
+(lacivert kutu + ok). Slaytlar VEKTÖR gömülür (vektor.py): yazı her yakınlaştırmada keskin, slayt PDF'te bir kez yer alır.
+Slaydın ilk sorusunda slaytın tamamı, sonrakilerde cevabın çevresi; KODLA kutusu grubun sonunda bir kez.
 Kullanım: python3 -I bin/klasik.py <deste> [--ornek SAYFA]"""
 import os, sys, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -10,7 +10,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from tus import draw, tw
-import slss, proto, karikatur, kapak
+import slss, proto, karikatur, kapak, vektor
 
 W, H = 551.6, 777.6                      # yayınevi soru kitabı boyutu
 M = 38; GAP = 22; CW = (W - 2 * M - GAP) / 2; TOP = H - 72; BOT = 52
@@ -18,7 +18,6 @@ RED = (0.78, 0.07, 0.09); INK = (0.08, 0.08, 0.08); BLK = (0, 0, 0); GRAY = (0.4
 NAVY = (0.11, 0.22, 0.45)
 LACI = (0.11, 0.22, 0.45)
 MOR = (0.42, 0.18, 0.62); MORZ = (0.955, 0.935, 1.0)  # KODLA kutusu (sarı slayttan ayrılsın)
-DPI = 200  # slayt sayfaları ve SS aynı resmi kullanır (tek gömülür)
 
 NUM = re.compile(r"[ \t]*[,;]?[ \t]+(?=(?:\*\*)?(?:\d{1,2}[.)]|\d\.\d)(?:\*\*)?\s+(?:\*\*)?[A-ZÇĞİÖŞÜ])")
 def liste(t):
@@ -42,7 +41,7 @@ class K:
         draw(c, M + 13, H - 41.5, sol, "LSB", 7.8)
         draw(c, W - M - w2 + 13, H - 41.5, sag, "LSB", 7.8)
         c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.0); c.line(M, H - 54, W - M, H - 54)
-        c.setLineWidth(0.6); c.line(W / 2, H - 60, W / 2, BOT - 12)          # sütun ayracı
+        c.setLineWidth(0.6); c.line(W / 2, H - (104 if self.page == 1 else 60), W / 2, BOT - 12)          # sütun ayracı
         c.line(M, BOT - 20, W - M, BOT - 20)
         n = str(self.page)
         c.setFillColorRGB(*NAVY); c.circle(W / 2, BOT - 20, 9, stroke=0, fill=1)
@@ -87,10 +86,20 @@ class K:
         if sub: draw(c, self.x() + (CW - tw(sub, "LSB", 9)) / 2, self.y - 26, sub, "LSB", 9)
         self.y -= hh + 14
 
+    def bolum(self, ad):
+        """konu başlığı: sol kırmızı çubuk + lacivert başlık (sütun genişliği)"""
+        c = self.c; L = self.lines([(proto.U(ad), "LSB", NAVY)], 9.6, CW - 14); hh = len(L) * 12.4 + 7
+        self.need(hh + 120); x = self.x(); y = self.y
+        c.setFillColorRGB(0.93, 0.95, 0.985); c.rect(x, y - hh, CW, hh, stroke=0, fill=1)
+        c.setFillColorRGB(*RED); c.rect(x, y - hh, 3.2, hh, stroke=0, fill=1); c.setFillColorRGB(*NAVY)
+        for i, ln in enumerate(L): draw(c, x + 10, y - 12.6 - i * 12.4, " ".join(w for w, _, _ in ln), "LSB", 9.6)
+        ad_ = f"b{self.page}_{self.col}_{int(y)}"; c.bookmarkPage(ad_); c.addOutlineEntry(ad, ad_, 1, 0)
+        self.y -= hh + 12
+
     def stem(self, n, q):
         st = [(q["stem"], "LSB", BLK)]
         ind = max(15, tw(f"{n}.", "LSB", 9.2) + 6)
-        self.need(self.h(st, 9.2, 11.8, ind) + 5 * 12.4 + 12)
+        self.need(self.h(st, 9.2, 11.8, ind) + sum(self.h([(o, "LS", BLK)], 9.0, 12.4, ind + 16) for o in q["o"][:5]) + 12)
         self.para(st, 9.2, 11.8, indent=ind, lead=(f"{n}.", "LSB", BLK, 0))
         self.y -= 4
         for i, o in enumerate(q["o"][:5]):
@@ -118,10 +127,10 @@ class K:
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
             o = q["o"]["ABCDE".index(L)]
-            self.para([(f"{L}) {o}:", "LSBI", INK), (why, "LSI", INK)], 7.8, 10.2, indent=12, lead=("•", "LSB", NAVY, 3))
+            self.para([(f"{L}) {o}:", "LSB", INK), (why, "LS", INK)], 8.1, 10.5, indent=12, lead=("•", "LSB", NAVY, 3))
         if q.get("trap"):
             t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
-            self.para([("Dikkat:", "LSBI", NAVY), (t, "LSI", INK)], 7.8, 10.2, indent=6)
+            self.para([("Dikkat:", "LSB", RED), (t, "LS", INK)], 8.1, 10.5, indent=6)
         self.y -= 4
         self.cevap_rozet(a, self.etiket(q))
 
@@ -137,39 +146,73 @@ class K:
             c.setFillColorRGB(*GRAY); draw(c, self.x(), y + 4.4, et, "LS", 6.8)
         self.y -= rh + 8
 
-    def ss(self, q):
-        try:
-            path, pg, ok, fr, ar, pw, ph = slss.full_mark(q["deck"], int(q["p"]), q.get("hl", ""), q["o"]["ABCDE".index(q["a"])], q["stem"], DPI)
-        except Exception as e:
-            print("SS hata", q.get("p"), e); return
-        w = CW; h = w * ph / pw; bh = 14; k = w / pw
-        self.need(h + bh + 4)
-        c = self.c; x = self.x(); y = self.y
-        c.drawImage(ImageReader(path), x, y - h, w, h)
-        if fr:  # lacivert kutu + lacivert ok (vektör)
-            X = lambda v: x + v * k; Y = lambda v: y - v * k
-            c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.3)
-            c.rect(X(fr[0]), Y(fr[3]), (fr[2] - fr[0]) * k, (fr[3] - fr[1]) * k)
-            (tx, ty), (hx, hy) = ar; d = 1 if hx > tx else -1; aw = 6.5
-            c.setLineWidth(2.2); c.line(X(tx), Y(ty), X(hx) - d * aw, Y(hy))
-            c.setFillColorRGB(*NAVY); pth = c.beginPath()
-            pth.moveTo(X(hx), Y(hy)); pth.lineTo(X(hx) - d * aw, Y(hy) + 3.6); pth.lineTo(X(hx) - d * aw, Y(hy) - 3.6); pth.close()
-            c.drawPath(pth, stroke=0, fill=1)
+    @staticmethod
+    def kesit(deck, pg, fr, ok, pw, ph, oran=0.40):
+        """cevabın çevresini gösteren yatay şerit (üst, alt); satır ortasından kesmez"""
+        ys = [fr[1], fr[3]] + ([ok[0][1], ok[1][1]] if isinstance(ok, tuple) else [])
+        pay = 0.035 * ph; a, b = max(0, min(ys) - pay), min(ph, max(ys) + pay)
+        eks = max(0, oran * ph - (b - a)); a -= eks / 2; b += eks / 2
+        if a < 0: b -= a; a = 0
+        if b > ph: a = max(0, a - (b - ph)); b = ph
+        for _ in range(4):   # kesilen satırı bütünüyle içeri al
+            ws = slss.words(deck)[pg - 1][2]; a0, b0 = a, b
+            for w in ws:
+                if w["top"] < a < w["bottom"] and w["bottom"] - w["top"] < 0.12 * ph: a0 = min(a0, w["top"] - 2)
+                if w["top"] < b < w["bottom"] and w["bottom"] - w["top"] < 0.12 * ph: b0 = max(b0, w["bottom"] + 3)
+            if (a0, b0) == (a, b): break
+            a, b = max(0, a0), min(ph, b0)
+        return (0, ph) if b - a > 0.85 * ph else (a, b)
+
+    def ok_ciz(self, kuyruk, uc, kal):
+        """lacivert ok, ince beyaz kenarlı (koyu resim üstünde de görünür); koordinatlar sayfa pt"""
+        import math
+        (ax, ay), (bx, by) = kuyruk, uc; L = math.hypot(bx - ax, by - ay) or 1
+        ux, uy = (bx - ax) / L, (by - ay) / L; px, py = -uy, ux; bas = min(3.4 * kal, 0.62 * L); c = self.c
+        for renk, e in (((1, 1, 1), 0.9), (NAVY, 0)):
+            g, h = kal / 2 + e, 1.75 * kal + e; cx, cy = bx - ux * bas, by - uy * bas
+            n = [(ax - ux * e + px * g, ay - uy * e + py * g), (cx + px * g, cy + py * g), (cx + px * h - ux * e, cy + py * h - uy * e),
+                 (bx + ux * e, by + uy * e), (cx - px * h - ux * e, cy - py * h - uy * e), (cx - px * g, cy - py * g), (ax - ux * e - px * g, ay - uy * e - py * g)]
+            pt = c.beginPath(); pt.moveTo(*n[0])
+            for v in n[1:]: pt.lineTo(*v)
+            pt.close(); c.setFillColorRGB(*renk); c.drawPath(pt, stroke=0, fill=1)
+
+    def ss(self, q, tam=True, kod=True):
+        """cevabın slayttaki yeri; tam=False → yalnız cevabın çevresi. kod=False → KODLA kutusu grubun son sorusunda"""
+        pg, fr, ok, pw, ph = slss.yer(q["deck"], int(q["p"]), q.get("hl", ""), q["o"]["ABCDE".index(q["a"])], q["stem"])
+        ol = 17 if ok == "oluk" else 0      # ok için resmin solunda boş şerit
+        k = (CW - ol) / pw; bh = 14; a, b = 0, ph; kalan = self.y - BOT - bh - 4
+        if fr and (not tam or kalan < ph * k):
+            for oran in (0.42, 0.32, 0.24):   # tam slayt sığmıyor ama kesit sığıyor → sütunu boş bırakma
+                ka, kb = self.kesit(q["deck"], pg, fr, ok, pw, ph, oran)
+                if kalan >= (kb - ka) * k: a, b = ka, kb; break
+            else:
+                if not tam: a, b = self.kesit(q["deck"], pg, fr, ok, pw, ph)
+        h = (b - a) * k; self.need(h + bh + 4)
+        c = self.c; x = self.x(); y = self.y; w = CW
+        c.saveState(); kl = c.beginPath(); kl.rect(x + ol, y - h, w - ol, h); c.clipPath(kl, stroke=0, fill=0)
+        c.translate(x + ol, y - h - (ph - b) * k); c.scale(k, k); c.doForm(f"SL{pg}"); c.restoreState()
+        if fr:
+            X = lambda v: x + ol + v * k; Y = lambda v: y - (v - a) * k
+            if ol: yo = (fr[1] + fr[3]) / 2; ok = (((1.5 - ol) / k, yo), (fr[0] - 1, yo))
+            c.setStrokeColorRGB(*NAVY); c.setLineWidth(1.35)
+            c.roundRect(X(fr[0]), Y(fr[3]), (fr[2] - fr[0]) * k, (fr[3] - fr[1]) * k, 1.6)
+            if ok: self.ok_ciz((X(ok[0][0]), Y(ok[0][1])), (X(ok[1][0]), Y(ok[1][1])), 2.3)
         t = f"Slayt {pg}"; tw_ = tw(t, "LSB", 7.2) + 24
+        c.setFillColorRGB(1, 1, 1); c.rect(x, y - h - bh, w, bh, stroke=0, fill=1)
         c.setFillColorRGB(*NAVY); c.roundRect(x + 6, y - h - bh + 2, tw_, bh - 3, 5.5, stroke=0, fill=1)
         c.setFillColorRGB(1, 1, 1); draw(c, x + 18, y - h - bh + 5.8, t, "LSB", 7.2)
-        c.setStrokeColorRGB(*NAVY); c.setLineWidth(1); c.rect(x, y - h - bh, w, h + bh)
+        c.setStrokeColorRGB(*NAVY); c.setLineWidth(1); c.line(x, y - h, x + w, y - h); c.rect(x, y - h - bh, w, h + bh)
         self.y -= h + bh + 8
-        if q.get("akilda"): self.kodla(q["akilda"])
+        if kod and q.get("akilda"): self.kodla(q["akilda"])
         self.ayrac()
 
     def ayrac(self):
         """sorular arası boşluk + ince kesikli çizgi"""
-        self.y -= 13
+        self.y -= 10
         if self.y - 40 > BOT:
             c = self.c; c.setStrokeColorRGB(.72, .72, .72); c.setLineWidth(.6); c.setDash(2, 2)
             c.line(self.x() + 18, self.y, self.x() + CW - 18, self.y); c.setDash()
-        self.y -= 23
+        self.y -= 18
 
     def glue_lines(self, segs, size, width):
         """kelime içi biçim değişimi (**M**utualizm) boşluksuz: (kelime, font, renk, öncesinde boşluk?)"""
@@ -273,31 +316,35 @@ def build(deck, ornek=None):
     T = proto.U(title).replace(" VE ", " ve ")
     name = f"{ders} - {title} - fosforlu alti cizili - {nf} soru (ss li).pdf"
     out = os.path.join(slss.ROOT, "out", name)
-    global DPI
     n0 = len(slss.words(deck)); DPI = 260 if n0 <= 60 else (210 if n0 <= 90 else 170)
-    k = K(out, ders, T)
-    # 1) slaytlar (yatay, fosforlu)
-    n = len(slss.words(deck)); rng = [ornek] if ornek else range(1, n + 1)
-    for p in rng:
-        path, pw, ph = slss.slide_full(deck, p, DPI)
-        k.c.setPageSize((pw, ph)); k.c.drawImage(ImageReader(path), 0, 0, pw, ph); k.c.showPage()
+    k = K(out, ders, T); c = k.c
+    c.setTitle(f"{ders} - {title}"); c.setSubject(f"{nf} soru")
+    # 1) slaytlar: destenin kendi aralığı, kopyalar bir kez; içerik vektor.gom ile doldurulur
+    rng = [ornek] if ornek else proto.slaytlar(deck)
     if ornek: full = [q for q in full if int(q.get("p", 0)) == ornek]; prac = [q for q in prac if int(q.get("p", 0)) == ornek]
+    W_ = slss.words(deck)
+    for p in range(1, len(W_) + 1): c.beginForm(f"SL{p}", 0, 0, W_[p - 1][0], W_[p - 1][1]); c.endForm()
+    for i, p in enumerate(rng):
+        pw, ph = W_[p - 1][:2]; c.setPageSize((pw, ph)); c.doForm(f"SL{p}")
+        if i == 0: c.bookmarkPage("slayt"); c.addOutlineEntry("Slaytlar", "slayt", 0, 0)
+        c.showPage()
     # 2) başlık + SS'li sorular
-    k.page = 0; k.new_page(); c = k.c
-    t = f"{proto.U(title)} – {len(full) + len(prac)} SORU"; c.setFillColorRGB(*RED)
-    draw(c, (W - tw(t, "LSB", 15)) / 2, k.y - 14, t, "LSB", 15)
-    yy = k.y - 26
-    k.y = k.top = yy - 22
-    k.band(f"{proto.U(title)}", f"(1–{len(full)})")
-    i = 0
+    k.page = 0; k.new_page(); c.bookmarkPage("soru"); c.addOutlineEntry("Sorular", "soru", 0, 0)
+    t = f"{proto.U(title)} – {len(full) + len(prac)} SORU"; pt_ = min(15, 15 * (W - 2 * M) / tw(t, "LSB", 15)); c.setFillColorRGB(*RED)
+    draw(c, (W - tw(t, "LSB", pt_)) / 2, k.y - 14, t, "LSB", pt_)
+    k.y = k.top = k.y - 34
+    if not any(q.get("bolum") for q in full): k.band(f"{proto.U(title)}", f"(1–{len(full)})")
+    i = 0; bol = None
     kar = karikatur.spec(deck)
     for j, q in enumerate(full):
-        i += 1; k.stem(i, q); k.answer(q); k.ss(q)
+        i += 1; onc = full[j - 1] if j else {}; son_ = full[j + 1] if j + 1 < len(full) else {}
+        if q.get("bolum") and q["bolum"] != bol: bol = q["bolum"]; k.bolum(bol)
+        k.stem(i, q); k.answer(q)
+        k.ss(q, tam=str(onc.get("p")) != str(q["p"]), kod=q.get("akilda") != son_.get("akilda"))
         p_ = str(q.get("p")); son = j + 1 == len(full) or str(full[j + 1].get("p")) != p_
         if son and p_ in kar:  # slayt grubunun sonunda karikatür sayfası
             k.new_page(); k.c.drawImage(ImageReader(kapak.ciz(deck, p_, kar[p_])), 0, 0, W, H)
             if j + 1 < len(full): k.new_page()
-    k.kartlar(full)
     # 3) SS'siz sorular + anahtar + açıklamalar
     items = []
     if prac:
@@ -307,6 +354,8 @@ def build(deck, ornek=None):
             i += 1; k.stem(i, q); k.y -= 6; items.append((i, q))
         k.key_table(items, proto.U(title)); k.explained(items)
     k.c.showPage(); k.c.save()
+    n_, agir = vektor.gom(out, deck)
+    if agir: print("resim olarak giren ağır slaytlar:", agir)
     print(f"{out}: {nf} SS'li + {npr} SS'siz, {os.path.getsize(out) / 1e6:.1f} MB")
     return out
 

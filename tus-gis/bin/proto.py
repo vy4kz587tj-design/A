@@ -23,9 +23,9 @@ TRAP = (0.70, 0.36, 0.02); QBG = (0.93, 0.94, 0.97); GREEN = (0.10, 0.50, 0.22)
 
 DECKS = {
  "k1_an_thorax": ("ANATOMİ", "Thorax Duvarı ve Anatomisi"),
- "k1_an_kalp": ("ANATOMİ", "Kalbin Yeri, Duvarı ve Pericardium"),
- "k1_an_kalp2": ("ANATOMİ", "Kalbin Dış Yüzü ve Boşlukları"),
- "k1_an_kalp3": ("ANATOMİ", "Kalp Kapakları, İletim Sistemi ve Koroner Dolaşım"),
+ "k1_an_kalp": ("ANATOMİ", "Kalbin Dış Yüzü, Boşlukları ve Kapakları"),
+ "k1_an_kalp2": ("ANATOMİ", "Kalbin İzdüşümü, Duvarı, Pericardium ve İletim Sistemi"),
+ "k1_an_kalp3": ("ANATOMİ", "Koroner Dolaşım, Kalp Venleri ve Büyük Damarlar"),
  "k1_an_fetal": ("ANATOMİ", "Fetal Dolaşım ve Konjenital Kalp Anomalileri"),
  "k1_an_arter1": ("ANATOMİ", "Arterler I"),
  "k1_an_arter2": ("ANATOMİ", "Arterler II"),
@@ -382,6 +382,15 @@ class Book:
     def save(self): self.c.showPage(); self.c.save()
 
 # ------------------------------------------------------------------------------------------
+# aynı PDF'i paylaşan ya da içinde deste iki kez geçen dersler: (ilk, son) slayt
+ARALIK = {"k1_an_kalp": (1, 58), "k1_an_kalp2": (59, 95), "k1_an_kalp3": (96, 152)}
+
+def slaytlar(deck):
+    """kitaba basılacak slayt numaraları: destenin aralığı, kopyalar (kopya.py) hariç"""
+    import kopya
+    a, b = ARALIK.get(deck, (1, len(slss.words(deck)))); kp = kopya.kopyalar(deck)
+    return [p for p in range(a, b + 1) if not (p in kp and a <= kp[p] <= b)]
+
 def load(globs):
     qs = []
     for g in globs:
