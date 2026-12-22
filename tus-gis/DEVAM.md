@@ -261,3 +261,8 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   Arterler2 `1CKzSlsxCd3pDJBGMDjA6UxoKsdkRxGaf`, Aeterler3 `1eFkYPdZWWFppxfsylpAXteJL39kjT0uD`,
   venler `1lEbPok2udGJxr-rFfH1XBlDzuTeXRmPq`, lenf `1SLGcSHzXwzpFq6UZS5CDLkD3ypOshwIT`.
   Çözüm: kullanıcı dosyaları sohbete yüklesin ya da linki "bağlantıya sahip herkes" yapsın; sonra normal akış.
+- 22.12 00:30 — mikro destelerinin banka havuzu da incelendi (35 aday): kullanılabilir soru çıkmadı.
+  Temiz olan 3 tanesinin (TUS 2026 sonbahar #49 enfeksiyöz doz/IgA1 proteaz, #53 Listeria "takla atma",
+  #63 streptokok M proteini) ayırt edici bilgisi slaytlarda GEÇMİYOR → kullanıcı kuralı gereği iptal.
+  Geri kalanı OCR çöpü ya da konu dışı (EBV/CD21, HPV, sarkoidoz, repaglinid, ANP-NO, mastektomi).
+  Bu havuz bir daha taranmasın; yeni çıkmış soru dosyası eklenirse yeniden bakılabilir.
