@@ -49,7 +49,7 @@ def liste(t):
 class K:
     def __init__(self, path, ders, title):
         self.c = canvas.Canvas(path, pagesize=(W, H)); self.ders = ders; self.title = title
-        self.page = 0; self.col = 0; self.y = TOP; self.top = TOP
+        self.page = 0; self.col = 0; self.y = TOP; self.top = TOP; self._box = None
     def new_page(self):
         c = self.c
         if self.page: c.showPage()
@@ -70,8 +70,24 @@ class K:
     def x(self): return M + self.col * (CW + GAP)
     def need(self, h):
         if self.y - h < BOT:
+            acik = self._box is not None                  # soru kutusu sütun/sayfa sonunda kapanır
+            self.box_kapat()
             if self.col == 0: self.col = 1; self.y = self.top
             else: self.new_page()
+            if acik: self._box = self.y + 6
+
+    def box_bas(self):
+        """soru kutusunu başlat (kökün üstünden)"""
+        self._box = self.y + 6
+
+    def box_kapat(self, alt=None):
+        """açık soru kutusunu çiz; alt verilmezse o anki y'nin biraz altı"""
+        if self._box is None: return
+        ust = self._box; self._box = None
+        if alt is None: alt = self.y - 4
+        if ust - alt < 6: return
+        c = self.c; c.saveState(); c.setStrokeColorRGB(.76, .78, .85); c.setLineWidth(.7)
+        c.roundRect(self.x() - 5, alt, CW + 10, ust - alt, 5, stroke=1, fill=0); c.restoreState()
     def lines(self, segs, size, width):
         toks = [(w, f, col) for t, f, col in segs for k, part in enumerate(t.split("\n"))
                 for w in ([None] if k else []) + part.split()]  # None = zorunlu satır sonu
@@ -124,6 +140,7 @@ class K:
         if q.get("fig"):     # soru şekli: kökün altına, sütun içinde ortalı
             fig = ImageReader(os.path.join(slss.ROOT, q["fig"])); fw, fh = fig.getSize(); k = min((CW - ind) / fw, 170 / fh); fw, fh = fw * k, fh * k
         self.need(self.h(st, 9.2, 11.8, ind) + sum(self.h([(o, "LS", BLK)], 9.0, 12.4, ind + 16) for o in q["o"][:5]) + 12 + (fh + 8 if fig else 0))
+        self.box_bas()                                    # kutu, kök hangi sütuna düştüyse orada başlar
         self.para(st, 9.2, 11.8, indent=ind, lead=(f"{n}.", "LSB", BLK, 0))
         self.y -= 4
         if fig:
@@ -337,12 +354,9 @@ class K:
         c.translate(x - a0 * k, y - (ph - t) * k); c.scale(k, k); c.doForm(f"SL{pg}"); c.restoreState()
 
     def ayrac(self):
-        """sorular arası boşluk + ince kesikli çizgi"""
-        self.y -= 10
-        if self.y - 40 > BOT:
-            c = self.c; c.setStrokeColorRGB(.72, .72, .72); c.setLineWidth(.6); c.setDash(2, 2)
-            c.line(self.x() + 18, self.y, self.x() + CW - 18, self.y); c.setDash()
-        self.y -= 18
+        """soru kutusunu kapat + sorular arası boşluk"""
+        self.box_kapat()
+        self.y -= 22
 
     def glue_lines(self, segs, size, width):
         """kelime içi biçim değişimi (**M**utualizm) boşluksuz: (kelime, font, renk, öncesinde boşluk?)"""
