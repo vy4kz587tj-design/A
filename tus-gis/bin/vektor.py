@@ -60,6 +60,34 @@ def _zemin(im, k, b):
     return z, bool(fark) and sum(fark) > 0
 
 
+def _renk_kutusu(im, k, w):
+    """OCR'ın kelime sandığı düz renkli kare (grafiğin renk anahtarı) mı? Fosforlanırsa rengi değişir, grafikle uyuşmaz"""
+    dx, dy = 0.22 * (w["x1"] - w["x0"]), 0.22 * (w["bottom"] - w["top"])
+    kut = im.crop((int((w["x0"] + dx) * k), int((w["top"] + dy) * k), max(int((w["x1"] - dx) * k), int((w["x0"] + dx) * k) + 2), max(int((w["bottom"] - dy) * k), int((w["top"] + dy) * k) + 2)))
+    px = list(kut.get_flattened_data()); ort = [sum(v[c] for v in px) / len(px) for c in range(3)]
+    return max(ort) - min(ort) > 60 and sum(max(abs(v[c] - ort[c]) for c in range(3)) < 30 for v in px) > 0.8 * len(px)
+
+
+def _yazi_mi(w, ws, ort):
+    """OCR'ın ok, çizim ya da simgeyi harf sandığı kelimeler elenir: harfsiz; ya da yanında benzer boyda kelime olmayan 1-2 harf / olağandışı uzun kısa kelime"""
+    t = "".join(c for c in w["text"] if c.isalnum()); h = w["bottom"] - w["top"]
+    if not t: return False
+    if (len(t) <= 3 and h > 1.9 * ort) or (len(t) <= 2 and not t.isdigit()):
+        return any(v is not w and len(v["text"].strip()) > 2 and 0.5 < (v["bottom"] - v["top"]) / h < 2 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * min(h, v["bottom"] - v["top"]) and
+                   -0.5 * h < max(v["x0"], w["x0"]) - min(v["x1"], w["x1"]) < 1.2 * h for v in ws)
+    return True
+
+
+def _renk_kirp(im, k, w):
+    """OCR kelimesinin başına yapışmış renk karesini kutudan at"""
+    y0, y1 = int((w["top"] + 0.25 * (w["bottom"] - w["top"])) * k), int((w["bottom"] - 0.25 * (w["bottom"] - w["top"])) * k) + 1; x = int(w["x0"] * k); son = int((w["x0"] + 1.3 * (w["bottom"] - w["top"])) * k); n = 0
+    while x + n < min(son, im.width - 1):
+        px = list(im.crop((x + n, y0, x + n + 1, y1)).get_flattened_data()); ort = [sum(v[c] for v in px) / len(px) for c in range(3)]
+        if max(ort) - min(ort) < 60 or any(max(abs(v[c] - ort[c]) for c in range(3)) > 40 for v in px): break
+        n += 1
+    return dict(w, x0=w["x0"] + (n + 2) / k) if n >= 3 else w
+
+
 def isaret(deck, p, im=None):
     """fosfor + altçizgi PDF komutları (nokta, sol-alt köken). Zemin beyaz değilse önce beyaza çekilir:
     açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); en son sarı Multiply."""
@@ -68,6 +96,11 @@ def isaret(deck, p, im=None):
     ws = [w for w in ws if not (w["text"].strip().isdigit() and (w["x0"] > 0.8 * pw or w["top"] > 0.9 * ph) and (w["top"] < 0.25 * ph or w["top"] > 0.85 * ph))]
     if not ws: return ""
     im = im or _ham(deck, p, 72); k = im.width / pw
+    if p in slss.ocr_sayfa(deck):
+        uz = sorted(w["bottom"] - w["top"] for w in ws if len(w["text"].strip()) > 3) or [12]; ort = uz[len(uz) // 2]
+        ws = [w for w in ws if _yazi_mi(w, ws, ort)]
+        ws = [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)]
+    if not ws: return ""
     sar, ter, bey = [], [], []
     for x0, y0, x1, y1 in slss._segments(ws, 1.0):
         hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
@@ -75,7 +108,7 @@ def isaret(deck, p, im=None):
         z, ters = _zemin(im, k, b)
         if ters: ter.append(r); z = [1 - v for v in z]
         if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
-    d = _Cizgi(ph); slss._line4(d, ws, OLC)
+    d = _Cizgi(ph); slss._line4(d, ws, OLC, ince=p in slss.ocr_sayfa(deck))
     out = ["q"]
     if ter: out += ["/GSf gs 1 1 1 rg"] + [r + " f" for r in ter]
     if bey: out += ["/GSd gs"] + bey
@@ -129,9 +162,11 @@ def gom(yol, deck, cikti=None, on="SL"):
             mb = [float(v) for v in sp.trimbox]
             fx = dst.copy_foreign(sp.as_form_xobject())
             ic = "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
-        ob.write(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic + "\n" + isa[p]).encode())
+        yal = dst.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic).encode())       # yalın slayt (beyaz tahtanın orta panosu da bunu kullanır)
+        yal.Type = Name.XObject; yal.Subtype = Name.Form; yal.BBox = Array([0, 0, pw, ph]); yal.Resources = Dictionary(XObject=Dictionary(Fx=fx))
+        ob.write(("/Yx Do\n" + isa[p]).encode())
         ob["/BBox"] = Array([0, 0, pw, ph])
-        ob["/Resources"] = Dictionary(XObject=Dictionary(Fx=fx), ExtGState=Dictionary(
+        ob["/Resources"] = Dictionary(XObject=Dictionary(Yx=yal), ExtGState=Dictionary(
             GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),
             GSn=Dictionary(Type=Name.ExtGState, BM=Name.Normal)))
     dst.save(cikti or yol, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)

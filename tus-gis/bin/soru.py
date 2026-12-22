@@ -4,11 +4,15 @@ Gerekçe, çeldiricinin kendi satırında durur; sıra kayması olamaz. Biçim (
   # Konu başlığı                         sonraki soruların bölümü
   @ KODLA başlığı | madde · madde        sonraki soruların KODLA kutusu ve spot kartı (yeni # ya da @ gelene dek)
   7 | slayttan birebir ifade | tus:2016 Eylül      sayfa | hl | (isteğe bağlı) etiket:kaynak
+      hl: "ilk ifade … son ifade" = listenin tamamı çerçevelenir; "-" = şekil slaytının tamamı;
+          "-@x0,y0,x1,y1" = slaytın o bölgesi (yüzde; '/' yan yana, '+' alt alta birden çok bölge),
+          "-@…;x0,y0,x1,y1" ya da "-@…;=ifade" = bölge içinde kırmızı çerçeve
   Soru kökü? (birden çok satır olabilir; ~ ile başlarsa şıklar karıştırılmaz)
   + doğru şık
   - yanlış şık :: neden yanlış / gerçekte nedir      (4 satır)
   = slayt cümlesi / açıklama
   ! dikkat edilecek nokta (isteğe bağlı)
+  & KODLA satırı: sorudaki bilgiyi akılda tutan kısa kodlama (**kalın** serbest)
   % slides/ek/dosya.png                  kökün altına basılacak soru şekli (isteğe bağlı; dosya repoda değil)
 Kullanım: python3 -I bin/soru.py <deste>...   ("sorunlu 0" olmadan kitap basılmaz)"""
 import os, sys, re, json, random, collections
@@ -33,19 +37,21 @@ def oku(deck):
         m = re.match(r"^(\d+)\s*\|\s*([^|]+?)\s*(?:\|\s*(\w+):\s*(.+?))?\s*$", L[0])
         if not m: hata.append(f"başlık satırı okunamadı: {L[0][:60]}"); continue
         q = {"sec": "full", "deck": deck, "p": int(m.group(1)), "hl": m.group(2), "tag": m.group(3) or "slayt", "src": m.group(4) or "Komite slaytı"}
-        kok, sik, ger, dog, why, trap = [], [], [], None, [], []
+        kok, sik, ger, dog, why, trap, kod = [], [], [], None, [], [], []
         for x in L[1:]:
             if x[:2] == "+ ": dog = len(sik); sik.append(x[2:].strip()); ger.append(None)
             elif x[:2] == "- ":
                 s, _, g = x[2:].partition("::"); sik.append(s.strip()); ger.append(g.strip())
             elif x[:2] == "= ": why.append(x[2:].strip())
             elif x[:2] == "! ": trap.append(x[2:].strip())
+            elif x[:2] == "& ": kod.append(x[2:].strip())
             elif x[:2] == "% ": q["fig"] = x[2:].strip()
             else: kok.append(x.strip())
         kok = "\n".join(kok); q["_sabit"] = kok.startswith("~"); q["stem"] = kok.lstrip("~ ").strip()
         if dog is None or len(sik) != 5: hata.append(f"s{q['p']} şık sayısı {len(sik)}, doğru {'yok' if dog is None else 'var'}: {q['stem'][:60]}"); continue
         q.update(o=sik, _g=ger, _d=dog, why=" ".join(why))
         if trap: q["trap"] = " ".join(trap)
+        if kod: q["kod"] = " ".join(kod)
         if bol: q["bolum"] = bol
         if ak: q["akilda"] = ak
         out.append(q)
@@ -70,6 +76,11 @@ def denetle(deck, qs):
     for i, q in enumerate(qs, 1):
         e = []; d = H.index(q["a"]); o = q["o"]
         if q["p"] not in ay: e.append(f"slayt {q['p']} kitaba girmiyor")
+        elif q["hl"][:2] == "-@":
+            if not re.fullmatch(r"-@D([+/]D)*(;(D|=.+))?".replace("D", r"[\d.]+(?:,[\d.]+){3}"), q["hl"].replace(" ", "")): e.append("bölge okunamadı: " + q["hl"])
+            elif ";=" in q["hl"] and not slss.metin_kutu(W[q["p"] - 1][2], q["hl"].split(";=")[1], *W[q["p"] - 1][:2]): e.append("çerçeve metni slaytta yok: " + q["hl"])
+        elif "…" in q["hl"]:
+            if not slss._aralik(W[q["p"] - 1][2], q["hl"]): e.append(f"aralık {q['p']}. slaytta yok: {q['hl'][:60]}")
         elif q["hl"] != "-" and slss.match(W[q["p"] - 1][2], q["hl"])[0] < 0.6: s, pg = slss.locate(deck, q["p"], q["hl"]); e.append(f"hl {q['p']}. slaytta yok (en iyi {s:.2f}, s{pg}): {q['hl'][:40]}")
         if q.get("fig") and not os.path.exists(os.path.join(KOK, q["fig"])): e.append("soru şekli yok: " + q["fig"])
         if len({slss.fold(x) for x in o}) < 5: e.append("aynı şık iki kez")
@@ -96,7 +107,7 @@ def yap(deck, ayrinti=12):
     json.dump(qs, open(os.path.join(KOK, "qb", "proto", deck + "_part1.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     enuz = sum(len(q["o"][H.index(q["a"])]) > 1.12 * max(len(x) for j, x in enumerate(q["o"]) if H[j] != q["a"]) for q in qs)
     slayt = {q["p"] for q in qs}; bos = [p for p in proto.slaytlar(deck) if p not in slayt and len(slss.words(deck)[p - 1][2]) > 14]
-    print(f"{deck}: {len(qs)} soru, sorunlu {len(sorun)}, uyarı {len(uyari)} | {dict(sorted(collections.Counter(q['a'] for q in qs).items()))} | doğru şık belirgin uzun %{100 * enuz // max(1, len(qs))} | {len({q.get('akilda') for q in qs} - {None})} KODLA | sorusuz yazılı slayt: {bos}")
+    print(f"{deck}: {len(qs)} soru, sorunlu {len(sorun)}, uyarı {len(uyari)} | {dict(sorted(collections.Counter(q['a'] for q in qs).items()))} | doğru şık belirgin uzun %{100 * enuz // max(1, len(qs))} | {len({q.get('akilda') for q in qs} - {None})} kart, kodlu soru {sum('kod' in q for q in qs)} | sorusuz yazılı slayt: {bos}")
     for s in sorun[:ayrinti]: print("  !", s)
     for s in uyari[:ayrinti]: print("  ?", s)
     return not sorun

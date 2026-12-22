@@ -9,6 +9,7 @@ from reportlab.pdfgen import canvas as rcanvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 import proto as P
+from tus import draw, tw
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FNT = os.path.join(KOK, "bin", "font")
@@ -28,20 +29,8 @@ CERCEVE = (0.24, 0.27, 0.32)
 GRI = (0.45, 0.45, 0.45)
 
 
-DEG = {"↔": "<->", "→": "->", "←": "<-", "↑": "artar", "↓": "azalır", "≥": ">=", "≤": "<=",
-       "⁰": "^0", "¹": "^1", "²": "^2", "³": "^3", "⁴": "^4", "⁵": "^5", "⁶": "^6",
-       "⁷": "^7", "⁸": "^8", "⁹": "^9", "×": "x", "–": "-", "—": "-", "’": "'", "“": '"', "”": '"'}
-
-
-def _ust(m):
-    return "^" + "".join(DEG[c][1] for c in m.group(0))
-
-
 def temiz(s):
-    s = str(s).replace("**", "")
-    s = re.sub(r"[\u2070\u00b9\u00b2\u00b3\u2074-\u2079]+", _ust, s)
-    for k, v in DEG.items():
-        s = s.replace(k, v)
+    s = str(s).replace("**", ""); s = re.sub(r"\^(\d+)", lambda m: m[1].translate(str.maketrans("0123456789", "⁰¹²³⁴⁵⁶⁷⁸⁹")), s).replace("->", "→")
     return re.sub(r"\s+", " ", s).strip()
 
 
@@ -145,13 +134,67 @@ def kart_ciz(c, x, y, w, bas, md, p):
     c.setFont("LSR", 6.2); c.setFillColorRGB(*GRI); c.drawRightString(x + w - 5, y + 4, f"slayt {p}"); c.restoreState()
 
 
+def kodlar(deste):
+    """[(bölüm, kodlama)] soru sırasıyla"""
+    f = os.path.join(KOK, "qb", "proto", deste + "_part1.json")
+    return [(q.get("bolum") or "", re.sub(r"\s+", " ", q["kod"])) for q in json.load(open(f, encoding="utf-8")) if q.get("kod")] if os.path.exists(f) else []
+
+
+KP, KS = 9.6, 12.4          # kodlama kartı: punto, satır aralığı
+
+
+def zengin(t, gen):
+    """**vurgulu** metni satırlara böl -> [[(parça, vurgulu mu, önünde boşluk var mı)]]"""
+    soz = [[]]
+    for i, p in enumerate(t.split("**")):
+        for u in re.split(r"(\s+)", p):
+            if u.isspace(): soz.append([])
+            elif u: soz[-1].append((u, i % 2))
+    out, cur, en, bos = [], [], 0, tw(" ", "EL", KP)
+    for z in (z for z in soz if z):
+        w = sum(tw(u, "EL", KP) for u, _ in z)
+        if cur and en + bos + w > gen: out.append(cur); cur, en = [], 0
+        cur += [(u, v, k == 0 and bool(cur)) for k, (u, v) in enumerate(z)]; en += w + (bos if en else 0)
+    return out + ([cur] if cur else [])
+
+
+def kod_kart(c, x, ust, w, alt, K):
+    """x sütununda ust'ten aşağı, alt'a kadar sığan kodlamaları karta bas; basılanlar K'dan düşer. Dönen: kartın alt kenarı"""
+    BAS = 25; sat, y, b0, n = [], BAS, None, 0
+    for b, k in K:
+        L = zengin(k, w - 30); ek = (15 if b != b0 else 0) + len(L) * KS + 4
+        if ust - y - ek - 6 < alt: break
+        sat.append((b if b != b0 else None, L)); b0 = b; y += ek; n += 1
+    if n < 3 and n < len(K): return ust
+    del K[:n]; h = y + 6; yy = ust - h; c.saveState()
+    c.setFillColorRGB(1, 1, 1); c.setStrokeColorRGB(*MOR); c.setLineWidth(1.3); c.rect(x, yy, w, h, fill=1, stroke=1); c.setStrokeColorRGB(*KARE); c.setLineWidth(0.45); ad = w / 14
+    g = yy + ad
+    while g < ust - 2: c.line(x + 2, g, x + w - 2, g); g += ad
+    g = x + ad
+    while g < x + w - 2: c.line(g, yy + 2, g, ust - 2); g += ad
+    c.setFillColorRGB(*MOR); c.setFont("ELB", 15); c.drawCentredString(x + w / 2, ust - 18, "KODLA"); ty = ust - BAS - KP
+    for b, L in sat:
+        if b: c.setFillColorRGB(*KIRMIZI); pt = min(9.2, 9.2 * (w - 20) / tw(b, "ELB", 9.2)); draw(c, x + 9, ty - 2, b, "ELB", pt); ty -= 15
+        c.setFillColorRGB(*MAVI); draw(c, x + 9, ty, "•", "EL", KP * 1.2)
+        for ln in L:
+            cx = x + 20
+            for u, v, bos in ln: c.setFillColorRGB(*(PEMBE if v else MAVI)); cx = draw(c, cx + (tw(" ", "EL", KP) if bos else 0), ty, u, "EL", KP)
+            ty -= KS
+        ty -= 4
+    c.restoreState(); return yy
+
+
 def kur(deste, yol=None):
-    ders, konu = P.DECKS[deste]; kk = kartlar(deste)
+    ders, konu = P.DECKS[deste]; kk = kartlar(deste); K = kodlar(deste)
     W, H = 551.6, 777.6; M = 34; ARA = 14; KW = (W - 2 * M - ARA) / 2; UST = H - 64; ALT = 30   # kitapla aynı sayfa boyu
     yol = yol or os.path.join(KOK, "out", f"{ders} - {konu} - spot kartlar.pdf"); c = rcanvas.Canvas(yol, pagesize=(W, H))
     def baslik():
-        t = f"{P.U(konu)} · SPOT KARTLAR"; pt = min(13, 13 * (W - 2 * M) / pdfmetrics.stringWidth(t, "LSB", 13))
+        t = f"{P.U(konu)} · SPOT KARTLAR" + (" VE KODLAR" if K else ""); pt = min(13, 13 * (W - 2 * M) / pdfmetrics.stringWidth(t, "LSB", 13))
         c.setFont("LSB", pt); c.setFillColorRGB(*KIRMIZI); c.drawCentredString(W / 2, H - 42, t)
+    def doldur():                                  # sayfada kalan boşluğa kodlama kartı
+        for j in (0, 1):
+            if K and kol[j] - ALT > 90:
+                kol[j] = kod_kart(c, M + j * (KW + ARA), kol[j], KW, ALT, K) - ARA
     baslik(); kol = [UST, UST]; kalan = list(kk)
     while kalan:                                   # sıradaki kart sığmıyorsa sığan ilk kart öne alınır (yarım sayfa boş kalmasın)
         j = 0 if kol[0] >= kol[1] else 1; sec = None
@@ -160,9 +203,11 @@ def kur(deste, yol=None):
             if sec is not None: j = jj; break
         if sec is None:
             if kol == [UST, UST]: sec = 0          # sayfadan uzun kart: yine de bas
-            else: c.showPage(); baslik(); kol = [UST, UST]; continue
+            else: doldur(); c.showPage(); baslik(); kol = [UST, UST]; continue
         b_, m_, p_ = kalan.pop(sec); h = olcu(b_, m_, KW)[-1]
         kart_ciz(c, M + j * (KW + ARA), kol[j] - h, KW, b_, m_, p_); kol[j] -= h + ARA
+    doldur()
+    while K: c.showPage(); baslik(); kol = [UST, UST]; doldur()
     c.showPage(); c.save(); print(f"{yol}: {len(kk)} kart, {os.path.getsize(yol) / 1e6:.1f} MB"); return yol
 
 

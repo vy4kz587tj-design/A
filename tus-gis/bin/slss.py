@@ -291,7 +291,7 @@ def _roles_gram(ws):
     flush(cl)
     return out
 
-def _line4(d, ws, s, keep=None):
+def _line4(d, ws, s, keep=None, ince=False):
     """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, kalın; renkler kelime sınırında
     BİTİŞİK → satır başına kopuksuz tek çizgi (kullanıcı: "alt çizerken birleştirme yapılsın")"""
     rows = []
@@ -302,19 +302,22 @@ def _line4(d, ws, s, keep=None):
         if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
         else: rows.append([w])
     R = _roles_gram([w for g in rows for w in g])
-    for g in rows:
-        g.sort(key=lambda w: w["x0"]); r = [R.get(id(w), 1) for w in g]
-        h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h))
-        y = max(w["bottom"] for w in g) * s + wd / 2
-        yakin = lambda j: g[j + 1]["x0"] - g[j]["x1"] < 6 * (g[j]["bottom"] - g[j]["top"])
-        parca, i = [], 0
-        while i < len(g):
-            j = i
-            while j + 1 < len(g) and r[j + 1] == r[i] and yakin(j): j += 1
-            parca.append([g[i]["x0"] * s - 0.08 * h, g[j]["x1"] * s + 0.08 * h, r[i], j]); i = j + 1
-        for a, b in zip(parca, parca[1:]):
-            if yakin(a[3]): a[1] = b[0]  # renk değişiminde kelime boşluğu kopukluk bırakmasın
-        for x0, x1, c, _ in parca: d.line([x0, y, x1, y], fill=UCOL4[c], width=wd)
+    for sat in rows:
+        sat.sort(key=lambda w: w["x0"]); kume = [[sat[0]]]
+        for w in sat[1:]:      # yan yana sütun/etiketler ayrı çizilir: herkesin çizgisi kendi yazısının altında
+            v = kume[-1][-1]
+            if w["x0"] - v["x1"] < 6 * (v["bottom"] - v["top"]): kume[-1].append(w)
+            else: kume.append([w])
+        for g in kume:
+            r = [R.get(id(w), 1) for w in g]; h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h)); alt = sorted(w["bottom"] for w in g)
+            if ince: h = sorted(w["bottom"] - w["top"] for w in g)[len(g) // 2] * s; wd = max(4, int(0.09 * h)); alt = alt[:len(alt) // 2 + 1]      # OCR kutuları oynak: ortanca alt kenar, ince çizgi
+            y = alt[-1] * s + wd / 2; parca, i = [], 0
+            while i < len(g):
+                j = i
+                while j + 1 < len(g) and r[j + 1] == r[i]: j += 1
+                parca.append([g[i]["x0"] * s - 0.08 * h, g[j]["x1"] * s + 0.08 * h, r[i]]); i = j + 1
+            for p, n in zip(parca, parca[1:]): p[1] = n[0]  # renk değişiminde kelime boşluğu kopukluk bırakmasın
+            for x0, x1, c in parca: d.line([x0, y, x1, y], fill=UCOL4[c], width=wd)
 
 def _bright(im, ov):
     """fosfor: kutu içinde açık arka planı beyazlat, koyu yazıyı koru, sonra sarı ile çarp"""
@@ -353,22 +356,54 @@ def _tk(s):
     return {w[:5] for w in re.findall(r"[a-z0-9]{3,}", fold(s))} - TSTOP
 
 def _rows(ws):
+    """kelimeler -> satırlar; üst/alt simge (10³, Ca²⁺) yanındaki büyük kelimenin satırına girer"""
+    alt = {id(w): w["bottom"] for w in ws}
+    for w in ws:
+        hw = w["bottom"] - w["top"]
+        if len(w["text"].strip()) > 4: continue
+        for p in ws:
+            H = p["bottom"] - p["top"]
+            if hw < 0.76 * H and -0.15 * H <= w["x0"] - p["x1"] <= 0.3 * H and min(w["bottom"], p["bottom"]) - max(w["top"], p["top"]) > 0.5 * hw:
+                alt[id(w)] = p["bottom"]; break
     rows = []
-    for w in sorted(ws, key=lambda w: w["bottom"]):
-        if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
+    for w in sorted(ws, key=lambda w: alt[id(w)]):
+        if rows and alt[id(w)] - alt[id(rows[-1][0])] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
         else: rows.append([w])
     for g in rows: g.sort(key=lambda w: w["x0"])
     return rows
 
-def _sentences(ws):
-    """sayfa kelimeleri -> cümle/madde listeleri; önce sütun/kutu blokları (sağdaki resim yazısı karışmaz)"""
-    chunks, first = [], set()
+def _madde(t):
+    """tek başına duran madde işareti (Wingdings/Symbol özel karakterleri dahil)"""
+    t = t.strip(); return t in BUL or t in ("-", "–") or (len(t) == 1 and 0xF020 <= ord(t) <= 0xF0FF)
+
+KISALT = set("lig ligg art artt for proc gl gll gld gldd nod ncl nuc sup inf ant post dext sin med lat prof dr vb vs bkz or orn str staph strep sp spp subsp cl clost cor myc hem yy mo var int ext com desc asc thor abd digit max min no nos tr trr ram seg diam rec rad fac tub sulc inc".split())  # noktası cümle bitirmez
+
+def _parcalar(ws):
+    """satırları sütun boşluğundan ve satır ortasındaki madde işaretinden (yan yana sütunlar) böl -> [[kelime]]"""
+    out = []
     for g in _rows(ws):
         cur = [g[0]]
         for w in g[1:]:
-            if w["x0"] - cur[-1]["x1"] < 2.2 * (w["bottom"] - w["top"]): cur.append(w)
-            else: chunks.append(cur); cur = [w]
-        chunks.append(cur)
+            if w["x0"] - cur[-1]["x1"] < 2.2 * (w["bottom"] - w["top"]) and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and w["x0"] - cur[-1]["x1"] > 0.5 * (w["bottom"] - w["top"])): cur.append(w)
+            else: out.append(cur); cur = [w]
+        out.append(cur)
+    return out
+
+def _aralik(ws, hl):
+    """'ilk ifade … son ifade' -> ilk ifadenin satırından son ifadenin satırına kadar, aynı sütundaki satırlar (liste soruları)"""
+    a, b = [t.strip() for t in hl.split("…", 1)]; (s1, w1), (s2, w2) = match(ws, a), match(ws, b)
+    if min(s1, s2) < 0.6: return []
+    u, v = w1 + w2, []; x0, x1 = min(w["x0"] for w in u), max(w["x1"] for w in u); t, al = min(w["top"] for w in u), max(w["bottom"] for w in u)
+    for c in _parcalar(ws):
+        h = 0.3 * max(w["bottom"] - w["top"] for w in c)
+        if min(w["top"] for w in c) >= t - h and max(w["bottom"] for w in c) <= al + h and c[0]["x0"] < x1 and c[-1]["x1"] > x0:
+            c = [w for w in c if not _madde(w["text"])]
+            if c: v.append(c)
+    return v
+
+def _sentences(ws):
+    """sayfa kelimeleri -> cümle/madde listeleri; önce sütun/kutu blokları (sağdaki resim yazısı karışmaz)"""
+    chunks, first = _parcalar(ws), set()
     blocks = []
     for c in chunks:
         first.add(id(c[0])); x0, x1 = c[0]["x0"], c[-1]["x1"]
@@ -383,13 +418,13 @@ def _sentences(ws):
         cur = []
         for w in (w for c in b for w in c):
             t = w["text"].strip(); h = w["bottom"] - w["top"]
-            bul = t.startswith(BUL) or (t in ("-", "–", "o") and id(w) in first)
+            bul = t.startswith(BUL) or ((t == "o" or _madde(t)) and id(w) in first)
             hp = sorted(x["bottom"] - x["top"] for x in cur)[len(cur) // 2] if cur else h
             # yazı boyu değişimi yalnız satır başında (OCR kelime kutuları harfe göre değişir: 've' < 'karaciğer')
             if cur and (bul or (id(w) in first and abs(h - hp) > 0.45 * max(h, hp))):
                 out.append(cur); cur = []
             cur.append(w)
-            if t[-1:] in ".!?" and not re.fullmatch(r"[A-Za-zÇĞİÖŞÜçğıöşü]{1,2}\.|\d+\.", t):
+            if t[-1:] in ".!?" and not re.fullmatch(r"\(?[A-Za-zÇĞİÖŞÜçğıöşü]{1,2}\.|\d+\.", t) and _norm(t) not in KISALT:
                 out.append(cur); cur = []
         if cur: out.append(cur)
     return out
@@ -425,7 +460,7 @@ def _anchor(ws, hl, ans, stem, need=0.6):
     if hs is not None and not (kay and sa(b) >= need): k = hs
     elif ka and sa(b) >= need: k = b
     else: return None
-    s = [w for w in sents[k] if not w["text"].strip() in BUL + ("-", "–")]
+    s = [w for w in sents[k] if not _madde(w["text"])]
     rows = _rows(s)
     if len(rows) > 6:   # çok uzun blok → yalnız hl/cevap geçen satırlar
         keep = [r for r in rows if any(id(w) in ids for w in r) or (ka & _tk(" ".join(w["text"] for w in r)))]
@@ -532,10 +567,25 @@ def _ok_yeri(fr, lh, ws, pw, ph):
     if max(sol, sag) > 0.02 * pw: return ((1, yc), (fr[0] - b, yc)) if sol >= sag else ((pw - 1, yc), (fr[2] + b, yc))
     return None
 
-def yer(deck, p, hl, ans="", stem=""):
-    """cevabın slayttaki yeri (pt, üst-sol köken): (sayfa, (çerçeve x0,y0,x1,y1) | None, (ok kuyruk, uç) | "oluk" | None, pw, ph)"""
+def _cerceve(rows, pw, ph):
+    """satırlar -> (çerçeve, satırlar, ortanca satır yüksekliği)"""
+    boxes = [(min(w["x0"] for w in g), min(w["top"] for w in g), max(w["x1"] for w in g), max(w["bottom"] for w in g)) for g in rows]
+    lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
+    return (max(1, min(b[0] for b in boxes) - 0.15 * lh), max(1, min(b[1] for b in boxes) - 0.12 * lh),
+            min(pw - 1, max(b[2] for b in boxes) + 0.15 * lh), min(ph - 1, max(b[3] for b in boxes) + 0.25 * lh)), rows, lh
+
+def metin_kutu(ws, t, pw, ph):
+    """slayttaki 't' ifadesinin kutusu (pt); ifade tek satırda geçer"""
+    sc, w = match(ws, t)
+    if sc < 0.6: return None
+    g = max(_rows(w), key=len); return _cerceve([g], pw, ph)[0]
+
+def yer_satir(deck, p, hl, ans="", stem=""):
+    """cevabın slayttaki yeri: (sayfa, (çerçeve x0,y0,x1,y1) | None, çerçevedeki satırlar [[kelime]], satır yüksekliği, pw, ph); pt, üst-sol köken"""
     pages = words(deck)
-    if hl == "-": return p, None, None, pages[p - 1][0], pages[p - 1][1]      # şekil sorusu: slaytın tamamı, işaretsiz
+    if hl[:1] == "-" and (hl == "-" or hl[1] == "@"): return p, None, [], 0, pages[p - 1][0], pages[p - 1][1]      # şekil sorusu: slaytın tamamı ya da "-@" bölgesi
+    pw, ph, ws = pages[p - 1]; rows = _aralik(ws, hl) if "…" in hl else []
+    if rows: return (p, *_cerceve(rows, pw, ph), pw, ph)
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
     ch = _anchor(pages[q - 1][2], hl if sc >= 0.6 else "", ans, stem)
@@ -545,17 +595,18 @@ def yer(deck, p, hl, ans="", stem=""):
                 ch = _anchor(pages[r - 1][2], "", ans, stem, need=0.7)
                 if ch: q = r; break
     pw, ph, ws = pages[q - 1]
-    if not ch: return q, None, None, pw, ph
+    if not ch: return q, None, [], 0, pw, ph
     rows = _rows(ch); want = _tk(hl) | _tk(ans)
-    if want:  # kutu yalnız cevabı taşıyan satırlar (bitişik blok)
+    if want and len(rows) > 4:  # uzun blokta kutu yalnız cevabı taşıyan satırlar; kısa cümle yarım kesilmez
         sc_ = [len(_tk(" ".join(w["text"] for w in g)) & want) for g in rows]
         if max(sc_) > 0:
             ix = [i for i, v in enumerate(sc_) if v > 0]; rows = rows[ix[0]:ix[-1] + 1]
-    boxes = [(min(w["x0"] for w in g), min(w["top"] for w in g), max(w["x1"] for w in g), max(w["bottom"] for w in g)) for g in rows]
-    lh = sorted(b[3] - b[1] for b in boxes)[len(boxes) // 2]
-    fr = (max(1, min(b[0] for b in boxes) - 0.15 * lh), max(1, min(b[1] for b in boxes) - 0.12 * lh),
-          min(pw - 1, max(b[2] for b in boxes) + 0.15 * lh), min(ph - 1, max(b[3] for b in boxes) + 0.25 * lh))
-    return q, fr, _ok_yeri(fr, lh, ws, pw, ph), pw, ph
+    return (q, *_cerceve(rows, pw, ph), pw, ph)
+
+def yer(deck, p, hl, ans="", stem=""):
+    """(sayfa, çerçeve | None, (ok kuyruk, uç) | "oluk" | None, pw, ph)"""
+    q, fr, rows, lh, pw, ph = yer_satir(deck, p, hl, ans, stem)
+    return q, fr, _ok_yeri(fr, lh, words(deck)[q - 1][2], pw, ph) if fr else None, pw, ph
 
 def full_mark(deck, p, hl, ans="", stem="", dpi=200):
     """yer() + slaytın fosforlu resmi: (jpg, sayfa, işaret, çerçeve, ok, pw, ph)"""
