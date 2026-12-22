@@ -35,42 +35,44 @@ def slayt_formu(pg):
     raise SystemExit("slayt formu yok")
 
 
+def yerlesim(olc, n):
+    """sayfa ölçüleri [(en, boy)] (ilk n = slayt) -> (W, H, panolar [(x, üst, en, boy)], öğeler [(tür, sayfa, x, üst, en, boy)]); üst = kanvasın üst kenarından uzaklık.
+    tür: S fosforlu slayt, Y yalın slayt, Q soru sayfası, K dar spot/checklist sayfası"""
+    boy = lambda i: EN * olc[i][1] / olc[i][0]
+    sb = [boy(i) for i in range(n)]; qi = [i for i in range(n, len(olc)) if olc[i][0] > 400]; ki = [i for i in range(n, len(olc)) if olc[i][0] <= 400]
+    solY, solH = sira(sb, lambda h: h + SOL_ARA); ortY, ortH = sira(sb, lambda h: h + NOT_SLAYT)
+    qb = [boy(i) for i in qi]; qh = max(qb); sagY, sagH = sira(qb, lambda h: SATIR_SORU)
+    y0 = (len(qi) + SUT - 1) // SUT * SATIR_SORU; kY, kH = sira([qh] * len(ki), lambda h: SATIR_SORU)
+    if ki: sagH = y0 + kH
+    pano = IC_SOL + (SUT - 1) * ADIM + EN + IC_SAG; blok = (SUT - 1) * ADIM + EN
+    xO = KEN + blok + ARA; xQ = xO + pano + ARA; W = xQ + pano + KEN
+    hP = IC_UST + max(ortH, sagH) + IC_ALT; H = 2 * KEN + max(hP, SOL_UST + solH)           # iki pano aynı boyda
+    og = [("S", i, KEN + a * ADIM, KEN + SOL_UST + b, EN, sb[i]) for i, (a, b) in enumerate(solY)]
+    og += [("Y", i, xO + IC_SOL + a * ADIM, KEN + IC_UST + b, EN, sb[i]) for i, (a, b) in enumerate(ortY)]
+    og += [("Q", i, xQ + IC_SOL + a * ADIM, KEN + IC_UST + b, EN, h) for i, (a, b), h in zip(qi, sagY, qb)]
+    og += [("K", i, xQ + IC_SOL + a * ADIM, KEN + IC_UST + y0 + b, qh / olc[i][1] * olc[i][0], qh) for i, (a, b) in zip(ki, kY)]
+    return W, H, [(xO, KEN, pano, hP), (xQ, KEN, pano, hP)], og
+
+
 def kur(deste, kitap=None):
     ders, konu = P.DECKS[deste]
     kitap = kitap or os.path.join(KOK, "out", f"{ders} - {konu}.pdf")
     src = pikepdf.open(kitap); n = len(P.slaytlar(deste)); dst = pikepdf.new(); xo = Dictionary(); ic = []
-    kutu = [[float(v) for v in p.mediabox] for p in src.pages]; olc = lambda i: (kutu[i][2] - kutu[i][0], kutu[i][3] - kutu[i][1])
-    sb = [EN * olc(i)[1] / olc(i)[0] for i in range(n)]                                     # slayt boyları
-    qi = [i for i in range(n, len(kutu)) if olc(i)[0] > 400]; ki = [i for i in range(n, len(kutu)) if olc(i)[0] <= 400]   # soru sayfaları; dar spot/checklist sayfaları
-    solY, solH = sira(sb, lambda h: h + SOL_ARA); ortY, ortH = sira(sb, lambda h: h + NOT_SLAYT)
-    qb = [EN * olc(i)[1] / olc(i)[0] for i in qi]; qh = max(qb); sagY, sagH = sira(qb, lambda h: SATIR_SORU)
-    y0 = (len(qi) + SUT - 1) // SUT * SATIR_SORU; kY, kH = sira([qh] * len(ki), lambda h: SATIR_SORU)
-    if ki: sagH = y0 + kH
-    pano = IC_SOL + (SUT - 1) * ADIM + EN + IC_SAG; blok = (SUT - 1) * ADIM + EN
-    xS, xO = KEN, KEN + blok + ARA; xQ = xO + pano + ARA; W = xQ + pano + KEN
-    hP = IC_UST + max(ortH, sagH) + IC_ALT; H = 2 * KEN + max(hP, SOL_UST + solH)           # iki pano aynı boyda
-    ust = H - KEN
-
-    def koy(ad, ob, x, y, k, bx=0.0, by=0.0):
-        xo[ad] = dst.copy_foreign(ob); ic.append("q %.5f 0 0 %.5f %.3f %.3f cm %s Do Q" % (k, k, x - bx * k, y - by * k, ad))
-    ic += ["%.3f %.3f %.3f rg 0 0 %.1f %.1f re f" % (*ZEMIN, W, H), "%.4f %.4f %.4f rg" % GRI,
-           "%.1f %.1f %.1f %.1f re f" % (xO, ust - hP, pano, hP), "%.1f %.1f %.1f %.1f re f" % (xQ, ust - hP, pano, hP)]
-    for i in range(n):
-        fos, yal = slayt_formu(src.pages[i]); k = EN / olc(i)[0]
-        (a, b), (c, d) = solY[i], ortY[i]
-        koy(f"/S{i}", fos, xS + a * ADIM, ust - SOL_UST - b - sb[i], k)
-        koy(f"/Y{i}", yal, xO + IC_SOL + c * ADIM, ust - IC_UST - d - sb[i], k)
-    for i, (a, b), h in zip(qi, sagY, qb):
-        koy(f"/Q{i}", src.pages[i].as_form_xobject(), xQ + IC_SOL + a * ADIM, ust - IC_UST - b - h, EN / olc(i)[0], kutu[i][0], kutu[i][1])
-    for i, (a, b) in zip(ki, kY):
-        k = qh / olc(i)[1]; koy(f"/K{i}", src.pages[i].as_form_xobject(), xQ + IC_SOL + a * ADIM, ust - IC_UST - y0 - b - qh, k, kutu[i][0], kutu[i][1])
+    kutu = [[float(v) for v in p.mediabox] for p in src.pages]
+    W, H, panolar, ogeler = yerlesim([(k[2] - k[0], k[3] - k[1]) for k in kutu], n)
+    ic += ["%.3f %.3f %.3f rg 0 0 %.1f %.1f re f" % (*ZEMIN, W, H), "%.4f %.4f %.4f rg" % GRI] + ["%.1f %.1f %.1f %.1f re f" % (x, H - y - h, w, h) for x, y, w, h in panolar]
+    for tur, i, x, y, w, h in ogeler:
+        if tur in "SY": ob = slayt_formu(src.pages[i])[tur == "Y"]; bx = by = 0.0
+        else: ob = src.pages[i].as_form_xobject(); bx, by = kutu[i][:2]
+        k = w / (kutu[i][2] - kutu[i][0]); ad = f"/{tur}{i}"; xo[ad] = dst.copy_foreign(ob)
+        ic.append("q %.5f 0 0 %.5f %.3f %.3f cm %s Do Q" % (k, k, x - bx * k, H - y - h - by * k, ad))
 
     pg = dst.add_blank_page(page_size=(612, 792))
     pg.obj["/MediaBox"] = Array([0, 0, round(W, 1), round(H, 1)])                            # pikepdf 14400 pt üstünü doğrudan kabul etmiyor
     pg.obj["/Resources"] = Dictionary(XObject=xo); pg.obj["/Contents"] = dst.make_stream("\n".join(ic).encode())
-    yol = os.path.join(KOK, "out", f"{ders} - {konu} - beyaz tahta.pdf")
+    yol = os.path.join(KOK, "out", f"BEYAZ TAHTA - {konu}.pdf")      # kitapla aynı adla başlamasın (telefonda ikisi karışıyor)
     dst.save(yol, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
-    print(f"{yol}: {W:.0f}x{H:.0f} pt, {n} slayt + {len(qi)} soru + {len(ki)} kart sayfası, {os.path.getsize(yol) / 1e6:.1f} MB")
+    print(f"{yol}: {W:.0f}x{H:.0f} pt, {n} slayt + {sum(o[0] == 'Q' for o in ogeler)} soru + {sum(o[0] == 'K' for o in ogeler)} kart sayfası, {os.path.getsize(yol) / 1e6:.1f} MB")
     return yol
 
 

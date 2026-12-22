@@ -60,37 +60,55 @@ def ocr_sayfa(deck):
     return _ocrm[deck]
 
 _rz = {}; RCACHE = os.path.join(ROOT, "idx", "slresim"); os.makedirs(RCACHE, exist_ok=True)
-RSUR = 8        # resim yazısı okumasının sürümü: okuma değişince artır, önbellek yenilenir
+RSUR = 9        # resim yazısı okumasının sürümü: okuma değişince artır, önbellek yenilenir
 SESLI = re.compile(r"[aeıioöuüâîû]", re.I)
 
 def _resim_ocr(a):
-    """slayttaki resimlerin (tablo, şema) içinde duran yazılar; beş okuma (düz, sabit eşikli, yerel eşikli), birinin kaçırdığını öbürü tamamlar; n = kaç okumada görüldü, d = koyu yazı (eşikli okumada da görüldü)"""
+    """slayttaki resimlerin (tablo, şema) içinde duran yazılar. Aynı yazı birkaç biçimde okunur: sayfa görüntüsü (düz, keskin, sabit ve yerel eşikli) ve
+    resmin kendi oranındaki hâli (slaytta enine çekilmiş tablo); birinin kaçırdığını öbürü tamamlar. n = kaç okumada görüldü, d = koyu yazı"""
     import tempfile, pypdfium2, pypdfium2.raw as R
     from PIL import ImageChops, ImageFilter
-    src, i, pw, ph, ws, tam = a; pg = pypdfium2.PdfDocument(src)[i - 1]; gw, gh = pg.get_size(); K = [(0, 0, pw, ph)] if tam else []
-    for o in [] if tam else pg.get_objects(max_depth=4):
+    src, i, pw, ph, ws, tam = a; pg = pypdfium2.PdfDocument(src)[i - 1]; gw, gh = pg.get_size(); K, dog = [(0, 0, pw, ph)] if tam else [], []
+    for o in pg.get_objects(max_depth=4):
         if o.type != R.FPDF_PAGEOBJ_IMAGE: continue
         try: l, b, r, t = o.get_bounds() if hasattr(o, "get_bounds") else o.get_pos()
         except Exception: continue
-        q = (l / gw * pw, (gh - t) / gh * ph, r / gw * pw, (gh - b) / gh * ph)
-        if 0.06 < (q[2] - q[0]) * (q[3] - q[1]) / (pw * ph) < 0.93: K.append(q)
+        q = (l / gw * pw, (gh - t) / gh * ph, r / gw * pw, (gh - b) / gh * ph); al = (q[2] - q[0]) * (q[3] - q[1]) / (pw * ph)
+        if not (0 < (q[0] + q[2]) / 2 < pw and 0 < (q[1] + q[3]) / 2 < ph) or not 0.06 < al < 0.93: continue
+        m = o.get_matrix().get(); dog += [(o, q)] if m[0] > 0 and m[3] > 0 and abs(m[1]) + abs(m[2]) < 1e-3 else []
+        if not tam: K.append(q)
     if not K: return i, []
-    out = []; ust = lambda w, v: min(w["x1"], v["x1"]) > max(w["x0"], v["x0"]) and min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]) > 0.3 * (w["bottom"] - w["top"])
-    for dpi, on in ((220, 0), (330, 110), (330, 50), (220, 80), (330, -1)):
+    ust = lambda w, v: min(w["x1"], v["x1"]) > max(w["x0"], v["x0"]) and min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]) > 0.3 * (w["bottom"] - w["top"])
+    yerel = lambda im, r: ImageChops.subtract(im.filter(ImageFilter.BoxBlur(r)), im).point(lambda v: 0 if v > 28 else 255)
+    def oku(im, sx, sy, x0, y0, koyu):
         with tempfile.TemporaryDirectory() as td:
-            g = td + "/p.png"; im = pg.render(scale=dpi / 72 * pw / gw).to_pil().convert("L")
-            if on > 0: im = im.point(lambda v: 0 if v < on else 255)                                     # koyu yazı: 110 açık zeminde, 50-80 fotoğraf üstünde
-            if on < 0: im = ImageChops.subtract(im.filter(ImageFilter.BoxBlur(dpi // 12)), im).point(lambda v: 0 if v > 28 else 255)      # soluk ya da renkli yazı
-            im.save(g)
+            g = td + "/p.png"; im.save(g)
             try: tsv = subprocess.run(["tesseract", g, "-", "-l", "tur", "--psm", "11", "tsv"], capture_output=True, text=True, timeout=120, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout
-            except subprocess.TimeoutExpired: continue
-        s = dpi / 72; yeni = []
+            except subprocess.TimeoutExpired: return []
+        yeni = []
         for ln in tsv.splitlines()[1:]:
             c = ln.split("\t")
             if len(c) < 12 or not c[11].strip() or float(c[10]) < 25: continue
-            x, y, w, h = (int(v) for v in c[6:10]); w = {"text": c[11], "x0": round(x / s, 2), "x1": round((x + w) / s, 2), "top": round(y / s, 2), "bottom": round((y + h) / s, 2), "c": int(float(c[10])), "n": 1, "d": int(on != 0)}
+            x, y, w, h = (int(v) for v in c[6:10]); w = {"text": c[11], "x0": round(x0 + x / sx, 2), "x1": round(x0 + (x + w) / sx, 2), "top": round(y0 + y / sy, 2), "bottom": round(y0 + (y + h) / sy, 2), "c": int(float(c[10])), "n": 1, "d": koyu}
             cx, cy = (w["x0"] + w["x1"]) / 2, (w["top"] + w["bottom"]) / 2
             if any(q[0] < cx < q[2] and q[1] < cy < q[3] for q in K) and not any(ust(w, v) for v in ws): yeni.append(w)
+        return yeni
+    def okumalar():
+        for o, q in dog:                                     # resmin kendi pikselleri, kendi oranında
+            try: im = o.get_bitmap(render=False).to_pil().convert("L")
+            except Exception: continue
+            en, boy = im.size; k = min(2.5, 3000 / max(en, boy))
+            if en * boy < 9000 or im.resize((1, 1), 0).getextrema()[0] < 0: continue
+            im = im.resize((max(1, int(en * k)), max(1, int(boy * k))), 1); sx, sy = im.width / (q[2] - q[0]), im.height / (q[3] - q[1])
+            yield oku(im, sx, sy, q[0], q[1], 0); yield oku(yerel(im, max(8, int(12 * k))), sx, sy, q[0], q[1], 1)
+        for dpi, on in ((220, "duz"), (330, "keskin"), (330, 110), (330, 50), (220, 80), (330, "yerel")):
+            im = pg.render(scale=dpi / 72 * pw / gw).to_pil().convert("L")
+            if on == "keskin": im = im.filter(ImageFilter.UnsharpMask(2, 200, 0))
+            elif on == "yerel": im = yerel(im, dpi // 12)                                                      # soluk ya da renkli yazı
+            elif on != "duz": im = im.point(lambda v: 0 if v < on else 255)                                    # koyu yazı: 110 açık zeminde, 50-80 fotoğraf üstünde
+            yield oku(im, dpi / 72, dpi / 72, 0, 0, int(on not in ("duz", "keskin")))
+    out = []
+    for yeni in okumalar():
         for w in yeni:
             es = [v for v in out if ust(w, v) or ust(v, w)]
             for v in es:
@@ -126,14 +144,14 @@ def resim_yazi(deck):
         from concurrent.futures import ProcessPoolExecutor
         d = {}
         with ProcessPoolExecutor(4) as ex:
-            for i, w in ex.map(_resim_ocr, [(src, i, *p, i in oc) for i, p in enumerate(words(deck), 1)]):
+            for i, w in ex.map(_resim_ocr, [(src, i, p[0], p[1], [] if i in oc else p[2], i in oc) for i, p in enumerate(words(deck), 1)]):
                 if w: d[str(i)] = w
         json.dump({**d, "_v": RSUR}, open(f, "w", encoding="utf-8"), ensure_ascii=False)
     out = {}
     for i, ws in d.items():
-        al, n = _guvenli(ws, words(deck)[int(i) - 1][2])
+        al, n = _guvenli(ws, [] if int(i) in oc else words(deck)[int(i) - 1][2])
         gv = sorted(w["c"] for w in al[:n])
-        if n >= 5 and gv[n // 2] >= 78 or (int(i) in oc and n + len(words(deck)[int(i) - 1][2]) >= 25): out[int(i)] = al
+        if n >= 5 and gv[n // 2] >= 78 or (int(i) in oc and n >= 15): out[int(i)] = al
     _rz[deck] = out; return out
 
 def _ocr(src, pages, only=None):

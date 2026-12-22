@@ -150,7 +150,7 @@ def isaret(deck, p, im=None):
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
     ws = [w for w in ws if not slss.sayfa_no(w, pw, ph)]
     rz = slss.resim_yazi(deck).get(p, [])
-    if oc and not rz and len(ws) < 25: ws = []      # resimdeki tek tük yazı (site adı, etiket) fosforlanmaz
+    if oc and (rz or len(ws) < 25): ws = []      # görsel slayt: çok okumalı metin (rz) kullanılır; tek tük yazı (site adı, etiket) fosforlanmaz
     if not ws and not rz: return ""
     im = im or _ham(deck, p, 72); k = im.width / pw
     if rz: im2 = _ham(deck, p, 144); rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
