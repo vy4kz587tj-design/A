@@ -49,15 +49,39 @@ def _ham(deck, p, dpi):
     return Image.open(io.BytesIO(r.stdout)).convert("RGB")
 
 
-def _zemin(im, k, b):
-    """satır kutusunun (zemin rengi 0-1, yazı zeminden açık mı?): zemin = en sık renk"""
-    e = 0.3 * (b[3] - b[1])      # kısa kelimede zemin payı yetsin
-    kut = im.crop((max(0, int((b[0] - e) * k)), int(b[1] * k), min(im.width, max(int((b[2] + e) * k), int(b[0] * k) + 4)), max(int(b[1] * k) + 2, int(b[3] * k))))
-    px = list(kut.get_flattened_data()); say = collections.Counter((r >> 4, g >> 4, m >> 4) for r, g, m in px)
-    en = say.most_common(1)[0][0]; gr = [v for v in px if (v[0] >> 4, v[1] >> 4, v[2] >> 4) == en]
-    z = [sum(v[c] for v in gr) / len(gr) / 255 for c in range(3)]; lz = sum(z) / 3 * 255
-    fark = [sum(v) / 3 - lz for v in px]; fark = [v for v in fark if abs(v) > 45]
-    return z, bool(fark) and sum(fark) > 0
+_lum = lambda c: 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def _zemin(im, k, b, ic=()):
+    """satır kutusunun (zemin rengi 0-1, yazı zeminden açık mı?): zemin = kelime kutuları dışındaki en sık renk.
+    Yön kararı kelime kutularının içi ile dışının ortalamasından gelir: satırı kesen parlak çizgi ya da
+    bandın yanındaki koyu zemin, koyu yazılı satırı ters çevirmesin."""
+    e = 0.3 * (b[3] - b[1])
+    x0 = max(0, int((b[0] - e) * k)); y0 = int(b[1] * k)
+    x1 = min(im.width, max(int((b[2] + e) * k), int(b[0] * k) + 4)); y1 = max(int(b[1] * k) + 2, int(b[3] * k))
+    kut = im.crop((x0, y0, x1, y1)); w = kut.width
+    px = list(kut.get_flattened_data())
+    kut_ic = []
+    for q in ic:
+        kut_ic.append((max(0, int(q["x0"] * k) - x0), max(0, int(q["top"] * k) - y0),
+                       min(w, int(q["x1"] * k) + 1 - x0), min(kut.height, int(q["bottom"] * k) + 1 - y0)))
+    def icinde(i):
+        cx, cy = i % w, i // w
+        return any(a0 <= cx < a1 and b0 <= cy < b1 for a0, b0, a1, b1 in kut_ic)
+    yaz = [v for i, v in enumerate(px) if icinde(i)] if kut_ic else []
+    hav = yaz if len(yaz) >= 8 else px           # zemin, yazının durduğu kutulardan ölçülür: satırdan geniş
+    say = collections.Counter((r >> 4, g >> 4, m >> 4) for r, g, m in hav)      # kutuda yazı azınlık, zemin çoğunluk
+    en = say.most_common(1)[0][0]; gr = [v for v in hav if (v[0] >> 4, v[1] >> 4, v[2] >> 4) == en]
+    z = [sum(v[c] for v in gr) / len(gr) / 255 for c in range(3)]; ly = _lum([255 * v for v in z])
+    if len(yaz) >= 8:
+        # yazının rengi: zeminden ayrışan piksellerin en sık rengi (satırı kesen birkaç parlak çizgi azınlıkta kalır)
+        ay = [v for v in yaz if abs(_lum(v) - ly) > 45]
+        if len(ay) >= 8:
+            s2 = collections.Counter((r >> 4, g >> 4, m >> 4) for r, g, m in ay).most_common(1)[0][0]
+            g2 = [v for v in ay if (v[0] >> 4, v[1] >> 4, v[2] >> 4) == s2]
+            return z, sum(_lum(v) for v in g2) / len(g2) > ly
+    fark = [_lum(v) - ly for v in px]; fark = [v for v in fark if abs(v) > 45]
+    return z, sum(1 for v in fark if v > 0) > sum(1 for v in fark if v < 0)
 
 
 def _zemin_koyu(im, k, b):
@@ -181,7 +205,7 @@ def isaret(deck, p, im=None):
             hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
             r = "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); sar.append(r)
             if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): z, ters = _zemin_koyu(im2, im2.width / pw, b), False
-            else: z, ters = _zemin(im, k, b)
+            else: z, ters = _zemin(im, k, b, ic)
             if ters: ter.append(r); z = [1 - v for v in z]
             if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
             if im3 and grup is ws: yak += ["%.2f %.2f %.2f %.2f re" % (w["x0"] - 0.4, ph - w["bottom"], w["x1"] - w["x0"] + 0.8, w["bottom"] - w["top"]) for w in ic if _soluk(im3, im3.width / pw, w, z, ters)]
