@@ -266,3 +266,13 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   #63 streptokok M proteini) ayırt edici bilgisi slaytlarda GEÇMİYOR → kullanıcı kuralı gereği iptal.
   Geri kalanı OCR çöpü ya da konu dışı (EBV/CD21, HPV, sarkoidoz, repaglinid, ANP-NO, mastektomi).
   Bu havuz bir daha taranmasın; yeni çıkmış soru dosyası eklenirse yeniden bakılabilir.
+- 22.12 — HİSTOLOJİ başladı. `hi_sindirim` (Ağız ve Bağlantılı Yapılar, 51 slayt) bitti: 127 soru, sorunlu 0,
+  cevap dağılımı 25/25/26/25/26, doğru şık belirgin uzun %11, her soruda KODLA, kayıplı slayt 0 (1-2 başlık/hedef).
+  Çıkmışlar: 2022-23 Bütünleme S39 (vermillon epiteli; sınav "dil" demiş, vermillon DUDAĞA ait → `!` notu),
+  2022-23 Final S7 (diş minesi = enamelum). TUS havuzunda bu derse uyan soru yok.
+  `bin/proto.py`'de deste adı "Sindirim Sistemi Histolojisi" → "Ağız ve Bağlantılı Yapılar Histolojisi" (slayt 1 başlığı).
+- ÖNEMLİ: histoloji destelerinin `qb/proto/hi_*_bank*.json` ve `hi_*_part*.json` dosyaları ESKİ Gemini üretimi.
+  Kitaba karışıyorlar (hi_sindirim'de 185 soru fazladan girdi) → `qb/proto/_eski/` altına taşındı.
+  Yeni deste yazarken o destenin eski json'larını da taşı, sonra `soru.py` + `kitap.py` çalıştır.
+- Histoloji OCR'ları (`slss.words` + `resim_yazi`) hi_ozmide, hi_bagirsak, hi_tukpank, hi_kcsafra, hi_gelisim için hazırlandı.
+  Kopya slaytlar: hi_ozmide 34=30 46=36 49=45 50=36 53=36 55=28; hi_kcsafra 36=23; diğerlerinde kopya yok.

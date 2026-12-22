@@ -51,7 +51,7 @@ DECKS = {
  "k1_mb_strep": ("MİKROBİYOLOJİ", "Streptokoklar"),
  "k1_mb_lab": ("MİKROBİYOLOJİ", "Laboratuvar Araç ve Gereçleri"),
  "hi_tukpank": ("HİSTOLOJİ", "Tükürük Bezleri ve Pankreas Histolojisi"),
- "hi_sindirim": ("HİSTOLOJİ", "Sindirim Sistemi Histolojisi"),
+ "hi_sindirim": ("HİSTOLOJİ", "Ağız ve Bağlantılı Yapılar Histolojisi"),
  "hi_ozmide": ("HİSTOLOJİ", "Özefagus ve Mide Histolojisi"),
  "hi_kcsafra": ("HİSTOLOJİ", "Karaciğer ve Safra Kesesi Histolojisi"),
  "hi_gelisim": ("HİSTOLOJİ", "Sindirim Sisteminin Gelişimi"),
