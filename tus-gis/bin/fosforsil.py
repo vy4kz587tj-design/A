@@ -22,21 +22,43 @@ def _carp(m, n):
             m[4] * n[0] + m[5] * n[2] + n[4], m[4] * n[1] + m[5] * n[3] + n[5])
 
 
-def _alti_mi(k, ws, ph):
-    """kalem izi basılı bir satırın altına çekilmiş çizgi mi? k = sayfa uzayında (x0, y0, x1, y1), köken sol alt"""
-    en, boy = k[2] - k[0], k[3] - k[1]; yo = ph - (k[1] + k[3]) / 2
-    if en < 12 or boy > max(4, 0.10 * en): return False
-    ort = 0
+def _alti_mi(nok, ws, ph, dolu):
+    """kalem izi basılı bir satırın altına çekilmiş (düz, eğik ya da hafif dalgalı) çizgi mi? nok = sayfa uzayında yol noktaları, köken sol alt; dolu = kalem ucu dolgu olarak çizilmiş
+    → 0 değil, 1 altçizgi, 2 en az üç harfli bir kelimenin altını boydan boya çizen altçizgi"""
+    P = [(x, ph - y) for x, y in nok]; X = [p[0] for p in P]; Y = [p[1] for p in P]; x0, x1, y0, y1 = min(X), max(X), min(Y), max(Y); en, boy = x1 - x0, y1 - y0
+    if en < 12 or boy > max(4, 0.17 * en): return 0
+    n = len(P); ox, oy = sum(X) / n, sum(Y) / n; xx = sum((x - ox) ** 2 for x in X); a = sum((x - ox) * (y - oy) for x, y in P) / xx if xx else 0; f = lambda x: a * (x - ox) + oy
+    if not dolu:
+        for u, son in ((X.index(x1), P[X.index(x1) + 1:]), (X.index(x0), P[X.index(x0) + 1:]), (X.index(x1), P[:X.index(x1)][::-1]), (X.index(x0), P[:X.index(x0)][::-1])):      # ucunda iki yana açılan kısa dönüş: ok
+            if son and max(abs(q[0] - X[u]) for q in son) < 0.3 * en and max(q[1] - Y[u] for q in son) > 1.5 and min(q[1] - Y[u] for q in son) < -1.5: return 0
+    kenar = lambda T: max(p[0] for p in T) - min(p[0] for p in T) if T else 0
+    if boy > 8 and min(kenar([p for p in P if p[1] < y0 + 0.25 * boy]), kenar([p for p in P if p[1] > y1 - 0.25 * boy])) >= 0.7 * en and any(w["x0"] < x1 and w["x1"] > x0 and y0 < (w["top"] + w["bottom"]) / 2 < y1 for w in ws): return 0      # üstü de altı da boydan boya çizili, içinde yazı var: çerçeve
+    kut = duz = uz = 0; ust = boydan = False; yol = sum(((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2) ** 0.5 for p, q in zip(P, P[1:]))
+    egri = abs(a) > 0.17 or max(abs(y - f(x)) for x, y in P) > max(3, 0.045 * en) or yol > (2.7 if dolu else 1.35) * en and boy > 6      # çerçeve ya da halka: çizgi geri dönüyor
     for w in ws:
-        h = w["bottom"] - w["top"]; o = min(k[2], w["x1"]) - max(k[0], w["x0"])
-        if o > 0 and w["bottom"] - 0.30 * h <= yo <= w["bottom"] + 0.45 * h and boy < 0.5 * h + 0.02 * en: ort += o
-    return ort >= 0.6 * en
+        o = min(x1, w["x1"]) - max(x0, w["x0"]); h = w["bottom"] - w["top"]
+        if o <= 0 or h <= 0: continue
+        c = f((max(x0, w["x0"]) + min(x1, w["x1"])) / 2); u = (c - w["bottom"]) / h; k = -0.30 <= ((y0 + y1) / 2 - w["bottom"]) / h <= 0.45 and boy <= max(4, 0.10 * en) and boy < 0.5 * h + 0.02 * en; d = not egri and -0.35 <= u <= (0.6 if en >= 40 else 0.35); kut += o * k; duz += o * d
+        boydan = boydan or (k or d) and o >= 0.7 * (w["x1"] - w["x0"]) and sum(q.isalnum() for q in w["text"]) >= 3
+        if 0.6 < u <= 1.6 and any(q.isalnum() for q in w["text"]): uz += o
+        elif u < -0.35 and c > w["top"] - 0.3 * h: ust = True                         # başka satırın üstünden geçiyor
+    return (2 if boydan else 1) if kut >= 0.6 * en or duz >= 0.5 * en else int(not egri and en >= 40 and uz >= 0.6 * en and not ust)
+
+
+def _degen(A, B, w):
+    """B izinin bir noktası A çizgisinin üstünde mi (iki iz kesişiyor ya da değiyor)"""
+    x0, x1 = min(p[0] for p in A), max(p[0] for p in A); L = sorted(A)
+    for q, r in zip(B, B[1:] + B[-1:]):
+        for t in (0, 0.25, 0.5, 0.75):
+            x, y = q[0] + t * (r[0] - q[0]), q[1] + t * (r[1] - q[1])
+            if x0 - w <= x <= x1 + w and min(abs(y - p[1]) + max(0, abs(x - p[0]) - 6) for p in L) <= w: return True
+    return False
 
 
 def suz(ops, gs, ph, ws, say):
     """içerik akışından karalamaları ayıklar; ws None ise altçizgiye dokunmaz. Kalem izi slaytın kendi içeriğinden (BDC…EMC) sonra gelir"""
     cik, yol, nok = [], [], []; egri = 0; kirp = False; ic = 0; yig = []
-    st = {"m": (1, 0, 0, 1, 0, 0), "CA": 1.0, "w": 1.0, "J": 0, "tr": 0}
+    st = {"m": (1, 0, 0, 1, 0, 0), "CA": 1.0, "w": 1.0, "J": 0, "tr": 0}; izler = {}
     for o in ops:
         op = str(o.operator); v = o.operands
         if op in YOL:
@@ -51,9 +73,10 @@ def suz(ops, gs, ph, ws, say):
                 m = st["m"]; k = abs(m[0] * m[3] - m[1] * m[2]) ** 0.5; X, Y = [p[0] for p in nok], [p[1] for p in nok]; kutu = (min(X), min(Y), max(X), max(Y))
                 if op in ("S", "s") and st["J"] == 1:
                     if st["CA"] < 0.8 and st["w"] * k >= 5: sil = "fosfor"
-                    elif ws and st["CA"] > 0.98 and 0.7 <= st["w"] * k <= 8 and _alti_mi(kutu, ws, ph): sil = "altçizgi"
-                elif op in ("f", "F", "f*") and egri >= 8 and ws and _alti_mi(kutu, ws, ph): sil = "altçizgi"
+                    elif ws and st["CA"] > 0.98 and 0.7 <= st["w"] * k <= 8: izler[len(cik)] = (nok, st["w"] * k, _alti_mi(nok, ws, ph, False))
+                elif op in ("f", "F", "f*") and egri >= 8 and ws: izler[len(cik)] = (nok, 2.0, _alti_mi(nok, ws, ph, True))
             if sil: say[sil] += 1
+            elif len(cik) in izler: cik.append(yol + [o])                               # karar bütün izler görülünce verilir
             else: cik += yol; cik.append(o)
             yol, nok, egri, kirp = [], [], 0, False; continue
         if op == "q": yig.append(dict(st))
@@ -71,13 +94,45 @@ def suz(ops, gs, ph, ws, say):
         elif op == "EMC": ic = max(0, ic - 1)
         elif op in YAZI and st["tr"] == 3: say["not"] += 1; continue
         cik.append(o)
-    return cik + yol
+    for i, (n, w, alt) in izler.items():      # başka bir ize değen ve tam bir kelimenin altını çizmeyen iz el yazısının ya da şeklin parçasıdır (+, T, A çubuğu …): notlar silinmez
+        X, Y = [p[0] for p in n], [p[1] for p in n]; b = (min(X) - 4, min(Y) - 4, max(X) + 4, max(Y) + 4)
+        if alt == 1 and any(j != i and not a and max(X) - min(X) <= 3 * (max(p[1] for p in m) - min(p[1] for p in m)) and min(p[0] for p in m) < b[2] and max(p[0] for p in m) > b[0] and min(p[1] for p in m) < b[3] and max(p[1] for p in m) > b[1] and _degen(n, m, max(1.5, w)) for j, (m, _, a) in izler.items()): alt = 0
+        if alt: say["altçizgi"] += 1; cik[i] = []
+    return [q for o in cik for q in (o if isinstance(o, list) else [o])] + yol
 
 
-def ayir(ops):
+def _ilk_iz(ops, son, ph):
+    """Slayta sonradan yapıştırılan resim ya da yazı, kalem izlerinden sonra gelebilir. İzlerin kesin imzası not uygulamasının koordinat dönüşümüdür
+    (a 0 0 -a 0 sayfa boyu cm). → (son yazı/resimden önceki ilk izin yolunun başladığı yer, sonradan üstüne resim yapıştırılıp örtülen izler)"""
+    m = (1, 0, 0, 1, 0, 0); yig = []; J = ic = egri = 0; nok = []; bas = None; ilk = None; iz, res = [], []
+    for i, o in enumerate(ops[:son + 1]):
+        op, v = str(o.operator), o.operands
+        if op in YOL:
+            if bas is None: bas = i
+            egri += op in "cvy"
+            if op != "h": q = [float(x) for x in v][:6]; nok += [(m[0] * x + m[2] * y + m[4], m[1] * x + m[3] * y + m[5]) for x, y in zip(q[::2], q[1::2])]
+            continue
+        if op in ("W", "W*"): continue
+        if op in BOYA:
+            if nok and not ic and op != "n" and (op in ("S", "s") and J == 1 or op in ("f", "F", "f*") and egri >= 8) and m[0] > 0 and abs(m[0] + m[3]) < 1e-3 and abs(m[1]) + abs(m[2]) < 1e-6 and abs(m[4]) < 1.5 and abs(m[5] - ph) < 1.5:
+                ilk = bas if ilk is None else ilk; iz.append((i, sum(x for x, _ in nok) / len(nok), sum(y for _, y in nok) / len(nok)))
+            nok, bas, egri = [], None, 0; continue
+        if op == "q": yig.append((m, J))
+        elif op == "Q": m, J = yig.pop() if yig else (m, J)
+        elif op == "cm": m = _carp([float(x) for x in v], m)
+        elif op == "J": J = int(v[0])
+        elif op in ("BDC", "BMC"): ic += 1
+        elif op == "EMC": ic = max(0, ic - 1)
+        elif op == "Do" and ilk is not None: X, Y = sorted((m[4], m[4] + m[0] + m[2])), sorted((m[5], m[5] + m[1] + m[3])); res.append((i, *X, *Y))
+    return ilk, {i for i, x, y in iz if any(j > i and x0 < x < x1 and y0 < y < y1 for j, x0, x1, y0, y1 in res)}, {i for i, *_ in iz}
+
+
+def ayir(ops, ph):
     """(kalemsiz slayt, yalnız kalem izleri): izler (not, yıldız, ok) slaytın kendi içeriği bittikten sonra çizilir. İkinci akış, izlerin başladığı
     yerdeki grafik durumunu (dönüşüm, kırpma, renk) aynen kurar; fosfor ve altçizgi slaytla notların arasına girer, notların rengi değişmez"""
     son = max([i for i, o in enumerate(ops) if str(o.operator) in YAZI | {"EMC", "Do", "sh", "INLINE IMAGE"}] or [-1])
+    ilk, ortulu, imza = _ilk_iz(ops, son, ph); eski = son
+    if ilk is not None: son = ilk - 1
     duz, yol = list(ops[:son + 1]), []; egri = 0; J = 0; yig = []; dur = [[]]; kir = False
     for o in ops[:son + 1]:
         op = str(o.operator)
@@ -93,12 +148,12 @@ def ayir(ops):
         elif op in DURUM: dur[-1].append(o); J = int(o.operands[0]) if op == "J" else J
     kal, var = [], 0
     for n, d in enumerate(dur): kal += ([QBAS] if n else []) + d
-    yol = []
-    for o in ops[son + 1:]:
+    yol = []; metin = False
+    for i, o in enumerate(ops[son + 1:], son + 1):
         op = str(o.operator)
         if op in YOL | {"W", "W*"}: yol.append(o); egri += op in "cvy"; kir = kir or op in "W*"; continue
         if op in BOYA:
-            if op in ("S", "s") and J == 1 or op in ("f", "F", "f*") and egri >= 8: kal += yol + [o]; var += 1
+            if (op in ("S", "s") and J == 1 or op in ("f", "F", "f*") and egri >= 8) and i not in ortulu and (i > eski or i in imza): kal += yol + [o]; var += 1      # yapıştırılan kartın yuvarlak köşeli zemini kalem izi değil
             else:
                 duz += yol + [o]
                 if kir: kal += yol + [NBOS]
@@ -106,7 +161,8 @@ def ayir(ops):
         if op == "q": yig.append(J)
         elif op == "Q": J = yig.pop() if yig else J
         elif op == "J": J = int(o.operands[0])
-        duz.append(o); kal.append(o)
+        duz.append(o); metin = op == "BT" or metin and op != "ET"
+        if i > eski or not (metin or op in YAZI | {"ET", "Do", "sh", "INLINE IMAGE", "BDC", "BMC", "EMC"}): kal.append(o)      # yapıştırılan resim ve yazı slaytta kalır
     ac = sum((str(o.operator) == "q") - (str(o.operator) == "Q") for o in kal)
     return duz + yol, kal + [QSON] * max(0, ac) if var else []
 
@@ -139,7 +195,7 @@ def deste(d):
         if say["altçizgi"] != once: pg.obj["/Contents"] = pdf.make_stream(pikepdf.unparse_content_stream(ops))
     try: E = pikepdf.open(f); ayni = len(E.pages) == len(pdf.pages) and all(_ic(a) == _ic(b) for a, b in zip(E.pages, pdf.pages)); E.close()
     except Exception: ayni = False
-    zaman = os.stat(f); pdf.save(ara); (os.remove(ara) if ayni else os.replace(ara, f)); P = [ayir(oku[i]) for i in range(len(pdf.pages))]; kz = os.path.join(slss.SLIDES, "_kalemsiz", d + ".pdf")
+    zaman = os.stat(f); pdf.save(ara); (os.remove(ara) if ayni else os.replace(ara, f)); P = [ayir(oku[i], float(pg.mediabox[3])) for i, pg in enumerate(pdf.pages)]; kz = os.path.join(slss.SLIDES, "_kalemsiz", d + ".pdf")
     try: E = pikepdf.open(kz); taban = len(E.pages) == len(P) and all(_ic(a) == pikepdf.unparse_content_stream(b[0]) for a, b in zip(E.pages, P)); E.close()
     except Exception: taban = False
     if taban and not ayni: os.utime(f, ns=(zaman.st_atime_ns, zaman.st_mtime_ns))      # OCR ile işaretler kalemsiz kopyadan ölçülür: o değişmediyse önbellekleri geçerli kalsın

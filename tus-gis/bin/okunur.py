@@ -3,6 +3,7 @@
 denet.py yalnız ham slaytın koyu piksellerine bakıyordu; koyu zemindeki açık yazının sarının altında silinmesini görmüyordu.
 Kullanım: python3 -I bin/okunur.py <deste>[:sayfa,sayfa] ...   → deste başına okunmayan kelimeler (0 olmalı; ° resim içi yazı)
           python3 -I bin/okunur.py --urun <deste> ...           → teslim edilen iki dosyanın kendisi (tahta PDF'i + .goodnotes parçaları) aynı ölçüyle denetlenir
+          python3 -I bin/okunur.py --kayip <deste> ...          → özgün slaytta olup teslim edilen tahtada kaybolan yazı ve çizim (--urun sonunda da çalışır)
 Neden --urun: slayt tek başına doğru çizilirken tahtaya küçültülüp konunca yazısı silinebiliyordu; ara dosyaya bakmak yetmez."""
 import concurrent.futures as cf, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -121,6 +122,54 @@ def urun(d):
         print(f"{d} soru kesitleri: {len(kes)}, slayttan farklı {len(kot)}", sorted(kot, reverse=True)[:8], "| en büyük fark %.0f" % max([c[0] for c in kes] or [0]), flush=True)
 
 
+def _ayrit(f, boy=None):
+    """parlaklık kenarları: zemin rengi değişse de, koyu-açık yer değiştirse de harfin kenarı aynı yerde kalır"""
+    im = Image.open(f).convert("L")
+    if boy and im.size != boy: im = im.resize(boy, Image.BICUBIC)
+    a = np.asarray(im.filter(ImageFilter.GaussianBlur(1.2)), np.float32); g = np.zeros_like(a); g[1:-1, 1:-1] = np.hypot(a[1:-1, 2:] - a[1:-1, :-2], a[2:, 1:-1] - a[:-2, 1:-1]); return g
+
+
+def _benzer(A, B, kay=2):
+    """iki kenar haritasının en iyi örtüşmesi (-1..1), birkaç piksellik kaymaya izin vererek; B her yanda kay piksel geniş"""
+    a = A - A.mean(); na = float(np.sqrt((a * a).sum())); en = -1.0; h, w = A.shape
+    for dy in range(2 * kay + 1):
+        for dx in range(2 * kay + 1):
+            b = B[dy:dy + h, dx:dx + w]; b = b - b.mean(); en = max(en, float((a * b).sum()) / (na * float(np.sqrt((b * b).sum())) + 1e-6))
+    return en
+
+
+def _kayip(a):
+    """özgün slayttaki (kullanıcının sildiğimiz fosforu ve altçizgisi durur) her yazı teslim edilen slaytta duruyor mu; ayrıca temizlenmiş slayttaki her çizgi ve şekil"""
+    d, p, of, hf, sf = a; ham = _ayrit(hf); boy = ham.shape[::-1]; oz, son = _ayrit(of, boy), _ayrit(sf, boy); pw, ph, ws = slss.words(d)[p - 1]; k = boy[0] / pw; f = os.path.join(slss.WCACHE, d + ".json"); K = 2; kay, gor = [], set()
+    cok = json.load(open(f))[p - 1][2] if os.path.exists(f) and p not in slss.ocr_sayfa(d) else ws
+    for w, res in [(w, "") for w in cok] + [(w, "°") for w in slss.resim_yazi(d).get(p, [])]:
+        if sum(c.isalnum() for c in w["text"]) < 2: continue
+        h = w["bottom"] - w["top"]; y0, y1, x0, x1 = round((w["top"] + 0.08 * h) * k), round((w["bottom"] - 0.24 * h) * k), round(w["x0"] * k), round(w["x1"] * k)
+        if y0 < K or x0 < K or y1 + K > boy[1] or x1 + K > boy[0] or y1 - y0 < 6 or x1 - x0 < 6: continue
+        A = oz[y0:y1, x0:x1]
+        if np.percentile(A, 90) < 12: continue                       # özgününde de seçilmiyor
+        r = _benzer(A, son[y0 - K:y1 + K, x0 - K:x1 + K], K)
+        if r < 0.45: kay.append((res + w["text"], round(r, 2), [round(x0 / k), round(y0 / k)]))
+    B = 20; H, W = boy[1] // B, boy[0] // B; bl = lambda g: g[:H * B, :W * B].reshape(H, B, W, B).mean(axis=(1, 3)); a_, b_ = bl(ham), bl(son); yok = (a_ > 6) & (b_ < 0.3 * a_); return p, kay, [(round(x * B / k), round(y * B / k)) for y, x in np.argwhere(yok)]
+
+
+def kayip(d, R=None, t=None):
+    """--kayip: 'yazılarda yok olma' denetimi; özgün slayt (slides/_yedek) ile teslim edilen tahta PDF'i karşılaştırılır"""
+    import tahta
+    if t is None:
+        with tempfile.TemporaryDirectory() as t: return kayip(d, None, t)
+    ders, konu = proto.DECKS[d]; sl = list(proto.slaytlar(d)); n = len(sl); ham = os.path.join(slss.SLIDES, d + ".pdf"); oz = os.path.join(slss.SLIDES, "_yedek", d + ".pdf"); oz = oz if os.path.exists(oz) else ham; slss.words(d); slss.ocr_sayfa(d); slss.resim_yazi(d)
+    with cf.ProcessPoolExecutor(4) as ex:
+        if R is None:
+            kutu = [[float(v) for v in p.mediabox] for p in pikepdf.open(os.path.join(slss.ROOT, "out", f"{ders} - {konu}.pdf")).pages]; S = [g for g in tahta.yerlesim([(k[2] - k[0], k[3] - k[1]) for k in kutu], n)[3] if g[0] == "S"]; R = {}
+            for f in [ex.submit(_satir, os.path.join(slss.ROOT, "out", f"BEYAZ TAHTA - {konu}.pdf"), [g for g in S if g[3] == y], [slss.words(d)[sl[g[1]] - 1][0] for g in S if g[3] == y], t) for y in sorted({g[3] for g in S})]: R.update(f.result())
+        # kalemsiz slayt ölçülür: kullanıcının beyaz kalemi sarı bandın üstünde soluklaşır, kalem katmanı zaten en üste aynen konuyor
+        O = [ex.submit(_bas, oz, p, p, t, "o%d" % p) for p in sl]; kz = slss.ocr_kaynak(ham); F = [ex.submit(_bas, kz, p, p, t, "f%d" % p) for p in sl]; top = lambda L: {k: v for f in L for k, v in f.result().items()}; O, F = top(O), top(F)
+        r = list(ex.map(_kayip, [(d, p, O[p], F[p], R[i]) for i, p in enumerate(sl)], chunksize=3))
+    kay = [(p, k) for p, k, _ in r if k]; yok = [(p, y) for p, _, y in r if y]
+    print(f"{d} kaybolan yazı: {sum(len(k) for _, k in kay)} kelime" + "".join("\n   s%d: %s" % (p, ", ".join("%s %.2f %s" % tuple(q) for q in k[:7])) for p, k in kay[:25]) + f"\n{d} kaybolan çizim: {sum(len(y) for _, y in yok)} blok" + "".join("\n   s%d: %d blok %s" % (p, len(y), y[:6]) for p, y in yok[:25]), flush=True); return kay, yok
+
+
 def _satir(pdf, L, pw, t):
     """tahta PDF'inin bir slayt satırı tek seferde çizilir → {slayt sırası: png}"""
     import pypdfium2      # tahta tek dev sayfa: poppler her satır için bütün sayfanın resimlerini açıyor (satır başına 10 dk), pdfium yalnız kırpılan yeri (2-3 sn); tahtada karışım modu yok, iki çizici aynı sonucu verir
@@ -133,6 +182,9 @@ def _satir(pdf, L, pw, t):
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--urun"]:
-        for d in sys.argv[2:]: urun(d)
+        for d in sys.argv[2:]: urun(d); kayip(d)
+        sys.exit()
+    if sys.argv[1:2] == ["--kayip"]:
+        for d in sys.argv[2:]: kayip(d)
         sys.exit()
     for a in sys.argv[1:]: d, _, p = a.partition(":"); dene(d, [int(x) for x in p.split(",")] if p else None)

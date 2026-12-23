@@ -9,10 +9,12 @@ KL = os.path.join(slss.ROOT, "idx", "kopya"); os.makedirs(KL, exist_ok=True)
 
 # aynı şeklin üstünde başka açıklama taşıdığı için kopya sayılmaması gereken slaytlar
 AYRI = {"k1_fz_sesler": {14}}
+# aynı şekli başka boyutta ya da başlıksız taşıyan, ölçümün kaçırdığı kopyalar {deste: {kopya: asıl}}
+AYNI = {"k1_fz_siklus": {40: 16}, "k1_em_damargel": {77: 40}, "k1_hi_kan": {89: 74, 80: 93}}
 
 def kopyalar(deck):
     f = os.path.join(KL, deck + ".json")
-    if slss.taze(f, deck): return {int(k): v for k, v in json.load(open(f)).items()}
+    if slss.taze(f, deck): return {**{int(k): v for k, v in json.load(open(f)).items()}, **AYNI.get(deck, {})}
     import pypdfium2
     pdf = pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf"))
     im, kel, duz = [], [], []
@@ -36,7 +38,7 @@ def kopyalar(deck):
     out.update({j: j for j, v in enumerate(im) if (max(v) - min(v) < 6 or duz[j]) and not kel[j]})      # bomboş sayfa (not için bırakılmış krem, çizgili ya da kareli sayfa) kitaba girmez
     out = {j + 1: i + 1 for j, i in out.items()}
     for p in AYRI.get(deck, ()): out.pop(p, None)
-    json.dump(out, open(f, "w")); return out
+    json.dump(out, open(f, "w")); return {**out, **AYNI.get(deck, {})}
 
 if __name__ == "__main__":
     for d in sys.argv[1:]: print(d, len(slss.words(d)), "slayt, kopya:", " ".join(f"{k}={v}" for k, v in kopyalar(d).items()))

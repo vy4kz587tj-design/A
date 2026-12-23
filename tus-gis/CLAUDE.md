@@ -47,6 +47,17 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 
 - 15.12: Gemini açıklamaları yetersiz bulundu; kullanıcı "repoları durdur, sen kendin hazırla" dedi → soru/açıklama yazımı Claude'da (`calisma.py`). SS yeri kökteki kelimeye göre değil, doğru şıktaki bilginin geçtiği cümleye göre TÜM destede aranır (Rickettsia aktin örneği: 7. değil 13. slayt). Tam devir: `export/DEVIR.md`.
 
+### Beyaz tahta (Kurul 1, 22-23.12)
+- Kullanıcı yalnız BEYAZ TAHTA istiyor (`.goodnotes` + `.pdf`, sorular içinde). Kitap/checklist/spot PDF'i gönderme.
+- Kullanıcının kendi fosforları ve altçizgileri silinir (`fosforsil.py`); el yazısı not, yıldız, ok, tik, çerçeve kalır ve onlara sarı/altçizgi YAPILMAZ.
+- Karışım modu (multiply) kullanma: GoodNotes'ta yazı sarının altında kayboluyor. Sarı bant yazının ALTINA pişirilir, denetim teslim edilen dosyanın kendisinde yapılır (`okunur.py --urun`, `--kayip`); "okunmayan", "slayttan farklı", "kaybolan" sayılarını mutlaka oku.
+- Kesit cevabı göstermeli: çerçeve metni `=` cümlesiyle ölçülür (`kanit.py`); tablo/sütun/şekilde `-@x0,y0,x1,y1` bölgesi kullan. Kapağı/başlığı gösteren kesit hatadır.
+- Şekil etiketleri ya hepsi sarı ya hiçbiri; okunaksız resim yazısı `idx/kapali` ile sarısız; "Yükleniyor…" yer tutucusu fosforlanmaz; iki renkli zemine düşen madde işareti boyanmaz.
+- Boş çizgili/kareli sayfa tahtaya girmez; aynı slaydın kopyası bir kez girer (`kopya.py`, elle: `AYNI`).
+- Taranmış sınavın OCR'ı şık kaçırır ve işareti yanlış okur → sayfayı gözle oku, işaretli cevabı slaytla doğrula. Çelişen çıkmış soru alınmaz.
+- TUS sorusu: yıl kökteki parantezden, "Orijinal" = o yıl, "BENZERİ" alınmaz; cevap slaytla doğrulanır.
+- Uzun süren üretimi kuyrukla (`isci.sh`) koş; bir desteyi elle üretirken aynı desteye ikinci süreç açma. Durdururken `okunur.py` ve `pdftoppm` süreçlerini de kapat.
+
 ## Komutlar
 `python3 -I bin/bank2proto.py src/bank_meditus.md <deste> "<Bölüm>"` · `bin/chk_proto.py qb/proto/X.json` (sorunlu 0) · `bin/proto.py <deste>` · `bin/durum.py` · `bin/dogrula.py <deste> [--limit N] [--red]` · `bin/metin.py <dosya> <deste>` / `--sinifla <klasör>` · `bin/onar.py <deste>... [--limit N] [--kuru]` · `bin/geri_al.py <deste> --neden "<regex>" [--ref <commit>]` · `bin/degisen.py <deste>...` · `bin/banka_deste.py [deste...] [--say] [--limit N]` (çıkmış TUS + banka → slaytta karşılığı olan, kapıdan geçen) · `bin/kur.sh <deste>...` (PDF) · zamanlanmış: `bin/gen_eksik.sh` (03:04 + 12:04)
 

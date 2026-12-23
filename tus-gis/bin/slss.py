@@ -37,18 +37,92 @@ _mem = {}
 def words(deck):
     """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
     if deck in _mem: return _mem[deck]
-    key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); gkey = os.path.join(WCACHE, deck + ".g.json")
+    key = os.path.join(WCACHE, deck + ".json"); src = os.path.join(SLIDES, deck + ".pdf"); gkey = os.path.join(WCACHE, deck + ".n.json")
     if taze(gkey, deck):
         _mem[deck] = json.load(open(gkey)); return _mem[deck]
     out = json.load(open(key)) if taze(key, deck) else _oku_kelime(src, key)
     # zeminle aynı renkte duran gizli yazı (web'den yapışmış "Yükleniyor…" gibi) kelime sayılmaz: fosforu boş yere kutu çiziyordu
     import pypdfium2
-    pdf = pypdfium2.PdfDocument(src); oc = ocr_sayfa(deck)
+    pdf = pypdfium2.PdfDocument(src); kz = pypdfium2.PdfDocument(ocr_kaynak(src)); oc = ocr_sayfa(deck)
     for i, p in enumerate(out, 1):
-        if i in oc or not p[2]: continue
-        im = pdf[i - 1].render(scale=1.0).to_pil().convert("RGB"); p[2] = [w for w in p[2] if sum(c.isalnum() for c in w["text"]) < 2 or gorunur(im, im.width / p[0], w, p[2])]
+        if i in oc: continue
+        p[2] = [w for w in p[2] if w["text"].strip("\ufffc\ufeff\u200b\u200e\u200f\xad ")]      # görünmez karakterin kutusu komşu harfi siliyordu
+        im = pdf[i - 1].render(scale=1.0).to_pil().convert("RGB"); p[2] = _tasan(pdf[i - 1], im, p) + p[2]
+        p[2] = [w for w in p[2] if sum(c.isalnum() for c in w["text"]) < 2 or gorunur(im, im.width / p[0], w, p[2])]; p[2] = _ortulu(kz[i - 1], *p)
     json.dump(out, open(gkey, "w"), ensure_ascii=False); _mem[deck] = out
     return out
+
+
+def _tasan(pg, im, p):
+    """sayfanın kenarından taşan başlık/satır: pdftotext bu kelimeleri atlıyor, pdfium veriyor → kutusu sayfaya kırpılmış kelimeler (üstten taşan sırada önce gelsin diye başa eklenir)"""
+    pw, ph, ws = p; tp = pg.get_textpage(); out = []; cur = None
+    for i in range(tp.count_chars()):
+        c = tp.get_text_range(i, 1)
+        if not c or c.isspace() or ord(c[0]) < 32: cur = None; continue
+        try: l, b, r, u = tp.get_charbox(i, loose=True)
+        except Exception: cur = None; continue
+        if cur and abs(ph - u - cur["top"]) < 0.5 * (u - b) and -1 <= l - cur["x1"] + (r - l) and l - cur["x1"] < 0.3 * (u - b): cur["text"] += c; cur["top"] = min(cur["top"], ph - u); cur["x1"] = max(cur["x1"], r); cur["bottom"] = max(cur["bottom"], ph - b)
+        else: cur = {"text": c, "x0": l, "top": ph - u, "x1": r, "bottom": ph - b}; out.append(cur)
+    ek = []
+    for w in out:
+        if sum(c.isalnum() for c in w["text"]) < 2 or not (w["top"] < 0 or w["bottom"] > ph or w["x0"] < 0 or w["x1"] > pw) or w["bottom"] < 4 or w["top"] > ph - 4 or w["x1"] < 4 or w["x0"] > pw - 4: continue
+        if any(min(w["x1"], v["x1"]) - max(w["x0"], v["x0"]) > 0.3 * (w["x1"] - w["x0"]) and min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]) > 0.3 * (w["bottom"] - w["top"]) for v in ws): continue
+        w = dict(w, x0=max(0.0, w["x0"]), top=max(0.0, w["top"]), x1=min(pw, w["x1"]), bottom=min(ph, w["bottom"]))
+        if gorunur(im, im.width / pw, w, ws): ek.append(w)
+    return ek
+
+
+def _ortulu(pg, pw, ph, ws):
+    """kelimeler, sonradan üstüne konan resmin altında kalanlar (slaytta görünmeyenler) çıkarılmış, yarısı kapananlar görünen yerine kırpılmış olarak.
+    Kelimeyi çizen yazı nesnesi biliniyorsa ölçü çizim sırası ve resmin o yerdeki donukluğu; bilinmiyorsa harfler resimsiz çizimde var, gerçek sayfada yok"""
+    import numpy as np, pypdfium2.raw as R
+    N = list(pg.get_objects(max_depth=1)); G, Y = [], []
+    for n, o in enumerate(N):
+        if o.type not in (R.FPDF_PAGEOBJ_IMAGE, R.FPDF_PAGEOBJ_TEXT): continue
+        try: b = o.get_bounds() if hasattr(o, "get_bounds") else o.get_pos(); (Y if o.type == R.FPDF_PAGEOBJ_TEXT else G).append((n, (b[0], ph - b[3], b[2], ph - b[1])))
+        except Exception: continue
+    yat = lambda w, b: max(0, min(w["x1"], b[2]) - max(w["x0"], b[0])); dik = lambda w, b: max(0, min(w["bottom"], b[3]) - max(w["top"], b[1])); boy = lambda w: w["bottom"] - w["top"]
+    aday = [i for i, w in enumerate(ws) if any(yat(w, b) > 1 and dik(w, b) > 0.2 * boy(w) for _, b in G)]
+    if not aday: return ws
+    k = min(4.0, 2400 / pw); F = np.asarray(pg.render(scale=k).to_pil().convert("RGB"), np.int16); out = list(ws); kalan, S = [], {}
+    for i in aday:
+        w = ws[i]; yz = [(n, b) for n, b in Y if yat(w, b) > 0.8 * (w["x1"] - w["x0"]) and dik(w, b) > 0.6 * (b[3] - b[1]) and b[3] - b[1] < 1.5 * boy(w)]
+        if not yz: kalan.append(i); continue
+        n0, b0 = max(yz); u = [(n, b) for n, b in G if n > n0 and yat(w, b) > 1 and dik(w, b) > 0.2 * boy(w)]
+        if u: S[i] = (b0, u)
+    for n, _ in G: pg.remove_obj(N[n])
+    T = np.asarray(pg.render(scale=k).to_pil().convert("RGB"), np.int16)
+    if S:
+        for o in N:
+            if o.type != R.FPDF_PAGEOBJ_IMAGE: pg.remove_obj(o)
+        A = {}
+        for n in sorted({n for _, u in S.values() for n, _ in u}):
+            pg.insert_obj(N[n]); a = pg.render(scale=k, fill_color=(0, 0, 0, 0)).to_numpy(); A[n] = a[..., 3] > 230 if a.shape[2] == 4 else np.ones(a.shape[:2], bool); pg.remove_obj(N[n])
+        for i, (b0, u) in S.items():
+            w = ws[i]; y0, y1, x0, x1 = int(max(w["top"], b0[1]) * k), int(min(w["bottom"], b0[3]) * k) + 1, max(0, int(w["x0"] * k)), int(w["x1"] * k) + 1
+            m = np.zeros(F.shape[:2], bool)[y0:y1, x0:x1]
+            for n, _ in u: m |= A[n][y0:y1, x0:x1]
+            if not m.size: continue
+            acik = np.flatnonzero(m.mean(axis=0) < 0.3)             # harfi tam görünen sütunlar (altı ya da üstü kapanan harf slayttaki hâliyle kalır)
+            if len(acik) < 0.15 * m.shape[1]: out[i] = None
+            elif len(acik) < 0.97 * m.shape[1] and len(acik) > 0.9 * (acik[-1] - acik[0] + 1): out[i] = dict(w, x0=max(w["x0"], (x0 + acik[0]) / k), x1=min(w["x1"], (x0 + acik[-1] + 1) / k))
+    d = lambda a, m, b: float(np.abs(a[m].mean(axis=0) - a[b].mean(axis=0)).max()); gor = {}
+    for i in kalan:
+        w = ws[i]; y0, y1, x0, x1 = (max(0, int(v * k)) for v in (w["top"], w["bottom"], w["x0"], w["x1"])); t, f = T[y0:y1 + 1, x0:x1 + 1], F[y0:y1 + 1, x0:x1 + 1]
+        if t.shape[0] < 6 or t.shape[1] < 4: continue
+        z = np.median(np.concatenate([t[:2].reshape(-1, 3), t[-2:].reshape(-1, 3)]), axis=0); u = np.abs(t - z).max(axis=-1)
+        if u.max() < 60: continue                                  # beyaz zeminde beyaz yazı: resmin üstüne yazılmış demektir, görünür
+        M, B = u > 0.6 * u.max(), u < 0.12 * u.max(); D = []; n = 8      # kelime 8 dilimde: harfi kendi renginde görünen dilimlerin payı
+        for j in range(n):
+            s = slice(j * t.shape[1] // n, (j + 1) * t.shape[1] // n); m, b = M[:, s], B[:, s]
+            if m.sum() < 6 or b.sum() < 6: continue
+            D.append(d(f[:, s], m, b) > 0.35 * d(t[:, s], m, b) and float(np.abs(f[:, s][m].mean(axis=0) - t[:, s][m].mean(axis=0)).max()) < 90)
+        if D: gor[i] = sum(D) / len(D)
+        if D and gor[i] < 0.6: out[i] = None
+    for _, b in G:                                                  # altındaki kelimelerin çoğunu örten resim hepsini örtüyordur (şeklin kendi yazısı alttakine denk gelince görünür sanılıyor)
+        L = [i for i in gor if gor[i] < 1 and yat(ws[i], b) * dik(ws[i], b) > 0.95 * (ws[i]["x1"] - ws[i]["x0"]) * boy(ws[i])]; k_ = [i for i in L if out[i] is None]
+        if len(k_) >= 3 and len(k_) >= 0.6 * len(L): out = [None if i in L else w for i, w in enumerate(out)]
+    return [w for w in out if w is not None]
 
 
 def gorunur(im, k, w, ws=()):

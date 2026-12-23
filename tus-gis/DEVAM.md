@@ -1,8 +1,24 @@
 # DEVAM — GİS soru kitabı (Arel Tıp Dönem II, 3. Ders Kurulu)
 
-Son güncelleme: 2026-12-15
+Son güncelleme: 2026-12-23
 
-## 15.12 16:50 — SON DURUM (önce bunu oku)
+## 23.12 — KURUL 1 KARDİYOVASKÜLER, BEYAZ TAHTA (önce bunu oku)
+- İstek: kardiyovasküler sistemin bütün dersleri (fizyoloji, histoloji, embriyoloji, biyofizik, mikrobiyoloji) YALNIZ beyaz tahta
+  (`out/BEYAZ TAHTA - <Konu>.goodnotes` + `.pdf`); sorular ve çıkmışlar tahtanın içinde. Kitap PDF'i ara dosyadır, gönderilmez.
+- Kaynak: `qb/soru/k1_*.txt` (27 deste). Hepsinde `soru.py` sorunlu 0, `cevapyok.py` 0, kesitler `kanit.py`/`oner.py` ile denetlendi.
+- Akış: `bin/fosforsil.py` → `bin/arac/ocrart.py` → soru kaynağı → `bin/soru.py` → `cevapyok.py` → `kanit.py` → `oner.py` →
+  `bin/okunur.py` → `bin/kitap.py` → `bin/gntahta.py` → `bin/denet.py` → `gndenet.py` → `bin/okunur.py --urun` → gözle bakış → gönder.
+  Kuyruk: `bin/arac/isci.sh` + `hat.sh` (betikler çalışma klasöründeki kopyadan koşar, repodaki kopya yedektir).
+- Gönderildi: Kalp Sesleri, Dolaşıma Giriş, Kalp Kapakları, Lokal Kontrol, Serebral, Özel Dolaşım Bölgeleri, Koroner,
+  Kalp Kasının Fizyolojik Özellikleri, Kalp Faaliyetinin Düzenlenmesi, Arteriyel Basınç, Kısa Süreli Regülasyon, Kalp Debisi,
+  Uzun Süreli Regülasyon. Kesitleri düzeldiği için hepsinin yenisi üretilip yeniden gönderilecek.
+- Üretimde/gönderilecek: Damarların Gelişimi, Kalp Siklusu, EKG Yorumlaması, Kalpteki Biyoelektrik Olaylar, EKG, Kalbin Gelişimi,
+  Kalp Kası, Kalp ve Damar Histolojisi, Kalpte Biyoelektrik Olaylar ve EKG, Mikrodolaşım, Hematopoez, Dolaşım Histolojisi,
+  Dolaşım Dinamiği, Kan Dokusu.
+- Yazılacak: `k1_fz_kangrup`, `k1_fz_pihtilasma`, `k1_fz_kanbilesim`, `k1_fz_iltihap` (slaytlar hazır, DECKS'te kayıtlı).
+- Eski yöntemle üretilmiş tahtalar (anatomi, mikrobiyoloji, GİS histolojisi) yeni kodla yeniden üretilecek.
+
+## 15.12 16:50 — GİS SON DURUM
 - Tam devir belgesi: `export/DEVIR.md` (kullanıcıya giden kopyada GİS mesajlarının tam dökümü de var).
 - Kullanıcı Gemini/dış araç zincirini DURDURTTU ("repoları durdur, sen kendin hazırla"): soru ve açıklamaları Claude yazar.
   Zamanlanmış görev (gen_eksik, 03:04/12:04) kapatıldı.
