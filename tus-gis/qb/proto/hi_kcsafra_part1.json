@@ -1,1432 +1,2108 @@
 [
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer ile ilgili slayttaki genel bilgilerden hangisi doğrudur?",
-"o": [
-"Endokrin ve ekzokrin işlev yapan bir bezdir",
-"Yalnız ekzokrin bezdir",
-"Vücudun en büyük organıdır",
-"Vücut ağırlığının %10'unu oluşturur",
-"Ağırlığı yaklaşık 500 g'dır"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer **endokrin ve ekzokrin işlev yapan** bir bezdir.",
-"x": {
-"B": "Endokrin de.",
-"C": "Deriden sonra en büyük.",
-"D": "Yaklaşık %2.",
-"E": "1500 g."
-},
-"trap": "Endokrin = kana protein; ekzokrin = safra.",
-"p": 2,
-"hl": "Endokrin ve ekzokrin işlev yapan bir bezdir",
-"akilda": "Endokrin ve ekzokrin işlev yapan bir bezdir"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerin boyutu ile ilgili slayttaki ifade hangisidir?",
-"o": [
-"Vücudun en büyük organıdır",
-"Deriden sonra vücudun en büyük organıdır",
-"Dalaktan sonra en büyük organdır",
-"Akciğerden sonra en büyük organdır",
-"En büyük iç organ değildir"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer **vücudun deriden sonra en büyük organıdır**.",
-"x": {
-"A": "Deriden sonra.",
-"C": "Slaytta deri.",
-"D": "Slaytta deri.",
-"E": "Slaytta yok."
-},
-"trap": "Deri birinci.",
-"p": 2,
-"hl": "Vucudun deriden sonra en büyük organıdır",
-"akilda": "Vucudun deriden sonra en büyük organıdır"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Yetişkinde karaciğerin vücut ağırlığına oranı ve ağırlığı slayta göre hangisidir?",
-"o": [
-"Yaklaşık %10, 3000 g",
-"Yaklaşık %5, 500 g",
-"Yaklaşık %2, 1500 g",
-"Yaklaşık %2, 500 g",
-"Yaklaşık %25, 1500 g"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer **vücut ağırlığının yaklaşık %2'si**, **1500 g**.",
-"x": {
-"A": "Slaytta %2, 1500 g.",
-"B": "Slaytta %2, 1500 g.",
-"D": "1500 g.",
-"E": "%2."
-},
-"trap": "%25 hepatik arter katkısıdır.",
-"p": 2,
-"hl": "Yetişkinde vücut ağırlığının yaklaşık %2",
-"akilda": "Yetişkinde vücut ağırlığının yaklaşık %2"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer parankimini oluşturan hücreler hangileridir?",
-"o": [
-"Kupffer hücreleri",
-"Ito hücreleri",
-"Endotel hücreleri",
-"Hepatositler",
-"Fibroblastlar"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Karaciğer parankimini hepatositler** oluşturur.",
-"x": {
-"A": "Sinüzoid duvarında.",
-"B": "Disse aralığında.",
-"C": "Sinüzoid duvarı.",
-"E": "Stroma."
-},
-"trap": "Parankim = işlevsel hücre.",
-"p": 3,
-"hl": "tümüne denir. Karaciğer parankimini Hepatositler oluşturur. Stroma: Parankimanın",
-"akilda": "tümüne denir. Karaciğer parankimini Hepatositler oluşturur. Stroma: Parankimanın"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer stroması slayta göre neyi kapsar?",
-"o": [
-"Hepatosit kordonları",
-"Sinüzoidler ve Kupffer hücreleri",
-"Safra kanalikülleri",
-"Ito hücreleri",
-"Organın kapsülü ile damar ve sinirleri içeren bağ dokusu"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Stroma: parankimanın yerleştiği yatak**; organın kapsülü, damar ve sinirleri içeren bağ dokusu.",
-"x": {
-"A": "Parankim.",
-"B": "Slaytta stroma tanımı değil.",
-"C": "Hepatosit zarı.",
-"D": "Disse aralığı."
-},
-"trap": "Parankim vs stroma tanımı.",
-"p": 3,
-"hl": "Stroma: Parankimanın yerleştiği yatak",
-"akilda": "Stroma: Parankimanın yerleştiği yatak"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Glisson kapsülü ile ilgili hangisi doğrudur?",
-"o": [
-"Visseral peritonun altında, sıkı bağ dokusundan yapılmış, bol kollajen ve az elastik lif içeren kapsüldür",
-"Retiküler liflerden yapılmış ince kapsüldür",
-"Visseral peritonun dışındadır",
-"Bol elastik, az kollajen lif içerir",
-"Yalnız area nudada bulunur"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Visseral peritonun hemen altında **sıkı bağ dokusundan, bol kollajen ve az elastik lif** içeren kapsül **Glisson kapsülüdür**.",
-"x": {
-"B": "Slaytta sıkı bağ dokusu.",
-"C": "Altındadır.",
-"D": "Ters.",
-"E": "Area nuda periton dışında kalan alan."
-},
-"trap": "Glisson = kollajenden zengin.",
-"p": 4,
-"hl": "peritonun hemen altında sıkı bağ dokusundan yapılmış, bol",
-"akilda": "peritonun hemen altında sıkı bağ dokusundan yapılmış, bol"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerin visseral peritonla sarılmayan bölgesi hangisidir?",
-"o": [
-"Porta hepatis",
-"Area nuda",
-"Glisson üçgeni",
-"Kiernan aralığı",
-"Vena cava çevresi"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer en dıştan **area nuda dışında visseral periton** ile sarılıdır.",
-"x": {
-"A": "Kapsül kalınlaşır.",
-"C": "Portal alan.",
-"D": "Portal alan.",
-"E": "Kapsül kalınlaşır."
-},
-"trap": "Area nuda = çıplak alan.",
-"p": 4,
-"hl": "area nuda dışında visceral periton",
-"akilda": "area nuda dışında visceral periton"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer kapsülünün kalınlaştığı bölgeler hangileridir?",
-"o": [
-"Area nuda ve safra kesesi yatağı",
-"Lobül merkezleri",
-"Porta hepatis ve vena cava inferior çevresi",
-"Sinüzoid duvarları",
-"Disse aralığı"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Kapsül organın hilumunda; **porta hepatis ve vena cava inferior çevresinde** daha da kalınlaşır.",
-"x": {
-"A": "Slaytta yok.",
-"B": "Slaytta yok.",
-"D": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Hilus = kalınlaşma.",
-"p": 5,
-"hl": "hepatis ve vena cava",
-"akilda": "hepatis ve vena cava"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Kapsülün karaciğer içinde devam eden ve organı lobüllere ayıran bağ dokusuna ne ad verilir?",
-"o": [
-"Disse aralığı",
-"Glisson kapsülü",
-"Retiküler stroma",
-"Portal veya interlobüler bağ dokusu",
-"Area nuda"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Kapsülün bağ dokusu KC içinde devam eder, organı lobüllere ayırır; **portal veya interlobüler bağ dokusu** olarak adlandırılır.",
-"x": {
-"A": "Perisinüzoidal aralık.",
-"B": "Dış kapsül.",
-"C": "Sinüzoid destek.",
-"E": "Periton dışı alan."
-},
-"trap": "Portal alandan sinüzoide doğru retiküler liflerle devam.",
-"p": 5,
-"hl": "ayırır. Portal veya interlobüler bağ dokusu olarak adlandırılır.",
-"akilda": "ayırır. Portal veya interlobüler bağ dokusu olarak adlandırılır."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal alanlardan itibaren sinüzoidleri destekleyen lifler hangileridir?",
-"o": [
-"Elastik lifler",
-"Kalın kollajen demetleri",
-"Düz kas lifleri",
-"Sinir lifleri",
-"Retiküler lifler"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Portal alanlardan itibaren **sinüzoidleri destekleyen retiküler liflerle** devam eder.",
-"x": {
-"A": "Slaytta retiküler.",
-"B": "Slaytta retiküler.",
-"C": "Slaytta yok.",
-"D": "Slaytta yok."
-},
-"trap": "Retiküler lif = tip III kollajen.",
-"p": 5,
-"hl": "Portal alanlardan itibaran sinüzoidleri destekleyen retiküler liflerle devam",
-"akilda": "Portal alanlardan itibaran sinüzoidleri destekleyen retiküler liflerle devam"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer lobülünün boyutu ve şekli slayta göre hangisidir?",
-"o": [
-"0,7 × 2 mm boyutlarında poligonal doku kitlesi",
-"100-200 µm küresel",
-"20-30 µm poligonal",
-"1-2 cm hekzagonal",
-"0,5-1,5 mm parmak şekilli"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Karaciğer lobülü 0,7×2 mm boyutlarında poligonal** doku kitlesidir.",
-"x": {
-"B": "Langerhans adacığı.",
-"C": "Hepatosit çapı.",
-"D": "Slaytta yok.",
-"E": "Villus."
-},
-"trap": "20-30 µm hepatosit çapıdır.",
-"p": 6,
-"hl": "Karaciğer lobülü 0,7x2 mm boyutlarında poligonal doku kitlesidir.",
-"akilda": "Karaciğer lobülü 0,7x2 mm boyutlarında poligonal doku kitlesidir."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Komşu lobüllerin birleştiği köşelerde bağ dokusunun genişlediği alanın diğer adları hangisidir?",
-"o": [
-"Disse aralığı",
-"Portal aralık, Kiernan aralığı",
-"Area nuda",
-"Hering kanalı",
-"Aschoff-Rokitansky sinüsü"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Bu alana **\"portal alan\" (portal aralık, Kiernan aralığı)** adı verilir.",
-"x": {
-"A": "Perisinüzoidal.",
-"C": "Periton dışı.",
-"D": "Safra kanalcığı.",
-"E": "Safra kesesi."
-},
-"trap": "Kiernan = portal alan.",
-"p": 6,
-"hl": "alana “portal alan” portal aralık, Kiernan aralığı adı",
-"akilda": "alana “portal alan” portal aralık, Kiernan aralığı adı"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal triadı oluşturan yapılar hangisinde doğru verilmiştir?",
-"o": [
-"V. centralis, A. hepatica, safra kanalı",
-"V. porta, v. cava, safra kanalı",
-"V. interlobularis, A. interlobularis, safra kanalı",
-"Sinüzoid, Disse aralığı, Kupffer",
-"Lenf damarı, sinir, ven"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Portal alanda **V. interlobularis (v. portae dalı), A. interlobularis (a. hepatica dalı), safra kanalları** bulunur; bunlara **portal triad** denir.",
-"x": {
-"A": "V. centralis lobül merkezinde.",
-"B": "Slaytta yok.",
-"D": "Slaytta yok.",
-"E": "Slaytta triad tanımı değil."
-},
-"trap": "Lenf damarları da bulunur ama triadın üçlüsü bunlardır.",
-"p": 6,
-"hl": "Bunlara “portal triad” adı verilir",
-"akilda": "Bunlara “portal triad” adı verilir"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal alandaki v. interlobularis hangi damarın dalıdır?",
-"o": [
-"V. hepatica",
-"V. cava inferior",
-"V. centralis",
-"V. portae",
-"A. hepatica"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**V. interlobularis, v. portae'nın dalıdır**.",
-"x": {
-"A": "Slaytta portae.",
-"B": "Slaytta yok.",
-"C": "Lobül merkezi.",
-"E": "Arter."
-},
-"trap": "A. interlobularis a. hepatica'nın dalı.",
-"p": 6,
-"hl": "V.interlobularis ( V.portae’nın dalı )",
-"akilda": "V.interlobularis ( V.portae’nın dalı )"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer kan desteğinin dağılımı slayta göre hangisidir?",
-"o": [
-"%25 portal ven, %75 hepatik arter",
-"%50 portal ven, %50 hepatik arter",
-"%90 hepatik arter",
-"%100 portal ven",
-"%75 portal ven, %25 hepatik arter"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer kanının **büyük kısmını portal venden (%75)**, **%25'ini hepatik arter** alır.",
-"x": {
-"A": "Ters.",
-"B": "Slaytta yok.",
-"C": "Slaytta yok.",
-"D": "Arter de katkı yapar."
-},
-"trap": "Arter O2'li kan getirir.",
-"p": 8,
-"hl": "kanının büyük kısmını portal venden alır",
-"akilda": "kanının büyük kısmını portal venden alır"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatik arter ile ilgili slayttaki bilgi hangisidir?",
-"o": [
-"Trunkus çölyakusun dalıdır ve karaciğere O2'li kan taşır",
-"A. mezenterika süperiorun dalıdır",
-"Karaciğer kanının %75'ini sağlar",
-"Besinden zengin venöz kan taşır",
-"Şilomikronları getirir"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatik arter **%25** katkı; **trunkus çölyakusun dalıdır, KC'e O2'li kan** taşır.",
-"x": {
-"B": "Slaytta trunkus çölyakus.",
-"C": "%25.",
-"D": "Portal ven.",
-"E": "Lenfatikler."
-},
-"trap": "Portal ven besin, arter oksijen.",
-"p": 8,
-"hl": "(trunkus çölikusun dalıdır. KC e O2’li kan taşır).",
-"akilda": "(trunkus çölikusun dalıdır. KC e O2’li kan taşır)."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Şilomikronlar karaciğere hangi yolla getirilir?",
-"o": [
-"Portal venle",
-"Lenfatik damarlarla",
-"Hepatik arterle",
-"Safra kanallarıyla",
-"V. centralis ile"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Şilomikronlar lenfatik damarlarla** getirilir.",
-"x": {
-"A": "Slaytta lenfatik.",
-"C": "Slaytta lenfatik.",
-"D": "Ters yön.",
-"E": "Drenaj veni."
-},
-"trap": "Yağlar lenfle taşınır.",
-"p": 8,
-"hl": "taşır). Şilomikronlar lenfatik damarlarla getirilir.",
-"akilda": "taşır). Şilomikronlar lenfatik damarlarla getirilir."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerin ekzokrin sekresyonu slayta göre hangisidir?",
-"o": [
-"Albumin",
-"Fibrinojen",
-"Safra",
-"Protrombin",
-"Glikoprotein"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Metabolik değişim ürünlerinin bazıları **KC'in ekzokrin sekresyonunu** oluşturur: **safra**.",
-"x": {
-"A": "Endokrin.",
-"B": "Endokrin.",
-"D": "Endokrin.",
-"E": "Endokrin."
-},
-"trap": "Ekzokrin = kanala.",
-"p": 9,
-"hl": "metabolik değişim ürünlerinin bazıları KC in ekzokrin sekresyonunu",
-"akilda": "metabolik değişim ürünlerinin bazıları KC in ekzokrin sekresyonunu"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerde metabolik değişime uğrayan maddeler slayta göre nereden gelir?",
-"o": [
-"Yalnız akciğerden",
-"Yalnız böbrekten",
-"Yalnız kalpten",
-"Dalak, pankreas ve sindirim kanalından",
-"Safra kesesinden"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Karaciğer **dalak, pankreas ve sindirim kanalından** alınan maddelerin metabolik değişimlerinin yapıldığı organdır.",
-"x": {
-"A": "Slaytta yok.",
-"B": "Slaytta yok.",
-"C": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Portal ven drenaj alanı.",
-"p": 9,
-"hl": "Karaciğer dalak, pankreas ve sindirim kanalından alınan maddelerin",
-"akilda": "Karaciğer dalak, pankreas ve sindirim kanalından alınan maddelerin"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerin endokrin salgısının tanımı slayta göre hangisidir?",
-"o": [
-"Hepatositlerin safra kanalikülüne verdiği maddeler",
-"Kupffer hücrelerinin fagosite ettiği maddeler",
-"Ito hücrelerinin depoladığı A vitamini",
-"Safra kesesinin konsantre ettiği safra",
-"Hepatositlerin sentezleyerek doğrudan kana salgıladığı maddeler"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Endokrin salgı: **hepatositlerin sentezleyerek kan içine direkt olarak** salgıladığı maddeler.",
-"x": {
-"A": "Ekzokrin.",
-"B": "Slaytta yok.",
-"C": "Slaytta yok.",
-"D": "Ekzokrin."
-},
-"trap": "Endokrin = kana, kanalsız.",
-"p": 14,
-"hl": "kan içine direkt olarak",
-"akilda": "kan içine direkt olarak"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Aşağıdakilerden hangisi slaytta karaciğerin endokrin salgı ürünleri arasında yer almaz?",
-"o": [
-"Bilirubin",
-"Albumin",
-"Non-immün globulinler",
-"Protrombin",
-"Fibrinojen"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Endokrin: **albumin, lipoprotein protein parçası, non-immün globulinler, protrombin, fibrinojen, glikoproteinler**. Konjuge bilirubin safraya (ekzokrin) verilir.",
-"x": {
-"B": "Endokrin ürün.",
-"C": "Endokrin ürün.",
-"D": "Endokrin ürün.",
-"E": "Endokrin ürün."
-},
-"trap": "Bilirubin ekzokrin yolla.",
-"p": 14,
-"hl": "Non immun - globulinler",
-"akilda": "Non immun - globulinler"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositte albumin, protrombin ve fibrinojen sentez ve salgısı hangi organellerde gerçekleşir?",
-"o": [
-"DER",
-"GER – Golgi",
-"Mitokondriyon",
-"DER – Golgi",
-"Lizozom"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Protein sentez ve salgılanması (albumin, protrombin, fibrinojen): GER–Golgi**.",
-"x": {
-"A": "Steroid, detoksifikasyon.",
-"C": "Üre oluşumu.",
-"D": "Safra oluşumu.",
-"E": "Slaytta yok."
-},
-"trap": "Protein = GER.",
-"p": 15,
-"hl": "gerçekleştiği organeller Protein sentez ve salgılanması (albumin, protrombin,",
-"akilda": "gerçekleştiği organeller Protein sentez ve salgılanması (albumin, protrombin,"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositte safra oluşumu ve salgılanması hangi organellerle ilişkilidir?",
-"o": [
-"GER – Golgi",
-"Mitokondriyon",
-"DER – Golgi",
-"Yalnız GER",
-"Peroksizom"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Safra oluşumu ve salgılanması: DER–Golgi**.",
-"x": {
-"A": "Protein salgısı.",
-"B": "Üre.",
-"D": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Safra = DER-Golgi.",
-"p": 15,
-"hl": "Safra oluşumu ve salgılanması",
-"akilda": "Safra oluşumu ve salgılanması"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Steroid sentezi, yağda eriyen ilaçların metabolizması ve detoksifikasyon hangi organelde gerçekleşir?",
-"o": [
-"GER",
-"Mitokondriyon",
-"Golgi",
-"DER",
-"Lizozom"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Steroid sentezi, yağda eriyen ilaç metabolizması ve detoksifikasyon: DER**.",
-"x": {
-"A": "Protein.",
-"B": "Üre.",
-"C": "Paketleme.",
-"E": "Slaytta yok."
-},
-"trap": "Detoks = DER.",
-"p": 15,
-"hl": "Steroid sentezi, yağda eriyen ilaçların",
-"akilda": "Steroid sentezi, yağda eriyen ilaçların"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositte amonyum iyonundan üre oluşumu hangi organelde gerçekleşir?",
-"o": [
-"DER",
-"GER",
-"Golgi",
-"Peroksizom",
-"Mitokondriyon"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Amonyum iyonundan ürenin oluşumu: mitokondriyon**.",
-"x": {
-"A": "Detoksifikasyon.",
-"B": "Protein.",
-"C": "Salgı.",
-"D": "Slaytta yok."
-},
-"trap": "Üre döngüsü mitokondriden başlar.",
-"p": 15,
-"hl": "metabolizması Amonyum iyonundan ürenin oluşumu…….Mitokondriyon DER",
-"akilda": "metabolizması Amonyum iyonundan ürenin oluşumu…….Mitokondriyon DER"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Lipoprotein sentezi ve salgılanmasında rol alan organeller slayta göre hangileridir?",
-"o": [
-"DER, GER ve Golgi",
-"Yalnız mitokondriyon",
-"Yalnız lizozom",
-"Yalnız DER",
-"Yalnız GER"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Lipoprotein sentez ve salgılanması: DER–GER–Golgi**.",
-"x": {
-"B": "Üre.",
-"C": "Slaytta yok.",
-"D": "Steroid.",
-"E": "Protein."
-},
-"trap": "Lipid (DER) + protein (GER).",
-"p": 15,
-"hl": "Lipoprotein sentez ve salgılanması",
-"akilda": "Lipoprotein sentez ve salgılanması"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Slaytta hepatositte karbonhidrat metabolizması hangi organelle ilişkilendirilmiştir?",
-"o": [
-"Mitokondriyon",
-"DER",
-"GER",
-"Golgi",
-"Lizozom"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Slaytta **KH metabolizması: DER**.",
-"x": {
-"A": "Üre.",
-"C": "Protein.",
-"D": "Salgı.",
-"E": "Slaytta yok."
-},
-"trap": "Glikojen yıkımı DER ile ilişkili.",
-"p": 15,
-"hl": "sentezi, yağda eriyen ilaçların metabolizması ve detoksifikasyon DER",
-"akilda": "sentezi, yağda eriyen ilaçların metabolizması ve detoksifikasyon DER"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Slaytta tanımlanan karaciğer lobül kavramları hangisinde doğru verilmiştir?",
-"o": [
-"Klasik lobül, renal lobül, asinus",
-"Portal lobül, Langerhans adacığı",
-"Klasik lobül, portal lobül, karaciğer asinusu",
-"Asinus, nefron, lobül",
-"Yalnız klasik lobül"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "KC lobülleri: **klasik lobül, portal lobül, KC asinusu**.",
-"x": {
-"A": "Renal böbreğe ait.",
-"B": "Pankreas.",
-"D": "Nefron böbrek.",
-"E": "Üç kavram var."
-},
-"trap": "Üç farklı organizasyon.",
-"p": 16,
-"hl": "LOBULLERİ: •Klasik lobul •Portal lobul",
-"akilda": "LOBULLERİ: •Klasik lobul •Portal lobul"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Klasik hepatik lobül ile ilgili hangisi doğrudur?",
-"o": [
-"Karaciğerin en küçük fonksiyonel birimidir",
-"Merkezinde portal triad vardır",
-"Üçgen şeklindedir",
-"Karaciğerin yapısal birimidir; insanda 50.000-100.000 lobül vardır",
-"İnsanda interlobüler bağ dokusu çok belirgindir"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Klasik lobül KC'in yapısal birimidir**; insan KC'inde **50.000-100.000 lobül** vardır.",
-"x": {
-"A": "Asinus.",
-"B": "Portal lobül.",
-"C": "Portal lobül.",
-"E": "Çok incedir."
-},
-"trap": "Yapısal = klasik; fonksiyonel = asinus.",
-"p": 17,
-"hl": "yapısal birimidir. Insan KC inde 50.000 100.000 lobul",
-"akilda": "yapısal birimidir. Insan KC inde 50.000 100.000 lobul"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "İnterlobüler bağ dokusunun belirgin olduğu ve lobüllerin kolayca ayırt edildiği türler slayta göre hangileridir?",
-"o": [
-"İnsan ve maymun",
-"Sıçan ve fare",
-"Köpek ve kedi",
-"Sığır ve at",
-"Domuz ve kutup ayısı"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Lobüller interlobüler bağ dokusu ile sınırlanır; **insanlarda çok incedir**, **bazı hayvanlarda (domuz, kutup ayısı)** belirgindir.",
-"x": {
-"A": "İnsanda çok ince.",
-"B": "Slaytta yok.",
-"C": "Slaytta yok.",
-"D": "Slaytta yok."
-},
-"trap": "İnsanda lobül sınırı belirsiz.",
-"p": 17,
-"hl": "Lobuller interlobuler bağ dokusu ile sınırlanır, bu insanlarda",
-"akilda": "Lobuller interlobuler bağ dokusu ile sınırlanır, bu insanlarda"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositlerin karaciğerdeki düzenlenme şekli hangisidir?",
-"o": [
-"Birbirleriyle bağlantılı kordonlar şeklinde gruplaşmış epitel hücreleri",
-"Asinuslar halinde",
-"Folliküller halinde",
-"Tübüller halinde",
-"Dağınık tek hücreler"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatositler **birbirleriyle bağlantılı kordonlar şeklinde** gruplaşmış **epitelyal** hücrelerdir.",
-"x": {
-"B": "Slaytta kordon.",
-"C": "Tiroid.",
-"D": "Slaytta kordon.",
-"E": "Slaytta kordon."
-},
-"trap": "Hepatosit epitel kökenli.",
-"p": 17,
-"hl": "Bu epitelyal hücreler birbirleriyle bağlantılı kordonlar şeklinde gruplaşmışlardır.",
-"akilda": "Bu epitelyal hücreler birbirleriyle bağlantılı kordonlar şeklinde gruplaşmışlardır."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Klasik karaciğer lobülünün yapısı hangisinde doğru verilmiştir?",
-"o": [
-"Ortada portal triad, köşelerde v. centralis",
-"Ortada v. centralis, ışınsal hepatosit kordonları ve aralarında sinüzoidler; köşelerde portal triad",
-"Ortada safra kanalı, köşelerde sinüzoid",
-"Merkezinde hepatik arter",
-"Baklava dilimi şeklinde, üç zonlu"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Klasik lobül: **ortada v. centralis, ışınsal hepatosit kordonları, aralarında sinüzoidler; köşelerde portal triad**.",
-"x": {
-"A": "Portal lobül.",
-"C": "Slaytta yok.",
-"D": "Slaytta yok.",
-"E": "Asinus."
-},
-"trap": "Merkez = santral ven.",
-"p": 18,
-"hl": "Klasik karaciğer lobülü Ortada v.centralis, ışınsal biçimde perifere",
-"akilda": "Klasik karaciğer lobülü Ortada v.centralis, ışınsal biçimde perifere"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Klasik karaciğer lobülünde kan ve safra akım yönleri hangisinde doğru verilmiştir?",
-"o": [
-"Kan merkezden perifere, safra periferden merkeze",
-"Her ikisi de periferden merkeze",
-"Kan periferden merkeze, safra merkezden perifere",
-"Her ikisi de merkezden perifere",
-"Kan ve safra yön değiştirmez"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Klasik lobülde kan akımı periferden merkeze, safra akımı merkezden perifere**.",
-"x": {
-"A": "Portal lobül.",
-"B": "Safra ters.",
-"D": "Kan ters.",
-"E": "Slaytta yönler var."
-},
-"trap": "Ters yönlü akım.",
-"p": 22,
-"hl": "Klasik KC lobulunda kan akımı periferden merkeze, safra",
-"akilda": "Klasik KC lobulunda kan akımı periferden merkeze, safra"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Klasik lobülün merkezindeki venin diğer adı hangisidir?",
-"o": [
-"V. interlobularis",
-"Portal venül",
-"V. cava inferior",
-"Terminal hepatik venül",
-"Sinüzoid"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Lobülün merkezinde **central ven (terminal hepatik venül)** vardır.",
-"x": {
-"A": "Portal alanda.",
-"B": "Portal alanda.",
-"C": "Drenaj sonu.",
-"E": "Kapiller."
-},
-"trap": "Santral ven = terminal hepatik venül.",
-"p": 22,
-"hl": "Lobulun merkezinde, central ven (terminal hepatik venül vardır",
-"akilda": "Lobulun merkezinde, central ven (terminal hepatik venül vardır"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal lobül ile ilgili hangisi doğrudur?",
-"o": [
-"Merkezi v. centralis olan altıgendir",
-"Baklava dilimi şeklindedir",
-"Kan akımı periferden merkezedir",
-"Safra akımı merkezden periferedir",
-"Merkezi portal triad olup çevredeki 3 v. centralisin birleştirilmesiyle oluşan üçgen alandır"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Portal lobül: **merkezi portal triad**, **3 v. centralisin birleştirilmesiyle** oluşur, **kesitlerde üçgen**.",
-"x": {
-"A": "Klasik lobül.",
-"B": "Asinus.",
-"C": "Merkezden perifere.",
-"D": "Periferden merkeze."
-},
-"trap": "Portal lobül safra drenaj birimidir.",
-"p": 25,
-"hl": "merkezden perifere doğrudur. Safra ise periferden merkeze doğrudur.",
-"akilda": "merkezden perifere doğrudur. Safra ise periferden merkeze doğrudur."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal lobülde kan ve safra akımı yönü hangisidir?",
-"o": [
-"Kan merkezden perifere, safra periferden merkeze",
-"Kan periferden merkeze, safra merkezden perifere",
-"İkisi de merkezden perifere",
-"İkisi de periferden merkeze",
-"Akım yoktur"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Portal lobülde **kan dolaşımı merkezden perifere**, **safra periferden merkeze**.",
-"x": {
-"B": "Klasik lobül.",
-"C": "Safra ters.",
-"D": "Kan ters.",
-"E": "Slaytta var."
-},
-"trap": "Merkezde portal triad.",
-"p": 25,
-"hl": "dolaşımı merkezden perifere doğrudur. Safra ise periferden merkeze",
-"akilda": "dolaşımı merkezden perifere doğrudur. Safra ise periferden merkeze"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer asinusu ile ilgili hangisi doğrudur?",
-"o": [
-"Karaciğerin yapısal birimidir",
-"Karaciğerin en küçük fonksiyonel birimidir; iki portal alan ve iki santral ven arasındaki baklava dilimi alandır",
-"Merkezinde v. centralis vardır",
-"Üçgen şeklindedir",
-"2 zona ayrılır"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**KC asinusu en küçük fonksiyonel birim**; **iki portal alan ve iki santral ven arasındaki baklava dilimi** alandır, **3 zona** ayrılır.",
-"x": {
-"A": "Klasik lobül.",
-"C": "Klasik lobül.",
-"D": "Portal lobül.",
-"E": "3 zon."
-},
-"trap": "Asinus = fonksiyonel.",
-"p": 28,
-"hl": "portal alan ve iki central ven arasındaki baklava",
-"akilda": "portal alan ve iki central ven arasındaki baklava"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer asinusu kavramının önemi slayta göre hangisidir?",
-"o": [
-"Safra kesesi kasılmasını açıklaması",
-"Kupffer hücre sayısını belirlemesi",
-"Kan perfüzyonu, metabolik aktivite ve karaciğer patolojisi arasındaki ilişkiyi açıklaması",
-"Kapsül kalınlığını açıklaması",
-"Lobül sayısını belirlemesi"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Asinus **kan perfüzyonu, metabolik aktivite ve KC patolojisi** arasındaki ilişkiyi tanımlamada önemlidir.",
-"x": {
-"A": "Slaytta yok.",
-"B": "Slaytta yok.",
-"D": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Rejenerasyon, toksik hasar, dejenerasyon açıklanır.",
-"p": 29,
-"hl": "Kan perfüzyonu, metabolik aktivite",
-"akilda": "Kan perfüzyonu, metabolik aktivite"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer asinusunda zonlar hangi eksen etrafında oluşur?",
-"o": [
-"V. centralis ekseni",
-"Glisson kapsülü",
-"Safra kesesi",
-"Terminal venül ve arteriol ekseni",
-"Area nuda"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatositler **terminal venül ve arteriol ekseninde 3 eliptik zon** oluşturur.",
-"x": {
-"A": "Zon III'e yakın.",
-"B": "Slaytta yok.",
-"C": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Eksen = portal dallar.",
-"p": 29,
-"hl": "hepatositler, terminal venül ve arteriol ekseninde 3 eliptik",
-"akilda": "hepatositler, terminal venül ve arteriol ekseninde 3 eliptik"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer asinusunda Zon I ile ilgili hangisi doğrudur?",
-"o": [
-"Eksene en uzak; iskemik nekroz ilk burada",
-"Zon I ile III arasındadır",
-"Safra stazında değişiklikler en son burada",
-"Kanlanma azalınca ilk etkilenir",
-"Eksene en yakın; toksin ve besinleri ilk alır, iskemide en son ölür"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Zon I: axise en yakın**; kandan **toksin ve besinler ilk** alınır; sirkülasyon azsa **ölüm en son burada**.",
-"x": {
-"A": "Zon III.",
-"B": "Zon II.",
-"C": "Zon III.",
-"D": "Zon III."
-},
-"trap": "Zon I = periportal.",
-"p": 30,
-"hl": "Zon I : Axise en yakın",
-"akilda": "Zon I : Axise en yakın"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğerde iskemik nekrozun ilk görüldüğü asiner zon hangisidir?",
-"o": [
-"Zon III",
-"Zon I",
-"Zon II",
-"Portal alan",
-"Glisson kapsülü"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Zon III: axise en uzak**; kanlanma azalınca **ilk değişiklikler ve ilk iskemik nekroz** burada.",
-"x": {
-"B": "En son ölür.",
-"C": "Ara zon.",
-"D": "Slaytta zon değil.",
-"E": "Slaytta yok."
-},
-"trap": "Zon III = santrilobüler.",
-"p": 30,
-"hl": "ilk değişiklikler burada görülür. İlk iskemik nekroz burada",
-"akilda": "ilk değişiklikler burada görülür. İlk iskemik nekroz burada"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Safra kanal stazını takiben morfolojik değişikliklerin ilk görüldüğü zon hangisidir?",
-"o": [
-"Zon III",
-"Zon I",
-"Zon II",
-"Santral ven çevresi",
-"Kapsül altı"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Safra kanal stazını takiben morfolojik değişiklikler ilk Zon I'de** olur.",
-"x": {
-"A": "En son.",
-"C": "Ara.",
-"D": "Zon III.",
-"E": "Slaytta yok."
-},
-"trap": "Safra stazı: I ilk, III son.",
-"p": 30,
-"hl": "Safra kanal stazını takiben görülen",
-"akilda": "Safra kanal stazını takiben görülen"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer asinusunun zonları ile ilgili aşağıdakilerden hangisi yanlıştır?",
-"o": [
-"Zon I eksene en yakındır",
-"Zon III'te ilk iskemik nekroz görülür",
-"Zon III eksene en yakın hücrelerdir",
-"Zon II, Zon I ile III arasındadır",
-"Safra stazında Zon III en son etkilenir"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Zon III axise en uzak** hücrelerdir.",
-"x": {
-"A": "Doğru.",
-"B": "Doğru.",
-"D": "Doğru.",
-"E": "Doğru."
-},
-"trap": "Yakın = I, uzak = III.",
-"p": 30,
-"hl": "Zon II: Zon I-III arasındadır",
-"akilda": "Zon II: Zon I-III arasındadır"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Portal triad bölgesinin slayttaki diğer adları hangileridir?",
-"o": [
-"Disse aralığı, perisinüzoidal aralık",
-"Area nuda",
-"Hering kanalı",
-"Periportal saha, Kiernan aralığı, Glisson üçgeni",
-"Vater ampullası"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Portal triad: periportal saha; Kiernan aralığı; Glisson üçgeni**.",
-"x": {
-"A": "Sinüzoid-hepatosit arası.",
-"B": "Periton dışı.",
-"C": "Safra kanalcığı.",
-"E": "Duodenum."
-},
-"trap": "Eş anlamlıları ezberle.",
-"p": 32,
-"hl": "periportal saha: kiernan aralığı",
-"akilda": "periportal saha: kiernan aralığı"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositlerin ortalama çapı slayta göre hangisidir?",
-"o": [
-"100-200 µm",
-"0,7×2 mm",
-"5-7 µm",
-"1 µm",
-"20-30 µm"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatositler **ortalama 20-30 mikrometre** çapındadır.",
-"x": {
-"A": "Adacık.",
-"B": "Lobül.",
-"C": "Slaytta yok.",
-"D": "Slaytta yok."
-},
-"trap": "Hücre µm, lobül mm.",
-"p": 33,
-"hl": "Hepatositler Ortalama 20-30 mikrometre çapındadırlar. V.centralis’ten lobülün periferine",
-"akilda": "Hepatositler Ortalama 20-30 mikrometre çapındadırlar. V.centralis’ten lobülün periferine"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositin yüzeyleri slayta göre hangisinde doğru verilmiştir?",
-"o": [
-"Sinüzoide bakan, safra kanalikülüne bakan ve komşu hepatosite yapışık yüz",
-"Apikal, bazal ve lateral yüz",
-"Kapsüle, portal alana ve santral vene bakan yüz",
-"Yalnız sinüzoide bakan yüz",
-"İki yüz: sinüzoid ve safra"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Her hücrenin 3 yüzü vardır**: **sinüzoidlere bakan**, **safra kanalikülüne bakan**, **komşu hepatositle sıkıca yapışmış** yüz.",
-"x": {
-"B": "Slaytta özel tanım.",
-"C": "Slaytta yok.",
-"D": "Üç yüz.",
-"E": "Üç yüz."
-},
-"trap": "Safra kanalikülü komşu hepatosit zarları arasındadır.",
-"p": 33,
-"hl": "Her hücrenin 3 yüzü vardır",
-"akilda": "Her hücrenin 3 yüzü vardır"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositin morfolojik özellikleri ile ilgili hangisi doğrudur?",
-"o": [
-"Yassı heterokromatik çekirdeklidir",
-"Yuvarlak ökromatik çekirdekli; mitokondri, GER, DER, Golgi, lizozom ve peroksizomdan zengindir",
-"Organelden fakirdir",
-"Lipid ve glikojen içermez",
-"Hiçbir zaman iki çekirdekli olmaz"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatosit **yuvarlak ökromatik çekirdekli**, **mitokondri, GER, DER, Golgi, lizozom ve peroksizomdan zengindir**; lipid ve glikojen içerir; bazıları **iki çekirdeklidir**.",
-"x": {
-"A": "Slaytta yuvarlak ökromatik.",
-"C": "Zengindir.",
-"D": "İçerir.",
-"E": "Bazıları iki çekirdekli."
-},
-"trap": "Metabolik aktif hücre.",
-"p": 37,
-"hl": "Hepatosit Yuvarlak ökromatik çekirdekli, Mitokondriyon, GER, DER, Golgi",
-"akilda": "Hepatosit Yuvarlak ökromatik çekirdekli, Mitokondriyon, GER, DER, Golgi"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Hepatositin ekzokrin fonksiyonuna slayttaki örnek hangisidir?",
-"o": [
-"Albuminin kana salgılanması",
-"Fibrinojenin kana salgılanması",
-"Bağırsaktan emilen safra asitlerinin tekrar safra kanalına salgılanması",
-"A vitamininin depolanması",
-"Eritrosit fagositozu"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Ekzokrin fonksiyon: **bağırsaktan emilen safra asitleri tekrar safra kanalına** salgılanır.",
-"x": {
-"A": "Endokrin.",
-"B": "Endokrin.",
-"D": "Ito hücresi.",
-"E": "Kupffer."
-},
-"trap": "Enterohepatik dolaşım.",
-"p": 41,
-"hl": "emilen safra asidleri tekrar safra kanalına salgılanır.",
-"akilda": "emilen safra asidleri tekrar safra kanalına salgılanır."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Eritrosit yıkımı sonucu oluşan bilirubinin hepatositte işlenmesi slayta göre hangisidir?",
-"o": [
-"Kana salgılanır",
-"Ito hücrelerinde depolanır",
-"Kupffer hücresinde konjuge edilir",
-"Konjuge edilerek safra kanalına salgılanır",
-"DER'de üreye dönüştürülür"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Hepatositin ekzokrin fonksiyonu: **eritrosit dejenerasyonu sonucu oluşan bilirubin konjuge edilerek safra kanalına** salgılanır.",
-"x": {
-"A": "Ekzokrin yol.",
-"B": "A vitamini.",
-"C": "Hepatosit.",
-"E": "Mitokondri üre."
-},
-"trap": "Konjugasyon hepatositte.",
-"p": 42,
-"hl": "Hepatositin ekzokrin fonksiyonu: eritrosit dejenerasyonu sonucu oluşan bilirubin",
-"akilda": "Hepatositin ekzokrin fonksiyonu: eritrosit dejenerasyonu sonucu oluşan bilirubin"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer sinüzoidleri ile ilgili hangisi doğrudur?",
-"o": [
-"Sürekli endotelli ve kalın duvarlıdır",
-"Yalnız arteriyel kan içerir",
-"Düzenli ve dar lümenlidir",
-"Lenf kapilleridir",
-"Hepatosit kordonları arasını dolduran, arteriovenöz kan içeren, pencereli endotelli özelleşmiş kapillerlerdir"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Sinüzoidler hepatosit kordonları arasındaki **arteriovenöz kan içeren özelleşmiş kapillerler**dir; **pencereli endotel**, **düzensiz ve büyük**, **çok ince duvarlı**.",
-"x": {
-"A": "Pencereli, ince duvar.",
-"B": "Arteriovenöz.",
-"C": "Düzensiz ve büyük.",
-"D": "Kan kapilleri."
-},
-"trap": "Karma kan: portal + arteriyel.",
-"p": 49,
-"hl": "arteriovenöz kan içeren özelleşmiş kapillerlerdir. Sinusoidler pencereli endotel",
-"akilda": "arteriovenöz kan içeren özelleşmiş kapillerlerdir. Sinusoidler pencereli endotel"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Sinüzoid duvarında bulunan hücreler hangileridir?",
-"o": [
-"Endotel hücreleri ve Kupffer hücreleri",
-"Hepatositler ve Ito hücreleri",
-"Düz kas hücreleri",
-"Perisitler ve fibroblastlar",
-"Plazma hücreleri"
-],
-"a": "A",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Sinüzoidal duvarda endotel hücreleri ve Kupffer hücreleri** bulunur.",
-"x": {
-"B": "Disse aralığı ve parankim.",
-"C": "Slaytta yok.",
-"D": "Slaytta yok.",
-"E": "Slaytta yok."
-},
-"trap": "Ito duvar dışında, Disse aralığında.",
-"p": 52,
-"hl": "Sinusoidal duvarda, endotel hücreleri ve kupffer hücreleri bulunur.",
-"akilda": "Sinusoidal duvarda, endotel hücreleri ve kupffer hücreleri bulunur."
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Bir lobül içindeki sinüzoidler nereye drene olur?",
-"o": [
-"Portal vene",
-"Lobülün ortasındaki v. centralise",
-"Safra kanalına",
-"Lenf damarına",
-"Hepatik artere"
-],
-"a": "B",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Bir lobül içerisindeki sinüzoidler lobülün ortasındaki vena centralise** akar.",
-"x": {
-"A": "Gelen kan.",
-"C": "Safra yolu.",
-"D": "Slaytta yok.",
-"E": "Gelen kan."
-},
-"trap": "Kan periferden merkeze.",
-"p": 52,
-"hl": "sinüzoidler lobülün ortasındaki vena",
-"akilda": "sinüzoidler lobülün ortasındaki vena"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Karaciğer sinüzoid endotelinin özelliği slayta göre hangisidir?",
-"o": [
-"Diyafragmalı pencereler ve sürekli bazal lamina",
-"Pencere içermez",
-"Diyafragmasız pencereler içerir ve bazal lamina yer yer kesintilidir",
-"Kalın bazal lamina",
-"Sıkı bağlantılarla sürekli tabaka"
-],
-"a": "C",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Endotel hücreleri diyafragmasız pencereler** içerir; **bazal lamina bazı bölgelerde kesintilidir**; retiküler liflerle desteklenir.",
-"x": {
-"A": "Slaytta diyafragmasız, kesintili.",
-"B": "Pencereli.",
-"D": "Kesintili.",
-"E": "Slaytta yok."
-},
-"trap": "Büyük moleküllerin geçişi.",
-"p": 5,
-"hl": "adlandırılır. Portal alanlardan itibaran sinüzoidleri destekleyen retiküler liflerle",
-"akilda": "adlandırılır. Portal alanlardan itibaran sinüzoidleri destekleyen retiküler liflerle"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Kupffer hücreleri ile ilgili hangisi doğrudur?",
-"o": [
-"Disse aralığında yağ depolarlar",
-"Safra kanalcıklarını döşerler",
-"Çekirdekleri endotelden daha yassıdır",
-"Mononükleer fagositer sistem hücreleridir; hepatik makrofaj olarak bilinir",
-"Hepatositlerin öncüsüdür"
-],
-"a": "D",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "**Kupffer hücreleri mononükleer fagositer sistem** hücreleridir; **hepatik makrofajlar** olarak bilinir.",
-"x": {
-"A": "Ito.",
-"B": "Kolanjiyosit.",
-"C": "Daha tombul.",
-"E": "Slaytta yok."
-},
-"trap": "Kupffer sinüzoid içinde, Ito Disse'de.",
-"p": 56,
-"hl": "KUPFFER hücreleri Mononükleer fogositer sistem hücreleridir. Kupffer hücrelerin",
-"akilda": "KUPFFER hücreleri Mononükleer fogositer sistem hücreleridir. Kupffer hücrelerin"
-},
-{
-"deck": "hi_kcsafra",
-"sec": "full",
-"stem": "Kupffer hücrelerinin başlıca fonksiyonu hangisidir?",
-"o": [
-"A vitamini depolamak",
-"Safra salgılamak",
-"Albumin sentezlemek",
-"Kollajen sentezlemek",
-"Dolaşımdaki zararlı ajanları ve ömrünü tamamlamış eritrositleri ortadan kaldırmak"
-],
-"a": "E",
-"src": "Komite slaytı",
-"tag": "slayt",
-"why": "Başlıca fonksiyonu **dolaşımdaki zararlı ajanları ve ömrünü tamamlayan yaşlı eritrositleri** ortadan kaldırmaktır.",
-"x": {
-"A": "Ito.",
-"B": "Hepatosit.",
-"C": "Hepatosit.",
-"D": "Ito."
-},
-"trap": "Fagositoz.",
-"p": 56,
-"hl": "Başlıca fonksiyonu, dolaşımdaki zararlı ajanları ve ömrünü tamamlayan",
-"akilda": "Başlıca fonksiyonu, dolaşımdaki zararlı ajanları ve ömrünü tamamlayan"
-}
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 2,
+  "hl": "Endokrin ve ekzokrin işlev yapan bir bezdir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin salgı tipi hangisidir?",
+  "o": [
+   "Yalnız endokrin işlev yapar",
+   "Hem endokrin hem ekzokrin işlev yapan bir bezdir",
+   "Salgı yapmayan bir depo organıdır",
+   "Yalnız ekzokrin işlev yapar",
+   "Yalnız parakrin salgı yapar"
+  ],
+  "why": "Endokrin ve ekzokrin işlev yapan bir bezdir",
+  "kod": "Karaciğer: **endokrin + ekzokrin** bez.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "B",
+  "x": {
+   "A": "Ekzokrin salgısı safradır.",
+   "C": "Slaytta bez olduğu belirtilir.",
+   "D": "Slaytta endokrin işlevi de verilmiştir.",
+   "E": "Slaytta endokrin ve ekzokrin verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 2,
+  "hl": "Vucudun deriden sonra en büyük organıdır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin büyüklüğü ve ağırlığı hangisinde doğru verilmiştir?",
+  "o": [
+   "Vücut ağırlığının %10'unu oluşturur",
+   "Ağırlığı 500 gr'dır",
+   "Ağırlığı 3.000 gr'dır",
+   "En büyük organdır, deri ikinci sıradadır",
+   "Deriden sonra en büyük organdır; ağırlığı 1.500 gr ve vücut ağırlığının yaklaşık %2'sidir"
+  ],
+  "why": "Vucudun deriden sonra en büyük organıdır",
+  "kod": "KC: deriden sonra en büyük, **1.500 g, %2**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "E",
+  "x": {
+   "A": "Slaytta yaklaşık %2 olduğu verilir.",
+   "B": "Slaytta 1.500 gr verilir.",
+   "C": "Slayttaki ağırlık bunun yarısı kadardır.",
+   "D": "Slaytta deriden sonra geldiği verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 3,
+  "hl": "Karaciğer parankimini Hepatositler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin parankimasını hangi hücreler oluşturur?",
+  "o": [
+   "Kupffer hücreleri",
+   "Safra kanalı epiteli",
+   "Endotel hücreleri",
+   "Hepatositler",
+   "Ito hücreleri"
+  ],
+  "why": "Karaciğer parankimini Hepatositler",
+  "kod": "KC parankiması: **hepatositler**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "D",
+  "x": {
+   "A": "Bu hücreler sinüzoid duvarındaki makrofajlardır.",
+   "B": "Bu epitel safra yollarını döşer.",
+   "C": "Bunlar sinüzoidleri döşer.",
+   "E": "Bu hücreler Disse aralığında yağ depolar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 4,
+  "hl": "Visceral peritonun hemen altında sıkı bağ dokusundan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğeri saran kapsül hangisidir?",
+  "o": [
+   "Bowman kapsülü",
+   "Kiernan kapsülü",
+   "Visseral peritonun altındaki sıkı bağ dokusundan yapılmış Glisson kapsülü",
+   "Disse kapsülü",
+   "Tunica albuginea"
+  ],
+  "why": "Buna Glisson kapsülü denir",
+  "kod": "KC kapsülü: **Glisson**, peritonun altında.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "C",
+  "x": {
+   "A": "Bu yapı böbrek glomerülündedir.",
+   "B": "Kiernan aralığı portal alanın adıdır.",
+   "D": "Disse aralığı perisinüzoidal aralıktır.",
+   "E": "Bu kapsül testiste bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 4,
+  "hl": "area nuda dışında visceral periton ile",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin dış örtüsü hangisinde doğru verilmiştir?",
+  "o": [
+   "Area nuda dışında visseral periton ile sarılıdır",
+   "Adventisya ile sarılıdır",
+   "Hiçbir yeri peritonla örtülü değildir",
+   "Yalnız alt yüzü peritonla örtülüdür",
+   "Tamamı periton ile sarılıdır"
+  ],
+  "why": "area nuda dışında visceral periton ile",
+  "kod": "Periton: **area nuda hariç** her yeri sarar.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "A",
+  "x": {
+   "B": "Slaytta visseral periton verilir.",
+   "C": "Büyük bölümü peritonla sarılıdır.",
+   "D": "Slaytta area nuda dışı verilir.",
+   "E": "Area nudada periton yoktur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 5,
+  "hl": "Portal veya interlobüler / bağ dokusu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer içinde organı lobüllere ayıran bağ dokusuna ne denir?",
+  "o": [
+   "Disse aralığı",
+   "Glisson kapsülü",
+   "Hering kanalı",
+   "Stroma dışı parankima",
+   "Portal (interlobüler) bağ dokusu"
+  ],
+  "why": "Portal veya interlobüler / bağ dokusu",
+  "kod": "Lobülleri ayıran: **portal/interlobüler bağ doku**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "E",
+  "x": {
+   "A": "Bu, hepatosit ile sinüzoid arasındaki aralıktır.",
+   "B": "Bu, organın dış kapsülüdür.",
+   "C": "Bu, safra kanalcığıdır.",
+   "D": "Parankimayı hepatositler oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 6,
+  "hl": "Karaciğer lobülü 0,7x2 mm boyutlarında",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer lobülünün boyutu ve şekli hangisidir?",
+  "o": [
+   "Düzensiz ve sınırsızdır",
+   "0,1×0,2 mm boyutlarındadır",
+   "0,7×2 mm boyutlarında poligonal doku kitlesidir",
+   "2×5 mm boyutlarında yuvarlaktır",
+   "1×1 cm boyutlarındadır"
+  ],
+  "why": "Karaciğer lobülü 0,7x2 mm boyutlarında",
+  "kod": "Lobül: **0,7×2 mm**, poligonal.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "C",
+  "x": {
+   "A": "Slaytta poligonal kitle verilir.",
+   "B": "Slaytta çok daha büyük verilir.",
+   "D": "Slaytta 0,7×2 mm verilir.",
+   "E": "Slayttaki ölçü milimetre düzeyindedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 6,
+  "hl": "portal / alan” ( portal aralık, Kiernan aralığı )",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Lobüllerin köşelerinde bağ dokusunun genişlediği alanın adları hangisidir?",
+  "o": [
+   "Mall aralığı",
+   "Hering kanalı",
+   "Aschoff-Rokitansky sinüsü",
+   "Portal alan (portal aralık, Kiernan aralığı)",
+   "Disse aralığı"
+  ],
+  "why": "portal / alan” ( portal aralık, Kiernan aralığı )",
+  "kod": "Lobül köşesi: **portal alan = Kiernan aralığı**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "D",
+  "x": {
+   "A": "Slaytta bu ad verilmez.",
+   "B": "Bu, safra kanalcığının adıdır.",
+   "C": "Bu yapı safra kesesindedir.",
+   "E": "Bu aralık sinüzoid ile hepatosit arasındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 6,
+  "hl": "Bunlara “portal triad” adı verilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Portal triadı oluşturan yapılar hangileridir?",
+  "o": [
+   "Safra kesesi, duktus sistikus ve koledok",
+   "V. interlobularis, a. interlobularis ve safra kanalları",
+   "V. centralis, sinüzoid ve hepatosit kordonu",
+   "Hepatik ven, lenfatik ve sinir",
+   "Kupffer, Ito ve endotel hücresi"
+  ],
+  "why": "Bunlara “portal triad” adı verilir",
+  "kod": "Portal triad: **ven + arter + safra kanalı**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "B",
+  "x": {
+   "A": "Bunlar ekstrahepatik safra yollarıdır.",
+   "C": "Bunlar lobül merkezinin yapılarıdır.",
+   "D": "Slaytta portal triad farklı verilir.",
+   "E": "Bunlar sinüzoid duvarı hücreleridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 6,
+  "hl": "V.interlobularis ( V.portae’nın dalı )",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Portal alandaki v. interlobularis hangi damarın dalıdır?",
+  "o": [
+   "V. portaenın",
+   "V. centralisin",
+   "Truncus coeliacusun",
+   "V. cava inferiorun",
+   "A. hepaticanın"
+  ],
+  "why": "V.interlobularis ( V.portae’nın dalı )",
+  "kod": "V. interlobularis = **v. porta** dalı.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "A",
+  "x": {
+   "B": "Bu ven lobülün merkezindedir.",
+   "C": "Bu arterden hepatik arter çıkar.",
+   "D": "Bu damara hepatik venler açılır.",
+   "E": "Bu damarın dalı a. interlobularistir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 8,
+  "hl": "büyük kısmını portal",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin kan desteği hangisinde doğru verilmiştir?",
+  "o": [
+   "Tamamı hepatik arterden gelir",
+   "Tamamı portal vendendir",
+   "%75'i hepatik arterden gelir",
+   "%75'i portal venden, %25'i hepatik arterden gelir",
+   "%50 portal ven, %50 hepatik arter"
+  ],
+  "why": "Karaciğer kanının / büyük kısmını portal / venden alır (%75)",
+  "kod": "KC kanı: **%75 portal ven**, %25 hepatik arter.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "D",
+  "x": {
+   "A": "Büyük kısmı portal vendendir.",
+   "B": "Hepatik arter de kan getirir.",
+   "C": "Oranlar yer değiştirmiştir.",
+   "E": "Slaytta 75/25 oranı verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 8,
+  "hl": "trunkus / çölikusun dalıdır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Hepatik arter hangi damarın dalıdır ve ne taşır?",
+  "o": [
+   "Truncus coeliacusun dalıdır ve karaciğere oksijenli kan taşır",
+   "Oksijensiz kan taşır",
+   "V. portaenın dalıdır",
+   "A. mesenterica superiorun dalıdır",
+   "Lenf taşır"
+  ],
+  "why": "trunkus / çölikusun dalıdır",
+  "kod": "Hepatik arter: **çölyak dalı**, O₂'li kan.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "A",
+  "x": {
+   "B": "Slaytta oksijenli kan taşıdığı verilir.",
+   "C": "Portal ven ayrı bir damardır.",
+   "D": "Slaytta truncus coeliacus verilir.",
+   "E": "Şilomikronlar lenfatiklerle gelir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 8,
+  "hl": "Şilomikronlar lenfatik / damarlarla getirilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Şilomikronlar karaciğere hangi yolla gelir?",
+  "o": [
+   "V. centralisle",
+   "Safra kanalıyla",
+   "Lenfatik damarlarla",
+   "Hepatik arterle",
+   "Portal venle"
+  ],
+  "why": "Şilomikronlar lenfatik / damarlarla getirilir",
+  "kod": "Şilomikron: **lenf yoluyla**.",
+  "bolum": "Karaciğerin genel özellikleri",
+  "akilda": "Karaciğer sayıları|Ağırlık 1.500 g, vücut ağırlığının %2'si · Lobül 0,7×2 mm · 50.000-100.000 lobül · Kan: %75 portal ven, %25 hepatik arter",
+  "a": "C",
+  "x": {
+   "A": "Bu ven lobülden kanı toplar.",
+   "B": "Bu kanal salgıyı dışarı taşır.",
+   "D": "Bu arter oksijenli kan taşır.",
+   "E": "Slaytta lenfatik damarlar verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 14,
+  "hl": "Hepatositlerin sentezleyerek kan içine direkt olarak",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin endokrin salgısı hangisidir?",
+  "o": [
+   "İmmünglobulinler",
+   "Albümin, non-immün globulinler, protrombin ve fibrinojen",
+   "Safra asitleri ve bilirubin",
+   "Mukus",
+   "Safra asidi ve bilirubin içeren ekzokrin salgı"
+  ],
+  "why": "Hepatositlerin sentezleyerek kan içine direkt olarak",
+  "kod": "Endokrin salgı: **albümin, protrombin, fibrinojen**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "B",
+  "x": {
+   "A": "Slaytta non-immün globulinler verilir.",
+   "C": "Bunlar safra içeriğidir.",
+   "D": "Slaytta mukus salgısı verilmez.",
+   "E": "Safra karaciğerin ekzokrin salgısıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 9,
+  "hl": "Bu SAFRA’dır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin ekzokrin salgısı hangisidir?",
+  "o": [
+   "Protrombin",
+   "Glikojen",
+   "Albümin",
+   "Fibrinojen",
+   "Safra"
+  ],
+  "why": "Bu SAFRA’dır",
+  "kod": "Ekzokrin salgı: **safra**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "E",
+  "x": {
+   "A": "Bu protein kana verilir.",
+   "B": "Bu, hepatositte depolanan maddedir.",
+   "C": "Bu madde endokrin salgıya girer.",
+   "D": "Bu protein kana salgılanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 15,
+  "hl": "Protein sentez ve salgılanması",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Protein sentezi ve salgılanması hangi organellerde gerçekleşir?",
+  "o": [
+   "DER ve Golgi",
+   "GER ve Golgi",
+   "Çekirdek ve nükleolus",
+   "Mitokondri ve sentrozom",
+   "Lizozom ve peroksizom"
+  ],
+  "why": "Protein sentez ve salgılanması",
+  "kod": "Albümin, protrombin, fibrinojen: **GER-Golgi**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "B",
+  "x": {
+   "A": "Bu ikili safra oluşumu ve steroid sentezinde rol alır.",
+   "C": "Slaytta organel olarak GER-Golgi verilir.",
+   "D": "Slaytta GER-Golgi verilir.",
+   "E": "Bunlar yıkım organelleridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 15,
+  "hl": "Steroid sentezi, yağda eriyen ilaçların metabolizması",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Steroid sentezi ve yağda eriyen ilaçların metabolizması hangi organelle ilişkilidir?",
+  "o": [
+   "Lizozom",
+   "Mitokondri",
+   "GER",
+   "DER (düz endoplazmik retikulum)",
+   "Peroksizom"
+  ],
+  "why": "Steroid sentezi, yağda eriyen ilaçların metabolizması",
+  "kod": "Detoksifikasyon: **DER**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "D",
+  "x": {
+   "A": "Bu organel hücre içi sindirim yapar.",
+   "B": "Slaytta bu işlevler DER ile verilir.",
+   "C": "Bu organel protein sentezinde görev alır.",
+   "E": "Bu organel oksidatif tepkimelerde rol alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 16,
+  "hl": "-",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer lobülü kaç biçimde tanımlanır?",
+  "o": [
+   "Asinus ve kapsül olarak",
+   "Dört farklı biçimde",
+   "Klasik lobül, portal lobül ve karaciğer asinusu olmak üzere üç biçimde",
+   "Yalnız klasik lobül olarak",
+   "Klasik ve portal lobül olarak iki biçimde"
+  ],
+  "why": "•Klasik lobul / •Portal lobul / •KC acinusu",
+  "kod": "Üç lobül: **klasik, portal, asinus**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "C",
+  "x": {
+   "A": "Kapsül bir lobül tanımı değildir.",
+   "B": "Slaytta dörde ayrılmadığı, üçe ayrıldığı verilir.",
+   "D": "Slaytta üç tanım verilir.",
+   "E": "Asinus da sayılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 17,
+  "hl": "İnsan KC m inde 50.000 100.000 lobul",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Klasik hepatik lobül nedir ve insanda kaç tanedir?",
+  "o": [
+   "Karaciğerin yapısal birimidir; insan karaciğerinde 50.000-100.000 lobül bulunur",
+   "Sayısı 5.000-10.000'dir",
+   "Yapısal birim portal lobüldür",
+   "Sayısı 1 milyondur",
+   "Fonksiyonel birimdir, sayısı 1.000'dir"
+  ],
+  "why": "KC in yapısal birimidir",
+  "kod": "Klasik lobül: yapısal birim, **50-100 bin**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "A",
+  "x": {
+   "B": "Slaytta 50.000-100.000 verilir.",
+   "C": "Yapısal birim klasik lobüldür.",
+   "D": "Slayttaki sayı çok daha azdır.",
+   "E": "Fonksiyonel birim asinustur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 17,
+  "hl": "Lobuller interlobuler bağ dokusu ile / sınırlanır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Lobülleri sınırlayan interlobüler bağ dokusu hangi türde belirgindir?",
+  "o": [
+   "Hiçbir türde bulunmaz",
+   "Yalnız insanda bulunur",
+   "İnsanda belirgin, hayvanlarda incedir",
+   "Her türde aynı kalınlıktadır",
+   "İnsanda çok incedir, domuz ve kutup ayısı gibi bazı hayvanlarda belirgindir"
+  ],
+  "why": "Lobuller interlobuler bağ dokusu ile / sınırlanır",
+  "kod": "İnterlobüler bağ doku: insanda **yok gibi**, domuzda belirgin.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "E",
+  "x": {
+   "A": "Bazı hayvanlarda belirgindir.",
+   "B": "Domuzda belirgin olduğu verilir.",
+   "C": "Slaytta tersi verilir.",
+   "D": "Türler arasında fark vardır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 18,
+  "hl": "Ortada v.centralis",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Klasik karaciğer lobülünün yapısı hangisinde doğru verilmiştir?",
+  "o": [
+   "Köşelerde v. centralis bulunur",
+   "Ortada portal triad, köşelerde v. centralis bulunur",
+   "Sinüzoid içermez",
+   "Ortada v. centralis, köşelerde portal triad bulunur",
+   "Hepatosit kordonları çevreseldir"
+  ],
+  "why": "Ortada v.centralis",
+  "kod": "Klasik lobül: merkezde **v. centralis**, köşede triad.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "D",
+  "x": {
+   "A": "Köşelerde portal triad vardır.",
+   "B": "Bu yerleşim portal lobüle aittir.",
+   "C": "Kordonlar arasında sinüzoidler vardır.",
+   "E": "Kordonlar ışınsal uzanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 22,
+  "hl": "Klasik KC / lobulunda kan / akımı periferden / merkeze",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Klasik lobülde kan ve safra akım yönleri hangisidir?",
+  "o": [
+   "Kan merkezden perifere, safra periferden merkeze",
+   "Her ikisi de periferden merkeze",
+   "Kan periferden merkeze, safra merkezden perifere akar",
+   "Kan ve safra aynı kanalda akar",
+   "Her ikisi de merkezden perifere"
+  ],
+  "why": "Klasik KC / lobulunda kan / akımı periferden / merkeze",
+  "kod": "Klasik lobül: kan **içeri**, safra dışarı.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "C",
+  "x": {
+   "A": "Bu yönler portal lobüle aittir.",
+   "B": "Safra ters yönde akar.",
+   "D": "Ayrı yollarda akarlar.",
+   "E": "Kan ters yönde akar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 22,
+  "hl": "central ven / (terminal hepatik / venül )",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Lobülün merkezindeki venin diğer adı nedir?",
+  "o": [
+   "V. interlobularis",
+   "A. interlobularis",
+   "V. porta",
+   "Hering kanalı",
+   "Terminal hepatik venül"
+  ],
+  "why": "central ven / (terminal hepatik / venül )",
+  "kod": "V. centralis = **terminal hepatik venül**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "E",
+  "x": {
+   "A": "Bu ven portal alandadır.",
+   "B": "Bu bir arterdir.",
+   "C": "Bu ana venin dalları portal alana girer.",
+   "D": "Bu bir safra kanalcığıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 25,
+  "hl": "Merkezi, portal triat / olan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Portal lobül nasıl tanımlanır?",
+  "o": [
+   "Merkezinde v. centralis bulunan altıgen alandır",
+   "Merkezinde portal triad bulunan, kesitte üçgen alandır",
+   "İki portal alan arasındadır",
+   "Baklava dilimi şeklindedir",
+   "Altıgen biçimindedir"
+  ],
+  "why": "Merkezi, portal triat / olan",
+  "kod": "Portal lobül: merkezde triad, **üçgen**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "B",
+  "x": {
+   "A": "Bu yerleşim klasik lobüldedir.",
+   "C": "Bu tanım asinusa aittir.",
+   "D": "Bu biçim karaciğer asinusuna aittir.",
+   "E": "Kesitte üçgen görünür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 25,
+  "hl": "Burada merkezden doğrudur. Safra ise periferden",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Portal lobülde kan ve safra akım yönleri hangisidir?",
+  "o": [
+   "Kan merkezden perifere, safra periferden merkeze akar",
+   "Kan periferden merkeze akar",
+   "Yalnız kan akımı vardır",
+   "Safra merkezden perifere akar",
+   "Akım yönleri tanımsızdır"
+  ],
+  "why": "Burada kan dolaşımı merkezden perifere doğrudur",
+  "kod": "Portal lobül: kan dışarı, safra **içeri**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "A",
+  "x": {
+   "B": "Bu yön klasik lobül içindir.",
+   "C": "Safra akımı da tanımlanır.",
+   "D": "Bu yön klasik lobülde geçerlidir.",
+   "E": "Slaytta yönler açıkça verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 28,
+  "hl": "portal alan iki central",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer asinusu nasıl tanımlanır?",
+  "o": [
+   "En küçük fonksiyonel birimdir, baklava dilimi biçimindedir",
+   "Üçgen şeklindedir",
+   "Karaciğerin yapısal birimidir ve altıgen görünür",
+   "Merkezinde v. centralis bulunur",
+   "2 zona ayrılır"
+  ],
+  "why": "KC in en küçük / fonksiyonel birimidir",
+  "kod": "Asinus: **fonksiyonel birim**, baklava dilimi, 3 zon.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "A",
+  "x": {
+   "B": "Üçgen görünüm portal lobüle aittir.",
+   "C": "Yapısal birim klasik lobüldür.",
+   "D": "Merkezinde aks yer alır.",
+   "E": "Slaytta üç zon verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 30,
+  "hl": "Zon I : Axise en yakın hücrelerdir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Asinusun zon I'i hangi özelliktedir?",
+  "o": [
+   "Aksa en uzak hücrelerdir",
+   "İlk iskemik nekroz burada görülür",
+   "Safra stazı değişiklikleri en son burada olur",
+   "Aksa en yakın hücrelerdir; kandan toksin ve besinleri ilk alır, dejenerasyonda en son ölür",
+   "Besinleri en son alır"
+  ],
+  "why": "Zon I : Axise en yakın hücrelerdir",
+  "kod": "Zon I: akışın başı, **en dayanıklı**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "D",
+  "x": {
+   "A": "Bu konum zon III'e aittir.",
+   "B": "İlk iskemik nekroz zon III'tedir.",
+   "C": "Bu değişiklikler ilk burada olur.",
+   "E": "İlk alan bölgedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 30,
+  "hl": "Zon III: Axise en uzak hücrelerdir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Asinusun zon III'ü hangi özelliktedir?",
+  "o": [
+   "Aksa en yakın hücrelerdir",
+   "Toksinleri ilk alan bölgedir",
+   "İskemiye en dayanıklı bölgedir",
+   "Safra stazı değişiklikleri ilk burada olur",
+   "Aksa en uzak hücrelerdir; kanlanma azalınca ilk değişiklikler ve ilk iskemik nekroz burada görülür"
+  ],
+  "why": "Zon III: Axise en uzak hücrelerdir",
+  "kod": "Zon III: **ilk iskemik nekroz**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "E",
+  "x": {
+   "A": "Bu konum zon I'e aittir.",
+   "B": "Toksinleri ilk alan zon I'dir.",
+   "C": "İskemiden ilk etkilenen bölgedir.",
+   "D": "Bu değişiklikler zon I'de başlar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 32,
+  "hl": "Safra kanalı, / portal ven ve / hepatik arterin dallarını içerir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Portal triadın diğer adları ve içeriği hangisinde doğru verilmiştir?",
+  "o": [
+   "Yalnız hepatik arter dalı içerir",
+   "Disse aralığı olarak da anılır",
+   "Glisson üçgenidir; damar dalları, safra kanalı ve lenfatik içerir",
+   "İçinde damar dalı olmadan yalnız safra kanalı bulunur",
+   "Lenfatik damar içermez"
+  ],
+  "why": "Safra kanalı, / portal ven ve / hepatik arterin dallarını içerir",
+  "kod": "Portal triad = Kiernan = **Glisson üçgeni**.",
+  "bolum": "Karaciğerin salgıları ve lobül tipleri",
+  "akilda": "Lobül tipleri|Klasik lobül: yapısal birim, merkezde v. centralis · Portal lobül: merkezde portal triad, üçgen · Asinus: en küçük fonksiyonel birim, baklava dilimi, 3 zon",
+  "a": "C",
+  "x": {
+   "A": "Portal ven ve safra kanalı da vardır.",
+   "B": "Disse aralığı sinüzoid çevresindedir.",
+   "D": "Damar dalları da bulunur.",
+   "E": "Lenfatik damarlar da bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 33,
+  "hl": "Ortalama 20-30 / mikrometre çapındadırlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Hepatositlerin çapı nedir?",
+  "o": [
+   "100 mikrometre",
+   "Ortalama 20-30 mikrometre",
+   "5-10 mikrometre",
+   "2-3 mikrometre",
+   "50-80 mikrometre"
+  ],
+  "why": "Ortalama 20-30 / mikrometre çapındadırlar",
+  "kod": "Hepatosit: **20-30 µm**.",
+  "bolum": "Hepatositler",
+  "akilda": "Hepatosit|Çap 20-30 µm · 3 yüz: sinüzoidal, kanaliküler, komşu hücre · Ökromatik çekirdek, bazıları iki çekirdekli · Lipid ve glikojen depolar",
+  "a": "B",
+  "x": {
+   "A": "Slayttaki çap bundan çok küçüktür.",
+   "C": "Slaytta 20-30 µm verilir.",
+   "D": "Bu boyut bakteri düzeyindedir.",
+   "E": "Slayttaki değer daha küçüktür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 33,
+  "hl": "Her hücrenin 3 yüzü vardır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Hepatositin yüzleri hangisinde doğru verilmiştir?",
+  "o": [
+   "İki yüzü vardır",
+   "Safra kanalikülüne bakan yüzü yoktur",
+   "Sinüzoidlere bakan, safra kanalikülüne bakan ve komşu hepatosite yapışan olmak üzere üç yüzü vardır",
+   "Yalnız sinüzoide bakan yüzü vardır",
+   "Dört yüzü vardır"
+  ],
+  "why": "Her hücrenin 3 yüzü vardır",
+  "kod": "Hepatosit: **3 yüz** (sinüzoid, kanalikül, komşu).",
+  "bolum": "Hepatositler",
+  "akilda": "Hepatosit|Çap 20-30 µm · 3 yüz: sinüzoidal, kanaliküler, komşu hücre · Ökromatik çekirdek, bazıları iki çekirdekli · Lipid ve glikojen depolar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta üç yüz verilir.",
+   "B": "Bu yüz slaytta sayılır.",
+   "D": "Kanaliküler yüzü de vardır.",
+   "E": "Slaytta üç yüz sayılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 37,
+  "hl": "Yuvarlak ökromatik / çekirdekli",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Hepatositin çekirdek ve organel özellikleri hangisidir?",
+  "o": [
+   "Ökromatik çekirdeklidir, lipid ve glikojen içerir",
+   "Organel bakımından fakirdir",
+   "Her zaman tek çekirdeklidir",
+   "Heterokromatik çekirdeklidir ve glikojen içermez",
+   "Glikojen içermez"
+  ],
+  "why": "Yuvarlak ökromatik / çekirdekli",
+  "kod": "Hepatosit: ökromatik, **bazen 2 çekirdek**.",
+  "bolum": "Hepatositler",
+  "akilda": "Hepatosit|Çap 20-30 µm · 3 yüz: sinüzoidal, kanaliküler, komşu hücre · Ökromatik çekirdek, bazıları iki çekirdekli · Lipid ve glikojen depolar",
+  "a": "A",
+  "x": {
+   "B": "Organelden zengindir.",
+   "C": "Bazıları iki çekirdeklidir.",
+   "D": "Slaytta ökromatik olduğu verilir.",
+   "E": "Glikojen partikülleri bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 41,
+  "hl": "-",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Hepatositin ekzokrin işlevi hangisinde doğru verilmiştir?",
+  "o": [
+   "Safra asitlerini kana salgılar",
+   "Albümini safraya salgılar",
+   "Bilirubini konjuge etmeden depolar",
+   "Bağırsaktan emilen safra asitlerini yeniden safra kanalına salgılar",
+   "Safra asitlerini yıkar"
+  ],
+  "why": "Bağırsaktan emilen / safra asidleri tekrar / safra kanalına",
+  "kod": "Safra asidi: emilip **tekrar safraya**.",
+  "bolum": "Hepatositler",
+  "akilda": "Hepatosit|Çap 20-30 µm · 3 yüz: sinüzoidal, kanaliküler, komşu hücre · Ökromatik çekirdek, bazıları iki çekirdekli · Lipid ve glikojen depolar",
+  "a": "D",
+  "x": {
+   "A": "Salgı safra kanalına yapılır.",
+   "B": "Albümin kana salgılanır.",
+   "C": "Bilirubin konjuge edilip salgılanır.",
+   "E": "Yeniden salgılandığı verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 42,
+  "hl": "bilirubin konjuge / edilerek safra / kanalına",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Eritrosit yıkımından oluşan bilirubine hepatositte ne olur?",
+  "o": [
+   "Kupffer hücresinde konjuge edilir",
+   "Konjuge edilerek safra kanalına salgılanır",
+   "Değişmeden idrara geçer",
+   "Hepatositte depolanır",
+   "Doğrudan kana verilir"
+  ],
+  "why": "bilirubin konjuge / edilerek safra / kanalına",
+  "kod": "Bilirubin: **konjugasyon → safra**.",
+  "bolum": "Hepatositler",
+  "akilda": "Hepatosit|Çap 20-30 µm · 3 yüz: sinüzoidal, kanaliküler, komşu hücre · Ökromatik çekirdek, bazıları iki çekirdekli · Lipid ve glikojen depolar",
+  "a": "B",
+  "x": {
+   "A": "Konjugasyon hepatositte olur.",
+   "C": "Slaytta safra kanalı verilir.",
+   "D": "Salgılandığı verilir.",
+   "E": "Safra kanalına salgılanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 49,
+  "hl": "içerisi arteriovenöz kan içeren",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer sinüzoidleri nasıl tanımlanır?",
+  "o": [
+   "Safra taşıyan kanallardır",
+   "Yalnız venöz kan içerirler",
+   "Lenf içeren kanallardır",
+   "Yalnız arteriyel kan içerirler",
+   "Hücre kordonları arasını dolduran, arteriyovenöz kan içeren özelleşmiş kapillerlerdir"
+  ],
+  "why": "içerisi arteriovenöz kan içeren",
+  "kod": "Sinüzoid: **arteriyovenöz kan**, özelleşmiş kapiller.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "E",
+  "x": {
+   "A": "Safrayı kanaliküller taşır.",
+   "B": "İçerikte arteriyel kan da vardır.",
+   "C": "Slaytta kan içerdikleri verilir.",
+   "D": "Arteriyovenöz karışık kan içerirler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 49,
+  "hl": "Sinusoidler pencereli endotel hücreleriyle",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer sinüzoidlerinin endoteli nasıldır?",
+  "o": [
+   "Düzenli ve dar çaplıdır",
+   "Pencereli endotel hücreleriyle döşelidir; sinüzoidler düzensiz, büyük ve çok ince duvarlıdır",
+   "Endotel içermez",
+   "Devamlı endotelle döşelidir",
+   "Kalın duvarlıdır"
+  ],
+  "why": "Sinusoidler pencereli endotel hücreleriyle",
+  "kod": "KC sinüzoidi: **pencereli**, geniş, ince duvar.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "B",
+  "x": {
+   "A": "Düzensiz ve büyük oldukları verilir.",
+   "C": "Endotelle döşelidir.",
+   "D": "Slaytta pencereli endotel verilir.",
+   "E": "Çok ince duvarlı oldukları verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 53,
+  "hl": "-",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer sinüzoid endotelinin pencereleri ve bazal laminası nasıldır?",
+  "o": [
+   "Pencereler diyaframlıdır",
+   "Pencere bulunmaz",
+   "Pencereler diyaframsızdır ve bazal lamina bazı bölgelerde kesintilidir",
+   "Bazal lamina hiç yoktur",
+   "Bazal lamina kesintisizdir"
+  ],
+  "why": "Endotel hücreleri, diaframsız pencereler içerir",
+  "kod": "Diyaframsız pencere + **kesintili bazal lamina**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta diyaframsız olduğu verilir.",
+   "B": "Pencereli endoteldir.",
+   "D": "Yer yer bulunduğu verilir.",
+   "E": "Bazı bölgelerde kesintilidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 52,
+  "hl": "Retiküler lifler hepatosit kordonları",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerde retiküler liflerin yerleşimi hangisidir?",
+  "o": [
+   "Safra kanalikülünü döşer",
+   "Kollajen tip I liflerdir",
+   "Yalnız kapsülde bulunur",
+   "Portal alanda bulunmaz",
+   "Hepatosit kordonları arasında ağ oluştururlar ve endotel hücrelerini destekler"
+  ],
+  "why": "Retiküler lifler hepatosit kordonları",
+  "kod": "Retiküler lif: kordonlar arasında **ağ**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "E",
+  "x": {
+   "A": "Kanalikül hepatosit yüzleriyle sınırlanır.",
+   "B": "Slaytta retiküler lif adı geçer.",
+   "C": "Kordonlar arasında ağ kurar.",
+   "D": "Slaytta kordon aralarında verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 52,
+  "hl": "sinüzoidler lobülün ortasındaki vena / centralise akarlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Bir lobüldeki sinüzoidler nereye akar?",
+  "o": [
+   "Lobülün ortasındaki v. centralise",
+   "A. interlobularise",
+   "Doğrudan v. cava inferiora",
+   "Safra kanalına",
+   "Portal alandaki v. interlobularise"
+  ],
+  "why": "sinüzoidler lobülün ortasındaki vena / centralise akarlar",
+  "kod": "Sinüzoid → **v. centralis**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "A",
+  "x": {
+   "B": "Bu bir arterdir.",
+   "C": "Önce santral vene dökülürler.",
+   "D": "Safra ayrı yolda taşınır.",
+   "E": "Buradan kan sinüzoidlere girer."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 56,
+  "hl": "Mononükleer fogositer sistem hücreleridir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kupffer hücreleri hangi sisteme aittir ve nerede bulunur?",
+  "o": [
+   "Lenfosit kökenlidir ve portal alanda bulunur",
+   "Portal alanda bulunurlar",
+   "Safra kanalını döşerler",
+   "Mononükleer fagositer sistem hücresidir, sinüzoid duvarındadır",
+   "Disse aralığında yer alırlar"
+  ],
+  "why": "Mononükleer fogositer sistem hücreleridir",
+  "kod": "Kupffer: **sinüzoid makrofajı**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "D",
+  "x": {
+   "A": "Mononükleer fagositer sistem hücresidir.",
+   "B": "Sinüzoid duvarında bulunurlar.",
+   "C": "Safra kanalı epitelle döşelidir.",
+   "E": "Disse aralığında Ito hücreleri bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 56,
+  "hl": "Hepatik makrofajlar olarak da bilinir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kupffer hücrelerinin başlıca işlevi hangisidir?",
+  "o": [
+   "Dolaşımdaki zararlı ajanları ve ömrünü tamamlamış yaşlı eritrositleri ortadan kaldırmak",
+   "Safra asidi salgılamak",
+   "Bilirubini konjuge etmek",
+   "A vitamini depolamak",
+   "Albümin üretmek"
+  ],
+  "why": "Hepatik makrofajlar olarak da bilinir",
+  "kod": "Kupffer: yaşlı eritrosit + zararlı ajan **temizler**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "A",
+  "x": {
+   "B": "Bu işlev hepatosite aittir.",
+   "C": "Konjugasyonu hepatosit yapar.",
+   "D": "Bu işlev Ito hücrelerine aittir.",
+   "E": "Albümini hepatositler yapar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 56,
+  "hl": "Kupffer / hücrelerin çekirdekleri, yassı endotelyal hücrelerin",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kupffer hücrelerinin çekirdeği endotel çekirdeğinden nasıl ayrılır?",
+  "o": [
+   "Endotelle aynı görünümdedir",
+   "Çekirdeksizdir",
+   "İki çekirdeklidir",
+   "Daha yassıdır",
+   "Endotel hücrelerinin yassı çekirdeklerinden daha tombuldur"
+  ],
+  "why": "Kupffer / hücrelerin çekirdekleri, yassı endotelyal hücrelerin",
+  "kod": "Kupffer çekirdeği: **tombul**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "E",
+  "x": {
+   "A": "Slaytta farkı belirtilir.",
+   "B": "Çekirdekli hücrelerdir.",
+   "C": "Slaytta çekirdek biçimi verilir.",
+   "D": "Slaytta daha tombul olduğu verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 58,
+  "hl": "çeşitli sitokinleri salgılar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kupffer hücrelerinin diğer özellikleri arasında hangisi sayılmamıştır?",
+  "o": [
+   "Uzun sitoplazmik uzantıları olması",
+   "Safra asidi sentezlemeleri",
+   "Çok sayıda lizozom içermeleri",
+   "Az oranda plazma proteini sentezlemeleri",
+   "Sitokin salgılamaları"
+  ],
+  "why": "Çok sayıda lizozom içerir",
+  "kod": "Kupffer: lizozom, sitokin, **az plazma proteini**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "B",
+  "x": {
+   "A": "Slaytta uzantıları olduğu yazılıdır.",
+   "C": "Slaytta bol lizozom içerdikleri yazılıdır.",
+   "D": "Slaytta az da olsa sentezledikleri verilir.",
+   "E": "Slaytta immünmodülatör sitokinler sayılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 64,
+  "hl": "Sinusoid endotel ve kupffer / hücrelerin bazal yüzeyi",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Disse aralığı (perisinüzoidal aralık) nerededir?",
+  "o": [
+   "Portal alan ile lobül arasındadır",
+   "Sinüzoid lümeninin kendisidir",
+   "Sinüzoid endoteli ile Kupffer hücrelerinin bazal yüzeyi ve hepatositler arasındaki aralıktır",
+   "Lobüller arasındaki bölmedir",
+   "İki hepatosit arasındaki kanaldır"
+  ],
+  "why": "Sinusoid endotel ve kupffer / hücrelerin bazal yüzeyi",
+  "kod": "Disse: endotel ile **hepatosit arası**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "C",
+  "x": {
+   "A": "Burası interlobüler bağ dokusudur.",
+   "B": "Aralık endotelin dışındadır.",
+   "D": "Burası interlobüler alandır.",
+   "E": "Burası safra kanalikülüdür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 64,
+  "hl": "hepatositin endokrin / yüzüdür",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Disse aralığının işlevi hangisidir?",
+  "o": [
+   "Kan hücresi yapım yeridir",
+   "Yalnız yağ depolama yeridir",
+   "Lenf üretim yeridir",
+   "Hepatositler ile kan arasında materyal değişim yeridir ve hepatositin endokrin yüzüdür",
+   "Safra salgısının yapıldığı yerdir"
+  ],
+  "why": "hepatositin endokrin / yüzüdür",
+  "kod": "Disse: **değişim yeri**, endokrin yüz.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "D",
+  "x": {
+   "A": "Slaytta böyle bir işlev verilmez.",
+   "B": "Yağ depolamayı Ito hücreleri yapar.",
+   "C": "Slaytta materyal değişimi verilir.",
+   "E": "Safra kanaliküler yüzden salgılanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 64,
+  "hl": "Disse aralığında; retiküler / liflerle hepatositlerin / mikrovillusları",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Disse aralığında hangi yapılar bulunur?",
+  "o": [
+   "Retiküler lifler ve hepatositlerin mikrovillusları",
+   "Kupffer hücreleri ve eritrositler",
+   "Safra kanalikülü ve sıkı bağlantı",
+   "Kollajen tip II lifleri",
+   "Düz kas hücreleri"
+  ],
+  "why": "Disse aralığında; retiküler / liflerle hepatositlerin / mikrovillusları",
+  "kod": "Disse içi: retiküler lif + **mikrovillus**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "A",
+  "x": {
+   "B": "Bunlar sinüzoid lümenindedir.",
+   "C": "Bunlar hepatositler arasındadır.",
+   "D": "Slaytta retiküler lifler verilir.",
+   "E": "Slaytta düz kas verilmez."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 65,
+  "hl": "Disse aralığında Ito hücreleri bulunur",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ito hücreleri nerede bulunur ve ne depolar?",
+  "o": [
+   "Safra kanalikülünde bulunur",
+   "Sinüzoid lümeninde bulunur, demir depolar",
+   "D vitamini depolar",
+   "Portal alanda bulunur, glikojen depolar",
+   "Disse aralığında bulunur; yağ ve yüksek oranda A vitamini depolar"
+  ],
+  "why": "Disse aralığında Ito hücreleri bulunur",
+  "kod": "Ito: Disse aralığı, **A vitamini + yağ**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "E",
+  "x": {
+   "A": "Kanalikülde hücre bulunmaz.",
+   "B": "Slaytta Disse aralığı verilir.",
+   "C": "Slaytta A vitamini verilir.",
+   "D": "Glikojeni hepatosit depolar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 65,
+  "hl": "Aktin, miyozin ve ara filamanlar içerirler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ito hücrelerinin özellikleri arasında hangisi sayılmamıştır?",
+  "o": [
+   "Aktin, miyozin ve ara filaman içermeleri",
+   "Hepatosite dönüşme kapasiteleri",
+   "Miyofibroblastlara benzemeleri",
+   "Fagositoz yaparak yaşlı eritrositleri yıkmaları",
+   "Tip III kollajen ve proteoglikan sentezlemeleri"
+  ],
+  "why": "Aktin, miyozin ve ara filamanlar içerirler",
+  "kod": "Ito: kasılabilir, kollajen yapar, **fagositoz yok**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "D",
+  "x": {
+   "A": "Slaytta bu filamanlar sayılır.",
+   "B": "Slaytta farklaşma ve dönüşme yeteneği verilir.",
+   "C": "Slaytta bu benzerlik belirtilir.",
+   "E": "Slaytta bu sentez yeteneği verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 65,
+  "hl": "Alkolik sirozda Tip I ve IV kollajen",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Ito hücreleri alkolik sirozda hangi kollajenleri sentezler?",
+  "o": [
+   "Yalnız tip III kollajen",
+   "Tip II kollajen",
+   "Tip I ve tip IV kollajen",
+   "Elastin",
+   "Hiç kollajen sentezlemez"
+  ],
+  "why": "Alkolik sirozda Tip I ve IV kollajen",
+  "kod": "Alkolik siroz: Ito → **tip I ve IV kollajen**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "C",
+  "x": {
+   "A": "Tip III normal koşullarda sentezlenir.",
+   "B": "Bu kollajen kıkırdakta bulunur.",
+   "D": "Slaytta kollajen tipleri verilir.",
+   "E": "Sirozda kollajen sentezler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 66,
+  "hl": "Sıçanlarda %75’lik doku kaybı, bir ayda",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğerin rejenerasyon kapasitesi hangisinde doğru verilmiştir?",
+  "o": [
+   "İnsanda sıçandan daha yüksektir",
+   "Son derece yüksektir; sıçanda %75'lik doku kaybı bir ayda rejenere olur, insanda daha sınırlıdır",
+   "Sıçanda bir yılda rejenere olur",
+   "Hepatositlerde mitoz görülmez",
+   "Rejenerasyon kapasitesi yoktur"
+  ],
+  "why": "Sıçanlarda %75’lik doku kaybı, bir ayda",
+  "kod": "KC rejenerasyonu: **çok yüksek**, sıçanda 1 ayda.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "B",
+  "x": {
+   "A": "İnsanda daha sınırlı olduğu verilir.",
+   "C": "Slaytta bir ay verilir.",
+   "D": "Mitoz pozitif olduğu verilir.",
+   "E": "Çok yüksek olduğu verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 67,
+  "hl": "hücre proliferasyonu+ bağ doku artışı=SİROZ",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Siroz nasıl tanımlanır ve nedenleri nelerdir?",
+  "o": [
+   "Bağ doku azalmasıyla gider",
+   "Bağ doku artışı olmadan yalnız hücre kaybıdır",
+   "Tek seferlik hasarla oluşur",
+   "Yalnız viral kökenlidir",
+   "Hücre proliferasyonu ile bağ doku artışının birlikteliğidir"
+  ],
+  "why": "hücre proliferasyonu+ bağ doku artışı=SİROZ",
+  "kod": "Siroz: proliferasyon + **bağ doku artışı**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "E",
+  "x": {
+   "A": "Bağ doku artar.",
+   "B": "Bağ doku artışı da vardır.",
+   "C": "Sürekli hasarla oluştuğu verilir.",
+   "D": "Alkol ve CCl4 de sayılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 67,
+  "hl": "Lobüllerin santral zonlarında harabiyet",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sirozda lobülün hangi bölgelerinde harabiyet ve rejenerasyon görülür?",
+  "o": [
+   "Yalnız portal alanda harabiyet",
+   "Santral zonlarda harabiyet, periferik zonda rejenerasyon olur",
+   "Periferde harabiyet, merkezde rejenerasyon",
+   "Her iki bölgede de yalnız harabiyet",
+   "Harabiyet görülmez"
+  ],
+  "why": "Lobüllerin santral zonlarında harabiyet",
+  "kod": "Siroz: **santralde harabiyet**, periferde rejenerasyon.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "B",
+  "x": {
+   "A": "Slaytta santral zon verilir.",
+   "C": "Bu durum safra tıkanmasında görülür.",
+   "D": "Periferde rejenerasyon olur.",
+   "E": "Santral zonda harabiyet olur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 67,
+  "hl": "Lobüllerin periferinde harabiyet, safra duktus",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra duktusu tıkanmasında karaciğerde hangi değişiklikler görülür?",
+  "o": [
+   "Duktus epitelinde mitoz durur",
+   "Değişiklik olmaz",
+   "Santral zonda harabiyet",
+   "Lobüllerin periferinde harabiyet, safra duktus epitelinde mitoz ve duktus sayısında artış",
+   "Safra duktus sayısında azalma"
+  ],
+  "why": "Safra duktusu tıkanması ve bazı toksik / maddeler",
+  "kod": "Safra tıkanması: periferde harabiyet, **duktus artar**.",
+  "bolum": "Sinüzoidler ve sinüzoid hücreleri",
+  "akilda": "Sinüzoid duvarı|Pencereli endotel (diyaframsız), kesintili bazal lamina · Kupffer: makrofaj · Disse aralığı: endokrin yüz · Ito: A vitamini ve yağ depolar",
+  "a": "D",
+  "x": {
+   "A": "Mitoz görüldüğü verilir.",
+   "B": "Slaytta belirgin değişiklikler sayılır.",
+   "C": "Bu değişiklik sirozda görülür.",
+   "E": "Sayının arttığı verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 71,
+  "hl": "İNTRAHEPATİK SAFRA YOLLARI",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İntrahepatik safra yolları hangileridir?",
+  "o": [
+   "Duktus biliferi (portal triadda) ve duktus interlobaris",
+   "Vater ampullası",
+   "Duktus hepatikus ve sistikus",
+   "Safra kesesi ve duktus sistikus",
+   "Duktus koledokus"
+  ],
+  "why": "İNTRAHEPATİK SAFRA YOLLARI",
+  "kod": "İntrahepatik: **duktus biliferi + interlobaris**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Bu yapı duodenum duvarındadır.",
+   "C": "Bunlar ekstrahepatik safra yollarıdır.",
+   "D": "Bunlar karaciğer dışındadır.",
+   "E": "Bu kanal ekstrahepatiktir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 72,
+  "hl": "İntra-hepatik",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kanaliküllerinden sonra safranın geçtiği kanalcıkların adı nedir?",
+  "o": [
+   "Kiernan kanalları",
+   "Boyden kanalları",
+   "Hering kanalları",
+   "Oddi kanalları",
+   "Disse kanalları"
+  ],
+  "why": "Safra kanalcıkları (Hering kanalları)",
+  "kod": "Safra kanalcığı: **Hering kanalı**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Kiernan aralığı portal alandır.",
+   "B": "Boyden bir sfinkterdir.",
+   "D": "Oddi bir sfinkterdir.",
+   "E": "Disse aralığı perisinüzoidaldir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 72,
+  "hl": "Duktus Koledokus",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Duktus koledokus nasıl oluşur?",
+  "o": [
+   "Duktus hepatikus kommunis ile duktus sistikusun birleşmesiyle",
+   "Safra kanaliküllerinden",
+   "Hering kanallarının birleşmesiyle",
+   "Sağ ve sol duktus hepatikusun birleşmesiyle",
+   "Duktus pankreatikus ile birleşmeyle"
+  ],
+  "why": "Duktus hepatikus kommunis+Duktus",
+  "kod": "Koledok = hepatikus kommunis + **sistikus**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Bunlar hepatositler arasındadır.",
+   "C": "Bunlar intrahepatik yollardır.",
+   "D": "Bu birleşme duktus hepatikus kommunisi yapar.",
+   "E": "Bu birleşme Vater ampullasını oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 74,
+  "hl": "Epitel ; tek katlı prizmatik mukus salgılayan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra yollarının mukoza epiteli nasıldır?",
+  "o": [
+   "Yalancı çok katlı epiteldir",
+   "Çok katlı yassı epiteldir",
+   "Geçiş epitelidir",
+   "Tek katlı prizmatik, mukus salgılayan epiteldir",
+   "Tek katlı yassı epiteldir"
+  ],
+  "why": "Epitel ; tek katlı prizmatik mukus salgılayan",
+  "kod": "Safra yolu epiteli: **tek katlı prizmatik**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "D",
+  "x": {
+   "A": "Slaytta tek katlı prizmatik verilir.",
+   "B": "Bu epitel özofagusta bulunur.",
+   "C": "Bu epitel idrar yollarındadır.",
+   "E": "Slaytta prizmatik olduğu verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 74,
+  "hl": "Duc.hepatikusda sirkuler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra yollarında tunica muscularis liflerinin yönü hangisinde doğru verilmiştir?",
+  "o": [
+   "Hepsinde sirkülerdir",
+   "Hepsinde longitudinaldir",
+   "Hepatikusta longitudinal, koledokta sirküler",
+   "Kas tabakası yoktur",
+   "Duktus hepatikusta sirküler, duktus koledokus ve sistikusta longitudinaldir"
+  ],
+  "why": "Duc.hepatikusda sirkuler",
+  "kod": "Hepatikus **sirküler**, koledok-sistikus longitudinal.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "E",
+  "x": {
+   "A": "Koledok ve sistikusta longitudinaldir.",
+   "B": "Hepatikusta sirkülerdir.",
+   "C": "Yönler yer değiştirmiştir.",
+   "D": "Tek tabaka kas bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 74,
+  "hl": "SEROZA: Duktus koledokusta",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra yollarında seroza hangi kanalda bulunur?",
+  "o": [
+   "Duktus hepatikusta",
+   "Duktus sistikusta",
+   "Duktus koledokusta",
+   "Hering kanallarında",
+   "Safra kanaliküllerinde"
+  ],
+  "why": "SEROZA: Duktus koledokusta",
+  "kod": "Seroza: **duktus koledokus**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta koledok belirtilir.",
+   "B": "Slaytta koledok verilir.",
+   "D": "Bunlar intrahepatik kanalcıklardır.",
+   "E": "Bunlar hücreler arası oluklardır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 75,
+  "hl": "Boyden (Koledokus) sfinkteri",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Boyden sfinkteri nerede ve hangi kaslardan oluşur?",
+  "o": [
+   "Ampullanın duodenuma girdiği yerde bulunur",
+   "Duktus koledokusun son bölümündeki sirküler kaslardan oluşur",
+   "Duktus sistikusun başlangıcındadır",
+   "Safra kesesi boynundadır",
+   "Longitudinal kaslardan oluşur"
+  ],
+  "why": "Boyden (Koledokus) sfinkteri",
+  "kod": "Boyden: **koledok sonu**, sirküler kas.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "B",
+  "x": {
+   "A": "Burada Oddi sfinkteri vardır.",
+   "C": "Slaytta koledokun son bölümü verilir.",
+   "D": "Slaytta koledok verilir.",
+   "E": "Sirküler kaslardan oluşur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 75,
+  "hl": "Odd sfinkteri:",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Oddi sfinkteri nerede bulunur?",
+  "o": [
+   "Duktus hepatikus kommunis başlangıcında",
+   "Pilorda",
+   "Ampullanın duodenuma girdiği kısmın biraz üzerinde",
+   "Duktus koledokusun son bölümünde",
+   "Safra kesesi boynunda"
+  ],
+  "why": "Oddi sfinkteri: Ampullanın duodenuma girdiği",
+  "kod": "Oddi: **ampulla-duodenum** geçişi.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta ampulla verilir.",
+   "B": "Burası mide çıkışıdır.",
+   "D": "Burada Boyden sfinkteri bulunur.",
+   "E": "Slaytta ampulla bölgesi verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 76,
+  "hl": "Armut biçimli, küçük",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinin yeri ve biçimi hangisidir?",
+  "o": [
+   "İki ucu da açıktır",
+   "Karaciğerin alt yüzünde, armut biçimli, kör uçla sonlanan bir kesedir",
+   "Dalağın altındadır",
+   "Karaciğerin üst yüzündedir",
+   "Silindir biçimlidir"
+  ],
+  "why": "Armut biçimli, küçük",
+  "kod": "Safra kesesi: KC altında, **armut**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "B",
+  "x": {
+   "A": "Kör uçla sonlandığı verilir.",
+   "C": "Slaytta karaciğer alt yüzü verilir.",
+   "D": "Slaytta alt yüz verilir.",
+   "E": "Slaytta armut biçimi verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 76,
+  "hl": "Safrayı depolamak (30-50 ml safra depolar)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinin depolama kapasitesi ve karaciğerin günlük safra üretimi hangisidir?",
+  "o": [
+   "30-50 ml depolar; karaciğer günde 600-1200 ml safra yapar",
+   "Günde 100 ml safra yapılır",
+   "300-500 ml depolar",
+   "Günde 5 litre safra yapılır",
+   "Depolama yapmaz"
+  ],
+  "why": "Safrayı depolamak (30-50 ml safra depolar)",
+  "kod": "Kese **30-50 ml**; üretim 600-1200 ml/gün.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Slaytta 600-1200 ml verilir.",
+   "C": "Slaytta 30-50 ml verilir.",
+   "D": "Slayttaki değer çok daha azdır.",
+   "E": "Depolama temel işlevidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 76,
+  "hl": "Safranın suyunu absorbe ederek konsantre etmek",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinin işlevleri arasında hangisi sayılmamıştır?",
+  "o": [
+   "Kolesistokinin uyarısıyla safrayı boşaltmak",
+   "Günlük safrayı biriktirmek",
+   "Safrayı depolamak",
+   "Safra asitlerini sentezlemek",
+   "Suyunu emerek konsantre etmek"
+  ],
+  "why": "Safranın suyunu absorbe ederek konsantre etmek",
+  "kod": "Kese: depolar, **konsantre eder**, boşaltır.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "D",
+  "x": {
+   "A": "Slaytta boşaltma işlevi sayılır.",
+   "B": "Slaytta depolama işlevi ayrıca sayılır.",
+   "C": "Slaytta kesenin ilk işlevi olarak sayılır.",
+   "E": "Slaytta konsantrasyon işlevi verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 77,
+  "hl": "Safra asitleri, fosfolipidler, kolesterol",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safranın bileşiminde hangileri bulunur?",
+  "o": [
+   "Mukus ve HCO3 yalnızca",
+   "Amilaz ve lipaz enzimleri",
+   "Pepsin ve HCl",
+   "Yalnız bilirubin ve su",
+   "Safra asitleri, fosfolipidler, kolesterol, bilirubin, su ve elektrolitler"
+  ],
+  "why": "Safra asitleri, fosfolipidler, kolesterol",
+  "kod": "Safra: asit, fosfolipid, kolesterol, **bilirubin**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "E",
+  "x": {
+   "A": "Slaytta safra bileşimi farklı verilir.",
+   "B": "Bunlar pankreas enzimleridir.",
+   "C": "Bunlar mide salgısıdır.",
+   "D": "Slaytta daha çok bileşen sayılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 77,
+  "hl": "enterohepatik resirkülasyon",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra asitlerinin enterohepatik resirkülasyonu hangisinde doğru verilmiştir?",
+  "o": [
+   "Proksimal duodenumdan emilir",
+   "Hiç geri emilmez",
+   "%90'ı distal intestinal epitelden emilip v. porta ile döner",
+   "Hepatik arter ile karaciğere döner",
+   "Yalnız %10'u emilir, kalanı dışkıyla atılır"
+  ],
+  "why": "enterohepatik resirkülasyon",
+  "kod": "Safra asidi: **%90 geri emilir**, v. porta ile döner.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta distal intestinal epitel verilir.",
+   "B": "Safra asitlerinin büyük bölümü geri emilir.",
+   "D": "Dönüş v. porta iledir.",
+   "E": "Slaytta emilen oran bundan çok yüksektir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 77,
+  "hl": "Glikokolik asit ve taurokolik asit",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Enterohepatik resirkülasyona giren safra asitleri hangileridir?",
+  "o": [
+   "Palmitik ve stearik asit",
+   "Glikokolik asit ve taurokolik asit",
+   "Laktik asit",
+   "Ürik asit",
+   "Hidroklorik asit"
+  ],
+  "why": "Glikokolik asit ve taurokolik asit",
+  "kod": "Safra asitleri: **glikokolik + taurokolik**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "B",
+  "x": {
+   "A": "Bunlar yağ asitleridir.",
+   "C": "Bu anaerob metabolizma ürünüdür.",
+   "D": "Bu pürin yıkım ürünüdür.",
+   "E": "Bu mide asididir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 78,
+  "hl": "Epitel: Tek katlı prizmatik",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesi mukozasının epiteli nasıldır?",
+  "o": [
+   "Tek katlı kübik epitel",
+   "Mikrovillussuz epitel",
+   "Çok katlı yassı epitel",
+   "Mikrovilluslu, mitokondriden zengin tek katlı prizmatik epitel",
+   "Yalancı çok katlı epitel"
+  ],
+  "why": "Epitel: Tek katlı prizmatik",
+  "kod": "Kese epiteli: **tek katlı prizmatik**, mikrovilluslu.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "D",
+  "x": {
+   "A": "Slaytta prizmatik olduğu verilir.",
+   "B": "Mikrovillusları olduğu verilir.",
+   "C": "Bu epitel koruyucu yüzeylerde bulunur.",
+   "E": "Bu epitel solunum yollarındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 78,
+  "hl": "Boyun bölümünde mukus / salgılayan tubulo-asinar bezler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinin lamina propriasında bezler nerede bulunur?",
+  "o": [
+   "Fundusta yoğun bezler bulunur",
+   "Bezler seröz salgı yapar",
+   "Tüm lamina propriada bez vardır",
+   "Hiç bez bulunmaz",
+   "Yalnız boyun bölümünde mukus salgılayan tubuloasiner bezler bulunur"
+  ],
+  "why": "Boyun bölümünde mukus / salgılayan tubulo-asinar bezler",
+  "kod": "Kese bezleri: yalnız **boyunda**, mukus.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "E",
+  "x": {
+   "A": "Bezler boyun bölgesindedir.",
+   "B": "Mukus salgıladıkları verilir.",
+   "C": "Boyun dışında bez yoktur.",
+   "D": "Boyunda bez bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 78,
+  "hl": "Muskularis eksterna / Sirküler ve oblik düz kaslar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesi muskularis eksternası nasıldır?",
+  "o": [
+   "Sirküler ve oblik düz kaslar bulunur, longitudinal tabaka yoktur",
+   "Çizgili kas içerir",
+   "Yalnız longitudinal kas içerir",
+   "Üç tabakalıdır",
+   "Kas tabakası yoktur"
+  ],
+  "why": "Muskularis eksterna / Sirküler ve oblik düz kaslar",
+  "kod": "Kese kası: sirküler + oblik, **longitudinal yok**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Düz kas olduğu verilir.",
+   "C": "Sirküler ve oblik kaslar vardır.",
+   "D": "Longitudinal tabaka bulunmadığı verilir.",
+   "E": "Muskularis eksterna bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 78,
+  "hl": "Adventisia: Karaciğere yapışık üst yüzde",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinde adventisya ve seroza nerededir?",
+  "o": [
+   "Hiçbiri bulunmaz",
+   "Üst yüzde seroza, alt yüzde adventisya",
+   "Tamamı adventisya ile örtülüdür",
+   "Karaciğere yapışık üst yüzde adventisya, serbest alt yüzde seroza bulunur",
+   "Tamamı seroza ile örtülüdür"
+  ],
+  "why": "Adventisia: Karaciğere yapışık üst yüzde",
+  "kod": "Yapışık yüz **adventisya**, serbest yüz seroza.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "D",
+  "x": {
+   "A": "Her ikisi de bulunur.",
+   "B": "Yüzler yer değiştirmiştir.",
+   "C": "Serbest yüzde seroza vardır.",
+   "E": "Yapışık yüzde adventisya vardır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 81,
+  "hl": "Muskularis mukoza ve / submukoza yoktur",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesi duvarında hangi tabakalar bulunmaz?",
+  "o": [
+   "Lamina propria",
+   "Epitel",
+   "Muskularis eksterna",
+   "Mukoza ve seroza",
+   "Muskularis mukoza ve submukoza"
+  ],
+  "why": "Muskularis mukoza ve / submukoza yoktur",
+  "kod": "Kese: **muskularis mukoza ve submukoza yok**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "E",
+  "x": {
+   "A": "Mukozanın bir parçası olarak bulunur.",
+   "B": "Tek katlı prizmatik epitel vardır.",
+   "C": "Sirküler ve oblik kaslarıyla bulunur.",
+   "D": "Her ikisi de kese duvarında bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 81,
+  "hl": "Aschoff-Rokitansky sinusleri",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesi epitelinin lamina propria içine yaptığı sinüslerin adı nedir?",
+  "o": [
+   "Brunner bezleri",
+   "Aschoff-Rokitansky sinüsleri",
+   "Kiernan aralıkları",
+   "Hering kanalları",
+   "Lieberkühn kriptaları"
+  ],
+  "why": "Aschoff-Rokitansky sinusleri",
+  "kod": "Kese sinüsleri: **Aschoff-Rokitansky**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "B",
+  "x": {
+   "A": "Bunlar duodenum submukoza bezleridir.",
+   "C": "Bu, portal alanın adıdır.",
+   "D": "Bunlar karaciğerdeki safra kanalcıklarıdır.",
+   "E": "Bunlar bağırsak bezleridir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 83,
+  "hl": "en geniş / lümenli tubuloasiner bezleri",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinde en geniş lümenli tubuloasiner bezler nerede bulunur ve ne yapar?",
+  "o": [
+   "Duktus sistikus yakınında bulunur ve safradaki mukusun çoğunu üretir",
+   "Fundusta bulunur ve enzim üretir",
+   "Serozada bulunur",
+   "Safra asidi üretir",
+   "Muskularis eksternada bulunur"
+  ],
+  "why": "en geniş / lümenli tubuloasiner bezleri",
+  "kod": "Sistikus yakını bezleri: **mukus** üretir.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Slaytta duktus sistikus yakını verilir.",
+   "C": "Bezler lamina propria içindedir.",
+   "D": "Mukus ürettikleri verilir.",
+   "E": "Bezler mukozada yer alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 84,
+  "hl": "aktif bir Na pompası ile gerçekleştirilir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinde safranın yoğunlaştırılması hangi mekanizmayla olur?",
+  "o": [
+   "Mukus salgısıyla",
+   "Pasif difüzyonla",
+   "Epiteldeki aktif Na pompası ile su emilerek",
+   "Kolesistokinin salgısıyla",
+   "Safra asidi sentezi ile"
+  ],
+  "why": "aktif bir Na pompası ile gerçekleştirilir",
+  "kod": "Kese: **Na pompası** ile su emer.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Mukus bezlerden salgılanır.",
+   "B": "Slaytta aktif Na pompası verilir.",
+   "D": "Bu hormon kasılmayı uyarır.",
+   "E": "Slaytta su emilimi verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 85,
+  "hl": "Safra kesesinin düz kaslarının / kontraksiyonunu kolesistokinin uyarır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Safra kesesinin kasılmasını hangi hormon uyarır ve nereden salgılanır?",
+  "o": [
+   "Sekretin; pankreastan",
+   "Motilin; karaciğerden",
+   "Gastrin; mide hücrelerinden",
+   "Somatostatin; hipotalamustan",
+   "Kolesistokinin; ince bağırsaktaki enteroendokrin hücrelerden salgılanır"
+  ],
+  "why": "Safra kesesinin düz kaslarının / kontraksiyonunu kolesistokinin uyarır",
+  "kod": "Kese kasılması: **kolesistokinin** (ince bağırsak).",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "E",
+  "x": {
+   "A": "Slaytta kolesistokinin ve bağırsak verilir.",
+   "B": "Slaytta ince bağırsak kaynağı verilir.",
+   "C": "Slaytta kolesistokinin verilir.",
+   "D": "Slaytta kese için kolesistokinin verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 85,
+  "hl": "Kolesistokinin / salgısı ise yağlı besinlerle uyarılır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kolesistokinin salgısını ne uyarır?",
+  "o": [
+   "Mide asidi",
+   "Karbonhidratlı besinler",
+   "Yağlı besinler",
+   "Protein ağırlıklı besinler",
+   "Açlık"
+  ],
+  "why": "Kolesistokinin / salgısı ise yağlı besinlerle uyarılır",
+  "kod": "CCK uyaranı: **yağ**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "C",
+  "x": {
+   "A": "Slaytta yağlı besin verilir.",
+   "B": "Slaytta yağ uyaranı verilir.",
+   "D": "Slaytta yağlı besinler verilir.",
+   "E": "Besin alımıyla uyarıldığı verilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "hi_kcsafra",
+  "p": 89,
+  "hl": "İkter(sarılık)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Karaciğer ve safra yolları patolojileri arasında hangisi sayılmıştır?",
+  "o": [
+   "Tıkanma sarılığı, hemolitik sarılık ve kolelitiazis",
+   "Çölyak hastalığı",
+   "Akut apandisit ve peritonit tablosu",
+   "Divertikülozis",
+   "Peptik ülser"
+  ],
+  "why": "İkter(sarılık)",
+  "kod": "Patolojiler: sarılıklar + **kolelitiazis**.",
+  "bolum": "Safra yolları ve safra kesesi",
+  "akilda": "Safra kesesi|30-50 ml depolar · Günde 600-1200 ml safra yapılır · Tek katlı prizmatik epitel · Muskularis mukoza ve submukoza YOK · Kolesistokinin kasar",
+  "a": "A",
+  "x": {
+   "B": "Slaytta bu hastalık sayılmaz.",
+   "C": "Slaytta bu patoloji sayılmaz.",
+   "D": "Slaytta bu patoloji verilmez.",
+   "E": "Bu patoloji mide dersinde geçer."
+  }
+ }
 ]
