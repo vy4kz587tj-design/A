@@ -345,3 +345,13 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - `vektor.SUTUN` {deste: {sayfa: ((x, üst, alt), …)}} yan yana etiketleri ayırır; düz (x, …) bütün sayfayı, başlığı da böler. `vektor.NOT_KUTU` sarı
   konmayacak yer (üst üste binmiş yazı, kesir çizgisi olan formül).
 - Sırada: Kurul 1 mikrobiyoloji (konak1/2, mikrobiyota1/2 soruları hazır; staf, strep, coryne, bacillus, lab yazılacak), sonra Kurul 1 anatomi tahtaları.
+
+### 23.12 gece — Kurul 1 anatomi tahtaları (10 ders) gönderildi
+- thorax 37, arter3 42, arter1 48, arter2 65, ven 75, lenf 74, fetal 29, kalp 38, kalp2 32, kalp3 34 soru; hepsinde `soru.py` sorunlu 0,
+  her soruda `&` KODLA satırı, A-E dağılımı dengeli.
+- `k1_an_kalp` slaytı 152 sayfa olduğu için `proto.ARALIK` ile üç desteye bölünmüştür (1-58 / 59-95 / 96-152); soru dosyaları da üçe ayrıldı.
+- Denetim: hepsinde `SONUÇ: HEPSİ TAMAM`, cümle satırlarında okunmayan 0, soru kesiti farkı 0. `okunur.py` "okunmayan"/"kaybolan yazı"
+  sayıları yüksek çıkan destelerde (arter1, ven, kalp1-3) tek tek `kars2.py` ile bakıldı: hepsi atlas şekillerinin küçük etiketleri, özgünüyle aynı okunuyor.
+- Sayfa gerçeği: 10 anatomi destesinin slaytı tek başına ~690 sayfa; kullanıcının "300 sayfayı aşmasın" isteği tam beyaz tahta biçiminde
+  karşılanamıyor, soru sayısı slayt başına 0,5-0,8'de tutuldu.
+- Kurul 1 (kardiyovasküler + kan) artık tam: 31 fizyoloji/histoloji/embriyoloji/biyofizik + 5 mikrobiyoloji + 10 anatomi = 46 ders (YENİ) gönderildi.
