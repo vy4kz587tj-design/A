@@ -1,0 +1,262 @@
+[
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aynı kimyasal formüle sahip olmalarına rağmen farklı yapısal veya uzaysal dizilim gösteren moleküllere ne ad verilir?",
+  "o": [
+   "Anomer",
+   "İzomer",
+   "Epimer",
+   "Enansiyomer",
+   "Kimer"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Aynı kimyasal formüle (örneğin C6H12O6) sahip ancak atomların dizilişi veya uzaysal yerleşimi farklı olan yapılara genel olarak izomer denir. Karbonhidrat kimyasında hekzozların birçoğu bu duruma örnektir. Slaytta C6H12O6 kapalı formülü üzerinden izomer tanımı net şekilde verilmiştir.",
+  "x": {
+   "A": "Anomer, halkalaşma sırasında anomerik karbon atomunda (C1 veya C2) oluşan alfa/beta konfigürasyonel izomerlerdir.",
+   "C": "Epimer, birden fazla asimetrik karbonu olan moleküllerin yalnızca tek bir asimetrik karbon atomu etrafındaki konfigürasyon farkıdır.",
+   "D": "Enansiyomer, birbirinin üst üste çakışmayan ayna görüntüsü olan D- ve L-izomer çiftleridir.",
+   "E": "Kimer, genetik ve embriyolojide farklı zigotlardan köken alan hücreleri tanımlamakta kullanılır; kimyasal izomeri tipi değildir."
+  },
+  "trap": "Epimer ve anomer de izomer türevidir ancak tanım tüm 'aynı kimyasal formüle sahip farklı yapıları' kapsayan en üst kavramı (izomer) sormaktadır.",
+  "p": 14,
+  "hl": "Aynı kimyasal formüle sahip farklı yapılar: İZOMER",
+  "akilda": "Aynı kapalı formül, farklı yapı = İzomer."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Bir ketoz olmasına rağmen fruktozun sıcak ve alkali ortamda Benedict veya Fehling ayıraçlarındaki Cu2+ iyonlarını indirgeyebilmesinin temel nedeni aşağıdakilerden hangisidir?",
+  "o": [
+   "Kendiliğinden laktik aside oksitlenmesi",
+   "Cu2+ ile doğrudan şelat kompleksi yapması",
+   "Glikoza izomerize olabilmesi",
+   "Yapısında serbest aldehit grubu taşıması",
+   "Düz zincir formuna hiç geçememesi"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Fruktoz normal şartlarda bir ketozdur ve serbest aldehit grubu içermez. Ancak sıcak ve alkali koşullarda enediol ara ürünü üzerinden aldoz olan glikoza (ve mannoza) izomerize olabilir. Bu sayede Cu2+ iyonunu indirgeyerek Benedict ve Fehling reaksiyonlarında pozitif sonuç verir.",
+  "x": {
+   "A": "Fruktoz alkali ortamda laktik aside oksitlenmez; enediol üzerinden aldozlara izomerize olur.",
+   "B": "Bakır ile şelat oluşturması indirgeyici özelliğin mekanizması değildir.",
+   "D": "Fruktoz bir ketozdur, orijinal yapısında serbest aldehit değil keton grubu içerir.",
+   "E": "Tam tersine mutarotasyon ve indirgeme reaksiyonları açık düz zincir formu üzerinden yürür."
+  },
+  "trap": "Ketozların indirgeyici olmadığı düşünülür ancak sıcak/alkali ortamda enediol ile glikoza izomerize oldukları unutulmamalıdır.",
+  "p": 30,
+  "hl": "Fruktoz da (ketoz) glikoza izomerize olabildiğinden",
+  "akilda": "Fruktoz ketozdur ama alkali ortamda glikoza izomerize olup Cu2+'yi indirger."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Kronik hemolitik anemi, splenomegali ve indirekt hiperbilirubinemisi saptanan bir hastanın periferik yaymasında ekinositler görülüyor; Coombs testi negatif çıkıyor. Eritrosit piruvat kinaz eksikliği tanısı alan bu hastada aşağıdaki metabolitlerden hangisinin eritrosit içi düzeyinin artması beklenir?",
+  "o": [
+   "Adenozin trifosfat (ATP)",
+   "Laktat",
+   "2,3-Bifosfogliserat (2,3-BPG)",
+   "NADPH",
+   "Glukoz 6-fosfat dehidrojenaz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Piruvat kinaz basamağındaki blokaj nedeniyle glikoliz ara ürünleri geriye doğru birikir. Özellikle 1,3-bifosfogliserat birikimi Rapoport-Luebering şantını tetikler ve eritrosit içinde 2,3-BPG düzeyi belirgin olarak artar. Bu durum hemoglobinin oksijene afinitesini azaltarak dokulara O2 bırakılmasını kolaylaştırır.",
+  "x": {
+   "A": "Piruvat kinaz substrat düzeyinde fosforilasyon ile ATP üreten enzimdir; eksikliğinde ATP üretimi azalır.",
+   "B": "Piruvat üretilemediği için piruvattan oluşan laktat düzeyi de azalır.",
+   "D": "NADPH pentoz fosfat yolunda üretilir; glikoliz enzim defektinde artışı tipik bulgu değildir.",
+   "E": "Glukoz 6-fosfat dehidrojenaz bir metabolit değil enzimdir; bu basamakta doğrudan artmaz."
+  },
+  "trap": "Piruvat kinaz eksikliğinde ATP ve laktat azalır; enzimin öncesindeki ara ürün olan 2,3-BPG ise artar.",
+  "p": 98,
+  "hl": "2,3-BPG ↑ → O₂ bırakımı ↑",
+  "akilda": "Piruvat kinaz eksikliği = ↓ATP + ↑2,3-BPG (sağa kayma, dokuya O2 sunumu kolaylaşır)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Ağır hemolitik anemi atakları geçiren piruvat kinaz eksikliği tanılı erişkin bir hastada, enzimin allosterik aktivitesini artırarak klinik fayda sağlayan yeni tedavi ajanı aşağıdakilerden hangisidir?",
+  "o": [
+   "Mitapivat",
+   "Deferoksamin",
+   "Hidroksiüre",
+   "Eculizumab",
+   "Karnitin"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Mitapivat, eritrosit piruvat kinaz enzimini allosterik olarak aktive eden yeni geliştirilmiş bir ilaçtır. Piruvat kinaz enzim aktivitesini artırarak eritrosit içi glikoliz akışını ve ATP sentezini düzeltir, hemolizi azaltır.",
+  "x": {
+   "B": "Deferoksamin demir şelatörüdür; hemolitik aneminin enzim defektini düzeltmez, sekonder hemokromatozis tedavisinde kullanılır.",
+   "C": "Hidroksiüre orak hücreli anemide HbF düzeyini artırmak amacıyla kullanılır.",
+   "D": "Eculizumab paroksismal noktürnal hemoglobinüride kompleman C5 inhibisyonu yapar.",
+   "E": "Karnitin yağ asidi oksidasyon bozukluklarında kullanılan bir taşıyıcı kofaktördür."
+  },
+  "trap": "Piruvat kinaz eksikliğinde klasik tedavi transfüzyon ve splenektomi iken spesifik yeni farmakolojik aktivatör Mitapivat'tır.",
+  "p": 98,
+  "hl": "Mitapivat (piruvat kinaz aktivatörü)",
+  "akilda": "Mitapivat = Piruvat kinaz allosterik aktivatörü."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Arsenik zehirlenmesinde arsenik bileşikleri aşağıdaki kofaktörlerden hangisinin sülfhidril (-SH) grupları ile stabil bir kompleks oluşturarak piruvat dehidrojenaz ve α-ketoglutarat dehidrojenaz enzim komplekslerini inhibe eder?",
+  "o": [
+   "Tiamin pirofosfat",
+   "Lipoik asit",
+   "Biyotin",
+   "Piridoksal fosfat",
+   "Tetrahidrofolat"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Arsenik, lipoik asidin yapısında yer alan -SH (tiyol) gruplarına bağlanarak stabil bir kelat/kompleks oluşturur. Bu durum kofaktör olarak lipoik asit kullanan piruvat dehidrojenaz (E2), alfa-ketoglutarat dehidrojenaz ve dallı zincirli alfa-ketoasit dehidrojenaz enzim komplekslerini güçlü şekilde inhibe eder.",
+  "x": {
+   "A": "Tiamin pirofosfat (TPP) E1 alt biriminin kofaktörüdür; arseniğin primer hedefi lipoatın serbest tiyol gruplarıdır.",
+   "C": "Biyotin karboksilasyon reaksiyonlarının kofaktörüdür.",
+   "D": "Piridoksal fosfat transaminasyon reaksiyonlarında görev alır.",
+   "E": "Tetrahidrofolat tek karbon birimlerinin taşınmasında görev alır."
+  },
+  "trap": "Arsenik TPP'ye değil, lipoik asidin -SH gruplarına bağlanarak inhibisyon yapar.",
+  "p": 105,
+  "hl": "Arsenik lipoik asidin –SH grubu ile",
+  "akilda": "Arsenik lipoik asidin -SH gruplarını bağlar, dehidrojenazları kilitler."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Pentoz fosfat yolunun oksidatif olmayan (non-oksidatif) geri dönüşümlü basamaklarında nükleotid sentezinde kullanılacak riboz 5-fosfatı üretmek için glikolizden çekilen ara ürünler aşağıdakilerin hangisinde birlikte verilmiştir?",
+  "o": [
+   "Glukoz 6-fosfat ve Piruvat",
+   "Dihidroksiaseton fosfat ve Fosfoenolpiruvat",
+   "Gliseraldehit 3-fosfat ve Fruktoz 6-fosfat",
+   "1,3-Bifosfogliserat ve Laktat",
+   "Fruktoz 1,6-bifosfat ve Sitrat"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Non-oksidatif pentoz fosfat reaksiyonları geri dönüşümlüdür ve transketolaz/transaldolaz enzimleri aracılığıyla yürütülür. Hücrenin NADPH ihtiyacı olmayıp sadece nükleotid sentezi için riboz 5-P'a gereksinimi olduğunda, glikoliz ara ürünleri olan gliseraldehit 3-P ve fruktoz 6-P geriye çevrilerek riboz 5-P sentezlenir.",
+  "x": {
+   "A": "Glukoz 6-P oksidatif basamağın başlangıç maddesidir; piruvat ise non-oksidatif şanta doğrudan girmez.",
+   "B": "DHAP ve PEP non-oksidatif reaksiyonların doğrudan substrat çifti değildir.",
+   "D": "Laktat glikolizin son ürünüdür, pentoz fosfat yoluna substrat sağlamaz.",
+   "E": "Sitrat TCA siklüsü elemanıdır; Fruktoz 1,6-bifosfat ise doğrudan transketolaz substratı değildir."
+  },
+  "trap": "Riboz 5-fosfat sadece glukoz 6-P oksidasyonuyla üretilmez; gliseraldehit 3-P ve fruktoz 6-P'tan non-oksidatif yolla da sentezlenebilir.",
+  "p": 134,
+  "hl": "gliseraldehit 3-P ve fruktoz 6–P’dan riboz 5-P oluşumunu",
+  "akilda": "Riboz 5-P non-oksidatif kaynakları = Gliseraldehit 3-P + Fruktoz 6-P."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "İmmün sistemde fagositik hücrelerin (nötrofil, makrofaj) antikora bağlı bakteriyi hücre içine fagositozla almasının ardından antimikrobiyal yanıtı başlatan ve hücre membranında aktive olan enzim aşağıdakilerden hangisidir?",
+  "o": [
+   "Glukoz 6-fosfat dehidrojenaz",
+   "Glutatyon peroksidaz",
+   "NADPH oksidaz",
+   "Miyeloperoksidaz",
+   "Katalaz"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Fagositik hücre bakteriyi endositozla fagozoma aldığında membran yapısında yer alan NADPH oksidaz enzimi aktive edilir. Bu enzim moleküler oksijeni kullanarak süperoksit radikali (O2•-) üretir ve respiratuar patlamayı (solunumsal patlama) başlatır.",
+  "x": {
+   "A": "Glukoz 6-fosfat dehidrojenaz sitoplazmada NADPH üreten enzimdir; fagozom membranındaki oksidan üreten enzim değildir.",
+   "B": "Glutatyon peroksidaz antioksidan sistemde H2O2'yi detoksifiye eder.",
+   "D": "Miyeloperoksidaz lizozomal granüllerde bulunur, membran ilişkili NADPH oksidazdan sonraki basamakta hipokloröz asit üretir.",
+   "E": "Katalaz hidrojen peroksiti suya ve oksijene parçalayan antioksidan enzimdir."
+  },
+  "trap": "Respiratuar patlamayı başlatan membran ilişkili enzim NADPH oksidazdır; miyeloperoksidaz lizozom granüllerindedir.",
+  "p": 147,
+  "hl": "hücre membranında bulunan NADPH Oksidaz aktiflenir",
+  "akilda": "Fagositoz sonrası membranda ilk aktifleşen = NADPH Oksidaz."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Steroid hormon sentezi, safra asidi sentezi ve karaciğer endoplazmik retikulumundaki ksenobiyotiklerin zehirsizleştirilmesinde görev alan monooksijenaz enzim sistemlerinin ortak elektron ve indirgeyici eşdeğer kaynağı aşağıdakilerden hangisidir?",
+  "o": [
+   "NADH",
+   "NADPH",
+   "FADH2",
+   "FMNH2",
+   "Askorbik asit"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Monooksijenaz sistemleri genel reaksiyon formülüne göre: R-H + O2 + NADPH + H+ -> R-OH + H2O + NADP+ şeklinde çalışır. Bu hidroksilasyon reaksiyonlarında elektron donörü ve indirgeyici eşdeğer olarak NADPH tüketilir.",
+  "x": {
+   "A": "NADH daha çok mitokondriyal elektron transport zincirinde ATP üretimi için indirgeyici güç olarak kullanılır.",
+   "C": "FADH2 süksinat dehidrojenaz gibi reaksiyonlarda oluşur ve solunum zincirine girer.",
+   "D": "FMNH2 kompleks I ve diğer flavoproteinlerin prostetik ara grubudur; primer serbest indirgeyici güç kaynağı değildir.",
+   "E": "Askorbik asit bazı hidroksilazlarda (prolil hidroksilaz vb.) rol alsa da monooksijenaz / sitokrom P450 sistemlerinin evrensel kofaktörü NADPH'dir."
+  },
+  "trap": "Monooksijenaz sistemleri katabolik NADH'yi değil, anabolik ve detoksifikasyon ajanı olan NADPH'yi kullanır.",
+  "p": 148,
+  "hl": "R-H + O2 + NADPH + H+",
+  "akilda": "Monooksijenaz / CYP sistemlerinin indirgeyici yakıtı = NADPH."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Beyin dokusu vücut ağırlığının yaklaşık %2'sini oluşturmasına rağmen günde yaklaşık 100 gram glikoz tüketir. Beynin enerji ihtiyacını karşılamak üzere plazmada serbest dolaşan yağ asitlerini enerji kaynağı olarak kullanamamasının temel nedeni aşağıdakilerden hangisidir?",
+  "o": [
+   "Beyin hücrelerinde beta-oksidasyon enzimlerinin bulunmaması",
+   "Yağ asitlerinin albumine bağlı taşınmaları nedeniyle kan-beyin engelini aşamamaları",
+   "Karnitin palmitoil transferaz 1 enziminin beyinde aşırı inhibe olması",
+   "Yağ asitlerinin kanda tamamen esterleşmiş formda bulunması",
+   "Nöron membranlarında yağ asidi taşıyıcı proteinlerin hiç ifade edilmemesi"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Beyin enerji için serbest yağ asitlerini doğrudan kullanamaz çünkü serbest yağ asitleri kanda hidrofobik oldukları için albumine bağlanarak taşınırlar. Bu büyük protein kompleksi kan-beyin engelini (KBE) geçemez. Bu nedenle beyin daima glikoza (uzamış açlıkta ise keton cisimlerine) bağımlıdır.",
+  "x": {
+   "A": "Sorunun slaytta verilen fizyolojik ve anatomik temel dayanağı dolaşımdaki taşıyıcı ve bariyer mekanizmasıdır.",
+   "C": "CPT-1 inhibisyonu primer engelleyici mekanizma olarak kabul edilmez.",
+   "D": "Plazmada serbest yağ asitleri bulunur ancak albümine bağlıdırlar.",
+   "E": "Temel kısıtlayıcı basamak albümine bağlı yağ asitlerinin kan-beyin bariyerini geçememesidir."
+  },
+  "trap": "Beynin yağ asidi kullanamama nedeni nöronların mitokondri eksikliği değildir; albümine bağlı yağ asidinin kan-beyin engelini geçememesidir.",
+  "p": 195,
+  "hl": "albumine bağlı taşınırlar, kan-beyin engelini aşamazlar",
+  "akilda": "Yağ asitleri + Albumin = Kan-beyin engelini aşamaz."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Aç karnına yüksek miktarda etil alkol tüketen kronik bir alkolikte alkolün karaciğerde alkol dehidrojenaz ile metabolize edilmesi sırasında sitozolde NADH/NAD+ oranı aşırı artar. Bu yüksek NADH düzeyi nedeniyle piruvat derhal laktata dönüşürken, glikoneojenezin durmasına yol açan diğer kritik sitozolik indirgenme reaksiyonu aşağıdakilerden hangisidir?",
+  "o": [
+   "Dihidroksiaseton fosfatın gliserol 3-fosfata indirgenmesi",
+   "Oksalasetatın malata indirgenmesi",
+   "Asetoasetatın beta-hidroksibütirata indirgenmesi",
+   "Fumaratın süksinata indirgenmesi",
+   "Glukozun sorbitole indirgenmesi"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Alkol dehidrojenaz reaksiyonu sitozolik NADH'yi aşırı artırır. Yüksek NADH/NAD+ oranı dengeyi piruvattan laktat yönüne ve aynı zamanda oksalasetattan (OAA) malat yönüne kaydırır. Glikoneojenezin ana substratları olan piruvat ve OAA ortamdan çekildiği için glikoneojenez bloke olur ve ağır hipoglisemi gelişir.",
+  "x": {
+   "A": "Gliserol 3-fosfat oluşumu da etkilenebilir ancak glikoneojenezi durduran temel dikarboksilik asit basamağı OAA'nın malata indirgenmesidir.",
+   "C": "Bu reaksiyon mitokondride gerçekleşir ve keton cismi dengesini açıklar; glikoneojenezin sitozolik blokajını doğrudan tanımlamaz.",
+   "D": "Fumarat süksinata indirgenmez; süksinat dehidrojenaz reaksiyonu ters yönde TCA'da işler.",
+   "E": "Glukozun sorbitole indirgenmesi aldoz redüktaz ile olur ve NADPH tüketir, sitozolik NADH birikiminin glikoneojenez substratını tüketme yolu değildir."
+  },
+  "trap": "Alkol hipoglisemisinde iki kritik substrat kapanı vardır: Piruvat -> Laktat ve Oksalasetat -> Malat.",
+  "p": 196,
+  "hl": "sitozolde oksalasetat malata indirgenir",
+  "akilda": "Alkol = Yüksek sitozolik NADH -> Piruvat laktata, OAA malata döner, glikoneojenez çöker."
+ }
+]

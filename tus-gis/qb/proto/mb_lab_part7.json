@@ -1,0 +1,627 @@
+[
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Slayt 2'deki gruplamada Pseudomonas aeruginosa hangi grubun üyesidir?",
+  "o": [
+   "Enterik bakteriler",
+   "Oksidaz-pozitif fermenterler",
+   "Non-fermentatif bakteriler",
+   "Zor üreyen basiller",
+   "Virgül şekilli basiller"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "P. aeruginosa glikozu fermente etmez; slayt 2'deki **non-fermentatif bakteriler** grubundadır (slayt 25).",
+  "x": {
+   "A": "Enterobacteriaceae fermentatiftir.",
+   "B": "Vibrio grubudur.",
+   "D": "Haemophilus grubudur.",
+   "E": "Campylobacter grubudur."
+  },
+  "p": 2,
+  "hl": "Non fermentatif bakteriler",
+  "akilda": "P. aeruginosa = non-fermentatif."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Kanlı agar slayttaki besiyeri sınıflamasında hangi gruba girer?",
+  "o": [
+   "Genel üretici besiyeri",
+   "Seçici besiyeri",
+   "Yüksek düzeyde seçici besiyeri",
+   "Hareket besiyeri",
+   "Kromojenik besiyeri"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 3: **genel üretici besiyerleri kanlı agar ve çikolatamsı agar**dır.",
+  "x": {
+   "B": "EMB ve MacConkey'dir.",
+   "C": "SS, TSİ, sitrat, üre'dir.",
+   "D": "SİM/MİO'dur.",
+   "E": "Ayrı bir besiyeridir (slayt 10)."
+  },
+  "p": 3,
+  "hl": "Seçici besiyerleri",
+  "akilda": "Kanlı agar = genel üretici."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "TSİ agar slayttaki sınıflamada hangi grupta yer alır?",
+  "o": [
+   "Genel üretici besiyerleri",
+   "Seçici besiyerleri",
+   "Zenginleştirici besiyerleri",
+   "Yüksek düzeyde seçici (seçici-ayırt edici) besiyerleri",
+   "Taşıma besiyerleri"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 3: SS, **TSİ**, sitrat ve üre agar yüksek düzeyde seçici (seçici-ayırt edici) besiyerleridir.",
+  "x": {
+   "A": "Kanlı ve çikolatamsı agar.",
+   "B": "EMB ve MacConkey.",
+   "C": "Slaytta böyle bir grup yoktur.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 3,
+  "hl": "Yüksek düzeyde seçici (seçici-ayırt edici) besiyerleri",
+  "akilda": "TSİ = seçici-ayırt edici grup."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "MacConkey agarda safra tuzlarının bulunmasının amacı slayta göre nedir?",
+  "o": [
+   "Laktoz fermentasyonunu göstermek",
+   "Gram pozitif bakteri ve mayaların üremesini engellemek",
+   "H2S'yi göstermek",
+   "Hareketi göstermek",
+   "X faktörü sağlamak"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 4: MacConkey'deki **kristal viyole ve safra tuzları** gram pozitif bakterilerin ve mayaların üremesine izin vermez.",
+  "x": {
+   "A": "Bu indikatörün (nötral kırmızısı) görevidir.",
+   "C": "TSİ'de ferröz sülfatın görevidir.",
+   "D": "SİM/MİO'nun görevidir.",
+   "E": "Slaytla ilgisizdir."
+  },
+  "p": 4,
+  "hl": "Mac Conkey agarın içerisindeki",
+  "akilda": "Safra tuzu + kristal viyole = seçicilik."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "MacConkey/EMB besiyerlerinin slayta göre sağladığı iki bilgi hangisidir?",
+  "o": [
+   "Üre hidrolizi ve hareket",
+   "Oksidaz ve katalaz",
+   "H2S ve gaz",
+   "İndol ve sitrat",
+   "Laktoz fermentasyonu ve E. coli tanımlaması"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Bu besiyerlerinde laktoz fermentasyonu hakkında bilgi edinilir; **bir diğer ayrım ise E. coli tanımlamasıdır** (metalik röfle).",
+  "x": {
+   "A": "Üre ve SİM besiyerleriyle bakılır.",
+   "B": "Ayrı testlerdir.",
+   "C": "TSİ ile bakılır.",
+   "D": "İMVİC testleridir."
+  },
+  "p": 5,
+  "hl": "Bu besiyerlerinde yapılan bir diğer ayrım ise E.coli tanımlamasıdır.",
+  "akilda": "MacConkey/EMB: laktoz + E. coli (röfle)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Enterobacter'in EMB agardaki koloni rengi slayta göre nasıldır?",
+  "o": [
+   "Şeffaf",
+   "Pembe",
+   "Mavi-yeşil pigmentli",
+   "Yeşil-siyah metalik",
+   "Sarı"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Laktoz kullanan Escherichia, Klebsiella, **Enterobacter** EMB'de yeşil-siyah metalik koloni oluşturur.",
+  "x": {
+   "A": "Laktoz negatiflerin görünümüdür.",
+   "B": "MacConkey'deki görünümdür.",
+   "C": "P. aeruginosa'dır.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 5,
+  "hl": "EMB besiyerinde yeşil-siyah metalik renkli koloni",
+  "akilda": "Laktoz (+) EMB'de yeşil-siyah metalik."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Proteus'un MacConkey agardaki koloni görünümü slayta göre nasıldır?",
+  "o": [
+   "Pembe koloni",
+   "Şeffaf koloni",
+   "Yeşil-siyah metalik",
+   "Mukoid pembe",
+   "Mavi-yeşil"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 5: Proteus laktoz kullanmaz ve **şeffaf koloni** oluşturur.",
+  "x": {
+   "A": "Laktoz pozitiflerin görünümüdür.",
+   "C": "EMB'de laktoz pozitiflerin görünümüdür.",
+   "D": "Klebsiella'ya uyar.",
+   "E": "Pseudomonas'a uyar."
+  },
+  "p": 5,
+  "hl": "Laktoz kullanmayanlar ise şeffaf koloni oluştururlar.",
+  "akilda": "Proteus laktoz (-) → şeffaf."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Slaytta EMB'deki metalik röfle görüntüsüyle gösterilen bakteri hangisidir?",
+  "o": [
+   "Klebsiella",
+   "Proteus",
+   "Citrobacter",
+   "Serratia",
+   "E. coli"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 7: **E. coli kanlı ve EMB'de ürer, EMB'de metalik röfle** verir.",
+  "x": {
+   "A": "Mukoid koloni ile gösterilmiştir.",
+   "B": "Swarming ile gösterilmiştir.",
+   "C": "Kromojenik agarda gösterilmiştir.",
+   "D": "Kromojenik agarda gösterilmiştir."
+  },
+  "p": 7,
+  "hl": "E.coli kanlı ve EMB de ürer",
+  "akilda": "Röfle = E. coli."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Slayttaki 'M koloni' kısaltmasının anlamı nedir?",
+  "o": [
+   "Metalik koloni",
+   "Mor koloni",
+   "Mukoid koloni",
+   "Mikro koloni",
+   "Maltoz pozitif koloni"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 8: Klebsiella **mukoid koloni** yapar; koloniler S, R ve M (mukoid) olarak gösterilmiştir.",
+  "x": {
+   "A": "Metalik röfle E. coli'ye ait ayrı özelliktir.",
+   "B": "Slaytta geçmez.",
+   "D": "Slaytta geçmez.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 8,
+  "hl": "M Koloni",
+  "akilda": "M = mukoid (Klebsiella)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Swarming hareketi slaytta hangi besiyerlerinde üreyen bakteri için gösterilmiştir?",
+  "o": [
+   "Kanlı ve EMB agarda üreyen Proteus",
+   "Çikolatamsı agarda üreyen Haemophilus",
+   "Thayer-Martin'de üreyen Neisseria",
+   "Kanlı agarda üreyen Moraxella",
+   "Kromojenik agarda üreyen Citrobacter"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 9: **Proteus, kanlı ve EMB'de ürer; swarming hareketi** gösterir.",
+  "x": {
+   "B": "Satellit fenomeni gösterir.",
+   "C": "Swarming yapmaz.",
+   "D": "Hockey puck gösterir.",
+   "E": "Swarming slaytında yoktur."
+  },
+  "p": 9,
+  "hl": "Swarming hareketi;",
+  "akilda": "Proteus = swarming."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Kromojenik agarın slayttaki örneğinde kaç farklı bakteri grubu ayrı renklerle gösterilmiştir?",
+  "o": [
+   "İki: E. coli ve Klebsiella",
+   "Dört: E. coli, Klebsiella, Proteus, Salmonella",
+   "Bir: yalnızca E. coli",
+   "Beş: tüm enterikler",
+   "Üç: E. coli; Klebsiella-Enterobacter-Serratia; Citrobacter"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 10: Kromojenik agarda **Escherichia coli**, Klebsiella-Enterobacter-Serratia ve Citrobacter gösterilir.",
+  "x": {
+   "A": "Citrobacter da gösterilmiştir.",
+   "B": "Proteus ve Salmonella yoktur.",
+   "C": "Üç grup gösterilmiştir.",
+   "D": "Slaytla uyumsuzdur."
+  },
+  "p": 10,
+  "hl": "Escherichia coli",
+  "akilda": "Kromojenik: 3 grup."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Brucella slayta göre hangi grupta yer alır?",
+  "o": [
+   "Non-fermentatif basiller",
+   "Enterobacterales",
+   "Yavaş üreyen gram negatif bakteriler",
+   "Gram negatif koklar",
+   "HACEK grubu"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: **Brucella**, Bordetella, Legionella, Francisella yavaş üreyen gram negatiflerdir.",
+  "x": {
+   "A": "Acinetobacter, Pseudomonas vb.",
+   "B": "Fermentatif, oksidaz negatif grup.",
+   "D": "Neisseria, Moraxella.",
+   "E": "HACEK ayrı listelenmiştir."
+  },
+  "p": 11,
+  "hl": "Brucella,",
+  "akilda": "Brucella = yavaş üreyen."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "HACEK grubundaki 'A' harfi slayta göre hangi bakteridir?",
+  "o": [
+   "Aggregatibacter",
+   "Acinetobacter",
+   "Aeromonas",
+   "Actinomyces",
+   "Alcaligenes"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: HACEK = Haemophilus, **Aggregatibacter**, Cardiobacterium, Eikenella, Kingella.",
+  "x": {
+   "B": "Non-fermentatiftir, HACEK değildir.",
+   "C": "Slaytta geçmez.",
+   "D": "Gram pozitiftir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 11,
+  "hl": "Aggregatibacter",
+  "akilda": "HACEK'in A'sı = Aggregatibacter."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "HACEK grubundaki 'E' harfi slayta göre hangi bakteridir?",
+  "o": [
+   "Escherichia",
+   "Enterobacter",
+   "Enterococcus",
+   "Eikenella",
+   "Edwardsiella"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: HACEK = Haemophilus, Aggregatibacter, Cardiobacterium, **Eikenella**, Kingella.",
+  "x": {
+   "A": "Enterobacterales üyesidir.",
+   "B": "Enterobacterales üyesidir.",
+   "C": "Gram pozitiftir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 11,
+  "hl": "Eikenella",
+  "akilda": "HACEK'in E'si = Eikenella."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "HACEK grubundaki 'C' harfi slayta göre hangi bakteridir?",
+  "o": [
+   "Citrobacter",
+   "Cardiobacterium",
+   "Campylobacter",
+   "Corynebacterium",
+   "Chlamydia"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: HACEK = Haemophilus, Aggregatibacter, **Cardiobacterium**, Eikenella, Kingella.",
+  "x": {
+   "A": "Enterobacterales üyesidir.",
+   "C": "Virgül şekilli basildir.",
+   "D": "Gram pozitiftir.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 11,
+  "hl": "Cardiobacterium",
+  "akilda": "HACEK'in C'si = Cardiobacterium."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Slayttaki algoritmada gram negatif kok olarak gösterilen iki cins hangileridir?",
+  "o": [
+   "Neisseria ve Moraxella",
+   "Neisseria ve Haemophilus",
+   "Moraxella ve Acinetobacter",
+   "Vibrio ve Neisseria",
+   "Brucella ve Moraxella"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11: Gram (-) kok kolunda **Neisseria spp.** (oksidaz-katalaz +) ve **Moraxella spp.** (DNaz +) vardır.",
+  "x": {
+   "B": "Haemophilus kokobasildir.",
+   "C": "Acinetobacter algoritmada non-fermentatif basildir.",
+   "D": "Vibrio basildir.",
+   "E": "Brucella yavaş üreyen basildir."
+  },
+  "p": 11,
+  "hl": "Gram (-)\nkok",
+  "akilda": "Gram (-) kok: Neisseria, Moraxella."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Lam üzerindeki kurutma kağıdına ayıraç damlatılıp koloninin tahta çubukla sürüldüğü test hangisidir?",
+  "o": [
+   "İndol testi",
+   "VP testi",
+   "Üre testi",
+   "Oksidaz testi",
+   "Sitrat testi"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: **Oksidaz testi**nde lam üzerine kurutma kağıdı konur, ayıraç damlatılır, koloni tahta çubukla sürülür.",
+  "x": {
+   "A": "Tüpte peptonlu su ile yapılır.",
+   "B": "Tüpte glukoz-fosfat broth ile yapılır.",
+   "C": "Tüpte üre besiyeri ile yapılır.",
+   "E": "Tüpte katı sitrat besiyeri ile yapılır."
+  },
+  "p": 12,
+  "hl": "Oksidaz testi",
+  "akilda": "Kurutma kağıdı + tahta çubuk = oksidaz."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Bir izolatın koloni sürüldükten 10 saniye sonra kurutma kağıdında mor renk oluşturması slayta göre neyi gösterir?",
+  "o": [
+   "İndol oluşumunu",
+   "Sitokrom C oksidaz varlığını (oksidaz pozitif)",
+   "Acetoin oluşumunu",
+   "Üreaz varlığını",
+   "Hareketliliği"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 12: **5-30 sn içinde mor renk oluşumu** testin pozitif olduğunu, yani sitokrom C oksidaz bulunduğunu gösterir.",
+  "x": {
+   "A": "Kırmızı halka ile gösterilir.",
+   "C": "VP'de pembe-kırmızı renkle gösterilir.",
+   "D": "Pembe renkle gösterilir.",
+   "E": "Bulanıklıkla gösterilir."
+  },
+  "p": 12,
+  "hl": "5-30 sn içinde mor renk",
+  "akilda": "Mor = oksidaz (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Neisseria spp. gram boyalı preparatta hangi hücrelerle ilişkili olarak görülür?",
+  "o": [
+   "Epitel hücrelerine yapışık zincirler",
+   "Eritrosit içinde",
+   "Makrofaj içinde kümeler",
+   "Yalnızca hücre dışında tek tek",
+   "Polimorf çekirdekli lökositlerin içinde/dışında"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: Gram negatif diplokoklar **polimorf çekirdekli lökositlerin içinde/dışında** görülür.",
+  "x": {
+   "A": "Slaytta geçmez.",
+   "B": "Slaytta geçmez.",
+   "C": "Slaytta geçmez.",
+   "D": "Slaytta 'içinde/dışında' denir."
+  },
+  "p": 13,
+  "hl": "polimorf çekirdekli\nlökositlerin içinde/dışında",
+  "akilda": "Neisseria: PNL içi/dışı."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "N. gonorrhoeae'nın fermente ettiği karbonhidrat slayta göre hangisidir?",
+  "o": [
+   "Glikoz ve maltoz",
+   "Laktoz",
+   "Yalnız glikoz",
+   "Sukroz",
+   "Hiçbiri"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: **N. gonorrhoeae glikozu fermente eder**, N. meningitidis glikoz ve maltozu.",
+  "x": {
+   "A": "N. meningitidis'in özelliğidir.",
+   "B": "Slaytta geçmez.",
+   "D": "Slaytta geçmez.",
+   "E": "Glikozu fermente eder."
+  },
+  "p": 13,
+  "hl": "N. gonorrhoeae glikozu fermente ederken,",
+  "akilda": "Gonokok = yalnız glikoz."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Thayer-Martin besiyeri slayta göre hangi bakteri için özel (selektif) besiyeridir?",
+  "o": [
+   "Haemophilus influenzae",
+   "Neisseria spp.",
+   "Moraxella",
+   "Escherichia coli",
+   "Pseudomonas"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 13: **Neisseria** için özel (selektif) besiyeri Thayer-Martin besiyeridir.",
+  "x": {
+   "A": "Çikolatamsı agarda ürer.",
+   "C": "Kanlı/çikolatamsı aerop ürer.",
+   "D": "EMB/MacConkey'de ürer.",
+   "E": "Slaytta belirtilmemiştir."
+  },
+  "p": 13,
+  "hl": "Thayer-Martin besiyeri",
+  "akilda": "Thayer-Martin = Neisseria."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "'Hockey puck' özelliği ile tanınan bakteri slayttaki hangi morfolojik gruptadır?",
+  "o": [
+   "Gram negatif basil",
+   "Gram negatif kokobasil",
+   "Virgül şekilli basil",
+   "Gram pozitif kok",
+   "Gram negatif kok (diplokok)"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 14: **GRAM NEGATİF KOK — Moraxella spp.**; mikroskopide gram negatif diplokok.",
+  "x": {
+   "A": "Moraxella diplokoktur.",
+   "B": "H. influenzae'ye uyar.",
+   "C": "Campylobacter'e uyar.",
+   "D": "Moraxella gram negatiftir."
+  },
+  "p": 14,
+  "hl": "Moraxella spp.",
+  "akilda": "Moraxella = gram (-) diplokok."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "DNaz testi pozitif sonucu slayttaki hangi bakterinin tanımlanmasında kullanılır?",
+  "o": [
+   "Neisseria",
+   "Klebsiella",
+   "Moraxella",
+   "Proteus",
+   "Haemophilus"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 11 ve 14: **Moraxella oksidaz, katalaz ve DNaz pozitiftir.**",
+  "x": {
+   "A": "Oksidaz-katalaz ile tanımlanır.",
+   "B": "Slaytta DNaz geçmez.",
+   "D": "Slaytta DNaz geçmez.",
+   "E": "X ve V faktörüyle tanımlanır."
+  },
+  "p": 14,
+  "hl": "Oksidaz, katalaz ve DNaz testi pozitiftir.",
+  "akilda": "DNaz (+) = Moraxella."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Enterobacterales ayrımında kullanılan ve slayt 16'da sayılan testlerden hangisi Proteus'u tanımada yararlıdır?",
+  "o": [
+   "Üre hidrolizi",
+   "Oksidaz testi",
+   "X-V faktör testi",
+   "DNaz testi",
+   "Satellit testi"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16: Enterobacterales **üre hidrolizi** ile de ayrılır; slayt 24'e göre Proteus üre pozitiftir.",
+  "x": {
+   "B": "Enterobacterales çoğunlukla oksidaz negatiftir; ayırt etmez.",
+   "C": "Haemophilus içindir.",
+   "D": "Moraxella içindir.",
+   "E": "Haemophilus içindir."
+  },
+  "p": 16,
+  "hl": "Üre hidrolizi",
+  "akilda": "Proteus → üre (+)."
+ },
+ {
+  "deck": "mb_lab",
+  "sec": "practice",
+  "stem": "Slaytta 'Enterobacteriaceae'nın yeni isimlendirmesi' olarak verilen takson hangisidir?",
+  "o": [
+   "Vibrionales",
+   "Pseudomonadales",
+   "Neisseriales",
+   "Enterobacterales",
+   "Pasteurellales"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt 16: **Enterobacterales (Enterobacteriaceae'nın yeni isimlendirmesi).**",
+  "x": {
+   "A": "Slaytta geçmez.",
+   "B": "Slaytta geçmez.",
+   "C": "Slaytta geçmez.",
+   "E": "Slaytta geçmez."
+  },
+  "p": 16,
+  "hl": "ENTEROBACTERİALES(ENTEROBACTERİACEAE’",
+  "akilda": "Yeni ad: Enterobacterales."
+ }
+]

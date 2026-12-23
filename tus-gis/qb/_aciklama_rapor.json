@@ -1,0 +1,2223 @@
+[
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın bölünme zamanı ne kadardır?",
+  "a": "E",
+  "hakem": [
+   "x.B",
+   "x.D"
+  ],
+  "neden": "Slayt metninde Rickettsia'nın bölünme zamanına (9-12 saat veya başka bir süreye) dair hiçbir bilgi geçmemektedir."
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın bölünme zamanı ne kadardır?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia ile Chlamydia'nın hücre içi yaşam AYRIMI nedir?",
+  "a": "A",
+  "hakem": [
+   "x.D"
+  ],
+  "neden": "Slayt metninde Chlamydia hakkında bilgi geçmemektedir; ancak soru Chlamydia ile kıyaslama yapmaktadır (yönergeye göre slaytta geçmeyen bilgi hata sayılmadığı için x.A, x.B, x.C ve x.E hata değildir, ancak x.D seçeneğinde Rickettsia'nın vakuolde yaşadığı söylenmiştir ki slayt metni [s.6 ve s.11] Rick"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia ile Chlamydia'nın hücre içi yaşam AYRIMI nedir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Hangi bilim insanı hangi cinse adını vermiştir?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın sınıflandırmasıyla ilgili hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın boyutları için hangisi doğrudur?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Benekli ateş grubunda Rickettsia'nın kaç türü insanla ilgilidir ve önemli türler hangileridir?",
+  "a": "D",
+  "not": [
+   "kanit_yok",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Kayalık dağlar benekli ateşinde döküntü için hangisi YANLIŞTIR?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Kayalık dağlar benekli ateşi korunmasında hangisi doğrudur?",
+  "a": "D",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "VAKA: Mülteci kampında kalabalık ve kötü hijyen koşullarında yaşayan hastada yüksek ateş, baş-kas ağrısı ve döküntü; vücut biti saptanıyor. En olası etken?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiyal hastalıkların coğrafi dağılımı vektöre göre nasıl değişir?",
+  "a": "D",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiyal hastalıkların epidemiyolojik dağılımını ne belirler ve sonucu nedir?",
+  "a": "E",
+  "not": [
+   "kanit_yok",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın zorunlu hücre içi olmasının nedeni nedir?",
+  "a": "A",
+  "hakem": [
+   "akilda",
+   "why"
+  ],
+  "neden": "Slayt metninde Rickettsia'nın zorunlu hücre içi olmasının nedeni olarak ATP/ADP translokaz enzimi veya metabolik bağımlılıktan bahsedilmemektedir; slaytta sadece sitoplazmada serbest bulundukları, fagozom membranını parçalayıp sitoplazmaya geçmek zorunda oldukları (aksi halde yaşayamayacakları) beli"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia'nın zorunlu hücre içi olmasının nedeni nedir?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Nocardia kültürü ne kadar sürede ürer?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiyozda ısırık yerindeki koyu nekrotik lezyonun adı nedir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "TUS tarzı: ATP/ADP translokaz enzimi hangi bakteride bulunur ve ne sağlar?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. prowazekii'de konak hücreden ATP alınmasını sağlayan enzim hangisidir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiyal üçlü hangi belirtilerden oluşur?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia enfekte hücrenin neresinde çoğalır?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. rickettsii PCR hedefleri arasında hangisi YOKTUR?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsia enfeksiyonlarında belirtilerin spesifik olmaması klinik olarak neye yol açar?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Benekli ateş grubu ile tifüs grubunun hücreden çıkış farkı nedir?",
+  "a": "B",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Brill-Zinsser hastalığı nedir?",
+  "a": "A",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Benekli ateş grubu ile tifüs grubunun AYRIMINDA hangisi doğrudur?",
+  "a": "C",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiyal hastalıklarda belirtiler ne zaman ortaya çıkar?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Riketsiya enfeksiyonuna immün yanıt nasıl gerçekleşir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. rickettsii patogenezinde hangisi doğrudur?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Hangi vektör-etken eşleşmesi YANLIŞTIR?",
+  "a": "A",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Tifüsün vücut biti ile bulaştığını gösteren ve Nobel alan bilim insanı kimdir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. rickettsii tanısında kullanılan serolojik testler hangileridir?",
+  "a": "D",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. rickettsii için PCR'da hedeflenen genler hangileridir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "R. rickettsii serolojik tanısında anlamlı kabul edilen değişiklik nedir?",
+  "a": "B",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "TUS tarzı: Hangi riketsiyal hastalıkta inaktive aşı mevcuttur?",
+  "a": "A",
+  "hakem": [
+   "akilda",
+   "why",
+   "x.A"
+  ],
+  "neden": "Slayt metninde Rickettsia enfeksiyonlarına karşı inaktive aşı olduğuna dair hiçbir bilgi geçmemektedir. Açıklamalarda inaktive aşı olduğundan bahsedilmesi slaytla çelişmektedir."
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "TUS tarzı: Hangi riketsiyal hastalıkta inaktive aşı mevcuttur?",
+  "a": "A",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "akilda"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Çalılık tifüsünün klinik seyri nasıldır?",
+  "a": "B",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Orientia tsutsugamushi enfeksiyonunun tam klinik tablosu nasıldır?",
+  "a": "A",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Çalılık tifüsünde kuluçka süresi nedir?",
+  "a": "B",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Nocardia hangi takım ve ailede yer alır?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Bağışıklığı normal kişide Rhodococcus hangisine yol açmaz?",
+  "a": "A",
+  "not": [
+   "why",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Tifüsün bit aracılığıyla bulaştığını kim göstermiştir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "VAKA: Böbrek nakli sonrası kortikosteroid alan hastada ağrısız bronkopulmoner hastalık ve beyin apsesi gelişiyor; balgamda zayıf aside dirençli, dallanan filamentöz Gram-pozitif çomaklar görülüyor. Tanı?",
+  "a": "E",
+  "not": [
+   "why",
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Nocardia ile Mycobacterium'un ortak ve farklı yönleri nelerdir?",
+  "a": "A",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rhodococcus hangi hastalık grubuyla ilişkilidir?",
+  "a": "C",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Rickettsiaceae ailesinde hangisi YOKTUR?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Nocardia'nın hangi alt takımda yer aldığı doğrudur?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_rickettsia",
+  "stem": "Nocardia hangi sularda da bulunabilir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Chlamydia ile Mycoplasma'nın HÜCRE DUVARI ayrımı nedir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Hangi klamidya türünde inklüzyon glikojen içeriği (iyot ile boyanma) POZİTİFTİR?",
+  "a": "D",
+  "not": [
+   "kanit_zayif",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Sülfonamitlere duyarlılık hangi klamidya türünde vardır?",
+  "a": "B",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidyaların önceleri virüs olarak kabul edilmesine rağmen bakteri sayılmasını sağlayan özelliklerden hangisi slaytta YER ALMAZ?",
+  "a": "E",
+  "not": [
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya hücre duvarı ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidyaların morfolojik özelliği aşağıdakilerden hangisidir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Enfekte ettiği hücrede inklüzyon cisimcikleri oluşturan TEK bakteri olarak slaytta vurgulanan cins hangisidir?",
+  "a": "D",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Trachoma kelimesinin anlamı nedir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidyaların hücre duvarı ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+  "a": "A",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "C. trachomatis biyovarları MOMP'taki antijenik farklılıklara göre kaç serotipe ayrılır?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya ile enfekte hücrede görülen sitoplazmik inklüzyon cisimciği neden oluşur?",
+  "a": "A",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "C. trachomatis zar yapısı şemasında EC periplazmasında gösterilen dış zar ilişkili bileşenlerden hangisi şemada YER ALMAZ?",
+  "a": "B",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "C. trachomatis serotipleri arasında L harfi ile gösterilen (L1, L2, L2a, L3) serotipler hangi biyovara aittir?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya üreme döngüsünde EC verimi enfeksiyondan ne kadar süre sonra maksimuma ulaşır?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya üreme döngüsünde genomun RNA'ya dönüştürüldüğü, proteinlerin sentezlendiği ve DNA'nın çoğaltıldığı form hangisidir?",
+  "a": "A",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Genital bölgesinde ağrısız bir ülser kendiliğinden iyileştikten sonra inguinal bölgede ağrılı, büyüyerek yırtılabilen lenf nodu kitleleri gelişen hastada en olası tanı hangisidir?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "LGV'de oluşan bubonların ilerleyişi ile ilgili slayttaki ifade hangisidir?",
+  "a": "A",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Aşağıdakilerden hangisi klamidyaların enfekte ettiği mukoza epitel bölgeleri arasında slaytta SAYILMAZ?",
+  "a": "C",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya enfeksiyonu sonrası bağışıklık ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "E",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Trahom salgınlarının tipik olarak görüldüğü toplum özelliği hangisidir?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Aşağıdaki klamidya türlerinden hangisi enfekte bireyden solunum yoluyla bulaşır ve cinsel yolla BULAŞMAZ?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "LGV'nin bubon döneminde görülebilen sistemik belirtiler arasında aşağıdakilerden hangisi slaytta SAYILMAZ?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Erkeklerde non-gonokoksik üretrit, post-gonokoksik üretrit ve epididimitin en sık nedeni olarak slaytta vurgulanan etken hangisidir?",
+  "a": "D",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidyaların fago-lizozom birleşmesi ile öldürülebildiği durumlardan hangisi slaytta SAYILMAZ?",
+  "a": "D",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "İnklüzyonlarında glikojen bulunduğu için iyot ile boyanan klamidya türü hangisidir?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Retiküler cisimcik morfolojisi olarak tek, yuvarlak inklüzyon oluşturan klamidya türü hangisidir?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Ayırım tablosuna göre primer olarak hayvan, bazen insan patojeni olan ve birçok biyovarı bulunan klamidya türü hangisidir?",
+  "a": "A",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidyaların enflamasyon sürecinde uyardığı etkili sitokinler aşağıdakilerin hangisinde birlikte verilmiştir?",
+  "a": "B",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "C. trachomatis'in hangi serovarının enfekte monositlerde IL-1 üretimini uyardığı slaytta belirtilmiştir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slayta göre ateşin eşlik ettiği vurgulanan klamidya pnömonisi hangisidir?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slayta göre oküler trahom yaklaşık kaç kişinin körlük veya görme bozukluğundan sorumludur?",
+  "a": "B",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slayta göre ABD'de cinsel temasla bulaşan en yaygın bakteriyel enfeksiyon olarak belirtilen klamidya tablosu hangisidir?",
+  "a": "A",
+  "hakem": [
+   "akilda",
+   "why",
+   "x.A"
+  ],
+  "neden": "Slaytta 'LGV: ABD’de cinsel temasla bulaşan en yaygın bakteri enf.' yazmaktadır, ancak bu ifade tıbben ve slayt metnine göre hatalıdır (LGV değil, genel C. trachomatis genital enfeksiyonları ABD'de en yaygın CYSB bakteriyel enfeksiyonudur, ayrıca LGV nadir bir serovardır)."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slayta göre ABD'de cinsel temasla bulaşan en yaygın bakteriyel enfeksiyon olarak belirtilen klamidya tablosu hangisidir?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "DSÖ'nün 'Küresel Sağlık Sektörü Stratejileri 2022-2030' kapsamında klamidya vakaları için 2030 yılına kadar hedeflediği azalma oranı nedir?",
+  "a": "D",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Psittakoz etkeninin epidemiyolojisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "E",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Cinsel yolla bulaşan enfeksiyonların tanısında kullanılan Seegene GC/CT PCR kiti hangi iki etkeni birlikte araştırır?",
+  "a": "B",
+  "hakem": [
+   "x.C"
+  ],
+  "neden": "Seegene GC/CT kiti yalnızca Chlamydia trachomatis ve Neisseria gonorrhoeae etkenlerini araştırır; Treponema pallidum ve HSV bu kitin kapsamında değildir."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Cinsel yolla bulaşan enfeksiyonların tanısında kullanılan Seegene GC/CT PCR kiti hangi iki etkeni birlikte araştırır?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Klamidya sitolojik incelemesi için slaytta adı geçen hücre kültürleri hangileridir?",
+  "a": "C",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Nükleik asit amplifikasyon testleri (NAAT) ile ilgili slaytta belirtilen özelliklerden hangisi YANLIŞTIR?",
+  "a": "D",
+  "hakem": [
+   "x.D"
+  ],
+  "neden": "Slaytta kültürün 'NAAT’lar ile karşılaştırılınca duyarsız' olduğu belirtilmiştir. Dolayısıyla NAAT, kültüre göre daha az değil, daha çok duyarlıdır; bu nedenle D şıkkındaki 'Kültüre göre daha az duyarlıdır' ifadesi yanlıştır."
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Trahomu önlemenin zor olmasının slayttaki nedeni hangisidir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slayta göre Mycoplasma ve Ureaplasma cinslerinin tür sayıları hangisidir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Mycoplasma'ların en ayırt edici özelliği slayta göre hangisidir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Mycoplasma'ların boyutları slayta göre hangisidir?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Mycoplasma'ları diğer bakterilerden ayıran membran özelliği nedir?",
+  "a": "A",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "M. pneumoniae nasıl bulaşır ve inkübasyonu nasıldır?",
+  "a": "D",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Genital Mycoplasma türlerinin taşıyıcılığı slayta göre nasıldır?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Seksüel inaktif yetişkinlerde genital Mycoplasma insidansı slayta göre nasıldır?",
+  "a": "C",
+  "not": [
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Üremesi için besiyerine ekzojen sterol gereksinimi olan tek prokaryot slayta göre hangisidir?",
+  "a": "B",
+  "not": [
+   "kanit_zayif",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "U. urealyticum slayta göre hangi tablolara yol açar?",
+  "a": "D",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_chlamydia",
+  "stem": "Slaytta Mycoplasma'ları hastalıklarla ilişkilendiren kanıtlar arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "a": "E",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium türlerinin salgıladıkları ekzotoksinlere bağlı gelişen klinik tablolar arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "a": "A",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium türlerinin optimal büyüme sıcaklığı nedir?",
+  "a": "B",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Aşağıdaki Clostridium türlerinden hangisi kapsüllü olmasıyla ayrılır?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens kapsülü hangi öneme sahiptir?",
+  "a": "D",
+  "hakem": [
+   "why"
+  ],
+  "neden": "Slaytta C. perfringens'in kapsüllü olduğu açıkça yazar, ancak açıklama kısmında 'slayt metninde kapsülün varlığı belirtilmekle birlikte, toksin üretimini artırdığına dair bir bilgi bulunmamaktadır' denilerek çelişki yaratılmıştır. Slaytta kapsülün toksin artırıcı etkisi zaten aranmamaktadır; soru kö"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens kapsülü hangi öneme sahiptir?",
+  "a": "D",
+  "not": [
+   "why",
+   "kanit_yok",
+   "akilda",
+   "x_kismi",
+   "SORUN: Verilen doğru cevap (D) slayt metninde geçmemektedir; slaytta sadece kapsüllü olduğu bilgisi yer almaktadır."
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium türleri içinde kapsüllü olan tür hangisidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium türlerinin patojenisite kapasitesinde spor oluşumunun önemi nedir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Spor oluşumunun klostridyal virülans açısından önemi nedir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanospazmin aşağıdaki inhibitör nörotransmitterlerden hangilerinin salınımını düzenleyen proteinleri inaktive eder?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium tetani'de tetanospazmin geni nerede taşınır?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium tetani kanlı agarda nasıl bir hemoliz oluşturur?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium tetani'nin hareket özelliği ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz sonrası iyileşme neye bağlıdır?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanospazmin iyileşme sonrası fonksiyon geri kazanımı neye bağlıdır?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz hastalığı bağışıklık oluşturur mu?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Neonatal tetanozda mortalite oranı nedir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Generalize tetanozda kardiyak aritmi hangi dönemde görülür?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Generalize tetanozda kardiyak aritmi hangi dönemde görülür?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Lokalize tetanozun generalize tetanoza dönüşme riski var mıdır?",
+  "a": "B",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Primer enfeksiyonun baş kısmında ve özellikle kulaklarda görüldüğü, yüz felcine neden olan ve prognozu zayıf olan tetanoz formu aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Neonatal tetanozda generalize tetanozdan önce görülen ilk bulgular aşağıdakilerden hangisidir?",
+  "a": "A",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Neonatal tetanozda primer enfeksiyon nereden başlar?",
+  "a": "C",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Lokalize tetanozun prognozu nasıldır?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Sefalik tetanozun özellikleri için hangisi doğrudur?",
+  "a": "C",
+  "not": [
+   "kanit_yok",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz kültüründe terminal sporların gözlenmesi ne düşündürür?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz tedavisinde kullanılan antibiyotik aşağıdakilerden hangisidir?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoza karşı erişkinlerde rapel (hatırlatma) doz hangi aralıkla uygulanır (travma öyküsü yoksa)?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz tedavisinde kasılmalar başladığında uygulanan immünizasyon şekli aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Yenidoğan tetanozunu azaltmada etkili olan koruyucu uygulama aşağıdakilerden hangisidir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens'in en iyi ürediği besiyeri aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens'in sütü pıhtılaştırma özelliğinin adı nedir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens kapsülünün önemi nedir?",
+  "a": "B",
+  "not": [
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Kanlı agarda çift hemoliz zonu yapması ile karakterize en olası Clostridium türü aşağıdakilerden hangisidir?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Tetanoz için dünyadaki mortalite oranı yaklaşık nedir?",
+  "a": "C",
+  "not": [
+   "why",
+   "kanit_yok",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens kültüründe Nagler reaksiyonu ne anlamına gelir?",
+  "a": "C",
+  "hakem": [
+   "x.C"
+  ],
+  "neden": "Slaytta 'Yumurta sarısı agarındaki lesitini parçalayarak çözünmeyen digliseritlere ve fosforilkoline dönüştürür' yazar; açıklamada 'peynirli agar' denmesi tıbben ve slaytla çelişmektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens kültüründe Nagler reaksiyonu ne anlamına gelir?",
+  "a": "C",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens alfa toksinini tespit etmek için kullanılan test hangisidir?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens alfa toksini hangi klinik tablonun başlıca nedenidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Alfa toksin hangi klinik etkilere yol açar?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens delta toksininin primer hedefi nedir?",
+  "a": "C",
+  "hakem": [
+   "DOĞRU",
+   "KÖK",
+   "akilda",
+   "why"
+  ],
+  "neden": "Slaytlarda 'delta toksin' adında bir toksin geçmemektedir. Slaytlarda alfa, beta, epsilon, iota ve enterotoksin tanımlanmıştır; ayrıca trombosit yıkımının alfa toksin tarafından yapıldığı belirtilmektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens delta toksininin primer hedefi nedir?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens virülansına katkıda bulunan enzimler için hangisi doğrudur?",
+  "a": "A",
+  "hakem": [
+   "DOĞRU",
+   "KÖK",
+   "akilda",
+   "why",
+   "x.A",
+   "x.B",
+   "x.C",
+   "x.D",
+   "x.E"
+  ],
+  "neden": "Slayt metninde hiyaluronidaz, kollajenaz ve nöraminidaz enzimlerinden hiç bahsedilmemektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens virülansına katkıda bulunan enzimler için hangisi doğrudur?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens enterotoksinine karşı oluşan antikorlar ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. perfringens enterotoksini hangi bağırsak bölümüne bağlanır?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens enterotoksini ince bağırsağın hangi bölümlerinin epitel membran reseptörlerine bağlanır?",
+  "a": "C",
+  "hakem": [
+   "x.C"
+  ],
+  "neden": "Açıklamada 'İyileşme, yeni aksonal uçların oluşumuna bağlı değildir (bu tetanoz için geçerlidir).' denmektedir ancak slaytta tetanoz için 'İyileşme, yeni aksonal uçların oluşup oluşmamasına bağlı.' yazmaktadır; yani bu ifade enterotoksin ile ilgili değil tetanoz ile ilgilidir ve yanlıştır."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens'in perine ve perianal bölgede gelişen fasiitine verilen özel ad aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "İleri gazlı gangrende hızla ilerleyen kas nekrozunu takip eden ölümcül sistemik bulgular arasında aşağıdakilerden hangisi yer alır?",
+  "a": "E",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Gazlı gangrende doku gazının kaynağı nedir?",
+  "a": "B",
+  "hakem": [
+   "akilda",
+   "why"
+  ],
+  "neden": "Slaytta 'Cansız nekrotik dokudaki gaz, hızla bölünen bakterinin metabolik aktivitesinden kaynaklanır' yazar. Açıklamalar ise 'karbonhidratları fermente ederek' demektedir, ancak slayt metninde karbonhidrat fermentasyonu ile gaz üretildiği bilgisi bu soru için geçmemektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Gazlı gangrende doku gazının kaynağı nedir?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Klostridyal gazlı gangrenin en sık görülen giriş yolu nedir?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Klostridyal gaz gangreninde doku gazı krepitasyonu klinisyene ne düşündürür?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens tip A enterotoksini ayrıca aşağıdaki tablolardan hangisine neden olur?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens'in şiddetli yumuşak doku enfeksiyonlarının tedavisinde önerilen antibiyotik kombinasyonu aşağıdakilerden hangisidir?",
+  "a": "E",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens besin zehirlenmesinin tedavisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens yumuşak doku enfeksiyonlarında cerrahi dışı tedaviye ek olarak faydalı bulunan yöntem aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Nekrotizan enterit (pig-bel) ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "D",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens tanısında aşağıdaki biyokimyasal test sonuçlarından hangisi doğrudur?",
+  "a": "A",
+  "hakem": [
+   "akilda",
+   "why",
+   "x.A"
+  ],
+  "neden": "Clostridium perfringens tıbben indol negatiftir; slaytta ve açıklamalarda hatalı olarak pozitif belirtilmiştir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens tanısında aşağıdaki biyokimyasal test sonuçlarından hangisi doğrudur?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium perfringens gıda zehirlenmesinin önlenmesinde pişmiş gıdaların 74°C'ye kadar tekrar ısıtılması neyi sağlar?",
+  "a": "E",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Botulismustan sonra kayıp fonksiyonların geri kazanılması neye bağlıdır?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Kozmetik amaçlı kullanılan botulinum toksini (botoks) kırışıklıkları nasıl tedavi eder?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium botulinum'un üredigi pH aralığı hangisidir?",
+  "a": "B",
+  "hakem": [
+   "akilda",
+   "why",
+   "x.A",
+   "x.C",
+   "x.D"
+  ],
+  "neden": "Slayt metninde C. botulinum için pH aralığına dair hiçbir bilgi geçmemektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium botulinum'un üredigi pH aralığı hangisidir?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Yara botulismusu ile gıda kaynaklı botulismusu ayıran özellik aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "İyatrojenik botulismus hangi durumda ortaya çıkar?",
+  "a": "D",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Yara botulizminin klinik özellikleri nelerdir?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "İnhalasyon botulizmusu neden özel önem taşır?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "İyatrojenik botulizmus ne zaman görülür?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium botulinum sporları ve toksini ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "E",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridium botulinum enfeksiyonunun tedavisinde serbest dolaşan toksinleri bağlamak için kullanılan ajan aşağıdakilerden hangisidir?",
+  "a": "E",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Botulizm tedavisinde Gİ kanaldan mikroorganizmanın eliminasyonu için kullanılabilen uygulama aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides (Clostridium) difficile'nin ürettiği enterotoksin (toksin A) ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "E",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile Toksin A nötrüfillere nasıl etki eder?",
+  "a": "B",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "İnfant botulismusundan korunmak için aşağıdakilerden hangisi önerilir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile Toksin B'nin hücresel mekanizması nedir?",
+  "a": "B",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile enfeksiyonu riskini artıran antibiyotikler arasında aşağıdakilerden hangileri sayılır?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'nin sağlıklı bireylerde bağırsakta kolonizasyon oranı ve enfeksiyon kaynağı ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "why",
+   "kanit_yok",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile sağlıklı bireylerin bağırsağında ne sıklıkla kolonize olur?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Pseudomembranöz kolitte kolonoskopide ne görülür?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Pseudomembranöz kolitte semptomlar nelerdir?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile enfeksiyonunun laboratuvar tanısında aşağıdakilerden hangisi kullanılır?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'nin üretildiği, UV altında floresan veren besiyeri aşağıdakilerden hangisidir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'ye bağlı akut diyare, antibiyotik tedavisinin başlangıcından ne kadar sonra gelişir?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'nin neden olduğu, kolonoskopide bütünlüğü bozulmamış kolon üzerinde beyazımsı plaklarla (pseudomembran) seyreden ciddi tablo aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Bebek ve küçük çocuklarda Clostridioides difficile'nin polimikrobiyal enfeksiyon gelişiminde hangi ek etkenin rolü düşünülür?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile enfeksiyonunun kaynakları nelerdir?",
+  "a": "C",
+  "not": [
+   "why",
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'nin bağırsaktaki büyümesini baskılayan kommensal bakterilerin mekanizması aşağıdakilerden hangisidir?",
+  "a": "E",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile konak hücrelerine nasıl girer?",
+  "a": "E",
+  "hakem": [
+   "x.A",
+   "x.B",
+   "x.C",
+   "x.D",
+   "x.E"
+  ],
+  "neden": "Slaytta [s.55] C. difficile'nin endositoz ile konak hücrelerine girdiği açıkça yazmaktadır. E şıkkı doğru olsa da, x.A, x.B, x.C ve x.D şıklarındaki açıklamalar slayttaki 'endositoz' bilgisiyle çelişmemekte, aksine slaytta yer almayan ek bilgileri içermektedir."
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile konak hücrelerine nasıl girer?",
+  "a": "E",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Mikrobiyota C. difficile enfeksiyonuna nasıl direnç sağlar?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile hastane enfeksiyonu odasının dezenfeksiyonu nasıl yapılır?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "C. difficile hastane enfeksiyonu odasının dezenfeksiyonu hangi ajan ile yapılır?",
+  "a": "B",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Travmatik olmayan miyonekrozun önemli bir etkeni olan ve gizli kolon kanseri, akut lösemi veya diyabeti olan hastalarda sık görülen Clostridium türü aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "kanit_yok",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile enfeksiyonunun tedavisinde kullanılan antibiyotikler aşağıdakilerden hangisidir?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile tedavisinde toksini bağlayarak etkili olan ajan ve destekleyici yaklaşım aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile enfeksiyonunda relapsların sık görülmesinin nedeni aşağıdakilerden hangisidir?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile ile kontamine hastane odasının temizliğinde önerilen dezenfektan aşağıdakilerden hangisidir?",
+  "a": "C",
+  "not": [
+   "akilda"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_sporlu",
+  "stem": "Clostridioides difficile'de aynı antibiyotikle ikinci kez tedavi ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "a": "B",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Neisseria türlerinin enzim profili ile ilgili slayttaki bilgi aşağıdakilerden hangisidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Neisseria cinsi bakterilerin klasik mikroskobik görünümü aşağıdakilerden hangisidir?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Neisseria türleri arasında oda ısısında da üreyebilen grup aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokok türlerinin çoğunun üreme için gereksinim duyduğu maddeler slayta göre hangileridir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slaytta N. meningitidis'in yapabildiği tablolar arasında aşağıdakilerden hangisi sayılmıştır?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Neisseria'nın dış ortam koşullarına duyarlılığı ile ilgili slaytta sayılan etkenler arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Neisseria cinsinde patojen ve nonpatojen türlerin ayrımında slayta göre kullanılabilecek pratik bir özellik hangisidir?",
+  "a": "C",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Bir laboratuvarda üretral akıntı örneği 4 °C'de bir gün bekletilip ekilmiş ve üreme olmamıştır. Slayta göre en olası açıklama nedir?",
+  "a": "A",
+  "not": [
+   "kanit_yok"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "N. gonorrhoeae'nın morfoloji ve boyanma özellikleri ile ilgili aşağıdakilerden hangisi YANLIŞTIR?",
+  "a": "E",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-3.1-flash-lite"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slayttaki fermentasyon tablosuna göre N. meningitidis hangi şekerleri fermente eder?",
+  "a": "B",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slayttaki fermentasyon tablosuna göre N. gonorrhoeae için doğru ifade hangisidir?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Glukoz ve maltozu fermente eden, oksidaz pozitif Gram negatif diplokok izole edilen bir hastada en olası etken hangisidir?",
+  "a": "A",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Oksidaz pozitif, Gram negatif diplokok üreyen bir kültürde laktoz pozitifliği saptanmıştır. Slayttaki fermentasyon tablosu ışığında bu izolat için en uygun yorum hangisidir?",
+  "a": "C",
+  "not": [
+   "kanit_zayif"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slaytta N. gonorrhoeae kültürü için uygun örnekler arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "a": "E",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokok kültürü için alınan örnekte kan da örnek olarak kullanılabilir mi ve neden önemlidir?",
+  "a": "B",
+  "not": [
+   "why"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slayta göre \"Modifiye Thayer Martin agar\" ile ilgili doğru ifade hangisidir?",
+  "a": "A",
+  "hakem": [
+   "x.B"
+  ],
+  "neden": "Modifiye Thayer Martin agar sadece meningokok taşıyıcılığında değil, slaytta da belirtildiği üzere esas olarak N. gonorrhoeae kültüründe kullanılır."
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slayta göre \"Modifiye Thayer Martin agar\" ile ilgili doğru ifade hangisidir?",
+  "a": "A",
+  "not": [
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "N. gonorrhoeae'nın doğal konağı slayta göre hangisidir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slayta göre gonore, cinsel temasla bulaşan hastalıklar arasında kaçıncı sıklıktadır?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slaytta gonokok örnekleri için adı geçen taşıma besiyerleri hangileridir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokok kültüründe kullanılan NON SELEKTİF besiyeri slayta göre hangisidir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slaytta gonokok için sayılan selektif besiyerleri arasında aşağıdakilerden hangisi YER ALMAZ?",
+  "a": "E",
+  "not": [
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokokta kapsül bulunmamasının slaytta vurgulanan sonucu aşağıdakilerden hangisidir?",
+  "a": "B",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokok tanısında Gram preparatının yeri slayta göre nasıl tanımlanmıştır?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Slaytta gonorenin erkeklerdeki tipik görünümü olarak gösterilen bulgu hangisidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "CDC, direncin yaygın olduğu bölgelerde gonore tedavisinde hangi antibiyotik grubunu önermemektedir?",
+  "a": "C",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonore ampirik tedavisinde slayta göre önerilen antibiyotik hangisidir?",
+  "a": "A",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonore ile birlikte Chlamydia enfeksiyonu da varsa slayta göre tek doz olarak hangi ilaç kullanılmalıdır?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda",
+   "x"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokokta Opa proteininin slaytta belirtilen rolü hangisidir?",
+  "a": "C",
+  "not": [
+   "akilda",
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Gonokokta plazmidlerin slaytta belirtilen işlevi hangisidir?",
+  "a": "D",
+  "not": [
+   "why",
+   "akilda"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "N. meningitidis kolonilerinin gonokok kolonilerinden slaytta belirtilen farkı hangisidir?",
+  "a": "D",
+  "hakem": [
+   "x.C"
+  ],
+  "neden": "Meningokoklar kapsüllü oldukları için mukoid koloni oluştururlar; mukoid özellik barındırmaz ifadesi tıbben yanlıştır."
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "N. meningitidis kolonilerinin gonokok kolonilerinden slaytta belirtilen farkı hangisidir?",
+  "a": "D",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "N. meningitidis'in piluslarının slaytta belirtilen işlevi hangisidir?",
+  "a": "A",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Meningokok kolonileri slayta göre kaç saatlik inkübasyondan sonra ve hangi çapta görülür?",
+  "a": "C",
+  "not": [
+   "x_kismi"
+  ],
+  "model": "gemini-flash-lite-latest"
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Aşağıdakilerden hangisi N. gonorrhoeae'da slayta göre BULUNMAZ?",
+  "a": "B",
+  "hakem": [
+   "why"
+  ],
+  "neden": "why alanında doğru cevabın kapsül (E seçeneği) olduğu belirtilmiş ancak sorunun DOĞRU alanı B olarak verilmiştir, bu durum verilen doğru cevapla çelişmektedir."
+ },
+ {
+  "deck": "mb_neisseria",
+  "stem": "Aşağıdakilerden hangisi N. gonorrhoeae'da slayta göre BULUNMAZ?",
+  "a": "B",
+  "not": [
+   "why",
+   "kanit_zayif",
+   "x_kismi"
+  ],
+  "model": "gemini-3.5-flash-lite"
+ }
+]

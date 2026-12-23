@@ -1,0 +1,689 @@
+[
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Anaerobik enfeksiyonlara predispozan faktör olarak sayılan uzun süreli antibiyotik tedavisinde slaytta verilen ilaçlardan biri hangisidir?",
+  "o": [
+   "Metronidazol",
+   "Karbapenemler",
+   "Klindamisin",
+   "Penisilin",
+   "Aminoglikozitler"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Predispozan uzun süreli antibiyotikler: **aminoglikozitler, trimetoprim/sulfametoksazol, 1. kuşak kinolonlar**.",
+  "x": {
+   "A": "Metronidazol anaeroplara en iyi etkili ilaçlardandır.",
+   "B": "Karbapenemler anaerop tedavisinde kullanılır.",
+   "C": "Klindamisin slaytta Bacteroides direnci ile anılır.",
+   "D": "Penisilin Actinomyces için seçkin ilaçtır."
+  },
+  "p": 10,
+  "hl": "Uzun süreli antibiyotik tedavisi",
+  "akilda": "Predispozan uzun süreli antibiyotikler: aminoglikozitler, trimetoprim/sulfametoksazol, 1.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Uzun süreli kullanımı anaerobik enfeksiyon riskini artıran antibiyotikler arasında slaytta sayılan kombinasyon hangisidir?",
+  "o": [
+   "Amoksisilin/klavulanat",
+   "Piperasilin/tazobaktam",
+   "Ampisilin/sulbaktam",
+   "Trimetoprim/sulfametoksazol",
+   "İmipenem/silastatin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Predispozan antibiyotikler: aminoglikozitler, **trimetoprim/sulfametoksazol** ve 1. kuşak kinolonlar.",
+  "x": {
+   "A": "Beta-laktam/inhibitör; slaytta anaeroplara etkili ilaçlar arasındadır.",
+   "B": "Beta-laktam/inhibitör kombinasyonu predispozan olarak sayılmamıştır.",
+   "C": "Beta-laktam/inhibitör kombinasyonu predispozan olarak sayılmamıştır.",
+   "E": "Karbapenemler anaeroplara iyi etkilidir."
+  },
+  "p": 10,
+  "hl": "Trimetoprim / sulfametoksazol",
+  "akilda": "Predispozan antibiyotikler: aminoglikozitler, trimetoprim/sulfametoksazol ve 1.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Anaerobik bakteri enfeksiyonlarında tedavinin 1. aşamasında genel kural aşağıdakilerden hangisidir?",
+  "o": [
+   "Kültür almadan dar spektrumlu antibiyotik başlanması",
+   "Yalnızca aerobik kültür gönderilmesi",
+   "Apsenin boşaltılması ve aerobik ile anaerobik kültüre gönderilmesi",
+   "Apseye dokunmadan izlem",
+   "Yalnızca antitoksin uygulanması"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Aşama 1: **apsenin boşaltılması, aerobik ve anaerobik kültüre gönderilmesi**.",
+  "x": {
+   "A": "Önce örnek alınır; ampirik tedavi sonra ve geniş spektrumludur.",
+   "B": "Hem aerobik hem anaerobik kültür gönderilir.",
+   "D": "Genel kural apsenin boşaltılmasıdır.",
+   "E": "Slaytta antitoksin önerilmez."
+  },
+  "p": 11,
+  "hl": "Genel kural apsenin boşaltılması, aerobik ve anaerobik kültüre",
+  "akilda": "Aşama 1: apsenin boşaltılması, aerobik ve anaerobik kültüre gönderilmesi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Anaerobik enfeksiyonlarda neden genellikle hem aerop hem anaerop etkili geniş spektrumlu tedavi seçilir?",
+  "o": [
+   "Çoğu enfeksiyon polimikrobiktir",
+   "Anaeroplar tüm antibiyotiklere dirençlidir",
+   "Kültür hiçbir zaman pozitif olmaz",
+   "Enfeksiyonlar daima ekzojendir",
+   "Anaeroplar yalnız aeroplarla bulaşır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Çoğu enfeksiyon polimikrobiktir**, bu nedenle aerop ve anaerop etkili geniş spektrumlu tedavi seçilir.",
+  "x": {
+   "B": "Slayt böyle bir genelleme yapmaz.",
+   "C": "Kültür yapılabilir; yedi günde üreme yoksa negatif kabul edilir.",
+   "D": "Genellikle endojendir.",
+   "E": "Slaytta böyle bir bulaş tanımlanmaz."
+  },
+  "p": 11,
+  "hl": "Çoğu enfeksiyon polimikrobiktir, bu nedenle aerop ve anaerop",
+  "akilda": "Çoğu enfeksiyon polimikrobiktir, bu nedenle aerop ve anaerop etkili geniş spektrumlu tedavi seçilir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Anaerobik enfeksiyon tedavisinin 2. aşaması için aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "Örnek almadan önce antibiyotik başlanmalıdır",
+   "Ampirik tedavi yalnız aerop etkili olmalıdır",
+   "Tek etkenli enfeksiyonda da daima geniş spektrum zorunludur",
+   "Uygun örnek alımından sonra anaerobik etkili ampirik antibiyotik başlanır; tek etkenli enfeksiyonda spesifik tedavi uygulanır",
+   "Antibiyotik verilmez, yalnız drenaj yapılır"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Aşama 2: **uygun örnek alımından sonra** anaerobik etkili ampirik tedavi; **tek etkenli enf.larda spesifik tedavi**.",
+  "x": {
+   "A": "Örnek alımı önce yapılır.",
+   "B": "Ampirik tedavi anaerobik etkili olmalıdır.",
+   "C": "Tek etkenli enf.da spesifik tedavi uygulanır.",
+   "E": "Antibiyotik tedavisi uygulanmalıdır."
+  },
+  "p": 11,
+  "hl": "Tek etkenli enf.larda spesifik tedavi uygulanır",
+  "akilda": "Aşama 2: uygun örnek alımından sonra anaerobik etkili ampirik tedavi; tek etkenli enf.larda spesifik tedavi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Geleneksel antibiyotiklere yanıt vermeyen veya tuhaf görünümlü bir anaerobik enfeksiyonla karşılaşan sağlık hizmeti sağlayıcısı ne yapmalıdır?",
+  "o": [
+   "Bir bulaşıcı hastalık uzmanına danışmalıdır",
+   "Antibiyotiği kesip izlemelidir",
+   "Yalnızca eczacıya bildirmelidir",
+   "Hastayı taburcu etmelidir",
+   "Yalnızca aerobik kültür istemelidir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Yanıt vermeyen/tuhaf görünümlü enf.da **mutlaka bir bulaşıcı hastalık uzmanına danışılmalıdır**.",
+  "x": {
+   "B": "Slayt bunu önermez.",
+   "C": "Eczacı ilaç izleminde görevlidir; danışma uzmanadır.",
+   "D": "Slayt bunu önermez.",
+   "E": "Aerobik ve anaerobik kültür birlikte gönderilir."
+  },
+  "p": 12,
+  "hl": "hastalık uzmanına danışması gerekir",
+  "akilda": "Yanıt vermeyen/tuhaf görünümlü enf.da mutlaka bir bulaşıcı hastalık uzmanına danışılmalıdır.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part1.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aktinomikoz tedavisinde seçkin ilaç hangisidir?",
+  "o": [
+   "Metronidazol",
+   "Vankomisin",
+   "Penisilin",
+   "Aminoglikozit",
+   "Flukonazol"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Aktinomikozda **seçkin ilaç penisilin**dir; ayrıca diğer beta laktamlar, makrolidler, tetrasiklin ve kloramfenikol etkilidir.",
+  "x": {
+   "A": "Slaytta seçkin ilaç penisilindir.",
+   "B": "Vankomisin seçkin değildir.",
+   "D": "Aminoglikozitler predispozan grupta anılır.",
+   "E": "Antifungaldir; Actinomyces mantar değildir."
+  },
+  "p": 26,
+  "hl": "Seçkin ilaç penisilin",
+  "akilda": "Aktinomikozda seçkin ilaç penisilindir; ayrıca diğer beta laktamlar, makrolidler, tetrasiklin ve kloramfenikol etkilidir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part2.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aktinomikozda penisilin dışında etkili olan ilaçlar arasında slaytta sayılmayan hangisidir?",
+  "o": [
+   "Aminoglikozitler",
+   "Diğer beta laktamlar",
+   "Makrolidler",
+   "Tetrasiklin",
+   "Kloramfenikol"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Penisilin dışında **diğer beta laktamlar, makrolidler, tetrasiklin ve kloramfenikol** etkilidir.",
+  "x": {
+   "B": "Etkili ilaçlar arasında sayılmıştır.",
+   "C": "Etkili ilaçlar arasında sayılmıştır.",
+   "D": "Etkili ilaçlar arasında sayılmıştır.",
+   "E": "Etkili ilaçlar arasında sayılmıştır."
+  },
+  "p": 26,
+  "hl": "Diğer beta laktamlar,",
+  "akilda": "Penisilin dışında diğer beta laktamlar, makrolidler, tetrasiklin ve kloramfenikol etkilidir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part2.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Mobiluncus'un antibiyotik duyarlılığı için slaytta ne belirtilmiştir?",
+  "o": [
+   "Vankomisin, klindamisin, eritromisin ve ampisiline duyarlı, kolistine dirençlidir",
+   "Vankomisine dirençli, kolistine duyarlıdır",
+   "Tüm beta laktamlara dirençlidir",
+   "Yalnız metronidazole duyarlıdır",
+   "Hiçbir antibiyotiğe duyarlı değildir"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Mobiluncus **vankomisin, klindamisin, eritromisin ve ampisiline duyarlı, kolistine dirençlidir**.",
+  "x": {
+   "B": "Vankomisine duyarlı, kolistine dirençlidir.",
+   "C": "Ampisiline duyarlıdır.",
+   "D": "Birden çok ilaca duyarlıdır.",
+   "E": "Duyarlı olduğu ilaçlar sayılmıştır."
+  },
+  "p": 33,
+  "hl": "Vankomisin, klindamisin, eritromisin ve ampisiline duyarlı",
+  "akilda": "Mobiluncus vankomisin, klindamisin, eritromisin ve ampisiline duyarlı, kolistine dirençlidir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part2.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Slayt 40'a göre Fusobacterium'un penisiline duyarlılığı nasıldır?",
+  "o": [
+   "Penisiline dirençlidir",
+   "Yalnız vankomisine duyarlıdır",
+   "Tüm beta laktamlara dirençlidir",
+   "Penisiline duyarlıdır",
+   "Yalnız metronidazole dirençlidir"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: Fusobacterium **Penisiline duyarlıdır**.",
+  "x": {
+   "A": "Slaytta Fusobacterium penisiline duyarlıdır.",
+   "B": "Slaytta penisiline duyarlı verilir.",
+   "C": "Slaytta penisiline duyarlı olduğu belirtilir.",
+   "E": "Slaytta penisiline duyarlılık vurgulanır."
+  },
+  "trap": "B. fragilis penisiline dirençli; Fusobacterium duyarlı.",
+  "p": 40,
+  "hl": "Penisiline duyarlıdır",
+  "akilda": "Fusobacterium: penisiline duyarlı.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part3.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Slayt 49'a göre Gram negatif anaerop çomaklara en iyi etki eden tedaviler hangileridir?",
+  "o": [
+   "Yalnız penisilin",
+   "Beta-laktam/beta-laktamaz inhibitörü, metronidazol ve karbapenemler",
+   "Aminoglikozid monoterapisi",
+   "1. kuşak sefalosporin",
+   "Vankomisin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: GN anaerop çomaklara **en iyi etki β-laktam- β-laktamaz inhibitörleri, metronidazol ve karbapenemler**.",
+  "x": {
+   "A": "Slaytta beta-laktamaz üretenlerde penisiline direnç vardır.",
+   "C": "Slaytta en iyi etki metronidazol/karbapenemlerdir.",
+   "D": "Slaytta sefalosporinlere sıklıkla direnç belirtilir.",
+   "E": "Vankomisin Gram pozitiflere etkilidir; slaytta önerilmez."
+  },
+  "p": 49,
+  "hl": "en iyi etki β-laktam- β-laktamaz inhibitörleri, metronidazol ve karbapenemler",
+  "akilda": "GN anaerop tedavi: BL/BLİ, metronidazol, karbapenem.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part3.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Slayt 49'a göre anaerop sporsuz basil enfeksiyonlarında tedavi yaklaşımı nasıldır?",
+  "o": [
+   "Yalnız antibiyotik, cerrahi gereksiz",
+   "Yalnız cerrahi, antibiyotik gereksiz",
+   "Antibiyotik tedavisi ve cerrahi girişim birlikte",
+   "Tedavi gerekmez, kendiliğinden geçer",
+   "Yalnız destek tedavisi"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: **Antibiyotik tedavisi ve cerrahi girişim birlikte uygulanır**.",
+  "x": {
+   "A": "Slaytta antibiyotik ve cerrahi birlikte uygulanır.",
+   "B": "Slaytta ikisi birlikte uygulanır.",
+   "D": "Slaytta antibiyotik ve cerrahi gerektiği belirtilir.",
+   "E": "Slaytta antibiyotik + cerrahi birlikte verilir."
+  },
+  "p": 49,
+  "hl": "Antibiyotik tedavisi ve cerrahi girişim birlikte uygulanır",
+  "akilda": "Anaerop basil tedavi: antibiyotik + cerrahi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part3.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Slayt 49'a göre Bacteroides'te hangi antibiyotiğe plazmid aracılı direnç artmıştır?",
+  "o": [
+   "Metronidazol",
+   "Karbapenem",
+   "Vankomisin",
+   "Klindamisin",
+   "Penisilin G"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt: **Bacteroides'te plazmid aracılı klindamisin direnci artmıştır**.",
+  "x": {
+   "A": "-",
+   "B": "-",
+   "C": "-",
+   "E": "-"
+  },
+  "p": 49,
+  "hl": "Bacteroides'te plazmid aracılı klindamisin direnci artmıştır",
+  "akilda": "Bacteroides: artan klindamisin direnci (plazmid).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part3.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Slayt 62'ye göre anaeropların geleneksel identifikasyonunda hangi antibiyotik disk duyarlılıkları kullanılır?",
+  "o": [
+   "Vankomisin, kanamisin, kolistin",
+   "Penisilin, eritromisin, tetrasiklin",
+   "İzoniazid, rifampin",
+   "Metronidazol, karbapenem",
+   "Sefazolin, seftriakson"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Slayt geleneksel yöntemler: **Vankomisin, kanamisin, kolistin duyarlılıkları**.",
+  "x": {
+   "B": "-",
+   "C": "-",
+   "D": "-",
+   "E": "-"
+  },
+  "p": 62,
+  "hl": "Vankomisin, kanamisin, kolistin duyarlılıkları",
+  "akilda": "Anaerop geleneksel tanı: vankomisin/kanamisin/kolistin diskleri.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part4.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Aktinomikozda seçkin (birinci tercih) tedavi ilacı hangisidir?",
+  "o": [
+   "A) Metronidazol",
+   "B) Klindamisin",
+   "C) Penisilin",
+   "D) Vankomisin",
+   "E) Tetrasiklin"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Aktinomikozda seçkin ilaç penisilindir.** Ayrıca diğer beta laktamlar, makrolidler, tetrasiklin ve kloramfenikol de etkilidir.",
+  "x": {
+   "A": "Metronidazol anaerop gram-negatif basiller için kullanılır.",
+   "B": "Klindamisin direnci Bacteroides'te sorun olsa da aktinomikozda seçkin değildir.",
+   "D": "Vankomisin gram-pozitif bakteriler için kullanılır ama seçkin değildir.",
+   "E": "Tetrasiklin alternatif ilaçlar arasındadır, seçkin değildir."
+  },
+  "trap": "Aktinomikoz için seçkin tedavinin diğer anaerop tedavisinden farklı olduğu gözden kaçar.",
+  "p": 26,
+  "hl": "Seçkin ilaç penisilin",
+  "akilda": "aktinomikoz seçkin=penisilin",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part5.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "full",
+  "stem": "Gram-negatif anaerop çomaklara en iyi etki eden antibiyotik grupları hangileridir?",
+  "o": [
+   "A) Aminoglikozitler ve kinolonlar",
+   "B) Beta-laktam/beta-laktamaz inhibitörleri, metronidazol ve karbapenemler",
+   "C) Penisilin ve birinci kuşak sefalosporinler",
+   "D) Makrolidler ve tetrasiklin",
+   "E) Vankomisin ve klindamisin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Gram-negatif anaerop çomaklara en iyi etki beta-laktam/beta-laktamaz inhibitörleri, metronidazol ve karbapenemlerdir.** B.fragilis ve birçok Prevotella beta-laktamaz üretir.",
+  "x": {
+   "A": "Aminoglikozitler anaerop enfeksiyon için predispozan faktördür; tedavi değil.",
+   "C": "Penisilin ve 1. kuşak sefalosporinler beta-laktamaz direnci nedeniyle etkisizdir.",
+   "D": "Makrolidler ve tetrasiklin anaerop GN basiller için tercih edilmez.",
+   "E": "Vankomisin gram-pozitifler için kullanılır."
+  },
+  "trap": "Penisilin anaerop tedavisinde seçkin sanılır ama GN basillerde direnç var.",
+  "p": 49,
+  "hl": "Gram-negatif anaerop çomaklara en iyi etki β-laktam- β-laktamaz inhibitörleri, metronidazol ve karbapenemler",
+  "akilda": "anaerop GN tedavi=BL/BLI+metronidazol+karbapenem",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part5.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Mobiluncus'un kolistine dirençli, vankomisine duyarlı olması ne anlama gelir?",
+  "o": [
+   "A) Gram-negatif özellik gösterir",
+   "B) Gram-pozitif hücre duvarı yapısına sahip olduğunun kanıtı",
+   "C) Beta-laktamaz ürettiğinin göstergesi",
+   "D) Zorunlu aerop olduğunun belirtisi",
+   "E) Sporlu bir organizma olduğunu gösterir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Vankomisin gram-pozitif bakterilere etkili; kolistin gram-negatif bakterilere etkilidir. Vankomisine duyarlı ve kolistine dirençli olması Mobiluncus'un gram-pozitif hücre duvarı yapısına sahip olduğunun kanıtıdır.**",
+  "p": 33,
+  "hl": "Vankomisin, klindamisin, eritromisin ve ampisiline duyarlı, kolistine dirençli olması",
+  "akilda": "Mobiluncus kolistin direnci=GP hücre duvarı kanıtı",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Fusobacterium penisiline duyarlı mıdır?",
+  "o": [
+   "A) Dirençlidir",
+   "B) Duyarlıdır",
+   "C) İntrinsik dirençlidir",
+   "D) Yalnızca yüksek dozda etkilidir",
+   "E) Beta-laktamaz üretir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Fusobacterium penisiline duyarlıdır.** Bu özellik B.fragilis ve Prevotella'nın beta-laktamaz üretmesiyle kontrast oluşturur.",
+  "p": 40,
+  "hl": "Penisiline duyarlıdır",
+  "akilda": "Fusobacterium=penisiline duyarlı",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop enfeksiyonlarda tedavide antibiyotik seçiminin yanı sıra neyin uygulanması gerekir?",
+  "o": [
+   "A) Yalnızca antibiyotik yeterlidir",
+   "B) Cerrahi drenaj ve antibiyotik birlikte",
+   "C) Sadece immünomodülatör tedavi",
+   "D) Hiperbarik oksijen yeterlidir",
+   "E) Destek tedavisi yeterlidir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Anaerop enfeksiyonların tedavisinde antibiyotik tedavisi ve cerrahi girişim (drenaj) birlikte uygulanır.** Bu kombinasyon tedavi başarısı için zorunludur.",
+  "p": 49,
+  "hl": "Antibiyotik tedavisi ve cerrahi girişim birlikte uygulanır",
+  "akilda": "anaerop tedavi=antibiyotik+cerrahi drenaj birlikte",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop enfeksiyonlarda Bacteroides klindamisin direncinin özellikleri nelerdir?",
+  "o": [
+   "A) Kromozomal kökenli ve sabit",
+   "B) Plazmid aracılı ve artmaktadır",
+   "C) Intrinsik ve tüm suşlarda var",
+   "D) Hiç direnci yoktur",
+   "E) Yalnızca hastane suşlarında görülür"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Bacteroides'te plazmid aracılı klindamisin direnci giderek artmaktadır.** Bu durum tedavi seçimini zorlaştırmaktadır.",
+  "p": 49,
+  "hl": "Bacteroides'te plazmid aracılı klindamisin direnci artmıştır",
+  "akilda": "Bacteroides klindamisin direnci=plazmid aracılı+artmakta",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop enfeksiyonlarda ekip yönetiminde bulaşıcı hastalık uzmanına ne zaman başvurulmalıdır?",
+  "o": [
+   "A) Her anaerop enfeksiyonda",
+   "B) Geleneksel antibiyotiklere yanıt vermeyen veya tuhaf görünümlü enfeksiyonlarda",
+   "C) Yalnızca cerrahi gerektiğinde",
+   "D) Sadece immünsüprese hastalarda",
+   "E) Tanı konulduğunda her zaman"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Geleneksel antibiyotiklere yanıt vermeyen veya tuhaf görünümlü enfeksiyonlarda bulaşıcı hastalık uzmanına danışılmalıdır.** Bu durumlar anaerop enfeksiyonu düşündürmelidir.",
+  "p": 12,
+  "hl": "Sağlık hizmeti sağlayıcısı geleneksel antibiyotiklere yanıt vermeyen / tuhaf görünümlü enf.la karşılaştığı zaman mutlaka bir bulaşıcı hastalık uzmanına danışması gerekir",
+  "akilda": "BH uzmanı=yanıtsız+tuhaf enfeksiyon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerobik enfeksiyonlara predispozan uzun süreli antibiyotikler arasında hangisi bulunmaz?",
+  "o": [
+   "A) Aminoglikozitler",
+   "B) Trimetoprim/sulfametoksazol",
+   "C) 1.kuşak kinolonlar",
+   "D) Beta-laktamaz inhibitörleri",
+   "E) Hepsi sayılanlar arasındadır"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Beta-laktamaz inhibitörleri anaerop enfeksiyonlara predispozan değil, tedavide kullanılan antibiyotiklerdir.** Predispozan antibiyotikler: aminoglikozitler, trimetoprim/sulfametoksazol ve 1. kuşak kinolonlardır.",
+  "p": 10,
+  "hl": "Uzun süreli antibiyotik tedavisi Aminoglikozitler Trimetoprim / sulfametoksazol l.kuşak kinolonlarla tedavi",
+  "akilda": "predispozan ab=aminoglikozit+TMP/SMX+1.kuşak kinolon",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop enfeksiyonlarda ampirik antibiyotik tedavisinin başlaması ne zaman olmalıdır?",
+  "o": [
+   "A) Kültür sonucu beklenirken",
+   "B) Yalnızca kültür sonucu geldikten sonra",
+   "C) Cerrahi drenajdan sonra",
+   "D) İmmün durum belirlendikten sonra",
+   "E) Sadece polimikrobiyal enfeksiyonlarda"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Uygun örnek alımından sonra kişiye anaerobik etkili ampirik antibiyotik tedavisi uygulanmalıdır.** Kültür sonuçları beklenirken ampirik tedavi başlanır.",
+  "p": 11,
+  "hl": "Uygun örnek alımından sonra kişiye anaerobik etkili ampirik antibiyotik tedavisi uygulanmalı",
+  "akilda": "ampirik anaerop ab=örnek alımından sonra, kültür beklenirken",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerobik enfeksiyonların çoğunun polimikrobiyal olması tedavide nasıl bir etkiye neden olur?",
+  "o": [
+   "A) Dar spektrumlu antibiyotik seçilir",
+   "B) Sadece anaerop ilaç kullanılır",
+   "C) Hem aerop hem anaerop etkili geniş spektrumlu tedavi seçilir",
+   "D) Cerrahi tedavi yeterlidir",
+   "E) Yalnızca semptomatik tedavi yapılır"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Çoğu enfeksiyon polimikrobiyal olduğundan hem aerop hem anaerop etkili geniş spektrumlu tedavi seçilmelidir.** Monomikrobiyal ise spesifik tedavi uygulanır.",
+  "p": 11,
+  "hl": "Çoğu enfeksiyon polimikrobiktir, bu nedenle aerop ve anaerop etkili geniş spektrumlu tedavi seçilir",
+  "akilda": "polimikrobiyal anaerop=hem aerop hem anaerop geniş spektrum",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part6.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Bacteroides fragilis grubunun karbapenem ve beta-laktam/beta-laktamaz inhibitör kombinasyonlarına duyarlılığı nedir?",
+  "o": [
+   "A) Tamamen dirençlidir",
+   "B) En iyi etki bu iki grup ile sağlanır",
+   "C) Sadece metronidazol etkilidir",
+   "D) Hiçbir antibiyotiğe duyarlı değildir",
+   "E) Sadece karbapenem etkilidir"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Gram-negatif anaerop çomaklara en iyi etki β-laktam/β-laktamaz inhibitörleri, metronidazol ve karbapenemlerle sağlanır.** Bu kombinasyonlar tedavide ilk tercihlerdir.",
+  "p": 49,
+  "hl": "Gram-negatif anaerop çomaklara en iyi etki β-laktam- β-laktamaz inhibitörleri, metronidazol ve karbapenemler",
+  "akilda": "anaerop GN tedavi=β-laktam/inhibitör+metronidazol+karbapenem",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part7.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop enfeksiyonlarda tedavinin iki temel bileşeni nelerdir?",
+  "o": [
+   "A) Antibiyotik ve immünoglobulin",
+   "B) Antibiyotik tedavisi ve cerrahi girişim",
+   "C) Antifungal ve antibiyotik",
+   "D) Sadece antibiyotik",
+   "E) Hiperbarik oksijen ve cerrahi"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Anaerop enfeksiyonların tedavisinde antibiyotik tedavisi ve cerrahi girişim birlikte uygulanır.** Bu temel prensip tedavi başarısı için vazgeçilmezdir.",
+  "p": 49,
+  "hl": "Antibiyotik tedavisi ve cerrahi girişim birlikte uygulanır",
+  "akilda": "anaerop tedavi=antibiyotik+cerrahi birlikte",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part7.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerobik enfeksiyonlarda sonuç bildirimi aşamasında 'antibiyotik duyarlılık sonucu' neden önemlidir?",
+  "o": [
+   "A) Tanıyı kesinleştirmek için",
+   "B) Tedaviyi yönlendirmek için",
+   "C) Kültür tipini belirlemek için",
+   "D) Raporlama standardı gereği",
+   "E) Tekrar kültür almak için"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Antibiyotik duyarlılık sonucu tedaviyi yönlendirmek için zorunludur.** B.fragilis gibi dirençli organizmaların tedavisi bu sonuca göre düzenlenir.",
+  "p": 63,
+  "hl": "ANTİBİYOTİK DUYARLILIK SONUCU!",
+  "akilda": "anaerop kültür=antibiyotik duyarlılık sonucu tedavi yönlendirir",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part7.json"
+ },
+ {
+  "deck": "mb_anaerop",
+  "sec": "practice",
+  "stem": "Anaerop kültür identifikasyonunda 'vankomisin, kanamisin, kolistin duyarlılıkları' testi ne için kullanılır?",
+  "o": [
+   "A) Beta-laktamaz tespiti",
+   "B) Gram-pozitif/negatif ayrımı ve türe göre doğal direnç örüntüleri",
+   "C) Spor boyaması yardımcısı",
+   "D) Sadece Clostridium tespitinde",
+   "E) Yalnızca raporlama amaçlı"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Vankomisin, kanamisin ve kolistin duyarlılıkları anaeropların gram-pozitif/negatif ayrımını ve türe özgü doğal direnç örüntülerini belirlemede kullanılır.** Örneğin Mobiluncus vankomisine duyarlı ve kolistine dirençlidir.",
+  "p": 62,
+  "hl": "Vankomisin, kanamisin, kolistin duyarlılıkları",
+  "akilda": "anaerop identifikasyon=vankomisin+kanamisin+kolistin duyarlılık",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_anaerop_part7.json"
+ }
+]

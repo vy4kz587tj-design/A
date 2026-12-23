@@ -1,0 +1,77 @@
+[
+ {
+  "deck": "fz_salgi",
+  "sec": "full",
+  "stem": "Kistik fibrozisli bir hastada pankreas fonksiyonları ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+  "o": [
+   "Pankreasta erken enzim aktivasyonu görülür.",
+   "CFTR (kistik fibrozis transmembran iletkenlik düzenleyicisi) kanalı fonksiyonunu bozuktur.",
+   "Duktal hücrelerde Cl⁻ transportu azalır.",
+   "HCO₃⁻ sekresyonu artar.",
+   "Sindirim enzimleri pankreasta birikir."
+  ],
+  "a": "D",
+  "src": "Arel çıkmış – 24-25 · S54",
+  "tag": "fakulte",
+  "why": "**Kistik fibrozis**: **CFTR (Cl⁻ kanalı)** mutasyonu; duktal hücrede **Cl⁻ salgısı ↓**, **Cl⁻/HCO₃⁻ değiştiricisi çalışmaz → HCO₃⁻ sekresyonu azalır**, sıvı ve alkali salgı azalır, salgı koyu/yapışkan olur; **enzimler pankreasta birikir (erken aktivasyon, otodijesyon, fibrozis)** → **steatore, malabsorpsiyon, yağda çözünen vitamin eksikliği**. HCO₃⁻ **artmaz, azalır**.",
+  "x": {
+   "A": "Doğru: enzim aktivasyonu, otodijesyon.",
+   "B": "Doğru: CFTR bozuk.",
+   "C": "Doğru: Cl⁻ transportu azalır.",
+   "E": "Doğru: enzimler pankreasta birikir."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "KF: CFTR ↓ → Cl⁻ ↓ + HCO₃⁻ ↓ (yapışkan salgı) → pankreas yetmezliği."
+ },
+ {
+  "deck": "fz_salgi",
+  "sec": "full",
+  "stem": "28 yaşında kadın hasta, son zamanlarda artan halsizlik, çok su içme ve sık idrara çıkma şikayetleri ile hastaneye başvuruyor. Yapılan tetkiklerde açlık kan şekeri 180 mg/dL saptanıyor. İnsülin sekresyonu ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+  "o": [
+   "İnsülin sekresyonu, kan glikoz seviyesindeki artışla uyarılır.",
+   "İnsülin, karaciğerde glikojen sentezini artırır ve glikoneogenezi inhibe eder.",
+   "İnsülin yokluğunda, beyin ve eritrositler dışındaki hücrelere glikoz girişi önemli ölçüde azalır.",
+   "İnsülin, yağ dokusunda trigliserit sentezini artırır ve lipolizi inhibe eder.",
+   "İnsülin, glikozun hücre içine taşınma hızını yaklaşık 2 kat artırır."
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 24-25 · S56",
+  "tag": "fakulte",
+  "why": "**İnsülin**: kan glikozu ↑ → β hücreden salgı (GLUT-2/glukokinaz, ATP ↑ → K_ATP kapanır → Ca²⁺ girişi). Etkileri: **karaciğerde glikojenez ↑, glukoneogenez ↓**; kas ve yağ dokusuna **GLUT-4** ile glikoz girişini **10-20 kat artırır** (yaklaşık 2 kat değil); yağ dokusunda **lipojenez ↑, lipoliz ↓**; protein sentezi ↑. **Beyin ve eritrositler** insülinden bağımsız (GLUT-1/3) glikoz alır.",
+  "x": {
+   "A": "Doğru ifade.",
+   "B": "Doğru ifade.",
+   "C": "Doğru ifade (GLUT-4'lü dokular).",
+   "D": "Doğru ifade."
+  },
+  "p": "0",
+  "hl": "",
+  "akilda": "İnsülin GLUT-4 ile glikoz girişini 10-20 KAT artırır (beyin/eritrosit bağımsız)."
+ },
+ {
+  "deck": "fz_salgi",
+  "sec": "full",
+  "stem": "Aşağıdakilerden hangisi ince bağırsakların görevi değildir?",
+  "o": [
+   "Amino asitlerin ve yağ asitlerinin emilimini yapmak.",
+   "Kolesistokinin salgılamak.",
+   "Pepsinojen salgılamak.",
+   "Segmenter kasılmalar yapmak.",
+   "Kimusu pankreas salgılarıyla karıştırmak."
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 21-22 · S33",
+  "tag": "fakulte",
+  "why": "**Pepsinojen midenin esas (zimojenik) hücrelerinden** salgılanır; ince bağırsağın görevi değildir. İnce bağırsak emilim yapar, CCK/sekretin salgılar, segmentasyon ile kimusu karıştırır.",
+  "x": {
+   "A": "Besinlerin çoğu ince bağırsakta emilir.",
+   "B": "CCK, duodenum ve jejunumun I hücrelerinden salgılanır.",
+   "D": "Segmentasyon ince bağırsağın karıştırıcı hareketidir.",
+   "E": "Segmentasyon kimusu pankreas salgısı ve safra ile karıştırır."
+  },
+  "p": "16",
+  "hl": "1. Müköz boyun hücreleri * Mukus salgıla r. 2. Peptik (esas ) hücreler * Pepsinojen salgıla r. 3. Pariyetal (oksintik ) hücreler * Hidroklorik asit ve intrensek faktör salgıla r.",
+  "akilda": "PEPSİNOJEN = MİDE esas hücresi."
+ }
+]

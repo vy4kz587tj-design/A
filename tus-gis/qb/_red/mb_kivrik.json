@@ -1,0 +1,506 @@
+[
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Campylobacter için kullanılan özel besiyerlerine antibiyotik eklenmesinin amacı nedir?",
+  "o": [
+   "Campylobacter'in toksin üretimini artırmak",
+   "Besiyerinin pH'sını yükseltmek",
+   "Enterik bakterilerin üremesini baskılayarak Campylobacter'in üremesini sağlamak",
+   "Kolonilere pigment kazandırmak",
+   "Bakterinin hareketini engellemek"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Özel besiyerlerine eklenen **antibiyotikler enterik bakterilerin üremesini baskılayarak** Campylobacter'in üreyebilmesini sağlar.",
+  "x": {
+   "A": "Antibiyotik toksin üretimini artırmak için eklenmez.",
+   "B": "pH yükseltme amacı Vibrio için alkali besiyerlerinde geçerlidir.",
+   "D": "Pigment oluşumu amaçlanmaz.",
+   "E": "Hareketin engellenmesi amaçlanmaz; hareket tanıda yardımcıdır."
+  },
+  "p": 9,
+  "hl": "Bu antibiyotikler enterik bakterilerin üremesini",
+  "akilda": "Antibiyotikler enterik bakterilerin üremesini baskılayarak Campylobacter'in üremesini sağlar.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part1.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Campylobacter enteriti tedavisinde ilk tercih edilen antibiyotik aşağıdakilerden hangisidir?",
+  "o": [
+   "Penisilin G",
+   "Eritromisin",
+   "Metronidazol",
+   "Vankomisin",
+   "Seftriakson"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Campylobacter enteritinde antibiyotik gerektiğinde **ilk tercih eritromisindir**; alternatif olarak siprofloksasin ve tetrasiklin kullanılır.",
+  "x": {
+   "A": "Penisilin G Gram negatif enterik etkenlerde tercih edilmez.",
+   "C": "Metronidazol H. pylori dörtlü tedavisinde yer alır.",
+   "D": "Vankomisin Gram pozitif bakterilere etkilidir.",
+   "E": "Seftriakson slaytta Campylobacter tedavisinde verilmemiştir."
+  },
+  "p": 12,
+  "hl": "İlk tercih eritromisin Siprofloksasin, tetrasiklin",
+  "akilda": "Campylobacter tedavisinde ilk tercih eritromisin; sonra siprofloksasin, tetrasiklin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part1.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Campylobacter enteritinde antibiyotik tedavisi gerektiren durumlardan biri günlük dışkılama sayısının kaçtan fazla olmasıdır?",
+  "o": [
+   "3",
+   "5",
+   "8",
+   "10",
+   "15"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Dışkılama sayısı günde 10'dan fazla ise** antibiyotik tedavisi gerekir; yüksek ateş ve kanlı ishal de diğer endikasyonlardır.",
+  "x": {
+   "A": "Günde 2-3 dışkılama hafif kolera diyaresinde görülen sıklıktır.",
+   "B": "5 sayısı slaytta eşik olarak verilmemiştir.",
+   "C": "8 slaytta geçmeyen bir değerdir.",
+   "E": "15-20 litre, ağır kolera olgularındaki sıvı kaybıdır."
+  },
+  "p": 12,
+  "hl": "dışkılama sayısı günde 10’dan fazla ise",
+  "akilda": "Dışkılama günde 10'dan fazla ise antibiyotik tedavisi gerekir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part1.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Campylobacter enteritinde ishalin ne kadar sürmesi antibiyotik tedavisi endikasyonudur?",
+  "o": [
+   "Bir günden uzun",
+   "İki günden uzun",
+   "Üç günden uzun",
+   "Bir haftadan uzun",
+   "Bir aydan uzun"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**İshal bir haftadan uzun sürmüşse** antibiyotik tedavisi gerekir; klinik tablo genellikle kendini sınırlar.",
+  "x": {
+   "A": "Bir gün süren ishal tek başına endikasyon değildir.",
+   "B": "İki gün slaytta eşik olarak verilmemiştir.",
+   "C": "Üç gün slaytta belirtilmemiştir.",
+   "E": "Bir ay slaytta verilen süre değildir."
+  },
+  "p": 12,
+  "hl": "ishal bir haftadan uzun sürmüşse antibiyotik tedavisi gerekir",
+  "akilda": "İshal bir haftadan uzun sürmüşse antibiyotik tedavisi gerekir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part1.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Campylobacter enteritinde antibiyotik endikasyonu oluşturan bulgular aşağıdakilerden hangisinde doğru verilmiştir?",
+  "o": [
+   "Yüksek ateş ve kanlı ishal varlığı",
+   "Tek başına bulantı",
+   "Tek başına iştahsızlık",
+   "Yalnızca hafif karın ağrısı",
+   "Yalnızca baş ağrısı"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Yüksek ateş ve kanlı ishal varsa** antibiyotik tedavisi gerekir; temel tedavi ise sıvı-elektrolit replasmanıdır.",
+  "x": {
+   "B": "Bulantı tek başına antibiyotik endikasyonu değildir.",
+   "C": "İştahsızlık slaytta endikasyon olarak yer almaz.",
+   "D": "Hafif karın ağrısı tek başına antibiyotik gerektirmez.",
+   "E": "Baş ağrısı slaytta endikasyon listesinde yoktur."
+  },
+  "p": 12,
+  "hl": "Yüksek ateş, kanlı ishal varsa",
+  "akilda": "Yüksek ateş, kanlı ishal varsa antibiyotik tedavisi gerekir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part1.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Helicobacter pylori eradikasyonunda kombine tedavi ne kadar süre uygulanır?",
+  "o": [
+   "3 gün",
+   "7 gün",
+   "14 gün (2 hafta)",
+   "4 hafta",
+   "3 ay"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "H. pylori'de **14 gün (2 hafta) süre ile kombine tedavi** uygulanır.",
+  "x": {
+   "A": "3 gün slaytta verilen süre değildir.",
+   "B": "7 gün slaytta belirtilmemiştir.",
+   "D": "4 hafta, eradikasyon kontrolü için doku örneği alınma zamanıdır.",
+   "E": "3 ay slaytta geçmez."
+  },
+  "p": 23,
+  "hl": "14 gün (2 hafta) süre ile kombine tedavi uygulanır:",
+  "akilda": "H. pylori: 14 gün (2 hafta) kombine tedavi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part2.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Helicobacter pylori kombine tedavisinde kullanılan β-laktam antibiyotiğe örnek aşağıdakilerden hangisidir?",
+  "o": [
+   "Lansoprazol",
+   "Klaritromisin",
+   "Metronidazol",
+   "Tetrasiklin",
+   "Amoksisilin"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Kombine tedavinin ilk basamağı **bir β-laktam antibiyotiktir (örn. amoksisilin)**.",
+  "x": {
+   "B": "Klaritromisin makrolid grubundandır.",
+   "C": "Metronidazol dörtlü tedavide yer alan nitroimidazoldür.",
+   "D": "Tetrasiklin dörtlü tedavide kullanılır.",
+   "A": "Lansoprazol proton pompa inhibitörüdür."
+  },
+  "p": 23,
+  "hl": "Bir β laktam antibiyotik (örn.Amoksisilin)",
+  "akilda": "Kombine tedavi: bir β-laktam antibiyotik (örn. amoksisilin).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part2.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Helicobacter pylori tedavisinde proton pompa inhibitörlerinin kullanım amacı nedir?",
+  "o": [
+   "Bakteriyi doğrudan öldürmek",
+   "Asit salgısını inhibe edip pH'yı artırarak ülseri tedavi etmek",
+   "Üreaz enzimini bloke etmek",
+   "Mukus salgısını azaltmak",
+   "Bakterinin hareketini durdurmak"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Proton pompa inhibitörleri (lansoprazol, omeprazol) **asit salgısını inhibe eder, pH'yı arttırırlar**; amaç ülser tedavisidir.",
+  "x": {
+   "A": "Bakteriyi öldürme görevi antibiyotiklere aittir; PPI'ların amacı ülser tedavisidir.",
+   "C": "Üreaz inhibisyonu PPI'ların etki mekanizması değildir.",
+   "D": "PPI mukus salgısını azaltmaz.",
+   "E": "Hareket inhibisyonu PPI etkisi değildir."
+  },
+  "p": 23,
+  "hl": "Asit salgısını inhibe eder, pH’yı arttırırlar",
+  "akilda": "PPI'lar asit salgısını inhibe eder, pH'yı artırır; amaç ülser tedavisi.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part2.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Helicobacter pylori dörtlü tedavisinde yer alan ve ülser tabanındaki proteinli eksuda ile birleşerek koruyucu tabaka oluşturan ilaç aşağıdakilerden hangisidir?",
+  "o": [
+   "Lansoprazol",
+   "Amoksisilin",
+   "Tetrasiklin",
+   "Metronidazol",
+   "Bizmut sitrat"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Dörtlü tedavideki **bizmut sitrat**, **ülser tabanındaki proteinli eksuda ile birleşerek koruyucu bir tabaka oluşturur**.",
+  "x": {
+   "A": "Lansoprazol proton pompa inhibitörüdür, asit salgısını azaltır.",
+   "C": "Tetrasiklin antibakteriyel etkilidir.",
+   "D": "Metronidazol antibakteriyel etkilidir.",
+   "B": "Amoksisilin üçlü tedavide kullanılan β-laktamdır."
+  },
+  "p": 23,
+  "hl": "Ülser tabanındaki proteinli eksuda ile birleşerek koruyucu bir tabaka oluşturur",
+  "akilda": "Bizmut sitrat ülser tabanındaki proteinli eksuda ile koruyucu tabaka oluşturur.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part2.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Kolera şüphesinde dışkı örneği ne zaman ve hangi koşulda alınmalıdır?",
+  "o": [
+   "Yalnızca ateş düştükten sonra",
+   "Antibiyotik başlandıktan 24 saat sonra",
+   "Hastalığın 5. gününde",
+   "İyileşme döneminde",
+   "Hastalığın ilk 24 saatinde, antibiyotik verilmeden"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Dışkı örneği **hastalığın ilk 24 saatinde, antibiyotik verilmeden alınmalıdır**; alınamıyorsa rektumdan sonda ile alınır.",
+  "x": {
+   "B": "Antibiyotik sonrası örnek alımı üremeyi engeller.",
+   "C": "5. gün akut dönem dışıdır, verim düşer.",
+   "D": "İyileşme döneminde etkenin saptanma şansı azalır.",
+   "A": "Ateşin düşmesi beklenmesi gereken bir koşul olarak verilmemiştir."
+  },
+  "p": 29,
+  "hl": "hastalığın ilk 24 saatinde, atb verilmeden alınmalı",
+  "akilda": "Dışkı örneği hastalığın ilk 24 saatinde, antibiyotik verilmeden alınmalı.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part2.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Vibrio cholerae biyotiplerinde polimiksin B (50 Ü/disk) duyarlılığı nasıldır?",
+  "o": [
+   "Test biyotiplemede kullanılmaz",
+   "Klasik dirençli, El Tor duyarlı",
+   "Her ikisi de duyarlı",
+   "Her ikisi de dirençli",
+   "Klasik duyarlı, El Tor dirençli"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "**Polimiksin B (50 Ü/disk) duyarlılığı klasik biyotipte pozitif (duyarlı), El Tor'da negatif (dirençli)** bulunur.",
+  "x": {
+   "B": "Sonuç ters verilmiştir; El Tor polimiksin B'ye dirençlidir.",
+   "C": "El Tor biyotipi duyarlı değildir.",
+   "D": "Klasik biyotip polimiksin B'ye duyarlıdır.",
+   "A": "Polimiksin B duyarlılığı biyotip belirlemede kullanılan testlerden biridir."
+  },
+  "p": 49,
+  "hl": "Polimiksin B (50 Ü/disk) + -",
+  "akilda": "Polimiksin B duyarlılığı: klasik (+), El Tor (-).",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part3.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Tedavi edilmeyen sağlıklı bir kişide kolera başladıktan sonra hipotansiyona bağlı ölüm ne kadar sürede gerçekleşebilir?",
+  "o": [
+   "1 ayda",
+   "18 saatte",
+   "2-3 günde",
+   "1 haftada",
+   "2-3 saatte"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Sağlıklı bir kişi hastalık başladıktan sonra **tedavi edilmezse 2-3 saatte hipotansiyona bağlı ölebilir**.",
+  "x": {
+   "B": "18 saat, ilk dışkılamadan sonra ölümün görüldüğü süredir.",
+   "C": "2-3 gün slaytta bu bağlamda verilmemiştir.",
+   "D": "1 hafta kolera için verilen ölüm süresi değildir.",
+   "A": "1 ay slaytta geçmez."
+  },
+  "p": 58,
+  "hl": "tedavi edilmezse 2-3 saatte hipotansiyona",
+  "akilda": "Tedavi edilmezse 2-3 saatte hipotansiyona bağlı ölüm olabilir.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part3.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Tedavi edilmeyen kolera olgularında ölüm oranı yaklaşık kaçtır?",
+  "o": [
+   "%5",
+   "%20",
+   "%40",
+   "%60",
+   "%90"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Tedavi edilmeyen kolera olgularında **ölüm %60**'tır; bu tablo kolera gravis olarak adlandırılır.",
+  "x": {
+   "A": "%5 slaytta verilmemiştir.",
+   "B": "%20 slaytta geçmez.",
+   "C": "%40 slaytta verilen oran değildir.",
+   "E": "%90, gelişmekte olan ülkelerde H. pylori enfeksiyon oranıdır."
+  },
+  "p": 61,
+  "hl": "Tedavi edilmeyen olgularda ölüm:%60 dır.",
+  "akilda": "Tedavi edilmeyen kolera olgularında ölüm %60'tır.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part3.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "full",
+  "stem": "Kolera tedavisinde temel yaklaşım ve kullanılan antibiyotikler aşağıdakilerden hangisinde doğru verilmiştir?",
+  "o": [
+   "Yalnızca proton pompa inhibitörü",
+   "Yalnızca antibiyotik; penisilin ve vankomisin",
+   "Rehidratasyon; yalnızca eritromisin",
+   "Yalnızca antiasit tedavi",
+   "Rehidratasyon; tetrasiklin/doksisiklin, kinolon, ko-trimoksazol, furazolidon"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Kolera tedavisinin temeli **rehidratasyondur**; antibiyotik olarak **tetrasiklin/doksisiklin, kinolon, ko-trimoksazol ve furazolidon** kullanılır. Korunmada temiz su ve kişisel hijyen esastır.",
+  "x": {
+   "B": "Penisilin ve vankomisin kolera tedavisinde verilmemiştir.",
+   "C": "Eritromisin Campylobacter enteritinde ilk tercihtir.",
+   "D": "Antiasit tedavi kolera tedavisi değildir.",
+   "A": "PPI'lar H. pylori/ülser tedavisinde kullanılır."
+  },
+  "p": 72,
+  "hl": "Tetrasiklin/Doksisiklin Kinolon Ko – trimoksazol",
+  "akilda": "Kolera tedavisi: rehidratasyon + tetrasiklin/doksisiklin, kinolon, ko-trimoksazol, furazolidon.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part3.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Campylobacter enteritinde tedavinin temelini oluşturan yaklaşım aşağıdakilerden hangisidir?",
+  "o": [
+   "Cerrahi drenaj",
+   "Sıvı-elektrolit replasmanı",
+   "İmmünglobulin verilmesi",
+   "Aşılama",
+   "Proton pompa inhibitörü"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Campylobacter enteritinde tedavinin temeli **sıvı-elektrolit replasmanıdır**; antibiyotik yalnızca belirli durumlarda gerekir.",
+  "p": 12,
+  "hl": "Sıvı-elektrolit replasmanı",
+  "akilda": "Tedavi temeli: sıvı-elektrolit replasmanı.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Campylobacter enteritinde eritromisin dışında kullanılabilecek antibiyotikler aşağıdakilerden hangisidir?",
+  "o": [
+   "Penisilin ve ampisilin",
+   "Siprofloksasin ve tetrasiklin",
+   "Vankomisin ve linezolid",
+   "Metronidazol ve bizmut",
+   "Amoksisilin ve klaritromisin"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İlk tercih eritromisindir; alternatif olarak **siprofloksasin ve tetrasiklin** kullanılır.",
+  "p": 12,
+  "hl": "Siprofloksasin, tetrasiklin",
+  "akilda": "Alternatifler: siprofloksasin, tetrasiklin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Helicobacter pylori kombine tedavisinde kullanılan makrolid antibiyotiğe örnek aşağıdakilerden hangisidir?",
+  "o": [
+   "Metronidazol",
+   "Amoksisilin",
+   "Tetrasiklin",
+   "Klaritromisin",
+   "Siprofloksasin"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Kombine tedavinin ikinci bileşeni **bir makrolid antibiyotiktir (örn. klaritromisin)**.",
+  "p": 23,
+  "hl": "Bir makrolid antibiyotik (örn.Klaritromisin)",
+  "akilda": "Makrolid: örn. klaritromisin.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Helicobacter pylori kombine tedavisinde antibiyotiklerin asıl amacı nedir?",
+  "o": [
+   "Ülser tedavisi",
+   "H. pylori eradikasyonu",
+   "Asit salgısını azaltmak",
+   "Mukozayı kaplamak",
+   "Ağrıyı kesmek"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Antibiyotiklerin amacı **H. pylori eradikasyonudur**; proton pompa inhibitörlerinin amacı ise ülser tedavisidir.",
+  "p": 23,
+  "hl": "Amaç: H.pylori eradikasyonu",
+  "akilda": "Antibiyotiklerin amacı H. pylori eradikasyonu.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Helicobacter pylori eradikasyonu sağlanamazsa uygulanan dörtlü tedavide aşağıdakilerden hangisi YER ALMAZ?",
+  "o": [
+   "Lansoprazol",
+   "Bizmut sitrat",
+   "Tetrasiklin",
+   "Metronidazol",
+   "Siprofloksasin"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Dörtlü tedavi **lansoprazol, bizmut sitrat, tetrasiklin ve metronidazoldan** oluşur; siprofloksasin bu şemada yoktur.",
+  "p": 23,
+  "hl": "Bizmut sitrat,",
+  "akilda": "Dörtlü tedavi: lansoprazol, bizmut sitrat, tetrasiklin, metronidazol.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ },
+ {
+  "deck": "mb_kivrik",
+  "sec": "practice",
+  "stem": "Rektal sürüntü örneği ile ilgili aşağıdakilerden hangisi doğrudur?",
+  "o": [
+   "Tedavi sonrası tercih edilir",
+   "Yalnızca taşıyıcılarda anlamlıdır",
+   "Akut dönemde kullanılmaz",
+   "Dışkı örneğinden her zaman üstündür",
+   "Hastalığın akut döneminde anlamlı olabilir, tedavi gören/taşıyıcı hastalarda yetersizdir"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Rektal sürüntü **hastalığın akut döneminde anlamlı olabilir**; **tedavi gören veya taşıyıcı hastalarda yetersizdir**.",
+  "p": 29,
+  "hl": "hastalığın akut döneminde anlamlı olabilir",
+  "akilda": "Rektal sürüntü akut dönemde anlamlı; taşıyıcıda yetersiz.",
+  "_neden": "konu dışı: antibiyotik/tedavi (bu kurulda sorulmuyor)",
+  "_kaynak": "mb_kivrik_part4.json"
+ }
+]

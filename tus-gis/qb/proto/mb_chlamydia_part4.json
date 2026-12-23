@@ -1,0 +1,509 @@
+[
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Slayta göre ABD'de cinsel temasla bulaşan en yaygın bakteriyel enfeksiyon olarak belirtilen klamidya tablosu hangisidir?",
+    "o": [
+      "Lenfogranüloma venereum (LGV)",
+      "Psittakoz",
+      "Trahom",
+      "C. pneumoniae pnömonisi",
+      "İnfant pnömonisi"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Slaytta **LGV: ABD'de cinsel temasla bulaşan en yaygın bakteri enfeksiyonu** olarak verilmiştir; Afrika, Asya ve Güney Amerika'da çok yaygındır.",
+    "x": {
+      "B": "Psittakoz, kuşlardan insanlara bulaşan ve genellikle solunum yoluyla alınan bir enfeksiyondur, cinsel yolla bulaşan en yaygın enfeksiyon değildir.",
+      "C": "Trahom, oküler enfeksiyonlarla ilişkili bir tablodur ve cinsel temasla bulaşan en yaygın enfeksiyon olarak tanımlanmamıştır.",
+      "D": "C. pneumoniae, genellikle solunum yolu enfeksiyonlarına ve atipik pnömoniye neden olan bir patojendir.",
+      "E": "İnfant pnömonisi, doğum sırasında anneden bebeğe geçişle oluşan bir klinik tablodur, cinsel yolla bulaşan en yaygın enfeksiyon değildir."
+    },
+    "p": 28,
+    "hl": "LGV: ABD’de cinsel temasla bulaşan en yaygın bakteri enf.",
+    "akilda": "LGV: ABD'de cinsel yolla bulaşan en yaygın bakteri enf. (slayt)."
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "DSÖ'nün 'Küresel Sağlık Sektörü Stratejileri 2022-2030' kapsamında klamidya vakaları için 2030 yılına kadar hedeflediği azalma oranı nedir?",
+    "o": [
+      "%10",
+      "%25",
+      "%44",
+      "%50",
+      "%90"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Dünya Sağlık Örgütü, klamidya vakalarının 2030 yılına kadar %50 oranında azaltılmasını hedefleyen bir strateji belirlemiştir. Bu hedef, HIV ve viral hepatit gibi diğer cinsel yolla bulaşan enfeksiyonlarla birlikte yürütülen küresel sağlık sektörü stratejilerinin bir parçasıdır. Bu strateji, enfeksiyonun kontrol altına alınması ve halk sağlığı üzerindeki yükünün hafifletilmesi amacıyla oluşturulmuştur.",
+    "trap": "%44 = 2025 küresel antibiyotik kullanımı (trahom).",
+    "p": 28,
+    "hl": "DSÖ HIV, viral hepatit ve cinsel yolla bulaşan enf.lara ilişkin ‘’Küresel Sağlık Sektörü Stratejileri 2022-2030’’ çalışmaları ile klamidya vakalarında da 2030 yılına kadar %50 azalma hedefliyor.",
+    "akilda": "DSÖ hedefi: 2030'a kadar klamidya %50 azalma.",
+    "x": {
+      "A": "%10, slaytta klamidya vakaları için hedeflenen azalma oranı değildir.",
+      "E": "%90, klamidya vakaları için hedeflenen azalma oranı değildir.",
+      "B": "%25, strateji metninde klamidya vakalarının azaltılması için belirlenen resmi hedef oranını yansıtmayan bir değerdir.",
+      "C": "%44, 2025 yılındaki küresel antibiyotik kullanım oranını belirten bir veridir, hedef azalma oranı değildir."
+    }
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Psittakoz etkeninin epidemiyolojisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Yalnızca papağanlarla taşınır",
+      "Cinsel yolla bulaşır",
+      "İnsandan insana damlacıkla yayılır",
+      "Antibiyotiklere dirençli olduğu için şiddeti artmıştır",
+      "Kümes hayvanları dahil yabani ve evcil kuşlarla taşınır"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Psittakoz etkeni olan **C. psittaci**, kümes hayvanları dahil olmak üzere evcil ve yabani kuşlarla taşınarak insanlara bulaşır. Bu bakteriyel zoonoz, enfekte kuşların sekresyonlarıyla temas veya solunum yoluyla insanlara geçmektedir.",
+    "x": {
+      "A": "Yalnızca papağanlarla değil, kümes hayvanları dahil birçok evcil ve yabani kuş türüyle taşınır.",
+      "B": "Cinsel yolla değil, enfekte kuşlardan solunum yoluyla bulaşır.",
+      "C": "İnsandan insana damlacıkla yayılmaz, temel bulaş kaynağı enfekte kuşlardır.",
+      "D": "Duyarlılığı sayesinde şiddeti azalmıştır."
+    },
+    "p": 28,
+    "hl": "Kümes hayvanları dahil yabani ve evcil kuşlarla taşınır.",
+    "akilda": "C. psittaci: yabani/evcil kuş, kümes hayvanları.",
+    "trap": "Öğrenci, C. psittaci tanımında geçen papağan vurgusunu görünce yalnızca papağanlarla bulaştığını düşünebilir."
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Slayta göre C. pneumoniae'nin epidemiyolojik olarak öne çıktığı grup hangisidir?",
+    "o": [
+      "Yenidoğanlar",
+      "Kümes hayvanı yetiştiricileri",
+      "Hastanede yatan ve akut solunum yolu hastalığı olan gençler",
+      "Cinsel yönden aktif erişkinler",
+      "Sıcak-kuru bölgelerde yaşayan çocuklar"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**C. pneumoniae**, hastanede yatan ve akut solunum yolu hastalığı olan gençlerde atipik pnömoni tablosuna neden olan bir etkendir. İnsandan insana solunum yoluyla bulaşır ve cinsel yolla geçiş göstermez.",
+    "x": {
+      "A": "Yenidoğanlarda genellikle C. trachomatis konjunktiviti veya pnömonisi görülür.",
+      "B": "Kümes hayvanı yetiştiricileri C. psittaci açısından risk altındadır.",
+      "D": "Cinsel yönden aktif erişkinlerde C. trachomatis ürogenital enfeksiyonları ve LGV yaygındır.",
+      "E": "Sıcak ve kuru bölgelerde yaşayan çocuklarda trahom salgınları görülür."
+    },
+    "p": 28,
+    "hl": "C.pneumoniae: Hastanede yatan ve akut solunum yolu hastalığı olan gençlerde atipik pnömoni etkeni.",
+    "akilda": "**C. pneumoniae**, hastanede yatan ve akut solunum yolu hastalığı olan gençlerde atipik pnömoni yapar. Cinsel yolla bulaşmaz, insandan insana solunum yoluyla geçer.",
+    "trap": "Öğrenci, solunum yolu etkeni olmasından ötürü her yaş grubunu veya yenidoğanları düşünebilir; ancak spesifik olarak gençlerde atipik pnömoniyle öne çıkar.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klamidyal hastalıkların tanısı ile ilgili aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "Tüm klamidya hastalıkları yalnız kültürle tanınır",
+      "Pnömoni klinik görünüme göre kesin tanınır",
+      "Gram boyama tanıda ilk tercihtir",
+      "Göz hasarı klamidyaya özgü değildir",
+      "Hastalıkların çoğu klinik görünüme göre tanımlanırken pnömoni laboratuvar testi gerektirir"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Klamidyal enfeksiyonların tanısında **hastalıkların çoğu klinik görünüme göre** tanımlanırken, **pnömoni** tablosu kesin olarak laboratuvar testi gerektirir. Göz ve ürogenital sistemdeki tipik lezyonlar klinik olarak tanınabilir.",
+    "x": {
+      "A": "Tüm klamidya hastalıkları yalnız kültürle değil, çoğunlukla klinik görünüm ve moleküler/serolojik testlerle tanınır.",
+      "B": "Pnömoni klinik görünüme göre değil, laboratuvar testleriyle kesin tanınır.",
+      "C": "Gram boyama klamidyalar için standart tanı yöntemi değildir; hücre içi yerleşim ve zorunlu hücre içi bakteri yapısı nedeniyle yetersizdir.",
+      "D": "Göz hasarı ve veziküller C. trachomatis için oldukça tipik bulgulardır."
+    },
+    "p": 29,
+    "hl": "Klamidyal hastalıkların çoğu KLİNİK görünüme göre tanımlanır.",
+    "akilda": "Klamidyal hastalıkların çoğu **klinik görünüme** göre tanınırken, **pnömoni** mutlaka **laboratuvar testi** gerektirir. Tanıda kültür, sitoloji, seroloji, direkt antijen ve PCR kullanılır.",
+    "trap": "Öğrenci, laboratuvar testlerinin öneminden dolayı tüm klamidya hastalıklarının laboratuvarla tanındığını zannedebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klinik örnekten klamidya direkt antijen tespitinde hedeflenen yapı hangisidir?",
+    "o": [
+      "MOMP",
+      "P1 adezin",
+      "Glikolipit antijen",
+      "Peptidoglikan NAMA",
+      "Ekzotoksin"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kklinik örnekten klamidya direkt antijen tespitinde hücre duvarında bulunan **MOMP** (majör dış zar protein) yapısı hedef alınır. Bu amaçla MOMP veya LPS'ye karşı geliştirilmiş monoklonal antikorlar kullanılır.",
+    "x": {
+      "B": "P1 adezin Mycoplasma pneumoniae tanısında ve tutunmasında hedeflenen bir yapıdır.",
+      "C": "Glikolipit antijenler klamidya direkt antijen testlerinin ana hedefi değildir, MOMP ve LPS esastır.",
+      "D": "Peptidoglikan NAMA klamidya antijen testlerinde birincil hedef molekül olarak kullanılmaz.",
+      "E": "Klamidyalar ekzotoksin salgılamaz, bu nedenle tanı hedefi olamaz."
+    },
+    "p": 29,
+    "hl": "Laboratuvar tanı yöntemleri: Sitolojik, serolojik ve kültür Klinik örnekten direkt antijen tespiti (MOMP’u hedefleyen) Moleküler testler",
+    "akilda": "Klamidya direkt antijen tespitinde ve serolojide **MOMP** (majör dış zar protein) ve **LPS** hedeflenir. Floresan işaretli antikorlar bu yapıları bağlar.",
+    "trap": "Öğrenci, mikoplazma ile klamidya adezin yapılarını (P1 adezin ve MOMP) birbiriyle karıştırabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Cinsel yolla bulaşan enfeksiyonların tanısında kullanılan Seegene GC/CT PCR kiti hangi iki etkeni birlikte araştırır?",
+    "o": [
+      "Chlamydia pneumoniae ve Mycoplasma pneumoniae",
+      "Chlamydia trachomatis ve Neisseria gonorrhoeae",
+      "Treponema pallidum ve HSV",
+      "Chlamydia psittaci ve Coxiella",
+      "Gardnerella ve Candida"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Seegene GC/CT PCR kiti, cinsel yolla bulaşan enfeksiyonların tanısı amacıyla **Chlamydia trachomatis** ve **Neisseria gonorrhoeae** etkenlerini birlikte araştıran multiplex bir testtir.",
+    "x": {
+      "A": "Chlamydia pneumoniae ve Mycoplasma pneumoniae atipik pnömoni etkenleridir, bu kitte yer almaz.",
+      "D": "Chlamydia psittaci solunum yoluyla bulaşan bir kuş patojenidir, CYBE paneli dışındadır.",
+      "E": "Gardnerella ve Candida, cinsel yolla bulaşan diğer enfeksiyonlardır ancak GC/CT PCR kitinin kapsadığı temel bakteriyel etkenler değildir."
+    },
+    "p": 29,
+    "hl": "Ör: Seegene GC/CT ( Chlamydia trachomatis CT ve Neisseria gonorrhoeae GC/NG ).",
+    "akilda": "Seegene GC/CT PCR kiti, **Chlamydia trachomatis (CT)** ile **Neisseria gonorrhoeae (GC)** etkenlerini birlikte tarayan yaygın bir CYBE testidir.",
+    "trap": "Öğrenci, klamidya türlerinin adlarını karıştırarak C. pneumoniae veya C. psittaci ile karıştırabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Semptomatik klamidya enfeksiyonunun tanısının asemptomatik enfeksiyona göre daha kolay olmasının nedeni hangisidir?",
+    "o": [
+      "Semptomatiklerde antikor titresinin düşük olması",
+      "Semptomatik hastalarda kültür gerekmemesi",
+      "Asemptomatiklerde etkenin RC formunda olması",
+      "Semptomlu hasta örneğinde daha çok klamidya bulunması",
+      "Semptomatiklerde Gram boyamanın pozitif olması"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Semptomatik hastalarda enfeksiyon yükü daha yüksek olduğu için etkenin saptanması daha kolaydır. Asemptomatik vakalarda ise düşük bakteri yükü tanısal duyarlılığı olumsuz etkiler. Bu durum, klamidya enfeksiyonlarının laboratuvar tanısında örnekteki organizma miktarının kritik bir faktör olduğunu gösterir.",
+    "x": {
+      "A": "Semptomatiklerde antikor düzeyi tanı için temel belirleyici değildir, klamidya enfeksiyonlarında seroloji genel olarak sınırlı bir değere sahiptir.",
+      "B": "Semptomatik hastalarda da kesin tanı için kültür veya moleküler yöntemler gibi laboratuvar tetkikleri gereklidir, kültürden kaçınılmaz.",
+      "C": "Klamidya, yaşam döngüsünde hem elementer cisimcik hem de retiküler cisimcik formlarını içerir; asemptomatiklerde sadece retiküler cisimcik bulunmaz.",
+      "E": "Klamidya zorunlu hücre içi bir bakteri olduğu için rutin Gram boyama ile saptanmaz, hücre içi inklüzyonların gösterilmesi gerekir."
+    },
+    "p": 30,
+    "hl": "Nedeni semptomlu hasta örneğinde daha çok klamidya varlığı.",
+    "akilda": "Klamidya enfeksiyonlarında semptomatik vakalar asemptomatiklere göre daha yüksek bakteri yüküne sahiptir. Bu durum, tanı yöntemlerinin duyarlılığını doğrudan etkileyen bir faktördür. Asemptomatik enfeksiyonlarda düşük bakteri yükü nedeniyle tanı koymak daha zordur. Laboratuvar tanısında örneğin kalitesi ve doğru bölgeden alınması esastır.",
+    "trap": "Öğrenci, semptomların şiddetinin antikor yanıtıyla ilişkili olduğunu düşünebilir ancak tanıdaki temel fark örnekteki bakteri yoğunluğudur.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Üretrit kliniği olan erkek hastada klamidya tanısı için aşağıdaki örneklerden hangisi UYGUN DEĞİLDİR?",
+    "o": [
+      "Üretradan alınan epitel hücreli sürüntü",
+      "Konjunktiva kazıntısı",
+      "Üretral eksüda (iltihap örneği)",
+      "Rektal sürüntü",
+      "Orofarenks sürüntüsü"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Klamidya zorunlu hücre içi bir bakteri olduğu için sadece eksüda veya pürülan akıntı örneği yeterli değildir. Tanı için enfekte epitel hücrelerini içeren sürüntü örnekleri alınmalıdır. İltihaplı materyal veya üretral eksüda, klamidya tanısı için uygun bir örnekleme yöntemi olarak kabul edilmez.",
+    "x": {
+      "A": "Üretral epitel hücreleri, klamidyanın hücre içi yerleşim gösterdiği temel doku olduğu için tanı amacıyla sürüntü alınması uygundur.",
+      "B": "Konjunktiva, klamidyanın enfekte edebildiği bölgelerden biridir ve uygun sürüntü tekniği ile örnek alınabilir.",
+      "D": "Rektal bölge, klamidya enfeksiyonlarının görülebildiği ve sürüntü ile örnekleme yapılabilen anatomik alanlardan biridir.",
+      "E": "Orofarenks, klamidyanın yerleşebileceği ve uygun teknikle sürüntü örneği alınarak tanısının konulabileceği bölgeler arasında yer alır."
+    },
+    "trap": "Öğrenci, pürülan akıntının (eksüda) bakteriyel enfeksiyonlarda tanı için en iyi materyal olduğunu düşünebilir ancak klamidya hücre içi olduğu için epitel hücresi şarttır.",
+    "p": 30,
+    "hl": "İltihap örneği / üretral eksüda UYGUN mua.maddesi DEĞİL.",
+    "akilda": "Klamidya zorunlu hücre içi bir bakteridir, bu nedenle tanı için sadece pürülan eksüda değil, mutlaka enfekte epitel hücrelerini içeren sürüntü örnekleri alınmalıdır. Üretra, serviks, rektum, konjunktiva ve orofarinks uygun örnekleme bölgeleridir. İltihap örneği veya üretral eksüda, hücre içermediği için uygun değildir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klamidya tanı yöntemlerinin duyarlılığını etkileyen değişkenler arasında slaytta hangisi SAYILMAZ?",
+    "o": [
+      "İncelenen hasta popülasyonu",
+      "Örneğin alındığı bölge",
+      "Hastalığın doğası",
+      "Hastanın kan grubu",
+      "Örneğin kalitesi"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Klamidya tanı yöntemlerinin duyarlılığı; incelenen hasta popülasyonuna, örneğin alındığı bölgeye ve hastalığın doğasına bağlı olarak değişkenlik gösterir. Hastanın kan grubu, klamidya enfeksiyonunun laboratuvar tanısında veya kullanılan testlerin duyarlılığında herhangi bir rol oynamaz. Bu faktörler, klinik örnekteki klamidya yoğunluğunu ve dolayısıyla testin başarısını doğrudan belirler.",
+    "x": {
+      "A": "İncelenen hasta popülasyonu, enfeksiyon prevalansı ve semptom varlığı gibi nedenlerle testin duyarlılığını etkileyen temel bir değişkendir.",
+      "B": "Örneğin alındığı bölge, klamidyanın yoğun olarak bulunduğu epitel hücrelerinin kalitesini belirlediği için duyarlılığı doğrudan etkiler.",
+      "C": "Hastalığın doğası, semptomatik veya asemptomatik seyretmesi gibi faktörlerle örnekteki bakteri miktarını belirlediği için duyarlılığı etkiler.",
+      "E": "Örneğin kalitesi, yeterli epitel hücresi içermesi ve uygun transport koşulları, testin başarısı için kritik öneme sahiptir."
+    },
+    "p": 30,
+    "hl": "Her bir metodun duyarlılığındaki değişkenler: İncelenen hasta popülasyonu Örneğin alındığı bölge Hastalığın doğasına",
+    "akilda": "Klamidya tanı yöntemlerinin duyarlılığı; hasta popülasyonu, örnek alınan bölge, hastalığın seyri ve örneğin kalitesine göre değişir. Kan grubu gibi kişisel biyolojik özelliklerin tanı testlerinin duyarlılığı üzerinde bir etkisi yoktur. Doğru tanı için örneğin doğru bölgeden, yeterli hücre içerecek şekilde alınması gerekir.",
+    "trap": "Öğrenci, 'hastalığın doğası' ifadesini genel bir terim olarak görüp 'kan grubu' gibi biyolojik bir özelliğin etkili olabileceğini düşünebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "McCoy/HeLa hücre kültürü sonrası inklüzyonların Giemsa veya Papanicolaou boyası ile incelenmesi için slayttaki değerlendirme hangisidir?",
+    "o": [
+      "Duyarsızdır, tavsiye edilmez; tarihi altın standart yöntemdir",
+      "Günümüzde en duyarlı yöntemdir",
+      "Serovar tayininde tek yöntemdir",
+      "Antikor tespitine dayanır",
+      "Yalnız Mycoplasma tanısında kullanılır"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "McCoy veya HeLa hücre kültürleri kullanılarak inklüzyonların Giemsa veya Papanicolaou boyası ile incelenmesi, günümüzde duyarsız olması nedeniyle önerilmemektedir. Bu yöntem, geçmişte klamidya tanısında altın standart olarak kabul edilmiştir ancak modern moleküler yöntemlerin gerisinde kalmıştır. Sitolojik incelemeler, düşük duyarlılıkları nedeniyle artık klinik tanıda tercih edilmemektedir.",
+    "x": {
+      "B": "Günümüzde en duyarlı yöntemler moleküler testlerdir; kültür ve sitolojik yöntemler duyarlılık açısından oldukça geride kalmıştır.",
+      "C": "Serovar tayini için hücre kültürü veya moleküler yöntemler kullanılabilir ancak sitolojik boyama bu amaçla kullanılan bir yöntem değildir.",
+      "D": "Sitolojik boyama yöntemleri antikor tespitine değil, doğrudan inklüzyonların mikroskobik olarak görselleştirilmesine dayanır.",
+      "E": "Bu yöntem klamidya inklüzyonlarını göstermek için geliştirilmiştir, Mycoplasma tanısında kullanılmaz."
+    },
+    "p": 31,
+    "hl": "İki yöntem de duyarsız ve tavsiye edilmez.",
+    "akilda": "McCoy ve HeLa hücre kültürü ile yapılan sitolojik incelemeler, klamidya tanısında 'tarihi altın standart' olarak bilinir. Ancak bu yöntemler günümüzde oldukça duyarsızdır ve klinik kullanım için tavsiye edilmez. Güncel tanıda moleküler yöntemler çok daha yüksek duyarlılığa sahiptir.",
+    "trap": "Öğrenci, 'altın standart' ifadesini görünce yöntemin hala en iyi olduğunu düşünebilir ancak 'tarihi' vurgusu güncelliğini yitirdiğini belirtir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Antikor tespitine dayanan serolojik testlerin yetişkin ürogenital klamidya enfeksiyonu tanısında değerli olmamasının nedeni hangisidir?",
+    "o": [
+      "Klamidyaya karşı hiç antikor gelişmemesi",
+      "Testlerin çok pahalı olması",
+      "Mycoplasma ile çapraz reaksiyon",
+      "Özgüllüğünün çok yüksek olması",
+      "Şimdiki ve geçmiş enfeksiyonu ayıramaması"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Serolojik testler, klamidya enfeksiyonlarında oluşan antikorları saptar ancak bu antikorlar uzun süre kanda kalabilir. Bu durum, kişinin şu anki aktif enfeksiyonu ile geçmişte geçirdiği enfeksiyonu birbirinden ayırt etmeyi imkansız hale getirir. Bu nedenle, yetişkin ürogenital klamidya enfeksiyonlarının tanısında serolojinin klinik değeri oldukça düşüktür.",
+    "x": {
+      "A": "Klamidya enfeksiyonlarında antikor yanıtı gelişir, ancak bu yanıtın varlığı aktif enfeksiyonu göstermek için yeterli değildir.",
+      "B": "Testlerin maliyeti, tanısal değerinin düşük olmasının temel nedeni değildir; temel sorun antikorların kalıcılığıdır.",
+      "C": "Klamidya serolojisinde Mycoplasma ile çapraz reaksiyon, testin değerli olmamasının ana nedeni değildir.",
+      "D": "Serolojik testlerin özgüllüğünün yüksek olması, testin değerli olmamasını değil, aksine daha güvenilir olmasını gerektirirdi."
+    },
+    "p": 31,
+    "hl": "SEROLOJİ Antikor tespiti Serolojik testler yetişkin ürogenital enfeksiyon tanısında değerli değil, duyarlılığı az. NEDENİ şimdiki ve geçmiş enf.nu ayıramaz.",
+    "akilda": "Klamidya enfeksiyonlarında serolojik testler, aktif ve geçirilmiş enfeksiyonu ayırt edemediği için yetişkin ürogenital enfeksiyon tanısında değerli değildir. Antikorlar enfeksiyon sonrası vücutta uzun süre kalabilir. Bu nedenle klamidya tanısında seroloji yerine doğrudan etkeni veya antijenini gösteren yöntemler tercih edilmelidir.",
+    "trap": "Öğrenci, antikorların enfeksiyonu gösterdiğini bildiği için serolojinin tanı koydurucu olduğunu düşünebilir ancak 'ayrım yapamama' durumu kısıtlayıcıdır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "MOMP veya LPS'ye karşı floresan işaretli monoklonal antikor kullanılan klamidya antijen tespit testi hangisidir?",
+    "o": [
+      "Soğuk aglutinin testi",
+      "Mikroimmünfloresans (MIF)",
+      "Weil-Felix testi",
+      "Kompleman enzim tespiti",
+      "Rose Bengal testi"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Mikroimmünfloresans (MIF)** testi, **MOMP** veya **LPS** gibi yüzey antijenlerini hedefleyen floresan işaretli monoklonal antikorlar kullanarak klamidya varlığını saptar. Bu yöntem, antijen-antikor etkileşiminin floresan mikroskobu altında görselleştirilmesine dayanır ve doğrudan etkenin yapısını tanımlar.",
+    "x": {
+      "A": "Soğuk aglutinin testi, eritrosit antijenlerine karşı gelişen IgM antikorlarını saptamak için kullanılır ve klamidya antijen tespiti ile ilgisi yoktur.",
+      "C": "Weil-Felix testi, Rickettsia türlerinin tanısında kullanılan çapraz reaksiyon temelli bir serolojik yöntemdir, klamidya tanısında yeri yoktur.",
+      "D": "Kompleman enzim tespiti, klamidya antijenlerini saptamak için kullanılan standart bir yöntem olmayıp, genellikle immün kompleks hastalıklarının tanısında tercih edilir.",
+      "E": "Rose Bengal testi, özellikle Brucella türlerinin tanısında kullanılan bir aglutinasyon yöntemidir ve klamidya antijenlerini belirlemek için kullanılmaz."
+    },
+    "p": 31,
+    "hl": "Antijen tespiti MOMP veya LPS için hazırlanmış floresan boya işaretli monoklonal antikor kullanılan mikroimmunfloresans (MIF) testler / ELISA testler.",
+    "akilda": "**MOMP** ve **LPS**, klamidya dış zarının temel antijenik bileşenleridir. **MIF** ve **ELISA** gibi yöntemler bu antijenleri hedefleyerek doğrudan etkeni saptar. Serolojik antikor testleri ise geçmiş ve güncel enfeksiyonu ayırt edemediği için yetişkin ürogenital enfeksiyonlarda tanısal değer taşımaz.",
+    "trap": "Öğrenci, klamidya tanısında kullanılan serolojik yöntemler ile antijen tespit yöntemlerini karıştırıp, diğer enfeksiyon hastalıklarında kullanılan testlere yönelebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klamidya sitolojik incelemesi için slaytta adı geçen hücre kültürleri hangileridir?",
+    "o": [
+      "Vero ve MDCK",
+      "Hep-2 ve MRC-5",
+      "McCoy ve HeLa",
+      "BHK ve CHO",
+      "Kan agar ve çikolatalı agar"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Sitoloji başlığında **McCoy, HeLa hücre kültürü** geçer.",
+    "x": {
+      "A": "Vero ve MDCK hücre hatları, genellikle virüslerin izolasyonu veya toksin çalışmalarında kullanılan yaygın kültür sistemleridir, klamidya için tercih edilmezler.",
+      "B": "Hep-2 ve MRC-5 hücreleri, solunum yolu virüslerinin izolasyonunda sıkça kullanılan hatlardır ancak klamidya kültürü için standart olarak belirtilmemiştir.",
+      "D": "BHK ve CHO hücreleri, biyoteknolojik üretim ve genetik çalışmalarda yaygın kullanılan hücre hatlarıdır, klamidya izolasyonunda rutin olarak kullanılmazlar.",
+      "E": "Kan agar ve çikolatalı agar, zorunlu hücre içi bakterisi olan klamidya için değil, genel bakteriyel kültürler için kullanılan besiyerleridir."
+    },
+    "p": 31,
+    "hl": "SİTOLOJİ (McCoy, HeLa hücre kültürü) İnklüzyon varlığında Giemsa boyalı hücre kazıntı incelemesi ya da Papanicolaou boyalı servikal materyal.",
+    "akilda": "Klamidya, zorunlu hücre içi bir bakteri olduğu için geleneksel besiyerlerinde üremez; mutlaka canlı hücre kültürü gerektirir. **McCoy** ve **HeLa** hücreleri, klamidya izolasyonunda kullanılan klasik yöntemlerdir. Ancak günümüzde kültür yöntemleri, duyarlılıklarının düşük olması ve zahmetli olmaları nedeniyle yerini büyük oranda moleküler testlere (NAAT) bırakmıştır.",
+    "trap": "Öğrenci, viroloji veya genel mikrobiyolojide sık duyulan hücre kültürlerini klamidya ile karıştırarak yanlış şıkka yönelebilir."
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klamidya tanısında en spesifik yöntem olarak slaytta belirtilen hangisidir?",
+    "o": [
+      "Canlı hücre kültüründe etkenin izolasyonu",
+      "Antikor serolojisi",
+      "Papanicolaou boyama",
+      "Gram boyama",
+      "Soğuk aglutinin"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Canlı hücre kültürü**, klamidya tanısında etkenin doğrudan izolasyonunu sağladığı için en spesifik yöntem olarak kabul edilir. Bu yöntem, etkenin varlığını kesin olarak kanıtlar ancak duyarlılığının düşük olması ve zahmetli olması nedeniyle rutin uygulamada kısıtlıdır.",
+    "x": {
+      "B": "Antikor serolojisi, geçmiş ve güncel enfeksiyon ayrımını yapamadığı için klamidya tanısında spesifik ve güvenilir bir yöntem değildir.",
+      "C": "Papanicolaou boyama, sitolojik incelemede kullanılan bir yöntemdir ancak klamidya tanısında duyarsızdır ve altın standart değildir.",
+      "D": "Gram boyama, klamidya gibi hücre içi bakterilerin gösterilmesinde yetersizdir ve tanıda spesifik bir yöntem olarak kullanılmaz.",
+      "E": "Soğuk aglutinin testi, klamidya tanısında kullanılmayan, genellikle Mycoplasma pneumoniae enfeksiyonlarında görülen bir bulgudur."
+    },
+    "trap": "Öğrenci, \"spesifik\" kelimesini \"duyarlı\" ile karıştırıp, yaygın kullanılan moleküler testleri (NAAT) veya serolojik testleri en spesifik yöntem sanabilir.",
+    "p": 32,
+    "hl": "KÜLTÜR Canlı hücre klt.de etkenin izolasyonu tanıda en spesifik metot.",
+    "akilda": "**Canlı hücre kültürü**, klamidya izolasyonunda en yüksek özgüllüğe (spesifite) sahip yöntemdir. Ancak yöntemin duyarlılığı düşüktür ve örnek kalitesine, transport koşullarına aşırı bağımlıdır. Günümüzde hızlı ve duyarlı olan **NAAT** yöntemleri, kültürün yerini almıştır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Klamidya kültürünün duyarlılığını düşüren durum slayta göre hangisidir?",
+    "o": [
+      "Örneğin epitel hücresi içermesi",
+      "Hasta semptomatik olması",
+      "Hücre kültürü kullanılması",
+      "Örneğin konjunktivadan alınması",
+      "Örneğin transportunda klamidyanın canlılığını kaybetmesi"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Klamidya**, zorunlu hücre içi bir bakteri olduğu için dış ortamda kararsızdır ve transport sırasında canlılığını kaybetmesi kültürün duyarlılığını doğrudan düşürür. Kültür yönteminin başarısı, örneğin uygun şekilde alınmasına ve laboratuvara canlı olarak ulaştırılmasına bağlıdır.",
+    "x": {
+      "A": "Örneğin epitel hücresi içermesi, klamidya hücre içi bir bakteri olduğu için tanı için gerekli ve doğru bir durumdur.",
+      "B": "Hasta semptomatik olduğunda örnekte daha çok klamidya bulunması, kültürün duyarlılığını düşürmez aksine artırır.",
+      "C": "Hücre kültürü kullanılması, klamidya izolasyonu için zorunlu olan yöntemdir, yöntemin kendisi duyarlılığı düşüren bir hata değildir.",
+      "D": "Örneğin konjunktivadan alınması, klamidya için uygun bir örnekleme bölgesidir ve duyarlılığı olumsuz etkilemez."
+    },
+    "p": 32,
+    "hl": "Özgüllüğü yüksek, duyarlılığı az. Uygun olmayan örnek kullanımı veya örneğin transportunda klamidyanın canlılığı kaybolursa kültürün duyarlılığı düşer.",
+    "akilda": "Kültürün duyarlılığı; örnek alınan bölgeye, örneğin kalitesine ve transport koşullarına bağlıdır. **Zorunlu hücre içi** yapısı nedeniyle klamidya, transport sürecinde canlılığını kaybederse kültürde üreme olmaz. Bu nedenle NAAT gibi moleküler yöntemler, canlılık gerektirmediği için daha avantajlıdır.",
+    "trap": "Öğrenci, semptomatik hastada tanı koymanın daha kolay olduğunu bildiği için, semptom varlığının duyarlılığı düşürdüğünü düşünebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Nükleik asit amplifikasyon testleri (NAAT) ile ilgili slaytta belirtilen özelliklerden hangisi YANLIŞTIR?",
+    "o": [
+      "Türe özgü dizinin belirlenmesinde yaygın kullanılır",
+      "Hızlıdır",
+      "Oldukça ucuzdur",
+      "Kültüre göre daha az duyarlıdır",
+      "PCR sahada yaygın kullanılmaktadır"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**NAAT** yöntemleri, klamidya tanısında kültür ile karşılaştırıldığında çok daha yüksek duyarlılığa sahiptir ve günümüzde altın standart haline gelmiştir. Kültür yöntemleri, NAAT'a kıyasla çok daha duyarsızdır ve bu nedenle NAAT'ın daha az duyarlı olduğu ifadesi yanlıştır.",
+    "x": {
+      "A": "NAAT, türe özgü dizilerin çoğaltılmasına dayandığı için türe özgü dizilerin belirlenmesinde oldukça yaygın ve güvenilir bir yöntemdir.",
+      "B": "NAAT yöntemleri, kültür gibi günlerce süren inkübasyon gerektirmediği için oldukça hızlı sonuç veren tanı araçlarıdır.",
+      "C": "NAAT yöntemleri, nükleik asit çoğaltılması sayesinde hızlı ve maliyet etkin (ucuz) bir şekilde sahada uygulanabilmektedir.",
+      "E": "PCR, NAAT teknolojisinin bir parçasıdır ve sahada klamidya tanısı için yaygın olarak kullanılmaktadır."
+    },
+    "p": 32,
+    "hl": "Fakat NAAT’lar ile karşılaştırılınca duyarsız.",
+    "akilda": "**NAAT** (PCR gibi), klamidya tanısında güncel altın standarttır. Kültüre göre çok daha **duyarlı**, hızlı ve özgündür. Kültürün tek avantajı yüksek özgüllüğüdür ancak duyarlılığının düşüklüğü ve canlı hücre gereksinimi onu klinik pratikte geri planda bırakmıştır.",
+    "trap": "Öğrenci, kültürün \"en spesifik\" olduğu bilgisiyle, NAAT'ın daha az duyarlı olduğunu düşünerek yanlış şıkka yönelebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Trahomu önlemenin zor olmasının slayttaki nedeni hangisidir?",
+    "o": [
+      "Etkenin antibiyotiklere dirençli olması",
+      "Aşının çok pahalı olması",
+      "Endemik toplumların genellikle sınırlı tıbbi bakıma sahip olması",
+      "Hayvan rezervuarı bulunması",
+      "Etkenin spor yapması"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Trahomun önlenmesindeki en büyük engel, hastalığın endemik olduğu bölgelerdeki sağlık altyapısının yetersizliğidir. Bu toplumlar genellikle sınırlı tıbbi bakıma sahip oldukları için koruyucu önlemlerin uygulanması ve hastalığın kontrol altına alınması zorlaşmaktadır. Hastalığın yayılımını durdurmak için gereken hijyenik koşulların ve tıbbi hizmetlerin eksikliği, mücadelenin başarısını doğrudan kısıtlamaktadır.",
+    "x": {
+      "B": "Trahom için yaygın bir aşı uygulaması veya aşının pahalılığı önleme zorluğunun temel nedeni değildir.",
+      "D": "Chlamydia trachomatis sadece insanları enfekte eder, hayvan rezervuarı bulunmaz.",
+      "E": "Elementer cisimcikler zor koşullara dayanıklıdır ancak spor yapmazlar.",
+      "A": "Antibiyotiklere duyarlıdır."
+    },
+    "p": 33,
+    "hl": "Nedeni endemik toplumların genellikle sınırlı tıbbi bakıma sahip olmaları.",
+    "akilda": "Trahom, Chlamydia trachomatis'in trahom biyovarı tarafından oluşturulan okülo-genital bir hastalıktır. Hastalığın önlenmesinin zorluğu, tıbbi bakımın sınırlı olduğu endemik bölgelerle ilişkilidir. Etken, insan dışında bir rezervuara sahip değildir. Elementer cisimcik formu çevresel koşullara dayanıklıdır ancak spor değildir.",
+    "trap": "Öğrenci, etkenin çevresel dayanıklılığını sağlayan elementer cisimcik formu ile spor yapısını karıştırabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_chlamydia",
+    "sec": "full",
+    "stem": "Mycoplasma cinsi hangi sınıfta yer alır?",
+    "o": [
+      "Chlamydiae",
+      "Spirochaetes",
+      "Actinobacteria",
+      "Bacilli",
+      "Mollicutes"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Mycoplasma cinsi, hücre duvarı bulunmayan bakterileri içeren Mollicutes sınıfında yer alır. Bu sınıf, mikrobiyolojide kendine özgü yapısal özellikleri ile diğer bakterilerden ayrılan geniş bir grubu temsil eder. Mycoplasmataceae ailesinin en önemli üyeleri olan Mycoplasma ve Ureaplasma cinsleri, bu sınıflandırma içerisinde yer alarak patojenik özelliklerini sergilerler.",
+    "x": {
+      "A": "Chlamydiae, Chlamydia cinsini içeren farklı bir bakteri sınıfıdır.",
+      "B": "Spirochaetes, Treponema ve Borrelia gibi farklı morfolojideki bakterileri kapsayan bir sınıftır.",
+      "C": "Actinobacteria, genellikle yüksek G+C oranına sahip gram-pozitif bakterileri içeren bir gruptur.",
+      "D": "Bacilli, genellikle çomak şeklindeki bakterileri içeren bir sınıftır."
+    },
+    "p": 35,
+    "hl": "Mollicutes sınıfındadır.",
+    "akilda": "Mycoplasma ve Ureaplasma, Mollicutes sınıfında yer alan, hücre duvarı sentezleyemeyen bakterilerdir. Chlamydia ise Chlamydiae sınıfı içinde yer alır. Mycoplasma cinsi yaklaşık 160, Ureaplasma cinsi ise 8 tür içerir. Bu mikroorganizmaların sınıflandırması, klasik bakterilerden oldukça farklıdır.",
+    "trap": "Öğrenci, Chlamydia ve Mycoplasma'nın benzer klinik özellikler göstermesi nedeniyle aynı sınıfta olduklarını düşünebilir.",
+    "av": 1
+  }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "stem": "10 yaşında erkek çocuk küçük çarpmalar sonrası eklem içi kanama ile başvuruyor. aPTT 60 sn (N:25-35), Faktör VIII düzeyi <%1. Bu hastanın tanısı nedir?",
+    "o": [
+      "A) Hemofili A",
+      "B) Hemofili B (Noel hastalığı)",
+      "C) von Willebrand Hastalığı",
+      "D) Dissemine intravasküler koagülopati",
+      "E) İmmün trombositopenik purpura"
+    ],
+    "a": "A",
+    "deck": "bk_hemostaz",
+    "p": 15,
+    "hl": "Faktör VIII eksikliği → Hemofili A.",
+    "why": "Hemofili A Faktör VIII eksikliğiyle tanımlanır; B ise Faktör IX eksikliğidir.",
+    "sec": "full"
+  },
+  {
+    "stem": "Hemofili A için aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "A) Otozomal dominant kalıtılır",
+      "B) X'e bağlı resesif kalıtılır, taşıyıcı anneden geçer",
+      "C) Her iki cinsiyeti eşit etkiler",
+      "D) Faktör IX eksikliğine bağlıdır",
+      "E) PT uzaması tipik bulgusudur"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 15,
+    "hl": "X'e bağlı resesif → Erkeklerde görülür, taşıyıcı anneden geçer.",
+    "why": "Hemofili A X'e bağlı resesiftir; babadan oğula geçmez.",
+    "sec": "full"
+  },
+  {
+    "stem": "Primer hemostazda trombositlerin hasarlı endotele yapışmasına aracılık eden faktör hangisidir?",
+    "o": [
+      "A) Faktör VIII",
+      "B) von Willebrand faktörü (vWF)",
+      "C) Fibrinojen",
+      "D) Trombin",
+      "E) Faktör XIII"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 2,
+    "hl": "Bu işleme von Willebrand faktörü (vWF) aracılık eder",
+    "why": "vWF trombosit adezyonunda aracıdır; Faktör VIII ise koagülasyon kaskadındadır.",
+    "sec": "full"
+  },
+  {
+    "stem": "Koagülasyon kaskadında intrinsik yolu başlatan olay aşağıdakilerden hangisidir?",
+    "o": [
+      "A) Doku faktörü salınımı",
+      "B) Faktör VII aktivasyonu",
+      "C) Kanın kollajen gibi negatif yüklü yüzeylerle teması",
+      "D) Trombosit agregasyonu",
+      "E) Fibrinojen sentezi"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 5,
+    "hl": "Başlatan olay: Kanın kollajen gibi negatif yüklü yüzeylerle teması.",
+    "why": "İntrinsik (yavaş) yol negatif yüzeyle temas ile başlar; ekstrinsik yol ise doku faktörüyle.",
+    "sec": "full"
+  },
+  {
+    "stem": "Ekstrinsik koagülasyon yolunu başlatan olay hangisidir?",
+    "o": [
+      "A) Faktör XII aktivasyonu",
+      "B) Damar dışındaki dokuların açığa çıkması ile doku faktörü salınımı",
+      "C) vWF salınımı",
+      "D) Trombosit aktivasyonu",
+      "E) Plazminojen aktivasyonu"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 5,
+    "hl": "Başlatan olay: Damar dışındaki dokuların açığa çıkması → Doku faktörü (TF) salınır.",
+    "why": "Ekstrinsik (hızlı) yolda doku faktörü salınır, Faktör VII ile kompleks oluşturur.",
+    "sec": "full"
+  },
+  {
+    "stem": "Ortak koagülasyon yolunda trombin hangi reaksiyonu katalize eder?",
+    "o": [
+      "A) Faktör X'u Faktör Xa'ya çevirir",
+      "B) Protrombin'i trombine çevirir",
+      "C) Fibrinojeni fibrine çevirir",
+      "D) Plazminojeni plasminine çevirir",
+      "E) Faktör VIII'i aktive eder"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 4,
+    "hl": "Trombin, fibrinojeni fibrine çevirir.",
+    "why": "Trombin fibrinojen → fibrin dönüşümünü katalize eder; protorombin → trombin ise Faktör Xa tarafından olur.",
+    "sec": "full"
+  },
+  {
+    "stem": "Koagülasyon faktörlerinin fosfolipid yüzeylere tutunmasını sağlayan mekanizma aşağıdakilerden hangisidir?",
+    "o": [
+      "A) Faktör XIII çapraz bağlantısı",
+      "B) Gla bölgelerinin kalsiyuma bağlanması",
+      "C) vWF aracılığıyla adezyon",
+      "D) Trombomodulin aktivasyonu",
+      "E) Antitrombin inhibisyonu"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 7,
+    "hl": "Gla (γ-karboksiglutamat) bölgelerine bağlanarak koagülasyon faktörlerinin fosfolipid yüzeylere (özellikle trombosit membranına) tutunmasını sağlar.",
+    "why": "Kalsiyum, Gla bölgelerine bağlanarak Faktör II, VII, IX, X'un fosfolipid yüzeylere tutunmasını sağlar.",
+    "sec": "full"
+  },
+  {
+    "stem": "Kalsiyum şelatlayan EDTA ve sitrat gibi maddelerin laboratuvarda antikoagülan olarak kullanılmasının mekanizması nedir?",
+    "o": [
+      "A) Trombosit fonksiyonunu baskılar",
+      "B) Fibrinojeni parçalar",
+      "C) Kalsiyum olmadan koagülasyon durur",
+      "D) Protein C'yi aktive eder",
+      "E) Antitrombin etkisini artırır"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 7,
+    "hl": "Koagülasyon durur.",
+    "why": "Kalsiyum koagülasyon için mutlak gereklidir; şelatlanınca kaskad durur.",
+    "sec": "full"
+  },
+  {
+    "stem": "K vitamini eksikliğinde gamma-karboksilasyonu bozulan koagülasyon faktörleri hangileridir?",
+    "o": [
+      "A) Faktör I, II, V, VIII",
+      "B) Faktör II, VII, IX, X",
+      "C) Faktör XI, XII, XIII, fibrinojen",
+      "D) Faktör V, VIII, X, XI",
+      "E) Faktör I, V, VII, XI"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 8,
+    "hl": "Faktör II (protrombin), VII, IX, X",
+    "why": "K vitamini bağımlı faktörler: II, VII, IX, X ve antikoagülan Protein C, S.",
+    "sec": "full"
+  },
+  {
+    "stem": "68 yaşında warfarin kullanan erkek hastada PT belirgin uzamış, aPTT hafif uzamış, trombosit sayısı normal bulunuyor. Bu tabloya neden olan en önemli mekanizma nedir?",
+    "o": [
+      "A) Trombosit fonksiyon bozukluğu",
+      "B) Faktör VII'nin kısa yarı ömrü nedeniyle ekstrinsik yolun erken etkilenmesi",
+      "C) Fibrinojen eksikliği",
+      "D) vWF azalması",
+      "E) Antitrombin artışı"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 20,
+    "hl": "Faktör VII, ekstrinsik yolda görev alır ve yarı ömrü en kısa olan faktördür (~6 saat).",
+    "why": "Warfarin/VitK eks. → ilk düşen Faktör VII → PT erken ve belirgin uzar.",
+    "sec": "full"
+  },
+  {
+    "stem": "von Willebrand Hastalığı (Tip 1) için aşağıdakilerden hangisi yanlıştır?",
+    "o": [
+      "A) Kalıtımı otozomal dominanttır",
+      "B) Hem kadın hem erkek etkilenir",
+      "C) Yüzeyel kanamalar (burun, diş eti, menoraji) ön plandadır",
+      "D) Sadece erkekleri etkiler",
+      "E) Trombosit sayısı normaldir"
+    ],
+    "a": "D",
+    "deck": "bk_hemostaz",
+    "p": 23,
+    "hl": "Kalıtım: Otozomal dominant → Hem kadın hem erkek etkilenir",
+    "why": "vWH otozomal dominanttır; erkek ağırlıklı değil. Hemofili A ise X'e bağlıdır.",
+    "sec": "full"
+  },
+  {
+    "stem": "von Willebrand Hastalığı'nda aPTT'nin uzamasının mekanizması nedir?",
+    "o": [
+      "A) Trombosit sayısının düşmesi",
+      "B) Fibrinojen sentezinin azalması",
+      "C) vWF eksikliğine bağlı Faktör VIII'in stabil kalamaması ve yıkılması",
+      "D) K vitamini eksikliği",
+      "E) Doku faktörü aktivasyon bozukluğu"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 23,
+    "hl": "vWF azlığı, buna bağlı faktör VIII'in stabil kalamaması",
+    "why": "vWF Faktör VIII'i plazmada korur; eksikliğinde Faktör VIII yıkılır, aPTT uzar.",
+    "sec": "full"
+  },
+  {
+    "stem": "Heparinin antikoagülan etkisini gösterdiği mekanizma nedir?",
+    "o": [
+      "A) Protein C'yi aktive eder",
+      "B) K vitamini antagonizması yapar",
+      "C) Antitrombinin etkisini yaklaşık 1000 kat artırır",
+      "D) Fibrinojen sentezini inhibe eder",
+      "E) Plazminojeni aktive eder"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 28,
+    "hl": "Heparin, antitrombinin etkisini yaklaşık 1000 kat artırır.",
+    "why": "Heparin → antitrombin üzerinden trombin ve Faktör Xa inhibisyonu yapar.",
+    "sec": "full"
+  },
+  {
+    "stem": "Protein C'nin aktive edilmesi için hangi endotelyal protein gereklidir?",
+    "o": [
+      "A) Antitrombin",
+      "B) Plazminojen aktivatörü",
+      "C) Trombomodulin",
+      "D) von Willebrand faktörü",
+      "E) Faktör XIII"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 28,
+    "hl": "Trombin, endoteldeki trombomoduline bağlanınca Protein C'yi aktive eder (Aktive Protein C = APC).",
+    "why": "Trombin + trombomodulin kompleksi → Protein C aktivasyonu; bu antikoagülan mekanizmadır.",
+    "sec": "full"
+  },
+  {
+    "stem": "25 yaşında kadın hastada menoraji, diş çekimi sonrası uzun süreli kanama, peteşi ve purpura mevcut. PT normal, aPTT hafif uzamış, trombosit sayısı normal, kanama zamanı uzamış, vWF düşük. Bu bulgular hangi hastalıkla uyumludur?",
+    "o": [
+      "A) Hemofili A",
+      "B) Hemofili B",
+      "C) von Willebrand Hastalığı",
+      "D) Warfarin toksisitesi",
+      "E) Dissemine intravasküler koagülopati"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 23,
+    "hl": "von Willebrand Hastalığı (Tip 1)",
+    "why": "vWH: yüzeyel kanamalar, otozomal dominant, kanama zamanı uzar, trombosit sayısı normal.",
+    "sec": "full"
+  },
+  {
+    "stem": "MGP (Matrix Gla Proteini) K vitamini bağımlı fonksiyonları arasında aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "A) Kemik mineralizasyonunu sağlar",
+      "B) Arteriyel kalsifikasyonu önler",
+      "C) Koagülasyon kaskadını hızlandırır",
+      "D) Fibrinojen sentezini artırır",
+      "E) Trombosit aktivasyonunu sağlar"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 10,
+    "hl": "MGP'nin en önemli işlevi arteriyel kalsifikasyonu (damar sertliği) önlemektir.",
+    "why": "MGP damar duvarında kalsiyum-fosfat çökelmesini engelleyerek arteriyel kalsifikasyonu önler.",
+    "sec": "full"
+  },
+  {
+    "stem": "Hemofili A ile von Willebrand Hastalığı'nın ayırımında en belirleyici bulgu hangisidir?",
+    "o": [
+      "A) aPTT'nin uzaması",
+      "B) Trombosit sayısı",
+      "C) Kanama zamanı ve vWF düzeyi",
+      "D) PT'nin uzaması",
+      "E) Fibrinojen düzeyi"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 26,
+    "hl": "Kanama zamanı Uzamış Genelde normal",
+    "why": "vWH'da kanama zamanı uzar, vWF düşüktür; Hemofili A'da kanama zamanı genelde normaldir.",
+    "sec": "full"
+  },
+  {
+    "stem": "K vitamini eksikliğinde Osteokalsin yetersizliğinin primer sonucu nedir?",
+    "o": [
+      "A) Arteriyel kalsifikasyon",
+      "B) Kemik mineralizasyonu bozulur",
+      "C) Koagülasyon bozulur",
+      "D) Trombosit fonksiyonu azalır",
+      "E) Fibrinolitik sistem baskılanır"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 10,
+    "hl": "Osteokalsin kemiklerin mineralizasyonunda etkilidir.",
+    "why": "Osteokalsin K vitamini bağımlıdır; eksikliğinde kemik mineralizasyonu bozulur.",
+    "sec": "full"
+  },
+  {
+    "stem": "Sekonder hemostazın amacı aşağıdakilerden hangisidir?",
+    "o": [
+      "A) Vazokonstriksiyon sağlamak",
+      "B) Trombosit tıkacı oluşturmak",
+      "C) Fibrin ağının oluşmasıyla kan pıhtısının güçlenmesi",
+      "D) Plazmin aktivasyonu",
+      "E) vWF salınımını uyarmak"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 4,
+    "hl": "Fibrin ağının oluşmasıyla kan pıhtısının güçlenmesi.",
+    "why": "Primer hemostaz trombosit tıkacı oluştururken sekonder hemostaz fibrin ağıyla pıhtıyı sağlamlaştırır.",
+    "sec": "full"
+  },
+  {
+    "stem": "Fibrinolitik sistemde fibrin yıkımını gerçekleştiren aktif enzim hangisidir?",
+    "o": [
+      "A) Trombin",
+      "B) Faktör XIIIa",
+      "C) Plazmin",
+      "D) Protein C",
+      "E) Antitrombin"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 27,
+    "hl": "Plazminojen, plazmin'e dönüşür.",
+    "why": "Plazmin fibrin'i yıkar; plazminojen aktive olarak plazmine dönüşür.",
+    "sec": "full"
+  },
+  {
+    "stem": "aPTT testi esas olarak hangi koagülasyon yolunu değerlendirir?",
+    "o": [
+      "A) Yalnızca ekstrinsik yol",
+      "B) Yalnızca ortak yol",
+      "C) İntrinsik ve ortak yol",
+      "D) Fibrinolitik sistem",
+      "E) Primer hemostaz"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 14,
+    "hl": "İntrinsik + ortak yol → sekonder hemostaz",
+    "why": "aPTT intrinsik + ortak yolu değerlendirir; PT ise ekstrinsik + ortak yolu.",
+    "sec": "full"
+  },
+  {
+    "stem": "Warfarin tedavisi gören bir hastada ilk etkilenen ve PT'yi uzatan koagülasyon faktörü hangisidir?",
+    "o": [
+      "A) Faktör II",
+      "B) Faktör IX",
+      "C) Faktör X",
+      "D) Faktör VII",
+      "E) Faktör VIII"
+    ],
+    "a": "D",
+    "deck": "bk_hemostaz",
+    "p": 20,
+    "hl": "Warfarin ya da vitamin K eksikliğinde ilk düşen faktör VII olur → bu da ilk olarak PT'yi uzatır.",
+    "why": "Faktör VII yarı ömrü ~6 saattir, en kısa K vitamini bağımlı faktördür.",
+    "sec": "full"
+  },
+  {
+    "stem": "Protein S'nin antikoagülan işlevi için aşağıdakilerden hangisi doğrudur?",
+    "o": [
+      "A) Tek başına belirgin antikoagülan etkisi vardır",
+      "B) Trombini doğrudan inhibe eder",
+      "C) Aktive Protein C'nin kofaktörüdür",
+      "D) Plazminojeni aktive eder",
+      "E) Faktör XIII'ü inhibe eder"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 28,
+    "hl": "Aktive Protein C'nin kofaktörüdür.",
+    "why": "Protein S tek başına etkisizdir; APC kofaktörü olarak bazı koagülasyon faktörlerinin yıkımına katkı sağlar.",
+    "sec": "full"
+  },
+  {
+    "stem": "Hemofili A vakasında trombosit sayısı normalken aPTT neden uzamıştır?",
+    "o": [
+      "A) Trombosit fonksiyonu bozuktur",
+      "B) Ekstrinsik yolda sorun vardır",
+      "C) Faktör VIII eksikliği intrinsik yolu bozar",
+      "D) vWF azalmıştır",
+      "E) PT uzamasına yol açan Faktör VII eksiktir"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 17,
+    "hl": "Faktör VIII eksik → Bu nedenle aPTT uzamış.",
+    "why": "Hemofili A'da Faktör VIII intrinsik yolda eksik → aPTT uzar; trombositler etkilenmez.",
+    "sec": "full"
+  },
+  {
+    "stem": "Koagülasyon kaskadında Faktör Xa'nın protrombin'i trombine çevirmesi için hangisi gerekli değildir?",
+    "o": [
+      "A) Faktör Va",
+      "B) Kalsiyum (Ca²⁺)",
+      "C) Fosfolipid yüzey",
+      "D) Faktör Xa",
+      "E) Faktör VIII"
+    ],
+    "a": "E",
+    "deck": "bk_hemostaz",
+    "p": 5,
+    "hl": "Faktör Xa, Faktör Va ve kalsiyum (Ca²⁺) yardımıyla protrombin (Faktör II)'i → trombin (IIa)'e çevirir.",
+    "why": "Ortak yolda Xa + Va + Ca²⁺ protrombin'i trombine çevirir; Faktör VIII intrinsik yolda görev alır.",
+    "sec": "full"
+  },
+  {
+    "stem": "Hemofili A'da PT neden normaldir?",
+    "o": [
+      "A) K vitamini yeterlidir",
+      "B) Faktör VIII, PT ile ölçülen ekstrinsik yolda yer almaz",
+      "C) Trombosit sayısı normaldir",
+      "D) vWF fonksiyonu bozulmamıştır",
+      "E) Fibrinojen normal düzeydedir"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 16,
+    "hl": "Ekstrinsik yol sağlam.",
+    "why": "PT ekstrinsik + ortak yolu değerlendirir; Faktör VIII intrinsik yoldadır, PT'yi etkilemez.",
+    "sec": "full"
+  },
+  {
+    "stem": "Primer hemostazda trombosit tıkacı oluşmasına katkıda bulunmayan süreç hangisidir?",
+    "o": [
+      "A) Vazokonstriksiyon",
+      "B) Trombosit adezyonu",
+      "C) Trombosit aktivasyonu ve agregasyonu",
+      "D) Fibrin polimerizasyonu",
+      "E) vWF aracılıklı yapışma"
+    ],
+    "a": "D",
+    "deck": "bk_hemostaz",
+    "p": 2,
+    "hl": "Trombosit aktivasyonu ve agregasyonu: Trombositler şekil değiştirir, birbirine tutunur ve primer trombosit tıkacı oluşturur.",
+    "why": "Fibrin polimerizasyonu sekonder hemostaza aittir; primer hemostaz trombosit tıkacı ile tamamlanır.",
+    "sec": "practice"
+  },
+  {
+    "stem": "K vitamini karaciğerde hangi faktörlerin gamma-karboksilasyonunu sağlar?",
+    "o": [
+      "A) Faktör I, V, VIII, XI",
+      "B) Faktör II, VII, IX, X ve Protein C, S",
+      "C) Faktör XI, XII, fibrinojen, antitrombin",
+      "D) Faktör V, VIII, XIII ve plazminojen",
+      "E) Faktör I, II, V, XI"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 8,
+    "hl": "Karaciğerde sentezlenen aşağıdaki faktörlerin γkarboksilasyonunu sağlar:",
+    "why": "K vitamini: II, VII, IX, X + Protein C, S gamma-karboksilasyonu → fosfolipid bağlanması.",
+    "sec": "practice"
+  },
+  {
+    "stem": "von Willebrand Hastalığı'nda en tipik kanama tipi hangisidir?",
+    "o": [
+      "A) Derin kas içi hematom",
+      "B) Eklem içi kanama (hemarthroz)",
+      "C) Yüzeyel kanamalar: burun kanaması, menoraji, diş eti kanaması",
+      "D) İntrakraniyal kanama",
+      "E) Retroperitoneal hematom"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 24,
+    "hl": "Primer hemostaz bozulur → cilt ve mukozal kanamalar",
+    "why": "vWH primer hemostazı bozar → mukozal/yüzeyel kanamalar; Hemofili A ise derin kanama yapar.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Antitrombin karaciğerde sentezlenir ve hangi faktörü inhibe eder?",
+    "o": [
+      "A) Faktör X",
+      "B) Plazminojen",
+      "C) Trombin (Faktör IIa)",
+      "D) Faktör VIII",
+      "E) von Willebrand faktörü"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 28,
+    "hl": "Trombin (Faktör IIa) 'i inhibe eder.",
+    "why": "Antitrombin trombin inhibitörüdür; heparin bu etkiyi 1000 kat artırır.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Fibrin ağını çapraz bağlayarak sağlam pıhtı oluşturan faktör hangisidir?",
+    "o": [
+      "A) Faktör VIII",
+      "B) Faktör X",
+      "C) Faktör XIIIa",
+      "D) Protein C",
+      "E) Plazmin"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 5,
+    "hl": "stabil fibrin ağı oluşur (Faktör XIIIa yardımıyla çapraz bağlanır).",
+    "why": "Faktör XIIIa fibrin monomerlerini çapraz bağlayarak stabil pıhtı oluşturur.",
+    "sec": "practice"
+  },
+  {
+    "stem": "vWF'nin koagülasyon üzerindeki dolaylı etkisi nedir?",
+    "o": [
+      "A) Trombin aktivasyonunu sağlar",
+      "B) Faktör VIII'in plazmadaki stabilitesini korur",
+      "C) K vitamini bağımlı faktörleri aktive eder",
+      "D) Fibrinojen sentezini artırır",
+      "E) Protein C'yi aktive eder"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 24,
+    "hl": "2.Faktör VIII'in plazmada stabilitesini sağlar.",
+    "why": "vWF Faktör VIII'i plazmada korur; eksikliğinde Faktör VIII azalır, aPTT uzar.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Kanama zamanı hangi parametreyi değerlendirir?",
+    "o": [
+      "A) Ekstrinsik koagülasyon yolu",
+      "B) İntrinsik koagülasyon yolu",
+      "C) Primer hemostaz – trombosit fonksiyonu",
+      "D) Fibrinolitik sistem",
+      "E) K vitamini bağımlı faktörler"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 14,
+    "hl": "Primer hemostazı (özellikle trombosit fonksiyonu) değerlendirir",
+    "why": "Kanama zamanı primer hemostazı; aPTT/PT ise sekonder hemostazı değerlendirir.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Protein C K vitamini bağımlıdır. Aktive Protein C (APC) hangi kofaktörle çalışır?",
+    "o": [
+      "A) Protein Z",
+      "B) Protein S",
+      "C) Antitrombin",
+      "D) Fibrinojen",
+      "E) von Willebrand faktörü"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 28,
+    "hl": "APC, Protein S'nin yardımıyla bazı pıhtılaşma faktörlerini parçalar.",
+    "why": "APC + Protein S → Faktör Va ve VIIIa yıkımı → antikoagülan etki.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Hemofili A vakasında sekonder hemostaz bozukken primer hemostazın etkilenmemesinin nedeni nedir?",
+    "o": [
+      "A) K vitamini yeterlidir",
+      "B) Trombosit sayısı ve vWF fonksiyonu normaldir",
+      "C) Doku faktörü aktivasyonu artmıştır",
+      "D) Fibrinojen düzeyi yüksektir",
+      "E) PT normal olduğu için"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 17,
+    "hl": "Trombosit sayısı ve fonksiyonu normal.",
+    "why": "Hemofili A'da trombositler ve vWF normaldir, yalnızca Faktör VIII eksikliği vardır.",
+    "sec": "practice"
+  },
+  {
+    "stem": "PFA-100/200 testi ne için kullanılır?",
+    "o": [
+      "A) Ekstrinsik koagülasyon yolunu değerlendirmek",
+      "B) Trombosit adezyon ve agregasyon fonksiyonunu değerlendirmek",
+      "C) K vitamini düzeyini ölçmek",
+      "D) Fibrinojen seviyesini belirlemek",
+      "E) Antitrombin düzeyini ölçmek"
+    ],
+    "a": "B",
+    "deck": "bk_hemostaz",
+    "p": 14,
+    "hl": "Trombosit adezyon/agregasyon fonksiyonunu değerlendirir",
+    "why": "PFA-100/200 trombosit fonksiyonunu ve vWF'yi değerlendirmek için kanama zamanı yerine kullanılır.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Sekonder hemostaz bozuklukları (Hemofili A, warfarin toksisitesi) için hangi kanama tipi daha karakteristiktir?",
+    "o": [
+      "A) Peteşi",
+      "B) Mukozal kanama",
+      "C) Burun kanaması",
+      "D) Hematom, eklem içi kanama, derin doku kanaması",
+      "E) Purpura"
+    ],
+    "a": "D",
+    "deck": "bk_hemostaz",
+    "p": 15,
+    "hl": "Sekonder hemostaz → hematom, eklem içi kanama, derin doku kanaması daha karakteristik",
+    "why": "Primer hemostaz bozukluklarında peteşi/purpura; sekonder bozukluklarda hematom/hemarthroz.",
+    "sec": "practice"
+  },
+  {
+    "stem": "Warfarin ilişkili kanamanın tedavisinde hedef nedir?",
+    "o": [
+      "A) Heparin uygulamak",
+      "B) Trombosit transfüzyonu yapmak",
+      "C) K vitamini replasmanı yapmak ve Faktör II, VII, IX, X sentezini düzeltmek",
+      "D) Antitrombin infüzyonu vermek",
+      "E) Plazminojen inhibitörü uygulamak"
+    ],
+    "a": "C",
+    "deck": "bk_hemostaz",
+    "p": 19,
+    "hl": "eksiklik ve ilaç bir araya gelince faktör II, VII, IX, X sentezi azalır → koagülasyon bozulur",
+    "why": "Warfarin K vitamini antagonistidir; K vitamini replasmanıyla bağımlı faktörlerin sentezi yeniden sağlanır.",
+    "sec": "practice"
+  }
+]

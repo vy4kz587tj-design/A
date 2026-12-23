@@ -1,0 +1,262 @@
+[
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Karbonhidratların ağızda başlayan sindirimi sırasında tükürük α-amilazının (ptiyalin) etki mekanizması ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+  "o": [
+   "Nişastadaki α-1,6 bağlarını parçalayamaz",
+   "Mide asidine dayanıklı olup sindirime midede devam eder",
+   "Nişastayı tamamen serbest glukoz birimlerine kadar hidrolize eder",
+   "Emilimin gerçekleştiği temel basamağı ağız mukozasında başlatır",
+   "Yalnızca dallanma noktalarındaki bağları koparır"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Tükürük α-amilazı nişastadaki iç α-1,4 glikozidik bağlarını hidroliz ederek maltoz, maltotrioz ve α-limit dekstrinleri oluşturur. Ancak dallanma noktalarındaki α-1,6 bağlarını parçalayamaz. Mideye ulaştığında ise mide asidi tarafından inaktive edilir.",
+  "x": {
+   "B": "Mide asidi tükürük amilazını inaktive eder; bu nedenle midede önemli bir karbonhidrat sindirimi gerçekleşmez.",
+   "C": "Tükürük amilazı nişastayı tamamen glukoza kadar yıkamaz; maltoz, maltotrioz ve α-limit dekstrinler oluşturur.",
+   "D": "Karbonhidrat sindirimi ağızda başlasa da emilim yalnızca monosakkaritler şeklinde ve ince bağırsakta gerçekleşir.",
+   "E": "Tükürük amilazı dallanma noktalarındaki α-1,6 bağlarını parçalayamaz, düz zincirdeki α-1,4 bağlarını hidroliz eder."
+  },
+  "trap": "Amilazın polisakkaritleri doğrudan serbest glukoza kadar yıktığı veya midede de çalıştığı yanılgısına düşülmemelidir; amilaz α-1,6 bağlarına dokunamaz ve asitte inaktive olur.",
+  "p": 34,
+  "hl": "α-1,6 bağlarını parçalayamaz",
+  "akilda": "Amilaz α-1,4 bağını keser, α-1,6 dallanma noktasına dokunamaz."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "İnce bağırsak mukoza membranına bağlı fırçamsı kenar enzimlerinden trehalazın parçaladığı glikozidik bağ türü aşağıdakilerden hangisidir?",
+  "o": [
+   "α(1-4)",
+   "α(1-1)",
+   "α(1-6)",
+   "α(1-2)",
+   "β(1-4)"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İnce bağırsak mukoza membranına bağlı bir fırçamsı kenar disakkaridazı olan trehalaz, mantarlarda bulunan trehaloz disakkaritindeki iki glukoz molekülü arasında yer alan α(1-1) glikozidik bağını koparır.",
+  "x": {
+   "A": "Maltaz enzimi; maltoz, maltotrioz ve sınır dekstrinlerdeki α(1-4) bağlarını koparır.",
+   "C": "İzomaltaz enzimi; izomaltozdaki glikozlar arası α(1-6) bağını koparır.",
+   "D": "Sükraz enzimi; sükroz yapısındaki glikoz ve fruktoz arası α(1-2) bağını koparır.",
+   "E": "Laktaz enzimi; laktozdaki galaktoz ve glikoz arası β(1-4) bağını koparır."
+  },
+  "trap": "Maltaz [α(1-4)] ile trehalaz [α(1-1)] her ikisi de iki glukoz birimini ayırır; aralarındaki fark bağın tipidir (1-4 vs 1-1).",
+  "p": 37,
+  "hl": "Trehalaz : Trehaloz (glikozlar arası α(1-1) bağı)",
+  "akilda": "Trehalaz iki glukozu α(1-1) bağı üzerinden yıkar."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Diyetle alınan glukoz ve galaktozun ince bağırsak enterositlerinin lümen bakan apikal membranından hücre içine alınmasını sağlayan temel taşıyıcı ve transport mekanizması aşağıdakilerden hangisidir?",
+  "o": [
+   "GLUT-5 — Kolaylaştırılmış difüzyon",
+   "GLUT-2 — Sekonder aktif taşıma",
+   "SGLT-1 — Sekonder aktif taşıma",
+   "SGLT-1 — Basit difüzyon",
+   "GLUT-5 — Primer aktif taşıma"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Glukoz ve galaktoz, enterositlerin apikal membranından SGLT-1 (sodyum-glukoz kotransporteri 1) aracılığıyla sekonder aktif taşıma ile alınır. Bu süreçte bazolateral Na⁺/K⁺-ATPaz pompasının oluşturduğu Na⁺ konsantrasyon gradyenti kullanılır.",
+  "x": {
+   "A": "GLUT-5 apikal membrandan fruktozu kolaylaştırılmış difüzyon ile taşır.",
+   "B": "GLUT-2 bazolateral membranda yer alır ve monosakkaritleri kolaylaştırılmış difüzyonla kana verir.",
+   "D": "SGLT-1 basit difüzyon değil, sodyum gradyentine bağımlı sekonder aktif taşıma yapar.",
+   "E": "GLUT-5 bir kolaylaştırılmış difüzyon taşıyıcısıdır; aktif taşıma yapmaz."
+  },
+  "trap": "SGLT-1 primer aktif değil, sekonder aktiftir; ATP'yi doğrudan kendisi hidroliz etmez, bazolateraldeki Na⁺/K⁺-ATPaz pompasının enerjisini dolaylı kullanır.",
+  "p": 38,
+  "hl": "SGLT-1 (Sodyum-glukoz kotransporteri) ile alınır Sekonder aktif taşıma",
+  "akilda": "Glukoz ve galaktoz SGLT-1 ile sodyum sırtında sekonder aktif taşınır."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Monosakkaritlerin bağırsak lümeninden enterosit içine emilimi sırasında fruktozun apikal membrandan geçişini sağlayan taşıyıcı protein ve taşıma biçimi aşağıdakilerden hangisidir?",
+  "o": [
+   "SGLT-1 — Sekonder aktif taşıma",
+   "GLUT-2 — Kolaylaştırılmış difüzyon",
+   "Na⁺/K⁺-ATPaz — Primer aktif taşıma",
+   "GLUT-5 — Kolaylaştırılmış difüzyon",
+   "SGLT-2 — Sekonder aktif taşıma"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Fruktoz, enterositlerin lümene bakan apikal membranından GLUT-5 taşıyıcısı aracılığıyla, enerji harcanmaksızın kolaylaştırılmış difüzyon ile hücre içine alınır.",
+  "x": {
+   "A": "SGLT-1 fruktozu değil, glukoz ve galaktozu Na⁺ bağımlı sekonder aktif taşımayla alır.",
+   "B": "GLUT-2 fruktozu apikalden değil, bazolateral membrandan kana verir.",
+   "C": "Na⁺/K⁺-ATPaz bazolateral yerleşimli primer aktif bir pompadır, fruktoz taşımaz.",
+   "E": "SGLT-2 böbrek tübüllerinde glukoz geri emiliminde rol oynar; fruktozun bağırsaktan emilimiyle ilişkisizdir."
+  },
+  "trap": "Fruktoz taşınması sodyumdan ve enerjiden bağımsızdır; GLUT-5 ile sadece kolaylaştırılmış difüzyonla geçer.",
+  "p": 39,
+  "hl": "GLUT-5 ile alınır Kolaylaştırılmış difüzyon Enerji harcanmaz",
+  "akilda": "Fruktoz Beş harflidir, GLUT-5 ile difüzyonla geçer."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "İnce bağırsak enterositleri içine apikal membrandan alınmış olan glukoz, galaktoz ve fruktozun bazolateral membrandan kana verilmesini sağlayan ortak taşıyıcı aşağıdakilerden hangisidir?",
+  "o": [
+   "SGLT-1",
+   "GLUT-1",
+   "GLUT-4",
+   "GLUT-5",
+   "GLUT-2"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "İnce bağırsak epitel hücrelerinde apikalden farklı mekanizmalarla (SGLT-1 ve GLUT-5) alınan tüm monosakkaritler (glukoz, galaktoz ve fruktoz), bazolateral membranda yer alan GLUT-2 taşıyıcısı vasıtasıyla kana verilir.",
+  "x": {
+   "A": "SGLT-1 apikal membranda glukoz ve galaktozun hücre içine girişini sağlar.",
+   "B": "GLUT-1 eritrosit ve kan-beyin bariyeri gibi dokularda bazal glukoz alımını sağlar.",
+   "C": "GLUT-4 insülin bağımlı taşıyıcı olup kas ve yağ dokusunda bulunur.",
+   "D": "GLUT-5 sadece fruktozun apikal membrandan enterosite girişinde görev alır."
+  },
+  "trap": "Girişte glukoz/galaktoz (SGLT-1) ile fruktoz (GLUT-5) farklı kapıları kullanırken; kana çıkışta hepsi tek kapıyı (GLUT-2) kullanır.",
+  "p": 39,
+  "hl": "Tüm monosakkaritler: GLUT-2 ile kana verilir",
+  "akilda": "Giriş kapıları farklı, kana çıkış kapısı tek: GLUT-2."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Yirmi dört yaşında bir erkek hasta, süt içtikten yaklaşık 1 saat sonra karın ağrısı, şişkinlik ve sulu ishal şikâyetleriyle başvuruyor. Yapılan incelemede dışkı pH'sının 5,2 olduğu saptanıyor.\n\nBu hastada dışkı pH'sının asidik olmasının temel mekanizması aşağıdakilerden hangisidir?",
+  "o": [
+   "Kolon bakterilerinin sindirilemeyen laktozu fermente etmesi",
+   "Mide asidinin ince bağırsağa kontrolsüz ve aşırı geçişi",
+   "SGLT-1 taşıyıcısının aşırı çalışarak lümene H⁺ pompalaması",
+   "Enterosit bazolateral Na⁺/K⁺-ATPaz pompasının inhibe olması",
+   "Pankreatik amilazın kolon lümeninde bikarbonat tüketmesi"
+  ],
+  "a": "A",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Laktoz intoleransında sindirilemeyen laktoz kalın bağırsağa geçer. Kolon bakterileri laktozu fermente ederek gazlar (H₂, CH₄, CO₂) ve asidik fermentasyon ürünleri oluşturur. Bu durum dışkı pH'sının düşmesine (<6) ve asit dışkı oluşumuna yol açar.",
+  "x": {
+   "B": "Mide asidi duodenal bikarbonat ile nötralize edilir; tablonun nedeni mide asidi değildir.",
+   "C": "SGLT-1 lümene H⁺ pompalamaz; sodyum ve glukozu içeri kotransport eder.",
+   "D": "Na⁺/K⁺-ATPaz hücre içinde Na⁺/K⁺ dengesini sağlar, dışkıyı doğrudan asitleştirmez.",
+   "E": "Pankreatik amilaz kolonda bikarbonat tüketerek asidoza yol açmaz."
+  },
+  "trap": "Dışkı pH'sının düşmesi mide asidinden değil, kolon bakterilerinin laktozu fermente etmesi sonucu oluşan asidik ürünlerden kaynaklanır.",
+  "p": 41,
+  "hl": "Fermentasyon ürünleri pH’yı düşürür → asit dışkı (pH < 6)",
+  "akilda": "Bakteriyel laktoz fermentasyonu = Gaz (H2) + Asit dışkı (pH < 6)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Primer laktoz intoleransı şüphesiyle tetkik edilen bir hastada yapılan laboratuvar testlerinin beklenen sonuçları aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+  "o": [
+   "Hidrojen nefes testinde H₂ artmaz — Laktoz tolerans testinde kan glukozu fırlar",
+   "Hidrojen nefes testinde H₂ artar — Laktoz tolerans testinde kan glukozu artmaz",
+   "Hidrojen nefes testinde H₂ artar — Dışkı pH'sı 7,5'in üzerine çıkar",
+   "Laktoz tolerans testinde kan glukozu artar — Dışkı pH'sı düşer (<6)",
+   "Hidrojen nefes testinde nefeste metan azalır — Laktoz tolerans testinde kan glukozu artar"
+  ],
+  "a": "B",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Laktoz intoleransı tanısında: 1) Hidrojen nefes testinde laktoz bakterilerce fermente edildiği için nefeste H₂ artar (pozitif test), 2) Laktoz tolerans testinde laktoz parçalanıp emilemediği için kan glukozu artmaz, 3) Dışkı pH testi asidik çıkar (pH < 6).",
+  "x": {
+   "A": "Hidrojen nefes testinde H₂ artar, tolerans testinde ise glukoz emilemediği için kan glukozu artmaz.",
+   "C": "Dışkı pH'sı bazikleşmez, aksine asidik fermentasyon ürünleri nedeniyle <6 düzeyine düşer.",
+   "D": "Laktoz sindirilemediği için tolerans testinde kan glukozu artmaz.",
+   "E": "Bakteriyel fermentasyon sonucu nefeste hidrojen ve metan artar, kan glukozu ise yükselmez."
+  },
+  "trap": "Tolerans testinde glukozun artması normal sindirimi gösterir; intoleransta laktoz sindirilip glukoz kana geçemediği için kan glukozu artmaz.",
+  "p": 42,
+  "hl": "Laktoz tolerans testi: Kan glukoz artmaz",
+  "akilda": "Laktoz intoleransında: Nefeste H2 artar, kanda glukoz artmaz, dışkı pH'sı <6'ya düşer."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Sekonder laktaz eksikliğinin etiyopatogenezinde rol oynayan temel faktör aşağıdakilerden hangisidir?",
+  "o": [
+   "Çocukluk sonrası laktaz gen ekspresyonunun fizyolojik azalması",
+   "Laktaz geninde otozomal resesif kalıtılan mutasyon bulunması",
+   "İnce bağırsak mukozasında hasar meydana gelmesi",
+   "SGLT-1 geninde kalıtsal fonksiyon kaybı mutasyonu",
+   "Pankreas ekzokrin enzim salgısının konjenital yetersizliği"
+  ],
+  "a": "C",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Sekonder laktaz eksikliği, ince bağırsak mukozasında gelişen hasara bağlı olarak (örneğin gastroenterit veya çölyak hastalığı gibi tablolarda) fırçamsı kenar enzimlerinin kaybı sonucu ortaya çıkar.",
+  "x": {
+   "A": "Çocukluk sonrası fizyolojik genetik azalma primer (doğal) laktaz eksikliğinin özelliğidir.",
+   "B": "Doğumdan itibaren ağır ishalle giden otozomal resesif mutasyon konjenital laktaz eksikliğidir.",
+   "D": "SGLT-1 mutasyonu glukoz-galaktoz malabsorbsiyonuna yol açar, sekonder laktaz eksikliği mukozal hasarla oluşur.",
+   "E": "Pankreatik ekzokrin yetmezlik laktazı etkilemez; laktaz pankreastan değil ince bağırsak fırçamsı kenarından salgılanır."
+  },
+  "trap": "Primer eksiklik yaşla fizyolojik azalmadır, sekonder eksiklik ise mukozal hasar (gastroenterit, çölyak) sonucu gelişir.",
+  "p": 43,
+  "hl": "İnce bağırsak mukozası hasarına bağlı gelişir (örnek: gastroenterit, çölyak hastalığı)",
+  "akilda": "Sekonder laktaz eksikliği = Mukozal hasar (Çölyak/Gastroenterit)."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Konjenital sükraz-izomaltaz eksikliği ile ilgili aşağıdaki moleküler ve klinik özelliklerden hangisi doğrudur?",
+  "o": [
+   "Sükraz ve izomaltaz enzimleri iki ayrı gen tarafından bağımsız olarak kodlanır",
+   "Otozomal dominant kalıtılan ve en sık Asya toplumlarında görülen bir tablodur",
+   "Diyetten sükrozun çıkarılması klinik tabloyu düzeltmede etkisizdir",
+   "Kompleks tek bir gen tarafından tek bir prekürsör polipeptid olarak kodlanır",
+   "İzomaltaz bölgesi yapısal olarak sükraza göre çok daha dayanıksızdır"
+  ],
+  "a": "D",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "Sükraz-izomaltaz kompleksi, tek bir gen tarafından kodlanan tek bir prekürsör polipeptid olarak sentezlenir ve daha sonra proteolitik olarak iki alt birime (sükraz ve izomaltaz) ayrılır. Otozomal resesif kalıtılır ve sükroz sindirimi bozulur.",
+  "x": {
+   "A": "İki ayrı genden değil; tek bir gen tarafından tek bir öncül (prekürsör) polipeptid olarak sentezlenir.",
+   "B": "Otozomal resesiftir ve Grönland ile Kanada Eskimolarında yüksek sıklıkta (1/20) görülür.",
+   "C": "Tedavide diyetten sükrozun çıkarılması ve enzim replasmanı fayda sağlar.",
+   "E": "İzomaltaz bölgesi yapısal olarak daha dayanıklıdır ve bazı mutasyonlarda az miktarda aktivite kalabilir."
+  },
+  "trap": "İki ayrı enzim aktivitesi olmasına rağmen sükraz-izomaltaz tek bir gen tarafından tek bir polipeptid olarak kodlanır.",
+  "p": 45,
+  "hl": "tek bir gen tarafından kodlanır → tek bir prekürsör polipeptid",
+  "akilda": "Sükraz-İzomaltaz: Tek gen, tek prekürsör polipeptid, AR geçiş."
+ },
+ {
+  "deck": "bk_karb",
+  "sec": "full",
+  "stem": "Enterosit apikal membranında yer alan SGLT-1 taşıyıcısında genetik bozukluk bulunan bir bebekte, aşağıdaki monosakkarit çiftlerinden hangisinin bağırsaktan emilimi doğrudan bozulur ve ozmotik diyareye neden olur?",
+  "o": [
+   "Glukoz ve Fruktoz",
+   "Fruktoz ve Galaktoz",
+   "Yalnızca Fruktoz",
+   "Maltoz ve Sükroz",
+   "Glukoz ve Galaktoz"
+  ],
+  "a": "E",
+  "src": "Komite slaytı",
+  "tag": "slayt",
+  "why": "SGLT-1 (sodyum-glukoz kotransporteri 1), hem glukoz hem de galaktozun Na⁺ bağımlı sekonder aktif transport ile hücreye alınmasını sağlar. SGLT-1 bozukluğunda her iki monosakkarit de emilemez ve lümende kalarak ozmotik diyareye neden olur.",
+  "x": {
+   "A": "Fruktoz GLUT-5 ile emildiği için SGLT-1 bozukluğundan doğrudan etkilenmez.",
+   "B": "Fruktoz SGLT-1 ile değil, GLUT-5 ile kolaylaştırılmış difüzyonla taşınır.",
+   "C": "Fruktoz emilimi GLUT-5 üzerinden enerji harcanmadan devam eder.",
+   "D": "Maltoz ve sükroz disakkarittir; SGLT-1 ise monosakkarit kotransporteridir."
+  },
+  "trap": "SGLT-1 sadece glukozu değil, galaktozu da taşır. Fruktoz ise tamamen ayrı bir taşıyıcı olan GLUT-5'i kullanır.",
+  "p": 39,
+  "hl": "Glukoz + galaktoz emilemez 👉 Ozmotik diyare",
+  "akilda": "SGLT-1 bozulursa Glukoz ve Galaktoz kalır, ozmotik ishal yapar; fruktoz GLUT-5 ile kurtulur."
+ }
+]

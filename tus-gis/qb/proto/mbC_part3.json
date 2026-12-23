@@ -1,0 +1,1397 @@
+[
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 2'ye göre Salmonella'da kapsüllü olanlarda hangi antijen bulunur?",
+"o": [
+"Vi kapsül antijeni",
+"M antijeni",
+"H antijeni yalnızca",
+"O antijeni yalnızca",
+"K1 antijeni"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Kapsüllü olanların Vi Kapsül antijeni bulunur**.",
+"x": {
+"B": "M antijeni mukoid koloni oluşturanlarda bulunur.",
+"C": "H antijeni kirpik antijenidir.",
+"D": "O antijeni somatik antijendir, kapsül değil.",
+"E": "K1 E. coli yenidoğan menenjiti antijenidir."
+},
+"p": 2,
+"hl": "Kapsüllü olanların Vi Kapsül antijeni bulunur",
+"akilda": "Salmonella kapsül: Vi antijeni."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 2'ye göre Salmonella'da mukoid koloni oluşturanlarda hangi antijen bulunur?",
+"o": [
+"Vi antijeni",
+"M antijeni",
+"H antijeni",
+"O antijeni",
+"F-1 antijeni"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Mukoid koloni oluşturanlarda M antijeni** bulunur.",
+"x": {
+"A": "Vi antijeni kapsüllü olanlarda bulunur.",
+"C": "H antijeni kirpik antijenidir.",
+"D": "O antijeni somatik LPS antijenidir.",
+"E": "F-1 Yersinia zarf antijenidir."
+},
+"p": 2,
+"hl": "Mukoid koloni oluşturanlarda M antijeni",
+"akilda": "Salmonella mukoid: M antijeni."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 4'e göre Salmonella'nın IMViC profili nasıldır?",
+"o": [
+"İndol (+), MR (+), VP (-), sitrat (-)",
+"Hepsi pozitif",
+"İndol (-), MR (+), VP (-), sitrat (+)",
+"İndol (-), MR (-), VP (+), sitrat (+)",
+"Hepsi negatif"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella **İMVİC: - + - +**.",
+"x": {
+"A": "Bu E. coli profilidir.",
+"B": "Slaytta Salmonella IMViC - + - +'dir.",
+"D": "Bu Klebsiella profiline benzer.",
+"E": "Slaytta MR ve sitrat pozitiftir."
+},
+"p": 4,
+"hl": "İMVİC: - + - +",
+"akilda": "Salmonella IMViC: - + - +."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 4'e göre Salmonella'nın TSI reaksiyonu nasıldır?",
+"o": [
+"Dipte ve yatıkta asit (tümü sarı)",
+"Dipte ve yatıkta alkali",
+"Yatıkta asit, dipte alkali",
+"Dipte asit (sarı), yatıkta alkali (kırmızı)",
+"Hiç renk değişikliği yok"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **TSİ de dipte asit(sarı) yatıkta alkali (kırmızı)**.",
+"x": {
+"A": "Bu laktoz fermente eden koliform özelliğidir.",
+"B": "Bu nonfermenter özelliğidir.",
+"C": "Slaytta dip asit, yatık alkalidir.",
+"E": "Slaytta dip sarı, yatık kırmızıdır."
+},
+"p": 4,
+"hl": "TSİ de dipte asit(sarı) yatıkta alkali (kırmızı)",
+"akilda": "Salmonella TSI: dip asit/yatık alkali (laktoz -)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 4'e göre Salmonella laktoz ve glukoz açısından nasıldır?",
+"o": [
+"Hem laktoz hem glukoz pozitif",
+"Laktoz pozitif, glukoz negatif",
+"Her ikisi negatif",
+"Yalnız sükroz pozitif",
+"Laktoza etkisiz, glukoz pozitif"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Laktoza etki etmez glukoz (+)** dir.",
+"x": {
+"A": "Slaytta laktoza etki etmez.",
+"B": "Slaytta laktoza etkisiz, glukoz (+)'tir.",
+"C": "Slaytta glukoz (+)'tir.",
+"D": "Slaytta glukoz pozitif, laktoz etkisizdir."
+},
+"p": 4,
+"hl": "Laktoza etki etmez glukoz (+)",
+"akilda": "Salmonella: laktoz (-), glukoz (+)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 5'e göre S. typhi hangi adla da bilinir?",
+"o": [
+"Eberth basili",
+"Friedlander basili",
+"Koch basili",
+"Ducrey basili",
+"Shiga basili"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **S.typhi(Eberth basili)**.",
+"x": {
+"B": "Friedlander basili K. pneumoniae'dir.",
+"C": "Koch basili tüberküloz etkenidir.",
+"D": "Ducrey basili H. ducreyi'dir.",
+"E": "Shiga basili S. dysenteriae tip 1'dir."
+},
+"p": 5,
+"hl": "S.typhi(Eberth basili)",
+"akilda": "S. typhi = Eberth basili."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 5'e göre tifo hastalığına en sık hangi bakteri neden olur?",
+"o": [
+"S. enteritidis",
+"S. typhi",
+"S. typhimurium",
+"S. paratyphi A",
+"Shigella sonnei"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İnsanlarda tifo hastalığına en sık bu bakteri** (S. typhi) neden olur.",
+"x": {
+"A": "Slaytta tifoya en sık S. typhi neden olur.",
+"C": "S. typhimurium daha çok enterokolit yapar.",
+"D": "Slaytta tifo en sık S. typhi'dir.",
+"E": "Shigella basilli dizanteri etkenidir."
+},
+"p": 5,
+"hl": "İnsanlarda tifo hastalığına en sık bu bakteri neden olur",
+"akilda": "Tifo en sık: S. typhi."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 5'e göre S. typhi glukozu nasıl parçalar?",
+"o": [
+"Bol gaz oluşturarak",
+"Hiç parçalamadan",
+"Gaz yapmadan",
+"Yalnız oksidatif yolla",
+"Laktozla birlikte"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: S. typhi **Glukozu Gaz yapmadan parçalar**.",
+"x": {
+"A": "Slaytta S. typhi glukozu gaz yapmadan parçalar.",
+"B": "Slaytta glukozu parçalar ama gaz yapmaz.",
+"D": "Slaytta glukozu fermente eder, gazsız.",
+"E": "Slaytta laktoza etkisizdir."
+},
+"p": 5,
+"hl": "Glukozu Gaz yapmadan parçalar",
+"akilda": "S. typhi: glukoz (+), gaz yok."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 10'a göre Vi antijeninin virülanstaki rolü nedir?",
+"o": [
+"Fagositozu artırır",
+"Toksin salgılar",
+"Bağırsak hareketini artırır",
+"Fagositozdan korunmayı sağlar (opsonizasyonu azaltır)",
+"Isı direnci verir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Vi ag fagositozdan korunmayı sağlar** opsonizasyonu azaltır.",
+"x": {
+"A": "Slaytta Vi antijeni fagositozdan korur.",
+"B": "Slaytta Vi antijeni antifagositiktir.",
+"C": "Slaytta Vi fagositozdan korunma sağlar.",
+"E": "Slaytta Vi fagositozdan korunmayı sağlar."
+},
+"p": 10,
+"hl": "Vi ag fagositozdan korunmayı sağlar",
+"akilda": "Vi antijeni: antifagositik, opsonizasyonu azaltır."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 10'a göre S. typhi'yi diğer salmonellalardan daha virülan yapan antijen hangisidir?",
+"o": [
+"M antijeni",
+"H antijeni",
+"O antijeni",
+"K1 antijeni",
+"Vi antijeni"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **S.typhi bu antijeni (Vi) taşır ve diğer salmonellalardan daha virulandır**.",
+"x": {
+"A": "Slaytta virülansı artıran Vi antijenidir.",
+"B": "H antijeni kirpik antijenidir.",
+"C": "Slaytta ekstra virülansı Vi antijeni sağlar.",
+"D": "K1 E. coli antijenidir."
+},
+"p": 10,
+"hl": "S.typhi bu antijeni taşır ve diğer salmonellalardan daha virulandır",
+"akilda": "S. typhi: Vi antijeni → daha virülan."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 8'e göre O antijenine karşı oluşan antikorlar hangi tipte ve ne zaman oluşur?",
+"o": [
+"IgM yapısında, enfeksiyonun 7. gününde",
+"IgG yapısında, 2. haftada",
+"IgA yapısında, 1. ayda",
+"IgE yapısında, 3. haftada",
+"IgM yapısında, 1. saatte"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: O antijenine karşı **Buna karşı oluşan antikorlar, IgM yapısında** olup 7. günde oluşur.",
+"x": {
+"B": "Bu H antijenine karşı antikor özelliğidir.",
+"C": "Slaytta O antikoru IgM, 7. gündür.",
+"D": "Slaytta O antikoru IgM yapısındadır.",
+"E": "Slaytta O antikoru 7. günde oluşur."
+},
+"p": 8,
+"hl": "Buna karşı oluşan antikorlar, IgM yapısında",
+"akilda": "Anti-O: IgM, 7. gün, yeni enfeksiyon."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 9'a göre H antijenine karşı gelişen antikorlar hangi tiptedir ve ne zaman oluşur?",
+"o": [
+"IgM yapısında, 7. günde",
+"IgG yapısında, enfeksiyonun 2. haftasında",
+"IgA yapısında, 1. ayda",
+"IgE yapısında, 1. günde",
+"IgG yapısında, 1. saatte"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: H antijenine karşı **Buna karşı gelişen antikorlar IgG tabiatında** olup 2. haftada oluşur.",
+"x": {
+"A": "Bu O antijenine karşı antikor özelliğidir.",
+"C": "Slaytta H antikoru IgG, 2. haftadır.",
+"D": "Slaytta H antikoru IgG yapısındadır.",
+"E": "Slaytta H antikoru 2. haftada oluşur."
+},
+"p": 9,
+"hl": "Buna karşı gelişen antikorlar IgG tabiatında",
+"akilda": "Anti-H: IgG, 2. hafta, eski enfeksiyon."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 15'e göre Salmonella'da endotoksin rolünü hangi yapı üstlenir?",
+"o": [
+"Vi kapsül antijeni",
+"H kamçı proteini",
+"Hücre duvarındaki LPS tabakası",
+"Shiga toksini",
+"M antijeni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella hücre duvarındaki **LPS tabaka ENDOTOKSİN rolündedir**.",
+"x": {
+"A": "Slaytta endotoksin LPS tabakasıdır.",
+"B": "Endotoksin LPS'tir, kamçı değil.",
+"D": "Shiga toksini Shigella ekzotoksinidir.",
+"E": "Slaytta endotoksin LPS tabakasıdır."
+},
+"p": 15,
+"hl": "LPS tabaka ENDOTOKSİN rolündedir",
+"akilda": "Salmonella endotoksin: LPS."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 16'ya göre Salmonella'nın yaptığı hastalık tablolarından biri hangisidir?",
+"o": [
+"Boğmaca",
+"Gazlı gangren",
+"Difteri",
+"Genel enfeksiyon bulgularıyla seyreden tifo/paratifo",
+"Tetanoz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Salmonella tabloları: **Genel enfeksiyon bulguları ile seyreden tifo ve paratifo**, enterokolit, sepsis, taşıyıcılık.",
+"x": {
+"A": "Boğmaca B. pertussis hastalığıdır.",
+"B": "Gazlı gangren C. perfringens etkenidir.",
+"C": "Difteri C. diphtheriae hastalığıdır.",
+"E": "Tetanoz C. tetani hastalığıdır."
+},
+"p": 16,
+"hl": "Genel enfeksiyon bulguları ile seyreden tifo ve paratifo",
+"akilda": "Salmonella: tifo/paratifo, enterokolit, sepsis, taşıyıcılık."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 18'e göre Salmonella ısıya karşı nasıldır?",
+"o": [
+"Isıya çok dirençli, 100 °C'de bile canlı",
+"Spor sayesinde ısıya dayanıklı",
+"Yalnız dondurmayla ölür",
+"Isıdan hiç etkilenmez",
+"Isıya duyarlı, 55 °C'de 1 saatte ölür"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonellalar ısıya duyarlı; **55°C da 1 saatte ölürler**.",
+"x": {
+"A": "Slaytta 55 °C'de 1 saatte ölür.",
+"B": "Salmonella sporsuzdur.",
+"C": "Slaytta soğukta dayanıklı, ısıya duyarlıdır.",
+"D": "Slaytta 55 °C'de 1 saatte ölür."
+},
+"p": 18,
+"hl": "55°C da 1 saatte ölürler",
+"akilda": "Salmonella: 55 °C/1 saatte ölür; soğukta dayanıklı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 20'ye göre Salmonella enfeksiyonu için ağızdan alınması gereken bakteri sayısı yaklaşık nedir?",
+"o": [
+"100.000 - 100.000.000 arasında",
+"10 bakteri",
+"1 bakteri",
+"100 bakteri",
+"Tek bir spor"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **İnfeksiyon yapabilmesi için ağız yoluyla 100 000** - 100 000 000 bakteri alınmalıdır.",
+"x": {
+"B": "Düşük enfektif doz tularemi/Shigella içindir; Salmonella yüksek dozdur.",
+"C": "Slaytta çok yüksek sayıda bakteri gerekir.",
+"D": "100 bakteri Shigella için geçerlidir.",
+"E": "Salmonella sporsuzdur; yüksek doz gerekir."
+},
+"trap": "Shigella 100 bakteri, Salmonella çok daha yüksek doz ister.",
+"p": 20,
+"hl": "İnfeksiyon yapabilmesi için ağız yoluyla 100 000",
+"akilda": "Salmonella enfektif doz: 10^5-10^8 (yüksek)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 20'ye göre Salmonella mide asidine karşı nasıldır?",
+"o": [
+"Mide asidine tümüyle dirençli",
+"Mide asidine duyarlıdır",
+"Mide asidini nötralize eder",
+"Asitte daha hızlı ürer",
+"Spor sayesinde asitten korunur"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Mide asidine duyarlıdırlar**; antiasit/bol su ile mideden geçerler.",
+"x": {
+"A": "Slaytta mide asidine duyarlıdır.",
+"C": "Slaytta duyarlıdır; antiasitlerle geçiş kolaylaşır.",
+"D": "Slaytta mide asidine duyarlıdır.",
+"E": "Salmonella sporsuzdur."
+},
+"p": 20,
+"hl": "Mide asidine duyarlıdırlar",
+"akilda": "Salmonella: mide asidine duyarlı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 22'ye göre tifonun ortalama kuluçka süresi ne kadardır?",
+"o": [
+"24-48 saat",
+"2-6 gün",
+"10-14 gün",
+"1-2 saat",
+"6-8 hafta"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Tifo **Kuluçka süresi ortalama 10-14 gündür**.",
+"x": {
+"A": "24-48 saat enterokolit kuluçkasıdır.",
+"B": "2-6 gün shigelloz kuluçkasıdır.",
+"D": "Slaytta tifo kuluçkası 10-14 gündür.",
+"E": "Slaytta tifo kuluçkası 10-14 gündür."
+},
+"p": 22,
+"hl": "Kuluçka süresi ortalama 10-14 gündür",
+"akilda": "Tifo kuluçka: ortalama 10-14 gün."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 23'e göre tifo ateşinin tipik seyri nasıldır?",
+"o": [
+"Sabah yükselir, gece düşer",
+"Gün boyu sabit kalır",
+"Hiç ateş olmaz",
+"Sabah düşer, gece yükselir (sabah-akşam farkı 0,5-1 derece)",
+"Yalnız öğlen yükselir"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Tifo ateşi **Sabahları düşer geceleri yükselir**.",
+"x": {
+"A": "Slaytta tersine, sabah düşer gece yükselir.",
+"B": "Slaytta gün içinde dalgalanır.",
+"C": "Slaytta ateş tipiktir.",
+"E": "Slaytta sabah düşer, gece yükselir."
+},
+"p": 23,
+"hl": "Sabahları düşer geceleri yükselir",
+"akilda": "Tifo ateşi: sabah düşük, gece yüksek."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 24'e göre tifolu hastaların kan tablosunda tipik bulgu nedir?",
+"o": [
+"Belirgin lökositoz",
+"Eozinofili",
+"Trombositoz",
+"Polisitemi",
+"Lökopeni (eozinofil kaybı, sola kayma)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Tifolu hastalarda kanda lökopeni vardır**.",
+"x": {
+"A": "Slaytta tifoda lökopeni vardır.",
+"B": "Slaytta eozinofiller kaybolur.",
+"C": "Slaytta tipik bulgu lökopenidir.",
+"D": "Slaytta tifoda lökopeni görülür."
+},
+"trap": "Shigellozda lökositoz; tifoda lökopeni.",
+"p": 24,
+"hl": "Tifolu hastalarda kanda lökopeni vardır",
+"akilda": "Tifo: lökopeni, eozinofil kaybı, sola kayma."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 25'e göre enterokolite en sık hangi Salmonella suşları neden olur?",
+"o": [
+"S. typhimurium ve S. enteritidis",
+"S. typhi ve S. paratyphi",
+"S. dysenteriae",
+"S. sonnei",
+"S. cholerasuis yalnızca"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Enterokolite **En sık S.typhimurium ve S.enteritidis** suşları neden olur.",
+"x": {
+"B": "Bunlar tifo/paratifo etkenleridir.",
+"C": "Bu bir Shigella türüdür.",
+"D": "Bu bir Shigella türüdür.",
+"E": "S. cholerasuis daha çok sepsis yapar."
+},
+"p": 25,
+"hl": "En sık S.typhimurium ve S.enteritidis",
+"akilda": "Enterokolit: S. typhimurium, S. enteritidis."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 25'e göre Salmonella enterokolitinin kuluçka süresi nedir?",
+"o": [
+"10-14 gün",
+"24-48 saat",
+"6-8 hafta",
+"1 saat",
+"2-6 gün"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Enterokolit **Kuluçka dönemi 24-48 saattir**.",
+"x": {
+"A": "10-14 gün tifo kuluçkasıdır.",
+"C": "Slaytta enterokolit kuluçkası 24-48 saattir.",
+"D": "Slaytta kuluçka 24-48 saattir.",
+"E": "2-6 gün shigelloz kuluçkasıdır."
+},
+"p": 25,
+"hl": "Kuluçka dönemi 24-48 saattir",
+"akilda": "Enterokolit kuluçka: 24-48 saat."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 28'e göre dışkıdaki Salmonella miktarını çoğaltmak için kullanılan zenginleştirme besiyeri hangisidir?",
+"o": [
+"MacConkey agar",
+"Kanlı agar",
+"Selenit F besiyeri",
+"Löwenstein-Jensen",
+"Bordet-Gengou"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Selenite F besiyeri ise dışkı örneğinde bulunan Salmonella miktarını** çoğaltmak için kullanılır.",
+"x": {
+"A": "MacConkey ayırt edici besiyeridir, zenginleştirme değil.",
+"B": "Slaytta zenginleştirme için Selenit F kullanılır.",
+"D": "Bu tüberküloz besiyeridir.",
+"E": "Bu boğmaca besiyeridir."
+},
+"p": 28,
+"hl": "Selenite F besiyeri ise dışkı örneğinde bulunan Salmonella miktarını",
+"akilda": "Salmonella zenginleştirme: Selenit F."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 32'ye göre Salmonella serolojik tanısında kullanılan test hangisidir?",
+"o": [
+"Weil-Felix testi",
+"Wright testi",
+"Sereny testi",
+"Gruber-Widal testi",
+"Rose Bengal testi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Serolojik tanı için **GRUBEL WİDAL testi** yapılır (O ve H antikorları).",
+"x": {
+"A": "Weil-Felix Proteus-riketsiya testidir.",
+"B": "Wright bruselloz testidir.",
+"C": "Sereny invazyon testidir.",
+"E": "Rose Bengal bruselloz lam testidir."
+},
+"p": 32,
+"hl": "GRUBEL WİDAL testi",
+"akilda": "Salmonella serolojisi: Gruber-Widal."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 33'e göre Widal testinde Anti-O ve Anti-H antikorları neyi gösterir?",
+"o": [
+"Anti-O eski, Anti-H yeni enfeksiyon",
+"Her ikisi de yalnız aşıyı gösterir",
+"Anti-O taşıyıcılığı, Anti-H bağışıklığı",
+"İkisinin de tanısal değeri yoktur",
+"Anti-O yeni, Anti-H eski enfeksiyonu gösterir"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Anti O yeni enfeksiyonu gösterirken, Anti H eski enfeksiyonun göstergesidir**.",
+"x": {
+"A": "Slaytta tersidir: Anti-O yeni, Anti-H eski.",
+"B": "Slaytta enfeksiyon zamanını gösterirler.",
+"C": "Slaytta Anti-O yeni, Anti-H eski enfeksiyondur.",
+"D": "Slaytta ikisi de tanısaldır."
+},
+"p": 33,
+"hl": "Anti O yeni enfeksiyonu gösterirken, Anti H eski enfeksiyonun göstergesidir",
+"akilda": "Anti-O: yeni; Anti-H: eski enfeksiyon."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 34'e göre tifo tedavisinde ilk seçenek ilaç grubu hangisidir?",
+"o": [
+"Kinolonlar",
+"Penisilinler",
+"Aminoglikozidler",
+"Metronidazol",
+"Vankomisin"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Tifo tedavisinde de kinolonlar ilk seçenek** ilaçtır.",
+"x": {
+"B": "Slaytta tifo tedavisinde ilk seçenek kinolonlardır.",
+"C": "Slaytta ilk seçenek kinolonlardır.",
+"D": "Metronidazol anaeroplara yöneliktir.",
+"E": "Vankomisin Gram pozitiflere yöneliktir."
+},
+"p": 34,
+"hl": "Tifo tedavisinde de kinolonlar ilk seçenek",
+"akilda": "Tifo tedavisi: kinolon (ilk seçenek)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 35'e göre S. typhi'ye karşı Vi polisakkarit aşısının koruyuculuğu nasıldır?",
+"o": [
+"Ömür boyu %100 koruma",
+"Üç yıl süreyle %70-80 koruyuculuk",
+"Yalnız 1 ay koruma",
+"Hiç koruyuculuğu yok",
+"10 yıl %95 koruma"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Vi polisakkariti içeren aşının üç yıl süreyle %70-80** koruyuculuğu vardır.",
+"x": {
+"A": "Slaytta 3 yıl %70-80 koruma verilir.",
+"C": "Slaytta koruma 3 yıl sürer.",
+"D": "Slaytta %70-80 koruma vardır.",
+"E": "Slaytta 3 yıl %70-80 koruma verilir."
+},
+"p": 35,
+"hl": "Vi polisakkariti içeren aşının üç yıl süreyle %70-80",
+"akilda": "S. typhi Vi aşısı: 3 yıl, %70-80."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 36'ya göre Shigella hangi hastalığın etkenidir?",
+"o": [
+"Tifo",
+"Kolera",
+"Basilli dizanteri",
+"Enterokolit (Salmonella tipi)",
+"Botulizm"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **Basilli dizanteri etkeni**.",
+"x": {
+"A": "Tifo S. typhi etkenidir.",
+"B": "Kolera Vibrio cholerae etkenidir.",
+"D": "Slaytta Shigella basilli dizanteri etkenidir.",
+"E": "Botulizm C. botulinum etkenidir."
+},
+"p": 36,
+"hl": "Basilli dizanteri etkeni",
+"akilda": "Shigella: basilli dizanteri."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 36'ya göre Shigella'nın enfektif dozu nedir?",
+"o": [
+"100.000 - 100.000.000 bakteri",
+"1 milyar bakteri",
+"Tek bir spor",
+"Yaklaşık 100 bakteri (çok bulaşıcı)",
+"10 milyon bakteri"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **Enfektif doz 100 bakteri** - çok bulaşıcı.",
+"x": {
+"A": "Bu yüksek doz Salmonella içindir.",
+"B": "Slaytta Shigella dozu 100 bakteridir.",
+"C": "Shigella sporsuzdur; doz 100 bakteridir.",
+"E": "Slaytta enfektif doz 100 bakteridir."
+},
+"trap": "Shigella 100 bakteri; Salmonella 10^5-10^8.",
+"p": 36,
+"hl": "Enfektif doz 100 bakteri",
+"akilda": "Shigella: 100 bakteri enfektif (çok bulaşıcı)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 36'ya göre Türkiye'de en sık görülen Shigella türleri hangileridir?",
+"o": [
+"S. dysenteriae ve S. boydii",
+"S. typhi ve S. paratyphi",
+"S. enteritidis ve S. typhimurium",
+"Yalnız S. dysenteriae",
+"S. sonnei ve S. flexneri"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Shigella sonnei, S. flexneri** (Türkiye'de en sık).",
+"x": {
+"A": "Slaytta Türkiye'de en sık S. sonnei ve S. flexneri'dir.",
+"B": "Bunlar Salmonella türleridir.",
+"C": "Bunlar Salmonella türleridir.",
+"D": "Slaytta en sık S. sonnei ve S. flexneri'dir."
+},
+"p": 36,
+"hl": "Shigella sonnei, S. flexneri",
+"akilda": "Türkiye Shigella: S. sonnei, S. flexneri."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 37'ye göre Shigella'nın morfolojik özelliği için hangisi doğrudur?",
+"o": [
+"Kapsülsüz, kirpiksiz ve hareketsiz Gram negatif basil",
+"Kapsüllü ve hareketli",
+"Sporlu ve kirpikli",
+"Gram pozitif kok",
+"Kapsüllü ama hareketsiz"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella Gram (-) basil, **Kapsülleri yoktur, Kirpikleri yoktur**, hareketsizdir.",
+"x": {
+"B": "Slaytta Shigella kapsülsüz ve hareketsizdir.",
+"C": "Shigella sporsuz ve kirpiksizdir.",
+"D": "Shigella Gram negatif basildir.",
+"E": "Slaytta Shigella kapsülsüzdür."
+},
+"p": 37,
+"hl": "Kapsülleri yoktur, Kirpikleri yoktur",
+"akilda": "Shigella: kapsülsüz, kirpiksiz, hareketsiz."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 38'e göre Shigella EMB ve MacConkey agarda nasıl koloni yapar?",
+"o": [
+"Kırmızı mukoid koloniler",
+"Renksiz, şeffaf koloniler (laktoz negatif)",
+"Metalik yeşil-siyah koloniler",
+"Siyah pigmentli koloniler",
+"Mavi-yeşil pigment"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **EMB, Mac Conkey agarda renksiz, Şeffaf koloniler** yapar.",
+"x": {
+"A": "Kırmızı koloni laktoz fermente edenlerindir.",
+"C": "Bu E. coli (laktoz+) görünümüdür.",
+"D": "Slaytta Shigella renksiz şeffaf koloni yapar.",
+"E": "Bu P. aeruginosa özelliğidir."
+},
+"p": 38,
+"hl": "EMB, Mac Conkey agarda renksiz, Şeffaf koloniler",
+"akilda": "Shigella: renksiz şeffaf koloni (laktoz -)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 39'a göre laktozu (geç de olsa) fermente edebilen Shigella türü hangisidir?",
+"o": [
+"S. dysenteriae",
+"S. flexneri",
+"S. sonnei (48 saatten sonra)",
+"S. boydii",
+"Hiçbiri"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **S.sonnei dışındaki shigellalar laktozu fermente etmezler**; S. sonnei 48 saat sonra eder.",
+"x": {
+"A": "Slaytta S. sonnei dışındakiler laktozu fermente etmez.",
+"B": "Slaytta laktozu geç fermente eden S. sonnei'dir.",
+"D": "Slaytta S. sonnei laktozu geç fermente eder.",
+"E": "Slaytta S. sonnei 48 saatte fermente eder."
+},
+"p": 39,
+"hl": "S.sonnei dışındaki shigellalar laktozu fermente etmezler",
+"akilda": "S. sonnei: geç laktoz (+); diğer Shigella laktoz (-)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 42'ye göre Shigella'yı E. coli ve Salmonella'dan ayıran lizin dekarboksilaz özelliği nasıldır?",
+"o": [
+"Shigella'da pozitif, diğerlerinde negatif",
+"Hepsinde pozitif",
+"Hepsinde negatif",
+"Shigella'da negatif, E. coli ve Salmonella'da pozitif",
+"Yalnız Salmonella negatif"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Shigella'da lizin dekarboksilaz negatif iken E.coli ve Salmonellada pozitiftir**.",
+"x": {
+"A": "Slaytta tersidir: Shigella negatiftir.",
+"B": "Slaytta Shigella negatiftir.",
+"C": "Slaytta E. coli ve Salmonella pozitiftir.",
+"E": "Slaytta Salmonella pozitiftir."
+},
+"p": 42,
+"hl": "Shigella'da lizin dekarboksilaz negatif iken E.coli ve Salmonellada pozitiftir",
+"akilda": "Shigella: lizin dekarboksilaz (-); E. coli/Salmonella (+)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 42'ye göre Shigella'yı EIEC'ten ayırmada kullanılan testlerden biri hangisidir?",
+"o": [
+"Oksidaz testi",
+"Katalaz testi",
+"Koagülaz testi",
+"Üreaz testi",
+"Na asetat testi (Shigella negatif)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella-EIEC ayrımında **Na Asetat testi Shigella (-) tir**.",
+"x": {
+"A": "Her ikisi de oksidaz negatiftir, ayırmaz.",
+"B": "Slaytta ayrım Na asetat/ONPG ile yapılır.",
+"C": "Koagülaz stafilokok testidir.",
+"D": "Slaytta ayrımda Na asetat ve ONPG kullanılır."
+},
+"p": 42,
+"hl": "Na Asetat testi Shigella (-) tir",
+"akilda": "Shigella: Na asetat (-), ONPG (-), hareketsiz."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 45'e göre Shiga toksinini özellikle hangi Shigella türü salgılar?",
+"o": [
+"S. dysenteriae tip 1",
+"S. sonnei",
+"S. flexneri",
+"S. boydii",
+"Tüm Shigella türleri eşit"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **S.dysenteria tip 1 SHİGA TOKSİNİ salgılar**.",
+"x": {
+"B": "Slaytta Shiga toksinini S. dysenteriae tip 1 salgılar.",
+"C": "Slaytta toksin S. dysenteriae tip 1'dedir.",
+"D": "Slaytta Shiga toksini S. dysenteriae tip 1'dedir.",
+"E": "Slaytta özellikle S. dysenteriae tip 1 salgılar."
+},
+"p": 45,
+"hl": "S.dysenteria tip 1 SHİGA TOKSİNİ salgılar",
+"akilda": "Shiga toksini: S. dysenteriae tip 1."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 43'e göre Shiga basili olarak bilinen Shigella serotipi hangisidir?",
+"o": [
+"S. sonnei tek serotip",
+"S. dysenteriae tip 1",
+"S. flexneri tip 6",
+"S. boydii tip 14",
+"S. typhi"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **S. dsenteriae tip 1=Shiga basili** (ONPG +, katalaz -, ekzotoksin +).",
+"x": {
+"A": "Slaytta Shiga basili S. dysenteriae tip 1'dir.",
+"C": "Slaytta Shiga basili S. dysenteriae tip 1'dir.",
+"D": "Slaytta Shiga basili S. dysenteriae tip 1'dir.",
+"E": "S. typhi bir Salmonella türüdür."
+},
+"p": 43,
+"hl": "S. dsenteriae tip 1=Shiga basili",
+"akilda": "Shiga basili: S. dysenteriae tip 1."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 53'e göre Shigella'nın yaptığı hastalık hangisidir?",
+"o": [
+"Tifo ve enterokolit",
+"Sepsis ve menenjit",
+"Yalnız shigelloz (basilli dizanteri)",
+"Kolera benzeri sulu ishal",
+"Taşıyıcılık odaklı sistemik hastalık"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Shigellalar; sadece Shigelloz= Basilli Dizanteri etkenidir**.",
+"x": {
+"A": "Bunlar Salmonella tablolarıdır.",
+"B": "Slaytta Shigella yalnız basilli dizanteri yapar.",
+"D": "Slaytta Shigella dizanteri etkenidir.",
+"E": "Slaytta Shigella basilli dizanteri yapar."
+},
+"p": 53,
+"hl": "Shigellalar; sadece Shigelloz= Basilli Dizanteri etkenidir",
+"akilda": "Shigella: yalnız basilli dizanteri."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 53'e göre shigellozun kuluçka dönemi nedir?",
+"o": [
+"10-14 gün",
+"24-48 saat kesin",
+"6-8 hafta",
+"2-6 gün (bazen 12 saatte)",
+"3 ay"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigelloz **Kuluçka dönemi:2-6 gün** kadardır.",
+"x": {
+"A": "10-14 gün tifo kuluçkasıdır.",
+"B": "Slaytta shigelloz 2-6 gündür (bazen 12 saat).",
+"C": "Slaytta shigelloz kuluçkası 2-6 gündür.",
+"E": "Slaytta kuluçka 2-6 gündür."
+},
+"p": 53,
+"hl": "Kuluçka dönemi:2-6 gün",
+"akilda": "Shigelloz kuluçka: 2-6 gün."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 55'e göre shigelloz laboratuvar tanısında en önemli örnek hangisidir?",
+"o": [
+"Kan",
+"İdrar",
+"BOS",
+"Balgam",
+"Dışkı"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Dışkı tanıda en önemli örnektir**.",
+"x": {
+"A": "Slaytta en önemli örnek dışkıdır.",
+"B": "Slaytta tanıda dışkı en önemlidir.",
+"C": "Slaytta en önemli örnek dışkıdır.",
+"D": "Slaytta en önemli örnek dışkıdır."
+},
+"p": 55,
+"hl": "Dışkı tanıda en önemli örnektir",
+"akilda": "Shigelloz tanı örneği: dışkı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 56'ya göre Shigella kültüründe dışkı neden hemen ekilmelidir?",
+"o": [
+"Dışkı florasının oluşturduğu asit ortam Shigella'yı öldürdüğü için",
+"Dışkıda bakteri hiç bulunmadığı için",
+"Shigella oksijende hemen öldüğü için",
+"Dışkı dondurulması gerektiği için",
+"Shigella ısıya dirençli olduğu için"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **dışkı bekletilmeden ekilmelidir**; flora asidi Shigella'yı öldürür.",
+"x": {
+"B": "Slaytta asit ortam nedeniyle hemen ekilir.",
+"C": "Slaytta neden asit ortamdır.",
+"D": "Slaytta hemen ekim veya taşıma besiyeri önerilir.",
+"E": "Slaytta neden asit ortamın öldürücülüğüdür."
+},
+"p": 56,
+"hl": "dışkı bekletilmeden ekilmelidir",
+"akilda": "Shigella: dışkıyı hemen ek, asit öldürür (taşıma: Carry-Blair)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 60'a göre Shigella epidemiyolojisi için hangisi doğrudur?",
+"o": [
+"Başlıca hayvanlardan bulaşan zoonozdur",
+"Sadece insanda hastalık yapar, insandan insana bulaşır",
+"Topraktan spor yoluyla bulaşır",
+"Yalnız kene ısırığıyla bulaşır",
+"Hava yoluyla damlacıkla bulaşır"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Sadece insanlarda hastalık yapar**, insandan insana bulaşır.",
+"x": {
+"A": "Slaytta Shigella yalnız insanda hastalık yapar.",
+"C": "Shigella sporsuzdur, insandan insana bulaşır.",
+"D": "Slaytta insandan insana bulaşır.",
+"E": "Slaytta fekal-oral, insandan insana bulaşır."
+},
+"p": 60,
+"hl": "Sadece insanlarda hastalık yapar",
+"akilda": "Shigella: yalnız insan, insandan insana."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Salmonella hangi iki temel antijeni taşır?",
+"o": [
+"Yalnız kapsül antijeni",
+"Yalnız spor antijeni",
+"H (kirpik) ve O (somatik) antijenleri",
+"Mikolik asit antijeni",
+"Yalnız pilus antijeni"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella'da **H kirpik, O somatik antijenleri vardır**.",
+"p": 2,
+"hl": "H kirpik, O somatik antijenleri vardır",
+"akilda": "Salmonella: H + O antijeni."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Salmonella'nın H ve O antijenlerinin yapısı nedir?",
+"o": [
+"H lipopolisakkarit, O protein",
+"İkisi de protein",
+"İkisi de polisakkarit",
+"H protein, O lipopolisakkarit",
+"İkisi de lipit"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **H protein, O lipopolisakkarit yapısındadır**.",
+"p": 2,
+"hl": "H protein, O lipopolisakkarit yapısındadır",
+"akilda": "H: protein; O: LPS."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 3'e göre S. typhi hangi antijenik grupta yer alır?",
+"o": [
+"A grubu",
+"B grubu",
+"C grubu",
+"E grubu",
+"D grubu"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **D grubu: S.typhi**, S. enteritidis, S. gallinarum, S. pullorum.",
+"p": 3,
+"hl": "D grubu: S.typhi",
+"akilda": "S. typhi: D grubu."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 3'e göre A grubunda yer alan Salmonella hangisidir?",
+"o": [
+"S. paratyphi",
+"S. typhi",
+"S. typhimurium",
+"S. enteritidis",
+"S. cholerasuis"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **A grubu: S. paratyphi**.",
+"p": 3,
+"hl": "A grubu: S. paratyphi",
+"akilda": "A grubu: S. paratyphi."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 4'e göre Salmonella metabolizması nasıldır?",
+"o": [
+"Yalnız oksidatif",
+"Hem oksidatif hem fermentatif",
+"Yalnız fermentatif",
+"Metabolik inaktif",
+"Yalnız anaerobik"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella **Oksidatif ve fermentatif basillerdir**.",
+"p": 4,
+"hl": "Oksidatif ve fermentatif basillerdir",
+"akilda": "Salmonella: oksidatif + fermentatif."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 4'e göre Salmonella üreaz testinde nasıldır?",
+"o": [
+"Üreaz pozitif",
+"Oksidaz pozitif",
+"Üreaz negatif",
+"Katalaz negatif",
+"İndol pozitif"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella **Üre(-)** ve sitrat (+).",
+"p": 4,
+"hl": "Üre(-)",
+"akilda": "Salmonella: üreaz (-), sitrat (+)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 5'e göre S. typhi hangi konakta hastalık yapar?",
+"o": [
+"Sadece kemiricilerde",
+"Sadece kümes hayvanlarında",
+"İnsan ve tüm memelilerde",
+"Sadece insanda",
+"Yalnız sürüngenlerde"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: S. typhi **Sadece insanda hastalık yapar**.",
+"p": 5,
+"hl": "Sadece insanda hastalık yapar",
+"akilda": "S. typhi: yalnız insan patojeni."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 6'ya göre hangi grup Salmonella yoğun H2S oluşturur?",
+"o": [
+"A grubu",
+"D grubu dışındakiler yok",
+"Hiçbiri",
+"Yalnız S. typhi bol H2S",
+"B grubu"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **B grubu Salmonella'lar yoğun H2S oluşturur**.",
+"p": 6,
+"hl": "B grubu Salmonella'lar yoğun H2S oluşturur",
+"akilda": "B grubu Salmonella: yoğun H2S."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 6'ya göre hangi grup Salmonella H2S yapmaz?",
+"o": [
+"A grubu",
+"B grubu",
+"C grubu",
+"D grubu",
+"Tüm gruplar H2S yapar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **A grubu salmonellalar H2S yapmazlar**.",
+"p": 6,
+"hl": "A grubu salmonellalar H2S yapmazlar",
+"akilda": "A grubu Salmonella: H2S (-)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 8'e göre O (somatik) antijeni ısı, alkol ve formole karşı nasıldır?",
+"o": [
+"Isıya dayanıksız, formole dayanıklı",
+"Isı ve alkole dayanıklı, formole dayanıksız",
+"Her şeye dayanıksız",
+"Her şeye dayanıklı",
+"Yalnız asite duyarlı"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: O antijeni **Isı ve alkole dayanıklı Formole dayanıksızdırlar**.",
+"p": 8,
+"hl": "Isı ve alkole dayanıklı Formole dayanıksız",
+"akilda": "O antijeni: ısı/alkole dayanıklı, formole dayanıksız."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 9'a göre H antijeni ısı, alkol ve formole karşı nasıldır?",
+"o": [
+"Isı ve alkole dayanıklı, formole dayanıksız",
+"Her şeye dayanıklı",
+"Isı ve alkole dayanıksız, formole dayanıklı",
+"Her şeye dayanıksız",
+"Yalnız ısıya dayanıklı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: H antijeni **Isıya, Alkole dayanıksız Formole dayanıklıdır**.",
+"p": 9,
+"hl": "Isıya, Alkole dayanıksız Formole dayanıklıdır",
+"akilda": "H antijeni: ısı/alkole dayanıksız, formole dayanıklı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 10'a göre Vi antijeni hangi yapıdadır?",
+"o": [
+"Protein",
+"Saf lipit",
+"Nükleik asit",
+"Glikolipid",
+"Peptidoglikan"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Vi antijeni **Glikolipid yapısındadır**.",
+"p": 10,
+"hl": "Glikolipid yapısındadır",
+"akilda": "Vi antijeni: glikolipid."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 11'e göre Vi antijeni taşıyan türlerden biri hangisidir?",
+"o": [
+"S. enteritidis",
+"S. typhimurium",
+"S. sonnei",
+"S. flexneri",
+"S. typhi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Vi taşıyanlar: **S.typhi, S.paratyphi B S.paratyphi C** ve S. dublin.",
+"p": 11,
+"hl": "S.typhi, S.paratyphi B S.paratyphi C",
+"akilda": "Vi (+): S. typhi, S. paratyphi B/C, S. dublin."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 12'ye göre M antijeni hangi türde ve kolonide saptanır?",
+"o": [
+"S. paratyphi B ve mukoid koloni oluşturanlarda",
+"Yalnız S. typhi'de",
+"Yalnız S. enteritidis'te",
+"Tüm Shigella'larda",
+"Hiçbir türde"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: M antijeni **S.paratyphi B ve mukoid koloni oluşturan** bazı Salmonella'larda saptanır.",
+"p": 12,
+"hl": "S.paratyphi B ve mukoid koloni oluşturan",
+"akilda": "M antijeni: S. paratyphi B + mukoidler."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 14'e göre Salmonella'ların O ve H antijenlerine göre serotiplendirme sistemi hangisidir?",
+"o": [
+"Lancefield sınıflaması",
+"Kauffmann-White sınıflaması",
+"Runyon sınıflaması",
+"Bergey sınıflaması",
+"Kauffmann dışı ARB sınıflaması"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Kauffman White sınıflaması**.",
+"p": 14,
+"hl": "Kauffman White sınıflaması",
+"akilda": "Salmonella serotipleme: Kauffmann-White."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 15'e göre Salmonella endotoksininin yol açtığı etkilerden biri hangisidir?",
+"o": [
+"Kilo alımı",
+"Saç dökülmesi",
+"Ateş",
+"Kemik erimesi",
+"İştah artışı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt endotoksin: **Ateş**, lökopeni/lökositoz, hipo/hiperglisemi, hipotansiyon, şok.",
+"p": 15,
+"hl": "Ateş",
+"akilda": "Salmonella endotoksin: ateş, şok, glisemi değişimi."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 16'ya göre Salmonella'nın yaptığı tablolardan biri hangisidir?",
+"o": [
+"Boğmaca",
+"Difteri",
+"Tetanoz",
+"Taşıyıcılık",
+"Kuduz"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Salmonella tabloları: tifo/paratifo, enterokolit, sepsis, **taşıyıcılık**.",
+"p": 16,
+"hl": "taşıyıcılık",
+"akilda": "Salmonella: taşıyıcılık dahil 4 tablo."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 17'ye göre Salmonella enterokolitinde ishal nasıldır?",
+"o": [
+"Yağlı kokusuz ishal",
+"Sulu ve lökositsiz",
+"Kabızlık",
+"Kansız köpüklü ishal",
+"Bol lökositli, bazen kanlı ishal"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: enterokolitte **bol lökosit içeren bazen kanlı ishal** ve yüksek ateş görülür.",
+"p": 17,
+"hl": "bol lökosit içeren bazen kanlı ishal",
+"akilda": "Enterokolit: bol lökositli, bazen kanlı ishal."
+}
+]

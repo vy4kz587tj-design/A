@@ -1,0 +1,819 @@
+[
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 2'ye göre Salmonella hangi familyada yer alır?",
+"o": [
+"Enterobacteriaceae",
+"Pseudomonadaceae",
+"Vibrionaceae",
+"Spirochaetaceae",
+"Mycobacteriaceae"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella **Enterobactericea familyasında**.",
+"x": {
+"B": "Slaytta Salmonella Enterobacteriaceae familyasındadır.",
+"C": "Slaytta Salmonella Enterobacteriaceae üyesidir.",
+"D": "Slaytta Salmonella Enterobacteriaceae familyasındadır.",
+"E": "Slaytta Salmonella Enterobacteriaceae'dir."
+},
+"p": 2,
+"hl": "Enterobactericea familyasında",
+"akilda": "Salmonella: Enterobacteriaceae familyası."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 4'e göre Salmonella sitrat testinde nasıldır?",
+"o": [
+"Sitrat negatif",
+"Sitrat pozitif",
+"Üreaz pozitif",
+"İndol pozitif",
+"Oksidaz pozitif"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella **Citrat (+)**.",
+"x": {
+"A": "Slaytta Salmonella sitrat pozitiftir (Shigella negatiftir).",
+"C": "Slaytta Salmonella üreaz negatiftir.",
+"D": "Slaytta Salmonella indol negatiftir.",
+"E": "Salmonella oksidaz negatiftir."
+},
+"p": 4,
+"hl": "Citrat (+)",
+"akilda": "Salmonella: sitrat (+); bu Shigella'dan (sitrat -) ayırır."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 21'e göre tifo/paratifoya daha az sıklıkla neden olan etkenlerden biri hangisidir?",
+"o": [
+"Shigella sonnei",
+"E. coli O157:H7",
+"S. typhimurium",
+"Vibrio cholerae",
+"Klebsiella pneumoniae"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Tifo/paratifo daha az sıklıkla S. paratyphi A/B/C, **S.typhimurium**, S. schottmulleri ile oluşur.",
+"x": {
+"A": "Shigella basilli dizanteri etkenidir, tifo yapmaz.",
+"B": "Bu EHEC serotipidir, tifo etkeni değildir.",
+"D": "Kolera etkenidir, tifo yapmaz.",
+"E": "Pnömoni etkenidir, tifo yapmaz."
+},
+"p": 21,
+"hl": "S.typhimurium",
+"akilda": "Tifo etkenleri: S. typhi (en sık), paratyphi, typhimurium."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 36'ya göre shigellozun başlangıç bulguları nasıldır?",
+"o": [
+"Yalnız kabızlık",
+"Sinsi ve ağrısız başlangıç",
+"Yalnız yüksek ateş, ishal yok",
+"Ani karın ağrısı, ateş ve sulu ishal; 1-2 gün sonra mukuslu-kanlı dışkılama",
+"Yağlı kokulu ishal"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigelloz **Ani karın ağrısı, ateş ve sulu ishal**, 1-2 gün sonra mukuslu-kanlı dışkı.",
+"x": {
+"A": "Slaytta ani karın ağrısı, ateş ve sulu ishalle başlar.",
+"B": "Slaytta başlangıç anidir.",
+"C": "Slaytta sulu ishal ve karın ağrısı vardır.",
+"E": "Slaytta sonra mukuslu-kanlı dışkı olur."
+},
+"p": 36,
+"hl": "Ani karın ağrısı, ateş ve sulu ishal",
+"akilda": "Shigelloz: önce sulu ishal, sonra kanlı-mukuslu."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 38'e göre Shigella glukoz fermentasyonunda gaz açısından nasıldır?",
+"o": [
+"Glukozdan bol gaz yapar",
+"Laktozdan gaz yapar",
+"Hem gaz hem H2S yapar",
+"Yalnız H2S yapar",
+"Glukozdan gaz yapmazlar"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella laktoza etki etmez, **glukozdan gaz yapmazlar**.",
+"x": {
+"A": "Slaytta Shigella glukozdan gaz yapmaz.",
+"B": "Slaytta laktoza etkisizdir.",
+"C": "Slaytta gaz ve H2S yapmaz.",
+"D": "Slaytta Shigella H2S de yapmaz."
+},
+"p": 38,
+"hl": "Laktoza etki etmezler,glukozdan gaz",
+"akilda": "Shigella: glukoz (+) gazsız, H2S (-)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 43'e göre S. flexneri'nin hangi tipinde glukozdan gaz yapan varyantlar bulunur?",
+"o": [
+"Tip 6",
+"Tip 1",
+"Tip 3",
+"Tip 5",
+"Tek serotip olan S. sonnei"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: S. flexneri **TİP 6 da glikozdan gaz yapan varyantlar** bulunur.",
+"x": {
+"B": "Slaytta gaz yapan varyant S. flexneri tip 6'dadır.",
+"C": "Slaytta gaz yapan varyant tip 6'dadır.",
+"D": "Slaytta tip 6 gaz yapan varyant içerir.",
+"E": "Slaytta gaz yapan varyant S. flexneri tip 6'dadır."
+},
+"p": 43,
+"hl": "TİP 6 da glikozdan gaz yapan varyantlar",
+"akilda": "S. flexneri tip 6: gaz yapan varyant."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 50'ye göre Shigella virülansının bir bileşeni hangisidir?",
+"o": [
+"Böbrekte taş oluşumu",
+"Kolonun sitokin aracılı inflamasyonu",
+"Akciğerde kavite",
+"Deride granülom",
+"Kemik iliği baskılanması"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt virülans: enterotoksin, sitotoksin, kolon epitel nekrozu, **Kolonun sitokin aracılı inflamasyonu**.",
+"x": {
+"A": "Taş oluşumu Proteus özelliğidir.",
+"C": "Slaytta virülans kolon inflamasyonu/nekrozudur.",
+"D": "Slaytta kolon sitokin inflamasyonu verilir.",
+"E": "Slaytta kolon sitokin aracılı inflamasyon verilir."
+},
+"p": 50,
+"hl": "Kolonun sitokin aracılı inflamasyonu",
+"akilda": "Shigella: sitokin aracılı kolon inflamasyonu."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 51'e göre SHET-2 enterotoksini Shigella dışında hangi bakteride de bulunur?",
+"o": [
+"Enterohemorajik E. coli",
+"Klebsiella pneumoniae",
+"Enteroinvaziv E. coli (EIEC)",
+"Pseudomonas aeruginosa",
+"Proteus mirabilis"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: SHET-2 çoğu Shigella'da vardır; **Enteroinvaziv E.coli'de de bulunur**.",
+"x": {
+"A": "Slaytta SHET-2 EIEC'te de bulunur.",
+"B": "Slaytta SHET-2 EIEC'te bulunur.",
+"D": "Slaytta SHET-2 EIEC'te bulunur.",
+"E": "Slaytta SHET-2 EIEC'te de bulunur."
+},
+"p": 51,
+"hl": "Enteroinvaziv E.coli'de de bulunur",
+"akilda": "SHET-2: Shigella + EIEC."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 32'ye göre Widal testinde tanıyı destekleyen bulgu nedir?",
+"o": [
+"Tek testte düşük titre",
+"Titrenin hiç değişmemesi",
+"Titrenin yarıya düşmesi",
+"10 gün arayla iki testte iki kat (dört kat) titre artışı",
+"Yalnız O antikorunun negatifliği"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **10 gün arayla yapılan iki test arasındaki iki kat artış** tanıyı destekler.",
+"x": {
+"A": "Slaytta tanı için iki testte artış gerekir.",
+"B": "Slaytta iki kat artış tanısaldır.",
+"C": "Slaytta artış tanıyı destekler.",
+"E": "Slaytta titre artışı tanısaldır."
+},
+"p": 32,
+"hl": "10 gün arayla yapılan iki test arasındaki iki kat artış",
+"akilda": "Widal: 10 gün arayla titre artışı tanısal."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 24'e göre tifonun erken döneminde lökopeniye rağmen hangi bulgu görülür?",
+"o": [
+"Belirgin eozinofili",
+"Lökositoz",
+"Trombositoz",
+"Bazofili",
+"Sola kayma (nötrofillerin erken şekilleri)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Tifoda **erken dönemde lökopeniye rağmen sola kayma** görülür.",
+"x": {
+"A": "Slaytta eozinofiller kaybolur.",
+"B": "Slaytta lökopeni vardır; lökositoz shigellozda görülür.",
+"C": "Slaytta sola kayma görülür.",
+"D": "Slaytta sola kayma vardır."
+},
+"p": 24,
+"hl": "erken dönemde lökopeniye rağmen sola kayma",
+"akilda": "Tifo erken: lökopeni + sola kayma."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 35'e göre tifodan korunmada aşı dışında neler önemlidir?",
+"o": [
+"Kişisel hijyen, temiz su ve gıda kullanımı",
+"Vektör (kene) ilaçlaması",
+"Solunum izolasyonu",
+"Aşı tek başına yeterli",
+"Antibiyotik profilaksisi herkese"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Korunmada **kişisel hijyen kurallarının uygulanması, temiz su** ve gıda önemlidir.",
+"x": {
+"B": "Slaytta korunma hijyen, temiz su ve gıdadır.",
+"C": "Tifo fekal-oral bulaşır; korunma hijyen/temiz sudur.",
+"D": "Slaytta hijyen ve temiz su da önemlidir.",
+"E": "Slaytta korunma hijyen/temiz su/gıdadır."
+},
+"p": 35,
+"hl": "kişisel hijyen kurallarının uygulanması, temiz su",
+"akilda": "Tifo korunma: hijyen + temiz su/gıda + aşı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 48'e göre Shigella hangi durumda mideden canlı olarak geçer?",
+"o": [
+"Mide asidi yüksekken",
+"Bol su, alkol ve antiasit gibi mide asiditesini bozan maddelerle alındığında",
+"Aç karnına tek başına",
+"Yalnız bol proteinli yemekle",
+"Hiçbir koşulda mideyi geçemez"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **bol su, alkol ve antiasitler gibi mide asiditesini bozan** yiyeceklerle mideden canlı geçer.",
+"x": {
+"A": "Slaytta mide asiditesi bozulunca canlı geçer.",
+"C": "Slaytta antiasit/bol su ile geçiş kolaylaşır.",
+"D": "Slaytta mide asidini bozan maddelerle geçer.",
+"E": "Slaytta uygun koşulda canlı geçer."
+},
+"p": 48,
+"hl": "bol su, alkol ve antiasitler gibi mide asiditesini bozan",
+"akilda": "Shigella: antiasit/bol su ile mideden canlı geçer."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 49'a göre Shigella'nın kolon invazyonunun son sonucu nedir?",
+"o": [
+"Yağlı kokusuz dışkı",
+"Tamamen normal dışkı",
+"Kanlı, mukuslu ve irinli dışkı atılımı",
+"Siyah katran dışkı",
+"Beyaz köpüklü dışkı"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt sonuçta: **Kanlı, mukuslu ve irinli dışkı atılımına** neden olur.",
+"x": {
+"A": "Slaytta sonuç kanlı-mukuslu-irinli dışkıdır.",
+"B": "Slaytta kanlı-mukuslu-irinli dışkı olur.",
+"D": "Slaytta kanlı-mukuslu-irinli dışkı verilir.",
+"E": "Slaytta kanlı-mukuslu-irinli dışkı olur."
+},
+"p": 49,
+"hl": "Kanlı, mukuslu ve irinli dışkı atılımına",
+"akilda": "Shigella: kanlı-mukuslu-irinli dışkı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 52'ye göre Shigella'nın hastalandırıcı özelliklerinden biri hangisidir?",
+"o": [
+"Spor oluşturması",
+"Kamçıyla hareketi",
+"Güçlü kapsül yapması",
+"İnvaziv bakteri olması",
+"Mikolik asit içermesi"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt hastalandırıcı özellikler: **İnvaziv bakteri oluşu** ve toksin.",
+"x": {
+"A": "Shigella sporsuzdur.",
+"B": "Shigella hareketsizdir.",
+"C": "Shigella kapsülsüzdür (bazılarında K antijeni).",
+"E": "Mikolik asit mikobakterilerdedir."
+},
+"p": 52,
+"hl": "İnvaziv bakteri oluşu",
+"akilda": "Shigella: invazivlik + toksin."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 5'e göre S. typhi'nin TSI reaksiyonu nasıldır?",
+"o": [
+"Üst ve alt sarı (tümü asit)",
+"Üst ve alt kırmızı (tümü alkali)",
+"Bol gaz ve yoğun H2S",
+"Hiç renk değişikliği",
+"Üst kırmızı (alkali), alt sarı (asit), gaz yok, H2S ince çizgi"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: S. typhi **TSİ'de üst kırmızı, alt sarı, gaz yok**, H2S ince çizgi.",
+"x": {
+"A": "Bu laktoz fermente eden koliform özelliğidir.",
+"B": "Bu nonfermenter özelliğidir.",
+"C": "Slaytta S. typhi gaz yapmaz, H2S ince çizgidir.",
+"D": "Slaytta üst kırmızı, alt sarıdır."
+},
+"p": 5,
+"hl": "TSİ'de üst kırmızı, alt sarı, gaz yok",
+"akilda": "S. typhi TSI: üst alkali/alt asit, gaz yok, H2S ince çizgi."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 3'e göre D grubu Salmonella'lardan biri hangisidir?",
+"o": [
+"S. enteritidis",
+"S. paratyphi (A grubu)",
+"S. typhimurium (B grubu)",
+"S. cholerasuis (C grubu)",
+"S. sonnei (Shigella)"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **D grubu: S.typhi, S.enteritidis, S.gallinarum ve S. pullorum**.",
+"x": {
+"B": "S. paratyphi A grubundadır.",
+"C": "S. typhimurium B grubundadır.",
+"D": "S. cholerasuis C grubundadır.",
+"E": "S. sonnei bir Shigella türüdür."
+},
+"p": 3,
+"hl": "D grubu: S.typhi, S.enteritidis, S.gallinarum ve S. pullorum",
+"akilda": "D grubu: S. typhi, S. enteritidis, S. gallinarum, S. pullorum."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 55'e göre shigellozda dışkının özelliği nasıldır?",
+"o": [
+"Bol sulu ve kokusuz",
+"Kanlı, mukuslu ve az miktarda",
+"Yağlı ve bol",
+"Tamamen normal",
+"Beyaz ve köpüklü"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Dışkı kanlı mukuslu ve az miktardadır**.",
+"x": {
+"A": "Slaytta dışkı kanlı-mukuslu ve az miktardadır.",
+"C": "Slaytta dışkı az miktarda kanlı-mukusludur.",
+"D": "Slaytta dışkı kanlı-mukusludur.",
+"E": "Slaytta kanlı-mukuslu az dışkı olur."
+},
+"p": 55,
+"hl": "Dışkı kanlı mukuslu ve az miktardadır",
+"akilda": "Shigelloz dışkı: kanlı-mukuslu, az."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 58'e göre Shigella identifikasyonunda hareket ve biyokimya dışında hangi deneyler yapılır?",
+"o": [
+"Weil-Felix ve Wright",
+"Katalaz ve koagülaz",
+"ONPG ve Na asetat deneyleri",
+"Oksidaz ve DNAse",
+"Niacin ve ARB"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **ONPG, Na asetat deneyleri yapılır**.",
+"x": {
+"A": "Bunlar farklı serolojik testlerdir.",
+"B": "Slaytta ONPG ve Na asetat deneyleri yapılır.",
+"D": "Slaytta ONPG/Na asetat deneyleri verilir.",
+"E": "Bunlar mikobakteri testleridir."
+},
+"p": 58,
+"hl": "ONPG, Na asetat deneyleri yapılır",
+"akilda": "Shigella tanı: ONPG, Na asetat (her ikisi -)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "full",
+"stem": "Slayt 26'ya göre Salmonella sepsisine en sık yol açan türlerden biri hangisidir?",
+"o": [
+"S. sonnei",
+"S. dysenteriae",
+"S. typhi tek başına enterokolit",
+"S. cholerasuis",
+"S. flexneri"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt sepsis etkenleri: S. paratyphi C, **S.cholerasuis**, S. typhimurium, S. heidelberg.",
+"x": {
+"A": "S. sonnei bir Shigella türüdür.",
+"B": "S. dysenteriae bir Shigella türüdür.",
+"C": "Slaytta sepsis etkenleri arasında S. cholerasuis vardır.",
+"E": "S. flexneri bir Shigella türüdür."
+},
+"p": 26,
+"hl": "S.cholerasuis",
+"akilda": "Salmonella sepsis: S. cholerasuis, S. paratyphi C vb."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 2'ye göre Salmonella sınıflandırması için hangisi doğrudur?",
+"o": [
+"Tek bir sınıflandırması vardır",
+"Hiç sınıflandırılmamıştır",
+"Yalnız renge göre sınıflanır",
+"Yalnız boyutla sınıflanır",
+"Çok çeşitli sınıflandırmaları vardır"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonella'da **Çok çeşitli sınıflandırmalar vardır**.",
+"p": 2,
+"hl": "Çok çeşitli sınıflandırmalar vardır",
+"akilda": "Salmonella: çok çeşitli sınıflama."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 3'e göre S. enteritidis hangi antijenik grupta yer alır?",
+"o": [
+"D grubu",
+"A grubu",
+"B grubu",
+"C grubu",
+"E grubu"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **D grubu: S.typhi, S.enteritidis**, S. gallinarum, S. pullorum.",
+"p": 3,
+"hl": "D grubu: S.typhi, S.enteritidis",
+"akilda": "S. enteritidis: D grubu."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 11'e göre Vi antijeni taşıyan türlerden biri hangisidir?",
+"o": [
+"S. sonnei",
+"S. dublin",
+"S. flexneri",
+"S. typhimurium",
+"S. enteritidis"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt Vi taşıyanlar: S. typhi, S. paratyphi B/C, **S. dublin**.",
+"p": 11,
+"hl": "S. dublin",
+"akilda": "Vi (+): S. dublin dahil."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 21'e göre tifo/paratifoya daha az sıklıkla neden olan etkenlerden biri hangisidir?",
+"o": [
+"Shigella sonnei",
+"Vibrio cholerae",
+"S. schottmulleri",
+"E. coli O157:H7",
+"Klebsiella pneumoniae"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: tifo/paratifo etkenleri arasında **S.schottmulleri** da sayılır.",
+"p": 21,
+"hl": "S.schottmulleri",
+"akilda": "Tifo etkeni: S. schottmulleri dahil."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 23'e göre tifonun genel bulgularından biri hangisidir?",
+"o": [
+"Kanlı idrar",
+"Eklem şişliği",
+"Deri döküntüsü dışı hiçbir bulgu",
+"Baş ağrısı, kırıklık, iştahsızlık, miyalji",
+"Boyun sertliği tek bulgu"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt tifo bulguları: **Baş ağrısı, kırıklık, iştahsızlık**, halsizlik, miyalji.",
+"p": 23,
+"hl": "Baş ağrısı, kırıklık, iştahsızlık",
+"akilda": "Tifo: baş ağrısı, kırıklık, miyalji, ateş."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 24'e göre tifoda lökosit formülünde hangi hücreler kaybolur?",
+"o": [
+"Nötrofiller",
+"Lenfositler",
+"Monositler",
+"Tüm akyuvarlar",
+"Eozinofiller"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Tifoda **Formül lökositte eozinofiller kaybolur**.",
+"p": 24,
+"hl": "Formül lökositte eozinofiller kaybolur",
+"akilda": "Tifo: eozinofiller kaybolur."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 36'ya göre Shigella epitel hücresine nasıl girer?",
+"o": [
+"Fagositozla (hücre içine alınarak)",
+"Kamçıyla delerek",
+"Spor halinde pasif olarak",
+"Toksinle hücreyi eriterek",
+"Hiç girmeden yüzeyde kalarak"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **Mukozal epitel hücrelerine fagositozla girer**.",
+"p": 36,
+"hl": "Mukozal epitel hücrelerine fagositozla girer",
+"akilda": "Shigella: fagositozla epitele girer."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 40'a göre bazı Shigella'larda hangi antijen bulunabilir?",
+"o": [
+"H antijeni",
+"K antijeni",
+"Vi antijeni",
+"M antijeni",
+"F-1 antijeni"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Bazı Shigellalarda K antijeni bulunur**.",
+"p": 40,
+"hl": "Bazı Shigellalarda K antijeni bulunur",
+"akilda": "Shigella: bazılarında K antijeni (H yok)."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 44'e göre Shigella'nın yüzey özellikleri ne işe yarar?",
+"o": [
+"Hareket sağlama",
+"Spor yapımı",
+"Konağın savunma sistemlerinden korunma",
+"Toksin sentezi",
+"Isı direnci"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Yüzey özellikleri Konakçının savunma sistemlerinden korunmada** rol oynar.",
+"p": 44,
+"hl": "Yüzey özellikleri Konakçının savunma sistemlerinden korunmada",
+"akilda": "Shigella yüzey: savunmadan korunma."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 48'e göre Shigella epitelde penetre olduktan sonra nasıl yayılır?",
+"o": [
+"Kana karışarak",
+"Lenf yoluyla uzak organa",
+"Spor saçarak",
+"Hücreden hücreye geçerek",
+"Yalnız lümende kalarak"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella penetre olup çoğalır ve **Hücreden --Hücreye geçer**.",
+"p": 48,
+"hl": "Hücreden --Hücreye geçer",
+"akilda": "Shigella: hücreden hücreye yayılım."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 50'ye göre Shigella virülans faktörlerinden biri hangisidir?",
+"o": [
+"Mikolik asit",
+"Spor",
+"Kapsülsüzlük",
+"Kamçı",
+"Enterotoksin"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt virülans: **Enterotoksin**, sitotoksin, kolon epitel nekrozu, sitokin inflamasyonu.",
+"p": 50,
+"hl": "Enterotoksin",
+"akilda": "Shigella virülans: enterotoksin/sitotoksin."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 55'e göre shigellozda dışkıdaki mukus neden bulanıktır?",
+"o": [
+"Lökositlere bağlı olarak",
+"Yağa bağlı olarak",
+"Safra pigmentine bağlı",
+"Kana bağlı olarak tamamen kırmızı",
+"Bakteri sporlarına bağlı"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Mukus lökositlere bağlı olarak bulanık** görünür.",
+"p": 55,
+"hl": "Mukus lökositlere bağlı olarak bulanık",
+"akilda": "Shigelloz: mukus lökositlerden bulanık."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 17'ye göre Salmonella enterokolitine hangi sistemik bulgu eşlik eder?",
+"o": [
+"Hipotermi",
+"Yüksek ateş",
+"Hiç ateş olmaması",
+"Bradikardi",
+"Döküntü tek bulgu"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: enterokolitte kanlı ishale **Yüksek ateş de bu tabloya eşlik eder**.",
+"p": 17,
+"hl": "Yüksek ateş de bu tabloya eşlik eder",
+"akilda": "Enterokolit: yüksek ateş eşlik eder."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 18'e göre Salmonella kuruluğa karşı nasıldır?",
+"o": [
+"Kuruluğa çok dirençli",
+"Yalnız nemde ölür",
+"Kuruluğa duyarlı",
+"Spor yapıp kuruluğa dayanır",
+"Kurulukta aktive olur"
+],
+"a": "C",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Salmonellalar **Kuruluğa duyarlıdır**.",
+"p": 18,
+"hl": "Kuruluğa duyarlıdır",
+"akilda": "Salmonella: kuruluğa duyarlı."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 20'ye göre Salmonella hangi durumda mideden kolay geçer?",
+"o": [
+"Aç karnına tek başına",
+"Mide asidi yüksekken",
+"Yalnız katı gıdayla",
+"Bol su, alkol veya antiasitle (alkali ortamda)",
+"Hiçbir durumda geçemez"
+],
+"a": "D",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **alkali ortam oluşturan bol su, alkol**, antiasitlerle mideden geçer.",
+"p": 20,
+"hl": "alkali ortam oluşturan bol su, alkol",
+"akilda": "Salmonella: antiasit/bol su ile mideden geçer."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 42'ye göre hangi E. coli türü Shigella'ya benzer tablo yapar?",
+"o": [
+"Enterotoksijenik E. coli",
+"Enterohemorajik E. coli",
+"Enteropatojen E. coli",
+"Enteroagregatif E. coli",
+"Enteroinvaziv E. coli (EIEC)"
+],
+"a": "E",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: **Entero invaziv E. Coli EİEC Shigellalara benzer** tabloda ishal yapar.",
+"p": 42,
+"hl": "Entero invaziv E. Coli EİEC Shigellalara benzer",
+"akilda": "EIEC: Shigella benzeri tablo."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 45'e göre Shiga toksininin iki kısmından biri hangi işlevi görür?",
+"o": [
+"Yapışmayı sağlar",
+"Spor oluşturur",
+"Isı direnci verir",
+"Kamçı sentezler",
+"Kapsül yapar"
+],
+"a": "A",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shiga toksini iki kısımdan oluşur; biri **Yapışmayı sağlar**, diğeri enzimatik aktivitedendir.",
+"p": 45,
+"hl": "Yapışmayı sağlar",
+"akilda": "Shiga toksin: B kısmı yapışma, A kısmı enzimatik."
+},
+{
+"deck": "mb_salmonella",
+"sec": "practice",
+"stem": "Slayt 47'ye göre Shigella vücuda nasıl girer?",
+"o": [
+"Solunum yoluyla",
+"Ağızdan yiyecek ve içeceklerle (fekal-oral)",
+"Kene ısırığıyla",
+"Cinsel yolla",
+"Deri kesiğinden"
+],
+"a": "B",
+"src": "Komite slaytı",
+"tag": "slayt",
+"why": "Slayt: Shigella **Ağızdan yiyecek, içeceklerle alınır**.",
+"p": 47,
+"hl": "Ağızdan yiyecek, içeceklerle alınır",
+"akilda": "Shigella: fekal-oral (yiyecek/içecek)."
+}
+]

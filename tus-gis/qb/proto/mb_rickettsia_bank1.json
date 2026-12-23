@@ -1,0 +1,1534 @@
+[
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsiaceae ailesinde hangi cinsler yer alır ve ortak özellikleri nedir?",
+    "o": [
+      "Rickettsia, Ehrlichia, Coxiella; zorunlu hücre içi, aerop, Gram-negatif basiller",
+      "Rickettsia, Nocardia, Rhodococcus; Gram-pozitif",
+      "Yalnız Rickettsia; anaerop",
+      "Chlamydia ve Rickettsia; hücre duvarsız",
+      "Borrelia ve Rickettsia; spiroket"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsiaceae ailesi **Rickettsia**, **Ehrlichia** ve **Coxiella** cinslerini barındırır. Bu bakterilerin temel ortak özellikleri **zorunlu hücre içi** yaşam sürmeleri, **aerop** metabolizmaya sahip olmaları ve **Gram-negatif basil** morfolojisinde bulunmalarıdır. Bu mikroorganizmalar konak hücre metabolizmasına bağımlı olarak çoğalırlar.",
+    "p": 4,
+    "hl": "Ailenin ortak özellikleri zorunlu hücre içi, aerop, Gram-negatif basiller olması.",
+    "akilda": "Rickettsiaceae ailesi (Rickettsia, Ehrlichia, Coxiella) zorunlu hücre içi, aerop, Gram-negatif basillerdir. Bu grup konak hücre metabolizmasına (ATP, amino asit) bağımlıdır. Gram boyanmaları zayıftır, Giemsa veya Gimenez boyası tercih edilir. Hücre dışı ortamda canlılıklarını sürdüremezler.",
+    "x": {
+      "B": "Nocardia ve Rhodococcus, Rickettsiaceae ailesinde yer almazlar ve hücre duvar yapıları farklıdır.",
+      "C": "Rickettsia cinsi zorunlu hücre içidir ancak aerop özellik gösterir, tek değildir.",
+      "D": "Chlamydia farklı bir ailede yer alır ve hücre duvarı yapısı Rickettsia'dan farklılık gösterir.",
+      "E": "Borrelia spiroket yapısındadır ve Rickettsiaceae ailesi ile ilişkisi yoktur."
+    },
+    "trap": "Rickettsia ile isim benzerliği olan veya aynı slaytta geçen Nocardia/Rhodococcus gibi farklı bakterilerin karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın bölünme zamanı ne kadardır?",
+    "o": [
+      "48 saat",
+      "1 saat",
+      "1 hafta",
+      "20 dakika",
+      "9-12 saat"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri konak hücre sitoplazmasında **ikiye bölünerek** çoğalırlar ve bu süreç oldukça **yavaştır**. Bölünme zamanları yaklaşık **9-12 saat** olarak bildirilmiştir. Bu yavaş çoğalma hızı, klinik seyir ve laboratuvar tanısında göz önünde bulundurulması gereken önemli bir fizyolojik özelliktir.",
+    "p": 12,
+    "hl": "Konak hücrede ikiye bölünerek çoğalması yavaş (bölünme zamanı 9-12 saat).",
+    "akilda": "Rickettsia, ökaryot hücre sitoplazmasında serbest olarak çoğalır. Bölünme hızı 9-12 saat gibi oldukça yavaştır. Konak hücre reseptörlerine bağlanarak fagositozu uyarır ve sitoplazmaya geçer. Hücre içi yaşam, bakteriyi immün sistem saldırılarından korumakla birlikte konak metabolizmasına bağımlı kılar.",
+    "x": {
+      "A": "48 saat, Rickettsia'nın bölünme hızı için çok uzun bir süredir.",
+      "C": "1 hafta, Rickettsia'nın çoğalma döngüsü için gerçekçi olmayan bir süredir."
+    },
+    "trap": "Hızlı üreyen bakterilerin (E. coli, 20 dk) bölünme hızı ile zorunlu hücre içi yavaş üreyen Rickettsia'nın karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia ile Chlamydia'nın hücre içi yaşam AYRIMI nedir?",
+    "o": [
+      "Rickettsia sitoplazmada serbest, Chlamydia vakuol (inklüzyon) içinde yaşar",
+      "Chlamydia hücre dışındadır",
+      "Rickettsia çekirdekte",
+      "İkisi de vakuolde",
+      "İkisi de sitoplazmada serbest"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia, konak hücreye girdikten sonra **fagozom membranını** parçalayarak **sitoplazmada serbest** halde çoğalır. Chlamydia ise hücre içinde **vakuol (inklüzyon)** yapısı oluşturarak yaşamını sürdürür. Bu temel fark, iki zorunlu hücre içi bakterinin hücre içindeki lokalizasyonunu ve konakla etkileşim mekanizmasını birbirinden ayırır.",
+    "p": 11,
+    "hl": "Rickettsia konak hücre sitoplazmasında serbest bulunan zorunlu hücre içi parazitidir.",
+    "akilda": "Rickettsia sitoplazmada serbest yaşar, fagozom membranını fosfolipaz ile parçalar. Chlamydia ise vakuol (inklüzyon) içinde hapsolmuş şekilde çoğalır. Rickettsia'nın sitoplazmaya geçişi zorunludur, aksi takdirde hücre içinde yaşayamaz. Bu farklılık, her iki grubun hücre içi savunma mekanizmalarından kaçış stratejilerini belirler.",
+    "x": {
+      "B": "Chlamydia zorunlu hücre içi bir bakteridir, hücre dışında aktif çoğalamaz.",
+      "C": "Rickettsia çekirdekte değil, sitoplazmada serbest olarak çoğalır.",
+      "E": "Sadece Rickettsia sitoplazmada serbest yaşar, Chlamydia vakuol içinde bulunur."
+    },
+    "trap": "Her ikisinin de \"zorunlu hücre içi\" olması nedeniyle hücre içindeki yerleşimlerinin (sitoplazma vs vakuol) aynı olduğunun düşünülmesi.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "I. Rickettsia zorunlu hücre içidir II. Aeroptur III. Gram-negatif basildir — Rickettsiaceae ailesi için hangileri ortak özelliktir?",
+    "o": [
+      "Yalnız III",
+      "Yalnız I",
+      "I, II ve III",
+      "I ve II",
+      "II ve III"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsiaceae ailesinin üyeleri **zorunlu hücre içi** parazitlerdir ve yaşamlarını sürdürmek için canlı konak hücreye ihtiyaç duyarlar. Fizyolojik olarak **aerop** solunum yaparlar ve hücre duvar yapıları **Gram-negatif basil** karakterindedir. Bu üç özellik, ailenin temel tanımlayıcı ve ortak biyolojik niteliklerini oluşturur.",
+    "p": 4,
+    "hl": "Ailenin ortak özellikleri zorunlu hücre içi, aerop, Gram-negatif basiller olması.",
+    "akilda": "Rickettsiaceae ailesi (Rickettsia, Ehrlichia, Coxiella) için \"zorunlu hücre içi, aerop, Gram-negatif basil\" üçlemesi esastır. Bu bakteriler peptidoglikan tabakaları çok ince olduğu için Gram boyanmaları zayıftır. Hücre içi yaşam, onları dış ortamdan ve bazı immün yanıtlardan korur.",
+    "x": {
+      "A": "I ve II de ailenin ortak özelliklerindendir, sadece III değildir.",
+      "B": "II ve III de ailenin ortak özelliklerindendir, sadece I değildir.",
+      "D": "III de ailenin ortak özelliklerindendir, sadece I ve II değildir.",
+      "E": "I de ailenin ortak özelliklerindendir, sadece II ve III değildir."
+    },
+    "trap": "Ailenin özelliklerinden sadece birini veya ikisini hatırlayıp, diğerinin (örneğin aerop olması) göz ardı edilmesi.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Hangi bilim insanı hangi cinse adını vermiştir?",
+    "o": [
+      "Hiçbiri adını vermemiştir",
+      "Koch → Coxiella",
+      "Nicolle → Rickettsia",
+      "Pasteur → Ehrlichia",
+      "Howard Ricketts → Rickettsia, Paul Ehrlich → Ehrlichia, Harold Cox → Coxiella"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsiaceae ailesindeki cinsler, onları tanımlayan bilim insanlarının isimlerini taşımaktadır. **Howard Ricketts** Rickettsia cinsini, **Paul Ehrlich** Ehrlichia cinsini ve **Harold Cox** ise Coxiella cinsini tanımlayarak bu mikroorganizmalara isimlerini vermişlerdir. Bu isimlendirme, mikrobiyoloji tarihinde önemli bir sınıflandırma geleneğini yansıtır.",
+    "p": 4,
+    "hl": "Rickettsia (Howard Ricketts) Rickettsiaceae ailesi içinde yer alır.",
+    "akilda": "Rickettsiaceae ailesi isimlendirmesi: Howard Ricketts → Rickettsia, Paul Ehrlich → Ehrlichia, Harold Cox → Coxiella. Bu isimler, ilgili bilim insanlarının bu bakteriler üzerindeki çalışmalarını onurlandırmak amacıyla verilmiştir. Sınıflandırma DNA dizi analizleri ile güncellense de bu isimler korunmuştur.",
+    "x": {
+      "B": "Coxiella, Harold Cox'tan ismini almıştır, Koch farklı bir bilim insanıdır.",
+      "C": "Rickettsia, Howard Ricketts'ten ismini almıştır, Nicolle farklı bir bilim insanıdır.",
+      "D": "Ehrlichia, Paul Ehrlich'ten ismini almıştır, Pasteur farklı bir bilim insanıdır.",
+      "A": "Howard Ricketts, Paul Ehrlich ve Harold Cox, sırasıyla Rickettsia, Ehrlichia ve Coxiella cinslerinin isimlendirilmesine katkı sağlayan önemli bilim insanlarıdır."
+    },
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia cinsine adını veren bilim insanı kimdir?",
+    "o": [
+      "Robert Koch",
+      "Paul Ehrlich",
+      "Howard Ricketts",
+      "Charles Nicolle",
+      "Harold Cox"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia cinsi, bu mikroorganizmalar üzerinde yaptığı çalışmalarla tanınan Howard Ricketts'ın ismini taşımaktadır. Rickettsiaceae ailesinin isimlendirilmesi de bu bilim insanının keşiflerine ve literatüre katkılarına dayanır.",
+    "p": 4,
+    "hl": "Rickettsia (Howard Ricketts) Rickettsiaceae ailesi içinde yer alır.",
+    "akilda": "Rickettsia (Howard Ricketts), Ehrlichia (Paul Ehrlich) ve Coxiella (Harold Cox) cinsleri Rickettsiaceae ailesinde yer alır. Bu aile üyeleri zorunlu hücre içi, aerop ve Gram-negatif özellik gösterir. İsimlendirmeler, ilgili mikroorganizmayı ilk tanımlayan veya üzerinde önemli çalışmalar yapan bilim insanlarına atfen yapılmıştır.",
+    "x": {
+      "A": "Robert Koch, tüberküloz basili ve kolera etkenini tanımlayan mikrobiyolojinin kurucularından olan bir bilim insanıdır.",
+      "B": "Paul Ehrlich, kemoterapi ve immünoloji alanındaki çalışmalarıyla tanınan ve Ehrlichia cinsine ismi verilen araştırmacıdır.",
+      "D": "Charles Nicolle, tifüsün bitlerle bulaştığını kanıtlayarak Nobel ödülü alan epidemiyoloji uzmanıdır.",
+      "E": "Harold Cox, Q humması etkeni olan Coxiella cinsine ismi verilen ve bu alanda çalışan araştırmacıdır."
+    },
+    "trap": "Rickettsiaceae ailesi içindeki diğer cinslerin (Ehrlichia, Coxiella) isimleriyle karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia adını kimden almıştır?",
+    "o": [
+      "Robert Koch",
+      "Paul Ehrlich",
+      "Howard Ricketts",
+      "Charles Nicolle",
+      "Harold Cox"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia cinsi, bu mikroorganizmaları tanımlayan ve Rickettsiaceae ailesinin temelini atan Howard Ricketts'ın ismini taşımaktadır. Bu isimlendirme, mikrobiyoloji literatüründe keşfi yapan araştırmacının onurlandırılması geleneğine dayanır.",
+    "p": 4,
+    "hl": "Rickettsia (Howard Ricketts) Rickettsiaceae ailesi içinde yer alır.",
+    "akilda": "Rickettsiaceae ailesi içinde Rickettsia, Ehrlichia ve Coxiella cinsleri bulunur. Her bir cins, ismini bu mikroorganizmalar üzerinde çalışan veya onları ilk tanımlayan bilim insanından almıştır. Bu bakteriler zorunlu hücre içi yaşam süren ve benzer morfolojik özelliklere sahip olan patojenlerdir.",
+    "x": {
+      "A": "Robert Koch, tüberküloz ve kolera etkenlerini keşfeden, mikrobiyolojinin temel prensiplerini belirleyen bilim insanıdır.",
+      "B": "Paul Ehrlich, Ehrlichia cinsine adını veren ve immünolojinin öncülerinden olan araştırmacıdır.",
+      "D": "Charles Nicolle, tifüsün bulaşma yolunu bularak epidemiyolojide çığır açan bilim insanıdır.",
+      "E": "Harold Cox, Q humması etkeni olan Coxiella cinsine ismi verilen araştırmacıdır."
+    },
+    "trap": "Rickettsiaceae ailesindeki diğer cinslerin (Ehrlichia, Coxiella) isimleriyle karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın sınıflandırmasıyla ilgili hangisi doğrudur?",
+    "o": [
+      "Hiç değişmemiştir",
+      "DNA dizi analizleri klasik sınıflamanın geçersiz olduğunu göstermiştir",
+      "Coxiella Rickettsia'dır",
+      "Sınıflama kesindir",
+      "Tek cins vardır"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Modern moleküler teknikler ve DNA dizi analizleri, geleneksel morfolojik sınıflandırmanın yetersiz kaldığını ortaya koymuştur. Bu analizler sonucunda Rickettsia'nın taksonomik olarak yeniden düzenlenmesi ve Orientia gibi farklı cinslere ayrılması gerektiği anlaşılmıştır.",
+    "p": 4,
+    "hl": "DNA dizi analizleri bu sınıflamanın geçersiz olduğunu göstermiştir.",
+    "akilda": "Rickettsia sınıflandırması, DNA dizi analizleri ile moleküler düzeyde güncellenmiştir. Klasik sınıflama geçersiz kabul edilerek Rickettsia ve Orientia olarak iki ana cinse ayrılmıştır. Bu değişim, bakteriyel taksonomide moleküler yöntemlerin önemini ve geleneksel yöntemlerin sınırlılıklarını açıkça göstermektedir.",
+    "x": {
+      "C": "Coxiella, Rickettsiaceae ailesinde yer alsa da Rickettsia cinsinden ayrı bir cinstir.",
+      "D": "Sınıflandırma, DNA analizleri ile sürekli değiştiği için kesin ve değişmez değildir.",
+      "E": "Rickettsia cinsi, yapılan çalışmalarla Rickettsia ve Orientia olarak iki cinse ayrılmıştır.",
+      "A": "DNA dizi analizleri Rickettsiaceae ailesinin klasik sınıflandırmasının hatalı olduğunu ve ciddi değişiklikler yapılması gerektiğini ortaya koymuştur."
+    },
+    "trap": "Sınıflandırmanın sabit olduğu yanılgısı ve aile içindeki cinslerin birbirinin aynısı olduğu düşüncesi.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia için hangisi YANLIŞTIR?",
+    "o": [
+      "Gram-negatif basildir",
+      "Zorunlu hücre içidir",
+      "Flagellası ile hareket eder",
+      "Peptidoglikanı çok incedir",
+      "Slime tabaka ile çevrilidir"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinde hareketten sorumlu olan flagella yapısı bulunmaz; bu bakteriler hareketsizdir. Ayrıca hücre duvarlarında çok ince bir peptidoglikan tabakası bulunur ve dış kısımları gevşek bağlı bir slime tabaka ile çevrilidir.",
+    "p": 11,
+    "hl": "Flagella yok ve gevşek bağlı slime tabaka ile çevrili.",
+    "akilda": "Rickettsia türleri; zorunlu hücre içi, aerop ve Gram-negatif basil yapısındadır. Flagellaları yoktur, hareketsizdirler ve hücre duvarlarında çok ince bir peptidoglikan tabakası bulunur. Dış yüzeyleri gevşek bağlı bir slime tabaka ile kaplıdır, bu da onları çevresel koşullara karşı korur.",
+    "x": {
+      "A": "Rickettsia türleri, tipik Gram-negatif basil morfolojisine sahip bakterilerdir.",
+      "B": "Bu bakteriler, metabolik aktiviteleri için konak hücreye bağımlı olan zorunlu hücre içi mikroorganizmalardır.",
+      "D": "Hücre duvarlarında peptidoglikan tabakası mevcuttur ancak çok ince olduğu için Gram boyanması zayıftır.",
+      "E": "Hücre yüzeyleri, koruyucu ve gevşek yapıda olan bir slime tabaka ile çevrilidir."
+    },
+    "trap": "Gram-negatif basil oldukları için flagella taşıyabilecekleri yanılgısı.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın boyutları için hangisi doğrudur?",
+    "o": [
+      "Değişkendir",
+      "0,01 µm",
+      "0,3 × 1-2 µm",
+      "3 × 10 µm",
+      "10 × 20 µm"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri, mikroskobik olarak küçük boyutlu basiller olarak tanımlanır ve boyutları yaklaşık 0,3 x 1-2 μm aralığındadır. Bu boyut, onları ışık mikroskobunda görülebilen ancak oldukça küçük olan bakteriyel yapılar arasına sokar.",
+    "p": 6,
+    "hl": "Küçük (0,3 x 1-2 μm) yapısı olan basillerdir.",
+    "akilda": "Rickettsia türleri, 0,3 x 1-2 μm boyutlarında küçük basillerdir. Bu boyutlar, zorunlu hücre içi yaşam süren bu bakterilerin konak hücre içine yerleşmelerine olanak tanır. Morfolojik olarak Gram-negatif basil yapısında olsalar da, boyutları onları diğer klasik bakterilerden ayırmada önemli bir kriterdir.",
+    "x": {
+      "A": "Boyutları değişken değil, belirli bir aralıkta tanımlanan küçük basillerdir.",
+      "B": "0,01 µm bir bakteri için çok küçüktür; Rickettsia basilleri 0,3 x 1-2 μm boyutlarıyla bu değerden belirgin şekilde büyüktür.",
+      "D": "3 x 10 µm çok daha büyük bir boyuttur; Rickettsia ise 0,3 x 1-2 μm boyutlarında küçük bir basildir.",
+      "E": "10 x 20 µm genellikle ökaryotik hücrelerin boyutudur; Rickettsia bu değerlerden çok daha küçük bir basil yapısındadır."
+    },
+    "trap": "Bakteri boyutları ile virüs veya ökaryotik hücre boyutlarının karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia türlerinin boyutu ve üreme yeri nasıldır?",
+    "o": [
+      "1 µm kok; lizozomda",
+      "0,2 µm spiroket; kanda",
+      "0,3 × 1-2 µm basil; yalnız ökaryot hücre sitoplazmasında çoğalır",
+      "5 µm kok; hücre dışında",
+      "10 µm filament; dokuda"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri 0,3 x 1-2 µm boyutlarında küçük basillerdir ve zorunlu hücre içi paraziti olarak **yalnız ökaryot hücre sitoplazmasında** çoğalırlar. Bu bakteriler hücre dışında çoğalamazlar ve metabolik aktiviteleri için konak hücrenin sitoplazmik ortamına tam bağımlıdırlar.",
+    "p": 6,
+    "hl": "YALNIZ ökaryot hücre sitoplazmasında ÇOĞALIR.",
+    "akilda": "Rickettsia türleri 0,3 x 1-2 µm boyutunda küçük Gram-negatif basillerdir. Zorunlu hücre içi parazitidirler ve sadece ökaryot hücre sitoplazmasında çoğalırlar. Hücre dışında metabolik olarak inaktiftirler. Flagellaları yoktur ve slime tabakası ile çevrilidirler. Gram zayıf boyanırlar; Giemsa ve Gimenez en iyi boyalardır.",
+    "x": {
+      "A": "Kok değil basildir ve lizozomda değil sitoplazmada çoğalırlar.",
+      "B": "Spiroket değil basildir ve kanda değil hücre içinde çoğalırlar.",
+      "D": "5 µm değil 0,3 µm boyutundadırlar ve hücre dışında çoğalamazlar.",
+      "E": "Filament değil basildir ve dokuda değil hücre içinde ürerler."
+    },
+    "trap": "Hücre içi parazit oldukları için hücre dışında veya vakuolde yaşadıkları karıştırılabilir; ancak sitoplazmada serbest bulunurlar.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın vektörleri hangileridir?",
+    "o": [
+      "Sivrisinek ve tatarcık",
+      "Kene ve sivrisinek",
+      "Kene, akar, bit ve pire",
+      "Yalnız kene",
+      "Pire ve sivrisinek"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinin doğal döngüsü hayvanlar ve artropodlar arasında gerçekleşir ve insanlara **kene, akar, bit ve pire** gibi artropod vektörler aracılığıyla bulaşır. Bu vektörler hem rezervuar hem de taşıyıcı görevi görerek bakterinin doğadaki sürekliliğini sağlar.",
+    "p": 6,
+    "hl": "Patojen Rickettsia türleri hayvan ve artropodlarda hayatını sürdürür ve artropod vektörlerle (kene, akar, bit, pire) bulaşır.",
+    "akilda": "Rickettsia türleri artropod vektörlerle (kene, akar, bit, pire) bulaşır. Vektör kene ise coğrafi dağılım sınırlı; bit, pire ve akar ise yaygındır. Artropodlarda transovaryan geçiş bakterinin sürekliliğini sağlar. İnsan, bu döngüde rastlantısal bir konaktır.",
+    "x": {
+      "A": "Sivrisinek ve tatarcık Rickettsia vektörü değildir, farklı hastalıkların taşıyıcısıdır.",
+      "B": "Sivrisinekler bu bakterilerin vektörü değildir, kene ve akar dışında bit ve pire de vektördür.",
+      "D": "Sadece kene değil, akar, bit ve pire de vektör olarak görev yapar.",
+      "E": "Pire dışında kene, akar ve bit de vektörler arasındadır."
+    },
+    "trap": "Vektörlerin (kene, akar, bit, pire) diğer hastalıklarla (sivrisinek/tatarcık) karıştırılması en sık yapılan hatadır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın boyutları nedir ve nerede çoğalır?",
+    "o": [
+      "Boyut değişkendir; hücre dışında",
+      "0,3 × 1-2 µm; yalnız ökaryot hücre sitoplazmasında",
+      "5 × 10 µm; vakuolde",
+      "0,1 µm; çekirdekte",
+      "1 × 5 µm; hücre dışında"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri 0,3 x 1-2 µm boyutlarında küçük basillerdir ve zorunlu hücre içi paraziti olarak **yalnız ökaryot hücre sitoplazmasında** çoğalırlar. Hücre dışı ortamda çoğalma yetenekleri yoktur, bu nedenle metabolik olarak konak hücreye tam bağımlıdırlar.",
+    "p": 6,
+    "hl": "YALNIZ ökaryot hücre sitoplazmasında ÇOĞALIR.",
+    "akilda": "Rickettsia türleri 0,3 x 1-2 µm boyutunda küçük basillerdir. Zorunlu hücre içi paraziti olarak sadece ökaryot hücre sitoplazmasında çoğalırlar. Hücre dışında çoğalamazlar. Gram-negatif yapıdadırlar ancak peptidoglikan tabakaları çok ince olduğu için zayıf boyanırlar.",
+    "x": {
+      "A": "Boyutları 0,3 x 1-2 µm'dir ve hücre içinde çoğalırlar.",
+      "C": "5 x 10 µm çok büyüktür ve vakuolde değil sitoplazmada çoğalırlar.",
+      "D": "0,1 µm çok küçüktür ve çekirdekte değil sitoplazmada çoğalırlar.",
+      "E": "1 x 5 µm boyutlarında değildirler ve hücre dışında çoğalamazlar."
+    },
+    "trap": "Hücre içi parazitlik özelliği ile hücre dışında da yaşayabildikleri yanılgısı, zorunlu hücre içi paraziti kavramıyla ayırt edilmelidir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Artropod vektörler arasında hangileri Rickettsia bulaştırır?",
+    "o": [
+      "Yalnız tatarcık",
+      "Kene, akar, bit ve pire",
+      "Yalnız kene",
+      "Yalnız sivrisinek",
+      "Yalnız pire"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri doğada hayvanlar ve artropodlar arasında döngüsel olarak bulunur ve insanlara **kene, akar, bit ve pire** gibi artropod vektörler aracılığıyla bulaşır. Bu vektörler içerisinde bakteriler transovaryan geçiş ile nesilden nesile aktarılır.",
+    "p": 6,
+    "hl": "Patojen Rickettsia türleri hayvan ve artropodlarda hayatını sürdürür ve artropod vektörlerle (kene, akar, bit, pire) bulaşır.",
+    "akilda": "Rickettsia türleri kene, akar, bit ve pire gibi artropodlarla bulaşır. Vektör bit (R. prowazekii), pire (R. typhi) ve akarlar (R. akari) tüm dünyada yaygın enfeksiyonlara neden olur. Vektör kene ise enfeksiyonun coğrafi dağılımı sınırlıdır.",
+    "x": {
+      "A": "Tatarcık Rickettsia vektörü değildir, genellikle Bartonella veya Leishmania gibi ajanların vektörüdür.",
+      "C": "Sadece kene değil, akar, bit ve pire de Rickettsia türlerinin vektörleridir.",
+      "D": "Sivrisinekler Rickettsia bulaşında rol oynamazlar.",
+      "E": "Pire dışında kene, akar ve bit de Rickettsia bulaştıran vektörlerdendir."
+    },
+    "trap": "Vektörlerin (kene, akar, bit, pire) diğer hastalıkların vektörleri (sivrisinek, tatarcık) ile karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia türleri için insan ne tür bir konaktır?",
+    "o": [
+      "Tek rezervuar",
+      "Vektör",
+      "Zorunlu konak",
+      "Rastlantısal konak",
+      "Hiçbir rolü yok"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinin doğal rezervuar konakları kemirgenler ve artropodlardır; insan ise bu döngüde **rastlantısal konak** olarak yer alır. İnsan enfeksiyonu genellikle vektörün ısırığı veya dışkısı ile temas sonucu meydana gelir.",
+    "p": 6,
+    "hl": "İNSAN rastlantısal konak.",
+    "akilda": "Rickettsia türleri için doğal rezervuar konak kemirgenler ve artropodlardır. İnsan genellikle rastlantısal konaktır. İSTİSNA: R. prowazekii'de insan birincil konak, vektör ise insan vücut bitidir. Bu durumda bit bakteriyi taşıdığı için ölür ve transovaryan geçiş görülmez.",
+    "x": {
+      "A": "Rickettsia türleri için ana rezervuar kemirgenler ve artropodlardır, insan ana rezervuar değildir.",
+      "B": "İnsan vektör değil, enfeksiyonu alan konaktır.",
+      "C": "Zorunlu konak değildir, bakterinin yaşam döngüsü insan olmadan da devam eder.",
+      "E": "İnsan enfekte olduğunda hastalık tablosu geliştiği için hiçbir rolü yok denilemez."
+    },
+    "trap": "İnsanın \"birincil konak\" olduğu istisnai durum (R. prowazekii) ile genel \"rastlantısal konak\" tanımının karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "İnsan Rickettsia enfeksiyonlarında hangi konumdadır?",
+    "o": [
+      "Enfekte olmaz",
+      "Rastlantısal konak",
+      "Vektör",
+      "Tek rezervuar",
+      "Ara konak"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "İnsan, *Rickettsia* türlerinin doğal döngüsünün bir parçası olmayıp, enfeksiyonun kene veya bit gibi artropod vektörler aracılığıyla bulaştığı tesadüfi bir konaktır. Doğal rezervuarlar genellikle kemirgenler ve diğer vahşi hayvanlardır; insan bu döngüye rastlantısal olarak dahil olur.",
+    "p": 6,
+    "hl": "İNSAN rastlantısal konak.",
+    "akilda": "*Rickettsia* enfeksiyonlarında temel döngü rezervuar (kemirgen) ve vektör (artropod) arasındadır. İnsan bu döngüde rastlantısal konak rolündedir. *R. prowazekii* istisnası dışında, transovaryan geçiş vektörlerin sürekliliğini sağlar. İnsan enfeksiyonları genellikle vektör temasıyla gerçekleşir.",
+    "x": {
+      "A": "İnsan, vektörler aracılığıyla *Rickettsia* enfeksiyonlarına duyarlıdır ve enfekte olabilir.",
+      "C": "Vektörler, bakteriyi taşıyan ve bulaştıran eklem bacaklılardır, insan vektör değildir.",
+      "D": "Rezervuar konaklar genellikle kemirgenlerdir, insan ana rezervuar değildir.",
+      "E": "İnsan, enfeksiyonun yaşam döngüsünde zorunlu bir ara konak değil, rastlantısal bir konaktır."
+    },
+    "trap": "Vektör ve rezervuar kavramlarının karıştırılması; öğrenci insanın hastalığı yaydığını düşünerek vektör şıkkına yönelebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın hücre içi yaşamı için hangisi YANLIŞTIR?",
+    "o": [
+      "Fosfolipaz kullanır",
+      "Sitoplazmada serbesttir",
+      "Kaçamazsa yaşayamaz",
+      "Fagozom içinde kalarak çoğalır",
+      "Fagozomdan sitoplazmaya kaçar"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "*Rickettsia* türleri, konak hücre tarafından fagositozla alındıktan sonra fagozom membranını **fosfolipaz** enzimiyle parçalayarak sitoplazmaya kaçmak zorundadır. Fagozom içinde kalmaları durumunda lizozomal yıkıma uğrarlar ve yaşayamazlar; bu nedenle sitoplazmada serbest olarak çoğalırlar.",
+    "p": 12,
+    "hl": "Konak hücre tarafından yutulduktan sonra bakteri fagozom membranını fosfolipaz oluşturarak parçalayıp sitoplazmaya geçmek zorundadır, yoksa, YAŞAYAMAZ.",
+    "akilda": "*Rickettsia* zorunlu hücre içi parazittir ve ökaryot sitoplazmasında çoğalır. Fagositozla hücreye girer, ancak fagozomdan **fosfolipaz** yardımıyla kurtulması şarttır. Fagozomda kalırsa ölür. Bu özellik onu fagozomda yaşayan diğer bakterilerden ayırır.",
+    "x": {
+      "A": "Bakteri, fagozom membranını parçalamak için fosfolipaz enzimini aktif olarak kullanır.",
+      "B": "*Rickettsia* türleri, fagozomdan çıktıktan sonra sitoplazmada serbest halde yaşamını sürdürür.",
+      "C": "Sitoplazmaya kaçamayan bakteriler fagozom içinde yıkılır ve hayatta kalamazlar.",
+      "E": "Hücre içi yaşamın temel şartı fagozomdan sitoplazmaya başarılı bir şekilde kaçıştır."
+    },
+    "trap": "Diğer hücre içi patojenlerin (örn. *Mycobacterium*) fagozomda çoğalmasıyla karıştırılması; *Rickettsia* ise sitoplazmada çoğalır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'yı yalnız hangi hücre bölümünde çoğalır diye tanımlarız?",
+    "o": [
+      "Lizozom içi",
+      "Hücre dışı sıvı",
+      "Mitokondri matriksi",
+      "Prokaryot sitoplazma",
+      "Ökaryot hücre sitoplazması"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "*Rickettsia* türleri, enerji metabolizmaları için konak hücreye bağımlı olan zorunlu hücre içi parazitleridir ve replikasyonlarını sadece ökaryot hücre sitoplazmasında gerçekleştirirler. Hücre dışı ortamda veya diğer hücresel organellerde çoğalamazlar.",
+    "p": 6,
+    "hl": "YALNIZ ökaryot hücre sitoplazmasında ÇOĞALIR.",
+    "akilda": "*Rickettsia* zorunlu hücre içi parazittir. Yalnızca ökaryot hücre sitoplazmasında çoğalır. Hücre dışı ortamda yaşayamaz ve bölünme zamanları oldukça uzundur (9-12 saat). Konak hücre zarı eriyince hücre dışına salınırlar.",
+    "x": {
+      "A": "Lizozomlar, bakterinin yıkıldığı asidik ortamlardır, çoğalma alanı değildir.",
+      "B": "*Rickettsia* hücre dışı sıvıda yaşayamaz, zorunlu hücre içi parazittir.",
+      "C": "Mitokondri, bakterinin çoğaldığı bir yer değil, konak hücrenin enerji merkezidir.",
+      "D": "*Rickettsia* prokaryotik bir hücre yapısına sahip olsa da, kendi sitoplazmasında değil, ökaryot konak sitoplazmasında çoğalır."
+    },
+    "trap": "Prokaryotik bir bakteri olduğu için kendi sitoplazmasında çoğalabileceği yanılgısı.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Benekli ateş grubundaki önemli türler ve hastalıkları hangileridir?",
+    "o": [
+      "R. rickettsii ve R. prowazekii",
+      "O. tsutsugamushi ve R. typhi",
+      "Coxiella ve Ehrlichia",
+      "R. prowazekii ve R. typhi",
+      "R. rickettsii (kayalık dağlar benekli ateşi) ve R. akari (riketsiya çiçeği)"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Benekli ateş grubu, *Rickettsia* cinsinin iki ana grubundan biridir ve bu grupta yer alan **R. rickettsii** ile **R. akari** klinik olarak en önemli türlerdir. **R. rickettsii** kayalık dağlar benekli ateşine, **R. akari** ise riketsiya çiçeğine neden olur.",
+    "p": 7,
+    "hl": "Önemli türler: R.rickettsii (kayalık dağlar benekli ateşi) R.akari (riketsiya çiçeği)",
+    "akilda": "*Rickettsia* iki ana gruba ayrılır: Benekli ateş grubu (*R. rickettsii*, *R. akari*) ve Tifüs grubu (*R. prowazekii*, *R. typhi*). Benekli ateş grubu türleri aktin polimerizasyonu yaparak hücreden hücreye yayılabilirler.",
+    "x": {
+      "A": "*R. prowazekii* tifüs grubunda yer alır, benekli ateş grubu üyesi değildir.",
+      "B": "*O. tsutsugamushi* ve *R. typhi* farklı gruplara aittir, benekli ateş grubu değildir.",
+      "C": "*Coxiella* ve *Ehrlichia* farklı cinslerdir, *Rickettsia* türü değillerdir.",
+      "D": "*R. prowazekii* ve *R. typhi* tifüs grubunu oluşturan iki temel türdür."
+    },
+    "trap": "Tifüs grubu ile benekli ateş grubu türlerinin birbirine karıştırılması.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "VAKA: Kırsalda yaşayan hastada yüksek ateş, şiddetli baş-kas ağrısı ve bileklerden başlayıp gövdeye yayılan kaşıntısız döküntü var; kene teması öyküsü mevcut. En olası tanı?",
+    "o": [
+      "Epidemik tifüs",
+      "Nokardiyoz",
+      "Çalılık tifüsü",
+      "Leptospiroz",
+      "Kayalık dağlar benekli ateşi (R. rickettsii)"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Kayalık dağlar benekli ateşi**, kene vektörlüğü ile bulaşan ve tipik olarak bileklerden başlayıp gövdeye yayılan kaşıntısız döküntü ile karakterize bir hastalıktır. Vaka tanımı, bu hastalığın klasik klinik tablosu ve kene teması öyküsü ile tam uyum göstermektedir.",
+    "p": 19,
+    "hl": "Kayalık dağlar benekli ateşi hastalığı yüksek ateş, şiddetli baş-kas ağrıları ve kaşıntısız bileklerden başlayıp vücuda yayılan döküntü ile seyreder.",
+    "akilda": "Kayalık dağlar benekli ateşi (*R. rickettsii*): Kene ile bulaşır, bileklerden gövdeye yayılan döküntü yapar. Epidemik tifüs (*R. prowazekii*): Bit ile bulaşır. Döküntü ve yüksek ateş her ikisinde de ortak olsa da vektör ve döküntü başlangıç yeri ayırıcıdır.",
+    "x": {
+      "A": "Epidemik tifüs bit kaynaklıdır ve döküntü dağılımı farklılık gösterir.",
+      "B": "Nokardiyoz genellikle akciğer tutulumu ile giden bir hastalıktır, döküntü ön planda değildir.",
+      "C": "Çalılık tifüsü akarlar aracılığıyla bulaşır ve klinik seyri farklıdır.",
+      "D": "Leptospiroz genellikle su kaynaklıdır ve döküntüden ziyade hepatorenal tutulum ile karakterizedir."
+    },
+    "trap": "Döküntülü hastalıkların (tifüs vs. benekli ateş) klinik benzerliği; kene teması burada ayırıcı tanı için anahtar noktadır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Benekli ateş grubunda Rickettsia'nın kaç türü insanla ilgilidir ve önemli türler hangileridir?",
+    "o": [
+      "50 tür",
+      "Hiçbiri",
+      "2 tür; R. prowazekii ve R. typhi",
+      "En az 17 tür; R. rickettsii ve R. akari",
+      "1 tür"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Benekli ateş grubu, Rickettsia cinsinin insanla ilişkili en az 17 türünü barındıran geniş bir gruptur. Bu grubun klinik açıdan en önemli temsilcileri, kayalık dağlar benekli ateşine neden olan **R. rickettsii** ve riketsiya çiçeği etkeni olan **R. akari**'dir. Tifüs grubu ise sadece iki türden oluşur ve bu gruptan farklı bir epidemiyolojik yapı sergiler.",
+    "p": 7,
+    "hl": " 1. Benekli ateş grubu: Rickettsia'nın en az 17 türü insan",
+    "akilda": "Benekli ateş grubu (R. rickettsii, R. akari): En az 17 tür, kene/akar vektörlü, aktin polimerizasyonu ile hücreden çıkar. Tifüs grubu (R. prowazekii, R. typhi): Sadece 2 tür, bit/pire vektörlü, hücre ölümüyle salınır. Her iki grup da zorunlu hücre içi bakteridir ve endotel hücrelerinde çoğalarak vaskülit tablosuna yol açarlar.",
+    "x": {
+      "B": "Benekli ateş grubu insan patojeni olan türleri içermektedir, 'hiçbiri' ifadesi yanlıştır.",
+      "C": "R. prowazekii ve R. typhi, benekli ateş grubuna değil tifüs grubuna dahil olan türlerdir.",
+      "A": "Rickettsia türlerinin sayısı 50 değil, benekli ateş grubunda insanı ilgilendiren en az 17 tür mevcuttur.",
+      "E": "Rickettsia cinsinde insan sağlığını etkileyen sadece tek bir tür değil, benekli ateş grubunda en az 17 tür vardır."
+    },
+    "trap": "Öğrenci, tifüs grubundaki 2 tür bilgisi ile benekli ateş grubundaki tür sayısını karıştırabilir; benekli ateş grubu daha fazla tür çeşitliliğine sahiptir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Riketsiya çiçeği hangi türün yaptığı hastalıktır?",
+    "o": [
+      "O. tsutsugamushi",
+      "R. akari",
+      "R. typhi",
+      "R. prowazekii",
+      "R. rickettsii"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Riketsiya çiçeği (rickettsialpox), **R. akari** tarafından oluşturulan bir hastalıktır. Bu hastalık, benekli ateş grubunda yer alan **R. akari**'nin akarlar aracılığıyla bulaşması sonucu ortaya çıkar. Riketsiya türleri arasında klinik tablolar, etkenin dahil olduğu gruba ve vektörüne göre değişiklik gösterir; bu nedenle etken-hastalık eşleşmesi tanı için kritiktir.",
+    "p": 7,
+    "hl": "Önemli türler: R.rickettsii (kayalık dağlar benekli ateşi) R.akari (riketsiya çiçeği)",
+    "akilda": "Riketsiya hastalıklarında etken-hastalık eşleşmesi önemlidir. R. rickettsii kayalık dağlar benekli ateşine, R. akari riketsiya çiçeğine, R. prowazekii epidemik tifüse ve R. typhi endemik tifüse neden olur. Vektör dağılımı hastalığın coğrafi yayılımını belirler; kene vektörlü hastalıklar sınırlı, bit/pire/akar vektörlüler ise daha yaygındır.",
+    "x": {
+      "A": "O. tsutsugamushi, çalılık tifüsü etkenidir ve riketsiya çiçeği ile karıştırılmamalıdır.",
+      "C": "R. typhi, tifüs grubunda yer alır ve endemik tifüs etkenidir.",
+      "D": "R. prowazekii, epidemik tifüs etkenidir ve bitlerle bulaşır.",
+      "E": "R. rickettsii, kayalık dağlar benekli ateşi etkenidir ve sert kenelerle bulaşır."
+    },
+    "trap": "Öğrenci, tüm riketsiya hastalıklarını aynı grupta düşünebilir; riketsiya çiçeği ile kayalık dağlar benekli ateşi farklı türler tarafından oluşturulur.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Riketsiya çiçeğinin (rickettsialpox) etkeni nedir?",
+    "o": [
+      "R. typhi",
+      "R. rickettsii",
+      "R. prowazekii",
+      "R. akari",
+      "O. tsutsugamushi"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Riketsiya çiçeği, benekli ateş grubunda yer alan **R. akari** bakterisinin neden olduğu bir hastalıktır. Bu tür, akarlar aracılığıyla insanlara bulaşır ve klinik olarak diğer riketsiyal hastalıklardan ayrılır. **R. akari**'nin neden olduğu bu tablo, özellikle riketsiya türlerinin sınıflandırılması ve hastalık etkenlerinin bilinmesi açısından temel bir bilgidir.",
+    "p": 7,
+    "hl": "Önemli türler: R.rickettsii (kayalık dağlar benekli ateşi) R.akari (riketsiya çiçeği)",
+    "akilda": "Riketsiya türleri vektörlerine göre gruplandırılır. R. rickettsii (kene), R. prowazekii (bit), R. typhi (pire), R. akari (akar) ve O. tsutsugamushi (akar) vektörlüdür. Hastalıkların coğrafi dağılımı vektörün yayılımına bağlıdır; kene kaynaklılar sınırlı, diğerleri dünya çapında yaygındır.",
+    "x": {
+      "A": "R. typhi, endemik tifüs etkenidir ve pirelerle bulaşır.",
+      "B": "R. rickettsii, kayalık dağlar benekli ateşi etkenidir ve sert kenelerle bulaşır.",
+      "C": "R. prowazekii, epidemik tifüs etkenidir ve bitlerle bulaşır.",
+      "E": "O. tsutsugamushi, çalılık tifüsü etkenidir ve akarlarla bulaşır."
+    },
+    "trap": "Öğrenci, akarların vektör olduğu hem riketsiya çiçeği hem de çalılık tifüsünü karıştırabilir; riketsiya çiçeği R. akari, çalılık tifüsü O. tsutsugamushi etkenlidir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Kayalık dağlar benekli ateşinde döküntü nerede başlar?",
+    "o": [
+      "Gövdede başlar",
+      "Avuç içinde kalır",
+      "Döküntü olmaz",
+      "El ve ayak bileklerinde, sonra gövdeye yayılır",
+      "Yüzde başlar"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kayalık dağlar benekli ateşi hastalığında döküntü, karakteristik olarak **el ve ayak bileklerinden** başlar ve zamanla gövdeye doğru yayılır. Bu döküntü kaşıntısızdır ve hastalığın klinik tanısında oldukça belirleyici bir bulgudur. **R. rickettsii**'nin endotel hücrelerinde çoğalması sonucu gelişen vaskülit, bu döküntülerin temel mekanizmasını oluşturur.",
+    "p": 19,
+    "hl": "Kayalık dağlar benekli ateşi hastalığı yüksek ateş, şiddetli baş-kas ağrıları ve kaşıntısız bileklerden başlayıp vücuda yayılan döküntü ile seyreder.",
+    "akilda": "Kayalık dağlar benekli ateşi (R. rickettsii): Döküntü bileklerden başlar, gövdeye yayılır, kaşıntısızdır. Vaskülit tablosu endotel hasarı ile oluşur. Diğer riketsiyal hastalıklarda döküntü paternleri farklılık gösterebilir ancak riketsiyozlar genel olarak ateş, baş ağrısı ve döküntü ile karakterize sistemik hastalıklardır.",
+    "x": {
+      "A": "Döküntü gövdede başlamaz, aksine ekstremite uçlarından merkeze doğru bir yayılım gösterir.",
+      "B": "Döküntü sadece avuç içinde kalmaz, tüm vücuda yayılan bir seyir izler.",
+      "C": "Kayalık dağlar benekli ateşinde döküntü hastalığın tipik bir bulgusudur, 'döküntü olmaz' ifadesi yanlıştır.",
+      "E": "Döküntü yüzde başlamaz, bileklerden başlayarak vücuda yayılır."
+    },
+    "trap": "Öğrenci, diğer döküntülü hastalıklarla (örn. kızamık) karıştırıp döküntünün gövdeden başladığını düşünebilir; riketsiyal döküntü periferden merkeze yayılır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Tifüs grubu bakteriler hücre dışına salındığında ne olur?",
+    "o": [
+      "Çoğalırlar",
+      "Kapsül yaparlar",
+      "Çabuk ölürler",
+      "Spor yaparlar",
+      "Uzun süre yaşarlar"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tifüs grubu bakteriler, konak hücreden salındıktan sonra dış ortamda **kararsızdır** ve **çabuk ölürler**. Benekli ateş grubunun aksine, tifüs grubunda konak hücre aktinlerini polimerize ederek hücreden hücreye geçişi sağlayan gen bulunmaz; bu nedenle hücre ölümü ile açığa çıkarlar ve dış ortamda yaşama şansları düşüktür.",
+    "p": 13,
+    "hl": "Tifüs grubu konak hücreden bir kez salındıktan sonra kararsızdır çabuk ölür.",
+    "akilda": "Benekli ateş grubu: Aktin polimerizasyonu ile hücreden hücreye yayılır, dış ortamda daha dayanıklıdır. Tifüs grubu: Aktin polimerizasyon geni yoktur, hücre ölümüyle salınır, hücre dışında kararsızdır ve çabuk ölür. Her iki grup da endotel hücrelerinde çoğalır ve vaskülit yapar.",
+    "x": {
+      "A": "Tifüs grubu bakteriler hücre dışında çoğalamazlar, zorunlu hücre içi bakterilerdir.",
+      "B": "Tifüs grubu bakteriler hücre dışında kapsül yapmazlar, hücre içi yaşam için özelleşmişlerdir.",
+      "D": "Tifüs grubu bakteriler spor oluşturmazlar, dış ortamda kararsız bir yapı sergilerler.",
+      "E": "Tifüs grubu bakteriler hücre dışında uzun süre yaşayamazlar, hızla ölürler."
+    },
+    "trap": "Öğrenci, bakterilerin hücre dışına çıkınca daha aktif olacağını düşünebilir; oysa hücre dışına çıkış tifüs grubu için bir sonun başlangıcıdır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Kayalık dağlar benekli ateşinde döküntü kaşıntılı mıdır?",
+    "o": [
+      "Döküntü olmaz",
+      "Yalnız çocuklarda kaşınır",
+      "Hayır, kaşıntısızdır",
+      "Yalnız geceleri kaşınır",
+      "Evet, çok kaşıntılıdır"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kayalık dağlar benekli ateşi döküntüsü kaşıntısız karakterdedir. Bu döküntü genellikle bileklerden başlayarak vücuda doğru yayılım gösterir. Hastalık tablosuna yüksek ateş ve şiddetli kas-baş ağrıları eşlik eder.",
+    "p": 19,
+    "hl": "Kayalık dağlar benekli ateşi hastalığı yüksek ateş, şiddetli baş-kas ağrıları ve kaşıntısız bileklerden başlayıp vücuda yayılan döküntü ile seyreder.",
+    "akilda": "Kayalık dağlar benekli ateşi etkeni R. rickettsii'dir. Döküntü bileklerden başlar, gövdeye yayılır ve kaşıntısızdır. Hastalık yüksek ateş ve şiddetli ağrılarla seyreder. Endotel hücrelerinde çoğalarak vaskülit yapar.",
+    "x": {
+      "A": "Döküntü bu hastalığın tipik bir bulgusudur ve bileklerden başlayıp vücuda yayılır.",
+      "B": "Döküntü yaşa bakılmaksızın kaşıntısız seyreden karakteristik bir özelliktir.",
+      "D": "Döküntünün günün saatlerine göre değişen bir kaşıntı özelliği yoktur.",
+      "E": "Döküntü klinik olarak kaşıntısız olarak tanımlanmıştır."
+    },
+    "trap": "Öğrenci döküntülü hastalıkların çoğunun kaşıntılı olduğunu düşünerek yanlış şıkka yönelebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia ile ilgili öncüllerden hangileri doğrudur?",
+    "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "II ve III",
+      "Yalnız III",
+      "I ve II"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri zorunlu hücre içi parazitleri olup artropod vektörler aracılığıyla bulaşır. İnsan bu döngüde rastlantısal bir konak olarak yer alır. Bu özellikler Rickettsia'nın temel biyolojik ve epidemiyolojik karakterini oluşturur.",
+    "p": 6,
+    "hl": "Patojen Rickettsia türleri hayvan ve artropodlarda hayatını sürdürür ve artropod vektörlerle (kene, akar, bit, pire) bulaşır.",
+    "akilda": "Rickettsia türleri zorunlu hücre içi parazitidir ve sitoplazmada çoğalır. Artropod vektörlerle bulaşır ve insan rastlantısal konaktır. Rickettsia ve Orientia olarak iki cinse ayrılırlar.",
+    "x": {
+      "A": "Sadece tek bir özellik değil, verilen tüm seçenekler Rickettsia için doğrudur.",
+      "C": "İnsanların rastlantısal konak olması da Rickettsia için geçerli bir bilgidir.",
+      "D": "Rickettsia'nın zorunlu hücre içi paraziti olması temel bir özelliğidir.",
+      "E": "İnsanın rastlantısal konak olması da doğru bir öncüldür."
+    },
+    "trap": "Rickettsia'nın tüm türlerinin aynı şekilde bulaştığı veya her zaman insanı hedeflediği yanılgısı.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Benekli ateş grubu için hangisi YANLIŞTIR?",
+    "o": [
+      "R. akari bu gruptadır",
+      "R. rickettsii bu gruptadır",
+      "Aktin polimerizasyonu geni yoktur",
+      "Aktin ile hücreden çıkar",
+      "En az 17 tür insanla ilgilidir"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Benekli ateş grubu bakteriler konak hücre aktinlerini polimerize ederek hücreden dışarı çıkarlar. Bu mekanizma için gerekli genler bu grupta mevcuttur. Tifüs grubunda ise bu aktin polimerizasyon geni bulunmaz ve hücreden çıkış mekanizmaları farklıdır.",
+    "p": 13,
+    "hl": "Tifüs grubunun bu iş için ilgili geni yok.",
+    "akilda": "Benekli ateş grubu (R. rickettsii, R. akari): aktin polimerizasyonu VAR, hücreden hücreye yayılır. Tifüs grubu (R. prowazekii, R. typhi): gen YOK, hücre ölünce salınır, dışarıda kararsızdır.",
+    "x": {
+      "A": "R. akari, benekli ateş grubunda yer alan önemli bir türdür.",
+      "B": "R. rickettsii, benekli ateş grubunun en bilinen etkenidir.",
+      "D": "Benekli ateş grubu bakteriler aktin polimerizasyonu sayesinde hücreler arası yayılım gösterir.",
+      "E": "Benekli ateş grubunda insanla ilişkili en az 17 tür tanımlanmıştır."
+    },
+    "trap": "Benekli ateş grubu ile tifüs grubunun aktin polimerizasyon özellikleri birbirine karıştırılabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Tifüs grubu için hangisi YANLIŞTIR?",
+    "o": [
+      "Salındıktan sonra çabuk ölür",
+      "R. typhi bu gruptadır",
+      "R. prowazekii bu gruptadır",
+      "Hücreden çıkamaz",
+      "Üç tür etkendir"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Tifüs grubu sadece R. prowazekii ve R. typhi olmak üzere iki türden oluşur. Üç tür ifadesi bu grup için hatalıdır. Bu gruptaki bakteriler aktin polimerizasyon genine sahip olmadıkları için hücreden salındıktan sonra kararsızdırlar.",
+    "p": 7,
+    "hl": "2. Tifüs grubu: İki tür etken.",
+    "akilda": "Tifüs grubu iki türdür: R. prowazekii ve R. typhi. Aktin polimerizasyon genleri yoktur. Hücreden salındıktan sonra dış ortamda kararsızdırlar ve çabuk ölürler.",
+    "x": {
+      "A": "Tifüs grubu bakteriler hücreden salındıktan sonra kararsızdır ve çabuk ölürler.",
+      "B": "R. typhi, tifüs grubunda yer alan iki türden biridir.",
+      "C": "R. prowazekii, tifüs grubunda yer alan iki türden biridir.",
+      "D": "Tifüs grubu aktin polimerizasyonu yapamadığı için hücreden aktif çıkış mekanizması yoktur."
+    },
+    "trap": "Tifüs grubu ile benekli ateş grubundaki tür sayıları veya isimleri karıştırılabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Kayalık dağlar benekli ateşinde döküntü için hangisi YANLIŞTIR?",
+    "o": [
+      "Bileklerden başlar",
+      "Kaşıntısızdır",
+      "Avuç içinde hiç görülmez ve kaşıntılıdır",
+      "Gövdeye yayılır",
+      "Etken R. rickettsii'dir"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kayalık dağlar benekli ateşi döküntüsü kaşıntısızdır ve bileklerden başlayarak vücuda yayılır. Şıkta belirtilen kaşıntılıdır ifadesi yanlıştır. Döküntü karakteri klinik olarak kaşıntısız olarak tanımlanmıştır.",
+    "p": 19,
+    "hl": "Kayalık dağlar benekli ateşi hastalığı yüksek ateş, şiddetli baş-kas ağrıları ve kaşıntısız bileklerden başlayıp vücuda yayılan döküntü ile seyreder.",
+    "akilda": "Kayalık dağlar benekli ateşi, R. rickettsii etkenlidir. Döküntü bileklerden başlar, gövdeye yayılır ve kaşıntısızdır. Hastalık vaskülit ve yüksek ateşle seyreder.",
+    "x": {
+      "A": "Döküntü tipik olarak bileklerden başlar ve ekstremitelere yayılır.",
+      "B": "Döküntü kaşıntısız seyretmesiyle karakterizedir.",
+      "D": "Döküntü bileklerden başlayıp gövdeye doğru yayılım gösterir.",
+      "E": "R. rickettsii, kayalık dağlar benekli ateşi etkenidir ve bu ifade mikrobiyolojik tanımlama olarak doğrudur."
+    },
+    "trap": "Döküntülerin genellikle kaşıntılı olduğu genel kanısı öğrenciyi yanıltabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Kayalık dağlar benekli ateşi korunmasında hangisi doğrudur?",
+    "o": [
+      "Profilaksi rutindir",
+      "Korunma gereksizdir",
+      "Canlı aşı vardır",
+      "Aşı yoktur, kenelerle mücadele esastır",
+      "İnaktive aşı vardır"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kayalık dağlar benekli ateşi için günümüzde onaylanmış bir aşı bulunmamaktadır. Hastalıktan korunmada temel strateji, etkeni taşıyan kenelerle temasın önlenmesi ve kene mücadelesidir. Profilaktik ilaç kullanımı veya rutin aşı uygulaması önerilmez.",
+    "p": 22,
+    "hl": "Tedavi, Korunma ve Kontrol Doksisiklin Aşı yok Kenelerle mücadele",
+    "akilda": " R.rickettsii (kayalık dağlar benekli ateşi)",
+    "x": {
+      "B": "Hastalık ciddi komplikasyonlara yol açabildiği için korunma gereklidir, özellikle kene maruziyeti riski olan bölgelerde dikkatli olunmalıdır.",
+      "C": "Güncel tıp literatüründe R. rickettsii enfeksiyonuna karşı geliştirilmiş ve onaylanmış canlı bir aşı bulunmamaktadır.",
+      "E": "İnaktive aşılar da dahil olmak üzere, Kayalık dağlar benekli ateşi için klinik kullanımda olan herhangi bir aşı yoktur.",
+      "A": "Profilaksi rutin değildir; korunma kenelerden uzak durmayı ve kişisel koruyucu önlemleri almayı kapsayan mekanik yöntemlere dayanır."
+    },
+    "trap": "Öğrenci, diğer riketsiyal hastalıklar veya kene kaynaklı diğer enfeksiyonlarla aşı çalışmalarını karıştırabilir."
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "R. akari hangi hastalığın etkenidir?",
+    "o": [
+      "Murin tifüs",
+      "Kayalık dağlar benekli ateşi",
+      "Epidemik tifüs",
+      "Riketsiya çiçeği",
+      "Çalılık tifüsü"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "R. akari, riketsiya ailesinin benekli ateş grubunda yer alan ve riketsiya çiçeği olarak bilinen hastalığa neden olan etkendir. Bu hastalık genellikle hafif seyirli olup, karakteristik döküntü ve eskar oluşumu ile karakterizedir. Diğer seçeneklerdeki hastalıklar farklı Rickettsia türleri veya farklı riketsiyal patojenler tarafından oluşturulur.",
+    "p": 7,
+    "hl": "Önemli türler: R.rickettsii (kayalık dağlar benekli ateşi) R.akari (riketsiya çiçeği)",
+    "akilda": "Rickettsia türleri iki ana gruba ayrılır: Benekli ateş grubu ve tifüs grubu. R. rickettsii ve R. akari benekli ateş grubundadır; R. prowazekii ve R. typhi ise tifüs grubundadır. R. akari riketsiya çiçeği, R. rickettsii ise Kayalık dağlar benekli ateşi etkenidir.",
+    "x": {
+      "A": "Murin tifüs, Rickettsia typhi tarafından oluşturulan ve genellikle pireler aracılığıyla bulaşan bir hastalıktır.",
+      "B": "Kayalık dağlar benekli ateşi, Rickettsia rickettsii etkeniyle gelişen ve sert kenelerle bulaşan ağır seyirli bir hastalıktır.",
+      "C": "Epidemik tifüs, Rickettsia prowazekii etkeniyle oluşan ve vücut biti aracılığıyla yayılan sistemik bir enfeksiyondur.",
+      "E": "Çalılık tifüsü, riketsiya ailesinden farklı bir cins olan Orientia tsutsugamushi tarafından oluşturulan bir hastalıktır."
+    },
+    "trap": "Öğrenci, tüm Rickettsia türlerinin benzer isimli hastalıklar yaptığını düşünerek 'tifüs' içeren şıklara yönelebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Kayalık dağlar benekli ateşinde keneler ne görevdedir?",
+    "o": [
+      "Yalnız vektör",
+      "Ara konak",
+      "Hem rezervuar hem vektör",
+      "Görevi yok",
+      "Yalnız rezervuar"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Kayalık dağlar benekli ateşi etkeni olan R. rickettsii, sert keneler içerisinde yaşam döngüsünü sürdürür. Bu keneler hem bakterinin doğal rezervuarı hem de insanlara bulaşmasını sağlayan vektörlerdir. Transovaryan geçiş sayesinde bakteri kene nesilleri arasında aktarılmaya devam eder.",
+    "p": 19,
+    "hl": "Sert keneler (Ör: Köpek kenesi, orman kenesi) hem rezervuar hem vektördür.",
+    "akilda": "Rickettsia türlerinde artropodlar (keneler, bitler, akarlar) genellikle hem rezervuar hem vektördür. R. rickettsii için sert keneler (köpek ve orman kenesi) bu rolü üstlenir. Transovaryan geçiş, bakterinin kene popülasyonunda kalıcı olmasını sağlar.",
+    "x": {
+      "A": "Keneler sadece vektör değil, aynı zamanda bakterinin doğada saklandığı ve çoğaldığı rezervuar konaklardır.",
+      "B": "Keneler ara konak değil, bakterinin yaşam döngüsünün ana unsuru olan hem rezervuar hem de vektör konumundadır.",
+      "D": "Keneler, R. rickettsii bulaşında ve döngüsünde kritik bir role sahiptir, görevsiz değildir.",
+      "E": "Keneler sadece rezervuar değil, aynı zamanda bakteriyi konaklara taşıyan vektörlerdir."
+    },
+    "trap": "Öğrenci, kenelerin sadece hastalık taşıyıcısı (vektör) olduğunu düşünüp 'rezervuar' kavramını göz ardı edebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Artropodlarda transovaryan geçişin anlamı nedir?",
+    "o": [
+      "Hastalığın epidemik olmasını engeller",
+      "İnsandan artropoda geçişi ifade eder",
+      "Bakterinin sürekliliğini sağlar; artropod hem vektör hem konak olur",
+      "Bakterinin öldüğünü gösterir",
+      "Yalnız bitlerde görülür"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Transovaryan geçiş, bakterinin enfekte artropodun yumurtalarına geçerek bir sonraki nesil artropodlara aktarılmasıdır. Bu mekanizma sayesinde bakteri, artropod popülasyonunda sürekli olarak varlığını sürdürür ve artropod hem vektör hem de rezervuar konak işlevi görür. Bu durum riketsiyal hastalıkların doğadaki döngüsünün temelidir.",
+    "p": 8,
+    "hl": "Artropodlarda transovaryan geçiş bakterinin sürekliliğini sağlar.",
+    "akilda": "Transovaryan geçiş, bakterinin artropodun yumurtalarına geçerek nesilden nesile aktarılmasıdır. Bu süreç bakterinin doğada rezervuarını korumasını sağlar. R. prowazekii (bit kaynaklı) bu kuralın istisnasıdır çünkü bakteri biti öldürür.",
+    "x": {
+      "A": "Transovaryan geçiş, hastalığın epidemik olmasını engellemez; aksine bakterinin doğada korunmasını ve sürekliliğini sağlayarak döngünün devam etmesine katkıda bulunur.",
+      "B": "Transovaryan geçiş, bakterinin artropodun kendi nesilleri arasındaki aktarımıdır, insandan artropoda geçişi ifade etmez.",
+      "D": "Transovaryan geçiş bakterinin ölümü değil, tam tersine kene nesilleri arasında hayatta kalması ve çoğalmasıdır.",
+      "E": "Transovaryan geçiş sadece bitlerde değil, keneler ve akarlar gibi birçok artropod türünde de görülür."
+    },
+    "trap": "Öğrenci, 'geçiş' kelimesini enfeksiyonun insana bulaşmasıyla karıştırıp yanlış şıkları seçebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "R. prowazekii'de transovaryan geçişin olmamasının nedeni nedir?",
+    "o": [
+      "Bakterilerin biti öldürmesi",
+      "Bitin yumurtlamaması",
+      "Bakterinin yavaş üremesi",
+      "İnsanın rezervuar olmaması",
+      "Bitin kısa yaşaması"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "R. prowazekii enfeksiyonu, vektörü olan insan vücut bitini 2-3 hafta içerisinde öldürür. Kene veya akarların aksine, bitin yaşam süresi bakterinin yumurtalara geçiş yapmasına ve nesilden nesile aktarılmasına izin vermez. Bu nedenle R. prowazekii için transovaryan geçiş söz konusu değildir ve hastalık bitin ölümüyle sonlanır.",
+    "p": 8,
+    "hl": "İSTİSNA: İnsanın birincil konak ve insan vücut bitinin vektör olduğu R.prowazekii’de bakteriler biti öldürdüğü için transovaryan geçiş YOK.",
+    "akilda": "Rickettsia türlerinin çoğu artropodlara zarar vermez (transovaryan geçiş vardır). R. prowazekii ise bit için öldürücüdür. Bit 2-3 haftada ölür, bu yüzden transovaryan geçiş gerçekleşemez. Bu durum, epidemik tifüsün yayılım dinamiklerini etkileyen en önemli farktır.",
+    "x": {
+      "B": "Bitin yumurtlamaması transovaryan geçişin yokluğu için bir neden değildir; temel sorun bakterinin bit üzerindeki öldürücü etkisidir.",
+      "C": "Bakterinin üreme hızı transovaryan geçişin olmamasının doğrudan nedeni değil, bitin kısa sürede ölmesine yol açan patolojik sürecin bir parçasıdır.",
+      "D": "İnsanın rezervuar olması veya olmaması, bakterinin bit içindeki yaşam döngüsünü ve transovaryan geçiş yeteneğini doğrudan belirleyen bir faktör değildir.",
+      "E": "Bitin kısa yaşaması, bakterinin öldürücü etkisi sonucu gerçekleşen bir durumdur; asıl neden bakterinin bit için patojenik olmasıdır."
+    },
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Riketsiyal hastalıklarda vektör kene ise coğrafi dağılım nasıldır?",
+    "o": [
+      "Dağılım vektöre bağlı değildir",
+      "Yalnız kutuplardadır",
+      "Yalnız tropikaldir",
+      "Tüm dünyada yaygındır",
+      "Sınırlıdır"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Vektörün **kene** olduğu riketsiyal hastalıklarda enfeksiyonun coğrafi dağılımı **sınırlı** bir alana hapsolmuştur. Bu durum, kenelerin yaşam döngüleri ve spesifik ekolojik nişlere olan bağımlılıkları nedeniyle kısıtlı bir bölgede kalmalarından kaynaklanır.",
+    "p": 9,
+    "hl": "Vektör kene ise enfeksiyonun coğrafi dağılımı SINIRLI.",
+    "akilda": "Riketsiyal hastalıklarda vektör türü epidemiyolojiyi belirler. Kene vektörlü hastalıklar (örn. Kayalık dağlar benekli ateşi) coğrafi olarak sınırlıdır. Bit, pire ve akar vektörlü hastalıklar (örn. Epidemik tifüs, riketsiya çiçeği) ise tüm dünyada yaygın dağılım gösterir.",
+    "x": {
+      "A": "Dağılım vektöre doğrudan bağlıdır, vektörün bulunduğu coğrafi alan hastalığın yayılımını belirler.",
+      "B": "Kene kaynaklı riketsiyozlar kutuplara özgü değildir, genellikle ılıman veya tropikal bölgelerde görülür.",
+      "C": "Kene vektörlü hastalıklar sadece tropikal bölgelerde değil, spesifik kene türlerinin yaşadığı her yerde görülebilir.",
+      "D": "Tüm dünyada yaygın olanlar bit, pire ve akar vektörlü riketsiyal hastalıklardır."
+    },
+    "trap": "Öğrenci, tüm riketsiyal hastalıkların benzer şekilde yayıldığını düşünerek tüm dünyada yaygın şıkkına yönelebilir; ancak vektör tipi belirleyicidir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "VAKA: Mülteci kampında kalabalık ve kötü hijyen koşullarında yaşayan hastada yüksek ateş, baş-kas ağrısı ve döküntü; vücut biti saptanıyor. En olası etken?",
+    "o": [
+      "Rickettsia rickettsii",
+      "Orientia tsutsugamushi",
+      "Rickettsia akari",
+      "Nocardia asteroides",
+      "Rickettsia prowazekii"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Rickettsia prowazekii**, insan vücut bitleri aracılığıyla bulaşan ve özellikle kalabalık, hijyenin kısıtlı olduğu mülteci kampları gibi ortamlarda salgınlara yol açan **epidemik tifüs** etkenidir. Hastalık yüksek ateş, şiddetli baş-kas ağrıları ve döküntü ile karakterize klinik bir tabloyla seyretmektedir.",
+    "p": 9,
+    "hl": " Vektör bit (R. prowazekii), pire (Rickettsia typhi) ve akarlar",
+    "akilda": "Rickettsia prowazekii, insan vücut biti ile taşınan epidemik tifüs etkenidir. Hijyenin bozuk olduğu, kalabalık yaşam alanları (mülteci kampları, tutuklu nüfus) risk faktörüdür. Diğer riketsiyozlardan farklı olarak, insan birincil konaktır ve transovaryan geçiş yoktur.",
+    "x": {
+      "A": "R. rickettsii sert kenelerle bulaşır ve genellikle ormanlık alanlarda maruziyet sonrası görülür.",
+      "B": "Orientia tsutsugamushi akarlar aracılığıyla bulaşan çalılık tifüsü etkenidir, bit ile ilişkisi yoktur.",
+      "C": "R. akari, akar vektörlü riketsiya çiçeği etkenidir ve bit ile bulaşmaz.",
+      "D": "Nocardia asteroides riketsiyal bir etken değildir, toprakta bulunan bir aktinobakteridir."
+    },
+    "trap": "Öğrenci, tüm riketsiyal hastalıkların benzer semptomlarla (ateş, döküntü) seyretmesi nedeniyle vektör-etken eşleştirmesini karıştırabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Riketsiyal hastalıkların coğrafi dağılımı vektöre göre nasıl değişir?",
+    "o": [
+      "Hepsi sınırlı dağılımlıdır",
+      "Hepsi tüm dünyada yaygındır",
+      "Vektörün etkisi yoktur",
+      "Vektör kene ise dağılım sınırlı; bit, pire ve akarlar ise tüm dünyada yaygın",
+      "Vektör kene ise yaygın"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Riketsiyal hastalıkların epidemiyolojik dağılımı, vektörün türüne göre farklılık gösterir; **kene** vektörlü enfeksiyonlar coğrafi olarak **sınırlı** kalırken, **bit, pire ve akar** vektörlü enfeksiyonlar **tüm dünyada yaygın** görülür. Bu dağılım farkı, vektörlerin ekolojik yayılım kapasiteleri ve konak tercihleri ile doğrudan ilişkilidir.",
+    "p": 9,
+    "hl": " Vektör kene ise enfeksiyonun coğrafi dağılımı SINIRLI.",
+    "akilda": "Vektör kene ise coğrafi dağılım sınırlıdır. Vektör bit, pire veya akar ise hastalık tüm dünyada yaygındır. Bu epidemiyolojik ayrım, riketsiyal hastalıkların kontrolü ve risk bölgelerinin belirlenmesinde temel kriterdir.",
+    "x": {
+      "A": "Kene vektörlü hastalıklar sınırlıdır, ancak bit ve pire kaynaklı olanlar yaygındır.",
+      "B": "Sadece bit, pire ve akar vektörlü olanlar tüm dünyada yaygındır, keneler sınırlıdır.",
+      "C": "Vektör, riketsiyal hastalıkların epidemiyolojisini ve coğrafi dağılımını belirleyen en temel faktördür.",
+      "E": "Kene vektörlü hastalıklar sınırlı dağılım gösterir, yaygın olanlar bit ve pire vektörlülerdir."
+    },
+    "trap": "Öğrenci, tüm dünyada yaygın ifadesini tüm riketsiyalar için genelleme hatasına düşebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Riketsiyal hastalıkların epidemiyolojik dağılımını ne belirler ve sonucu nedir?",
+    "o": [
+      "İklim; hepsi tropikal bölgededir",
+      "Antibiyotik kullanımı",
+      "Belirleyici yoktur",
+      "Konak yaşı",
+      "Konak/vektör dağılımı; kene vektörlü enfeksiyonlar sınırlı, bit-pire-akar vektörlüler dünyada yaygındır"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Riketsiyal hastalıkların epidemiyolojik dağılımını temel olarak **konak ve vektör dağılımı** belirler. Vektörün **kene** olduğu durumlarda enfeksiyonun coğrafi dağılımı **sınırlı** iken, vektörün **bit, pire veya akar** olduğu durumlarda enfeksiyon tüm dünyada **yaygın** olarak görülmektedir.",
+    "p": 9,
+    "hl": " Riketsiyal hastalıkların epidemiyolojik dağılımını konak / vektör",
+    "akilda": "Riketsiyal hastalıkların epidemiyolojisi vektör-konak ilişkisine dayanır. Kene vektörlüler sınırlı, bit/pire/akar vektörlüler yaygındır. Bu ayrım, hastalığın coğrafi risk haritalarını oluşturmada kullanılır.",
+    "x": {
+      "A": "Riketsiyal hastalıkların dağılımı iklimden ziyade vektör ve konak varlığına bağlıdır.",
+      "C": "Konak ve vektör dağılımı, riketsiyal hastalıkların epidemiyolojisini belirleyen en önemli faktörlerdir.",
+      "D": "Konak yaşı epidemiyolojik dağılımı belirleyen temel faktör değil, risk grubunu etkileyen bir değişkendir.",
+      "B": "Antibiyotik kullanımı hastalığın epidemiyolojik dağılımını belirlemez, yayılımı etkileyen temel faktörler vektör türü ve konak hareketliliğidir."
+    },
+    "trap": "Öğrenci, iklim veya konak yaşı gibi genel epidemiyolojik faktörleri, riketsiyalar için spesifik olan vektör dağılımı ile karıştırabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Endemik (murin) tifüs etkeni hangisidir?",
+    "o": [
+      "R. rickettsii",
+      "R. prowazekii",
+      "R. akari",
+      "O. tsutsugamushi",
+      "R. typhi"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "**Rickettsia typhi**, tifüs grubunda yer alan ve **endemik (murin) tifüs** hastalığının etkenidir. Tifüs grubu, R. prowazekii ve R. typhi olmak üzere iki ana türden oluşur; R. prowazekii epidemik tifüsün, R. typhi ise murin tifüsün etkenidir.",
+    "p": 7,
+    "hl": "R.prowazekii R.typhi.",
+    "akilda": "Tifüs grubu iki temel etkeni içerir: R. prowazekii (epidemik tifüs) ve R. typhi (endemik/murin tifüs). Benekli ateş grubu ise R. rickettsii ve R. akari gibi türleri kapsar.",
+    "x": {
+      "A": "R. rickettsii, benekli ateş grubunda yer alan Kayalık dağlar benekli ateşi etkenidir.",
+      "B": "R. prowazekii, epidemik tifüsün etkenidir, murin tifüs ile karıştırılmamalıdır.",
+      "C": "R. akari, riketsiya çiçeği etkenidir ve benekli ateş grubunda yer alır.",
+      "D": "O. tsutsugamushi, çalılık tifüsü etkenidir ve riketsiya cinsinden farklı bir gruptur."
+    },
+    "trap": "Öğrenci, tifüs grubu içindeki türleri (prowazekii vs typhi) karıştırarak epidemik ve endemik tifüs ayrımında hata yapabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Endemik (murin) tifüsün etkeni ve vektörü nedir?",
+    "o": [
+      "R. typhi; pire",
+      "R. akari; pire",
+      "R. rickettsii; kene",
+      "R. prowazekii; bit",
+      "O. tsutsugamushi; akar"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Endemik (murin) tifüsün etkeni **R. typhi**'dir ve bu hastalık **pire** ısırığı ile bulaşır. Bu bakteriler rezervuar konak olan kemirgenlerde hayatını sürdürür ve vektörler aracılığıyla insanlara geçer. **R. typhi**'nin vektörü olan pireler, enfeksiyonun dünya genelinde yaygın olmasını sağlar.",
+    "p": 9,
+    "hl": "prowazekii), pire (Rickettsia typhi) ve akarlar (Rickettsia akarı, Orientia tsutsugamushi) ise enfeksiyon tüm dünyada YAYGIN.",
+    "akilda": "Murin tifüs (R. typhi): Pire kaynaklıdır. Epidemik tifüs (R. prowazekii): Bit kaynaklıdır. Kayalık dağlar benekli ateşi (R. rickettsii): Kene kaynaklıdır. Çalılık tifüsü (O. tsutsugamushi): Akar kaynaklıdır. Pire, bit ve akar kaynaklı riketsiyozlar dünyada yaygındır.",
+    "x": {
+      "B": "R. akari, riketsiya çiçeği etkenidir ve akarlar ile bulaşır.",
+      "C": "R. rickettsii, kayalık dağlar benekli ateşi etkenidir ve kene ile bulaşır.",
+      "D": "R. prowazekii, epidemik tifüs etkenidir ve insan vücut biti ile bulaşır.",
+      "E": "O. tsutsugamushi, çalılık tifüsü etkenidir ve akarlar ile bulaşır."
+    },
+    "trap": "Öğrenci, 'murin' (fare) tifüsü ile 'epidemik' (bit kaynaklı) tifüs etkenlerini ve vektörlerini sıklıkla karıştırır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Çalılık tifüsünün etkeni ve vektörü nedir?",
+    "o": [
+      "Orientia tsutsugamushi; akar (chigger)",
+      "R. rickettsii; kene",
+      "R. prowazekii; bit",
+      "Nocardia; toprak",
+      "R. typhi; pire"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Çalılık tifüsü, **Orientia tsutsugamushi** bakterisinin neden olduğu ve **akar** (chigger) ısırığı ile bulaşan bir hastalıktır. Bu hastalık, vektörü olan akarların geniş coğrafi dağılımı nedeniyle tüm dünyada yaygın olarak görülür.",
+    "p": 27,
+    "hl": "Akarlardan bulaşan çalılık tifüsü hastalığı etkenidir.",
+    "akilda": "Orientia tsutsugamushi: Çalılık tifüsü etkenidir ve akarlarla bulaşır. Rickettsia akari: Riketsiya çiçeği etkenidir ve akarlarla bulaşır. Her iki hastalık da vektörleri olan akarlar nedeniyle dünyada yaygındır.",
+    "x": {
+      "B": "R. rickettsii, kene ile bulaşan kayalık dağlar benekli ateşi etkenidir.",
+      "C": "R. prowazekii, bit ile bulaşan epidemik tifüs etkenidir.",
+      "D": "Nocardia, toprakta bulunan ve riketsiyoz etkeni olmayan bir bakteridir.",
+      "E": "R. typhi, pire ile bulaşan endemik tifüs etkenidir."
+    },
+    "trap": "Öğrenci, Orientia cinsini Rickettsia cinsi ile karıştırıp vektörleri birbirine bağlayabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Vektörü kene olan riketsiyozlar için hangisi doğrudur?",
+    "o": [
+      "Dünyada yaygındır",
+      "Dağılım bilinmez",
+      "İnsandan insana bulaşır",
+      "Coğrafi dağılımı sınırlıdır",
+      "Vektör etkisizdir"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Vektörü **kene** olan riketsiyozların coğrafi dağılımı **sınırlıdır**. Kenelerin yaşam döngüsü ve habitatları belirli bölgelere özgü olduğundan, kene kaynaklı enfeksiyonlar da sadece bu vektörün bulunduğu endemik alanlarda ortaya çıkar.",
+    "p": 9,
+    "hl": "Vektör kene ise enfeksiyonun coğrafi dağılımı SINIRLI.",
+    "akilda": "Kene kaynaklı riketsiyozlar: Coğrafi dağılım sınırlıdır. Bit (R. prowazekii), pire (R. typhi) ve akar (R. akari, O. tsutsugamushi) kaynaklı riketsiyozlar: Dünyada yaygındır.",
+    "x": {
+      "A": "Bit, pire ve akar kaynaklı riketsiyozlar dünyada yaygındır, kene kaynaklı olanlar sınırlıdır.",
+      "B": "Riketsiyal hastalıkların epidemiyolojik dağılımı, vektörün coğrafi dağılımı ile doğrudan belirlenir.",
+      "C": "Riketsiyalar genellikle artropod vektörlerle bulaşır, insandan insana doğrudan bulaşma beklenmez.",
+      "E": "Keneler, Rickettsia türleri için hem rezervuar hem de oldukça etkili vektörlerdir."
+    },
+    "trap": "Öğrenci, tüm riketsiyozların vektör dağılımının aynı olduğunu varsayarak hepsinin dünyada yaygın olduğunu düşünebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın hücre duvarı ve boyanma özellikleri nasıldır?",
+    "o": [
+      "Tipik Gram-negatif basil yapısı ama peptidoglikan çok ince, Gram zayıf boyanır",
+      "Aside dirençli boyanır",
+      "Gram-pozitif kalın duvar",
+      "Hücre duvarı yoktur",
+      "Mikolik asit içerir"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri tipik **Gram-negatif** basil yapısına sahiptir, ancak **peptidoglikan** tabakaları çok ince olduğu için Gram boyası ile zayıf boyanırlar. Bu nedenle mikroskobik incelemede daha iyi sonuç veren **Giemsa** veya **Gimenez** boyaları tercih edilir.",
+    "p": 11,
+    "hl": "Hücre duvar yapısı tipik Gram-negatif basil fakat peptidoglikan tabaka çok ince (Gram zayıf boyanır).",
+    "akilda": "Rickettsia: Gram-negatif basil, peptidoglikan tabaka ince, Gram ile zayıf boyanır. En iyi boyalar: Giemsa ve Gimenez. Aside dirençli değil, mikolik asit yok.",
+    "x": {
+      "B": "Rickettsia aside dirençli değildir; aside dirençli boyanma Mycobacterium ve Nocardia için karakteristiktir.",
+      "C": "Rickettsia, Gram-negatif bir bakteridir, Gram-pozitif değildir.",
+      "D": "Rickettsia, hücre duvarına sahip bir bakteridir; hücre duvarı olmayan Mycoplasma ile karıştırılmamalıdır.",
+      "E": "Rickettsia mikolik asit içermez; bu yapı aside dirençli bakterilerin duvarında bulunur."
+    },
+    "trap": "Öğrenci, 'Gram-negatif' ifadesini görünce Gram boyası ile mükemmel boyandığını düşünebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'da flagella ve dış örtü durumu nasıldır?",
+    "o": [
+      "Pilus taşır",
+      "Peritriköz flagellalıdır",
+      "Spor oluşturur",
+      "Kalın kapsüllüdür",
+      "Flagella yoktur, gevşek bağlı slime tabaka ile çevrilidir"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinde hareketliliği sağlayan **flagella** bulunmaz ve bu bakteriler dış kısımlarında gevşek bağlı bir **slime tabaka** ile çevrilidir. Bu yapı, bakterinin konak hücre içindeki etkileşimlerinde rol oynayan temel yüzey özelliğidir.",
+    "p": 11,
+    "hl": "Flagella yok ve gevşek bağlı slime tabaka ile çevrili.",
+    "akilda": "Rickettsia: Flagella yok (hareketsiz), spor yok. Dış yapısında gevşek bağlı slime tabaka var. Zorunlu hücre içi parazit olduğu için konak hücre sitoplazmasında yaşar.",
+    "x": {
+      "A": "Rickettsia, hareket veya tutunma için pilus kullanmaz.",
+      "B": "Rickettsia non-motil bir bakteridir ve flagellası yoktur.",
+      "C": "Rickettsia spor oluşturmaz; zorunlu hücre içi bir parazittir.",
+      "D": "Rickettsia kalın bir kapsüle sahip değildir, gevşek bir slime tabakası vardır."
+    },
+    "trap": "Öğrenci, bakterilerin genel özelliklerini düşünerek flagella veya kapsül gibi yapıların varlığını varsayabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın boyanma özellikleri nasıldır?",
+    "o": [
+      "Aside dirençlidir",
+      "Peptidoglikan tabaka çok ince olduğu için Gram zayıf boyanır; Giemsa ve Gimenez en iyi boyalardır",
+      "Gram-pozitif kuvvetli boyanır",
+      "Hiç boyanmaz",
+      "Ziehl-Neelsen ile boyanır"
+    ],
+    "a": "B",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia'nın hücre duvarında peptidoglikan tabaka çok ince olduğu için klasik Gram boyama ile zayıf boyanır. Bu nedenle, bakterinin mikroskobik incelemesinde **Giemsa** ve **Gimenez** boyaları en iyi sonuçları veren yöntemlerdir. Bu boyalar, bakterinin sitoplazmik yapısını ve hücre içindeki yerleşimini daha belirgin hale getirerek tanısal süreçte kritik rol oynar.",
+    "p": 11,
+    "hl": "Hücre duvar yapısı tipik Gram-negatif basil fakat peptidoglikan tabaka çok ince (Gram zayıf boyanır).",
+    "akilda": "Rickettsia, zorunlu hücre içi, Gram-negatif basil yapısında bir bakteridir. Peptidoglikan tabakası çok ince olduğu için Gram boyası ile zayıf boyanır. Tanıda en iyi sonuçlar Giemsa ve Gimenez boyalarıyla elde edilir. Aside dirençli boyanma (Ziehl-Neelsen) ise Nocardia gibi mikolik asit içeren bakterilerin karakteristiğidir.",
+    "x": {
+      "A": "Aside dirençli boyanma özelliği Nocardia gibi mikolik asit içeren bakterilerde görülür, Rickettsia'da bu özellik yoktur.",
+      "C": "Rickettsia, Gram-negatif basil yapısında olup peptidoglikan tabakasının inceliği nedeniyle Gram boyası ile zayıf boyanır.",
+      "D": "Rickettsia uygun boyama teknikleri (Giemsa/Gimenez) ile boyanabilir, boyanmaz ifadesi yanlıştır.",
+      "E": "Ziehl-Neelsen boyaması aside dirençli bakteriler için kullanılır, Rickettsia bu grupta yer almaz."
+    },
+    "trap": "Öğrenci, Rickettsia'nın Gram-negatif olduğunu bildiği için Gram boyası ile iyi boyanacağını düşünebilir; oysa peptidoglikan tabakasının inceliği boyanmayı zayıflatır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia hangi boyalarla en iyi boyanır?",
+    "o": [
+      "Hint mürekkebi",
+      "Ziehl-Neelsen",
+      "Papanicolaou",
+      "Giemsa ve Gimenez",
+      "Gram ve metilen mavisi"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinin mikroskobik tanısında **Giemsa** ve **Gimenez** boyaları, bakterinin hücre içi varlığını ve morfolojisini en net gösteren yöntemlerdir. Hücre duvarındaki peptidoglikan yapının zayıflığı, standart boyama yöntemlerinin etkinliğini azaltırken, bu özel boyalar bakterinin sitoplazmik detaylarını belirginleştirir. Bu boyama teknikleri, Rickettsia'nın konak hücre içindeki yerleşimini ve yoğunluğunu değerlendirmek için altın standarttır.",
+    "p": 11,
+    "hl": "Giemsa / Gimenez en iyi boyalardır.",
+    "akilda": "Rickettsia'nın hücre duvarı yapısı nedeniyle standart boyalar yetersiz kalır. Giemsa ve Gimenez boyaları, bu bakterilerin sitoplazmik görünürlüğünü artırır. Aside dirençli boyalar (Ziehl-Neelsen) sadece mikolik asit içeren bakterilerde (Nocardia, Mycobacterium) pozitif sonuç verir. Gram boyası ise sadece zayıf bir boyanma sağlar.",
+    "x": {
+      "A": "Hint mürekkebi genellikle kapsüllü mantarların (Cryptococcus gibi) tanısında kullanılan negatif boyama yöntemidir.",
+      "B": "Ziehl-Neelsen boyası aside dirençli bakterileri (Mycobacterium, Nocardia) saptamak için kullanılır.",
+      "C": "Papanicolaou boyası sitopatolojik incelemelerde, özellikle servikal yaymalarda hücre morfolojisini değerlendirmek için tercih edilir.",
+      "E": "Gram boyası Rickettsia için zayıf sonuç verir, metilen mavisi ise bu bakteri grubu için spesifik bir boya değildir."
+    },
+    "trap": "Rickettsia'nın Gram-negatif olduğu bilgisi ile Gram boyasının en iyi yöntem olduğu yanılgısına düşülebilir; oysa özel boyalar gereklidir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın dış yüzeyini saran yapı nedir?",
+    "o": [
+      "Gevşek bağlı slime tabaka",
+      "Kalın kapsül",
+      "Peptidoglikan kalın tabaka",
+      "Spor kılıfı",
+      "Mikolik asit tabakası"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri, hücre yüzeylerinde **gevşek bağlı slime tabaka** ile çevrilidir ve bu yapı bakterinin konak hücre etkileşimlerinde rol oynar. Flagella gibi hareket organelleri bulunmayan bu bakteriler, konak hücre reseptörlerine bağlanarak fagositozu uyarır. Bu slime tabakası, bakterinin çevresel faktörlere karşı korunmasına ve konak hücreye tutunma süreçlerine yardımcı olan bir dış yapıdır.",
+    "p": 11,
+    "hl": "Flagella yok ve gevşek bağlı slime tabaka ile çevrili.",
+    "akilda": "Rickettsia'nın dış yüzeyinde flagella bulunmaz, bunun yerine gevşek bağlı slime tabaka yer alır. Peptidoglikan tabakası çok incedir. Spor oluşturmazlar ve aside dirençli değillerdir. Konak hücreye tutunma, hücre yüzey reseptörleri ve özel dış membran proteinleri (OmpA gibi) aracılığıyla gerçekleşir.",
+    "x": {
+      "B": "Rickettsia'da kalın bir kapsül yapısı yoktur, bunun yerine gevşek bağlı bir slime tabaka bulunur.",
+      "C": "Rickettsia'nın peptidoglikan tabakası oldukça incedir, kalın bir peptidoglikan tabakası Gram-pozitif bakterilerin karakteristiğidir.",
+      "D": "Spor yapma özelliği Rickettsia'da bulunmaz, bu özellik daha çok Bacillus ve Clostridium türlerine aittir.",
+      "E": "Mikolik asit tabakası Nocardia ve Mycobacterium gibi aside dirençli bakterilerin hücre duvarında yer alır."
+    },
+    "trap": "Öğrenci, bakterilerin çoğunda bulunan kapsül yapısını Rickettsia ile ilişkilendirebilir; ancak Rickettsia'da sadece gevşek bağlı slime tabaka mevcuttur.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia'nın zorunlu hücre içi olmasının nedeni nedir?",
+    "o": [
+      "Konak hücre metabolitlerine (ATP, NAD, CoA) bağımlı olması",
+      "Hücre duvarı olmaması",
+      "Spor yapması",
+      "Flagellasız olması",
+      "Kapsülsüz olması"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "ATP/ADP translokaz ile konaktan ATP alır.",
+    "p": 14,
+    "hl": "Rickettsia’lar k.hidrat metabolizması, lipit, nükleotid ve a.asit sentezi gibi çeşitli işlevleri için konak hücreye bağımlıdır.",
+    "akilda": " Rickettsia konak hücre sitoplazmasında",
+    "x": {
+      "B": "Hücre duvarı vardır (Gram-negatif yapıda), ancak bu özellik hücre içi yaşamın temel nedeni değildir.",
+      "C": "Rickettsia spor yapmaz, bu özellik çevresel direnç sağlayan bir mekanizmadır.",
+      "D": "Flagellasız olması hareket yeteneğini kısıtlar ancak zorunlu hücre içi yaşamın metabolik nedeni değildir.",
+      "E": "Kapsülsüz olması bakterinin virülansını etkileyebilir ancak metabolik bağımlılığın doğrudan sebebi değildir."
+    },
+    "trap": "Öğrenci, zorunlu hücre içi yaşamı sadece hücre duvarı veya yapısal özelliklerle ilişkilendirebilir; ancak asıl neden metabolik bağımlılıktır."
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Nocardia için hangisi YANLIŞTIR?",
+    "o": [
+      "Filamentözdür",
+      "Gram-pozitiftir",
+      "Zorunlu anaeroptur",
+      "Mikolik asit içerir",
+      "Zorunlu aeroptur"
+    ],
+    "a": "C",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Nocardia türleri **zorunlu aerop** bakterilerdir ve üremeleri için oksijene ihtiyaç duyarlar; bu nedenle \"zorunlu anaeroptur\" ifadesi yanlıştır. Nocardia, dallanan filamentöz yapısı ve hücre duvarındaki mikolik asit içeriği ile karakterize edilen, toprakta bulunan bir bakteridir. Bu bakteriler, doku ve kültür ortamlarında tipik olarak dallanmış filamentler şeklinde izlenirler ve Gram-pozitif boyanırlar.",
+    "p": 30,
+    "hl": "Doku ve kültürde mantara benzer şekilde dallanan ‘’filamentöz’’ formda zorunlu aerop bakteriler.",
+    "akilda": "Nocardia, zorunlu aerop, Gram-pozitif, filamentöz dallanan bir bakteridir. Hücre duvarında mikolik asit bulunur, bu yüzden zayıf aside dirençlidir. Rickettsia'dan farklı olarak serbest yaşayabilir ve zorunlu hücre içi değildir. Nocardia'nın temel özellikleri: Aerop + Filamentöz + Mikolik asit + Gram-pozitif.",
+    "x": {
+      "A": "Nocardia, doku ve kültürde dallanan filamentöz formda bulunur, bu ifade doğrudur.",
+      "B": "Nocardia, Gram boyası ile pozitif boyanan bir bakteridir, bu ifade doğrudur.",
+      "D": "Nocardia hücre duvarında mikolik asit içerir, bu da ona zayıf aside dirençli boyanma özelliği kazandırır, bu ifade doğrudur.",
+      "E": "Nocardia zorunlu aerop bir bakteridir, oksijensiz ortamda üreyemez, bu ifade doğrudur."
+    },
+    "trap": "Nocardia'nın \"filamentöz\" ve \"dallanan\" yapısı nedeniyle mantarlarla karıştırılması ve oksijen gereksinimi konusunda kafa karışıklığı yaşanması yaygındır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "R. rickettsii tanısında deri biyopsisi hangi boyalarla incelenir?",
+    "o": [
+      "Gram",
+      "Hint mürekkebi",
+      "Ziehl-Neelsen",
+      "İmmünohistokimya, Giemsa veya Gimenez",
+      "Boyanmaz"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinin tanısında deri biyopsisi örnekleri immünohistokimyasal yöntemler, Giemsa veya Gimenez boyaları ile incelenir. Bu boyalar, hücre içi yerleşen ve peptidoglikan tabakası çok ince olduğu için standart Gram boyasıyla zayıf boyanan bu bakterilerin görselleştirilmesinde en iyi sonuçları verir.",
+    "p": 22,
+    "hl": "İmmünohistokimyasal boya / Giemsa / Gimenez boyanır.",
+    "akilda": "Rickettsia türleri zorunlu hücre içi parazitidir ve peptidoglikan tabakaları çok incedir. Bu nedenle Gram boyası ile zayıf boyanırlar. Tanıda deri biyopsisi örneklerinde Giemsa, Gimenez boyaları veya immünohistokimyasal yöntemler altın standarttır.",
+    "x": {
+      "A": "Gram boyası, Rickettsia türlerinin hücre duvarındaki peptidoglikan tabakasının çok ince olması nedeniyle zayıf boyanmasına yol açar ve tanı için yeterli değildir.",
+      "B": "Hint mürekkebi, kapsüllü mikroorganizmaların negatif boyanması için kullanılan bir yöntemdir, Rickettsia tanısında yeri yoktur.",
+      "C": "Ziehl-Neelsen boyası, Mycobacterium türleri gibi aside dirençli bakterilerin tespiti için kullanılır, Rickettsia türlerinin boyanmasında tercih edilmez.",
+      "E": "Rickettsia türleri uygun boyama yöntemleri kullanıldığında mikroskop altında görülebilir, boyanmaz ifadesi yanlıştır."
+    },
+    "trap": "Gram boyası ile boyanabilen ancak zayıf boyanan bir bakteri olması, öğrenciyi yanlışlıkla Gram şıkkına çekebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia konak hücreye girdikten sonra hayatta kalmak için ne yapmak zorundadır?",
+    "o": [
+      "Fagozom içinde kalmak",
+      "Çekirdeğe girmek",
+      "Hücreden hemen çıkmak",
+      "Lizozomla birleşmek",
+      "Fosfolipaz oluşturarak fagozom membranını parçalayıp sitoplazmaya geçmek"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri konak hücre tarafından yutulduktan sonra fagozom içerisinde hapsolur. Bakterinin hayatta kalabilmesi ve çoğalabilmesi için fosfolipaz enzimi üreterek fagozom membranını parçalaması ve sitoplazmaya geçiş yapması şarttır. Bu geçiş gerçekleşmediği takdirde bakteri hücre içinde yaşayamaz ve ölür.",
+    "p": 12,
+    "hl": "Konak hücre tarafından yutulduktan sonra bakteri fagozom membranını fosfolipaz oluşturarak parçalayıp sitoplazmaya geçmek zorundadır, yoksa, YAŞAYAMAZ.",
+    "akilda": "Rickettsia türleri zorunlu hücre içi parazitidir ve sadece sitoplazmada çoğalabilirler. Fagositoz ile hücreye girdikten sonra fagozom membranını fosfolipaz ile parçalayıp sitoplazmaya kaçmaları hayati önem taşır. Sitoplazmaya geçemeyen bakteri yaşayamaz.",
+    "x": {
+      "A": "Fagozom içinde kalmak bakterinin ölümüyle sonuçlanır, çünkü Rickettsia türleri sitoplazmada çoğalmak zorundadır.",
+      "B": "Rickettsia türleri çekirdekte değil, sitoplazmada çoğalır; çekirdeğe girmek hayatta kalma stratejisi değildir.",
+      "C": "Hücreden hemen çıkmak, çoğalma sürecini tamamlamadan gerçekleşirse bakterinin yaşam döngüsünü bozar ve çoğalmasını engeller.",
+      "D": "Lizozomla birleşmek, bakterinin lizozomal enzimler tarafından sindirilmesine ve ölmesine neden olur, bu nedenle kaçınılması gereken bir durumdur."
+    },
+    "trap": "Hücreden çıkmak ifadesi, benekli ateş grubunun aktin polimerizasyonu ile hücreden çıkmasıyla karıştırılabilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "TUS tarzı: Fagozomdan sitoplazmaya kaçamayan bir Rickettsia mutantında ne beklenir?",
+    "o": [
+      "Spor yapar",
+      "Daha hızlı çoğalır",
+      "Daha virülan olur",
+      "Bakteri yaşayamaz",
+      "Hücre dışına çıkar"
+    ],
+    "a": "D",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri zorunlu hücre içi parazitidir ve çoğalabilmek için mutlaka sitoplazmaya geçiş yapmalıdır. Fagozom membranını parçalayamayan bir mutant, sitoplazmaya ulaşamayacağı için hücre içinde hayatta kalamaz. Bu durum bakterinin yaşam döngüsünün en kritik basamağını oluşturur.",
+    "p": 12,
+    "hl": "Konak hücre tarafından yutulduktan sonra bakteri fagozom membranını fosfolipaz oluşturarak parçalayıp sitoplazmaya geçmek zorundadır, yoksa, YAŞAYAMAZ.",
+    "akilda": "Rickettsia türleri için sitoplazma tek yaşam alanıdır. Fagozomdan sitoplazmaya geçiş, fosfolipaz enzimi ile sağlanır. Bu geçişin gerçekleşmediği durumlarda bakteri sitoplazmaya ulaşamaz ve yaşayamaz.",
+    "x": {
+      "A": "Rickettsia türleri spor oluşturma yeteneğine sahip değildir, bu yüzden spor yapması beklenemez.",
+      "B": "Sitoplazmaya geçemeyen bir bakteri çoğalamaz, dolayısıyla daha hızlı çoğalması mümkün değildir.",
+      "C": "Sitoplazmaya geçemeyen bir bakteri hücre içinde hayatta kalamayacağı için virülan olması mümkün değildir.",
+      "E": "Hücre dışına çıkmak için önce sitoplazmada çoğalmış olması gerekir, sitoplazmaya geçemeyen bakteri hücre dışına çıkamaz."
+    },
+    "trap": "Diğer bazı bakterilerin fagozom-lizozom birleşmesini engelleyerek fagozom içinde yaşaması, öğrenciyi fagozomda kalabilir yanılgısına düşürebilir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia konak hücreye girerken hangi mekanizmayı kullanır?",
+    "o": [
+      "Ökaryot hücre yüzey reseptörlerine bağlanarak fagositozu uyarır",
+      "Pinositoz engellenir",
+      "Toksinle delik açar",
+      "Pasif difüzyon",
+      "Flagella ile girer"
+    ],
+    "a": "A",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri konak hücreye giriş yaparken hücre yüzeyindeki reseptörlere bağlanır ve bu etkileşim sonucu fagositozu uyararak hücre içine alınır. Bu mekanizma, bakterinin zorunlu hücre içi paraziti olarak yaşam döngüsünü başlatması için gerekli olan ilk adımdır.",
+    "p": 12,
+    "hl": "Rickettsia’lar ökaryot konak hücre yüzey reseptörlerine bağlanarak fagositozu uyarır.",
+    "akilda": "Rickettsia türleri hücreye giriş için reseptör aracılı fagositozu kullanır. Hücreye girdikten sonra fagozom membranını parçalayıp sitoplazmaya geçmeleri gerekir. Flagellaları yoktur ve aktif hareket edemezler.",
+    "x": {
+      "B": "Pinositoz, sıvı maddelerin hücre içine alınmasıdır; Rickettsia türleri reseptör aracılı fagositoz ile hücreye girer.",
+      "C": "Rickettsia türleri toksin kullanarak hücre duvarında delik açmaz, reseptör etkileşimi ile fagositozu tetikler.",
+      "D": "Pasif difüzyon, küçük moleküllerin geçişi için kullanılan bir yoldur, Rickettsia gibi büyük bir bakterinin hücreye girişi için uygun değildir.",
+      "E": "Rickettsia türlerinde flagella bulunmaz, dolayısıyla hareket ederek hücreye girme mekanizması yoktur."
+    },
+    "trap": "Fagositoz kelimesi, bakterinin fagozomda hapsolmasıyla karıştırılabilir; ancak fagositoz sadece giriş yöntemidir.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "TUS tarzı: Bir Rickettsia türünde fosfolipaz geni işlevsiz hale getirilirse ne olur?",
+    "o": [
+      "Değişiklik olmaz",
+      "Hücre dışına çıkar",
+      "Daha hızlı çoğalır",
+      "Spor yapar",
+      "Bakteri fagozomda kalır ve yaşayamaz"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türlerinin fagozom membranını parçalayıp sitoplazmaya geçebilmesi için fosfolipaz enzimine ihtiyacı vardır. Bu genin işlevsiz olması durumunda bakteri fagozom içerisinde hapsolur. Sitoplazmaya geçemeyen bakteri çoğalamaz ve yaşamını sürdüremez.",
+    "p": 12,
+    "hl": "Konak hücre tarafından yutulduktan sonra bakteri fagozom membranını fosfolipaz oluşturarak parçalayıp sitoplazmaya geçmek zorundadır, yoksa, YAŞAYAMAZ.",
+    "akilda": "Rickettsia türleri için fosfolipaz enzimi, fagozomdan sitoplazmaya kaçış için zorunludur. Genin işlevsiz olması, bakterinin fagozomda hapsolmasına ve ölmesine yol açar. Rickettsia asla fagozom içinde yaşayamaz.",
+    "x": {
+      "A": "Fosfolipaz geninin kaybı bakterinin yaşam döngüsünü doğrudan durdurduğu için değişiklik olmaması mümkün değildir.",
+      "B": "Hücre dışına çıkmak için önce sitoplazmaya geçip çoğalması gerekir, fagozomda kalan bakteri hücre dışına çıkamaz.",
+      "C": "Fosfolipaz eksikliği bakterinin sitoplazmaya geçişini engellediği için çoğalması durur, daha hızlı çoğalması imkansızdır.",
+      "D": "Rickettsia türleri spor yapma yeteneğine sahip değildir, genetik bir değişiklik spor oluşumuna neden olmaz."
+    },
+    "trap": "Bazı bakteriler fagozomda yaşayabilir, ancak Rickettsia için bu durum ölümcüldür.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia enfeksiyonunda fagositoz nasıl başlar?",
+    "o": [
+      "Fagositoz olmaz",
+      "Antikor opsonizasyonuyla",
+      "Kompleman aracılığıyla",
+      "Nötrofil kemotaksisiyle",
+      "Bakterinin ökaryot yüzey reseptörlerine bağlanarak fagositozu uyarmasıyla"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia türleri, ökaryot konak hücre yüzey reseptörlerine bağlanarak fagositozu uyarır ve hücre içine giriş yapar. Bu süreç, bakterinin zorunlu hücre içi parazit yaşam döngüsünün ilk aşamasıdır. Bakteri, konak hücrenin kendi mekanizmalarını kullanarak fagositozu tetikler ve böylece sitoplazmaya yerleşir.",
+    "p": 12,
+    "hl": "Rickettsia’lar ökaryot konak hücre yüzey reseptörlerine bağlanarak fagositozu uyarır.",
+    "akilda": "Rickettsia türleri zorunlu hücre içi parazitlerdir. Hücreye girişleri, konak hücre yüzey reseptörlerine bağlanarak fagositozu uyarmalarıyla gerçekleşir. Hücre içine girdikten sonra fagozom membranını fosfolipaz enzimiyle parçalayarak sitoplazmaya geçerler. Sitoplazmada serbestçe çoğalırlar. Bu mekanizma, bakterinin immün sistemden korunmasını ve konak hücre kaynaklarını kullanmasını sağlar.",
+    "x": {
+      "A": "Rickettsia zorunlu hücre içi parazittir, bu nedenle hücre içine girmek için fagositoz mekanizmasını aktif olarak uyarır.",
+      "B": "Opsonizasyon, antikorların bakteriyi işaretlemesiyle gerçekleşen bir süreçtir; Rickettsia'nın hücre içine girişi için şart değildir.",
+      "C": "Kompleman sistemi, bakterilerin lizizi veya işaretlenmesiyle ilgilidir ancak Rickettsia'nın hücre içine girişi için gerekli değildir.",
+      "D": "Nötrofil kemotaksisi, bağışıklık hücrelerinin enfeksiyon bölgesine çekilmesidir, bakterinin hücre içine girmesiyle doğrudan ilişkili değildir."
+    },
+    "trap": "Öğrenci, bakterilerin hücre içine girmesini pasif bir süreç veya sadece bağışıklık yanıtı (opsonizasyon) ile karıştırabilir; oysa Rickettsia aktif olarak reseptör etkileşimiyle girişi uyarır.",
+    "av": 1
+  },
+  {
+    "deck": "mb_rickettsia",
+    "sec": "full",
+    "stem": "Rickettsia fagozomdan nasıl kurtulur?",
+    "o": [
+      "Kapsül ile",
+      "Kurtulamaz",
+      "pH düşürerek",
+      "Katalaz ile",
+      "Fosfolipaz ile fagozom membranını parçalayarak"
+    ],
+    "a": "E",
+    "src": "Komite slaytı",
+    "tag": "slayt",
+    "why": "Rickettsia, konak hücre tarafından yutulduktan sonra fagozom membranını **fosfolipaz** enzimiyle parçalayarak sitoplazmaya geçer. Bu geçiş gerçekleşmezse bakteri sitoplazmada yaşayamaz ve ölür. Dolayısıyla, fagozomdan kurtulma mekanizması doğrudan membran bütünlüğünü bozan bu enzimatik aktiviteye dayanır.",
+    "p": 12,
+    "hl": "Konak hücre tarafından yutulduktan sonra bakteri fagozom membranını fosfolipaz oluşturarak parçalayıp sitoplazmaya geçmek zorundadır, yoksa, YAŞAYAMAZ.",
+    "akilda": "Rickettsia, fagositoz sonrası fagozom içinde hapsolmaz. **Fosfolipaz** enzimi kullanarak fagozom membranını parçalar ve sitoplazmaya geçer. Bu, bakterinin hayatta kalması için zorunlu bir adımdır. Sitoplazmaya geçemeyen Rickettsia yaşayamaz. Bu özellik, bakterinin hücre içi yaşam döngüsünün en kritik aşamalarından biridir.",
+    "x": {
+      "A": "Kapsül, bakteriyi fagositozdan korumaya veya immün sistemden gizlemeye yarar ancak fagozom membranını parçalamak için kullanılmaz.",
+      "B": "Rickettsia fagozom içinde kalamaz; yaşamak için sitoplazmaya geçmek zorundadır, bu yüzden membran parçalayıcı mekanizmalar geliştirmiştir.",
+      "C": "pH düşürülmesi, bazı bakterilerin fagozomda hayatta kalma stratejisidir ancak Rickettsia için temel mekanizma membran parçalanmasıdır.",
+      "D": "Katalaz, oksidatif stresle mücadele eden bir enzimdir; fagozom membranının parçalanmasıyla doğrudan ilişkili değildir."
+    },
+    "trap": "Öğrenci, fagozom-lizozom birleşmesini önleyen diğer hücre içi patojenlerle Rickettsia'nın mekanizmasını karıştırabilir; Rickettsia fagozomdan kaçar.",
+    "av": 1
+  }
+]

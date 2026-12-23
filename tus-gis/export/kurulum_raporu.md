@@ -1,0 +1,441 @@
+# Kurulum raporu
+
+Toplam benzersiz repo: 426
+
+## 01_claude_skills_plugin_mcp (126)
+- 0xnyk/council-of-high-intelligence — klonlandı
+- a2ui-project/a2ui — klonlandı
+- addyosmani/agent-skills — klonlandı
+- addyosmani/web-quality-skills — klonlandı
+- affaan-m/ecc — klonlandı
+- ag-ui-protocol/ag-ui — klonlandı
+- agent-substrate/substrate — klonlandı
+- agentes-chat/agentes-chat — klonlandı
+- agentscope-ai/agentscope — klonlandı
+- agentverse-os/agentverse-os — klonlandı
+- agentvivekkumar/dontbemichael — klonlandı
+- ahujasid/mcp-for-blender — klonlandı
+- ai-on-gke/substrate-gke — klonlandı
+- alishahryar1/free-claude-code — klonlandı
+- andrewyng/openworker — klonlandı
+- anthropics/claude-code — klonlandı
+- anthropics/claude-for-legal — klonlandı
+- anthropics/skills — klonlandı
+- apify/apify-mcp-server — klonlandı
+- awslabs/cli-agent-orchestrator — klonlandı
+- ayghri/i-have-adhd — klonlandı
+- backnotprop/plannotator — klonlandı
+- bittersecurity/decepticon — klonlandı
+- blader/humanizer — klonlandı
+- bradautomates/claude-video — klonlandı
+- chromedevtools/chrome-devtools-mcp — klonlandı
+- cloudflare/security-audit-skill — klonlandı
+- colbymchenry/codegraph — klonlandı
+- composiohq/awesome-claude-skills — klonlandı
+- composiohq/awesome-codex-skills — klonlandı
+- copilotkit/openbot — klonlandı
+- coreyhaines31/marketingskills — klonlandı
+- cundaai/kurulum — klonlandı
+- cursor/plugins — klonlandı
+- davila7/claude-code-templates — klonlandı
+- deadinternetstudios/100x-engineer-skill — klonlandı
+- diegosouzapw/omniroute — klonlandı
+- dietrichgebert/ponytail — klonlandı
+- donchitos/claude-code-game-studios — klonlandı
+- earendil-works/pi — klonlandı
+- elementalsouls/claude-bughunter — klonlandı
+- ethanplusai/sellbird — klonlandı
+- firecrawl/firecrawl-mcp-server — klonlandı
+- fission-ai/openspec — klonlandı
+- forcedotcom/sf-skills — klonlandı
+- garrytan/gstack — klonlandı
+- garrytan/gstack-evals — klonlandı
+- gastownhall/beads — klonlandı
+- github/spec-kit — klonlandı
+- google-labs-code/stitch-skills — klonlandı
+- google-research/paper-orchestra — klonlandı
+- graphify-labs/graphify — klonlandı
+- gsd-build/get-shit-done — klonlandı
+- hkuds/cli-anything — klonlandı
+- homeassistant-ai/ha-mcp — klonlandı
+- iamlukethedev/claw3d — klonlandı
+- imbad0202/academic-research-skills — klonlandı
+- insane0777/awwwards-mcp — klonlandı
+- jackwener/opencli — klonlandı
+- jakeschincariol/console-skill — klonlandı
+- juliusbrussee/caveman — klonlandı
+- kagent-dev/kagent — klonlandı
+- kajisho5/ffmpeg-skill — klonlandı
+- kkkkhazix/khazix-skills — klonlandı
+- langbot-app/langbot — disk dolu, atlandı
+- langbot-app/langbot-cli — disk dolu, atlandı
+- lbjlaq/antigravity-manager — disk dolu, atlandı
+- leonxlnx/taste-skill — disk dolu, atlandı
+- magnitudedev/magnitude — disk dolu, atlandı
+- magpie-community/plugins — disk dolu, atlandı
+- majidmanzarpour/threejs-game-skills — disk dolu, atlandı
+- mastra-ai/mastra — disk dolu, atlandı
+- mattpocock/skills — disk dolu, atlandı
+- michael-denyer/pstack-claude — disk dolu, atlandı
+- milind-soni/openmausbot — disk dolu, atlandı
+- mksglu/context-mode — disk dolu, atlandı
+- morluto/rea — disk dolu, atlandı
+- mromidev/claude-animated-shorts — disk dolu, atlandı
+- msitarzewski/agency-agents — disk dolu, atlandı
+- multica-ai/andrej-karpathy-skills — disk dolu, atlandı
+- multica-ai/multica — disk dolu, atlandı
+- mvanhorn/last30days-skill — disk dolu, atlandı
+- n8n-io/nod — disk dolu, atlandı
+- nextlevelbuilder/ui-ux-pro-max-skill — disk dolu, atlandı
+- nightly-labs/openbot — disk dolu, atlandı
+- nousresearch/hermes-agent — disk dolu, atlandı
+- nvidia/skillspector — disk dolu, atlandı
+- obra/superpowers — disk dolu, atlandı
+- obra/superpowers-marketplace — disk dolu, atlandı
+- obsidianmd/obsidian-skills — disk dolu, atlandı
+- openai/codex — disk dolu, atlandı
+- openai/codex-plugin-cc — disk dolu, atlandı
+- openai/codex-security — disk dolu, atlandı
+- openclaw/openclaw — disk dolu, atlandı
+- opensandbox-group/opensandbox — disk dolu, atlandı
+- panniantong/agent-reach — disk dolu, atlandı
+- paperclipai/paperclip — disk dolu, atlandı
+- pingdotgg/t3code — disk dolu, atlandı
+- polars-inc/skills — disk dolu, atlandı
+- pookjw/hermesenabler — disk dolu, atlandı
+- ranxianglei/billion-context — disk dolu, atlandı
+- rindig/icm-architect — disk dolu, atlandı
+- rtk-ai/rtk — disk dolu, atlandı
+- ruvnet/ruflo — disk dolu, atlandı
+- samuelgursky/davinci-resolve-mcp — disk dolu, atlandı
+- selahattinunlu/harika-github-repolari — disk dolu, atlandı
+- shanraisshan/claude-code-best-practice — disk dolu, atlandı
+- stablyai/orca — disk dolu, atlandı
+- swe-agent/mini-swe-agent — disk dolu, atlandı
+- tencent/loopforge — disk dolu, atlandı
+- thedotmack/claude-mem — disk dolu, atlandı
+- thu-maic/openmaic — disk dolu, atlandı
+- tobi/qmd — disk dolu, atlandı
+- tracer-cloud/opensre — disk dolu, atlandı
+- tradermonty/claude-trading-skills — disk dolu, atlandı
+- tt-a1i/archify — disk dolu, atlandı
+- upstash/context7 — disk dolu, atlandı
+- vercel-labs/agent-browser — disk dolu, atlandı
+- vercel-labs/agent-desktop — disk dolu, atlandı
+- vercel-labs/agent-skills — disk dolu, atlandı
+- vercel-labs/skills — disk dolu, atlandı
+- voltagent/awesome-design-md — disk dolu, atlandı
+- vxcontrol/pentagi — disk dolu, atlandı
+- wentong2022-arch/flowforge-skill — disk dolu, atlandı
+- wshobson/agents — disk dolu, atlandı
+- yc-software/qm — disk dolu, atlandı
+
+## 02_cli_ve_araclar (163)
+- 0xs4n4tg/papercut-explainer — disk dolu, atlandı
+- ahmedkhaleel2004/gitdiagram — disk dolu, atlandı
+- alesha-pro/llm.asm — disk dolu, atlandı
+- alexsjones/llmfit — disk dolu, atlandı
+- alibaba/open-code-review — disk dolu, atlandı
+- altic-dev/fluidvoice — disk dolu, atlandı
+- andrewyng/aisuite — disk dolu, atlandı
+- anil-matcha/open-generative-ai — disk dolu, atlandı
+- anomalyco/hex — disk dolu, atlandı
+- anomalyco/opencode — disk dolu, atlandı
+- anthropics/formal-math — disk dolu, atlandı
+- archtechx/tenancy — disk dolu, atlandı
+- augani/openreel-video — disk dolu, atlandı
+- aws/aws-emulator — disk dolu, atlandı
+- baarai/artex — disk dolu, atlandı
+- benchup3d/benchup — disk dolu, atlandı
+- bex-co/bex — disk dolu, atlandı
+- bilawalsidhu/gods-eye-view — disk dolu, atlandı
+- bitcoin/bitcoin — disk dolu, atlandı
+- blender/blender — disk dolu, atlandı
+- browser-use/browser-use — disk dolu, atlandı
+- cathrynlavery/diagram-design — disk dolu, atlandı
+- clipy-recorder/clipy — disk dolu, atlandı
+- cloakhq/cloakbrowser — disk dolu, atlandı
+- crmne/zapfast — disk dolu, atlandı
+- d4vinci/scrapling — disk dolu, atlandı
+- deanchensj/jiangshan-map — disk dolu, atlandı
+- debpalash/voicestudio — disk dolu, atlandı
+- dji-sdk/robomaster-sdk — disk dolu, atlandı
+- dmtrkovalenko/fframes — disk dolu, atlandı
+- duartesantos8/opengym — disk dolu, atlandı
+- duongductrong/snapzy — disk dolu, atlandı
+- earthtojake/text-to-cad — disk dolu, atlandı
+- egoist/mygo — disk dolu, atlandı
+- elvarofficial/teardown — disk dolu, atlandı
+- erkamyaman/rust-anything — disk dolu, atlandı
+- ersinkoc/phonebox — disk dolu, atlandı
+- facebookresearch/neuroai — disk dolu, atlandı
+- facebookresearch/sam-3d-objects — disk dolu, atlandı
+- firecrawl/firecrawl — disk dolu, atlandı
+- firecrawl/pdf-inspector — disk dolu, atlandı
+- flashml-org/freevideo — disk dolu, atlandı
+- floci-io/floci — disk dolu, atlandı
+- floci-io/floci-cli — disk dolu, atlandı
+- flutter-cavalry/saf_stream — disk dolu, atlandı
+- frigadehq/yogurt — disk dolu, atlandı
+- gelenmedya/rustyfiles — disk dolu, atlandı
+- gelenmedya/scoop-rustyfiles — disk dolu, atlandı
+- genspark-ai/genoffice — disk dolu, atlandı
+- georgexie2333/usque-app — disk dolu, atlandı
+- ggml-org/llama.cpp — disk dolu, atlandı
+- goblinmine/homelab-diagram — disk dolu, atlandı
+- google/anneal — disk dolu, atlandı
+- google/ax — disk dolu, atlandı
+- google/elephant-goldfish-model — disk dolu, atlandı
+- google/osv-scanner — disk dolu, atlandı
+- gopeedlab/browser-extension — disk dolu, atlandı
+- gopeedlab/gopeed — disk dolu, atlandı
+- grapedjuice/ytm-rs — disk dolu, atlandı
+- harry0703/moneyprinterturbo — disk dolu, atlandı
+- haziqahmedqasmi/peakcut — disk dolu, atlandı
+- heartmula/heartlib — disk dolu, atlandı
+- hindsightai/hindsight — disk dolu, atlandı
+- hkuds/rag-anything — disk dolu, atlandı
+- inlitx/gymmane — disk dolu, atlandı
+- inukaasith/twindesk — disk dolu, atlandı
+- jamiepine/voicebox — disk dolu, atlandı
+- jesdga95/basalt — disk dolu, atlandı
+- jingyaogong/minimind — disk dolu, atlandı
+- jundot/omlx — disk dolu, atlandı
+- juspay/hyperswitch — disk dolu, atlandı
+- kanaries/gw-dsl-parser — disk dolu, atlandı
+- knifelemon/filee — disk dolu, atlandı
+- koala73/worldmonitor — disk dolu, atlandı
+- krillinai/opencreator — disk dolu, atlandı
+- kronop/vibe-aso — disk dolu, atlandı
+- laravel/rust — disk dolu, atlandı
+- leanprover/comparator — disk dolu, atlandı
+- libracoder/kiri — disk dolu, atlandı
+- lightpanda-io/browser — disk dolu, atlandı
+- louis-e/arnis — disk dolu, atlandı
+- lumtekvn/lumreels — disk dolu, atlandı
+- malisper/pgrust — disk dolu, atlandı
+- manimcommunity/manim — disk dolu, atlandı
+- meta/astryx — disk dolu, atlandı
+- microsoft/markitdown — disk dolu, atlandı
+- microsoft/playwright — disk dolu, atlandı
+- microsoft/vcpkg — disk dolu, atlandı
+- microsoft/webwright — disk dolu, atlandı
+- microsoft/winget-pkgs — disk dolu, atlandı
+- minimax-ai/minimax-code — disk dolu, atlandı
+- mjmirza/app-store-compliance — disk dolu, atlandı
+- mxhm11cr/wsm — disk dolu, atlandı
+- nextcloud/server — disk dolu, atlandı
+- nexu-io/open-design — disk dolu, atlandı
+- niko1221/strata — disk dolu, atlandı
+- nutlope/hallmark — disk dolu, atlandı
+- nvidia/auto-ontology — disk dolu, atlandı
+- nvidia/auto-ontology-eval — disk dolu, atlandı
+- nvlabs/nanolize — disk dolu, atlandı
+- octopusreview/octopus — disk dolu, atlandı
+- ollama/ollama — disk dolu, atlandı
+- ollama/ollama-js — disk dolu, atlandı
+- ollama/ollama-python — disk dolu, atlandı
+- openai/whisper — disk dolu, atlandı
+- openbmb/minicpm-ocr — disk dolu, atlandı
+- openbmb/minicpm-v-apps — disk dolu, atlandı
+- opentodoapp/opentodo — disk dolu, atlandı
+- openwhispr/openwhispr — disk dolu, atlandı
+- org/project — disk dolu, atlandı
+- oxidezap/whatsapp-rust — disk dolu, atlandı
+- palmier-io/palmier-pro — disk dolu, atlandı
+- phone-harness/phone-harness — disk dolu, atlandı
+- pola-rs/polars — disk dolu, atlandı
+- prettier/prettier — disk dolu, atlandı
+- qwinkletee/fastsh — disk dolu, atlandı
+- rancher/rancher — disk dolu, atlandı
+- ray-lea/argus — disk dolu, atlandı
+- renhuai123/ziwei-doushu — disk dolu, atlandı
+- rohitg00/ai-engineering-from-scratch — disk dolu, atlandı
+- routinemiku/apkstart — disk dolu, atlandı
+- runanywhereai/trnrt — disk dolu, atlandı
+- sai2fast/zword — disk dolu, atlandı
+- selahattinunlu/yt-music-cli — disk dolu, atlandı
+- serhii-londar/open-source-mac-os-apps — disk dolu, atlandı
+- sessionloops/pitchnet — disk dolu, atlandı
+- sherlock-project/sherlock — disk dolu, atlandı
+- siddharthvaddem/openscreen — disk dolu, atlandı
+- sonic-pi-net/sonic-pi — disk dolu, atlandı
+- storytold/filmcraft — disk dolu, atlandı
+- storytold/lightcraft — disk dolu, atlandı
+- storytold/photocraft — disk dolu, atlandı
+- sudiptacmd/homedroid — disk dolu, atlandı
+- superdesigndev/treg — disk dolu, atlandı
+- sveltejs/svelte — disk dolu, atlandı
+- syncthing/syncthing — disk dolu, atlandı
+- t8y2/scoop-bucket — disk dolu, atlandı
+- tailscale/tailcat — disk dolu, atlandı
+- tailscale/tailscale — disk dolu, atlandı
+- tashfeenahmed/freellmapi — disk dolu, atlandı
+- tiann/idroid — disk dolu, atlandı
+- trailofbits/publications — disk dolu, atlandı
+- transmute-app/transmute — disk dolu, atlandı
+- triliumnext/trilium — disk dolu, atlandı
+- trycua/cua — disk dolu, atlandı
+- tw93/mole — disk dolu, atlandı
+- unslothai/unsloth — disk dolu, atlandı
+- upscayl/upscayl — disk dolu, atlandı
+- vectifyai/pageindex — disk dolu, atlandı
+- wan-video/wan2.2 — disk dolu, atlandı
+- weave-os/router — disk dolu, atlandı
+- webpro-nl/knip — disk dolu, atlandı
+- wrong-nebula/forma — disk dolu, atlandı
+- wrong-nebula/sculta — disk dolu, atlandı
+- xiaoyouchr/ghost-downloader-3 — disk dolu, atlandı
+- yannicschuller/flowplan — disk dolu, atlandı
+- yashwanthkamireddi/skykeep — disk dolu, atlandı
+- yetone/magpie — disk dolu, atlandı
+- yetone/magpie-releases — disk dolu, atlandı
+- yorukot/superfile — disk dolu, atlandı
+- zeux/meshoptimizer — disk dolu, atlandı
+- zhouxiaoka/autoclip — disk dolu, atlandı
+- zhulinsen/daily_stock_analysis — disk dolu, atlandı
+
+## 05_kaynak_ve_listeler (13)
+- avelino/awesome-go — disk dolu, atlandı
+- codecrafters-io/build-your-own-x — disk dolu, atlandı
+- dwmkerr/hacker-laws — disk dolu, atlandı
+- f/awesome-chatgpt-prompts — disk dolu, atlandı
+- florinpop17/app-ideas — disk dolu, atlandı
+- google/artemis — disk dolu, atlandı
+- googlechrome/modern-web-guidance — disk dolu, atlandı
+- googlechrome/modern-web-guidance-src — disk dolu, atlandı
+- lukasz-madon/awesome-remote-job — disk dolu, atlandı
+- marcelscruz/public-apis — disk dolu, atlandı
+- microsoft/generative-ai-for-beginners — disk dolu, atlandı
+- ripienaar/free-for-dev — disk dolu, atlandı
+- shubhamsaboo/awesome-llm-apps — disk dolu, atlandı
+
+## 04_kutuphaneler_ve_ui (48)
+- airbnb/lottie-web — disk dolu, atlandı
+- animate-css/animate.css — disk dolu, atlandı
+- anmolsaini16/mapcn — disk dolu, atlandı
+- antvis/infographic — disk dolu, atlandı
+- bitcoin-core/gui — disk dolu, atlandı
+- chartjs/chart.js — disk dolu, atlandı
+- d3/d3 — disk dolu, atlandı
+- davidhdev/react-bits — disk dolu, atlandı
+- fastlane/fastlane — disk dolu, atlandı
+- finos/perspective — disk dolu, atlandı
+- godotengine/godot — disk dolu, atlandı
+- google-deepmind/mujoco — disk dolu, atlandı
+- greensock/gsap — disk dolu, atlandı
+- heygen-com/hyperframes — disk dolu, atlandı
+- hkuds/game-anything — disk dolu, atlandı
+- juliangarnier/anime — disk dolu, atlandı
+- kanaries/graphic-walker — disk dolu, atlandı
+- magicuidesign/magicui — disk dolu, atlandı
+- motiondivision/motion — disk dolu, atlandı
+- mrdoob/three.js — disk dolu, atlandı
+- nexu-io/opengame — disk dolu, atlandı
+- opencv/opencv — disk dolu, atlandı
+- openvinotoolkit/openvino — disk dolu, atlandı
+- openvinotoolkit/openvino.genai — disk dolu, atlandı
+- oxc-project/tsrs — disk dolu, atlandı
+- pascalorg/editor — disk dolu, atlandı
+- perspective-dev/perspective — disk dolu, atlandı
+- phaserjs/phaser — disk dolu, atlandı
+- pixijs/pixijs — disk dolu, atlandı
+- puckeditor/puck — disk dolu, atlandı
+- puppeteer/puppeteer — disk dolu, atlandı
+- recharts/recharts — disk dolu, atlandı
+- remotion-dev/remotion — disk dolu, atlandı
+- roboflow/supervision — disk dolu, atlandı
+- saadeghi/daisyui — disk dolu, atlandı
+- samizdatco/skia-canvas — disk dolu, atlandı
+- shadcn-ui/ui — disk dolu, atlandı
+- slab/quill — disk dolu, atlandı
+- slidevjs/slidev — disk dolu, atlandı
+- socketio/socket.io — disk dolu, atlandı
+- spin311/epic-free-games-claim — disk dolu, atlandı
+- storybookjs/storybook — disk dolu, atlandı
+- thesysdev/openui — disk dolu, atlandı
+- tremorlabs/tremor — disk dolu, atlandı
+- vikhyat/moondream — disk dolu, atlandı
+- vogler/free-games-claimer — disk dolu, atlandı
+- webstudio-is/webstudio — disk dolu, atlandı
+- whitetowerai/ohmygame — disk dolu, atlandı
+
+## 03_uygulamalar_ve_selfhosted (76)
+- abhinavxd/libredesk — disk dolu, atlandı
+- appflowy-io/appflowy — disk dolu, atlandı
+- appwrite/appwrite — disk dolu, atlandı
+- ardia-browser/ardia — disk dolu, atlandı
+- arnasdon/wacrm — disk dolu, atlandı
+- basecamp/omarchy — disk dolu, atlandı
+- bloopai/vibe-kanban — disk dolu, atlandı
+- bookorbit/bookorbit — disk dolu, atlandı
+- chatwoot/chatwoot — disk dolu, atlandı
+- comfy-org/comfyui — disk dolu, atlandı
+- coollabsio/coolify — disk dolu, atlandı
+- corebunch/instatic — disk dolu, atlandı
+- croffasia/itsaplan — disk dolu, atlandı
+- datazip-inc/olake-fusion — disk dolu, atlandı
+- datazip-inc/olake-go — disk dolu, atlandı
+- datazip-inc/olake-ui — disk dolu, atlandı
+- docker/compose — disk dolu, atlandı
+- docusealco/docuseal — disk dolu, atlandı
+- dokploy/dokploy — disk dolu, atlandı
+- dream-num/univer — disk dolu, atlandı
+- elastic/elasticsearch — disk dolu, atlandı
+- every-app/open-seo — disk dolu, atlandı
+- facebookresearch/universal-brain — disk dolu, atlandı
+- filamentphp/filament — disk dolu, atlandı
+- flectar/mail — disk dolu, atlandı
+- fluxcd/flux2 — disk dolu, atlandı
+- forem/forem — disk dolu, atlandı
+- getarcaneapp/arcane — disk dolu, atlandı
+- gethopp/hopp — disk dolu, atlandı
+- gitroomhq/postiz-app — disk dolu, atlandı
+- goharbor/harbor — disk dolu, atlandı
+- goharbor/harbor-helm — disk dolu, atlandı
+- gradio-app/gradio — disk dolu, atlandı
+- grafana/grafana — disk dolu, atlandı
+- grafana/loki — disk dolu, atlandı
+- helm/helm — disk dolu, atlandı
+- hieunc229/mailflare — disk dolu, atlandı
+- immich-app/immich — disk dolu, atlandı
+- infisical/infisical — disk dolu, atlandı
+- jellyfin/jellyfin — disk dolu, atlandı
+- jellyfin/jellyfin-ffmpeg — disk dolu, atlandı
+- jellyfin/jellyfin-web — disk dolu, atlandı
+- kip-dili/kip — disk dolu, atlandı
+- kunkundi/crossdesk — disk dolu, atlandı
+- lfnovo/open-notebook — disk dolu, atlandı
+- lobehub/lobehub — disk dolu, atlandı
+- localsend/localsend — disk dolu, atlandı
+- localsend/protocol — disk dolu, atlandı
+- louislam/uptime-kuma — disk dolu, atlandı
+- makeplane/plane — disk dolu, atlandı
+- marclou/mailcheap — disk dolu, atlandı
+- nats-io/nats-server — disk dolu, atlandı
+- ndolestudio/httpsms — disk dolu, atlandı
+- nginx/nginx — disk dolu, atlandı
+- nocodb/nocodb — disk dolu, atlandı
+- nodejs/node — disk dolu, atlandı
+- nyllon-software/signudoc — disk dolu, atlandı
+- onyx-dot-app/onyx — disk dolu, atlandı
+- opencut-app/opencut — disk dolu, atlandı
+- openreplay/openreplay — disk dolu, atlandı
+- openvinotoolkit/openvino_notebooks — disk dolu, atlandı
+- payloadcms/payload — disk dolu, atlandı
+- prometheus/prometheus — disk dolu, atlandı
+- resemble-ai/chatterbox — disk dolu, atlandı
+- rustdesk/rustdesk — disk dolu, atlandı
+- strapi/strapi — disk dolu, atlandı
+- t8y2/dbx — disk dolu, atlandı
+- tianma-if/edgeever — disk dolu, atlandı
+- tldraw/tldraw — disk dolu, atlandı
+- toeverything/affine — disk dolu, atlandı
+- twentyhq/twenty — disk dolu, atlandı
+- twitter/the-algorithm — disk dolu, atlandı
+- umami-software/umami — disk dolu, atlandı
+- usememos/memos — disk dolu, atlandı
+- usesend/usesend — disk dolu, atlandı
+- we-promise/sure — disk dolu, atlandı
+
+## Hatalar
