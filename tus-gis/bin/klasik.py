@@ -172,7 +172,7 @@ class K:
         for L, why in (q.get("x") or {}).items():
             if L not in "ABCDE" or L == a: continue
             o = q["o"]["ABCDE".index(L)]
-            self.para([(f"{L}) {o}:", "LSB", INK), (why, "LS", INK)], 8.1, 10.5, indent=12, lead=("•", "LSB", NAVY, 3))
+            self.para([(f"{L}) {o.rstrip('. ')}:", "LSB", INK), (why, "LS", INK)], 8.1, 10.5, indent=12, lead=("•", "LSB", NAVY, 3))
         if q.get("trap"):
             t = re.sub(r"^\s*Tuzak:\s*", "", q["trap"])
             self.para([("Dikkat:", "LSB", RED), (t, "LS", INK)], 8.1, 10.5, indent=6)

@@ -61,6 +61,8 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Şekil etiketleri: çizimi yazı sanan OCR → `yanlisetiket.py`; sarısız kalan etiket → `eksiketiket.py` (TUR=2 ikinci tur, TUR=3 kısa etiket) → `genislet.py` → `ekyaz.py` → `etiketbak.py`; kalanı `izgara.py` ile elle. Çizimin üstüne geniş sarı blok düşmüşse OCR çöpüdür, `sil`.
 - Kesit çerçevesi: `cerceve.py` cevabı eksik ya da fazla gösteren kesitleri listeler; `yuzde.py` satır koordinatını verir, `hldeg.py` ile `-@x0,y0,x1,y1` yazılır.
 - Sınavların "FİZYOLOJİ PRATİK" bölümü de taranır; iltihap/bağışıklık çıkmışları için TTS mikrobiyoloji immünoloji (s424-469) ve kurul 2 sınavları da taranır.
+- Teslimden önce iki ek tarama şart (`okunur.py` ikisini de yakalamıyor): `solukbul.py <deste>` sarının üstünde soluk kalan kelimeler, `leke.py <deste>` yutulan işaretler ("(+)", madde işareti, ":") ve siyah lekeler; ikisi de 0 olmalı. Düzeltince `sayfasil.py <deste>:<sayfa>` + `!deste`.
+- `vektor.py` değişince `farkbul.py <eski.py> <deste>...` hangi sayfaların değiştiğini söyler: yalnız onlar yeniden üretilir, dosyanın zaman damgası korunur (yoksa bütün önbellek düşer).
 - `pgrep -f` ile bekleyen döngü kendi komut satırını eşler ve hiç bitmez: bekleme yerine komutları `;` ile sırala.
 - Uzun süren üretimi kuyrukla (`isci.sh`) koş; bir desteyi elle üretirken aynı desteye ikinci süreç açma. Durdururken `okunur.py` ve `pdftoppm` süreçlerini de kapat.
 

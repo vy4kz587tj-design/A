@@ -10,7 +10,7 @@ KL = os.path.join(slss.ROOT, "idx", "kopya"); os.makedirs(KL, exist_ok=True)
 # aynı şeklin üstünde başka açıklama taşıdığı için kopya sayılmaması gereken slaytlar
 AYRI = {"k1_fz_sesler": {14}}
 # aynı şekli başka boyutta ya da başlıksız taşıyan, ölçümün kaçırdığı kopyalar {deste: {kopya: asıl}}
-AYNI = {"k1_fz_siklus": {40: 16}, "k1_em_damargel": {77: 40}, "k1_hi_kan": {18: 16, 89: 74, 80: 93}}
+AYNI = {"k1_fz_siklus": {40: 16}, "k1_em_damargel": {77: 40}, "k1_hi_kan": {18: 16, 89: 74, 80: 93}, "k1_hi_hemato": {24: 22}}
 
 def kopyalar(deck):
     f = os.path.join(KL, deck + ".json")

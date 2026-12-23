@@ -125,14 +125,20 @@ def _soluk(A, k, w, z, ters, esik=4.5):
     n = max(1, round(0.1 * len(P))); kenar = max(float(_isik(np.median(q.reshape(-1, 3), axis=0))) for q in (P[:n], P[-n:]))      # altı çizili kelimede alt şerit yazı renginde olabilir
     if olu[:2].any() or kenar < 0.5 * (_AK - 0.05): return False, None, 0.0          # kırmızı ya da yeşili sıfır zemin sarıya dönmez; zemin sanılan renk yazınınsa kutu kararır
     # ham slayttaki harf pikselleri sonuçta da zeminden koyu kalıyor mu (okunur.py ile aynı ölçü): yalnız karşıtlığa bakınca büyütülen gürültü yazı sanılıyordu
-    uz = np.abs(K - _kenar_rengi(K, n)).max(axis=-1).reshape(-1); th = float(np.sort(uz)[int(0.97 * len(uz))]); harf, bos = uz > 0.7 * th, uz < 0.2 * th; P = P.reshape(-1, 3)
+    uz = np.abs(K - _kenar_rengi(K, n)).max(axis=-1).reshape(-1); th = float(np.sort(uz)[int(0.97 * len(uz))]); harf, bos = uz > 0.7 * th, uz < 0.2 * th; C = P[int(0.12 * len(P)):len(P) - int(0.16 * len(P))]; P = P.reshape(-1, 3)
     def son(gri, yak, kn):
         if th < 0.15 or harf.sum() < 6 or bos.sum() < 6: return gri, yak, kn
         Q = np.repeat((P @ _GRI)[:, None], 3, axis=1) if gri else P; Q = np.maximum(0, 1 - (1 - Q) / yak) if yak else Q; L = Q[:, 0] * 0.2126 * SARI[0] + Q[:, 1] * 0.7152 * SARI[1]; lz = float(np.median(L[bos]))
         return gri, yak, kn if lz > 0.65 and float((L[bos] > 0.55).mean()) > 0.8 and float((lz - L[harf] > 0.19).mean()) >= 0.6 else 0.0
     uy = (1 - P).max(axis=1); tepe = float(uy.max()); kr = lambda c: _AK / (float(_isik(c)) + 0.05)
     if tepe < 0.1: return False, None, 1.0
-    y = P[uy > 0.75 * tepe]; y = y[np.argsort(y.sum(axis=1))][len(y) // 2]; g = float(y @ _GRI)
+    y = P[uy > 0.75 * tepe]; y = y[np.argsort(y.sum(axis=1))][len(y) // 2]
+    # kutuya üst satırın kuyruğu girmişse ya da kelime iki renkliyse en koyu pikseller yazının çoğunu göstermez: sütun sütun harf çekirdeğine bakılır, soluk kalan pay büyükse onun rengi esas alınır
+    u = (1 - C).max(axis=2); q = u.max(axis=0) if len(u) else np.zeros(0); X = [x for x in range(1, len(q) - 1) if q[x] >= max(0.12, 0.3 * tepe) and q[x] >= q[x - 1] and q[x] >= q[x + 1]]
+    if len(X) >= 3 and kr(y) >= 2.6:
+        R = C[u.argmax(axis=0)[X], X]; s = np.array([kr(c) < 2.6 for c in R])
+        if s.mean() >= 0.3: y = np.median(R[s], axis=0)
+    g = float(y @ _GRI)
     if ters != 2:
         if kr(y) >= esik: return son(False, None, kr(y))
         v = kr(np.maximum(0, 1 - (1 - y) / YAK))
@@ -249,6 +255,8 @@ def _olc(A, k, w):
     if en < 3 or boy < 5: return None
     n = max(1, round(0.1 * boy)); px = K.reshape(-1, 3); z = _kenar_rengi(K, n)
     d, t = _isik(np.minimum(1, px / np.maximum(z, TABAN))), _isik(np.minimum(1, (1 - px) / np.maximum(1 - z, TABAN))); ay = np.abs(px - z).max(axis=1) > 0.12; koyu, acik = ay & (d < 0.4) & (d < t), ay & (t < 0.4) & (t < d)      # camgöbeği/sarı gibi doygun zeminin kendisi terslenince karanlık görünür, yazı sanılmasın
+    S1, S2 = koyu.reshape(boy, en), acik.reshape(boy, en); b1, b2 = (X.sum(axis=1) >= 0.8 * np.maximum(1, en - Y.sum(axis=1)) for X, Y in ((S1, S2), (S2, S1)))      # harf dışı pikseli baştan başa açık (koyu) satır yazı değil ikinci zemindir: yarısı renkli kutunun dışına taşan satırda "(+)" ve madde işareti ters sanılıp siliniyordu
+    S1[b1] = False; S2[b2] = False
     if koyu.sum() + acik.sum() >= 12: px = px[koyu if koyu.sum() >= acik.sum() else acik]      # yazının üstünden geçen parlak süs çizgisi yazının rengi sanılmasın
     uz = np.abs(px - z).max(axis=1); m = min(len(px), max(3, len(px) // 25)); y = px[np.argsort(-uz)[:m]].mean(axis=0)
     if np.abs(y - z).max() < 0.12: return None
@@ -335,7 +343,7 @@ def _saglam(A, k, par, esik=4.5, resim=None):
             s = b[2] if i == len(S) - 1 else max(x + 0.1, (w["x1"] + S[i + 1][0]["x0"]) / 2); en = w["x1"] - w["x0"]; top += en
             if kn >= 1.9: L.append(((x, b[1], s, b[3]), zz, ters, [(w, g, y)]))
             else:
-                yeni = _dilim(A, k, (x, b[1], s, b[3]), [w], esik) if ters != 2 and (not resim or _duz_zemin(A, k, w)) else None; var = False      # bu kelime komşularından ayrı yönde okunuyor olabilir
+                yeni = _dilim(A, k, (x, b[1], s, b[3]), [w], esik) if ters != 2 and (not resim or w.get("e") or _duz_zemin(A, k, w)) else None; var = False      # bu kelime komşularından ayrı yönde okunuyor olabilir
                 for b2, z2, t2, ic2 in yeni or []:
                     if t2 is None: continue
                     z3 = [1 - v for v in z2] if t2 == 1 else z2; S2 = [(v, *_soluk(A, k, v, z3, t2, esik)) for v in ic2]
@@ -350,7 +358,7 @@ def _payli(ic):
     """OCR kutusu harfe sıfırdır: zemin harfin dışından ölçülsün diye satır payı eklenir; komşularından çok uzun kutu satırın ortanca boyuna çekilir"""
     ort = lambda a: sorted(w[a] for w in ic)[len(ic) // 2]; h = sorted(w["bottom"] - w["top"] for w in ic)[len(ic) // 2]; u, t = ort("top"), ort("bottom"); out = []
     for w in ic:
-        a, b = (u, t) if len(ic) > 2 and w["bottom"] - w["top"] > 1.4 * h else (w["top"], w["bottom"]); out.append(dict(w, top=a - 0.2 * (b - a), bottom=b + 0.2 * (b - a)))
+        a, b = (u, t) if len(ic) > 2 and w["bottom"] - w["top"] > 1.4 * h else (w["top"], w["bottom"]); p = 0.04 if w.get("e") else 0.2; out.append(dict(w, top=a - p * (b - a), bottom=b + p * (b - a)))      # elle yazılan kutunun payı zaten içinde: çerçeve çizgisine taşmasın
     return out
 
 
