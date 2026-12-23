@@ -363,3 +363,11 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   Ürün kontrol edildi: soru sayfasındaki şerit sarı zeminde koyu yazı, net okunuyor; ölçüt ham slayttaki beyaz-üstü-lacivert yazıyla
   karşılaştırdığı için düşük çıkıyor. Koyu zeminli derslerde bu satırı dikkate alma, ürüne bak.
 - Sırada: GİS'in kalan 36 destesi (anatomi 10, biyokimya 4, fizyoloji 6, mikrobiyoloji 14, histoloji 2) — soru dosyaları henüz yazılmadı.
+
+## 24.12 gece — GİS desteleri seri üretim
+- Gönderilenler (hepsi `BEYAZ TAHTA - … (YENİ).goodnotes|.pdf`): hi_kcsafra (78 yeni soru), hi_gelisim (69), an_periton (41), an_mide, an_bagirsak, an_karaciger, an_pankreas, an_dil, an_pharynx, an_karin, an_arter, an_agiz (61 yeni soru), mb_enterik (63 yeni soru).
+- Yeni yazılan soru dosyaları: `qb/soru/` → an_periton 41, an_agiz 61, mb_neisseria 45, mb_salmonella 51, mb_enterik 63, mb_rickettsia 40 (hepsi `bin/soru.py` sorunlu 0).
+- **Çıkmış soru p=0 sorunu:** `qb/proto/*_bankArel.json` içindeki çıkmış soruların bir kısmı slayt bağlantısız (p="0") duruyordu; `klasik.ss` bunlarda "Failed to load page" ile üretimi durduruyor. `$S/anchor.py` (doğru şık + kök kelimeleriyle tüm slaytlarda en iyi satırı arar, eşik 0.5) ile bağlandı; bağlanamayan (I-II-III eşleştirme tipi, slaytta karşılığı olmayan) sorular dosyadan çıkarıldı.
+- **Boş gerekçe:** 16 banka dosyasındaki 103 soruda çeldirici gerekçesi "—" idi; boş `x` anahtarları silindi (satır artık basılmıyor).
+- `bin/proto.py`: mbA/B/C/N/S grup desteleri artık kendi `<deste>_part*.json` dosyalarını da kapsıyor (yeni yazılan mb soruları kitaba girmiyordu).
+- Sıradaki kuyruk: mb_neisseria, mb_salmonella (yeni sorularla yeniden), mb_ozet, mb_sporlu, fz_* (6), bk_* (4); sonra mb_lab, mb_kivrik, mb_kucuk, mb_nonferm, mb_anaerob_gn, mb_anaerop, mb_chlamydia, mb_rickettsia, mb_borrelia.
