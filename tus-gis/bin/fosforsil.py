@@ -16,6 +16,44 @@ YAZI = {"Tj", "TJ", "'", '"'}
 DURUM = {"cm", "w", "J", "j", "M", "d", "ri", "i", "gs", "CS", "cs", "SC", "SCN", "sc", "scn", "G", "g", "RG", "rg", "K", "k"}
 QBAS, QSON, NBOS = (pikepdf.ContentStreamInstruction([], pikepdf.Operator(o)) for o in ("q", "Q", "n"))
 
+# Ölçütün yakalayamadığı (ucu kıvrık, iki kez gidip gelen, tablo satırını kesen) altçizgiler: gözle bakılıp eklendi. {deste: {sayfa: [(x0, y0, x1, y1)]}}; pt, sol üst köken
+ELLE = {
+    "k1_bf_dolasimdin": {18: [(59, 178, 125, 186)], 25: [(562, 100, 651, 113)], 35: [(215, 305, 309, 318), (443, 327, 664, 340), (70, 339, 119, 348)], 67: [(305, 495, 429, 514)]},
+    "k1_bf_kalpelektrik": {14: [(41, 462, 447, 477)]},
+    "k1_em_damargel": {79: [(466, 44, 639, 44)]},
+    "k1_em_kalpgel": {6: [(412, 442, 701, 460)]},
+    "k1_fz_arterbasinc": {6: [(597, 274, 630, 276)], 9: [(374, 473, 437, 480)]},
+    "k1_fz_ekg": {11: [(34, 34, 386, 34)], 42: [(750, 212, 786, 213)], 70: [(225, 50, 278, 50)], 79: [(834, 194, 906, 195)]},
+    "k1_fz_ekgyorum": {4: [(158, 281, 293, 296)]},
+    "k1_fz_kalpkas": {55: [(434, 282, 473, 282), (437, 363, 466, 363), (438, 396, 482, 396), (436, 439, 471, 439)]},
+    "k1_fz_mikro": {9: [(59, 260, 132, 260)], 15: [(75, 329, 428, 329), (81, 391, 424, 391), (84, 424, 429, 424)], 16: [(75, 434, 589, 434), (76, 466, 592, 466)], 17: [(63, 312, 617, 312), (559, 468, 624, 468)]},
+    "k1_fz_sesler": {17: [(160, 364, 214, 370)]},
+    "k1_fz_siklus": {22: [(572, 250, 597, 250)]},
+    "k1_hi_dolasim": {12: [(389, 254, 520, 270)], 26: [(172, 152, 252, 160)], 41: [(73, 496, 332, 526)], 48: [(54, 232, 161, 248)], 71: [(255, 190, 448, 210)], 74: [(227, 320, 308, 331)], 77: [(472, 242, 573, 259)]},
+    "k1_hi_hemato": {43: [(50, 362, 116, 362)]},
+    "k1_hi_kalpdamar": {47: [(430, 207, 550, 207)]},
+    "k1_hi_kan": {15: [(198, 370, 502, 391)], 16: [(318, 509, 566, 522)], 55: [(489, 189, 638, 204)], 71: [(154, 188, 227, 199), (181, 229, 551, 250), (123, 279, 569, 312), (99, 309, 491, 342), (161, 366, 524, 407)]},
+}
+
+
+GOLGE = {"k1_bf_kalpelektrik": {42}, }      # koyu yazısının altında bulanık gölge resmi olan slaytlar: sarı bandın üstünde harfler pütürlü çıkıyordu
+
+
+BUYUT = {"k1_fz_kalpkas": {4: 6}, }      # not sayfanın köşesinde minicik duruyor: sol üst köşeden bu kat büyütülür
+
+
+def _golgesiz(ops, pg):
+    """yazı gölgelerini (piksel ölçüsü yerleşimiyle bire bir, saydam maskeli küçük resimler) at"""
+    xo = (pg.obj.get("/Resources") or {}).get("/XObject", {}); im = {k: x for k, x in xo.items() if x.get("/Subtype") == "/Image" and "/SMask" in x}; m, cik = None, []
+    for o in ops:
+        op = str(o.operator)
+        if op == "cm": m = [float(v) for v in o.operands]
+        if op == "Do" and m and str(o.operands[0]) in im:
+            x = im[str(o.operands[0])]
+            if abs(abs(m[0]) - int(x.Width)) < 1.5 and abs(abs(m[3]) - int(x.Height)) < 1.5 and int(x.Height) < 90: continue
+        cik.append(o)
+    return cik
+
 
 def _carp(m, n):
     return (m[0] * n[0] + m[1] * n[2], m[0] * n[1] + m[1] * n[3], m[2] * n[0] + m[3] * n[2], m[2] * n[1] + m[3] * n[3],
@@ -55,7 +93,7 @@ def _degen(A, B, w):
     return False
 
 
-def suz(ops, gs, ph, ws, say):
+def suz(ops, gs, ph, ws, say, elle=()):
     """içerik akışından karalamaları ayıklar; ws None ise altçizgiye dokunmaz. Kalem izi slaytın kendi içeriğinden (BDC…EMC) sonra gelir"""
     cik, yol, nok = [], [], []; egri = 0; kirp = False; ic = 0; yig = []
     st = {"m": (1, 0, 0, 1, 0, 0), "CA": 1.0, "w": 1.0, "J": 0, "tr": 0}; izler = {}
@@ -94,6 +132,9 @@ def suz(ops, gs, ph, ws, say):
         elif op == "EMC": ic = max(0, ic - 1)
         elif op in YAZI and st["tr"] == 3: say["not"] += 1; continue
         cik.append(o)
+    for i, (n, w, alt) in list(izler.items()):
+        k = (min(p[0] for p in n), ph - max(p[1] for p in n), max(p[0] for p in n), ph - min(p[1] for p in n))
+        if any(max(abs(a - b) for a, b in zip(k, e)) < 2 for e in elle): izler[i] = (n, w, 2)
     for i, (n, w, alt) in izler.items():      # başka bir ize değen ve tam bir kelimenin altını çizmeyen iz el yazısının ya da şeklin parçasıdır (+, T, A çubuğu …): notlar silinmez
         X, Y = [p[0] for p in n], [p[1] for p in n]; b = (min(X) - 4, min(Y) - 4, max(X) + 4, max(Y) + 4)
         if alt == 1 and any(j != i and not a and max(X) - min(X) <= 3 * (max(p[1] for p in m) - min(p[1] for p in m)) and min(p[0] for p in m) < b[2] and max(p[0] for p in m) > b[0] and min(p[1] for p in m) < b[3] and max(p[1] for p in m) > b[1] and _degen(n, m, max(1.5, w)) for j, (m, _, a) in izler.items()): alt = 0
@@ -184,6 +225,8 @@ def deste(d):
     f = os.path.join(slss.SLIDES, d + ".pdf"); y = os.path.join(slss.SLIDES, "_yedek", d + ".pdf"); os.makedirs(os.path.dirname(y), exist_ok=True)
     if not os.path.exists(y): shutil.copy2(f, y)
     say = collections.Counter(); pdf = pikepdf.open(y); ara = f + ".ara"; oku = {}
+    for p, k in BUYUT.get(d, {}).items():
+        pg = pdf.pages[p - 1]; pg.obj["/Contents"] = pdf.make_stream(b"q %g 0 0 %g 0 %g cm\n" % (k, k, -(k - 1) * float(pg.mediabox[3])) + _ic(pg) + b"\nQ")
     for i, pg in enumerate(pdf.pages):       # 1. tur: fosfor ile notların görünmez yazısı
         ops = list(pikepdf.parse_content_stream(pg)); gs = (pg.obj.get("/Resources") or {}).get("/ExtGState", {}); once = sum(say.values())
         ops = suz(ops, gs, float(pg.mediabox[3]), None, say); oku[i] = (ops, gs)
@@ -191,7 +234,8 @@ def deste(d):
     pdf.save(ara)
     rz = _resim_kelime(d)
     for i, (pg, k) in enumerate(zip(pdf.pages, slss.katman(ara))):      # 2. tur: basılı yazının (resim içindekiler dahil) yeri artık belli, altındaki kalem çizgileri
-        ops, gs = oku[i]; once = say["altçizgi"]; ops = suz(ops, gs, float(pg.mediabox[3]), k[2] + rz.get(i + 1, []), say); oku[i] = ops
+        ops, gs = oku[i]; once = say["altçizgi"]; ops = suz(ops, gs, float(pg.mediabox[3]), k[2] + rz.get(i + 1, []), say, ELLE.get(d, {}).get(i + 1, ())); oku[i] = ops
+        if i + 1 in GOLGE.get(d, ()): oku[i] = ops = _golgesiz(ops, pg); once = -1
         if say["altçizgi"] != once: pg.obj["/Contents"] = pdf.make_stream(pikepdf.unparse_content_stream(ops))
     try: E = pikepdf.open(f); ayni = len(E.pages) == len(pdf.pages) and all(_ic(a) == _ic(b) for a, b in zip(E.pages, pdf.pages)); E.close()
     except Exception: ayni = False

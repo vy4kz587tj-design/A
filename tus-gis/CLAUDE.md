@@ -56,6 +56,12 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Boş çizgili/kareli sayfa tahtaya girmez; aynı slaydın kopyası bir kez girer (`kopya.py`, elle: `AYNI`).
 - Taranmış sınavın OCR'ı şık kaçırır ve işareti yanlış okur → sayfayı gözle oku, işaretli cevabı slaytla doğrula. Çelişen çıkmış soru alınmaz.
 - TUS sorusu: yıl kökteki parantezden, "Orijinal" = o yıl, "BENZERİ" alınmaz; cevap slaytla doğrulanır.
+- Açık renkli kalem notu sarı bandın üstüne düşerse koyu tonla çizilir (`vektor._kalem_koyu`); ölçütün kaçırdığı kalem altçizgisi `fosforsil.ELLE`'ye, gölgeli koyu yazı `GOLGE`'ye, köşede minik kalan not sayfası `BUYUT`'a yazılır.
+- Büyük başlık yanındaki küçük metinle aynı satır sayılmaz (`slss._parcalar`); fotoğraf üstündeki beyaz yazı `vektor.FOTO`.
+- Şekil etiketleri: çizimi yazı sanan OCR → `yanlisetiket.py`; sarısız kalan etiket → `eksiketiket.py` (TUR=2 ikinci tur, TUR=3 kısa etiket) → `genislet.py` → `ekyaz.py` → `etiketbak.py`; kalanı `izgara.py` ile elle. Çizimin üstüne geniş sarı blok düşmüşse OCR çöpüdür, `sil`.
+- Kesit çerçevesi: `cerceve.py` cevabı eksik ya da fazla gösteren kesitleri listeler; `yuzde.py` satır koordinatını verir, `hldeg.py` ile `-@x0,y0,x1,y1` yazılır.
+- Sınavların "FİZYOLOJİ PRATİK" bölümü de taranır; iltihap/bağışıklık çıkmışları için TTS mikrobiyoloji immünoloji (s424-469) ve kurul 2 sınavları da taranır.
+- `pgrep -f` ile bekleyen döngü kendi komut satırını eşler ve hiç bitmez: bekleme yerine komutları `;` ile sırala.
 - Uzun süren üretimi kuyrukla (`isci.sh`) koş; bir desteyi elle üretirken aynı desteye ikinci süreç açma. Durdururken `okunur.py` ve `pdftoppm` süreçlerini de kapat.
 
 ## Komutlar

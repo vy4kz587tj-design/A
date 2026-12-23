@@ -311,3 +311,13 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   doğru şık belirgin uzun %13, her soruda KODLA, kayıplı slayt 0; şekil slaytlarına (4,7,13,20,33,40,41,48,49,50,52,54)
   `-` hl ile soru. Çıkmış soru YOK: fakülte finalinde tükürük/pankreas histolojisi sorusu yok (S148 insülin salgı
   mekanizması = fizyoloji, slaytta karşılığı yok), TUS havuzundaki eşleşmeler anatomi ya da fizyoloji.
+
+## 23.12 — Kurul 1 (kardiyovasküler + kan) beyaz tahtaları
+- Kullanıcı yalnız beyaz tahta istiyor (`out/BEYAZ TAHTA - <Konu>.goodnotes` + `.pdf`); spot/checklist/kitap PDF'i gönderilmez.
+- 32 derste sorular yazıldı ve `soru.py` sorunlu 0. Yeni yazılanlar: kangrup 74, pihtilasma 121, kanbilesim 96, iltihap 149 soru.
+- Yeni yöntemle (kullanıcının fosfor + altçizgileri silinmiş) GÖNDERİLENLER: Kalp Siklusu, Damarların Gelişimi, Kalbin Gelişimi.
+- Üretilip göz kontrolü bekleyenler: EKG Yorumlaması, Kalpteki Biyoelektrik Olaylar, EKG, Kalp Kası, Kalp ve Damar Histolojisi,
+  Kalpte Biyoelektrik Olaylar ve EKG, Mikrodolaşım, Kan Grupları, Hematopoez, Dolaşım Histolojisi, Kan Dokusu.
+- Sırada: Dolaşım Dinamiği, Arteriyel Basınç ve öbür fizyoloji desteleri; Pıhtılaşma, Kanın Bileşimi, İltihap (etiket düzeltmesinden sonra).
+- Üretim: scratchpad'deki `kuyruk.txt` + `isci.sh` (iki işçi); konteyner yeniden başlarsa işçileri tekrar başlat, "HAT BITTI" yazmayan desteyi yeniden kuyruğa koy.
+- Slaytla çelişen ya da slaytta karşılığı olmayan çıkmışlar alınmadı; sayı çelişkileri soruda `!` notuyla belirtildi.

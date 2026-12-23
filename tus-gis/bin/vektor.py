@@ -430,7 +430,7 @@ def isaret(deck, p, im=None):
     if p in EL_YAZISI.get(deck, ()): return ""
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
     ws = [w for w in ws if not slss.sayfa_no(w, pw, ph) and "kleniyor…" not in w["text"]]      # inmemiş resmin "Yükleniyor…" yer tutucusu
-    rz = [w for w in slss.resim_yazi(deck).get(p, []) if not SITE.search(w["text"])]
+    rz = [w for w in slss.resim_yazi(deck).get(p, []) if w.get("e") or not SITE.search(w["text"])]
     if oc and (rz or len(ws) < 25):      # görsel slayt: başlık gibi gerçek yazı PDF'in kendi katmanından (yeri kesin), resim içi yazı çok okumalı rz'den; tek tük site adı fosforlanmaz
         ws = [w for w in slss.katman(os.path.join(slss.SLIDES, deck + ".pdf"))[p - 1][2] if not slss.sayfa_no(w, pw, ph) and not SITE.search(w["text"])]; oc = False
         kes = lambda w, v: max(0, min(w["x1"], v["x1"]) - max(w["x0"], v["x0"])) * max(0, min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]))
@@ -438,6 +438,7 @@ def isaret(deck, p, im=None):
         rz = [w for w in rz if not any(kes(w, v) > 0.15 * (w["x1"] - w["x0"]) * (w["bottom"] - w["top"]) for v in ws)]
     nk = NOT_KUTU.get(deck, {}).get(p, ()); ws, rz = ([w for w in L if not any(b[0] <= (w["x0"] + w["x1"]) / 2 <= b[2] and b[1] <= (w["top"] + w["bottom"]) / 2 <= b[3] for b in nk)] for L in (ws, rz)) if nk else (ws, rz)
     if not ws and not rz: return ""
+    if not oc: ws = [dict(w, asil=1) for w in ws]      # PDF'in kendi yazısı: kutu boyu güvenilir (slss._parcalar büyük başlığı küçük metinden ayırır)
     im2 = _ham(deck, p, 144, True); im = im or im2.resize((im2.width // 2, im2.height // 2), Image.BOX); k = im.width / pw
     if rz: rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
     if oc and ws: ws = _ocr_temiz(im, k, ws)
@@ -529,6 +530,21 @@ def _harf_kalip(K):
     return G
 
 
+FOTO = {"k1_fz_kangrup": {1}, "k1_fz_kalpkas": {7}}      # yazının zemini fotoğraf: harf kalıbı renkten değil, sayfanın yazılı ve yazısız basımının farkından
+
+
+def _yazi_farki(yol, p):
+    """sayfanın PDF yazısı siyah, geri kalan her yer beyaz (PIS eninde uint8 görüntü)"""
+    import pypdfium2
+    def bas(sil):
+        d = pypdfium2.PdfDocument(yol); g = d[p - 1]
+        if sil:
+            for o in [o for o in g.get_objects(max_depth=1) if o.type == 1]: g.remove_obj(o)
+            g.gen_content()
+        return g.render(scale=PIS / g.get_size()[0], rev_byteorder=True).to_numpy()[..., :3].astype(np.int16)
+    D = np.clip(np.abs(bas(0) - bas(1)).max(axis=2) * 1.6, 0, 255); return np.repeat((255 - D).astype(np.uint8)[..., None], 3, axis=2)
+
+
 _KAY = {}
 def _kaynak(deck):
     """(kalemsiz slayt PDF'i, kalem katmanı ya da None); sayfaya eklenmiş el yazısı/kalem notları da görünsün"""
@@ -546,7 +562,7 @@ def _pis_yol(deck, p): return os.path.join(slss.ROOT, "idx", "pis", deck, "%d.pk
 
 def _pis_iz(deck, p, isa):
     import hashlib
-    f = slss.ocr_kaynak(os.path.join(slss.SLIDES, deck + ".pdf")); return hashlib.md5(json.dumps([PIS, PIS_SURUM, os.path.getmtime(f), isa], sort_keys=True).encode()).hexdigest()
+    f = slss.ocr_kaynak(os.path.join(slss.SLIDES, deck + ".pdf")); return hashlib.md5(json.dumps([PIS, PIS_SURUM, os.path.getmtime(f), isa] + ["foto"] * (p in FOTO.get(deck, ())), sort_keys=True).encode()).hexdigest()
 
 
 def pisir(a):
@@ -562,6 +578,7 @@ def pisir(a):
     pg.obj["/Contents"] = d.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n%s\n%s" % (pw, ph, ic, isa["on"])).encode())
     b = io.BytesIO(); d.save(b); import pypdfium2      # sayfa düzeyinde pdfium karışımları poppler ile aynı çiziyor, üç kat hızlı; sonucu okunur.py poppler ile ayrıca denetler
     I = pypdfium2.PdfDocument(b.getvalue())[0].render(scale=PIS / pw, rev_byteorder=True).to_numpy()[..., :3]
+    if p in FOTO.get(deck, ()): I = _yazi_farki(slss.ocr_kaynak(os.path.join(slss.SLIDES, deck + ".pdf")), p)
     k = I.shape[1] / pw; nk = lambda x0, y0, x1, y1: (x0 / k, ph - y1 / k, x1 / k, ph - y0 / k); sar, mas, res = [], [], []; ocr = [b[:4] for b in isa["kut"] if not b[4]]
     for x0, y0, x1, y1, asil in isa["kut"]:
         X0, Y0, X1, Y1 = max(0, int(np.ceil(x0 * k))), max(0, int(np.ceil(y0 * k))), min(I.shape[1], int(x1 * k)), min(I.shape[0], int(y1 * k))
@@ -677,6 +694,51 @@ def _slayt_form(dst, src, p):
     return dst.copy_foreign(sp.as_form_xobject()), "q " + BAS + " 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
 
 
+def _kalem_koyu(dst, kp, src, p, pw, ph, kut):
+    """sarı bandın üstüne gelen açık renkli (beyaz, sarı, camgöbeği) el yazısı ve işaret görünmez oluyordu: o izlerin yalnız banda düşen bölümü aynı tonun
+    koyusuyla yeniden çizilir → (form, ilgili kutular) ya da None. Kalın beyaz iz (yazıyı kapatmak için sürülmüş) ve slaytta zaten görünmeyen iz olduğu gibi kalır"""
+    mb = [float(v) for v in kp.trimbox]; isik = lambda c: sum(k * (v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4) for k, v in zip((0.2126, 0.7152, 0.0722), c)) + 0.05
+    oran = lambda a, b: max(isik(a), isik(b)) / min(isik(a), isik(b)); st = dict(m=(1, 0, 0, 1, 0, 0), w=1.0, c=(0.0, 0.0, 0.0), f=(0.0, 0.0, 0.0)); yig, yol, nok, cik, ilgi = [], [], [], [], set(); zem = None; kirp = False
+    def renk(v):
+        v = [float(x) for x in v if not isinstance(x, Name)]
+        return tuple(v) if len(v) == 3 else (v[0],) * 3 if len(v) == 1 else tuple((1 - x) * (1 - v[3]) for x in v[:3]) if len(v) == 4 else (0.0, 0.0, 0.0)
+    for o in pikepdf.parse_content_stream(kp):
+        op, v = str(o.operator), o.operands
+        if op in ("m", "l", "c", "v", "y", "h", "re"):
+            yol.append(o); m = st["m"]; q = [float(x) for x in v]
+            if op == "re": q = [q[0], q[1], q[0] + q[2], q[1], q[0] + q[2], q[1] + q[3], q[0], q[1] + q[3]]
+            nok += [(m[0] * x + m[2] * y + m[4] - mb[0], m[1] * x + m[3] * y + m[5] - mb[1]) for x, y in zip(q[::2], q[1::2])]; continue
+        if op in ("W", "W*"): yol.append(o); kirp = True; continue
+        if op in ("S", "s", "f", "F", "f*", "B", "B*", "b", "b*", "n"):
+            if kirp: cik += yol + [pikepdf.ContentStreamInstruction([], pikepdf.Operator("n"))]
+            elif nok and op != "n":
+                ciz = op in ("S", "s"); r = st["c" if ciz else "f"]; uz = sum(((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 for a, b in zip(nok, nok[1:])); m = st["m"]
+                en = st["w"] * abs(m[0] * m[3] - m[1] * m[2]) ** 0.5 if ciz else abs(sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(nok, nok[1:] + nok[:1]))) / max(uz, 0.1)
+                if en <= 4.5 and oran(r, SARI) < 2.2:
+                    P = [(a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])) for a, b in zip(nok, nok[1:] + nok[-1:]) for t in (0, 0.25, 0.5, 0.75)]; ic = [(i, x, y) for x, y in P for i, B in enumerate(kut) if B[0] - en / 2 < x < B[2] + en / 2 and B[1] - en / 2 < y < B[3] + en / 2]
+                    if ic:
+                        if zem is None:
+                            d = pikepdf.new(); g = d.add_blank_page(page_size=(pw, ph)); fx, kom = _slayt_form(d, src, p); g.obj["/Resources"] = Dictionary(XObject=Dictionary(Fx=fx)); g.obj["/Contents"] = d.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + kom).encode())
+                            b = io.BytesIO(); d.save(b); import pypdfium2; zem = pypdfium2.PdfDocument(b.getvalue())[0].render(scale=1, rev_byteorder=True).to_numpy()[..., :3] / 255.0
+                        Z = np.array([zem[min(zem.shape[0] - 1, max(0, int(ph - y))), min(zem.shape[1] - 1, max(0, int(x)))] for _, x, y in ic])
+                        if oran(r, tuple(np.median(Z, axis=0))) >= 1.3:
+                            hs = max(r) - min(r); k = tuple(round(0.42 * x if hs > 0.25 else y, 3) for x, y in zip(r, (0.08, 0.1, 0.5))); K = [pikepdf.Object.parse(b"%.3f" % x) for x in k]
+                            cik += [pikepdf.ContentStreamInstruction(K, pikepdf.Operator("RG")), pikepdf.ContentStreamInstruction(K, pikepdf.Operator("rg"))] + yol + [o]; ilgi |= {i for i, *_ in ic}
+            yol, nok, kirp = [], [], False; continue
+        if op == "q": yig.append(dict(st))
+        elif op == "Q": st = yig.pop() if yig else st
+        elif op == "cm":
+            a, b = [float(x) for x in v], st["m"]; st["m"] = (a[0] * b[0] + a[1] * b[2], a[0] * b[1] + a[1] * b[3], a[2] * b[0] + a[3] * b[2], a[2] * b[1] + a[3] * b[3], a[4] * b[0] + a[5] * b[2] + b[4], a[4] * b[1] + a[5] * b[3] + b[5])
+        elif op == "w": st["w"] = float(v[0])
+        elif op in ("SC", "SCN", "RG", "G", "K"): st["c"] = renk(v); continue
+        elif op in ("sc", "scn", "rg", "g", "k"): st["f"] = renk(v); continue
+        elif op in ("CS", "cs"): continue
+        elif op not in ("J", "j", "M", "d", "ri", "i", "gs"): continue      # yazı ve resim yeniden çizilmez
+        cik.append(o)
+    if not ilgi: return None
+    x = dst.copy_foreign(kp.as_form_xobject()); x.write(pikepdf.unparse_content_stream(cik)); return x, sorted(ilgi)
+
+
 def slayt_kur(dst, src, kl, deck, p, isa, agir=False):
     """tek slayt → (içerik, kaynaklar, en, boy, resme mi çevrildi): altta kalemsiz slayt, üstünde fosfor + altçizgi + harf kalıbı (pisir), en üstte el yazısı notlar"""
     pw, ph, _ = slss.words(deck)[p - 1]; fx, ic = _resim_form(dst, deck, p, pw, ph) if agir else _slayt_form(dst, src, p)
@@ -698,6 +760,9 @@ def slayt_kur(dst, src, kl, deck, p, isa, agir=False):
             x = dst.make_stream(veri); x.Type = Name.XObject; x.Subtype = Name.Image; x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = en, boy, 8, Name.DeviceRGB, Name.DCTDecode
             xo["R%d" % n] = x; L.append(yer(b, "R%d" % n))
         fos = "\n".join(L + ["Q"])
+        if ust:
+            kut = q["sar"] + q.get("alt", []) + [b for b, *_ in q["res"]]; kk = _kalem_koyu(dst, kl.pages[p - 1], src, p, pw, ph, kut)
+            if kk: xo["Kx"] = kat("q " + BAS + " 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1]), Fx=kk[0]); ust += "\nq " + " ".join(re_(kut[i])[:-2] for i in kk[1]) + " W n /Kx Do Q"
     return (("/Ax Do\n" if ust else "/Yx Do\n") + fos + ust).encode(), Dictionary(XObject=Dictionary(Yx=yal, **xo)), pw, ph, agir
 
 

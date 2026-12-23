@@ -568,8 +568,9 @@ def _parcalar(ws):
     for g in _rows(ws):
         cur = [g[0]]
         for w in g[1:]:
-            h = w["bottom"] - w["top"]; bos = w["x0"] - cur[-1]["x1"]
-            if bos < 2.2 * h and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and bos > 0.5 * h): cur.append(w)
+            h = w["bottom"] - w["top"]; bos = w["x0"] - cur[-1]["x1"]; hv = cur[-1]["bottom"] - cur[-1]["top"]
+            boyu = w.get("asil") and cur[-1].get("asil") and bos > 0.6 * min(h, hv) and max(h, hv) > 1.5 * min(h, hv) and all(sum(c.isalpha() for c in v["text"]) > 3 for v in (cur[-1], w))      # yan yana duran büyük başlık ile küçük metin aynı satır değil: başlığın altçizgisi metnin içinden geçiyordu
+            if bos < 2.2 * h and not boyu and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and bos > 0.5 * h): cur.append(w)
             else: out.append(cur); cur = [w]; sag.append((w["x0"], w["top"]))
         out.append(cur)
     hizali = lambda w, h, yon: any(abs(x - w["x0"]) < 0.1 * h and 0.5 * h < (t - w["top"]) * yon < 1.7 * h for x, t in sag)
