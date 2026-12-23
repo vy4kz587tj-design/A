@@ -4,7 +4,7 @@
 (lacivert kutu + ok). Slaytlar VEKTÖR gömülür (vektor.py): yazı her yakınlaştırmada keskin, slayt PDF'te bir kez yer alır.
 Slaydın ilk sorusunda slaytın tamamı, sonrakilerde cevabın çevresi; KODLA kutusu grubun sonunda bir kez.
 Kullanım: python3 -I bin/klasik.py <deste> [--ornek SAYFA]"""
-import os, sys, re
+import json, os, sys, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from reportlab.pdfgen import canvas
 from reportlab.lib.utils import ImageReader
@@ -276,7 +276,7 @@ class K:
             c.setFillColorRGB(1, 1, 1); c.rect(x, y - h, w, h, stroke=0, fill=1)
             for p in par:
                 t = min(v["top"] for v in p); b = max(v["bottom"] for v in p); hh = b - t; a0 = p[0]["x0"] - 0.10 * hh; a1 = p[-1]["x1"] + 0.10 * hh
-                self.dilim(pg, ph, k, x + SOL + 2, yy, a0, t - 0.05 * hh, a1, b + 0.17 * hh); sag = max(sag, (a1 - a0) * k); yy -= hh * 1.33 * k
+                self.serit(pg, k, x + SOL + 2, yy, a0, t - 0.05 * hh, a1, b + 0.17 * hh); sag = max(sag, (a1 - a0) * k); yy -= hh * 1.33 * k
             kut = (x + SOL, yy + 0.5, x + SOL + 4 + sag, y - 11)
         else:
             satir, cer = [[(P[1], P[2], P[1] + w / P[0], P[3])]] if P else [[(0, 0, pw, ph)]], P[4] if P else None; sinir, zemin = self.yarim(q["deck"], pg, pw, fr, *satir[0][0]) if P else (pw, (1, 1, 1))
@@ -347,6 +347,13 @@ class K:
                 i = j
             i -= 1
         return bos
+
+    def serit(self, pg, k, x, y, a0, t, a1, b):
+        """bölünmüş cümlenin tek satırı: komşu satırın kuyruğu ve çizgisi görünmesin diye ayrı form (içini vektor.serit_kur doldurur)"""
+        L = self.__dict__.setdefault("seritler", []); v = (pg, *(round(float(u), 3) for u in (a0, t, a1, b)))
+        if v not in L: L.append(v)
+        c = self.c; en, boy = (a1 - a0) * k, (b - t) * k; c.saveState(); kl = c.beginPath(); kl.rect(x, y - boy, en, boy); c.clipPath(kl, stroke=0, fill=0)
+        c.translate(x, y - boy); c.scale(k, k); c.doForm(f"SC{L.index(v)}"); c.restoreState()
 
     def dilim(self, pg, ph, k, x, y, a0, t, a1, b):
         """slaydın (a0,t)-(a1,b) dikdörtgeni (pt, y aşağı) sayfada sol üstü (x, y) olacak biçimde, k ölçekle; vektör"""
@@ -511,8 +518,10 @@ def build(deck, ornek=None):
         for q in prac:
             i += 1; k.stem(i, q); k.y -= 6; items.append((i, q))
         k.key_table(items, proto.U(title)); k.explained(items)
-    k.c.showPage(); k.c.save()
-    n_, agir = vektor.gom(out, deck)
+    k.c.showPage(); L = getattr(k, "seritler", [])
+    for n, v in enumerate(L): c.beginForm(f"SC{n}", 0, 0, v[3] - v[1], v[4] - v[2]); c.endForm()
+    k.c.save(); f = os.path.join(slss.ROOT, "idx", "serit"); os.makedirs(f, exist_ok=True); json.dump(L, open(os.path.join(f, deck + ".json"), "w"))      # okunur.py --urun bu listeyle denetler
+    n_, agir = vektor.gom(out, deck, serit=L)
     if agir: print("resim olarak giren ağır slaytlar:", agir)
     print(f"{out}: {nf} SS'li + {npr} SS'siz, {os.path.getsize(out) / 1e6:.1f} MB")
     return out

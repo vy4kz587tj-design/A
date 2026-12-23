@@ -40,33 +40,54 @@ def kim(): return str(uuid.uuid4()).upper()
 def fl(*v): return ms(*((i, ("f", x)) for i, x in enumerate(v, 1)))
 
 
-def tek(src, i, tur, kutu):
-    """kitabın bir sayfası -> tek sayfalık PDF baytları"""
+def tek(src, i, tur, kutu, en=2000, q=80):
+    """kitabın bir sayfası -> tek sayfalık PDF baytları. Ağır parçada yalnız fotoğraflar resme döner: yazı, fosfor ve harf kalıbı her zaman keskin kalır"""
+    hafif = _tek(src, i, tur, kutu, False)
+    if len(hafif) <= AGIR_EK: return hafif
+    agir = _tek(src, i, tur, kutu, True, en, q); return agir if len(agir) < 0.9 * len(hafif) else hafif
+
+
+def _tek(src, i, tur, kutu, resim, en=2000, q=80):
     d = pikepdf.new(); w, h = kutu[2] - kutu[0], kutu[3] - kutu[1]; pg = d.add_blank_page(page_size=(w, h))
-    if tur in "SY": ob = T.slayt_formu(src.pages[i])[tur == "Y"]; ic = "/F Do"
-    else: ob = src.pages[i].as_form_xobject(); ic = "%.4f %.4f %.4f rg 0 0 %.2f %.2f re f q 1 0 0 1 %.3f %.3f cm /F Do Q" % (*T.GRI, w, h, -kutu[0], -kutu[1])
-    F = d.copy_foreign(ob); buda(F, set()); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=F)); pg.obj["/Contents"] = d.make_stream(ic.encode())
-    out = kaydet(fontkirp.kirp(d))
-    return out if len(out) <= AGIR_EK else raster(out, w, h)
+    if tur in "SY":
+        F = d.copy_foreign(T.slayt_formu(src.pages[i])[tur == "Y"]); ic = "/F Do"
+        if resim and tur == "Y": F = resimle(d, F, w, h, en, q)
+        elif resim:                                      # sarının altındaki slayt resim, üstündeki sarı kutu + harf kalıbı + notlar vektör
+            x = F.Resources.XObject; ad = "/Ax" if "/Ax" in x else "/Yx"; x[ad] = resimle(d, x[ad], w, h, en, q)
+    else:
+        F = d.copy_foreign(src.pages[i].as_form_xobject()); ic = "%.4f %.4f %.4f rg 0 0 %.2f %.2f re f q 1 0 0 1 %.3f %.3f cm /F Do Q" % (*T.GRI, w, h, -kutu[0], -kutu[1])
+        if resim: kesitle(d, F)
+    buda(F, set()); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=F)); pg.obj["/Contents"] = d.make_stream(ic.encode())
+    return kaydet(fontkirp.kirp(d))
 
 
-AGIR_EK = 340_000      # bu boyutu aşan parça (fotoğraf yüklü slaytlar) rasterlanır: .goodnotes telefona sığsın
+SINIR = 57_000_000     # .goodnotes toplamı bunu aşarsa yalnız fotoğraf yüklü parçalar kademeli küçülür (kullanıcının sınırı 60 MB)
+AGIR_EK = 340_000      # bu boyutu aşan parçada (fotoğraf yüklü slayt) alttaki slayt resme çevrilir: .goodnotes telefona sığsın
+KESIT = re.compile(rb"q\s+n ([\d.-]+) ([\d.-]+) ([\d.-]+) ([\d.-]+) re W\* n\s+([\d.-]+) 0 0 ([\d.-]+) ([\d.-]+) ([\d.-]+) cm\s+/(FormXob\.SL\d+) Do\s+Q")      # klasik.dilim
 
 
-def raster(pdf, w, h, en=1200, q=78):
-    """ağır tek sayfalık PDF -> aynı boyutta JPEG sayfa. Render poppler ile: karışım modları (fosforun ters çevirmesi) doğru çıksın"""
-    import subprocess, tempfile
-    from PIL import Image
-    with tempfile.TemporaryDirectory() as t:
-        y = os.path.join(t, "a.pdf"); open(y, "wb").write(pdf)
-        dpi = max(60, min(200, int(en / (w / 72))))
-        subprocess.run(["pdftoppm", "-r", str(dpi), "-jpeg", "-jpegopt", "quality=%d" % q, "-singlefile", y, os.path.join(t, "o")], check=True)
-        im = Image.open(os.path.join(t, "o.jpg")).convert("RGB"); b = io.BytesIO(); im.save(b, "JPEG", quality=q, subsampling=1, optimize=True)
-    d = pikepdf.new(); pg = d.add_blank_page(page_size=(w, h))
-    x = d.make_stream(b.getvalue()); x.Type = Name.XObject; x.Subtype = Name.Image
-    x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = im.width, im.height, 8, Name.DeviceRGB, Name.DCTDecode
-    pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=x)); pg.obj["/Contents"] = d.make_stream(("q %.2f 0 0 %.2f 0 0 cm /F Do Q" % (w, h)).encode())
-    return kaydet(d)
+def _jpeg(d, F, w, h, ic, olc, q):
+    """F formunu w x h noktalık sayfaya ic komutuyla çizip JPEG resim nesnesi yapar"""
+    import pypdfium2
+    t = pikepdf.new(); pg = t.add_blank_page(page_size=(w, h)); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=t.copy_foreign(d.make_indirect(F)))); pg.obj["/Contents"] = t.make_stream(ic.encode())
+    b = io.BytesIO(); t.save(b); im = pypdfium2.PdfDocument(b.getvalue())[0].render(scale=olc).to_pil().convert("RGB"); b = io.BytesIO(); im.save(b, "JPEG", quality=q, subsampling=0 if q > 82 else 1, optimize=True)
+    x = d.make_stream(b.getvalue()); x.Type = Name.XObject; x.Subtype = Name.Image; x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = im.width, im.height, 8, Name.DeviceRGB, Name.DCTDecode; return x
+
+
+def resimle(d, F, w, h, en=2000, q=80):
+    """slayt formu -> aynı boyda, içi tek JPEG olan form"""
+    x = _jpeg(d, F, w, h, "q 1 1 1 rg 0 0 %.2f %.2f re f Q /F Do" % (w, h), en / w, q); o = d.make_stream(("q %.3f 0 0 %.3f 0 0 cm /I Do Q" % (w, h)).encode())
+    o.Type = Name.XObject; o.Subtype = Name.Form; o.BBox = Array([0, 0, w, h]); o.Resources = Dictionary(XObject=Dictionary(I=x)); return o
+
+
+def kesitle(d, F, dpi=260):
+    """soru sayfasındaki slayt kesitleri -> JPEG; soru yazısı vektör kalır"""
+    xo = F.Resources.XObject; n = [0]
+    def deg(m):
+        x, y, w, h, a, b, e, f = (float(v) for v in m.groups()[:8]); n[0] += 1; ad = "K%d" % n[0]; w, h = max(w, 1), max(h, 1)
+        xo["/" + ad] = _jpeg(d, xo["/" + m.group(9).decode()], w, h, "q 1 1 1 rg 0 0 %.2f %.2f re f Q q %.6f 0 0 %.6f %.4f %.4f cm /F Do Q" % (w, h, a, b, e - x, f - y), dpi / 72, 84)
+        return ("q %.4f 0 0 %.4f %.4f %.4f cm /%s Do Q" % (w, h, x, y, ad)).encode()
+    F.write(KESIT.sub(deg, F.read_bytes()))
 
 
 def buda(ob, gor):
@@ -91,7 +112,11 @@ def gri(w, h):
 def kur(deste):
     ders, konu = P.DECKS[deste]; src = pikepdf.open(os.path.join(T.KOK, "out", f"{ders} - {konu}.pdf")); n = len(P.slaytlar(deste))
     kutu = [[float(v) for v in p.mediabox] for p in src.pages]; W, H, panolar, og = T.yerlesim([(k[2] - k[0], k[3] - k[1]) for k in kutu], n)
+    og.sort(key=lambda o: "QKSY".index(o[0]))      # GoodNotes parçaları sırayla yüklüyor: sorular ve kartlar ilk gelsin, yalın slaytlar en son
     par = [(gri(w / 10, h / 10), x, y, w, h) for x, y, w, h in panolar] + [(tek(src, i, tur, kutu[i]), x, y, w, h) for tur, i, x, y, w, h in og]
+    for en, q in ((1800, 76), (1600, 74), (1400, 72)):
+        if sum(len(e[0]) for e in par) < SINIR: break
+        k = len(panolar); par = par[:k] + [(tek(src, o[1], o[0], kutu[o[1]], en, q) if len(e[0]) > AGIR_EK // 2 else e[0], *e[1:]) for e, o in zip(par[k:], og)]
     r = random.Random(); r32 = lambda: r.getrandbits(32); belge, sayfa = kim(), uuid.uuid4().int & ~1; notlar = str(uuid.UUID(int=sayfa + 1)).upper(); sayfa = str(uuid.UUID(int=sayfa)).upper()
     ist = r.randrange(10 ** 18, 9 * 10 ** 18); t0 = time.time() * 1000; sn = [1700140000000 + r.randrange(10 ** 6)]; kl = os.path.join(T.KOK, "slides", "ek", "gn_klasor"); kl = open(kl).read().strip() if os.path.exists(kl) else None
 

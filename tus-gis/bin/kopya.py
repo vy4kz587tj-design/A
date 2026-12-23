@@ -15,11 +15,12 @@ def kopyalar(deck):
     if slss.taze(f, deck): return {int(k): v for k, v in json.load(open(f)).items()}
     import pypdfium2
     pdf = pypdfium2.PdfDocument(os.path.join(slss.SLIDES, deck + ".pdf"))
-    im, kel = [], []
+    im, kel, duz = [], [], []
     for i, (pw, ph, ws) in enumerate(slss.words(deck)):
         b = pdf[i].render(scale=96 / pw).to_pil().convert("L").resize((48, 36))
         px = list(b.get_flattened_data()); o = sum(px) / len(px); im.append([v - o for v in px])
-        kel.append({w for w in (slss._norm(x["text"]) for x in ws) if len(w) > 2})
+        kel.append({w for w in (slss._norm(x["text"]) for x in ws) if len(w) > 2}); g = pdf[i].render(scale=480 / pw).to_pil().convert("RGB")
+        ort_ = [sorted(range(256), key=k.histogram().__getitem__)[-1] for k in g.split()]; duz.append(max(max(abs(u - o) for u in k.getextrema()) for k, o in zip(g.split(), ort_)) <= 60)      # yalnız silik çizgi/kare olan kâğıt
     def r(a, b):
         s = sum(x * y for x, y in zip(a, b)); n = (sum(x * x for x in a) * sum(y * y for y in b)) ** .5
         return s / n if n else 1.0
@@ -32,6 +33,7 @@ def kopyalar(deck):
             # görüntüsü bir, yazısı başka olan slayt kopya değil (aynı şeklin üstünde farklı açıklama: S1 ve S2 odakları)
             if (es > 0.9 and len(A | B) >= 15) or (es > 0.8 and len(A | B) >= 5 and g > 0.55) or (es > 0.55 and ort > 0.9 and g > 0.9) or (g > 0.985 and (es > 0.5 or len(A | B) < 5)):
                 out[j] = i; break
+    out.update({j: j for j, v in enumerate(im) if (max(v) - min(v) < 6 or duz[j]) and not kel[j]})      # bomboş sayfa (not için bırakılmış krem, çizgili ya da kareli sayfa) kitaba girmez
     out = {j + 1: i + 1 for j, i in out.items()}
     for p in AYRI.get(deck, ()): out.pop(p, None)
     json.dump(out, open(f, "w")); return out

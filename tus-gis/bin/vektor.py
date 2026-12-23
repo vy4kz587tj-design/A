@@ -3,28 +3,33 @@
 klasik.py reportlab'de slaytın yerine boş bir form (SL<sayfa>) çizer. gom(), PDF kaydedildikten sonra o formun içini
 slaytın özgün sayfası + sarı fosfor + 4 renkli altçizgi ile doldurur. Form tek nesnedir: aynı slayt kaç soruda geçerse
 geçsin PDF'te bir kez yer alır.
-Fosfor: zemin renkliyse/koyuysa önce karışım modlarıyla beyaza çekilir, sonra Multiply ile sarı. Yazı koyu kalır.
+Fosfor iki aşamada kurulur. (1) isaret(): zemin renkliyse/koyuysa karışım modlarıyla beyaza çekilir, yazı koyu kalır; bu hâl yalnız ara görüntüde kullanılır.
+(2) pisir(): ara görüntüdeki harfler yüksek çözünürlükte kalıba alınır; dosyaya düz sarı kutu + altçizgi + harf kalıbı yazılır, karışım modu YOKTUR.
+Neden: slayt tahtaya ya da soru kesitine küçültülüp konunca poppler, pdfium ve telefonlar karışım modlarını farklı çiziyor, koyu zeminli slaytların yazısı siliniyordu.
 Çok ağır sayfalar (binlerce küçük resim) telefonda takılır: onlar 300 dpi resim olarak girer."""
 import os, re, sys, io, json, collections, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import numpy as np
 import pikepdf
 from pikepdf import Name, Dictionary, Array
 from PIL import Image
-import slss
+from scipy import ndimage
+import oge, slss
 
 AGIR = 1.2           # sn; 100 dpi'de bundan uzun çizilen slayt resim olarak girer
 SARI = (1.0, 0.941, 0.0)
+# basılı tablosunun üstü el yazısıyla kapatılmış sayfalar: slayt olarak durur, sarı fosfor ve altçizgi almaz
+EL_YAZISI = {"k1_hi_hemato": {23}}
 OLC = 10.0           # _line4 piksel tabanlı: 10 kat büyüt, sonra böl
 SURE = os.path.join(slss.ROOT, "idx", "slsure"); os.makedirs(SURE, exist_ok=True)
 
 
 class _Cizgi:
     """slss._line4'ün PIL yerine PDF komutu yazan kalemi"""
-    def __init__(self, ph): self.ph = ph; self.op = []
+    def __init__(self): self.op = []
     def line(self, xy, fill, width):
         x0, y, x1, _ = [v / OLC for v in xy]; w = width / OLC
-        self.op.append("%.3f %.3f %.3f rg %.2f %.2f %.2f %.2f re f" % (
-            *(v / 255 for v in fill), x0, self.ph - y - w / 2, x1 - x0, w))
+        self.op.append((x0, y - w / 2, x1, y + w / 2, fill))
 
 
 def sureler(deck):
@@ -38,13 +43,13 @@ def sureler(deck):
     json.dump(out, open(f, "w")); return out
 
 
-def _ham(deck, p, dpi):
-    r = subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
-                        os.path.join(slss.SLIDES, deck + ".pdf"), "-"], capture_output=True)
+def _ham(deck, p, dpi, olcum=False):
+    """slaytın görüntüsü; olcum: kalem izleri çıkarılmış kopyadan (üstünden geçen kırmızı kalem yazının rengi sanılıyordu)"""
+    src = os.path.join(slss.SLIDES, deck + ".pdf"); src = slss.ocr_kaynak(src) if olcum else src
+    r = subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile", src, "-"], capture_output=True)
     if r.stdout[:4] != b"\x89PNG":
         b = os.path.join(slss.IMG, f"_ham_{deck}_{p}_{os.getpid()}")
-        subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile",
-                        os.path.join(slss.SLIDES, deck + ".pdf"), b], check=True)
+        subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(p), "-l", str(p), "-png", "-singlefile", src, b], check=True)
         im = Image.open(b + ".png").convert("RGB"); im.load(); os.remove(b + ".png"); return im
     return Image.open(io.BytesIO(r.stdout)).convert("RGB")
 
@@ -92,20 +97,52 @@ def _zemin_koyu(im, k, b):
 
 
 YAK = 0.3            # ColorBurn kaynağı: küçüldükçe soluk yazı koyulaşır, beyaz zemin beyaz kalır
-def _soluk(im, k, w, z, ters):
-    """sarının altında okunmayacak kadar açık renkli kelime mi (turuncu, sarı, açık gri)? Zemini beyaza çekilmiş ve sarıyla çarpılmış hâli benzetilir"""
-    if not any(c.isalnum() for c in w["text"]): return False
-    px = list(im.crop((max(0, int(w["x0"] * k)), max(0, int(w["top"] * k)), min(im.width, int(w["x1"] * k) + 1), min(im.height, int(w["bottom"] * k) + 1))).get_flattened_data())
-    if not px: return False
-    par = lambda c: [min(1, (1 - v / 255 if ters else v / 255) / max(q, 0.06)) for v, q in zip(c, z)]
-    L = lambda c: 0.2126 * (c[0] * SARI[0]) ** 2.2 + 0.7152 * (c[1] * SARI[1]) ** 2.2
-    return (L((1, 1)) + 0.05) / (sorted(L(par(c)) for c in px)[int(0.03 * len(px))] + 0.05) < 2.2
+_isik = lambda c: 0.2126 * (c[..., 0] * SARI[0]) ** 2.2 + 0.7152 * (c[..., 1] * SARI[1]) ** 2.2      # sarıyla çarpılmış rengin parlaklığı
+_GRI = np.array([0.3, 0.59, 0.11], np.float32)      # PDF Saturation karışımının parlaklığı
+_AK = 0.2126 * SARI[0] ** 2.2 + 0.7152 * SARI[1] ** 2.2 + 0.05
 
+
+def _kirp(A, k, w, pay=0):
+    """görüntü dizisinden (0-1) kelime kutusu"""
+    return A[max(0, int(w["top"] * k)):int(w["bottom"] * k) + 1, max(0, int((w["x0"] - pay) * k)):max(0, int((w["x1"] + pay) * k) + 1)]
+
+
+TABAN = 0.02         # beyaza çekilebilen en koyu zemin kanalı: ColorDodge böleni bunun altına inmez
+OLU = 0.045          # bundan koyu kanal beyaza çekilince gürültüsü de büyür: o yön kullanılmaz
+FARK = 0.85          # zeminden fark yolunda zeminin payı (renk geçişi, JPEG lekesi)
+
+
+def _soluk(A, k, w, z, ters, esik=4.5):
+    """kelimenin sarının altındaki hâlini benzetir → (önce griye çevrilsin mi, ColorBurn kaynağı ya da None, sonuçtaki karşıtlık; 2'nin altı okunmaz).
+    ters: 0 düz, 1 terslenmiş (z de terslenmiş verilir), 2 zeminden fark. Yazının çoğunluk rengine bakılır ('0:' içindeki siyah iki nokta turuncu sıfırı gizlemesin)"""
+    if not any(c.isalnum() for c in w["text"]): return False, None, 9.0
+    K = _kirp(A, k, w); z = np.asarray(z, np.float32); olu = z < OLU
+    if len(K) < 5 or K.shape[1] < 3: return False, None, 9.0
+    if ters == 2: P = np.minimum(1, (1 - np.abs(K - z)) / FARK); olu = np.zeros(3, bool)
+    else: P = np.minimum(1, (1 - K if ters else K) / np.maximum(z, TABAN)); P[..., olu] = 1      # beyaza çekilemeyen kanal gürültüdür, yazı rengi sanılmasın
+    n = max(1, round(0.1 * len(P))); kenar = max(float(_isik(np.median(q.reshape(-1, 3), axis=0))) for q in (P[:n], P[-n:]))      # altı çizili kelimede alt şerit yazı renginde olabilir
+    if olu[:2].any() or kenar < 0.5 * (_AK - 0.05): return False, None, 0.0          # kırmızı ya da yeşili sıfır zemin sarıya dönmez; zemin sanılan renk yazınınsa kutu kararır
+    # ham slayttaki harf pikselleri sonuçta da zeminden koyu kalıyor mu (okunur.py ile aynı ölçü): yalnız karşıtlığa bakınca büyütülen gürültü yazı sanılıyordu
+    uz = np.abs(K - _kenar_rengi(K, n)).max(axis=-1).reshape(-1); th = float(np.sort(uz)[int(0.97 * len(uz))]); harf, bos = uz > 0.7 * th, uz < 0.2 * th; P = P.reshape(-1, 3)
+    def son(gri, yak, kn):
+        if th < 0.15 or harf.sum() < 6 or bos.sum() < 6: return gri, yak, kn
+        Q = np.repeat((P @ _GRI)[:, None], 3, axis=1) if gri else P; Q = np.maximum(0, 1 - (1 - Q) / yak) if yak else Q; L = Q[:, 0] * 0.2126 * SARI[0] + Q[:, 1] * 0.7152 * SARI[1]; lz = float(np.median(L[bos]))
+        return gri, yak, kn if lz > 0.65 and float((L[bos] > 0.55).mean()) > 0.8 and float((lz - L[harf] > 0.19).mean()) >= 0.6 else 0.0
+    uy = (1 - P).max(axis=1); tepe = float(uy.max()); kr = lambda c: _AK / (float(_isik(c)) + 0.05)
+    if tepe < 0.1: return False, None, 1.0
+    y = P[uy > 0.75 * tepe]; y = y[np.argsort(y.sum(axis=1))][len(y) // 2]; g = float(y @ _GRI)
+    if ters != 2:
+        if kr(y) >= esik: return son(False, None, kr(y))
+        v = kr(np.maximum(0, 1 - (1 - y) / YAK))
+        if v >= 2.6: return son(False, YAK, v)                                     # turuncu, açık gri: yakınca kırmızı / koyu gri olur
+        if olu[2] or kr(y) >= 2.2: return son(False, None, kr(y))                  # sarı zemin griye çevrilirse kapkara olur
+    q = max(0.05, min(0.6, (1 - g) / 0.9))                                         # sarı: beyazdan yalnız mavi kanalda ayrılıyor, sarı çarpım onu siler → önce gri, sonra yak
+    return son(True, q, kr(np.full(3, max(0.0, 1 - (1 - g) / q))))
 
 def _daralt(im, k, w, ort):
     """OCR kutusu yanındaki çizimi de almışsa (olağandışı yüksek) yazının durduğu şeride indir: koyu piksel taşıyan sütunu en çok olan pencere"""
     h = w["bottom"] - w["top"]
-    if h < 1.45 * ort: return w
+    if h < 1.45 * ort or w["x1"] - w["x0"] > 0.38 * h * len(w["text"].strip()): return w      # harf eni boyuyla uyumlu: resmin içindeki büyük başlık
     x0, y0, x1, y1 = int(w["x0"] * k), int(w["top"] * k), int(w["x1"] * k) + 1, int(w["bottom"] * k) + 1; g = im.crop((x0, y0, x1, y1)).convert("L"); en, boy = g.size; v = list(g.get_flattened_data())
     H = max(3, int(1.1 * ort * k)); es = min(90, sorted(v)[len(v) // 2] * 0.6); sat = [{c for c in range(en) if v[r * en + c] < es} for r in range(boy)]
     iyi = max(range(max(1, boy - H + 1)), key=lambda r: (len(set().union(*sat[r:r + H])), sum(len(q) for q in sat[r:r + H])))
@@ -130,7 +167,11 @@ def _tamamla(im, k, ws, yerel):
                 x += yon
                 if any(u <= x <= v for u, v in eng): son = x if run is None and bos < .7 * h else son; break
                 sut = [y for y in range(a, b + 1) if px[x, y] < es]
-                if sut: run = (min(sut), max(sut)) if run is None else (min(run[0], *sut), max(run[1], *sut)); bos = 0 if run else bos; continue
+                if sut:
+                    if run is None: bas = x
+                    run = (min(sut), max(sut)) if run is None else (min(run[0], *sut), max(run[1], *sut)); bos = 0
+                    if abs(x - bas) > .9 * h and run[1] - run[0] < .3 * h: break      # etiket oku: ucundaki topa kadar uzamasın
+                    continue
                 if run is not None:                 # leke bitti: harf mi?
                     if run[0] <= a or run[1] >= b: break
                     if run[1] - run[0] >= .3 * h: son = x
@@ -151,12 +192,13 @@ def _renk_kutusu(im, k, w):
     return max(ort) - min(ort) > 60 and sum(max(abs(v[c] - ort[c]) for c in range(3)) < 30 for v in px) > 0.8 * len(px)
 
 
+TOP = re.compile(r"(?=.*[oO0cCQ].*[oO0cCQ])[oO0cCQDuUlI]{3}")      # yan yana toplar harf sanılıyor: 'OOO', 'olo', 'CuC'
 def _yazi_mi(w, ws, ort):
     """OCR'ın ok, çizim ya da simgeyi harf sandığı kelimeler elenir: harfsiz; ya da yanında benzer boyda kelime olmayan 1-2 harf / olağandışı uzun kısa kelime"""
     t = "".join(c for c in w["text"] if c.isalnum()); h = w["bottom"] - w["top"]
-    if not t: return False
-    if (len(t) <= 3 and h > 1.9 * ort) or (len(t) <= 2 and not t.isdigit()):
-        return any(v is not w and len(v["text"].strip()) > 2 and 0.5 < (v["bottom"] - v["top"]) / h < 2 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * min(h, v["bottom"] - v["top"]) and
+    if not t or (len(t) <= 3 and w["x1"] - w["x0"] > 1.3 * h * len(w["text"].strip())): return False      # 69 birim eninde iki harf: doku ya da ok çizgisi
+    if (len(t) <= 3 and not 0.6 * ort < h < 1.9 * ort) or (len(t) <= 2 and not t.isdigit()):
+        return any(v is not w and sum(c.isalnum() for c in v["text"]) > 2 and 0.5 < (v["bottom"] - v["top"]) / h < 2 and min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * min(h, v["bottom"] - v["top"]) and
                    -0.5 * h < max(v["x0"], w["x0"]) - min(v["x1"], w["x1"]) < 1.2 * h for v in ws)
     return True
 
@@ -171,56 +213,348 @@ def _renk_kirp(im, k, w):
     return dict(w, x0=w["x0"] + (n + 2) / k) if n >= 3 else w
 
 
+def _satira_cek(w, ws, ort):
+    """satırındakilerden çok yüksek okunan kutu, aynı satırdaki en yakın olağan boylu kelimenin şeridine çekilir (koyu zeminli altyazıda koyu piksel aramak yanıltıyor)"""
+    if w["bottom"] - w["top"] < 1.45 * ort or w["x1"] - w["x0"] > 0.38 * (w["bottom"] - w["top"]) * len(w["text"].strip()): return None
+    K = [v for v in ws if v["bottom"] - v["top"] <= 1.25 * ort and len(v["text"]) > 2 and w["top"] <= (v["top"] + v["bottom"]) / 2 <= w["bottom"]]
+    if not K: return None
+    uz = lambda v: max(v["x0"] - w["x1"], w["x0"] - v["x1"], 0); v = min(K, key=uz)
+    return dict(w, top=v["top"], bottom=v["bottom"]) if uz(v) < 12 * ort else None
+
+
 def _ocr_temiz(im, k, ws):
     """OCR kelimelerinden çizim, ok ve renk karelerini at; elle verilen kutulara (qb/ekyazi.json) dokunma"""
     el = [w for w in ws if w.get("e")]; ws = [w for w in ws if not w.get("e")]
     uz = sorted(w["bottom"] - w["top"] for w in ws if len(w["text"].strip()) > 3) or [12]; ort = uz[len(uz) // 2]
-    ws = [w for w in ws if _yazi_mi(w, ws, ort)]
-    if ws and "d" in ws[0]: ws = [_daralt(im, k, w, ort) for w in ws]
+    ws = [w for w in ws if not TOP.fullmatch("".join(c for c in w["text"] if c.isalnum()))]; ws = [w for w in ws if _yazi_mi(w, ws, ort)]
+    ws = [w for w in ws if w.get("c", 99) >= 45 or w.get("n", 9) > 1 or len(w["text"]) > 3]
+    if ws and "d" in ws[0]: ws = [_satira_cek(w, ws, ort) or _daralt(im, k, w, ort) for w in ws]
     return [_renk_kirp(im, k, w) for w in ws if len(w["text"].strip()) > 4 or not _renk_kutusu(im, k, w)] + el
 
 
 SITE = re.compile(r"www|https?:|\.(com|org|net|gov)|^\d+$", re.I)
+def _kenar_rengi(K, n):
+    """kutunun zemini: üst ve alt şeridin ortanca rengi; ikisi ayrıysa (altı çizili başlıkta alt şerit yazı rengindedir) kutuda daha çok yer kaplayanı"""
+    u, a = (np.median(q.reshape(-1, 3), axis=0) for q in (K[:n], K[-n:])); esik = 0.08 if K.dtype.kind == "f" else 20
+    if np.abs(u - a).max() < esik: return np.median(np.concatenate([K[:n].reshape(-1, 3), K[-n:].reshape(-1, 3)]), axis=0)
+    say = [float((np.abs(K - q).max(axis=-1) < 1.2 * esik).mean()) for q in (u, a)]; return u if say[0] >= say[1] else a
+
+
+def _olc(A, k, w):
+    """tek kelime: (kendi zemini 0-1, sarının üstünde olduğu gibi okunurluğu, ters çevrilince okunurluğu); harf seçilmiyorsa None.
+    Zemin kutunun üst-alt kenar şeridinden ölçülür: kalın harflerde kutunun içinde en sık renk yazının kendisi olabiliyor"""
+    K = _kirp(A, k, w, 0.1 * (w["bottom"] - w["top"])); boy, en = K.shape[:2]
+    if en < 3 or boy < 5: return None
+    n = max(1, round(0.1 * boy)); px = K.reshape(-1, 3); z = _kenar_rengi(K, n)
+    d, t = _isik(np.minimum(1, px / np.maximum(z, TABAN))), _isik(np.minimum(1, (1 - px) / np.maximum(1 - z, TABAN))); koyu, acik = (d < 0.4) & (d < t), (t < 0.4) & (t < d)
+    if koyu.sum() + acik.sum() >= 12: px = px[koyu if koyu.sum() >= acik.sum() else acik]      # yazının üstünden geçen parlak süs çizgisi yazının rengi sanılmasın
+    uz = np.abs(px - z).max(axis=1); m = min(len(px), max(3, len(px) // 25)); y = px[np.argsort(-uz)[:m]].mean(axis=0)
+    if np.abs(y - z).max() < 0.12: return None
+    def kr(a, b): return 0.0 if b[:2].min() < OLU else _AK / (float(_isik(np.minimum(1, a / np.maximum(b, TABAN)))) + 0.05)      # kırmızısı ya da yeşili sıfır zemin beyaza çekilemez; mavisi önemsiz (sarı çarpım siler)
+    return [float(v) for v in z], kr(y, z), kr(1 - y, 1 - z)
+
+
+def _harf_bol(A, k, w, z):
+    """içinde hem zeminden açık hem koyu harf olan kelimeyi böler: '(gap' → siyah ayraç + sarı yazı; tek yönde işlenince azınlıktaki harf siliniyordu"""
+    K = _kirp(A, k, w)
+    if K.shape[1] < 8 or K.shape[0] < 5 or not 0.06 < sum(z) / 3 < 0.9: return [w]
+    z = np.asarray(z, np.float32); d = _isik(np.minimum(1, K / np.maximum(z, TABAN))); t = _isik(np.minimum(1, (1 - K) / np.maximum(1 - z, TABAN)))
+    ko, ac = ((d < 0.4) & (d < t)).sum(axis=0), ((t < 0.4) & (t < d)).sum(axis=0); az = ac if ac.sum() < ko.sum() else ko; cok = ko if az is ac else ac; S = (ko - ac).tolist()
+    if max(S) < 3 or min(S) > -3 or ((az >= 2) & (cok >= 2)).sum() > 0.25 * (az >= 2).sum(): return [w]      # iki renk aynı sütunda: harf değil, yazıyı kesen çizgi
+    G = []                                                              # art arda aynı yöndeki sütunlar (boş sütun öndekine katılır)
+    for x, v in enumerate(S):
+        yon = (v > 0) - (v < 0)
+        if G and (yon == 0 or yon == G[-1][0] or G[-1][0] == 0): G[-1][1] = x + 1; G[-1][2] += abs(v); G[-1][0] = G[-1][0] or yon
+        else: G.append([yon, x + 1, abs(v)])
+    B = []
+    for g in G:                                                         # tek tük sütun (kenar yumuşatması) komşusuna katılır
+        if B and (g[2] < 6 or g[0] == B[-1][0]): B[-1][1] = g[1]; B[-1][2] += g[2]
+        elif B and B[-1][2] < 6: B[-1] = [g[0], g[1], B[-1][2] + g[2]]
+        else: B.append(list(g))
+    if len(B) < 2: return [w]
+    out = []; x = w["x0"]
+    for i, g in enumerate(B): s = w["x1"] if i == len(B) - 1 else w["x0"] + g[1] / k; out.append(dict(w, x0=x, x1=s)); x = s
+    return out
+
+
+def _dilim(A, k, b, ic, esik=4.5):
+    """satır kutusu → [(kutu, zemin, ters, kelimeler)]: aynı satırdaki siyah ve beyaz kelimeler ayrı yönde işlenir (yoksa biri sarının altında yok oluyordu),
+    renk geçişli zemin parça parça beyazlatılır. ters None: hiçbir yolla okunmayan kelime, olduğu gibi bırakılır"""
+    ic = [v for w in ic for o in [_olc(A, k, w)] for v in (_harf_bol(A, k, w, o[0]) if o else [w])]
+    ic = sorted(ic, key=lambda w: w["x0"]); O = [_olc(A, k, w) for w in ic]; V = [(w, o) for w, o in zip(ic, O) if o]
+    if not V: return None
+    en = lambda w: w["x1"] - w["x0"]; ters0 = 2 * sum(en(w) for w, o in V if o[2] > o[1]) > sum(en(w) for w, _ in V); G = []
+    for w, o in zip(ic, O):
+        if o is None:
+            if G: G[-1][2].append(w)
+            else: G.append([None, None, [w]])
+            continue
+        z, d, t = o; bu, oteki = (t, d) if ters0 else (d, t); ters = ters0 if bu >= 3 or bu >= 0.8 * oteki else not ters0
+        if max(d, t) < 2.2 and any(c.isalnum() for c in w["text"]):      # yazı ile zemin iki yönde de yakın: bütün yollar benzetilip en okunaklısı seçilir
+            R = [_soluk(A, k, w, [1 - v for v in z] if m == 1 else z, m, esik)[2] for m in (0, 1, 2)]; en_iyi = max(R); ters = None if en_iyi < 2 else 0 if R[0] >= 0.8 * en_iyi else 1 if R[1] >= 0.8 * en_iyi else 2
+        ters = ters if ters is None else int(ters)
+        if G and G[-1][0] is None: G[-1][:2] = [list(z), ters]; G[-1][2].append(w)
+        elif G and G[-1][1] == ters and max(abs(u - v) for u, v in zip(z, G[-1][0])) <= 0.04: G[-1][0] = [(u + v) / 2 if ters == 2 else (max if ters else min)(u, v) for u, v in zip(z, G[-1][0])]; G[-1][2].append(w)
+        else: G.append([list(z), ters, [w]])
+    out = []; x = b[0]
+    for i, (z, ters, ws) in enumerate(G):
+        s = b[2] if i == len(G) - 1 else max(x + 0.1, (max(w["x1"] for w in ws) + G[i + 1][2][0]["x0"]) / 2); out.append(((x, b[1], s, b[3]), z, ters, ws)); x = s
+    return out
+
+
+def _duz_zemin(A, k, w):
+    """kelimenin üst ve alt şeridi tek renk mi (fotoğraf ya da doku değil)"""
+    K = _kirp(A, k, w); n = max(1, round(0.1 * len(K)))
+    if not K.size: return False
+    e = np.concatenate([K[:n].reshape(-1, 3), K[-n:].reshape(-1, 3)]); return float((np.abs(e - _kenar_rengi(K, n)).max(axis=1) < 0.15).mean()) >= 0.8
+
+
+def _saglam(A, k, par, esik=4.5):
+    """son kapı: benzetimde okunmayan kelimenin üstüne sarı konmaz, yazı slayttaki hâliyle kalır → [(kutu, zemin, ters, [(kelime, gri, yak)])]"""
+    out = []; resim = esik < 4
+    for b, z, ters, ic in par:
+        if ters is None: continue
+        zz = [1 - v for v in z] if ters == 1 else list(z); ic = sorted(ic, key=lambda w: w["x0"]); S = [(w, *_soluk(A, k, w, zz, ters, esik)) for w in ic]
+        if all(kn >= 1.9 for *_, kn in S): out.append((b, zz, ters, [(w, g, y) for w, g, y, _ in S])); continue
+        x = b[0]; L = []; kay = top = 0
+        for i, (w, g, y, kn) in enumerate(S):
+            s = b[2] if i == len(S) - 1 else max(x + 0.1, (w["x1"] + S[i + 1][0]["x0"]) / 2); en = w["x1"] - w["x0"]; top += en
+            if kn >= 1.9: L.append(((x, b[1], s, b[3]), zz, ters, [(w, g, y)]))
+            else:
+                yeni = _dilim(A, k, (x, b[1], s, b[3]), [w], esik) if ters != 2 and (not resim or _duz_zemin(A, k, w)) else None; var = False      # bu kelime komşularından ayrı yönde okunuyor olabilir
+                for b2, z2, t2, ic2 in yeni or []:
+                    if t2 is None: continue
+                    z3 = [1 - v for v in z2] if t2 == 1 else z2; S2 = [(v, *_soluk(A, k, v, z3, t2, esik)) for v in ic2]
+                    if all(q[3] >= 1.9 for q in S2): L.append((b2, z3, t2, [q[:3] for q in S2])); var = True
+                kay += 0 if var else en
+            x = s
+        if not resim or kay < 0.4 * top: out += L      # fotoğraf üstündeki etiketin yarısı okunmuyorsa yarım sarı bırakılmaz
+    return out
+
+
+def _payli(ic):
+    """OCR kutusu harfe sıfırdır: zemin harfin dışından ölçülsün diye satır payı eklenir; komşularından çok uzun kutu satırın ortanca boyuna çekilir"""
+    ort = lambda a: sorted(w[a] for w in ic)[len(ic) // 2]; h = sorted(w["bottom"] - w["top"] for w in ic)[len(ic) // 2]; u, t = ort("top"), ort("bottom"); out = []
+    for w in ic:
+        a, b = (u, t) if len(ic) > 2 and w["bottom"] - w["top"] > 1.4 * h else (w["top"], w["bottom"]); out.append(dict(w, top=a - 0.2 * (b - a), bottom=b + 0.2 * (b - a)))
+    return out
+
+
+def _kes(a, b):
+    return max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3])
+
+
+def _cikar(q, o):
+    """dikdörtgen farkı q - o → en çok dört parça"""
+    k = _kes(q, o)
+    if k[2] - k[0] <= 0.01 or k[3] - k[1] <= 0.01: return [q]
+    return [r for r in ((q[0], q[1], q[2], k[1]), (q[0], k[3], q[2], q[3]), (q[0], k[1], k[0], k[3]), (k[2], k[1], q[2], k[3])) if r[2] - r[0] > 0.05 and r[3] - r[1] > 0.05]
+
+
+def _ayrik(kut):
+    """[(kutu, zemin, ters, asil)] -> birbirine binmeyen parçalar. Ters çevirme ve beyazlatma aynı yere iki kez uygulanınca yeşil şerit
+    ya da yeniden beyazlayan yazı bırakıyordu. Aynı satırda binenler (H₂O'daki alt simge) tek kutu olur, alt alta binen satırlar bölüşür"""
+    K = [[list(b), z, t, a] for b, z, t, a in kut]; al = lambda b: max(0, b[2] - b[0]) * max(0, b[3] - b[1])
+    i = 0
+    while i < len(K):
+        for j in range(len(K)):
+            if j == i or K[i][2] != K[j][2]: continue
+            a, b = K[i][0], K[j][0]; o = _kes(a, b); kis = min(a[3] - a[1], b[3] - b[1])
+            if o[2] > o[0] and o[3] - o[1] > 0.55 * kis:
+                bu, kc = (i, j) if al(a) >= al(b) else (j, i); B = K[kc][0]; A = K[bu][0]
+                K[bu][0] = [min(A[0], B[0]), min(A[1], B[1]), max(A[2], B[2]), max(A[3], B[3])]; K[bu][3] = min(K[bu][3], K[kc][3]); del K[kc]; i = -1; break
+        i += 1
+    out = []
+    for b, z, t, a in K:
+        par = [tuple(b)]
+        for o, *_ in out: par = [r for q in par for r in _cikar(q, o)]
+        out += [(q, z, t, a) for q in par]
+    return out
+
+
+def _kapali(deck):
+    """okunur.py'nin okunaksız bulduğu resim yazıları {sayfa: [[x0, üst, x1, alt]]}: oraya sarı da altçizgi de konmaz, slayt aslıyla kalır"""
+    try: return json.load(open(os.path.join(slss.ROOT, "idx", "kapali", deck + ".json")))
+    except OSError: return {}
+
+
+def _kapat(grup, kap):
+    """okunmayan kelimenin bulunduğu yazı öbeği (üst üste satırlar) tümüyle sarısız kalır, yarım sarı öbek bırakılmaz; uzun metinde tek tük kelime yalnız kendi satırını kapatır"""
+    S = slss._segments(grup, 1.0); kal = set(); ky = lambda s, b: min(s[2], b[2]) > max(s[0], b[0]) and min(s[3], b[3]) - max(s[1], b[1]) > 0.4 * (b[3] - b[1])
+    by = lambda s: s[3] - s[1]; alt = lambda s, t: max(s[1], t[1]) - min(s[3], t[3]) < 0.7 * min(by(s), by(t)) and min(s[2], t[2]) - max(s[0], t[0]) > 0.3 * min(s[2] - s[0], t[2] - t[0])
+    yan = lambda s, t: alt(s, t) or min(s[3], t[3]) - max(s[1], t[1]) > 0.5 * min(by(s), by(t)) and max(s[0], t[0]) - min(s[2], t[2]) < 1.2 * max(by(s), by(t))
+    ic = lambda w, i: S[i][0] <= (w["x0"] + w["x1"]) / 2 <= S[i][2] and S[i][1] <= (w["top"] + w["bottom"]) / 2 <= S[i][3]; kotu = {i for i, s in enumerate(S) if any(ky(s, b) for b in kap)}
+    for i in kotu:
+        ob, yeni = {i}, [i]
+        while yeni:
+            x = yeni.pop()
+            for j in range(len(S)):
+                if j not in ob and yan(S[x], S[j]): ob.add(j); yeni.append(j)
+        n = sum(any(ic(w, j) for j in ob) for w in grup); m = sum(any(ky(S[j], b) for j in ob) for b in kap)
+        kal |= ob if n < 25 or m >= 0.15 * n else ob & kotu
+        es = [j for j, s in enumerate(S) if 0.7 < by(s) / by(S[i]) < 1.4]; n = sum(any(ic(w, j) for j in es) for w in grup); m = sum(any(ky(S[j], b) for j in es) for b in kap)
+        if m >= 0.3 * n: kal |= set(es)      # aynı boydaki etiketlerin üçte biri okunmuyorsa öbürleri de sarısız: şekil alacalı görünmesin
+    return [w for w in grup if not any(ic(w, i) for i in kal)]
+
+
+def _koyu_alt(G, k, c):
+    """altçizginin hemen altındaki zemin beyaz/pastel değil mi: lacivert, siyah, yeşil çizgi orada kaybolur, arkasına ince sarı pay konur"""
+    y, x = int(c[3] * k) + 1, int(c[0] * k); q = G[y:y + max(2, int(1.5 * k)), x:max(x + 1, int(c[2] * k))]
+    return q.size > 0 and float(np.median(q[..., :3] @ np.array([0.2126, 0.7152, 0.0722], np.float32))) < 0.6
+
+
 def isaret(deck, p, im=None):
-    """fosfor + altçizgi PDF komutları (nokta, sol-alt köken). Zemin beyaz değilse önce beyaza çekilir:
-    açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); açık renkli kelime ColorBurn ile koyulaşır; en son sarı Multiply."""
+    """fosfor + altçizgi planı → {on: zemini beyaza çeken PDF komutları (nokta, sol-alt köken), kut: [x0, üst, x1, alt, basılı yazı mı], op: [x0, üst, x1, alt, r, g, b]} ya da "".
+    Açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); açık renkli kelime ColorBurn ile koyulaşır."""
+    if p in EL_YAZISI.get(deck, ()): return ""
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
     ws = [w for w in ws if not slss.sayfa_no(w, pw, ph)]
     rz = slss.resim_yazi(deck).get(p, [])
     if oc and (rz or len(ws) < 25):      # görsel slayt: başlık gibi gerçek yazı PDF'in kendi katmanından (yeri kesin), resim içi yazı çok okumalı rz'den; tek tük site adı fosforlanmaz
         ws = [w for w in slss.katman(os.path.join(slss.SLIDES, deck + ".pdf"))[p - 1][2] if not slss.sayfa_no(w, pw, ph) and not SITE.search(w["text"])]; oc = False
         kes = lambda w, v: max(0, min(w["x1"], v["x1"]) - max(w["x0"], v["x0"])) * max(0, min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]))
-        im = im or _ham(deck, p, 72); ws = [w for w in ws if slss.gorunur(im, im.width / pw, w, ws)]
+        im = im or _ham(deck, p, 72, True); ws = [w for w in ws if slss.gorunur(im, im.width / pw, w, ws)]
         rz = [w for w in rz if not any(kes(w, v) > 0.15 * (w["x1"] - w["x0"]) * (w["bottom"] - w["top"]) for v in ws)]
     if not ws and not rz: return ""
-    im = im or _ham(deck, p, 72); k = im.width / pw
-    if rz: im2 = _ham(deck, p, 144); rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
+    im2 = _ham(deck, p, 144, True); im = im or im2.resize((im2.width // 2, im2.height // 2), Image.BOX); k = im.width / pw
+    if rz: rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
     if oc and ws: ws = _ocr_temiz(im, k, ws)
-    sar, ter, bey, yak = [], [], [], []; d = _Cizgi(ph); im3 = _ham(deck, p, 144) if ws and not oc else None
+    kap = _kapali(deck).get(str(p))
+    if kap and rz: rz = _kapat(rz, kap)
+    if kap and oc and ws: ws = _kapat(ws, kap)
+    kut, yak, gri = [], [], []; d = _Cizgi(); A = np.asarray(im2, np.float32) / 255; ka = A.shape[1] / pw
     for grup, ince in ((ws, oc), (rz, True)):
         if not grup: continue
+        asil = grup is ws and not oc      # aşağıda süzülünce liste değişiyor: tek bir "+" bütün sayfanın soluk yazı düzeltmesini kapatıyordu
         for x0, y0, x1, y1 in slss._segments(grup, 1.0):
             ic = [w for w in grup if x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1]
             if not any(c.isalnum() for w in ic for c in w["text"]): grup = [w for w in grup if w not in ic]; continue      # yazıdan uzakta tek başına duran madde işareti çizilmez
             hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
-            r = "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); sar.append(r)
-            if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): z, ters = _zemin_koyu(im2, im2.width / pw, b), False
-            else: z, ters = _zemin(im, k, b, ic)
-            if ters: ter.append(r); z = [1 - v for v in z]
-            if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v, 0.06) for v in z), r))
-            if im3 and grup is ws: yak += ["%.2f %.2f %.2f %.2f re" % (w["x0"] - 0.4, ph - w["bottom"], w["x1"] - w["x0"] + 0.8, w["bottom"] - w["top"]) for w in ic if _soluk(im3, im3.width / pw, w, z, ters)]
+            if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): par = [(b, _zemin_koyu(im2, ka, b), 0, ic)]
+            else: par = asil and _dilim(A, ka, b, ic) or [(b, *(lambda q: (q[0], int(q[1])))(_zemin(im, k, b, ic)), ic)]
+            if not asil: par = [(b, z, t, _payli(ic)) for b, z, t, ic in par]
+            for b, z, ters, ic in _saglam(A, ka, par, 4.5 if asil else 3):
+                kut.append((b, z, ters, int(asil)))
+                for w, g, y in ic:
+                    q = _kes((w["x0"] - 0.4, w["top"], w["x1"] + 0.4, w["bottom"]), b)
+                    if q[2] <= q[0] or q[3] <= q[1]: continue
+                    r = "%.2f %.2f %.2f %.2f re f" % (q[0], ph - q[3], q[2] - q[0], q[3] - q[1])
+                    if g: gri.append(r)
+                    if y: yak.append("%.2f %.2f %.2f rg %s" % (y, y, y, r))
         slss._line4(d, grup, OLC, ince=ince)
-    if not sar: return ""
+    if not kut: return ""
+    G = A; frk, ter, bey = [], [], []; rk = lambda b: "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); A = _ayrik(kut)
+    for b, z, ters, _ in A:
+        r = rk(b)
+        if ters == 2: frk.append("%.3f %.3f %.3f rg %s f" % (*z, r)); z = [FARK] * 3
+        if ters: ter.append(r)
+        if min(z) < 0.97: bey.append("%.3f %.3f %.3f rg %s f" % (*(1 - max(v if v > 0.97 else 0.94 * v, TABAN) for v in z), r))      # pay: geçişli zeminin koyu ucu da beyaza çıksın
     out = ["q"]
+    if frk: out += ["/GSf gs"] + frk
     if ter: out += ["/GSf gs 1 1 1 rg"] + [r + " f" for r in ter]
     if bey: out += ["/GSd gs"] + bey
-    if yak: out += ["/GSb gs %.2f %.2f %.2f rg" % (YAK, YAK, YAK)] + [r + " f" for r in yak]
-    out += ["/GSm gs", "%.3f %.3f %.3f rg" % SARI] + [r + " f" for r in sar] + ["/GSn gs", *d.op, "Q"]
-    return "\n".join(out)
+    if gri: out += ["/GSs gs 0.5 0.5 0.5 rg"] + gri
+    if yak: out += ["/GSb gs"] + yak
+    yv = lambda L: [round(float(v), 3) for v in L]
+    alt = [yv((c[0], c[1], c[2], c[3] + 0.45 * (c[3] - c[1]))) for c in d.op if _koyu_alt(G, ka, c)]
+    return {"on": "\n".join(out + ["Q"]), "kut": [yv(b) + [a] for b, _, _, a in A], "op": [yv(c[:4]) + [round(v / 255, 4) for v in c[4]] for c in d.op], **({"alt": alt} if alt else {})}
+
+
+PIS = 6000            # ara görüntünün eni (piksel): 13 inçlik slaytta ~450 dpi, harf kalıbı yakınlaştırınca da keskin
+PIS_SURUM = 4
+_GS = {"GSb": "ColorBurn", "GSd": "ColorDodge", "GSf": "Difference", "GSs": "Saturation"}
+
+
+def _g4(M):
+    """bool dizi (True = mürekkep) → CCITT G4 veri"""
+    from PIL import TiffImagePlugin
+    TiffImagePlugin.STRIP_SIZE = 2 ** 31; b = io.BytesIO(); Image.fromarray(M).save(b, "TIFF", compression="group4"); t = Image.open(io.BytesIO(b.getvalue())).tag_v2
+    if len(t[273]) != 1: raise ValueError("G4 tek şerit değil")
+    return b.getvalue()[t[273][0]:t[273][0] + t[279][0]]
+
+
+def _harf_kalip(K):
+    """beyaza çekilmiş kutu (uint8) → [(renk, tür, bool kalıp)]; tür 0 satırın kendi harfleri, 1 üst satırdan sarkan kuyruk (ğ, y, ç), 2 alt satırdan taşan uç: ikisi slaytta çizilir,
+    tek satırlık soru kesitinde çizilmez. Her harf kümesi kendi koyuluğunun yarısından kesilir (soluk '+' işareti koyu komşusunun eşiğinde silinmesin), aynı renkler tek kalıpta.
+    Mavi kanala bakılmaz: sarının mavisi sıfır, sonuçta görünmez; saf sarı zeminde (1,1,0) bütün kutu mürekkep sanılıyordu"""
+    D = 255 - K[..., :2].min(axis=2).astype(np.int16); D[:2] = D[-2:] = 0; D[:, :2] = D[:, -2:] = 0      # kutunun kenar pikselleri yarı boyalı
+    v = np.concatenate([[0], (D.max(axis=0) > 56).astype(np.int8), [0]]); bas, son = np.flatnonzero(np.diff(v) == 1), np.flatnonzero(np.diff(v) == -1); G = []
+    def ekle(r, f, a, b, m):
+        for g in G:
+            if g[1] == f and np.abs(g[0] - r).max() < 0.16: g[2][:, a:b] |= m; return
+        M = np.zeros(D.shape, bool); M[:, a:b] = m; G.append((r, f, M))
+    for a, b in zip(bas, son):
+        q = D[:, a:b]; n = q[q > 56]; H = len(D)
+        if len(n) < 12: continue
+        t = float(np.sort(n)[int(0.9 * (len(n) - 1))]); m = q > max(56, 0.5 * t); r = np.median(K[:, a:b][q > 0.85 * t], axis=0) / 255 * SARI
+        if m[:5].any() or m[-5:].any():
+            L, _ = ndimage.label(m)
+            for i, s in enumerate(ndimage.find_objects(L), 1):
+                f = 1 if s[0].start <= 4 and s[0].stop < 0.3 * H else 2 if s[0].stop >= H - 4 and s[0].start > 0.86 * H else 0
+                if f: ekle(r, f, a, b, L == i); m &= L != i
+        if m.any(): ekle(r, 0, a, b, m)
+    return G
+
+
+_KAY = {}
+def _kaynak(deck):
+    """(kalemsiz slayt PDF'i, kalem katmanı ya da None); sayfaya eklenmiş el yazısı/kalem notları da görünsün"""
+    if deck not in _KAY:
+        kl = slss.kalem(deck); src = os.path.join(slss.SLIDES, deck + ".pdf"); src = pikepdf.open(slss.ocr_kaynak(src) if kl else src); kl = pikepdf.open(kl) if kl else None
+        if any(pg.obj.get("/Annots") for pg in src.pages):
+            try: src.generate_appearance_streams(); src.flatten_annotations()
+            except Exception as e: print("not düzleştirme:", e)
+        _KAY[deck] = src, kl
+    return _KAY[deck]
+
+
+def _pis_yol(deck, p): return os.path.join(slss.ROOT, "idx", "pis", deck, "%d.pkl" % p)
+
+
+def _pis_iz(deck, p, isa):
+    import hashlib
+    f = slss.ocr_kaynak(os.path.join(slss.SLIDES, deck + ".pdf")); return hashlib.md5(json.dumps([PIS, PIS_SURUM, os.path.getmtime(f), isa], sort_keys=True).encode()).hexdigest()
+
+
+def pisir(a):
+    """slaytın fosforlu bölümünü karışım modu kullanmadan çizilecek parçalara çevirir ve idx/pis/ içine yazar:
+    sar: sarı kutular, op: altçizgiler, mas: [kutu, en, boy, renk, G4 harf kalıbı, sarı kutunun sırası, tür] (basılı yazı), res: [kutu, en, boy, JPEG] (resmin içindeki yazı: kendi görüntüsüyle)"""
+    import pickle
+    deck, p, isa = a; yol = _pis_yol(deck, p); iz = _pis_iz(deck, p, isa)
+    try:
+        if pickle.load(open(yol, "rb"))["iz"] == iz: return p
+    except Exception: pass
+    pw, ph, _ = slss.words(deck)[p - 1]; src, _ = _kaynak(deck); d = pikepdf.new(); pg = d.add_blank_page(page_size=(pw, ph)); fx, ic = _slayt_form(d, src, p)
+    pg.obj["/Resources"] = Dictionary(XObject=Dictionary(Fx=fx), ExtGState=Dictionary(**{q: Dictionary(Type=Name.ExtGState, BM=Name("/" + b)) for q, b in _GS.items()}))
+    pg.obj["/Contents"] = d.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n%s\n%s" % (pw, ph, ic, isa["on"])).encode())
+    b = io.BytesIO(); d.save(b); import pypdfium2      # sayfa düzeyinde pdfium karışımları poppler ile aynı çiziyor, üç kat hızlı; sonucu okunur.py poppler ile ayrıca denetler
+    I = pypdfium2.PdfDocument(b.getvalue())[0].render(scale=PIS / pw, rev_byteorder=True).to_numpy()[..., :3]
+    k = I.shape[1] / pw; nk = lambda x0, y0, x1, y1: (x0 / k, ph - y1 / k, x1 / k, ph - y0 / k); sar, mas, res = [], [], []; ocr = [b[:4] for b in isa["kut"] if not b[4]]
+    for x0, y0, x1, y1, asil in isa["kut"]:
+        X0, Y0, X1, Y1 = max(0, int(np.ceil(x0 * k))), max(0, int(np.ceil(y0 * k))), min(I.shape[1], int(x1 * k)), min(I.shape[0], int(y1 * k))
+        if X1 - X0 < 12 or Y1 - Y0 < 12: continue
+        K = I[Y0:Y1, X0:X1]
+        if asil:
+            sar.append((x0, ph - y1, x1, ph - y0))
+            for r, f, M in _harf_kalip(K):
+                yy, xx = np.flatnonzero(M.any(axis=1)), np.flatnonzero(M.any(axis=0)); a0, a1, b0, b1 = yy[0], yy[-1] + 1, xx[0], xx[-1] + 1
+                mas.append((nk(X0 + b0, Y0 + a0, X0 + b1, Y0 + a1), int(b1 - b0), int(a1 - a0), tuple(round(float(v), 3) for v in r), _g4(M[a0:a1, b0:b1]), len(sar) - 1, f))
+            continue
+        c = np.ones(K.shape, np.float32) * np.array(SARI, np.float32)      # resim içi yazı: görüntünün kendisi sarıya çarpılır, altçizgi kuyrukların arkasında kalır
+        for u0, v0, u1, v1, *rn in isa["op"]:
+            a0, a1, b0, b1 = max(0, round(v0 * k) - Y0), max(0, round(v1 * k) - Y0), max(0, round(u0 * k) - X0), max(0, round(u1 * k) - X0); c[a0:a1, b0:b1] = rn
+        im = Image.fromarray((K[2:-2, 2:-2] * c[2:-2, 2:-2]).round().astype(np.uint8)); im = im.resize((max(8, round(im.width * 0.42)), max(8, round(im.height * 0.42))), Image.LANCZOS); b = io.BytesIO(); im.save(b, "JPEG", quality=84, subsampling=0, optimize=True)
+        res.append((nk(X0 + 2, Y0 + 2, X1 - 2, Y1 - 2), im.width, im.height, b.getvalue()))
+    op, alt = [], []
+    for c in isa["op"] + isa.get("alt", []):
+        par = [tuple(c[:4])]
+        for b in ocr: par = [y for x in par for y in _cikar(x, b)]
+        (op if c[4:] else alt).extend(((x[0], ph - x[3], x[2], ph - x[1]), tuple(c[4:])) for x in par)
+    os.makedirs(os.path.dirname(yol), exist_ok=True); g = yol + ".%d" % os.getpid(); pickle.dump({"iz": iz, "sar": sar, "op": op, "alt": [b for b, _ in alt], "mas": mas, "res": res}, open(g, "wb")); os.replace(g, yol); return p
 
 
 def _resim_form(dst, deck, p, pw, ph, dpi=300):
-    im = _ham(deck, p, dpi); buf = io.BytesIO()
+    im = _ham(deck, p, dpi, bool(slss.kalem(deck))); buf = io.BytesIO()
     im.save(buf, "JPEG", quality=92, subsampling=0, optimize=True)
     x = dst.make_stream(buf.getvalue()); x.Type = Name.XObject; x.Subtype = Name.Image
     x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = im.width, im.height, 8, Name.DeviceRGB, Name.DCTDecode
@@ -279,45 +613,96 @@ def isaretler(deck, ps):
     """sayfaların işaret komutları; paralel hesaplanır, slayt ya da kod değişene dek idx/isaret/ önbelleğinden gelir"""
     import concurrent.futures as cf
     kl = os.path.join(slss.ROOT, "idx", "isaret"); os.makedirs(kl, exist_ok=True); f = os.path.join(kl, deck + ".json")
-    iz = [int(os.path.getmtime(x)) if os.path.exists(x) else 0 for x in (os.path.join(slss.SLIDES, deck + ".pdf"), __file__, slss.__file__, os.path.join(slss.ROOT, "qb", "ekyazi.json"))]
+    iz = [int(os.path.getmtime(x)) if os.path.exists(x) else 0 for x in (os.path.join(slss.SLIDES, deck + ".pdf"), __file__, slss.__file__, oge.__file__, os.path.join(slss.ROOT, "qb", "ekyazi.json"))]
     try: d = json.load(open(f)); d = d if d.get("iz") == iz else {}
     except Exception: d = {}
-    d.setdefault("iz", iz); eks = [p for p in ps if str(p) not in d]
+    d.setdefault("iz", iz); ks = _kapali(deck); eks = [p for p in ps if str(p) not in d or d.get("kap", {}).get(str(p)) != ks.get(str(p))]
     if eks:
         slss.words(deck); slss.ocr_sayfa(deck); slss.resim_yazi(deck)
         with cf.ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex:
             for p, t in ex.map(_isaret_is, [(deck, p) for p in eks], chunksize=4): d[str(p)] = t
-        json.dump(d, open(f, "w"))
+        d["kap"] = {**d.get("kap", {}), **{str(p): ks[str(p)] for p in eks if str(p) in ks}}; json.dump(d, open(f, "w"))
+    isl = [(deck, p, d[str(p)]) for p in ps if d[str(p)]]
+    if any(not os.path.exists(_pis_yol(deck, p)) or os.path.getmtime(_pis_yol(deck, p)) < max(iz) for _, p, _ in isl) or any(_pis_eski(a) for a in isl):
+        with cf.ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as ex: list(ex.map(pisir, isl, chunksize=2))
     return {p: d[str(p)] for p in ps}
 
 
-def gom(yol, deck, cikti=None, on="SL"):
-    """reportlab PDF'indeki boş SL<p> formlarını gerçek slaytla doldur"""
+def _pis_eski(a):
+    import pickle
+    try: return pickle.load(open(_pis_yol(a[0], a[1]), "rb"))["iz"] != _pis_iz(*a)
+    except Exception: return True
+
+
+def _slayt_form(dst, src, p):
+    """slaytın özgün sayfası form olarak → (form, çizim komutu)"""
+    sp = src.pages[p - 1]; sade(src, sp); mb = [float(v) for v in sp.trimbox]
+    return dst.copy_foreign(sp.as_form_xobject()), "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
+
+
+def slayt_kur(dst, src, kl, deck, p, isa, agir=False):
+    """tek slayt → (içerik, kaynaklar, en, boy, resme mi çevrildi): altta kalemsiz slayt, üstünde fosfor + altçizgi + harf kalıbı (pisir), en üstte el yazısı notlar"""
+    pw, ph, _ = slss.words(deck)[p - 1]; fx, ic = _resim_form(dst, deck, p, pw, ph) if agir else _slayt_form(dst, src, p)
+    def kat(ic, **xo):
+        x = dst.make_stream(ic.encode()); x.Type = Name.XObject; x.Subtype = Name.Form; x.BBox = Array([0, 0, pw, ph]); x.Resources = Dictionary(XObject=Dictionary(**xo)); return x
+    yal = alt = kat("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic, Fx=fx); xo = {}; ust = ""       # Yx = yalın slayt (beyaz tahtanın orta panosu da bunu kullanır)
+    if kl and kl.pages[p - 1].obj.Contents.read_bytes().strip():       # notlar ayrı katman: sarının altında kırmızı kalem yeşile dönüyordu
+        mb = [float(v) for v in kl.pages[p - 1].trimbox]; iz = kat("q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1]), Fx=dst.copy_foreign(kl.pages[p - 1].as_form_xobject()))
+        yal = kat("/Ax Do\n/Ix Do", Ax=alt, Ix=iz); xo = dict(Ax=alt, Ix=iz); ust = "\n/Ix Do"
+    fos = ""
+    if isa:
+        import pickle
+        q = pickle.load(open(_pis_yol(deck, p), "rb")); re_ = lambda b: "%.3f %.3f %.3f %.3f re f" % (b[0], b[1], b[2] - b[0], b[3] - b[1]); L = ["q", "%.3f %.3f %.3f rg" % SARI] + [re_(b) for b in q["sar"] + q.get("alt", [])] + ["%.3f %.3f %.3f rg %s" % (*r, re_(b)) for b, r in q["op"]]
+        yer = lambda b, ad: "q %.4f 0 0 %.4f %.4f %.4f cm /%s Do Q" % (b[2] - b[0], b[3] - b[1], b[0], b[1], ad)
+        for n, (b, en, boy, r, veri, *_) in enumerate(q["mas"]):
+            x = dst.make_stream(veri); x.Type = Name.XObject; x.Subtype = Name.Image; x.Width, x.Height, x.BitsPerComponent, x.ImageMask, x.Filter = en, boy, 1, True, Name.CCITTFaxDecode
+            x.DecodeParms = Dictionary(K=-1, Columns=en, Rows=boy); x.Decode = Array([0, 1]); xo["M%d" % n] = x; L.append("%.3f %.3f %.3f rg %s" % (*r, yer(b, "M%d" % n)))
+        for n, (b, en, boy, veri) in enumerate(q["res"]):
+            x = dst.make_stream(veri); x.Type = Name.XObject; x.Subtype = Name.Image; x.Width, x.Height, x.BitsPerComponent, x.ColorSpace, x.Filter = en, boy, 8, Name.DeviceRGB, Name.DCTDecode
+            xo["R%d" % n] = x; L.append(yer(b, "R%d" % n))
+        fos = "\n".join(L + ["Q"])
+    return (("/Ax Do\n" if ust else "/Yx Do\n") + fos + ust).encode(), Dictionary(XObject=Dictionary(Yx=yal, **xo)), pw, ph, agir
+
+
+def serit_kur(sl, deck, p, a0, t, a1, b, isa):
+    """bölünmüş cümlenin tek satırı (slayt noktası, üst-sol köken) → (içerik, kaynaklar): yalnız o satırın sarısı, altçizgisi, harfleri; komşu satırın kuyruğu ve çizgisi yok.
+    Satır fosfor almadıysa slaytın kendisi kırpılır. sl: slaytın dolu formu (resimleri ortak kullanılır)"""
+    import pickle
+    ph = slss.words(deck)[p - 1][1]; y0, y1 = ph - b, ph - t; kay = "q 1 0 0 1 %.3f %.3f cm" % (-a0, -y0); q = pickle.load(open(_pis_yol(deck, p), "rb")) if isa else {"sar": [], "res": []}
+    ic = lambda B: min(B[3], y1) - max(B[1], y0) > 0.5 * min(B[3] - B[1], y1 - y0) and min(B[2], a1) - max(B[0], a0) > 0.05
+    kut = {i: B for i, B in enumerate(q["sar"]) if ic(B)}; res = [(j, r[0]) for j, r in enumerate(q["res"]) if ic(r[0])]; X = np.zeros(400, bool)
+    for B in [*kut.values(), *(r for _, r in res)]: X[int(max(0, (B[0] - a0) / (a1 - a0) * 400)):int(np.ceil(min(400, (B[2] - a0) / (a1 - a0) * 400)))] = True
+    if X.mean() < 0.9: return (kay + " /S Do Q").encode(), Dictionary(XObject=Dictionary(S=sl))
+    r4 = lambda u0, v0, u1, v1: "%.3f %.3f %.3f %.3f re f" % (u0, v0, u1 - u0, v1 - v0); L = [kay, "%.3f %.3f %.3f rg" % SARI] + [r4(max(B[0], a0), B[1], min(B[2], a1), B[3]) for B in kut.values()]; xo = {}; hh = y1 - y0
+    al = min([B[1] for B in [*kut.values(), *(r for _, r in res)]])
+    for B in q.get("alt", []):
+        if abs(B[3] - (B[3] - B[1]) / 2.9 - al) < 0.3 * hh and min(B[2], a1) - max(B[0], a0) > 0.05: L.append(r4(max(B[0], a0), B[1], min(B[2], a1), B[3]))
+    for B, r in q["op"]:
+        if abs((B[1] + B[3]) / 2 - al) < 0.3 * hh and min(B[2], a1) - max(B[0], a0) > 0.05: L.append("%.3f %.3f %.3f rg %s" % (*r, r4(max(B[0], a0), B[1], min(B[2], a1), B[3])))
+    im = sl.Resources.XObject; yer = lambda B, ad: "q %.4f 0 0 %.4f %.4f %.4f cm /%s Do Q" % (B[2] - B[0], B[3] - B[1], B[0], B[1], ad)
+    for n, (B, _, _, r, _, i, f) in enumerate(q["mas"]):
+        kendi = f == 0 and i in kut; kuyruk = f == 1 and i not in kut and abs(q["sar"][i][3] - al) < 0.3 * hh      # satırın kendi kuyruğu alttaki kutunun kalıbında
+        if (kendi or kuyruk) and min(B[2], a1) - max(B[0], a0) > 0.05: ad = "M%d" % n; xo[ad] = im["/" + ad]; L.append("%.3f %.3f %.3f rg %s" % (*r, yer(B, ad)))
+    for j, B in res: ad = "R%d" % j; xo[ad] = im["/" + ad]; L.append(yer(B, ad))
+    return "\n".join(L + ["Q"]).encode(), Dictionary(XObject=Dictionary(**xo))
+
+
+def gom(yol, deck, cikti=None, on="SL", serit=()):
+    """reportlab PDF'indeki boş SL<p> formlarını gerçek slaytla, SC<n> formlarını tek satırlık cümle kesitiyle doldur"""
     dst = pikepdf.open(yol, allow_overwriting_input=True)
-    src = pikepdf.open(os.path.join(slss.SLIDES, deck + ".pdf"))
-    if any(pg.obj.get("/Annots") for pg in src.pages):   # sayfaya eklenmiş el yazısı/kalem notları da görünsün
-        try: src.generate_appearance_streams(); src.flatten_annotations()
-        except Exception as e: print("not düzleştirme:", e)
-    form = {}
+    src, kl = _kaynak(deck); form = {}; sc = {}
     for pg in dst.pages:
         for ad, ob in (pg.obj.get("/Resources", Dictionary()).get("/XObject", Dictionary()) or {}).items():
             if ad.startswith("/FormXob." + on): form[int(ad.split(on)[-1])] = ob
+            elif ad.startswith("/FormXob.SC"): sc[int(ad.split("SC")[-1])] = ob
+    for p in {serit[n][0] for n in sc} - set(form):      # kitaba girmeyen (kopya) slayttan kesit
+        x = dst.make_stream(b""); x.Type = Name.XObject; x.Subtype = Name.Form; form[p] = x
     sn = sureler(deck); agir = []; isa = isaretler(deck, sorted(form))
     for p, ob in sorted(form.items()):
-        pw, ph, _ = slss.words(deck)[p - 1]; sp = src.pages[p - 1]
-        if sn[p - 1] > AGIR:
-            fx, ic = _resim_form(dst, deck, p, pw, ph); agir.append(p)
-        else:
-            sade(src, sp); mb = [float(v) for v in sp.trimbox]
-            fx = dst.copy_foreign(sp.as_form_xobject())
-            ic = "q 1 0 0 1 %.3f %.3f cm /Fx Do Q" % (-mb[0], -mb[1])
-        yal = dst.make_stream(("q 1 1 1 rg 0 0 %.3f %.3f re f Q\n" % (pw, ph) + ic).encode())       # yalın slayt (beyaz tahtanın orta panosu da bunu kullanır)
-        yal.Type = Name.XObject; yal.Subtype = Name.Form; yal.BBox = Array([0, 0, pw, ph]); yal.Resources = Dictionary(XObject=Dictionary(Fx=fx))
-        ob.write(("/Yx Do\n" + isa[p]).encode())
-        ob["/BBox"] = Array([0, 0, pw, ph])
-        ob["/Resources"] = Dictionary(XObject=Dictionary(Yx=yal), ExtGState=Dictionary(
-            GSb=Dictionary(Type=Name.ExtGState, BM=Name.ColorBurn), GSd=Dictionary(Type=Name.ExtGState, BM=Name.ColorDodge), GSf=Dictionary(Type=Name.ExtGState, BM=Name.Difference), GSm=Dictionary(Type=Name.ExtGState, BM=Name.Multiply),
-            GSn=Dictionary(Type=Name.ExtGState, BM=Name.Normal)))
+        ic, ky, pw, ph, ag = slayt_kur(dst, src, kl, deck, p, isa[p], sn[p - 1] > AGIR); agir += [p] if ag else []
+        ob.write(ic); ob["/BBox"] = Array([0, 0, pw, ph]); ob["/Resources"] = ky
+    for n, ob in sorted(sc.items()):
+        p, a0, t, a1, b = serit[n]; ic, ky = serit_kur(form[p], deck, p, a0, t, a1, b, isa[p]); ob.write(ic); ob["/BBox"] = Array([0, 0, a1 - a0, b - t]); ob["/Resources"] = ky
     dst.save(cikti or yol, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
     return len(form), agir
 

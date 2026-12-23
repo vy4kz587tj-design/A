@@ -23,6 +23,16 @@ def taze(onbellek, deck):
     src = os.path.join(SLIDES, deck + ".pdf")
     return os.path.exists(onbellek) and (not os.path.exists(src) or os.path.getmtime(onbellek) >= os.path.getmtime(src))
 
+def kalem(deck):
+    """yalnız kalem izlerini taşıyan dosya (fosforsil.py) ya da None"""
+    k, s = (os.path.join(SLIDES, a, deck + ".pdf") for a in ("_kalem", "")); return k if os.path.exists(k) and os.path.getmtime(k) >= os.path.getmtime(s) else None
+
+
+def ocr_kaynak(src):
+    """OCR'ın okuyacağı dosya: kalem izleri çıkarılmış kopya varsa o (fosforsil.py), yoksa slaytın kendisi"""
+    k = os.path.join(SLIDES, "_kalemsiz", os.path.basename(src)); return k if os.path.exists(k) and os.path.getmtime(k) >= os.path.getmtime(src) else src
+
+
 _mem = {}
 def words(deck):
     """deck -> [ (pw, ph, [word dicts]) per page ]  (OCR'lu desteler için tesseract tsv)"""
@@ -72,7 +82,7 @@ def _oku_kelime(src, key):
     out = [list(p) for p in katman(src)]
     bos = {i for i, p in enumerate(out, 1) if len(p[2]) < 8}
     if len(bos) == len(out):                           # hiçbir sayfanın yazı katmanı yok -> tüm deste OCR
-        out = _ocr(src, out)
+        out = _ocr(ocr_kaynak(src), out)
     else:                                              # karışık deste: yalnız yazı katmanı olmayan sayfaları OCR'la
         try:                                           # (katmanı olan sayfa OCR'lanmaz: OCR metni daima daha bozuk)
             import pdf_inspector
@@ -80,7 +90,7 @@ def _oku_kelime(src, key):
         except Exception:
             need = set()
         only = bos | {i for i in need if i in bos}
-        if only: out = _ocr(src, out, only)
+        if only: out = _ocr(ocr_kaynak(src), out, only)
     json.dump(out, open(key, "w"), ensure_ascii=False)
     return out
 
@@ -202,7 +212,7 @@ def resim_yazi(deck):
         from concurrent.futures import ProcessPoolExecutor
         d = {}
         with ProcessPoolExecutor(4) as ex:
-            for i, w in ex.map(_resim_ocr, [(src, i, p[0], p[1], [] if i in oc else p[2], i in oc) for i, p in enumerate(words(deck), 1)]):
+            for i, w in ex.map(_resim_ocr, [(ocr_kaynak(src), i, p[0], p[1], [] if i in oc else p[2], i in oc) for i, p in enumerate(words(deck), 1)]):
                 if w: d[str(i)] = w
         json.dump({**d, "_v": RSUR}, open(f, "w", encoding="utf-8"), ensure_ascii=False)
     out = {}
@@ -379,89 +389,6 @@ def _topic(segs, boxes):
 UCOL4 = [(220, 20, 20), (20, 20, 20), (12, 25, 110), (140, 10, 35), (0, 135, 45)]  # özne kırmızı, vurgu siyah, yüklem lacivert, tümleç bordo, nesne yeşil
 SLF = os.path.join(ROOT, "img", "slfull"); os.makedirs(SLF, exist_ok=True)
 
-_ZA = None; _ZC = {}
-def _za(w):
-    """zeyrek çözümlemesi (önbellekli): (tür, durum ekleri, kök)"""
-    global _ZA
-    if _ZA is None:
-        import logging, zeyrek; logging.disable(logging.WARNING); _ZA = zeyrek.MorphAnalyzer()
-    k = w.replace("I", "ı").replace("İ", "i").lower().strip(".,;:!?()[]\"'“”‘’…*•-–—/")
-    if k in _ZC: return _ZC[k]
-    r = ("", "", k)
-    try:
-        an = _ZA.analyze(k)
-        if an and an[0]:
-            f = an[0][0].formatted; pos = re.findall(r"\[[^:]+:([A-Za-z]+)", f); last = f.split("→")[-1]
-            r = (last.split(":")[1].split("+")[0] if ":" in last else (pos[0] if pos else ""), last, an[0][0].lemma)
-    except Exception: pass
-    _ZC[k] = r; return r
-
-CASE_T = (":Dat", ":Loc", ":Abl", ":Ins")
-POSTP = {"ile", "için", "gibi", "kadar", "göre", "rağmen", "sonra", "önce", "ait", "dolayı", "beraber", "birlikte", "karşı", "doğru", "değin", "boyunca"}
-AUXL = {"değil", "olmak", "etmek", "yapmak", "eylemek", "kılmak"}
-CONV = (":While", ":ByDoingSo", ":AfterDoingSo", ":When", ":SinceDoingSo", ":AsIf", ":WithoutHavingDoneSo", ":Adamantly")
-VERBISH = ("dır", "dir", "dur", "dür", "tır", "tir", "tur", "tür", "dırlar", "dirler")
-
-def _roles_gram(ws):
-    """dilbilgisi altçizgisi: kelime -> renk (0 özne, 1 vurgu, 2 yüklem, 3 tümleç, 4 nesne).
-    Yan cümleler . ; : ? ! ve madde işaretinde ayrılır; öbek baş kelimesinin durum ekine göre rol;
-    yüklemden hemen önceki öğe = sesli okumada vurgu (siyah)."""
-    seq = [w for w in sorted(ws, key=lambda w: (round(w["bottom"] / max(1.0, 0.6 * (w["bottom"] - w["top"]))), w["x0"]))
-           if w["text"].strip(".,;:!?()•-–—▪►▶ ")]
-    sizes = sorted(w["bottom"] - w["top"] for w in seq); body = sizes[len(sizes) // 2] if sizes else 10
-    out = {}; cl = []
-    def flush(cl):
-        if not cl: return
-        t_last = cl[-1]["text"].rstrip()
-        big = sum(w["bottom"] - w["top"] for w in cl) / len(cl) > 1.25 * body
-        if big or (t_last.endswith(":") and len(cl) <= 4) or len(cl) <= 2:
-            for w in cl: out[id(w)] = 0
-            return
-        A = [_za(w["text"]) for w in cl]
-        # yüklem: son kelime (+ yardımcı fiil / değil ise önceki kelime)
-        n = len(cl); yk = [n - 1]
-        if A[-1][2] in AUXL or cl[-1]["text"].lower().strip(".,;:!?") in ("değil", "değildir", "olur", "eder", "olabilir", "edilir"):
-            if n >= 2: yk = [n - 2, n - 1]
-        # öbekler (yüklemden öncesi)
-        ph, cur = [], []; dep = 0
-        for i in range(min(yk)):
-            cur.append(i); w = cl[i]["text"]; a = A[i]
-            dep += w.count("(") - w.count(")")
-            if dep > 0: continue  # parantez içi öbeği bölme
-            nxt = A[i + 1][1] if i + 1 < len(cl) else ""
-            ile_conj = A[i][2] == "ile" and ":Gen" in nxt
-            end = ((any(c in a[1] for c in CASE_T + (":Acc",)) or a[0] == "Postp" or (A[i][2] in POSTP and not ile_conj)
-                    or any(z in a[1] for z in CONV) or a[1] == "Adv" or w.rstrip().endswith(","))
-                   and ":Gen" not in a[1] and "(" not in (cl[i + 1]["text"][:1] if i + 1 < len(cl) else ""))
-            if end: ph.append(cur); cur = []
-        if cur: ph.append(cur)
-        roles = []
-        for k, P in enumerate(ph):
-            h = A[P[-1]][1]; hw = A[P[-1]][2]
-            if ":Acc" in h: r = 4
-            elif any(c in h for c in CASE_T + CONV) or h == "Adv" or A[P[-1]][0] == "Postp" or hw in POSTP: r = 3
-            elif k == 0: r = 0
-            else: r = 4 if k == len(ph) - 1 else 0
-            roles.append(r)
-        if ph and len(ph) >= 1 and not (len(ph) == 1 and roles[0] == 0): roles[-1] = 1  # vurgu: yüklemden önceki öğe
-        for P, r in zip(ph, roles):
-            for i in P: out[id(cl[i])] = r
-        for i in yk: out[id(cl[i])] = 2
-        for i, w in enumerate(cl):  # sayı+birim siyah vurgu
-            if re.search(r"\d", w["text"]) and i not in yk: out[id(w)] = 1
-    prev = None
-    for w in seq:
-        t = w["text"].strip()
-        newline = prev is not None and w["top"] > prev["bottom"] - 0.2 * (prev["bottom"] - prev["top"])
-        bullet = t[:1] in "•▪►▶➢✓-–" or re.match(r"^[a-eA-E1-9][\.\)]$", t)
-        if cl and (bullet or (newline and t[:1].isupper() and not prev["text"].rstrip().endswith((",", "ve", "ile")))):
-            flush(cl); cl = []
-        if bullet and len(t) <= 2: prev = w; continue
-        cl.append(w); prev = w
-        if t.endswith((".", ";", ":", "?", "!", "…")): flush(cl); cl = []
-    flush(cl)
-    return out
-
 def _line4(d, ws, s, keep=None, ince=False):
     """prototip altçizgi: satırda kırmızı/siyah/lacivert/bordo sırayla, kalın; renkler kelime sınırında
     BİTİŞİK → satır başına kopuksuz tek çizgi (kullanıcı: "alt çizerken birleştirme yapılsın")"""
@@ -474,7 +401,8 @@ def _line4(d, ws, s, keep=None, ince=False):
         # görsel satır = alt kenarı yakın kelimeler (sabit 4 pt kovası bir satırı ikiye bölüp çizgiyi kırıyordu)
         if rows and w["bottom"] - rows[-1][0]["bottom"] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
         else: rows.append([w])
-    R = _roles_gram([w for g in rows for w in g]); par = {id(w): i for i, g in enumerate(_parcalar(ws)) for w in g}
+    import oge
+    R = oge.ogeler(ws); par = {id(w): i for i, g in enumerate(_parcalar(ws)) for w in g}
     tum = []
     for sat in rows:
         sat.sort(key=lambda w: w["x0"]); kume = [[sat[0]]]
@@ -485,7 +413,10 @@ def _line4(d, ws, s, keep=None, ince=False):
         tum.append(kume)
     for si, kume in enumerate(tum):
         for g in kume:
-            r = [R.get(id(w), 1) for w in g]; h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h)); alt = sorted(w["bottom"] for w in g)
+            r = [R.get(id(w), 1) for w in g]; hrf = [any(c.isalnum() for c in w["text"]) for w in g]
+            for i in range(len(g)):      # tek başına duran işaret (=, →, ~) kendi rengini taşımaz: öncekinin, satır başındaysa sonraki kelimenin çizgisi sürer
+                if not hrf[i]: r[i] = r[i - 1] if i else next((q for q, v in zip(r, hrf) if v), r[0])
+            h = max(w["bottom"] - w["top"] for w in g) * s; wd = max(4, int(0.15 * h)); alt = sorted(w["bottom"] for w in g)
             if ince: h = sorted(w["bottom"] - w["top"] for w in g)[len(g) // 2] * s; wd = max(4, int(0.09 * h)); alt = alt[:len(alt) // 2 + 1]      # OCR kutuları oynak: ortanca alt kenar, ince çizgi
             y = alt[-1] * s + wd / 2; parca, i = [], 0
             sik = [w["top"] + 0.14 * boy(w) for k2 in tum[si + 1:si + 3] for g2 in k2 for w in g2 if any(c.isalnum() for c in w["text"]) and w["x0"] < g[-1]["x1"] and w["x1"] > g[0]["x0"] and w["top"] > g[0]["top"] + 0.4 * boy(g[0])]
@@ -536,17 +467,17 @@ def _tk(s):
 
 def _rows(ws):
     """kelimeler -> satırlar; üst/alt simge (10³, Ca²⁺) yanındaki büyük kelimenin satırına girer"""
-    alt = {id(w): w["bottom"] for w in ws}
+    alt = {id(w): w["bottom"] for w in ws}; boy = {id(w): w["bottom"] - w["top"] for w in ws}      # simgenin eşiği yanındaki büyük kelimenin boyu: kendi boyuyla satırı ikiye bölüyordu ("Böylece Ca | ²⁺'nin geri alımı")
     for w in ws:
         hw = w["bottom"] - w["top"]
         if len(w["text"].strip()) > 4: continue
         for p in ws:
             H = p["bottom"] - p["top"]
             if hw < 0.76 * H and -0.15 * H <= w["x0"] - p["x1"] <= 0.3 * H and min(w["bottom"], p["bottom"]) - max(w["top"], p["top"]) > 0.5 * hw:
-                alt[id(w)] = p["bottom"]; break
+                alt[id(w)] = p["bottom"]; boy[id(w)] = H; break
     rows = []
     for w in sorted(ws, key=lambda w: alt[id(w)]):
-        if rows and alt[id(w)] - alt[id(rows[-1][0])] < 0.35 * (w["bottom"] - w["top"]): rows[-1].append(w)
+        if rows and alt[id(w)] - alt[id(rows[-1][0])] < 0.35 * boy[id(w)]: rows[-1].append(w)
         else: rows.append([w])
     for g in rows: g.sort(key=lambda w: w["x0"])
     return rows
@@ -766,6 +697,17 @@ def _cerceve(rows, pw, ph):
     return (max(1, min(b[0] for b in boxes) - 0.15 * lh), max(1, min(b[1] for b in boxes) - 0.12 * lh),
             min(pw - 1, max(b[2] for b in boxes) + 0.15 * lh), min(ph - 1, max(b[3] for b in boxes) + 0.25 * lh)), rows, lh
 
+def _kenar(c, ws, pw):
+    """çerçevenin yan kenarı bir kelimenin üstünden geçmesin: kesilen kelimeyi içine alana dek yana büyür"""
+    (x0, y0, x1, y1), rows, lh = c
+    for _ in range(4):
+        k = [w for w in ws if y0 < (w["top"] + w["bottom"]) / 2 < y1 and not _madde(w["text"]) and w["bottom"] - w["top"] < 2 * lh]
+        sol = [w["x0"] for w in k if w["x0"] < x0 - 0.05 * lh and w["x1"] > x0 + 0.05 * lh]; sag = [w["x1"] for w in k if w["x0"] < x1 - 0.05 * lh and w["x1"] > x1 + 0.05 * lh]
+        if not sol and not sag: break
+        if sol: x0 = max(1, min(sol) - 0.15 * lh)
+        if sag: x1 = min(pw - 1, max(sag) + 0.15 * lh)
+    return (x0, y0, x1, y1), rows, lh
+
 def metin_kutu(ws, t, pw, ph):
     """slayttaki 't' ifadesinin kutusu (pt); ifade tek satırda geçer"""
     sc, w = match(ws, t)
@@ -776,12 +718,49 @@ def sayfa_no(w, pw, ph):
     """slaytın köşesindeki sayfa numarası mı?"""
     return w["text"].strip().isdigit() and (w["x0"] > 0.8 * pw or w["top"] > 0.9 * ph) and (w["top"] < 0.25 * ph or w["top"] > 0.85 * ph)
 
+OLUMSUZ = re.compile(r"degil|yanlis|yoktur|olamaz|beklenmez|disinda|haric|bulunmaz|gorulmez|icermez|olusturmaz|hangisi .*m[ae]z\b")
+
+def _tamamla(ws, ch, ans, stem=""):
+    """cevabın sayıları ya da terimlerinin yarısı çerçevenin dışında kalıyorsa çerçeve cevabı bütünüyle gösterene dek büyür:
+    önce aynı satırdaki hücreler ve cümleler, sonra aynı sütundaki komşu cümleler (en çok 7 satır)"""
+    sy = lambda t: {n.replace(",", ".") for n in re.findall(r"(?<![^\W\d_])\d+(?:[.,]\d+)?(?![^\W\d_])", t)}
+    met = lambda L: " ".join(w["text"] for w in L); ka = set() if OLUMSUZ.search(fold(stem)) else _tk(ans); san = sy(ans)
+    def kap(L): t = met(L); return {("s", n) for n in san & sy(t)} | {("k", k) for k in ka & _tk(t)}
+    eksik = lambda h: any(a == "s" for a, _ in h) or (ka and sum(a == "k" for a, _ in h) >= 0.5 * len(ka))
+    var = kap(ch); ist = kap(ws) - var
+    if not eksik(ist): return ch
+    lh = sorted(w["bottom"] - w["top"] for w in ch)[len(ch) // 2]; S = [[w for w in s if not _madde(w["text"])] for s in _sentences(ws)]; S = [s for s in S if s]; ids = {id(w) for w in ch}
+    R = [(min(w["top"] for w in g), max(w["bottom"] for w in g)) for g in _rows(ch)]; ayni = lambda w: any(a <= (w["top"] + w["bottom"]) / 2 <= b for a, b in R)
+    yan = [w for s in S if any(ayni(w) for w in s) and not any(id(w) in ids for w in s) and kap(s) - var and len(_rows(s)) <= 4 for w in s]      # tablo hücresi ya da aynı satırda başlayan cümle
+    if yan:
+        x0, x1 = min(w["x0"] for w in ch + yan), max(w["x1"] for w in ch + yan); yi = {id(w) for w in yan}
+        ch = ch + yan + [w for w in ws if id(w) not in ids | yi and ayni(w) and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and not _madde(w["text"])]; ids = {id(w) for w in ch}
+    ist -= kap(ch); ix = [i for i, s in enumerate(S) if any(id(w) in ids for w in s)]
+    if not eksik(ist) or not ix: return ch
+    x0, x1, n0 = min(w["x0"] for w in ch), max(w["x1"] for w in ch), len(_rows(ch)); en = (0, ch, ix[0], ix[-1])
+    for a in range(ix[0], max(-1, ix[0] - 4), -1):
+        for b in range(ix[-1], min(len(S), ix[-1] + 7)):
+            ek = [i for i in range(a, b + 1) if i not in ix]
+            if not ek: continue
+            if any(min(x1, max(w["x1"] for w in S[i])) <= max(x0, min(w["x0"] for w in S[i])) for i in ek): break      # başka sütun
+            P = ch + [w for i in ek for w in S[i]]; r = sorted((min(w["top"] for w in g), max(w["bottom"] for w in g)) for g in _rows(P))
+            if len(r) > 7 or any(q[0] - p[1] > 1.5 * lh for p, q in zip(r, r[1:])): break
+            puan = sum(3 if h[0] == "s" else 1 for h in kap(P) & ist) - 0.35 * (len(r) - n0)
+            if puan > en[0]: en = (puan, P, a, b)
+    P = en[1]
+    if len(_rows(P)) > 5:      # uzun çerçevede cevaba katkısı olmayan baştaki cümle atılır
+        for i in range(en[2], en[3]):
+            si = {id(w) for w in S[i]}; K = [w for w in P if id(w) not in si]
+            if not K or kap(K) != kap(P) or _tk(met(S[i])) & _tk(stem) or min(w["top"] for w in K) < max(w["bottom"] for w in S[i]) - 0.4 * lh: break      # başlığı ya da tablo satırının ilk hücresini atma
+            P = K
+    return P
+
 def yer_satir(deck, p, hl, ans="", stem=""):
     """cevabın slayttaki yeri: (sayfa, (çerçeve x0,y0,x1,y1) | None, çerçevedeki satırlar [[kelime]], satır yüksekliği, pw, ph); pt, üst-sol köken"""
     pages = [(a, b, [w for w in ws if not sayfa_no(w, a, b)]) for a, b, ws in words(deck)]
     if hl[:1] == "-" and (hl == "-" or hl[1] == "@"): return p, None, [], 0, pages[p - 1][0], pages[p - 1][1]      # şekil sorusu: slaytın tamamı ya da "-@" bölgesi
     pw, ph, ws = pages[p - 1]; rows = _aralik(ws, hl) if "…" in hl else []
-    if rows: return (p, *_cerceve(rows, pw, ph), pw, ph)
+    if rows: return (p, *_kenar(_cerceve(rows, pw, ph), ws, pw), pw, ph)
     sc, q = locate(deck, p, hl) if hl else (0, p)
     if sc < 0.6: q = p
     ch = _anchor(pages[q - 1][2], hl if sc >= 0.6 else "", ans, stem)
@@ -797,7 +776,8 @@ def yer_satir(deck, p, hl, ans="", stem=""):
         sc_ = [len(_tk(" ".join(w["text"] for w in g)) & want) for g in rows]
         if max(sc_) > 0:
             ix = [i for i, v in enumerate(sc_) if v > 0]; rows = rows[ix[0]:ix[-1] + 1]
-    return (q, *_cerceve(rows, pw, ph), pw, ph)
+    if ans and hl: rows = _rows(_tamamla(ws, [w for g in rows for w in g], ans, stem))
+    return (q, *_kenar(_cerceve(rows, pw, ph), ws, pw), pw, ph)
 
 def yer(deck, p, hl, ans="", stem=""):
     """(sayfa, çerçeve | None, (ok kuyruk, uç) | "oluk" | None, pw, ph)"""
