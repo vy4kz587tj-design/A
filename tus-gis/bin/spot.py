@@ -9,13 +9,14 @@ from reportlab.pdfgen import canvas as rcanvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 import proto as P
-from tus import draw, tw
+from tus import draw, tw, CMAP, FALL
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FNT = os.path.join(KOK, "bin", "font")
 LS = "/usr/share/fonts/truetype/liberation/"
 pdfmetrics.registerFont(TTFont("EL", os.path.join(FNT, "Shantell-SemiBold.ttf")))
 pdfmetrics.registerFont(TTFont("ELB", os.path.join(FNT, "Shantell-SemiBold.ttf")))
+for _f in ("EL", "ELB"): CMAP[_f] = set(pdfmetrics.getFont(_f).face.charToGlyph); FALL[_f] = "DJB"      # α, β, Δ, ⁺ el yazısı fontunda yok: boş kutu çıkıyordu
 pdfmetrics.registerFont(TTFont("LSR", LS + "LiberationSans-Regular.ttf"))
 pdfmetrics.registerFont(TTFont("LSB", LS + "LiberationSans-Bold.ttf"))
 
@@ -82,7 +83,7 @@ def sar(s, font, punto, gen):
     cik, satir = [], ""
     for w in s.split():
         t = (satir + " " + w).strip()
-        if pdfmetrics.stringWidth(t, font, punto) <= gen or not satir:
+        if tw(t, font, punto) <= gen or not satir:
             satir = t
         else:
             cik.append(satir); satir = w
@@ -96,7 +97,7 @@ def basligi_sigdir(bas, w, en=3):
     T = w * 0.150
     while T > w * 0.075:
         ln = sar(bas, "ELB", T, w - 18)
-        if len(ln) <= en and all(pdfmetrics.stringWidth(l, "ELB", T) <= w - 18 for l in ln):
+        if len(ln) <= en and all(tw(l, "ELB", T) <= w - 18 for l in ln):
             return T, len(ln)
         T *= 0.93
     return T, len(sar(bas, "ELB", T, w - 18))
@@ -107,8 +108,19 @@ def olcu(bas, md, w):
     MB = w * 0.052; SM = MB * 1.30; T, _ = basligi_sigdir(baslik_duzelt(bas), w)
     bl = sar(baslik_duzelt(bas), "ELB", T, w - 16)
     kutu = sar(md[0], "EL", MB, w - 34) if md else []; liste = [sar(m, "EL", MB, w - w * 0.20) for m in md[1:]]
-    h = T * 0.98 + (len(bl) - 1) * T * 0.92 + MB * 1.5 + (len(kutu) * SM + MB * 0.9) + MB * 0.9 + sum(len(l) * SM + SM * 0.18 for l in liste) + 8
+    h = T * 0.98 + (len(bl) - 1) * T * 0.92 + MB * 1.5 + (len(kutu) * SM + MB * 1.8 if kutu else MB * 0.4) + sum(len(l) * SM + SM * 0.18 for l in liste) + 8
     return MB, SM, T, bl, kutu, liste, h
+
+
+def bol(bas, md, p, w, en):
+    """sayfadan uzun kart (alt satırları sayfanın dışında kalıyordu) dengeli iki karta ayrılır; devam kartı kutusuzdur (ilk madde boş)"""
+    if olcu(bas, md, w)[-1] <= en or len(md) < 3: return [(bas, md, p)]
+    dv = bas if bas.endswith("(devam)") else bas + " (devam)"
+    k = min(range(2, len(md)), key=lambda k: max(olcu(bas, md[:k], w)[-1], olcu(dv, [""] + md[k:], w)[-1]))
+    return bol(bas, md[:k], p, w, en) + bol(dv, [""] + md[k:], p, w, en)
+
+
+def orta(c, x, y, s, f, p): draw(c, x - tw(s, f, p) / 2, y, s, f, p)
 
 
 def kart_ciz(c, x, y, w, bas, md, p):
@@ -120,16 +132,17 @@ def kart_ciz(c, x, y, w, bas, md, p):
     while gy < y + h - 2: c.line(x + 2, gy, x + w - 2, gy); gy += adim
     gx = x + adim
     while gx < x + w - 2: c.line(gx, y + 2, gx, y + h - 2); gx += adim
-    ty = y + h - T * 0.98; c.setFont("ELB", T); c.setFillColorRGB(*KIRMIZI)
-    for ln in bl: c.drawCentredString(x + w / 2, ty, ln); ty -= T * 0.92
+    ty = y + h - T * 0.98; c.setFillColorRGB(*KIRMIZI)
+    for ln in bl: orta(c, x + w / 2, ty, ln, "ELB", T); ty -= T * 0.92
     ty += T * 0.92 - MB * 1.5; kh = len(kutu) * SM + MB * 0.5
-    c.setStrokeColorRGB(*MOR); c.setLineWidth(1.6); c.setFillColorRGB(1, 0.975, 0.99); c.rect(x + 9, ty - kh + MB * 0.55, w - 18, kh, fill=1, stroke=1)
-    c.setFillColorRGB(*PEMBE); c.setFont("EL", MB); yy = ty - MB * 0.45
-    for ln in kutu: c.drawCentredString(x + w / 2, yy, ln); yy -= SM
+    if not kutu: kh = -MB * 0.35
+    else: c.setStrokeColorRGB(*MOR); c.setLineWidth(1.6); c.setFillColorRGB(1, 0.975, 0.99); c.rect(x + 9, ty - kh + MB * 0.55, w - 18, kh, fill=1, stroke=1)
+    c.setFillColorRGB(*PEMBE); yy = ty - MB * 0.45
+    for ln in kutu: orta(c, x + w / 2, yy, ln, "EL", MB); yy -= SM
     ty = ty - kh - MB * 0.75; c.setFillColorRGB(*MAVI)
     for l in liste:
-        c.setFont("EL", MB * 1.25); c.drawString(x + w * 0.055, ty, "•"); c.setFont("EL", MB)
-        for ln in l: c.drawString(x + w * 0.115, ty, ln); ty -= SM
+        c.setFont("EL", MB * 1.25); c.drawString(x + w * 0.055, ty, "•")
+        for ln in l: draw(c, x + w * 0.115, ty, ln, "EL", MB); ty -= SM
         ty -= SM * 0.18
     c.setFont("LSR", 6.2); c.setFillColorRGB(*GRI); c.drawRightString(x + w - 5, y + 4, f"slayt {p}"); c.restoreState()
 
@@ -204,7 +217,7 @@ def _ciz(deste, yol, oran):
         for j in (0, 1):
             if K and kol[j] - ALT > 90:
                 kol[j] = kod_kart(c, M + j * (KW + ARA), kol[j], KW, ALT, K) - ARA
-    baslik(); kol = [UST, UST]; kalan = list(kk)
+    baslik(); kol = [UST, UST]; kalan = [z for k in kk for z in bol(*k, KW, UST - ALT)]
     while kalan:                                   # sıradaki kart sığmıyorsa sığan ilk kart öne alınır (yarım sayfa boş kalmasın)
         j = 0 if kol[0] >= kol[1] else 1; sec = None
         for jj in (j, 1 - j):

@@ -314,10 +314,15 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 
 ## 23.12 — Kurul 1 (kardiyovasküler + kan) beyaz tahtaları
 - Kullanıcı yalnız beyaz tahta istiyor (`out/BEYAZ TAHTA - <Konu>.goodnotes` + `.pdf`); spot/checklist/kitap PDF'i gönderilmez.
-- 32 derste sorular yazıldı ve `soru.py` sorunlu 0. Yeni yazılanlar: kangrup 74, pihtilasma 121, kanbilesim 96, iltihap 149 soru.
-- Yeni yöntemle (kullanıcının fosfor + altçizgileri silinmiş) GÖNDERİLENLER: Kalp Siklusu, Damarların Gelişimi, Kalbin Gelişimi.
-- Üretilip göz kontrolü bekleyenler: EKG Yorumlaması, Kalpteki Biyoelektrik Olaylar, EKG, Kalp Kası, Kalp ve Damar Histolojisi,
-  Kalpte Biyoelektrik Olaylar ve EKG, Mikrodolaşım, Kan Grupları, Hematopoez, Dolaşım Histolojisi, Kan Dokusu.
-- Sırada: Dolaşım Dinamiği, Arteriyel Basınç ve öbür fizyoloji desteleri; Pıhtılaşma, Kanın Bileşimi, İltihap (etiket düzeltmesinden sonra).
-- Üretim: scratchpad'deki `kuyruk.txt` + `isci.sh` (iki işçi); konteyner yeniden başlarsa işçileri tekrar başlat, "HAT BITTI" yazmayan desteyi yeniden kuyruğa koy.
+- 31 dersin HEPSİ gerçek GoodNotes yapışkan notlu yeni düzende gönderildi (gri tahtada da fosforlu slayt, kalem yazısı görünür).
+- Gönderdikten sonra bulunan iki hata düzeltildi ve etkilenen dersler yeniden üretildi: spot/KODLA kartında yazı tipinde olmayan
+  harfler (α, β, ⁺, Δ...) boş kutu çıkıyordu (`tus.EKSIK` sayar, `spot.py` yedek yazı tipine düşer); sayfadan uzun kartın alt satırları
+  kayboluyordu (`spot.bol` kartı ikiye böler). Denetim: `bin/arac/harftara.py <deste>...` hepsi "temiz" olmalı.
+- Şekil etiketleri: `bin/arac/bosetiket.py <deste>...` sarı almamış etiketleri, `bosyazi.py` sarı almamış basılı yazıyı listeler. Elle etiket:
+  `izgara.py` ile ölç, `etiketekle.py` ile `qb/ekyazi.json`a yaz, `sayfasil.py` ile o sayfayı düşür. Son sütun: 1 = renkli zeminde koyu yazı,
+  2 = doku fotoğrafı üstünde koyu yazı, 3 = koyu fotoğraf üstünde beyaz yazı (2 ve 3'te `vektor._koyu_harf` harfi koyuluğundan ayırır).
+- Elle etiket eklenmiş destede `hat.sh` ÇALIŞTIRMA (kapatır); `hatk.sh <deste>...` kullan.
+- mtime koruma: `vektor.py`, `slss.py`, `klasik.py`, `ekyazi.json` değişince bütün önbellek düşer; `touch -r` ile eski zamanı geri ver.
+- Sırada: kullanıcı geri bildirimi; sonra eski yöntemle kalan mikrobiyoloji/anatomi/GİS tahtaları yeni kodla yeniden üretilecek;
+  indirilmemiş kurul-1 dosyaları (embriyoloji genel, biyokimya, LAB'lar).
 - Slaytla çelişen ya da slaytta karşılığı olmayan çıkmışlar alınmadı; sayı çelişkileri soruda `!` notuyla belirtildi.

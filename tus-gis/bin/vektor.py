@@ -162,7 +162,7 @@ def _tamamla(im, k, ws, yerel):
     İnce çizgi (etiket oku) ya da şeridin dışına taşan leke (çizim, çerçeve) görülünce durulur."""
     g = im.convert("L"); W, H = g.size; px = g.load(); ek = []
     for p in slss._parcalar(ws):
-        if not any(w["d"] for w in p): continue
+        if not any(0 < w["d"] < 2 for w in p): continue
         hs = sorted(w["bottom"] - w["top"] for w in p); h = hs[len(hs) // 2] * k; y1 = sorted(w["bottom"] for w in p)[len(p) // 2] * k; y0 = min(sorted(w["top"] for w in p)[len(p) // 2] * k, y1 - .8 * h); t = .3 * h
         for w in p:
             if (w["bottom"] - w["top"]) * k < .75 * h: w["top"], w["bottom"] = min(w["top"], y0 / k), max(w["bottom"], y1 / k)      # yalnız x-yüksekliğini alan kutu satır boyuna çekilir
@@ -241,6 +241,22 @@ def _ocr_temiz(im, k, ws):
 
 
 SITE = re.compile(r"www|https?:|yükleniyor|\.(com|org|net|gov)|^\d+$", re.I)
+def _cumlede(w, ws):
+    """yalnız rakamdan oluşan ama satırdaki başka kelimeye bitişik sayı ("X13 000"): eksen değeri ya da sayfa numarası değil, cümlenin parçası"""
+    h = w["bottom"] - w["top"]; satir = lambda v: min(v["bottom"], w["bottom"]) - max(v["top"], w["top"]) > 0.5 * h and max(v["x0"] - w["x1"], w["x0"] - v["x1"]) < 1.2 * h
+    return w["text"].strip().isdigit() and any(satir(v) for v in ws if v is not w and any(c.isalpha() for c in v["text"]))
+
+
+def _dik(ws):
+    """dik (dönük) basılı yazılar sütun sütun [[kelime...]]: satır sayılınca boyunun onda biri kadar yan pay alıp komşusunu kaplıyor, altçizgisi yazıyı ortadan kesiyordu"""
+    en = lambda w: w["x1"] - w["x0"]; S = [[w] for w in ws if len(w["text"].strip()) > 3 and w["bottom"] - w["top"] > 2 * en(w)]
+    ayni = lambda w, g: any(abs(w["x0"] - v["x0"]) < 0.25 * en(v) and abs(w["x1"] - v["x1"]) < 0.25 * en(v) and max(v["top"] - w["bottom"], w["top"] - v["bottom"]) < 0.8 * en(v) for v in g)
+    for g in S:
+        for w in ws:
+            if w not in g and ayni(w, g): g.append(w)
+    return S
+
+
 def _kenar_rengi(K, n):
     """kutunun zemini: üst ve alt şeridin ortanca rengi; ikisi ayrıysa (altı çizili başlıkta alt şerit yazı rengindedir) kutuda daha çok yer kaplayanı"""
     u, a = (np.median(q.reshape(-1, 3), axis=0) for q in (K[:n], K[-n:])); esik = 0.08 if K.dtype.kind == "f" else 20
@@ -438,20 +454,25 @@ def _koyu_alt(G, k, c):
     return q.size > 0 and float(np.median(q[..., :3] @ np.array([0.2126, 0.7152, 0.0722], np.float32))) < 0.6
 
 
+SUTUN = {"k1_hi_hemato": {24: (150, 303)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt), sarı ve altçizgi çizginin öbür yanına geçmesin
+
+
 def isaret(deck, p, im=None):
     """fosfor + altçizgi planı → {on: zemini beyaza çeken PDF komutları (nokta, sol-alt köken), kut: [x0, üst, x1, alt, basılı yazı mı], op: [x0, üst, x1, alt, r, g, b]} ya da "".
     Açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); açık renkli kelime ColorBurn ile koyulaşır."""
     if p in EL_YAZISI.get(deck, ()): return ""
     pw, ph, ws = slss.words(deck)[p - 1]; oc = p in slss.ocr_sayfa(deck)
-    ws = [w for w in ws if not slss.sayfa_no(w, pw, ph) and "kleniyor…" not in w["text"]]      # inmemiş resmin "Yükleniyor…" yer tutucusu
-    rz = [w for w in slss.resim_yazi(deck).get(p, []) if w.get("e") or not SITE.search(w["text"])]
+    ws = [w for w in ws if (not slss.sayfa_no(w, pw, ph) or _cumlede(w, ws)) and "kleniyor…" not in w["text"]]      # inmemiş resmin "Yükleniyor…" yer tutucusu
+    rz = slss.resim_yazi(deck).get(p, []); rz = [w for w in rz if w.get("e") or not SITE.search(w["text"]) or _cumlede(w, rz)]
     if oc and (rz or len(ws) < 25):      # görsel slayt: başlık gibi gerçek yazı PDF'in kendi katmanından (yeri kesin), resim içi yazı çok okumalı rz'den; tek tük site adı fosforlanmaz
-        ws = [w for w in slss.katman(os.path.join(slss.SLIDES, deck + ".pdf"))[p - 1][2] if not slss.sayfa_no(w, pw, ph) and not SITE.search(w["text"])]; oc = False
+        ws = slss.katman(os.path.join(slss.SLIDES, deck + ".pdf"))[p - 1][2]; ws = [w for w in ws if _cumlede(w, ws) or not slss.sayfa_no(w, pw, ph) and not SITE.search(w["text"])]; oc = False
         kes = lambda w, v: max(0, min(w["x1"], v["x1"]) - max(w["x0"], v["x0"])) * max(0, min(w["bottom"], v["bottom"]) - max(w["top"], v["top"]))
         im = im or _ham(deck, p, 72, True); ws = [w for w in ws if slss.gorunur(im, im.width / pw, w, ws)]
         rz = [w for w in rz if not any(kes(w, v) > 0.15 * (w["x1"] - w["x0"]) * (w["bottom"] - w["top"]) for v in ws)]
     nk = NOT_KUTU.get(deck, {}).get(p, ()); ws, rz = ([w for w in L if not any(b[0] <= (w["x0"] + w["x1"]) / 2 <= b[2] and b[1] <= (w["top"] + w["bottom"]) / 2 <= b[3] for b in nk)] for L in (ws, rz)) if nk else (ws, rz)
     if not ws and not rz: return ""
+    st = SUTUN.get(deck, {}).get(p)
+    if st: ws = [dict(w, sut=sum(w["x0"] > x for x in st)) for w in ws]
     if not oc: ws = [dict(w, asil=1) for w in ws]      # PDF'in kendi yazısı: kutu boyu güvenilir (slss._parcalar büyük başlığı küçük metinden ayırır)
     im2 = _ham(deck, p, 144, True); im = im or im2.resize((im2.width // 2, im2.height // 2), Image.BOX); k = im.width / pw
     if rz: rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
@@ -459,7 +480,7 @@ def isaret(deck, p, im=None):
     kap = _kapali(deck).get(str(p)); etiket = [w for w in rz if w.get("c", 0) >= 60 and sum(c.isalnum() for c in w["text"]) >= 3]
     if kap and rz: rz = _kapat(rz, kap)
     if kap and oc and ws: ws = _kapat(ws, kap)
-    kut, yak, gri, rpar = [], [], [], []; d = _Cizgi(); A = np.asarray(im2, np.float32) / 255; ka = A.shape[1] / pw
+    kut, yak, gri, rpar, hal = [], [], [], [], []; d = _Cizgi(); A = np.asarray(im2, np.float32) / 255; ka = A.shape[1] / pw
     def boya(L, asil):
         for b, z, ters, ic in L:
             kut.append((b, z, ters, asil))
@@ -469,12 +490,16 @@ def isaret(deck, p, im=None):
                 r = "%.2f %.2f %.2f %.2f re f" % (q[0], ph - q[3], q[2] - q[0], q[3] - q[1])
                 if g: gri.append(r)
                 if y: yak.append("%.2f %.2f %.2f rg %s" % (y, y, y, r))
+    for g in ([] if oc else _dik(ws)):      # dik yazı: kendi kutusu kadar sarı, altçizgisiz
+        b = tuple(f(w[a] for w in g) for f, a in ((min, "x0"), (min, "top"), (max, "x1"), (max, "bottom"))); ws = [w for w in ws if w not in g]
+        z, t = _zemin(im, k, b, g)[:2]; boya(_saglam(A, ka, [(b, z, int(t), g)], 4.5), 1)
     for grup, ince in ((ws, oc), (rz, True)):
         if not grup: continue
         asil = grup is ws and not oc      # aşağıda süzülünce liste değişiyor: tek bir "+" bütün sayfanın soluk yazı düzeltmesini kapatıyordu
         for x0, y0, x1, y1 in slss._segments(grup, 1.0):
             ic = [w for w in grup if x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1]
             if not any(c.isalnum() for w in ic for c in w["text"]): grup = [w for w in grup if w not in ic]; continue      # yazıdan uzakta tek başına duran madde işareti çizilmez
+            if grup is rz and any(w["d"] > 1 for w in ic): hal.append((x0 - 0.08 * (y1 - y0), y0, x1 + 0.08 * (y1 - y0), y1, max(w["d"] for w in ic))); continue      # doku fotoğrafı üstündeki yazı (ekyazi'de elle 2: koyu, 3: beyaz): zemini düzleşmez, pisir harfi koyuluğundan ayırır
             if asil and p in FOTO.get(deck, ()): continue      # fotoğraf üstündeki yazının zemini ölçülemez: hepsi aşağıda, yazının kendi örtüsünden alınan harf kalıbıyla boyanır
             hp = 0.10 * (y1 - y0); b = (x0 - hp, y0 - hp * 0.5, x1 + hp, y1)
             if grup is rz and any(w["d"] and x0 <= (w["x0"] + w["x1"]) / 2 <= x1 and y0 <= (w["top"] + w["bottom"]) / 2 <= y1 for w in rz): par = [(b, _zemin_koyu(im2, ka, b), 0, ic)]
@@ -485,7 +510,7 @@ def isaret(deck, p, im=None):
         if grup is rz:      # şeklin etiketleri tek düzen: kimi kelime koyulaştırılıp kimi soluk kalmaz; onda birinden çoğu sarı alamıyorsa hiçbiri almaz
             L = [_saglam(A, ka, q, 3, True) for q in rpar]; Y = [bool(y) for q in L for *_, ic in q for w, g, y in ic if any(c.isalnum() for c in w["text"])]
             if any(Y) and not all(Y): L = [_saglam(A, ka, q, 99 if sum(Y) >= 0.25 * len(Y) else 2, True) for q in rpar]
-            bos = [w for w in etiket if not any(b[0] - 1 <= (w["x0"] + w["x1"]) / 2 <= b[2] + 1 and b[1] <= (w["top"] + w["bottom"]) / 2 <= b[3] for q in L for b, *_ in q)]
+            bos = [w for w in etiket if w["d"] < 2 and not any(b[0] - 1 <= (w["x0"] + w["x1"]) / 2 <= b[2] + 1 and b[1] <= (w["top"] + w["bottom"]) / 2 <= b[3] for q in L for b, *_ in q)]
             if len(bos) >= 3 and len(bos) >= 0.1 * len(etiket): continue
             for q in L: boya(q, 0)
         slss._line4(d, grup, OLC, ince=ince)
@@ -500,7 +525,7 @@ def isaret(deck, p, im=None):
             for b, *_ in kut:      # satırın sarı alan parçasıyla arada ince çizgi kalmasın
                 if min(b[3], q[3]) - max(b[1], q[1]) > 0.6 * h: q[0], q[2] = b[2] if 0 < q[0] - b[2] < 0.5 * h else q[0], b[0] if 0 < b[0] - q[2] < 0.5 * h else q[2]
             fot += _cok_cikar(tuple(q), [b for b, *_ in kut] + fot)
-    if not kut and not fot: return ""
+    if not kut and not fot and not hal: return ""
     G = A; frk, ter, bey = [], [], []; rk = lambda b: "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); A = _ayrik(kut)
     for b, z, ters, _ in A:
         r = rk(b)
@@ -515,7 +540,7 @@ def isaret(deck, p, im=None):
     if yak: out += ["/GSb gs"] + yak
     yv = lambda L: [round(float(v), 3) for v in L]
     alt = [yv((c[0], c[1], c[2], c[3] + 0.45 * (c[3] - c[1]))) for c in d.op if _koyu_alt(G, ka, c)]
-    return {"on": "\n".join(out + ["Q"]), "kut": [yv(b) + [a] for b, _, _, a in A] + [yv(b) + [2] for b in fot], "op": [yv(c[:4]) + [round(v / 255, 4) for v in c[4]] for c in d.op], **({"alt": alt} if alt else {})}
+    return {"on": "\n".join(out + ["Q"]), "kut": [yv(b) + [a] for b, _, _, a in A] + [yv(b) + [2] for b in fot] + [yv(b[:4]) + [0] for b in hal], **({"hal": [yv(b) for b in hal]} if hal else {}), "op": [yv(c[:4]) + [round(v / 255, 4) for v in c[4]] for c in d.op], **({"alt": alt} if alt else {})}
 
 
 PIS = 6000            # ara görüntünün eni (piksel): 13 inçlik slaytta ~450 dpi, harf kalıbı yakınlaştırınca da keskin
@@ -554,7 +579,7 @@ def _harf_kalip(K):
     return G
 
 
-FOTO = {"k1_fz_kangrup": {1}, "k1_fz_kalpkas": {7}, "k1_fz_duzen": {1}, "k1_fz_lokal": {1}, "k1_fz_debi": {1}}      # yazının zemini fotoğraf: harf kalıbı renkten değil, yazının kendi örtüsünden (_yazi_farki)
+FOTO = {"k1_fz_kangrup": {1}, "k1_fz_kanbilesim": {2}, "k1_fz_kalpkas": {7}, "k1_fz_duzen": {1}, "k1_fz_lokal": {1}, "k1_fz_debi": {1}}      # yazının zemini fotoğraf: harf kalıbı renkten değil, yazının kendi örtüsünden (_yazi_farki)
 
 
 def _yazi_bas(yol, p, en, at="", zemin=(255, 255, 255, 255)):
@@ -687,6 +712,12 @@ class _Harf:
         return out
 
 
+def _koyu_harf(K):
+    """doku fotoğrafı üstündeki gri/siyah yazı → beyaz zeminde aynı yazı. Boyalı doku en parlak kanalında açık, yazı üç kanalda da koyudur"""
+    m = K.max(axis=2).astype(np.float32); lo, hi = np.percentile(m, 1.5), np.percentile(m, 60); e = lo + 0.5 * (hi - lo); g = 0.16 * (hi - lo); a = np.clip((e + g - m) / max(1, 2 * g), 0, 1)[..., None]
+    r = np.median(K[m <= lo + 0.2 * (hi - lo)], axis=0); return (255 * (1 - a) + r * a).round().astype(np.uint8)
+
+
 def pisir(a):
     """slaytın fosforlu bölümünü karışım modu kullanmadan çizilecek parçalara çevirir ve idx/pis/ içine yazar:
     sar: sarı kutular, op: altçizgiler, mas: [kutu, en, boy, renk, G4 harf kalıbı, sarı kutunun sırası, tür] (basılı yazı), res: [kutu, en, boy, JPEG] (resmin içindeki yazı: kendi görüntüsüyle)"""
@@ -725,6 +756,7 @@ def pisir(a):
         c = np.ones(K.shape, np.float32) * np.array(SARI, np.float32)      # resim içi yazı: görüntünün kendisi sarıya çarpılır, altçizgi kuyrukların arkasında kalır
         for u0, v0, u1, v1, *rn in isa["op"]:
             a0, a1, b0, b1 = max(0, round(v0 * k) - Y0), max(0, round(v1 * k) - Y0), max(0, round(u0 * k) - X0), max(0, round(u1 * k) - X0); c[a0:a1, b0:b1] = rn
+        for h in isa.get("hal", []): K = _koyu_harf(255 - K if h[4] > 2 else K) if h[:4] == [x0, y0, x1, y1] else K
         im = Image.fromarray((K[2:-2, 2:-2] * c[2:-2, 2:-2]).round().astype(np.uint8)); im = im.resize((max(8, round(im.width * 0.42)), max(8, round(im.height * 0.42))), Image.LANCZOS); b = io.BytesIO(); im.save(b, "JPEG", quality=84, subsampling=0, optimize=True)
         res.append((nk(X0 + 2, Y0 + 2, X1 - 2, Y1 - 2), im.width, im.height, b.getvalue()))
     op, alt = [], []
@@ -898,7 +930,47 @@ def slayt_kur(dst, src, kl, deck, p, isa, agir=False):
     return (("/Ax Do\n" if ust else "/Yx Do\n") + fos + ust).encode(), Dictionary(XObject=Dictionary(Yx=yal, **xo)), pw, ph, agir
 
 
-def serit_kur(sl, deck, p, a0, t, a1, b, isa):
+def _g4_ac(en, boy, veri):
+    """_g4'ün tersi: CCITT G4 veri → bool dizi"""
+    import struct
+    veri += b"\0" * (len(veri) % 2); E = [(256, en), (257, boy), (258, 1), (259, 4), (262, 1), (273, 8), (277, 1), (278, boy), (279, len(veri))]
+    return np.asarray(Image.open(io.BytesIO(b"II*\0" + struct.pack("<I", 8 + len(veri)) + veri + struct.pack("<H", len(E)) + b"".join(struct.pack("<HHII", q, 4, 1, v) for q, v in E) + bytes(4))))
+
+
+_TUM = {}
+def _sikisik(deck, p, a0, t, a1, b, mas):
+    """satır aralığı harf boyundan dar yazıda sarı kutular iç içe geçer; tek satırlık kesitte harflerin tepesi kesiliyor, üst satırın harfleri görünüyordu.
+    Satır sıkışıksa (üstü, altı, [(kutu, en, boy, renk, G4 kalıp)]): yalnız bu satırın harfleri, PDF'teki kendi örtüleriyle. Değilse None"""
+    import pypdfium2
+    pw, ph, ws = slss.words(deck)[p - 1]; ws = [w for w in ws if min(w["x1"], a1) - max(w["x0"], a0) > 1 and any(c.isalnum() for c in w["text"])]; ort = lambda w: (w["top"] + w["bottom"]) / 2
+    own = sorted((w for w in ws if abs(ort(w) - (t + b) / 2) < 0.25 * (b - t)), key=lambda w: w["x0"])
+    if not own: return None
+    h = max(w["bottom"] - w["top"] for w in own); buy = [w for w in own if w["bottom"] - w["top"] > 0.8 * h]; T, A = min(w["top"] for w in buy), max(w["bottom"] for w in buy); m = (T + A) / 2; h = A - T
+    if max((min(w["bottom"], A) - max(w["top"], T) for w in ws if abs(ort(w) - m) > 0.35 * h), default=0) < 0.15 * h: return None
+    yol = slss.ocr_kaynak(os.path.join(slss.SLIDES, deck + ".pdf")); g = pypdfium2.PdfDocument(yol)[p - 1]; w0, h0 = g.get_size(); mb = g.get_mediabox()
+    if abs(w0 - pw) > 0.5 or abs(h0 - ph) > 0.5 or g.get_rotation(): return None
+    if (yol, p) not in _TUM: _TUM.clear(); _TUM[yol, p] = _yazi_farki(yol, p)[..., 0] < 128
+    F = _TUM[yol, p]; k = F.shape[1] / pw; X, Y = int(a0 * k), int(t * k); en, boy = int(np.ceil(a1 * k)) - X, int(np.ceil(b * k)) - Y; G = {}; son = None; tp = g.get_textpage()
+    K = [(B, _g4_ac(e, y, v), r) for B, e, y, r, v, _, f in mas if f == 0 and min(B[2], a1) > max(B[0], a0) and min(B[3], ph - t) > max(B[1], ph - b)]
+    for i in range(tp.count_chars()):
+        try: x0, y0, x1, y1 = tp.get_charbox(i); _, v0, _, v1 = tp.get_charbox(i, loose=True)
+        except Exception: continue
+        x0, x1 = x0 - mb[0], x1 - mb[0]; u0, u1 = mb[1] + ph - y1, mb[1] + ph - y0
+        if x1 - x0 < 0.05 or not a0 - 0.5 <= (x0 + x1) / 2 <= a1 + 0.5 or abs(mb[1] + ph - (v0 + v1) / 2 - m) > 0.35 * h: continue
+        s = np.s_[max(0, int(u0 * k) - Y - 1):max(0, int(u1 * k) - Y + 2), max(0, int(x0 * k) - X - 1):max(0, int(x1 * k) - X + 2)]; c = F[Y:Y + boy, X:X + en][s]
+        if not c.any(): continue
+        say = lambda B, M: M[max(0, int((u0 - ph + B[3]) * k)):max(0, int((u1 - ph + B[3]) * k)), max(0, int((x0 - B[0]) * k)):max(0, int((x1 - B[0]) * k))].sum()
+        oy = max(((say(B, M), r) for B, M, r in K), default=(0, None)); son = oy[1] if oy[0] > 0.05 * c.size else son or oy[1] or (0.0, 0.0, 0.0)
+        M = G.setdefault(son, np.zeros((boy, en), bool)); M[s][:c.shape[0], :c.shape[1]] |= c[:M[s].shape[0], :M[s].shape[1]]
+    if not G: return None
+    kal = []
+    for r, M in G.items():
+        yy, xx = np.flatnonzero(M.any(axis=1)), np.flatnonzero(M.any(axis=0)); v0, v1, u0, u1 = yy[0], yy[-1] + 1, xx[0], xx[-1] + 1
+        kal.append((((X + u0) / k, ph - (Y + v1) / k, (X + u1) / k, ph - (Y + v0) / k), int(u1 - u0), int(v1 - v0), r, _g4(M[v0:v1, u0:u1])))
+    return T, A, kal
+
+
+def serit_kur(sl, deck, p, a0, t, a1, b, isa, dst=None):
     """bölünmüş cümlenin tek satırı (slayt noktası, üst-sol köken) → (içerik, kaynaklar): yalnız o satırın sarısı, altçizgisi, harfleri; komşu satırın kuyruğu ve çizgisi yok.
     Satır fosfor almadıysa slaytın kendisi kırpılır. sl: slaytın dolu formu (resimleri ortak kullanılır)"""
     import pickle
@@ -908,6 +980,14 @@ def serit_kur(sl, deck, p, a0, t, a1, b, isa):
     for B in [*kut.values(), *(r for _, r in res)]: X[int(max(0, (B[0] - a0) / (a1 - a0) * 400)):int(np.ceil(min(400, (B[2] - a0) / (a1 - a0) * 400)))] = True
     if X.mean() < 0.9: return (kay + " /S Do Q").encode(), Dictionary(XObject=Dictionary(S=sl))
     r4 = lambda u0, v0, u1, v1: "%.3f %.3f %.3f %.3f re f" % (u0, v0, u1 - u0, v1 - v0); L = [kay, "%.3f %.3f %.3f rg" % SARI] + [r4(max(B[0], a0), B[1], min(B[2], a1), B[3]) for B in kut.values()]; xo = {}; hh = y1 - y0
+    sk = _sikisik(deck, p, a0, t, a1, b, q["mas"]) if dst is not None and not res else None
+    if sk:
+        T, A, kal = sk; op = [(B, r) for B, r in q["op"] if A - 0.3 * (A - T) < ph - (B[1] + B[3]) / 2 < A + 0.25 * (A - T) and min(B[2], a1) - max(B[0], a0) > 0.05]; al = min([ph - A] if not op else [max(ph - A, min(B[1] for B, _ in op))])
+        L = [kay, "%.3f %.3f %.3f rg" % SARI] + [r4(a0, al, a1, ph - T)] + ["%.3f %.3f %.3f rg %s" % (*r, r4(max(B[0], a0), B[1], min(B[2], a1), B[3])) for B, r in op]
+        for n, (B, en, boy, r, veri) in enumerate(kal):
+            x = dst.make_stream(veri); x.Type = Name.XObject; x.Subtype = Name.Image; x.Width, x.Height, x.BitsPerComponent, x.ImageMask, x.Filter = en, boy, 1, True, Name.CCITTFaxDecode
+            x.DecodeParms = Dictionary(K=-1, Columns=en, Rows=boy); x.Decode = Array([0, 1]); xo["H%d" % n] = x; L.append("%.3f %.3f %.3f rg q %.4f 0 0 %.4f %.4f %.4f cm /H%d Do Q" % (*r, B[2] - B[0], B[3] - B[1], B[0], B[1], n))
+        return "\n".join(L + ["Q"]).encode(), Dictionary(XObject=Dictionary(**xo))
     al = min([B[1] for B in [*kut.values(), *(r for _, r in res)]])
     for B in q.get("alt", []):
         if abs(B[3] - (B[3] - B[1]) / 2.9 - al) < 0.3 * hh and min(B[2], a1) - max(B[0], a0) > 0.05: L.append(r4(max(B[0], a0), B[1], min(B[2], a1), B[3]))
@@ -936,7 +1016,7 @@ def gom(yol, deck, cikti=None, on="SL", serit=()):
         ic, ky, pw, ph, ag = slayt_kur(dst, src, kl, deck, p, isa[p], sn[p - 1] > AGIR); agir += [p] if ag else []
         ob.write(ic); ob["/BBox"] = Array([0, 0, pw, ph]); ob["/Resources"] = ky
     for n, ob in sorted(sc.items()):
-        p, a0, t, a1, b = serit[n]; ic, ky = serit_kur(form[p], deck, p, a0, t, a1, b, isa[p]); ob.write(ic); ob["/BBox"] = Array([0, 0, a1 - a0, b - t]); ob["/Resources"] = ky
+        p, a0, t, a1, b = serit[n]; ic, ky = serit_kur(form[p], deck, p, a0, t, a1, b, isa[p], dst); ob.write(ic); ob["/BBox"] = Array([0, 0, a1 - a0, b - t]); ob["/Resources"] = ky
     dst.save(cikti or yol, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
     return len(form), agir
 

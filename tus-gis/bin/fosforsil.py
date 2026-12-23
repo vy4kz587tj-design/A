@@ -208,6 +208,9 @@ def ayir(ops, ph):
     return duz + yol, kal + [QSON] * max(0, ac) if var else []
 
 
+YENI = {"k1_hi_hemato": {24: "hemato24.pdf"}}      # altçizgileri kalemle değil, yapıştırılan ekran görüntüsünün içinde olan tablo: temiz çizilmiş sayfa slides/ek/ altından gelir (bin/arac/tablo24.py)
+
+
 def _ic(pg):
     c = pg.obj.get("/Contents"); return b"" if c is None else b"".join(x.read_bytes() for x in c) if isinstance(c, pikepdf.Array) else c.read_bytes()
 
@@ -227,6 +230,8 @@ def deste(d):
     say = collections.Counter(); pdf = pikepdf.open(y); ara = f + ".ara"; oku = {}
     for p, k in BUYUT.get(d, {}).items():
         pg = pdf.pages[p - 1]; pg.obj["/Contents"] = pdf.make_stream(b"q %g 0 0 %g 0 %g cm\n" % (k, k, -(k - 1) * float(pg.mediabox[3])) + _ic(pg) + b"\nQ")
+    for p, yn in YENI.get(d, {}).items():
+        k = pikepdf.open(os.path.join(slss.SLIDES, "ek", yn)); y = k.pages[0]; pg = pdf.pages[p - 1]; pg.obj["/Resources"] = pdf.copy_foreign(k.make_indirect(y.obj["/Resources"])); pg.obj["/Contents"] = pdf.make_stream(_ic(y))
     for i, pg in enumerate(pdf.pages):       # 1. tur: fosfor ile notların görünmez yazısı
         ops = list(pikepdf.parse_content_stream(pg)); gs = (pg.obj.get("/Resources") or {}).get("/ExtGState", {}); once = sum(say.values())
         ops = suz(ops, gs, float(pg.mediabox[3]), None, say); oku[i] = (ops, gs)

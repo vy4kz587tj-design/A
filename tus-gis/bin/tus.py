@@ -2,7 +2,7 @@
 """TUS çıkmış soru çözüm paketi — Meditus tarzı 2 sütun (468x667), SS'li (kitap sayfasından kırpılmış, kırmızı kutu + ok).
 Kaynağı bulunamayan soruya özet şema çizilir. Kullanım: python3 tus.py <ders_kodu>   (sol_<kod>.json okunur)
 Kullanıcının build3.py düzeni temel alındı (aynı ölçüler/renkler); kitap SS'i için kaynak etiketi eklendi."""
-import os, re, sys, json, math, hashlib, subprocess, unicodedata
+import os, re, sys, json, math, hashlib, subprocess, unicodedata, collections
 import pdfplumber
 from PIL import Image, ImageDraw, ImageFont
 from reportlab.pdfgen import canvas
@@ -19,6 +19,12 @@ LD = "/usr/share/fonts/truetype/liberation/"; DJ = "/usr/share/fonts/truetype/de
 FONTS = {"LS": LD + "LiberationSans-Regular.ttf", "LSB": LD + "LiberationSans-Bold.ttf",
          "LSI": LD + "LiberationSans-Italic.ttf", "LSBI": LD + "LiberationSans-BoldItalic.ttf",
          "DJ": DJ + "DejaVuSans.ttf", "DJB": DJ + "DejaVuSans-Bold.ttf"}
+EKSIK = collections.Counter()      # yazı tipinde olmayan, sayfada boş kutu çıkan harfler (kitap.py üretimin sonunda yazar)
+_bol = TTFont.splitString
+def _bol_say(self, text, doc, encoding="utf-8"):
+    g = self.face.charToGlyph; EKSIK.update((self.fontName, c) for c in (text if isinstance(text, str) else text.decode(encoding)) if ord(c) > 32 and ord(c) not in g)
+    return _bol(self, text, doc, encoding)
+TTFont.splitString = _bol_say
 for n, p in FONTS.items(): pdfmetrics.registerFont(TTFont(n, p))
 CMAP = {n: set(FT(p).getBestCmap()) for n, p in FONTS.items() if n.startswith("LS")}
 FALL = {"LS": "DJ", "LSI": "DJ", "LSB": "DJB", "LSBI": "DJB"}

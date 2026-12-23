@@ -13,7 +13,7 @@ Dosya biçimi (kullanıcının GoodNotes'tan dışa aktardığı tahtalardan ç�
   attachments/<id>  tek sayfalık PDF
 Kullanıcıya ait klasör kimliği repoda değil: slides/ek/gn_klasor (yoksa alan yazılmaz).
 Kullanım: python3 -I bin/gntahta.py <deste>   (önce bin/kitap.py <deste>)"""
-import functools, io, os, random, re, struct, sys, time, uuid, zipfile
+import functools, io, os, random, re, struct, sys, time, uuid, zipfile, zlib
 from concurrent.futures import ProcessPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pikepdf
@@ -69,6 +69,10 @@ def _tek(src, i, tur, kutu, en, sikis):
         if sikis: kesitle(d, F, sikis[0] / 7.4)
     buda(F, set()); pg.obj["/Resources"] = Dictionary(XObject=Dictionary(F=F)); pg.obj["/Contents"] = d.make_stream(ic.encode())
     return kaydet(fontkirp.kirp(d))
+
+
+@functools.lru_cache(None)
+def boyu(b): return len(zlib.compress(b, 6))      # dosyada kaplayacağı yer
 
 
 def _is(a):
@@ -142,11 +146,12 @@ def kur(deste):
     with ProcessPoolExecutor(4) as ex:
         bas = lambda L, s=None: list(ex.map(_is, [(kitap, i, tur, kutu[i], en[tur, i], s) for tur, i in L], chunksize=3)); oz = par = bas(sirali); kal = "özgün"
         for s in KADEME:                                 # sınır aşılırsa en çok yer kazandıran parçadan başlanır, sığınca durulur: kalan slaytlar özgün çözünürlükte kalır
-            if sum(map(len, par)) < SINIR: break
+            if sum(map(boyu, par)) < SINIR: break
             ag = [j for j, e in enumerate(oz) if len(e) > AGIR_EK]; kc = dict(zip(ag, bas([sirali[j] for j in ag], s))); par, n = list(oz), 0
-            for j in sorted(ag, key=lambda j: len(kc[j]) - len(oz[j])):
-                if sum(map(len, par)) < SINIR: break
-                par[j] = kc[j]; n += 1
+            top = sum(map(boyu, par))
+            for j in sorted(ag, key=lambda j: boyu(kc[j]) - boyu(oz[j])):
+                if top < SINIR: break
+                top += boyu(kc[j]) - boyu(oz[j]); par[j] = kc[j]; n += 1
             kal = "%d parça en çok %d px, kalanı özgün" % (n, s[0])
     r = random.Random(); r32 = lambda: r.getrandbits(32); belge, sayfa = kim(), uuid.uuid4().int & ~1; notlar = str(uuid.UUID(int=sayfa + 1)).upper(); sayfa = str(uuid.UUID(int=sayfa)).upper()
     ist = r.randrange(10 ** 18, 9 * 10 ** 18); t0 = time.time() * 1000; sn = [1700140000000 + r.randrange(10 ** 6)]; kl = os.path.join(T.KOK, "slides", "ek", "gn_klasor"); kl = open(kl).read().strip() if os.path.exists(kl) else None

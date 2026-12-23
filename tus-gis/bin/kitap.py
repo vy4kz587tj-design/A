@@ -4,7 +4,7 @@ Kullanım: python3 -I bin/kitap.py <deste>..."""
 import os, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pikepdf
-import proto, klasik, spot, checklist, tahta, soru
+import proto, klasik, spot, checklist, tahta, soru, tus
 SINIR = 60_000_000
 
 
@@ -24,6 +24,7 @@ def yap(deck):
     for f in (out, th):
         b = os.path.getsize(f)
         if b > SINIR: print(f"UYARI {os.path.basename(f)} {b / 1e6:.1f} MB > 60")
+    if tus.EKSIK: print("EKSİK HARF (sayfada boş kutu):", dict(tus.EKSIK))
     print(f"KITAP {os.path.basename(out)}: {say} sayfa, {os.path.getsize(out) / 1e6:.1f} MB")
 
 

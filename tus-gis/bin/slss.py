@@ -572,7 +572,7 @@ def _parcalar(ws):
         for w in g[1:]:
             h = w["bottom"] - w["top"]; bos = w["x0"] - cur[-1]["x1"]; hv = cur[-1]["bottom"] - cur[-1]["top"]
             boyu = w.get("asil") and cur[-1].get("asil") and bos > 0.6 * min(h, hv) and max(h, hv) > 1.5 * min(h, hv) and all(sum(c.isalpha() for c in v["text"]) > 3 for v in (cur[-1], w))      # yan yana duran büyük başlık ile küçük metin aynı satır değil: başlığın altçizgisi metnin içinden geçiyordu
-            if bos < 2.2 * h and not boyu and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and bos > 0.5 * h): cur.append(w)
+            if bos < 2.2 * h and not boyu and cur[-1].get("sut") == w.get("sut") and not (w["text"].strip() not in ("-", "–") and _madde(w["text"]) and bos > 0.5 * h): cur.append(w)
             else: out.append(cur); cur = [w]; sag.append((w["x0"], w["top"]))
         out.append(cur)
     hizali = lambda w, h, yon: any(abs(x - w["x0"]) < 0.1 * h and 0.5 * h < (t - w["top"]) * yon < 1.7 * h for x, t in sag)
@@ -793,7 +793,8 @@ def metin_kutu(ws, t, pw, ph):
 
 def sayfa_no(w, pw, ph):
     """slaytın köşesindeki sayfa numarası mı?"""
-    return w["text"].strip().isdigit() and (w["x0"] > 0.8 * pw or w["top"] > 0.9 * ph) and (w["top"] < 0.25 * ph or w["top"] > 0.85 * ph)
+    t = w["text"].strip()
+    return t.isdigit() and ((w["x0"] > 0.8 * pw or w["top"] > 0.9 * ph) and (w["top"] < 0.25 * ph or w["top"] > 0.85 * ph) or len(t) == 3 and w["x0"] > 0.88 * pw and w["top"] > 0.8 * ph)
 
 OLUMSUZ = re.compile(r"degil|yanlis|yoktur|olamaz|beklenmez|disinda|haric|bulunmaz|gorulmez|icermez|olusturmaz|hangisi .*m[ae]z\b")
 
