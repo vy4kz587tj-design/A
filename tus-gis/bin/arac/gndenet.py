@@ -23,6 +23,15 @@ def kat(b, tur): k = g(b, tur, 5 if tur == 1 else 7); return None if k is None e
 def bin_(p, q): return min(p[0] + p[2], q[0] + q[2]) - max(p[0], q[0]) > 1 and min(p[1] + p[3], q[1] + q[3]) - max(p[1], q[1]) > 1
 
 
+def yazili(sol):
+    """GN_DESTE verildiyse: üzerinde boyanacak yazı bulunan slaytların sıra numaraları (yalnız fotoğraf olan slaytta sarı beklenmez)"""
+    d = os.environ.get("GN_DESTE")
+    if not d: return None
+    import json; kok = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.join(kok, "bin")); import proto, slss
+    J = json.load(open(os.path.join(kok, "idx", "isaret", d + ".json"))); L = list(proto.slaytlar(d)); assert len(L) == len(sol), (len(L), len(sol))
+    al = lambda p: sum((b[2] - b[0]) * (b[3] - b[1]) for b in ((J.get(str(p)) or {}).get("kut") or [])) / (slss.words(d)[p - 1][0] * slss.words(d)[p - 1][1]); return {i for i, p in enumerate(L, 1) if al(p) > 0.004}
+
+
 def denetle(yol, ornek):
     hata = []
     def de(ad, ok, ek=""): hata.append(ad) if not ok else None; print(("  TAMAM  " if ok else "  HATA   ") + ad + (" | " + str(ek) if ek != "" else ""))
@@ -58,7 +67,7 @@ def denetle(yol, ornek):
     ad = {n[12:]: n for n in z.namelist() if n.startswith("attachments/")}; de("eksik ya da boşta ek yok", set(ad) == {o["ek"].decode() for o in [*ser, *uye]}, len(ad))
     with cf.ProcessPoolExecutor(4) as ex: R = {r[0]: r for r in ex.map(ek_bak, [(a, z.read(n)) for a, n in ad.items()], chunksize=4)}
     de("her parça açılıyor, boş sayfa yok", not any(r[3] for r in R.values())); boy = [o for o in [*ser, *uye] if abs(R[o["ek"].decode()][1] * ICE - o["yer"][2]) > 3 or abs(R[o["ek"].decode()][2] * ICE - o["yer"][3]) > 3]; de("parça boyu sayfa boyuyla aynı (gerilme yok)", not boy)
-    sr = [(i, R[a.decode()][4]) for i, a in enumerate(sol, 1)]; az = [i for i, s in sr if s < 0.002]; de("gri tahtadaki slaytlarda sarı fosfor var", len(az) <= 0.06 * len(sol), "yazısız/az sarılı sıra no: %s" % az)
+    sr = [(i, R[a.decode()][4]) for i, a in enumerate(sol, 1)]; az = [i for i, s in sr if s < 0.002]; yz = yazili(sol); az = [i for i in az if yz is None or i in yz]; de("gri tahtadaki slaytlarda sarı fosfor var", len(az) <= (0.06 * len(sol) if yz is None else 0), "sarısız kalan yazılı slayt (sıra no): %s%s" % (az, "" if yz is None else " | yazılı slayt %d/%d, kalanı yalnız fotoğraf" % (len(yz), len(sol))))
     # 3) keskinlik
     dp = sorted((round(R[a.decode()][5]), i) for i, a in enumerate(sol, 1) if R[a.decode()][5]); de("slaytlar bulanık değil (yazı vektör, resimler özgün çözünürlükte)", True, "en düşük resim dpi'leri: %s" % dp[:6])
     print("SONUÇ:", "HEPSİ TAMAM" if not hata else "HATALI: %s" % hata, "| %.1f MB" % (os.path.getsize(yol) / 1e6), flush=True); return not hata

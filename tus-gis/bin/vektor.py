@@ -585,13 +585,16 @@ def _harf_kalip(K):
     for a, b in zip(bas, son):
         q = D[:, a:b]; n = q[q > 56]; H = len(D)
         if len(n) < max(3, min(12, 0.12 * H)): continue      # minik yazının ince harfi (l, i) birkaç piksel
-        t = float(np.sort(n)[int(0.9 * (len(n) - 1))]); m = q > max(56, 0.5 * t); r = np.median(K[:, a:b][q > 0.85 * t], axis=0) / 255 * SARI
-        if m[:5].any() or m[-5:].any():
-            L, _ = ndimage.label(m)
-            for i, s in enumerate(ndimage.find_objects(L), 1):
-                f = 1 if s[0].start <= 4 and s[0].stop < 0.3 * H else 2 if s[0].stop >= H - 4 and s[0].start > 0.86 * H else 0
-                if f: ekle(r, f, a, b, L == i); m &= L != i
-        if m.any(): ekle(r, 0, a, b, m)
+        t = float(np.sort(n)[int(0.9 * (len(n) - 1))]); m = q > max(56, 0.5 * t); C = K[:, a:b]; guc = q > 0.85 * t
+        fark = C[..., 0].astype(np.int16) - C[..., 1]; sn = np.where(fark > 60, 1, np.where(fark < -60, 2, 0)); pay = [float((sn[guc] == i).mean()) for i in range(3)]; ana = int(np.argmax(pay)); par = [i for i in range(3) if pay[i] > 0.1]
+        # üst satırın renkli altçizgisi siyah harflere değiyorsa küme iki renklidir: her renk kendi kalıbını alır (yoksa bütün satır kırmızı çıkıyordu)
+        for r, m in [(np.median(C[guc & (sn == i)], axis=0) / 255 * SARI, m & ((sn == i) | (i == ana) & ~np.isin(sn, par))) for i in par] if len(par) > 1 else [(np.median(C[guc], axis=0) / 255 * SARI, m)]:
+            if m[:5].any() or m[-5:].any():
+                L, _ = ndimage.label(m)
+                for i, s in enumerate(ndimage.find_objects(L), 1):
+                    f = 1 if s[0].start <= 4 and s[0].stop < 0.3 * H else 2 if s[0].stop >= H - 4 and s[0].start > 0.86 * H else 0
+                    if f: ekle(r, f, a, b, L == i); m &= L != i
+            if m.any(): ekle(r, 0, a, b, m)
     return G
 
 
