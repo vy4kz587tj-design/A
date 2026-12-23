@@ -476,7 +476,8 @@ class K:
 
 def build(deck, ornek=None):
     ders, title = proto.DECKS[deck]
-    qs = [q for q in proto.load([f"{deck}_part*.json", f"{deck}_bank*.json"]) if q["deck"] == deck]
+    kal = proto.BOOKS[deck][3] if deck in proto.BOOKS else [f"{deck}_part*.json", f"{deck}_bank*.json"]   # grup dosyalı desteler (mbA/B/C/N/S) de kapsansın
+    qs = [q for q in proto.load(kal) if q["deck"] == deck]
     sira = list(dict.fromkeys(q.get("bolum") for q in qs))  # konu başlıkları kaynak sırasında: aynı başlık kitapta ikiye bölünmesin
     full = sorted(qs, key=lambda q: (sira.index(q.get("bolum")), int(q.get("p", 0)), q.get("tag") not in ("fakulte", "tus")))  # her sorunun altında çözüm; çıkmış önce
     prac = []
