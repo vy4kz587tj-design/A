@@ -89,7 +89,7 @@ def denetle(deck, qs):
             if len(g or "") < 12 or BOS.match(g): e.append(f"{h} gerekçesi boş/kısa: {g!r}")
         if len({slss.fold(g or "") for g in q["x"].values()}) < 4: e.append("aynı gerekçe iki şıkta")
         if re.match(r"slayt(a|ta)\b", q["stem"], re.I): e.append("'Slayta göre' kökü")
-        if "_mb_" in deck and (ILAC.search(o[d]) or ILAC.search(q["stem"])): e.append("ilaç/tedavi sorusu")
+        if "_mb_" in deck and q["tag"] == "slayt" and (ILAC.search(o[d]) or ILAC.search(q["stem"])): e.append("ilaç/tedavi sorusu")
         k = slss.fold(re.sub(r"\W", "", q["stem"]))[:110] + ("|" + slss.fold(o[d]) if q["tag"] == "fakulte" else "")   # aynı kök, farklı cevap = iki ayrı sınav sorusu
         if k in gor: e.append(f"kök {gor[k]}. soruyla aynı")
         gor.setdefault(k, i)
