@@ -29,6 +29,7 @@ NOT_METIN = bytes.fromhex("0a6e1260627634315d00000050000000f2160a5b122e1a140dccc
                           "0012001a1608ffffffffffffffffff0110ffffffffffffffffff01")
 SABLON = "7E6CA4A6-7B89-57B5-84BF-FC9C3B4B7132"      # GoodNotes'un noktalı tahta şablonu
 NOKTA = 0.4
+AD_EKI = os.environ.get("GN_AD_EKI", "")      # yeniden gönderilen tahtanın hem dosya hem belge adına eklenir ("YENİ"): kullanıcı uygulamada eskisiyle karıştırmasın
 
 
 def vi(n):
@@ -161,7 +162,7 @@ def kur(deste):
         return ms((1, kime), (no, ms(*sorted(govde + ek, key=lambda c: c[0]))))
     dg = lambda v, k=1: ms((1, v), (2, ms((1, k), (2, r32()))))
     A = (10, 11, 13, 14); ol = [
-        olay(belge, 30, [(1, belge), (2, dg(f"BEYAZ TAHTA - {konu}")), (3, dg(kim())), (6, dg("P")), (7, dg(kl) if kl else None), (9, "auto"), (15, 4), (17, b""), (18, b""), (19, ms((2, ms((1, 1), (2, r32()))))), (20, 31)], A),
+        olay(belge, 30, [(1, belge), (2, dg(f"BEYAZ TAHTA - {konu}{AD_EKI}")), (3, dg(kim())), (6, dg("P")), (7, dg(kl) if kl else None), (9, "auto"), (15, 4), (17, b""), (18, b""), (19, ms((2, ms((1, 1), (2, r32()))))), (20, 31)], A),
         olay(sayfa, 54, [(1, belge), (2, sayfa), (3, dg(SABLON)), (4, dg("4XfJ7")), (15, 31), (16, 1), (17, ms((1, ms((2, ms((1, fl(NOKTA, NOKTA, NOKTA, 1)), (2, fl(*T.ZEMIN, 1)))))), (2, ms((1, 1), (2, r32())))))], A),
         olay(sayfa, 64, [(1, belge), (2, sayfa), (3, dg("Tahta 1")), (15, 24)], A)]
     ek = {k: (kim(), pdf) for k, pdf in zip(sirali, par)}
@@ -188,7 +189,7 @@ def kur(deste):
         if o[0] != "S": g, kose = next((g, k) for g, k, x0, x1 in notu if x0 <= o[2] < x1); nt += parca(o, g, kose)
     for no, sema in ((102, 24), (106, SEMA)): ol.append(olay(notlar, no, [(1, notlar), (15, sema), (16, belge)], A))
     kap = pypdfium_kapak(os.path.join(T.KOK, "out", f"BEYAZ TAHTA - {konu}.pdf"))
-    yol = os.path.join(T.KOK, "out", f"BEYAZ TAHTA - {konu}.goodnotes")
+    yol = os.path.join(T.KOK, "out", f"BEYAZ TAHTA - {konu}{AD_EKI}.goodnotes")
     with zipfile.ZipFile(yol + ".part", "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("document.info.pb", ms((1, 4))); z.writestr("index.search.pb", b""); z.writestr("index.notes.pb", akis([ms((1, notlar), (2, "notes/" + notlar))]))
         z.writestr("notes/" + notlar, akis(nt)); z.writestr("index.events.pb", akis(ol)); z.writestr("thumbnail.jpg", kap)

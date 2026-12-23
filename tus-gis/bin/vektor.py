@@ -457,6 +457,21 @@ def _koyu_alt(G, k, c):
 SUTUN = {"k1_hi_hemato": {22: (316, 560), 24: (150, 303)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt), sarı ve altçizgi çizginin öbür yanına geçmesin
 
 
+def _cizgi_kirp(op, K):
+    """altçizgi yalnız sarının altında durur: OCR çöpünün sarısız çizgisi atılır, yazıyı aşan ucu kesilir; kelime arası boşluk köprülenir.
+    op: [(x0, üst, x1, alt, renk)], K: sarı kutular [x0, üst, x1, alt]"""
+    L = []
+    for c in op:
+        x0, y0, x1, y1 = c[:4]; B = sorted((b[0], b[2], b[3] - b[1]) for b in K if b[1] + 0.4 * (b[3] - b[1]) <= y0 <= b[3] + 0.4 * (b[3] - b[1])); G = []
+        for u, v, h in B:
+            if G and u - G[-1][1] <= 1.2 * max(h, G[-1][2]): G[-1] = [G[-1][0], max(v, G[-1][1]), max(h, G[-1][2])]
+            else: G.append([u, v, h])
+        for u, v, h in G:
+            a, b = max(x0, u), min(x1, v)
+            if b - a > min(0.25 * h, 0.5 * (x1 - x0)): L.append((x0 if a - x0 < 0.1 * h else a, y0, x1 if x1 - b < 0.1 * h else b, y1, *c[4:]))
+    return L
+
+
 def isaret(deck, p, im=None):
     """fosfor + altçizgi planı → {on: zemini beyaza çeken PDF komutları (nokta, sol-alt köken), kut: [x0, üst, x1, alt, basılı yazı mı], op: [x0, üst, x1, alt, r, g, b]} ya da "".
     Açık yazı/koyu zemin → Difference ile terslenir; sonra ColorDodge (kaynak = 1 - zemin); açık renkli kelime ColorBurn ile koyulaşır."""
@@ -526,6 +541,7 @@ def isaret(deck, p, im=None):
                 if min(b[3], q[3]) - max(b[1], q[1]) > 0.6 * h: q[0], q[2] = b[2] if 0 < q[0] - b[2] < 0.5 * h else q[0], b[0] if 0 < b[0] - q[2] < 0.5 * h else q[2]
             fot += _cok_cikar(tuple(q), [b for b, *_ in kut] + fot)
     if not kut and not fot and not hal: return ""
+    d.op = _cizgi_kirp(d.op, [b for b, *_ in kut] + fot + [b[:4] for b in hal])
     G = A; frk, ter, bey = [], [], []; rk = lambda b: "%.2f %.2f %.2f %.2f re" % (b[0], ph - b[3], b[2] - b[0], b[3] - b[1]); A = _ayrik(kut)
     for b, z, ters, _ in A:
         r = rk(b)
