@@ -454,7 +454,7 @@ def _koyu_alt(G, k, c):
     return q.size > 0 and float(np.median(q[..., :3] @ np.array([0.2126, 0.7152, 0.0722], np.float32))) < 0.6
 
 
-SUTUN = {"k1_hi_hemato": {24: (150, 303)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt), sarı ve altçizgi çizginin öbür yanına geçmesin
+SUTUN = {"k1_hi_hemato": {22: (316, 560), 24: (150, 303)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt), sarı ve altçizgi çizginin öbür yanına geçmesin
 
 
 def isaret(deck, p, im=None):

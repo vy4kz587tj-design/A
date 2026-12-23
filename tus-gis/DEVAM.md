@@ -326,3 +326,9 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - Sırada: kullanıcı geri bildirimi; sonra eski yöntemle kalan mikrobiyoloji/anatomi/GİS tahtaları yeni kodla yeniden üretilecek;
   indirilmemiş kurul-1 dosyaları (embriyoloji genel, biyokimya, LAB'lar).
 - Slaytla çelişen ya da slaytta karşılığı olmayan çıkmışlar alınmadı; sayı çelişkileri soruda `!` notuyla belirtildi.
+- Cevap taraması (31 ders, 2.6 bin soru): `bin/arac/cevapdok.py` kök → doğru cevap listesi verir, `dayanak.py` soruyu ve slayttaki yeri gösterir.
+  Slaytın KENDİ hatası cevaba yansımış noktalar düzeltildi ya da iptal edildi (slaytı esas alıp geri getirme): biyoelektrik s7 sistemik dolaşımın
+  bitişi (sağ atriyum), s30 Na-Ca yönü; kalpgel s102 kıvrılma yönü (iptal); iltihap s18 rolling/marjinasyon sırası, s13 nötrofil birimi (mm³);
+  kalpkas s52 ve kalpkas2 s26 "sükun MP daha negatif"; siklus s18 atriyum basıncı 80 mmHg; hi_dolasim s41 vWF; hi_kalpdamar s70 arteriyol
+  intiması, s93 AV şant (fizyolojiyle ters, notlu); hi_kan s8 eritrosit birimi (mm³).
+- Tahtaya bakma: `cok.sh <png> <genişlik> <sütun> <deste>:<slayt,..>...` birden çok dersten slayt, `kartbak.py` kart ve checklist sayfaları.
