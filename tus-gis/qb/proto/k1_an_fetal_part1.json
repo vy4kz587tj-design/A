@@ -3,2166 +3,756 @@
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 1,
-  "hl": "göbek kordonu sayesinde",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetus ile anne arasındaki her türlü madde alışverişi hangi yapı sayesinde gerçekleşir?",
-  "o": [
-   "Göbek kordonu",
-   "Ductus arteriosus",
-   "Foramen ovale",
-   "Ductus venosus",
-   "Ligamentum teres hepatis"
-  ],
-  "why": "Fetus ve anne arasındaki her türlü madde alışverişi göbek kordonu sayesinde olur.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "A",
-  "x": {
-   "B": "Aorta descendens ile sol a. pulmonalis arasındaki bağlantıdır.",
-   "C": "Sağ atriumdan sol atriuma geçişi sağlayan deliktir.",
-   "D": "Kanı karaciğere uğratmadan v. cava inferior'a taşıyan geçittir.",
-   "E": "V. umbilicalis'in doğumdan sonra kapanmış hâlidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 1,
   "hl": "Göbek kordonu içerisinde 1 ven ve 2 arter",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Göbek kordonunda bulunan damarlar aşağıdakilerin hangisinde doğru verilmiştir?",
+  "stem": "Göbek kordonunda hangi damarlar bulunur?",
   "o": [
-   "1 ven, 1 arter",
-   "2 ven, 2 arter",
-   "1 ven, 3 arter",
-   "2 ven, 1 arter",
-   "1 ven, 2 arter"
+   "Üç ven ve bir arter",
+   "Bir ven ve iki arter",
+   "Yalnız iki arter",
+   "İki ven ve bir arter",
+   "Yalnız bir ven"
   ],
-  "why": "Göbek kordonu içerisinde 1 ven ve 2 arter bulunur.",
-  "trap": "İsim aldatır: göbek kordonunda temiz kanı VEN, kirli kanı ARTER taşır.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "E",
+  "why": "Göbek kordonu içerisinde 1 ven ve 2 arter",
+  "kod": "Kordon: **1 ven + 2 arter**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "B",
   "x": {
-   "A": "A. umbilicalis tek değil, çifttir.",
-   "B": "İkinci v. umbilicalis (sağdaki) gelişim sırasında kaybolur.",
-   "C": "Arter sayısı üç değil, ikidir.",
-   "D": "Sayılar yer değiştirmiştir; ven tek, arter çifttir."
+   "A": "Slaytta sayı farklıdır.",
+   "C": "Bir ven de bulunur.",
+   "D": "Slaytta bir ven iki arter verilir.",
+   "E": "İki arter de bulunur."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 1,
-  "hl": "Plesentadaki fetal kan v.umbilicalis",
+  "hl": "V. umbilicalis: Plesentadaki fetal kan",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Plasentada temizlenen kanı fetüse getiren damar hangisidir?",
+  "stem": "V. umbilicalis'in taşıdığı kan ve sayısı hangisinde doğru verilmiştir?",
   "o": [
-   "A. umbilicalis",
-   "V. umbilicalis",
-   "Aorta descendens",
-   "V. porta hepatis",
-   "V. cava superior"
+   "Kirli kan taşır; iki adet kalır",
+   "Temiz kan taşır; soldaki kaybolur",
+   "Hiç kaybolmaz, iki adet kalır",
+   "Kirli kan taşır; tek adettir",
+   "Temiz kan taşır; intrauterin dönemde 2 adettir, sağdaki kaybolur ve sol kalır"
   ],
-  "why": "Plasentadaki fetal kan v. umbilicalis ile fetüse gelir; temiz kan taşır.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "B",
+  "why": "V. umbilicalis: Plesentadaki fetal kan",
+  "kod": "Umbilikal ven: **temiz kan**, sol kalır.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "E",
   "x": {
-   "A": "Yönü terstir; kirli kanı fetüsten plasentaya götürür.",
-   "C": "Oksijen ve besini azalmış kanı alt extremite, karın ve pelvise götürür.",
-   "D": "İçinde venöz kan vardır ve karaciğere açılır.",
-   "E": "Fetüsün kirli kanını sağ atriuma getirir."
+   "A": "Umbilikal arterler kirli kan taşır.",
+   "B": "Sağdaki kaybolur.",
+   "C": "Sağ olanı kaybolur.",
+   "D": "Temiz kan taşır ve başlangıçta iki adettir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 1,
-  "hl": "sağ taraftaki kaybolur",
+  "hl": "A. umbilicalis: A. iliaca interna’nın dalıdır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Intrauterin hayatta iki adet olan v. umbilicalis'lerin sonraki durumu hangisidir?",
+  "stem": "A. umbilicalis hangi arterin dalıdır ve nasıl kan taşır?",
   "o": [
-   "İkisi birleşip tek ven olur",
-   "İkisi de doğuma kadar açık kalır",
-   "İkisi de doğumdan önce kapanır",
-   "Soldaki kaybolur, sağdaki kalır",
-   "Sağdaki kaybolur, soldaki kalır"
+   "A. iliaca externanın dalıdır; temiz kan taşır",
+   "A. femoralisin dalıdır",
+   "Temiz kan taşır",
+   "A. iliaca internanın dalıdır; kirli kan taşır",
+   "Aortanın doğrudan dalıdır"
   ],
-  "why": "Bu ven intrauterin hayatta 2 adettir; sağ taraftaki kaybolur, sol v. umbilicalis kalır.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "E",
+  "why": "A. umbilicalis: A. iliaca interna’nın dalıdır",
+  "kod": "Umbilikal arter: iliaka internadan, **kirli kan**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "D",
   "x": {
-   "A": "Birleşme yoktur, biri tamamen kaybolur.",
-   "B": "Biri daha intrauterin dönemde kaybolur.",
-   "C": "Sol ven açık kalır ve doğumdan 2-5 gün sonra kapanır.",
-   "D": "Taraflar terstir; kalan sol v. umbilicalis'tir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 1,
-  "hl": "A. iliaca interna’nın dalıdır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. umbilicalis aşağıdaki arterlerden hangisinin dalıdır?",
-  "o": [
-   "A. iliaca interna",
-   "A. vesicalis superior",
-   "Arcus aortae",
-   "A. pulmonalis sinistra",
-   "A. iliaca externa"
-  ],
-  "why": "A. umbilicalis, a. iliaca interna'nın dalıdır ve kirli kan taşır.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "A",
-  "x": {
-   "B": "A. umbilicalis'in açık kalan bölümü bu artere kadar olan kısımla sınırlanır.",
-   "C": "Fetüste baş, boyun ve üst extremiteye giden kanın geçtiği yerdir.",
-   "D": "Ductus arteriosus ile aorta'ya bağlanan arterdir.",
-   "E": "A. umbilicalis externa'dan değil interna'dan ayrılır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 1,
-  "hl": "Kirli kan taş",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Göbek kordonundaki damarlar ile taşıdıkları kan eşleştirmelerinden hangisi doğrudur?",
-  "o": [
-   "V. umbilicalis – kirli kan",
-   "A. umbilicalis – temiz kan",
-   "V. umbilicalis – karışık kan",
-   "A. umbilicalis – karışmamış arteriyel kan",
-   "A. umbilicalis – kirli kan"
-  ],
-  "why": "V. umbilicalis temiz, a. umbilicalis kirli kan taşır.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "E",
-  "x": {
-   "A": "Plasentadan gelen temiz kanı taşır.",
-   "B": "Arter adını taşısa da kirli kanı plasentaya götürür.",
-   "C": "Karışma, bu kan v. cava inferior ve v. portae hepatis'e ulaşınca olur.",
-   "D": "Besini ve oksijeni azalmış kan taşır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 1,
-  "hl": "fetüsün beslenmesini sağlayan kan dolaşımına",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Göbek kordonu ve damarları ile ilgili,\nI. Bir ven, iki arter içerir.\nII. A. umbilicalis, a. iliaca interna'nın dalıdır.\nIII. Intrauterin hayatta sol v. umbilicalis kaybolur.\nifadelerinden hangileri doğrudur?",
-  "o": [
-   "Yalnız I",
-   "Yalnız III",
-   "I ve II",
-   "II ve III",
-   "I, II ve III"
-  ],
-  "why": "Kordonda 1 ven ve 2 arter vardır; a. umbilicalis a. iliaca interna'nın dalıdır; kaybolan ven sağdakidir.",
-  "bolum": "Göbek kordonu ve umbilikal damarlar",
-  "akilda": "Göbek kordonu|İçinde **1 ven + 2 arter** · **V. umbilicalis**: plasentadan fetüse, **temiz** kan · Başta **2 adet**; **sağ** kaybolur, **sol** kalır · **A. umbilicalis**: **a. iliaca interna**'nın dalı, **kirli** kan",
-  "a": "C",
-  "x": {
-   "A": "II de doğrudur; a. umbilicalis, a. iliaca interna'dan ayrılır.",
-   "B": "III yanlıştır; kaybolan sağ v. umbilicalis'tir.",
-   "D": "III yanlıştır; sol ven kalır, sağ ven kaybolur.",
-   "E": "III yanlış olduğu için üçü birden seçilemez."
+   "A": "Slaytta interna ve kirli kan verilir.",
+   "B": "Slaytta a. iliaca interna verilir.",
+   "C": "Kirli kan taşır.",
+   "E": "A. iliaca internadan çıkar."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 7,
-  "hl": "kanın büyük kısmı v. porta hepatis’in kanı ile birlikte",
+  "hl": "Kanın geriye kalan kısmı da ductus venosus",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "V. umbilicalis'in getirdiği kanın büyük kısmı hangi yolu izler?",
+  "stem": "V. umbilicalisin getirdiği kanın karaciğeri atlayan bölümü hangi yolu kullanır?",
   "o": [
-   "V. porta hepatis kanıyla birlikte karaciğere girer",
-   "V. cava superior ile doğrudan sağ atriuma dökülür",
-   "V. porta hepatis ile birleşmeden karaciğere girer",
-   "Ductus venosus ile doğrudan v. cava inferior'a geçer",
-   "Ductus arteriosus ile doğrudan aorta'ya geçer"
+   "V. hepaticalar aracılığıyla gider",
+   "Foramen ovaleden geçer",
+   "Ductus venosus ile doğrudan v. cava inferiora gider",
+   "Ductus arteriosustan geçer",
+   "V. porta hepatis ile karaciğere girer"
   ],
-  "why": "V. umbilicalis'in getirdiği kanın büyük kısmı v. porta hepatis'in kanı ile birlikte karaciğere girer.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
-  "a": "A",
-  "x": {
-   "B": "V. umbilicalis kanı alttan, v. cava inferior ile gelir.",
-   "C": "Bu yol kanın bir kısmı içindir, büyük kısmı için değil.",
-   "D": "Yalnız geriye kalan (küçük) kısım bu yolu kullanır.",
-   "E": "Ductus arteriosus, a. pulmonalis kanını aorta'ya aktarır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 7,
-  "hl": "karaciğer içerisinde dağıldıktan sonra v. hepatica’lar aracılığı ile",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Karaciğer içinde dağılan umbilikal kan v. cava inferior'a hangi damarlarla ulaşır?",
-  "o": [
-   "Ductus venosus",
-   "Vv. pulmonales",
-   "A. umbilicalis",
-   "Vv. hepaticae",
-   "V. porta hepatis"
-  ],
-  "why": "Kan karaciğerde dağıldıktan sonra v. hepatica'lar aracılığı ile v. cava inferior'a taşınır.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
-  "a": "D",
-  "x": {
-   "A": "Karaciğere hiç uğramayan kanın yoludur.",
-   "B": "Akciğerlerden kalbe dönen kanı taşır.",
-   "C": "Kirli kanı plasentaya götürür.",
-   "E": "Karaciğerden çıkan değil, karaciğere kan getiren vendir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 7,
-  "hl": "ductus venosus aracılığı ile karaciğere uğramadan",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Umbilikal kanın bir bölümünü karaciğere uğratmadan v. cava inferior'a taşıyan yapı hangisidir?",
-  "o": [
-   "V. porta hepatis",
-   "Ductus venosus",
-   "Ductus arteriosus",
-   "Foramen ovale",
-   "Ligamentum venosum"
-  ],
-  "why": "Kanın geriye kalan kısmı ductus venosus aracılığı ile karaciğere uğramadan v. cava inferior'a taşınır.",
-  "trap": "VENosus = VENa cava'ya; ARTERiosus = ARTERe (aorta'ya) açılır.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
-  "a": "B",
-  "x": {
-   "A": "Kanı karaciğere sokan vendir.",
-   "C": "A. pulmonalis ile aorta arasındadır; akciğer dolaşımını atlatır.",
-   "D": "Atriumlar arasındadır; kanı sağdan sola geçirir.",
-   "E": "Ductus venosus'un kapandıktan sonraki hâlidir, kan taşımaz."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 7,
-  "hl": "karaciğere uğramadan direkt olarak v. cava inferiora",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ductus venosus fetüste hangi iki damar arasında kısa yol oluşturur?",
-  "o": [
-   "A. umbilicalis – aorta descendens",
-   "V. umbilicalis – v. cava inferior",
-   "V. umbilicalis – v. cava superior",
-   "A. pulmonalis – aorta descendens",
-   "V. porta hepatis – v. cava superior"
-  ],
-  "why": "Ductus venosus, v. umbilicalis kanını karaciğere uğratmadan v. cava inferior'a taşır.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
-  "a": "B",
-  "x": {
-   "A": "A. umbilicalis, a. iliaca interna'dan ayrılan arterdir.",
-   "C": "Kan üst değil, alt ana toplardamara ulaşır.",
-   "D": "Bu iki damarı ductus arteriosus bağlar.",
-   "E": "V. porta karaciğere açılır; superior'a bağlantısı yoktur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 7,
-  "hl": "v. porta hepatis ile birleşmeden direkt olarak",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "V. umbilicalis kanının izlediği yollarla ilgili,\nI. Büyük kısmı v. porta hepatis kanıyla birlikte karaciğere girer.\nII. Bir kısmı v. porta hepatis ile birleşmeden karaciğere girer.\nIII. Geriye kalanı ductus venosus ile v. cava superior'a dökülür.\nifadelerinden hangileri doğrudur?",
-  "o": [
-   "Yalnız I",
-   "Yalnız III",
-   "I ve II",
-   "I ve III",
-   "I, II ve III"
-  ],
-  "why": "Üç yolun sonunda da kan v. cava inferior'a ulaşır.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
+  "why": "Kanın geriye kalan kısmı da ductus venosus",
+  "kod": "Karaciğeri atlayan yol: **duktus venozus → VCI**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "C",
   "x": {
-   "A": "II de doğrudur; portal kanla birleşmeden giren bir kısım da vardır.",
-   "B": "III yanlıştır; ductus venosus v. cava inferior'a açılır.",
-   "D": "III yanlıştır; superior değil inferior olmalıydı.",
-   "E": "III'teki damar adı yanlıştır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 11,
-  "hl": "Sphincter in ductus venosus",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetal dolaşım şemasında sfinkter (sphincter) hangi yapıda işaretlenmiştir?",
-  "o": [
-   "Foramen ovale",
-   "V. cava superior",
-   "Ductus arteriosus",
-   "Ductus venosus",
-   "A. umbilicalis"
-  ],
-  "why": "Şemada “sphincter in ductus venosus” etiketi bulunur.",
-  "bolum": "Umbilikal kanın karaciğerdeki yolu",
-  "akilda": "V. umbilicalis kanının 3 yolu|**Büyük kısım**: **v. porta** kanıyla birlikte karaciğere → vv. hepaticae → VCI · **Bir kısım**: v. porta ile **birleşmeden** karaciğere → vv. hepaticae → VCI · **Geriye kalan**: **ductus venosus** ile karaciğere **uğramadan** VCI",
-  "a": "D",
-  "x": {
-   "A": "Şemada “oval foramen” olarak atriumlar arasında gösterilir.",
-   "B": "Şemada sağ atriuma üstten açılan damardır.",
-   "C": "Şemada a. pulmonalis ile aorta arasında, sfinktersiz gösterilir.",
-   "E": "Şemada plasentaya giden damar olarak gösterilir."
+   "A": "Bu yol karaciğerden geçen kanındır.",
+   "B": "Bu geçiş atriumlar arasındadır.",
+   "D": "Bu kanal pulmoner arter ile aorta arasındadır.",
+   "E": "Bu yol karaciğerden geçen kana aittir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 12,
-  "hl": "oksijen ve besin yönünden zenginleştirir",
+  "hl": "Bu yüzden karaciğer fötal / hayatın ilk dönemlerinde",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Plasentanın fetüsten gelen venöz kan üzerindeki etkisi hangisidir?",
+  "stem": "Fetal hayatın ilk dönemlerinde karaciğerin büyük olmasının nedeni hangisidir?",
   "o": [
-   "Oksijen ve besin yönünden zenginleştirir",
-   "Yalnız oksijen yönünden zenginleştirir",
-   "Oksijeni alıp besin yönünden zenginleştirir",
-   "Basıncını artırıp akciğerlere yönlendirir",
-   "Kirli kanla karıştırıp fetüse geri gönderir"
+   "V. umbilicalisin getirdiği kanın büyük çoğunluğunun karaciğerden geçmesi",
+   "Plasentanın kan üretmesi",
+   "Foramen ovalenin açık olması",
+   "Ductus arteriosusun açık olması",
+   "Akciğerlerin çalışmaması"
   ],
-  "why": "Plasenta, fetustan gelen venöz kanı oksijen ve besin yönünden zenginleştirir.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
+  "why": "Bu yüzden karaciğer fötal / hayatın ilk dönemlerinde",
+  "kod": "Fetal karaciğer büyük: **kan oradan geçiyor**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "A",
   "x": {
-   "B": "Besin de eklenir.",
-   "C": "Oksijen alınmaz, kana verilir.",
-   "D": "Kan plasentadan akciğere değil v. umbilicalis ile karaciğere gider.",
-   "E": "Karışma plasentada değil, v. cava inferior ve v. portae hepatis'te olur."
+   "B": "Plasenta kanı zenginleştirir.",
+   "C": "Bu açıklık atriumlar arasındadır.",
+   "D": "Bu kanal pulmoner dolaşımla ilgilidir.",
+   "E": "Slaytta karaciğerden geçen kan miktarı verilir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 12,
-  "hl": "Bu yüzden karaciğer fötal hayatın ilk dönemlerinde oldukça büyüktür",
+  "hl": "V. cava superiorun getirdiği kirli kan / doğrudan sağ ventriküle",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Fötal hayatın ilk dönemlerinde karaciğerin oldukça büyük olmasının nedeni hangisidir?",
+  "stem": "Fetal dönemde sağ atriuma gelen kanların yönü hangisinde doğru verilmiştir?",
   "o": [
-   "Aorta kanının tümünün karaciğere gitmesi",
-   "Plasentanın karaciğere arterle bağlanması",
-   "V. porta hepatis'in fetüste kan taşımaması",
-   "Ductus venosus'un henüz gelişmemiş olması",
-   "V. umbilicalis kanının çoğunun karaciğerden geçmesi"
+   "VCI kanı doğrudan sağ ventriküle geçer",
+   "VCS kanı foramen ovaleden sol atriuma geçer",
+   "İki kan da sağ ventriküle gider",
+   "İki kan da foramen ovaleden geçer",
+   "V. cava superiorun kirli kanı sağ ventriküle, v. cava inferiorun temiz kanı foramen ovaleden sol atriuma geçer"
   ],
-  "why": "V. umbilicalis'in getirdiği kanın büyük çoğunluğu karaciğerden geçer; bu yüzden karaciğer oldukça büyüktür.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
+  "why": "V. cava superiorun getirdiği kirli kan / doğrudan sağ ventriküle",
+  "kod": "VCI temiz → **foramen ovale** → sol atrium; VCS kirli → sağ ventrikül.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "E",
   "x": {
-   "A": "Aorta descendens kanı alt extremite, karın, pelvis ve plasentaya dağılır.",
-   "B": "Bağlantı ven (v. umbilicalis) iledir.",
-   "C": "V. porta kanı umbilikal kanla birleşerek karaciğere girer.",
-   "D": "Ductus venosus fetüste vardır, kanın kalan kısmını taşır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 12,
-  "hl": "V. cava superiorun getirdiği kirli kan doğrudan sağ ventriküle",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetüste v. cava superior'un sağ atriuma getirdiği kan esas olarak nereye geçer?",
-  "o": [
-   "Ductus venosus'a",
-   "Sinus coronarius'a",
-   "Doğrudan aorta'ya",
-   "Sağ ventriküle",
-   "Sol atriuma"
-  ],
-  "why": "V. cava superior'un getirdiği kirli kan doğrudan sağ ventriküle geçer.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "D",
-  "x": {
-   "A": "Bu yapı karaciğer düzeyindedir, sağ atriumdan sonra değildir.",
-   "B": "Kan oradan gelir; v. cava superior kanı oraya gitmez.",
-   "C": "Sağ atrium ile aorta arasında geçiş yoktur.",
-   "E": "Foramen ovale'den sol atriuma geçen, v. cava inferior'un temiz kanıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 12,
-  "hl": "temiz kan foramen ovale yoluyla sol atrium",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetüste foramen ovale yoluyla sol atriuma geçen kan hangi damarla gelir?",
-  "o": [
-   "V. cava inferior",
-   "Truncus pulmonalis",
-   "A. umbilicalis",
-   "V. cava superior",
-   "V. pulmonalis"
-  ],
-  "why": "V. cava inferior'un getirdiği temiz kan foramen ovale yoluyla sol atriuma geçer.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "A",
-  "x": {
-   "B": "Kanı kalbe getiren değil, sağ ventrikülden çıkaran damardır.",
-   "C": "Kanı kalbe değil, plasentaya taşır.",
-   "D": "Getirdiği kirli kan sağ ventriküle yönelir.",
-   "E": "Zaten sol atriuma açılır, foramen ovale'den geçmez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 12,
-  "hl": "gelen kanlar farklı yönlerde seyreder",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetal sağ atriuma gelen kan akımları ile ilgili hangisi yanlıştır?",
-  "o": [
-   "V. cava superior kanı sağ ventriküle yönelir",
-   "Bu ayrım fötal hayatın sonunda en belirgindir",
-   "İki ana venin kanı farklı yönlerde seyreder",
-   "Septum interatriale geliştikçe kanlar kısmen karışır",
-   "V. cava inferior kanı sol atriuma geçer"
-  ],
-  "why": "Bu durum fötal hayatın başlangıç kısımlarında çok belirgindir; daha sonra kanlar kısmen karışır.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "B",
-  "x": {
-   "A": "Doğru: kirli kan doğrudan sağ ventriküle geçer.",
-   "C": "Doğru: iki akım başlangıçta birbirinden ayrı ilerler.",
-   "D": "Doğru: septumun gelişmesi iki akımı kısmen karıştırır.",
-   "E": "Doğru: temiz kan foramen ovale'yi kullanır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 12,
-  "hl": "septum interatriale’nin gelişmesiyle bu kanlar kısmen",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetüste sağ atriumdaki iki ayrı kan akımının sonradan kısmen karışmasına yol açan olay hangisidir?",
-  "o": [
-   "Septum interventriculare'nin kapanması",
-   "Sağ v. umbilicalis'in kaybolması",
-   "Ductus venosus'un kapanması",
-   "Ductus arteriosus'un daralması",
-   "Septum interatriale'nin gelişmesi"
-  ],
-  "why": "Septum interatriale'nin gelişmesiyle bu kanlar kısmen karışırlar.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "E",
-  "x": {
-   "A": "Ventriküllerle ilgilidir, atrium akımını değiştirmez.",
-   "B": "Göbek kordonundaki ven sayısıyla ilgilidir.",
-   "C": "Doğumdan sonra olur ve lig. venosum'u oluşturur.",
-   "D": "Doğumdan sonra gerçekleşir."
+   "A": "Alt kavadan gelen kan sol atriuma yönelir.",
+   "B": "VCI kanı foramen ovaleden geçer.",
+   "C": "VCI kanının önemli bölümü sol atriuma geçer.",
+   "D": "Üst kavanın kanı sağ ventriküle yönelir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 13,
-  "hl": "arcus aortaya geçerek baş, boyun ve üst extremiteye gider",
+  "hl": "Bu kanın büyük bölümü arcus aortaya geçerek",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Fetüste karışan umbilikal kanın büyük bölümü arcus aortae'ye geçerek hangi bölgeyi besler?",
+  "stem": "Fetusta foramen ovaleden sol atriuma geçen temiz kan ağırlıklı olarak nereye gider?",
   "o": [
-   "Pelvis ve alt karın duvarı",
-   "Baş, boyun ve üst extremite",
-   "Akciğerler ve diaphragma",
-   "Alt extremite ve pelvis",
-   "Karın organları ve plasenta"
+   "Karaciğere",
+   "Akciğerlere",
+   "Arcus aortaya geçerek baş, boyun ve üst ekstremiteye",
+   "Alt ekstremiteye ve pelvise",
+   "Plasentaya doğrudan geri döner"
   ],
-  "why": "Bu kanın büyük bölümü arcus aorta'ya geçerek baş, boyun ve üst extremiteye gider.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "B",
-  "x": {
-   "A": "Daha az oksijenli kanı alan alt yarıya aittir.",
-   "C": "Akciğerler ancak doğumla birlikte havalanır ve kanlanması artar.",
-   "D": "Bu bölgeye aorta descendens kanı gider.",
-   "E": "Aorta descendens ve a. umbilicalis'in dağılım alanıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 13,
-  "hl": "büyük çoğunluğu truncus pulmonalis’ten",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetüste aorta descendens'teki kanın büyük çoğunluğu nereden gelir?",
-  "o": [
-   "Truncus pulmonalis",
-   "V. umbilicalis",
-   "A. umbilicalis",
-   "V. pulmonalis",
-   "Arcus aortae"
-  ],
-  "why": "Aorta descendens'teki kanın büyük çoğunluğu truncus pulmonalis'ten, az bir kısmı arcus aortae'den gelir.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "A",
-  "x": {
-   "B": "Kanı aorta'ya değil v. cava inferior'a ulaşır.",
-   "C": "Aorta descendens'ten kan alan taraftadır, kan veren değil.",
-   "D": "Sol atriuma açılır.",
-   "E": "Buradan yalnız az bir kısmı gelir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 13,
-  "hl": "daha az besin ve oksijen vardır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetüste aorta descendens kanı için hangisi doğrudur?",
-  "o": [
-   "Tümü arcus aortae'den gelir",
-   "Plasentaya hiç uğramaz",
-   "Besin ve oksijeni daha azdır",
-   "Fetüsün en temiz kanıdır",
-   "Baş ve boyuna dağılır"
-  ],
-  "why": "Bu kanın içerisinde daha az besin ve oksijen vardır.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
+  "why": "Bu kanın büyük bölümü arcus aortaya geçerek",
+  "kod": "En temiz kan: **baş-boyun-kol**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "C",
   "x": {
-   "A": "Arcus aortae'den yalnız az bir kısmı gelir.",
-   "B": "Bir kısmı a. umbilicalis'lerle plasentaya döner.",
-   "D": "En temiz kan v. umbilicalis'tedir.",
-   "E": "Bu bölgeyi arcus aortae kanı besler."
+   "A": "Karaciğere umbilikal ven kanı gelir.",
+   "B": "Fetal akciğer dolaşımı azdır.",
+   "D": "Bu alanlar aorta descendens kanıyla beslenir.",
+   "E": "Dönüş umbilikal arterlerledir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 13,
-  "hl": "a. umbilicalisler aracılığı ile plasentaya geri döner",
+  "hl": "Aorta descendens’teki kanın büyük çoğunluğu truncus",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Aorta descendens kanının bir kısmı temizlenmek üzere plasentaya hangi damarlarla döner?",
+  "stem": "Aorta descendensteki kan ağırlıklı olarak nereden gelir ve nereye gider?",
   "o": [
-   "Vv. hepaticae",
-   "Vv. umbilicales",
-   "Aa. vesicales superiores",
-   "Aa. umbilicales",
-   "Aa. pulmonales"
+   "Baş ve boyna gider",
+   "Doğrudan karaciğere gider",
+   "Akciğerlere gider",
+   "Büyük çoğunluğu truncus pulmonalisten, az kısmı arcus aortaeden gelir; alt ekstremite, karın-pelvis organlarına ve plasentaya gider",
+   "Tamamı arcus aortaeden gelir"
   ],
-  "why": "Kanın bir kısmı temizlenmek üzere a. umbilicalis'ler aracılığı ile plasentaya geri döner.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
+  "why": "Aorta descendens’teki kanın büyük çoğunluğu truncus",
+  "kod": "İnen aorta: **duktus arteriozustan** gelen kan, alt yarıya + plasentaya.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "D",
   "x": {
-   "A": "Karaciğer kanını v. cava inferior'a boşaltır.",
-   "B": "Yönü terstir; plasentadan fetüse kan getirir.",
-   "C": "A. umbilicalis'in kapanmayan bölümüyle ilişkilidir, plasentaya ulaşmaz.",
-   "E": "Sağ ventrikül kanını akciğere ve ductus arteriosus'a taşır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 13,
-  "hl": "v. cava inferior ve v. portae hepatis’teki venöz kan ile karışır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "V. umbilicalis ile gelen temiz kan ilk olarak hangi damarlardaki venöz kan ile karışır?",
-  "o": [
-   "V. cava superior ve sinus coronarius",
-   "Vv. pulmonales ve v. cava superior",
-   "V. iliaca interna ve v. renalis",
-   "A. umbilicalis ve a. iliaca interna",
-   "V. cava inferior ve v. portae hepatis"
-  ],
-  "why": "Temiz kan, v. cava inferior ve v. portae hepatis'teki venöz kan ile karışır.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "E",
-  "x": {
-   "A": "Bu damarlar kalbe üstten ve arkadan kirli kan getirir.",
-   "B": "Umbilikal kan bu damarlara ulaşmaz.",
-   "C": "Umbilikal kan pelvis ve böbrek venlerine girmez.",
-   "D": "İkisi de arterdir; kan plasentaya gider."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 13,
-  "hl": "temiz kan v. umbilicalis ile fetusa gelir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Plasentadan ayrılan bir eritrositin baş-boyuna ulaşırken izlediği sıra hangisidir?",
-  "o": [
-   "V. umbilicalis → v. cava superior → sağ ventrikül → arcus aortae",
-   "A. umbilicalis → v. cava inferior → sol atrium → arcus aortae",
-   "V. umbilicalis → v. cava inferior → foramen ovale → arcus aortae",
-   "V. umbilicalis → ductus arteriosus → sol atrium → arcus aortae",
-   "V. umbilicalis → truncus pulmonalis → foramen ovale → aorta descendens"
-  ],
-  "why": "Temiz kan v. umbilicalis ile gelir, v. cava inferior'dan foramen ovale yoluyla sola geçer ve arcus aortae ile baş, boyuna gider.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "C",
-  "x": {
-   "A": "V. cava superior bu yolda yer almaz.",
-   "B": "A. umbilicalis plasentaya giden damardır.",
-   "D": "Ductus arteriosus sol atriuma açılmaz, a. pulmonalis'i aorta'ya bağlar.",
-   "E": "Foramen ovale atriumlar arasındadır ve aorta descendens alt bölgeyi besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 9,
-  "hl": "Oxygen-rich Blood Umbilical Arteries",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "“Fetal Circulation” şemasında kanın akciğer yerine aorta'ya yönlendiği bağlantı hangi adla gösterilmiştir?",
-  "o": [
-   "Ductus venosus",
-   "Umbilical vein",
-   "Foramen ovale",
-   "Umbilical artery",
-   "Ductus arteriosus"
-  ],
-  "why": "Şemada a. pulmonalis ile aorta arasındaki bağlantı ductus arteriosus olarak gösterilir.",
-  "bolum": "Fetüste kanın kalpten geçişi ve dağılımı",
-  "akilda": "Fetal dolaşım özeti|Plasenta kanı **oksijen + besin**le zenginleştirir · Kanın çoğu karaciğerden geçer → **karaciğer büyük** · **VCS** kirli kanı → **sağ ventrikül** · **VCI** temiz kanı → **foramen ovale** → **sol atrium** · Arcus aortae → **baş, boyun, üst extremite** · Aorta descendens → **alt extremite, karın, pelvis**; bir kısmı **a. umbilicalis** ile plasentaya",
-  "a": "E",
-  "x": {
-   "A": "Şemada karaciğer düzeyinde, umbilikal ven ile alt ana ven arasındadır.",
-   "B": "Şemada plasentadan gelen oksijenden zengin damardır.",
-   "C": "Şemada iki atrium arasındaki açıklıktır.",
-   "D": "Şemada plasentaya dönen damardır."
+   "A": "Bu bölgeler arcus aortae kanıyla beslenir.",
+   "B": "Karaciğere umbilikal ven kanı gider.",
+   "C": "Fetal akciğer dolaşımı sınırlıdır.",
+   "E": "Büyük çoğunluğu truncus pulmonalisten gelir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 14,
-  "hl": "solunumun başlaması, akciğerlerin hava ile dolması",
+  "hl": "Sol atrium basıncının yükselmesiyle birlikte foramen ovale",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Doğumda solunumun başlaması ve akciğerlerin hava ile dolması hangi olayın sonucudur?",
+  "stem": "Doğumdan sonra foramen ovale nasıl kapanır?",
   "o": [
-   "Foramen ovale'nin kapanması",
-   "Plasenta ile bağlantının kesilmesi",
-   "Sağ atrium basıncının artması",
-   "Ductus venosus'un kapanması",
-   "Ductus arteriosus'un büzülmesi"
+   "Umbilikal ven kapanınca kapanır",
+   "Akciğerlerden dönen kan artınca sol atrium basıncı yükselir ve kapakçık sağa itilerek delik kapanır",
+   "Sağ atrium basıncı yükselerek kapanır",
+   "Ductus arteriosus kapanınca kapanır",
+   "Hiç kapanmaz"
   ],
-  "why": "Plasentanın yeni doğan ile bağlantısının kesilmesi sonucu solunum başlar ve akciğerler hava ile dolar.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Doğumda ne olur?|Plasenta bağlantısı kesilir → **solunum başlar**, akciğer havalanır · Akciğerden dönen kan ↑ → **sol atrium basıncı ↑** · Kapakçık **sağa** itilir → foramen ovale kapanır · Sağ atrium kanının **tümü** sağ ventriküle ve akciğere gider",
+  "why": "Sol atrium basıncının yükselmesiyle birlikte foramen ovale",
+  "kod": "Sol atrium basıncı ↑ → **foramen ovale kapanır**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "B",
   "x": {
-   "A": "Bu, solunum başladıktan ve sol atrium basıncı arttıktan sonra olur.",
-   "C": "Doğumda sağ atrium basıncı sola göre düşer.",
-   "D": "Karaciğer düzeyindeki bu kapanma solunumu başlatmaz.",
-   "E": "Solunumun başlamasının nedeni değil, sonucudur."
+   "A": "Kapanma atrium basınçlarıyla ilgilidir.",
+   "C": "Sol atrium basıncı yükselir.",
+   "D": "Kapanma basınç farkıyla olur.",
+   "E": "Doğumdan sonra kapanır."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 14,
-  "hl": "sol atrium basıncı yükselir",
+  "p": 15,
+  "hl": "Septum interatriale ile / kapağın kaynaşması sonucu, fossa ovalis",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Doğumdan sonra sol atrium basıncının yükselmesinin nedeni hangisidir?",
+  "stem": "Foramen ovalenin anatomik kapanması sonucu hangi yapı oluşur ve kapanmama sıklığı nedir?",
   "o": [
-   "Plasentadan gelen kanın artması",
-   "Pulmoner damar direncinin artması",
-   "V. cava inferior kanının sola geçmesi",
-   "Akciğerlerden dönen kanın artması",
-   "Ductus arteriosus'un genişlemesi"
+   "Fossa ovalis oluşur; %10-15 sıklıkta anatomik kapanma olmaz",
+   "Lig. teres hepatis oluşur",
+   "Her zaman kapanır",
+   "Lig. venosum oluşur",
+   "Lig. arteriosum oluşur; %25 sıklıkta kapanmaz"
   ],
-  "why": "Akciğerlerden kalbe dönen kan miktarının artması nedeniyle sol atrium basıncı yükselir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Doğumda ne olur?|Plasenta bağlantısı kesilir → **solunum başlar**, akciğer havalanır · Akciğerden dönen kan ↑ → **sol atrium basıncı ↑** · Kapakçık **sağa** itilir → foramen ovale kapanır · Sağ atrium kanının **tümü** sağ ventriküle ve akciğere gider",
+  "why": "Septum interatriale ile / kapağın kaynaşması sonucu, fossa ovalis",
+  "kod": "Foramen ovale → **fossa ovalis**; %10-15 kapanmaz.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "A",
+  "x": {
+   "B": "Bu bağ umbilikal venden kalır.",
+   "C": "%10-15 oranında kapanmaz.",
+   "D": "Bu bağ ductus venosustan kalır.",
+   "E": "Lig. arteriosum ductus arteriosustan kalır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 15,
+  "hl": "şiddetli / ağlama nöbetlerinde geri dönüşümlü",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Yenidoğanda fizyolojik kapanma neden geri dönüşümlü olabilir?",
+  "o": [
+   "Uyku sırasında geri döner",
+   "Doğumdan bir yıl sonra geri döner",
+   "Beslenme sırasında geri döner",
+   "Şiddetli ağlama nöbetlerinde kapanma geri döner ve bebek siyanotik tabloya girebilir",
+   "Hiçbir zaman geri dönmez"
+  ],
+  "why": "şiddetli / ağlama nöbetlerinde geri dönüşümlü",
+  "kod": "Ağlarken **fizyolojik kapanma açılır** → siyanoz.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "D",
   "x": {
-   "A": "Doğumda plasenta bağlantısı kesilir.",
-   "B": "Direnç artmaz, önemli ölçüde düşer.",
-   "C": "Fetal dönemin özelliğidir; doğumdan sonra bu geçiş kapanır.",
-   "E": "Ductus arteriosus doğumdan sonra büzülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 14,
-  "hl": "kapakçık sağa itilerek delik kapatılır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Doğumdan sonra foramen ovale'nin kapanma mekanizması hangisidir?",
-  "o": [
-   "Sol atrium basıncıyla kapakçığın sağa itilmesi",
-   "Düz kas kasılmasıyla deliğin daralması",
-   "Sağ atrium basıncıyla kapakçığın sola itilmesi",
-   "Deliğin kan pıhtısı ile tıkanması",
-   "Septum interventriculare'nin deliği örtmesi"
-  ],
-  "why": "Sol atrium basıncının yükselmesiyle foramen ovale üzerindeki kapakçık sağa itilerek delik kapatılır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Doğumda ne olur?|Plasenta bağlantısı kesilir → **solunum başlar**, akciğer havalanır · Akciğerden dönen kan ↑ → **sol atrium basıncı ↑** · Kapakçık **sağa** itilir → foramen ovale kapanır · Sağ atrium kanının **tümü** sağ ventriküle ve akciğere gider",
-  "a": "A",
-  "x": {
-   "B": "Bu mekanizma a. umbilicalis'in kapanmasına aittir.",
-   "C": "Yön terstir; yükselen basınç sol atriumdadır.",
-   "D": "Kapanma basınç farkı ve kapakçıkla olur.",
-   "E": "Bu septum ventriküller arasındadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 14,
-  "hl": "sağ atrium’a gelen kanın tümü sağ ventriküle",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Foramen ovale kapandıktan sonra sağ atriuma gelen kan nereye gider?",
-  "o": [
-   "Tümü sol atriuma ve aorta'ya",
-   "Yarısı sol atriuma, yarısı akciğerlere",
-   "Tümü sağ ventriküle ve akciğerlere",
-   "Büyük kısmı ductus arteriosus ile aorta'ya",
-   "Tümü ductus venosus ile karaciğere"
-  ],
-  "why": "Foramen ovale'nin kapanması ile sağ atriuma gelen kanın tümü sağ ventriküle ve akciğerlere gönderilir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Doğumda ne olur?|Plasenta bağlantısı kesilir → **solunum başlar**, akciğer havalanır · Akciğerden dönen kan ↑ → **sol atrium basıncı ↑** · Kapakçık **sağa** itilir → foramen ovale kapanır · Sağ atrium kanının **tümü** sağ ventriküle ve akciğere gider",
-  "a": "C",
-  "x": {
-   "A": "Bu geçiş foramen ovale açıkken olabilirdi.",
-   "B": "Delik kapanınca atriumlar arası geçiş kalmaz.",
-   "D": "Doğumdan sonra ductus arteriosus büzülerek kapanır.",
-   "E": "Karaciğer yolu umbilikal kana aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 14,
-  "hl": "akciğerlerin hava ile dolması gerçekleşir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Doğumdan sonraki olayların doğru sırası hangisidir?\nI. Sol atrium basıncı yükselir.\nII. Akciğerler hava ile dolar.\nIII. Foramen ovale kapanır.\nIV. Akciğerlerden dönen kan artar.",
-  "o": [
-   "I – II – IV – III",
-   "II – I – III – IV",
-   "II – IV – I – III",
-   "IV – II – I – III",
-   "II – IV – III – I"
-  ],
-  "why": "Akciğer havalanır → dönen kan artar → sol atrium basıncı yükselir → foramen ovale kapanır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Doğumda ne olur?|Plasenta bağlantısı kesilir → **solunum başlar**, akciğer havalanır · Akciğerden dönen kan ↑ → **sol atrium basıncı ↑** · Kapakçık **sağa** itilir → foramen ovale kapanır · Sağ atrium kanının **tümü** sağ ventriküle ve akciğere gider",
-  "a": "C",
-  "x": {
-   "A": "Sol atrium basıncı, akciğerden dönen kan artmadan yükselmez.",
-   "B": "Basınç artışı, dönen kanın artmasından sonra gelir.",
-   "D": "Kan dönüşü, akciğerler havalandıktan sonra artar.",
-   "E": "Kapanma için önce sol atrium basıncı yükselmelidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "iki aşamada gerçekleşir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Foramen ovale'nin kapanması hangi iki aşamada gerçekleşir?",
-  "o": [
-   "Önce anatomik, sonra fizyolojik",
-   "Önce sağdan, sonra soldan",
-   "Önce spazm, sonra pıhtılaşma",
-   "Önce daralma, sonra bağ oluşumu",
-   "Önce fizyolojik, sonra anatomik"
-  ],
-  "why": "Fizyolojik kapanma birkaç ay sonra anatomik tam kapanma hâline dönüşür.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "E",
-  "x": {
-   "A": "Sıra terstir; basınç farkına bağlı kapanma önce gelir.",
-   "B": "Aşamalar tarafa göre değil, işlev ve yapıya göre ayrılır.",
-   "C": "Kapanma damar spazmı ile değil, kapakçık ile olur.",
-   "D": "Büzülüp bağa dönüşen ductus arteriosus'tur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "pulmoner damar direncinin önemli ölçüde düşmesi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sağ atrium basıncının sol atriumdakinden düşük hâle gelmesini sağlayan değişiklik hangisidir?",
-  "o": [
-   "Pulmoner damar direncinin düşmesi",
-   "V. umbilicalis akımının artması",
-   "Sistemik damar direncinin düşmesi",
-   "Pulmoner damar direncinin yükselmesi",
-   "Sağ ventrikülün hipertrofiye uğraması"
-  ],
-  "why": "Akciğerlerdeki pulmoner damar direncinin önemli ölçüde düşmesi, sağ atriumdaki basıncı soldakinden daha düşük hâle dönüştürür.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "A",
-  "x": {
-   "B": "Doğumla birlikte plasenta bağlantısı kesilir.",
-   "C": "Değişen, akciğer damarlarındaki dirençtir.",
-   "D": "Direnç artsaydı sağ kalbin basıncı da artardı.",
-   "E": "Hipertrofi VSD ve Fallot tetralojisinde görülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "şiddetli ağlama nöbetlerinde geri dönüşümlü",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İki haftalık sağlıklı bir bebek yalnız şiddetli ağlama nöbetlerinde morarmaktadır. En olası açıklama hangisidir?",
-  "o": [
-   "A. umbilicalis'lerin doğumdan sonra geç kapanması",
-   "Foramen ovale'deki fizyolojik kapanmanın geri dönmesi",
-   "Ductus venosus'un yeniden açılması",
-   "Lig. teres hepatis'in gerilmesi",
-   "Septum interventriculare'de sonradan delik oluşması"
-  ],
-  "why": "Bu fizyolojik kapanma yenidoğanda şiddetli ağlama nöbetlerinde geri dönüşümlüdür; bebeğin siyanotik tabloya girmesine neden olur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "B",
-  "x": {
-   "A": "Doğumdan birkaç dakika sonra kapanırlar ve siyanoz yapmazlar.",
-   "C": "Ductus venosus kapanınca lig. venosum'a dönüşür.",
-   "D": "Kapanmış v. umbilicalis'tir, dolaşıma etkisi yoktur.",
-   "E": "VSD embriyolojik bir kapanma kusurudur, ağlamayla oluşmaz."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "birkaç ay sonra anatomik tam kapanma",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Foramen ovale'nin anatomik tam kapanması ne zaman gerçekleşir?",
-  "o": [
-   "Doğumdan birkaç dakika sonra",
-   "İlk solunumla birlikte",
-   "Birkaç ay sonra",
-   "Doğumdan hemen önce",
-   "Doğumdan 2-5 gün sonra"
-  ],
-  "why": "Fizyolojik kapanma, birkaç ay sonra anatomik tam kapanma hâline dönüşür.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "C",
-  "x": {
-   "A": "A. umbilicalis'lerin kapanma zamanıdır.",
-   "B": "İlk solunumla yalnız fizyolojik kapanma başlar.",
-   "D": "Fetüste açık kalması gerekir; kapanma doğumdan sonradır.",
-   "E": "V. umbilicalis'in kapanma zamanıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "kapağın kaynaşması sonucu, fossa ovalis oluşur",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Septum interatriale ile foramen ovale kapağının kaynaşması sonucu hangi yapı oluşur?",
-  "o": [
-   "Ligamentum umbilicale mediale",
-   "Ligamentum venosum",
-   "Ligamentum arteriosum",
-   "Fossa ovalis",
-   "Ligamentum teres hepatis"
-  ],
-  "why": "Septum interatriale ile kapağın kaynaşması sonucu fossa ovalis oluşur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "D",
-  "x": {
-   "A": "A. umbilicalis'in artığıdır.",
-   "B": "Ductus venosus'un artığıdır.",
-   "C": "Ductus arteriosus'un artığıdır.",
-   "E": "V. umbilicalis'in artığıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 15,
-  "hl": "%10-15 sıklıkta anatomik kapanma olmaz",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İnsanların yaklaşık yüzde kaçında foramen ovale'nin anatomik kapanması gerçekleşmez?",
-  "o": [
-   "%10-15",
-   "%0,01-0,02",
-   "%1-2",
-   "%60-70",
-   "%40-50"
-  ],
-  "why": "%10-15 sıklıkta anatomik kapanma olmaz.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Foramen ovale kapanması|**Fizyolojik (önce)**: pulmoner direnç ↓ → sağ atrium basıncı < sol; **geri dönebilir** (şiddetli ağlama → siyanoz) · **Anatomik (sonra)**: **birkaç ay** sonra tam kapanma → **fossa ovalis** · **%10-15** anatomik kapanma olmaz",
-  "a": "A",
-  "x": {
-   "B": "Dextrocardi'nin görülme sıklığıdır.",
-   "C": "Slaytta verilen oran bunun çok üstündedir.",
-   "D": "Kapanmama istisnadır, çoğunluk değildir.",
-   "E": "Kapanma çoğu kişide gerçekleşir; oran bu kadar yüksek değildir."
+   "A": "Slaytta ağlama nöbetleri belirtilir.",
+   "B": "Slaytta yenidoğan dönemi verilir.",
+   "C": "Slaytta ağlama nöbetleri verilir.",
+   "E": "Ağlama nöbetlerinde geri dönüşümlüdür."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 16,
-  "hl": "lig. arteriosum (Botalli)",
+  "hl": "Yerine lig. arteriosum (Botalli)",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Ductus arteriosus'un kapanmasından sonra yerinde kalan bağ hangisidir?",
+  "stem": "Ductus arteriosus doğumdan sonra nasıl kapanır ve yerine ne kalır?",
   "o": [
-   "Lig. umbilicale mediale",
-   "Lig. arteriosum",
-   "Lig. umbilicale laterale",
-   "Lig. teres hepatis",
-   "Lig. venosum"
+   "Solunumun başlamasıyla büzülerek kapanır; yerine lig. arteriosum (Botalli) kalır",
+   "Yerine fossa ovalis kalır",
+   "Yerine lig. venosum kalır",
+   "Yerine lig. teres hepatis kalır",
+   "Hiç kapanmaz"
   ],
-  "why": "Yerine lig. arteriosum (Botalli) adı verilen bir bağ kalır.",
-  "trap": "Botalli = lig. ARTERIOSUM.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "B",
+  "why": "Yerine lig. arteriosum (Botalli)",
+  "kod": "Duktus arteriozus → **lig. arteriosum (Botalli)**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "A",
   "x": {
-   "A": "A. umbilicalis'in kapanan bölümünden oluşur.",
-   "C": "Slaytta fetal dolaşım artıkları arasında yer almaz.",
-   "D": "V. umbilicalis'in artığıdır.",
-   "E": "Ductus venosus'un artığıdır."
+   "B": "Bu yapı foramen ovaleden kalır.",
+   "C": "Bu bağ ductus venosustan kalır.",
+   "D": "Bu bağ umbilikal venden kalır.",
+   "E": "Doğumdan sonra kapanır."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 16,
-  "hl": "yaklaşık 1-3 aylık bir süre gerekir",
+  "hl": "yaklaşık / 1-3 aylık bir süre gerekir",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Ductus arteriosus'un anatomik olarak tam kapanması için yaklaşık ne kadar süre gerekir?",
+  "stem": "Ductus arteriosusun anatomik olarak tam kapanması ne kadar sürer?",
   "o": [
-   "1-2 yıl",
+   "Doğumda hemen tamamlanır",
+   "1 yıl",
+   "Yaklaşık 1-3 ay",
    "Birkaç dakika",
-   "6-9 ay",
-   "1-3 ay",
    "2-5 gün"
   ],
-  "why": "Ductus arteriosus'un anatomik olarak tam kapanabilmesi için yaklaşık 1-3 aylık bir süre gerekir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "D",
-  "x": {
-   "A": "Kapanma ilk üç ay içinde tamamlanır.",
-   "B": "A. umbilicalis'ler bu sürede kapanır.",
-   "C": "Verilen üst sınır üç aydır.",
-   "E": "V. umbilicalis için verilen süredir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 16,
-  "hl": "solunumun başlaması ile ductus arteriosus büzülerek kapanır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ductus arteriosus'un büzülerek kapanmasını başlatan olay hangisidir?",
-  "o": [
-   "Karaciğerin küçülmesi",
-   "Sağ ventrikülün büyümesi",
-   "Solunumun başlaması",
-   "Fossa ovalis'in oluşması",
-   "V. umbilicalis'in kapanması"
-  ],
-  "why": "Doğumdan sonra solunumun başlaması ile ductus arteriosus büzülerek kapanır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "why": "yaklaşık / 1-3 aylık bir süre gerekir",
+  "kod": "Duktus arteriozus: anatomik kapanma **1-3 ay**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "C",
   "x": {
-   "A": "Ductus arteriosus ile ilişkisi yoktur.",
-   "B": "Fetal dönemde sağ ventrikül zaten soldaki kadar gelişmiştir.",
-   "D": "Foramen ovale'nin geç dönem sonucudur.",
-   "E": "2-5 gün sonra olur, ductus arteriosus'u etkilemez."
+   "A": "Anatomik kapanma aylar alır.",
+   "B": "Slaytta 1-3 ay verilir.",
+   "D": "Bu süre a. umbilicalislerin kapanmasına aittir.",
+   "E": "Bu süre v. umbilicalisin kapanmasına aittir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 16,
-  "hl": "damar duvarındaki düz kasların kasılması",
+  "p": 17,
+  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "A. umbilicalis'ler doğumdan ne kadar sonra ve hangi mekanizmayla kapanır?",
+  "stem": "V. umbilicalis ve ductus venosus kapanınca hangi bağlar oluşur?",
   "o": [
-   "2-5 gün sonra, düz kas kasılmasıyla",
-   "Birkaç ay sonra, kapakçık kaynaşmasıyla",
-   "Birkaç dakika sonra, kapakçık itilmesiyle",
-   "1-3 ay sonra, bağ dokusu gelişimiyle",
-   "Birkaç dakika sonra, düz kas kasılmasıyla"
+   "Hiçbir bağ oluşmaz",
+   "V. umbilicalisten lig. teres hepatis, ductus venosustan lig. venosum",
+   "Ductus venosustan lig. arteriosum oluşur",
+   "İkisinden de lig. umbilicale mediale oluşur",
+   "V. umbilicalisten lig. venosum oluşur"
   ],
-  "why": "A. umbilicalis'lerin kapanması, doğumdan birkaç dakika sonra damar duvarındaki düz kasların kasılması sonucu gerçekleşir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "why": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
+  "kod": "Umbilikal ven → **lig. teres hepatis**; duktus venozus → lig. venosum.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "B",
+  "x": {
+   "A": "Kapanan yapılardan bağlar kalır.",
+   "C": "Bu bağ ductus arteriosustan kalır.",
+   "D": "Bu bağ umbilikal arterlerden kalır.",
+   "E": "Bu bağ ductus venosustan kalır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 17,
+  "hl": "Fetal dönemde sağ kalp büyük dolaşıma katıldığından",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Doğum öncesi ve sonrası ventriküllerin gelişimi hangisinde doğru verilmiştir?",
+  "o": [
+   "Doğumdan sonra fark oluşmaz",
+   "Fetal dönemde sağ ventrikül gelişmez",
+   "Fetal dönemde sol ventrikül çok daha kalındır",
+   "Doğumdan sonra sağ kalp daha kuvvetli olur",
+   "Fetal dönemde sağ ventrikül sol kadar gelişmiştir; doğumdan sonra direnç farkı nedeniyle sol kalp daha kuvvetli olur"
+  ],
+  "why": "Fetal dönemde sağ kalp büyük dolaşıma katıldığından",
+  "kod": "Fetüste iki ventrikül eşit; doğumdan sonra **sol kuvvetlenir**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "E",
   "x": {
-   "A": "2-5 gün, v. umbilicalis için verilir.",
-   "B": "Bu mekanizma foramen ovale'ye aittir.",
-   "C": "Süre doğru ama kapakçık yalnız foramen ovale'dedir.",
-   "D": "1-3 ay, ductus arteriosus'un tam kapanma süresidir."
+   "A": "Direnç farkı nedeniyle fark oluşur.",
+   "B": "Sol kadar gelişmiştir.",
+   "C": "Fetal dönemde iki ventrikül benzerdir.",
+   "D": "Sol kalp daha kuvvetli olur."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 21,
-  "hl": "Arterin göbekten a. vesicalis superior’a kadar olan bölümü",
+  "p": 18,
+  "hl": "Patent ductus arteriosus: Ductus arteriosus’un doğumdan sonra açık",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Lig. umbilicale mediale hangi damar bölümünün kapanmasıyla oluşur?",
+  "stem": "Patent ductus arteriosus nedir ve bu kanal hangi yapılar arasındadır?",
   "o": [
-   "Ductus arteriosus'un aorta – a. pulmonalis arası",
-   "Ductus venosus'un v. umbilicalis – v. cava inferior arası",
-   "A. umbilicalis'in göbek – a. vesicalis superior arası",
-   "A. umbilicalis'in a. iliaca interna – a. vesicalis superior arası",
-   "V. umbilicalis'in göbek – karaciğer arası"
+   "Foramen ovalenin açık kalmasıdır",
+   "Ductus arteriosusun doğumdan sonra açık kalmasıdır; aorta descendens ile sol a. pulmonalis arasındadır",
+   "Aorta ile sağ pulmoner arter arasındadır",
+   "VCS ile sağ atrium arasındadır",
+   "Septum interventricularenin açık kalmasıdır"
   ],
-  "why": "Arterin göbekten a. vesicalis superior'a kadar olan bölümü kapanır; lig. umbilicale mediale'yi oluşturur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "C",
+  "why": "Patent ductus arteriosus: Ductus arteriosus’un doğumdan sonra açık",
+  "kod": "PDA: **inen aorta ↔ sol pulmoner arter** açık kalır.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "B",
   "x": {
-   "A": "Buradan lig. arteriosum oluşur.",
-   "B": "Buradan lig. venosum oluşur.",
-   "D": "Bu başlangıç bölümü açık kalır.",
-   "E": "Buradan lig. teres hepatis oluşur."
+   "A": "Bu durum ASD'dir.",
+   "C": "Slaytta sol pulmoner arter verilir.",
+   "D": "Slaytta aorta ve sol pulmoner arter verilir.",
+   "E": "Bu durum VSD'dir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 21,
-  "hl": "lig. umbilicale mediale’yi oluştururlar",
-  "tag": "fakulte",
-  "src": "2023-24 Kurul 1, S5",
-  "stem": "Doğumdan sonra a. umbilicalis'lerin kapanması sonucu oluşan yapı aşağıdakilerden hangisidir?",
-  "o": [
-   "Lig. umbilicale mediale",
-   "Lig. arteriosum",
-   "Lig. venosum",
-   "Lig. teres hepatis",
-   "Lig. arcuatum"
-  ],
-  "why": "Arterin göbekten a. vesicalis superior'a kadar olan bölümü kapanır; lig. umbilicale mediale'yi oluşturur.",
-  "trap": "Arter → lig. umbilicale MEDIALE, ven → lig. TERES hepatis.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "A",
-  "x": {
-   "B": "Kapanan ductus arteriosus'un yerinde kalan bağdır.",
-   "C": "Ductus venosus'un kapanmasıyla oluşur.",
-   "D": "V. umbilicalis'in kapanmasıyla oluşur.",
-   "E": "Fetal damarların kapanmasıyla oluşan bir bağ değildir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 21,
-  "hl": "Geri kalan bölümü açık kalır",
+  "p": 18,
+  "hl": "Açık / kalan ductus arteriosus aorta’daki yüksek basınçlı",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "A. umbilicalis'in doğumdan sonra kapanmayıp açık kalan bölümü hangisidir?",
+  "stem": "Patent ductus arteriosusta kan akımı ve sonucu hangisidir?",
   "o": [
+   "Pulmoner basınç düşer",
+   "Siyanoz olmadan iyileşir",
+   "Pulmoner arterden aortaya geçer",
+   "Aortadaki yüksek basınçlı kan a. pulmonalise geçer ve pulmoner dolaşım basıncı yükselir",
+   "Kan akımı durur"
+  ],
+  "why": "Açık / kalan ductus arteriosus aorta’daki yüksek basınçlı",
+  "kod": "PDA: **aorta → pulmoner arter** şant, pulmoner basınç ↑.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "D",
+  "x": {
+   "A": "Pulmoner basınç yükselir.",
+   "B": "Cerrahi olarak kesilip bağlanması gerekir.",
+   "C": "Doğumdan sonra akım ters yöndedir.",
+   "E": "Açık kanaldan akım sürer."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 21,
+  "hl": "Arterin göbekten a. vesicalis superior’a kadar olan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. umbilicalislerin kapanması nasıl olur ve hangi bağ oluşur?",
+  "o": [
+   "Lig. venosumu oluşturur",
    "Hiçbir bölümü açık kalmaz",
-   "Göbek kordonu içindeki bölümü",
-   "Göbek ile a. vesicalis superior arası",
-   "Göbek deliğine komşu uç bölümü",
-   "A. vesicalis superior'a kadarki ilk bölümü"
+   "Doğumdan birkaç dakika sonra düz kas kasılmasıyla kapanır; göbekten a. vesicalis superiora kadar olan bölüm lig. umbilicale medialeyi oluşturur",
+   "Tamamı kapanır ve lig. teres hepatisi oluşturur",
+   "2-5 günde kapanır"
   ],
-  "why": "Göbekten a. vesicalis superior'a kadar olan bölüm kapanır, geri kalan bölümü açık kalır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "E",
-  "x": {
-   "A": "Yalnız göbekten a. vesicalis superior'a kadar kapanır.",
-   "B": "Plasenta ile bağlantı kesilir, bu bölüm işlevini yitirir.",
-   "C": "Lig. umbilicale mediale'ye dönüşen kısımdır.",
-   "D": "Göbekten itibaren kapanan bölümdür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 17,
-  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "V. umbilicalis'in kapanma zamanı ve oluşturduğu yapı hangisinde doğru verilmiştir?",
-  "o": [
-   "2-5 gün – lig. venosum",
-   "2-5 gün – lig. teres hepatis",
-   "1-3 ay – lig. arteriosum",
-   "Birkaç dakika – lig. umbilicale mediale",
-   "1-3 ay – lig. teres hepatis"
-  ],
-  "why": "V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis'i oluşturur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "B",
-  "x": {
-   "A": "Lig. venosum, ductus venosus'tan oluşur.",
-   "C": "İkisi de ductus arteriosus'a aittir.",
-   "D": "İkisi de a. umbilicalis'e aittir.",
-   "E": "Yapı doğru, süre ductus arteriosus'a aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis’i oluşturur",
-  "tag": "fakulte",
-  "src": "2023-24 Bütünleme, S62",
-  "stem": "Doğumdan sonra v. umbilicalis'lerin kapanması sonucu oluşan yapı aşağıdakilerden hangisidir?",
-  "o": [
-   "Lig. umbilicale mediale",
-   "Lig. arteriosum",
-   "Lig. venosum",
-   "Lig. teres hepatis",
-   "Lig. arcuatum"
-  ],
-  "why": "V. umbilicalis doğumdan 2-5 gün sonra kapanır; lig. teres hepatis'i oluşturur.",
-  "trap": "Aynı bilgi üç sınavda soruldu: 2022-23 Final, 2023-24 Bütünleme, 2024-25 Kurul 1.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "D",
-  "x": {
-   "A": "A. umbilicalis'lerin kapanan bölümünden oluşur.",
-   "B": "Ductus arteriosus'un artığıdır.",
-   "C": "Ductus venosus'un artığıdır.",
-   "E": "Göbek damarlarının artığı değildir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "lig. teres hepatis’i oluşturur",
-  "tag": "fakulte",
-  "src": "2022-23 Final, S3",
-  "stem": "V. umbilicalis doğumdan sonra kapandıktan sonra adı ne olur?",
-  "o": [
-   "Lig. teres uteri",
-   "Lig. venosum",
-   "Lig. arteriosum",
-   "Lig. teres hepatis",
-   "Lig. falciforme hepatis"
-  ],
-  "why": "V. umbilicalis kapanınca lig. teres hepatis'i, ductus venosus kapanınca lig. venosum'u oluşturur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "D",
-  "x": {
-   "A": "Adı benzer ama v. umbilicalis'ten oluşmaz.",
-   "B": "Ductus venosus'un kapanmış hâlidir.",
-   "C": "Ductus arteriosus'un kapanmış hâlidir (Botalli bağı).",
-   "E": "Karaciğerin başka bir bağıdır; kapanan ven lig. teres hepatis adını alır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
-  "tag": "fakulte",
-  "src": "2024-25 Kurul 1, S17",
-  "stem": "Hangi fetal oluşum ligamentum teres hepatisi oluşturur?",
-  "o": [
-   "Umblikal arter",
-   "Umblikal ven",
-   "Duktus arteriozus",
-   "Duktus venozus",
-   "Urakus"
-  ],
-  "why": "Umbilikal ven doğumdan 2-5 gün sonra kapanır ve lig. teres hepatis'i oluşturur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "B",
-  "x": {
-   "A": "Kapanan bölümü lig. umbilicale mediale olur.",
-   "C": "Lig. arteriosum'a dönüşür.",
-   "D": "Lig. venosum'a dönüşür.",
-   "E": "Göbek kordonunun iki arteri ve bir veni arasında yer almaz; damar değildir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "Ductus venosus’un kapanmasıyla lig. venosum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Lig. venosum hangi fetal yapının artığıdır?",
-  "o": [
-   "Ductus venosus",
-   "V. umbilicalis",
-   "Foramen ovale",
-   "A. umbilicalis",
-   "Ductus arteriosus"
-  ],
-  "why": "Ductus venosus'un kapanmasıyla lig. venosum denilen yapı oluşur.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "A",
-  "x": {
-   "B": "Kapanınca lig. teres hepatis olur.",
-   "C": "Kapanınca fossa ovalis oluşur.",
-   "D": "Kapanan bölümü lig. umbilicale mediale olur.",
-   "E": "Kapanınca lig. arteriosum olur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "lig. teres hepatis lig. venosum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetal yapı – erişkindeki karşılığı eşleştirmelerinden hangisi yanlıştır?",
-  "o": [
-   "A. umbilicalis – lig. umbilicale mediale",
-   "Ductus arteriosus – lig. arteriosum",
-   "Foramen ovale – fossa ovalis",
-   "V. umbilicalis – lig. umbilicale mediale",
-   "Ductus venosus – lig. venosum"
-  ],
-  "why": "V. umbilicalis, lig. teres hepatis'i oluşturur; lig. umbilicale mediale a. umbilicalis'ten gelişir.",
-  "trap": "VEN karaciğere gider (teres HEPATIS), ARTER göbek kıvrımında kalır (UMBILICALE mediale).",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "D",
-  "x": {
-   "A": "Doğru eşleşme: göbekten a. vesicalis superior'a kadar olan bölümdür.",
-   "B": "Doğru eşleşme: Botalli bağı da denir.",
-   "C": "Doğru eşleşme: kapağın septumla kaynaşmasıyla oluşur.",
-   "E": "Doğru eşleşme: ductus venosus kapanınca lig. venosum oluşur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "V. umbilicalis doğumdan 2-5 gün sonra kapanır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aşağıdaki yapıların doğumdan sonra kapanma hızı (en erkenden en geçe) hangisinde doğru sıralanmıştır?",
-  "o": [
-   "V. umbilicalis – a. umbilicalis – ductus arteriosus",
-   "A. umbilicalis – v. umbilicalis – ductus arteriosus (tam)",
-   "Ductus arteriosus (tam) – a. umbilicalis – v. umbilicalis",
-   "A. umbilicalis – ductus arteriosus (tam) – v. umbilicalis",
-   "V. umbilicalis – ductus arteriosus (tam) – a. umbilicalis"
-  ],
-  "why": "A. umbilicalis birkaç dakikada, v. umbilicalis 2-5 günde, ductus arteriosus tam olarak 1-3 ayda kapanır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "B",
-  "x": {
-   "A": "A. umbilicalis birkaç dakikada, venden önce kapanır.",
-   "C": "Ductus arteriosus'un tam kapanması 1-3 ay sürer, en geçtir.",
-   "D": "V. umbilicalis 2-5 günde, ductus arteriosus'tan önce kapanır.",
-   "E": "A. umbilicalis en son değil, ilk kapanandır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 20,
-  "hl": "-",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Şekilde aorta ile a. pulmonalis arasında gösterilen bağ hangi fetal yapının artığıdır?",
-  "o": [
-   "V. umbilicalis",
-   "Ductus arteriosus",
-   "Foramen ovale",
-   "A. umbilicalis",
-   "Ductus venosus"
-  ],
-  "why": "Şekildeki lig. arteriosum, ductus arteriosus'un artığıdır.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "B",
-  "x": {
-   "A": "Artığı karaciğere uzanan lig. teres hepatis'tir.",
-   "C": "Artığı atriumlar arasındaki fossa ovalis'tir.",
-   "D": "Artığı göbeğe uzanan lig. umbilicale mediale'dir.",
-   "E": "Artığı karaciğerde bulunan lig. venosum'dur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 17,
-  "hl": "sağ ventrikül de sol ventrikül kadar gelişmiştir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetal dönemde sağ ventrikülün sol ventrikül kadar gelişmiş olmasının nedeni hangisidir?",
-  "o": [
-   "Sağ kalbin yalnız akciğerleri beslemesi",
-   "Septum interventriculare'nin açık olması",
-   "Sağ kalbin büyük dolaşıma katılması",
-   "Pulmoner direncin fetüste düşük olması",
-   "Sol kalbin fetüste çalışmaması"
-  ],
-  "why": "Fetal dönemde sağ kalp büyük dolaşıma katıldığından sağ ventrikül de sol ventrikül kadar gelişmiştir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
+  "why": "Arterin göbekten a. vesicalis superior’a kadar olan",
+  "kod": "Umbilikal arter → **lig. umbilicale mediale**; proksimali açık.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "C",
   "x": {
-   "A": "Fetüste sağ kalp kanının çoğu aorta descendens'e geçer.",
-   "B": "Normal gelişimde açık kalmaz, açıksa VSD'dir.",
-   "D": "Direnç doğumdan sonra düşer.",
-   "E": "Sol kalp arcus aortae'ye kan gönderir."
+   "A": "Bu bağ ductus venosustan kalır.",
+   "B": "Proksimal bölüm açık kalır.",
+   "D": "Bu bağ umbilikal venden kalır.",
+   "E": "Bu süre umbilikal vene aittir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 17,
-  "hl": "sol kalp daha kuvvetlidir",
+  "p": 23,
+  "hl": "Bazen (%25 sıklıkta) septum interatriale’de küçük",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Doğumdan sonra sol kalbin sağ kalpten daha kuvvetli hâle gelmesinin nedeni hangisidir?",
+  "stem": "Septum interatrialede küçük açıklık kalma sıklığı nedir ve klinik önemi nasıldır?",
   "o": [
-   "Sağ kalbin büyük dolaşıma katılması",
-   "Sol kalbin sağ kalpten daha çok kan pompalaması",
-   "Foramen ovale'nin açık kalması",
-   "İki dolaşımın kalbe farklı direnç göstermesi",
-   "Sağ ventrikülün doğumda küçülmesi"
+   "%25 sıklıktadır; küçük ASD klinik önem taşımaz, geniş ASD bulgu verir",
+   "Küçük ASD de ağır bulgu verir",
+   "Her zaman cerrahi gerektirir",
+   "%10-15 sıklıktadır",
+   "%9 sıklıktadır"
   ],
-  "why": "Küçük ve büyük dolaşımların sağ ve sol kalbe yapacakları direnç farklı olacağından sol kalp daha kuvvetlidir.",
-  "bolum": "Doğumdan sonra dolaşımdaki değişiklikler",
-  "akilda": "Fetal yapı ve artığı|Ductus arteriosus → **lig. arteriosum (Botalli)**; tam kapanma **1-3 ay** · A. umbilicalis → **lig. umbilicale mediale**; **birkaç dakika** · V. umbilicalis → **lig. teres hepatis**; **2-5 gün** · Ductus venosus → **lig. venosum** · Foramen ovale → **fossa ovalis**; birkaç ay",
-  "a": "D",
-  "x": {
-   "A": "Fetal döneme aittir ve iki ventrikülü eşit yapar.",
-   "B": "Kapanan geçişlerden sonra belirleyici olan dirençtir.",
-   "C": "Normalde kapanır ve bu farkı açıklamaz.",
-   "E": "Fark, küçülmeden değil karşılaşılan dirençten doğar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "aorta descendens ile sol arteria pulmonalis arasında",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ductus arteriosus hangi iki damar arasında yer alır?",
-  "o": [
-   "Aorta descendens – sol a. pulmonalis",
-   "Aorta ascendens – sağ a. pulmonalis",
-   "Arcus aortae – v. cava superior",
-   "Aorta descendens – sağ a. pulmonalis",
-   "V. umbilicalis – v. cava inferior"
-  ],
-  "why": "Ductus arteriosus, aorta descendens ile sol arteria pulmonalis arasında yer alır.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
+  "why": "Bazen (%25 sıklıkta) septum interatriale’de küçük",
+  "kod": "ASD: **%25**, küçükse sessiz.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "A",
   "x": {
-   "B": "Taraf ve aorta bölümü yanlıştır.",
-   "C": "Ductus arteriosus iki arter arasındadır, vene bağlanmaz.",
-   "D": "Aorta bölümü doğru, a. pulmonalis'in tarafı yanlıştır.",
-   "E": "Bu iki damar arasında ductus venosus vardır."
+   "B": "Küçük ASD klinik önem taşımaz.",
+   "C": "Küçük olanlar klinik önem taşımaz.",
+   "D": "Bu oran foramen ovalenin anatomik kapanmamasına aittir.",
+   "E": "Bu oran Fallot tetralojisine aittir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "a. pulmonalis’ten aorta’ya kan geçişini sağlayan",
+  "p": 23,
+  "hl": "Pulmoner sistemdeki aşırı yüklenme sonucu sağ atrium",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Intrauterin hayatta ductus arteriosus'taki kan akımının yönü hangisidir?",
+  "stem": "Geniş ASD'de kan hangi yönde geçer ve hangi yapılarda dilatasyon olur?",
   "o": [
-   "Aorta'dan a. umbilicalis'e",
-   "Aorta'dan a. pulmonalis'e",
-   "V. umbilicalis'ten v. cava inferior'a",
-   "Sağ atriumdan sol atriuma",
-   "A. pulmonalis'ten aorta'ya"
+   "Aortada dilatasyon olur",
+   "Dilatasyon görülmez",
+   "Sağ atriumdan sol atriuma geçer",
+   "Sol ventrikülde dilatasyon olur",
+   "Sol atriumdaki oksijenize kan sağ atriuma geçer; sağ atrium, sağ ventrikül ve truncus pulmonaliste dilatasyon olur"
   ],
-  "why": "Intrauterin hayatta a. pulmonalis'ten aorta'ya kan geçişini ductus arteriosus sağlar.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
+  "why": "Pulmoner sistemdeki aşırı yüklenme sonucu sağ atrium",
+  "kod": "ASD: **sol → sağ** şant, sağ kalp genişler.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "E",
   "x": {
-   "A": "Plasentaya dönen kanın yönüdür.",
-   "B": "Doğumdan sonra açık kalırsa (PDA) görülen yöndür.",
-   "C": "Ductus venosus'taki akım yönüdür.",
-   "D": "Foramen ovale'deki akım yönüdür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "a. pulmonalis’ten aorta’ya kan geçişini sağlayan ductus arteriosus",
-  "tag": "fakulte",
-  "src": "2024-25 Kurul 1, S25",
-  "stem": "Intrauterin hayatta a. pulmonalis'ten aorta'ya kan geçişini sağlayan yapı hangisidir?",
-  "o": [
-   "Lig. venosum",
-   "A. umbilicalis",
-   "Ductus arteriosus",
-   "V. umbilicalis",
-   "Ductus venosus"
-  ],
-  "why": "Intrauterin hayatta a. pulmonalis'ten aorta'ya kan geçişini ductus arteriosus sağlar; doğumdan sonra daralarak kapanır.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
-  "a": "C",
-  "x": {
-   "A": "Kapanmış ductus venosus'tur; içinden kan geçmez.",
-   "B": "A. iliaca interna'dan plasentaya kirli kan götürür.",
-   "D": "Plasentadan fetüse temiz kan getirir.",
-   "E": "V. umbilicalis ile v. cava inferior arasındaki kısa yoldur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "aorta’daki yüksek basınçlı kanın a. pulmonalis’e geçişine",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Patent ductus arteriosus'ta kan hangi yönde geçer ve sonuç ne olur?",
-  "o": [
-   "A. pulmonalis → aorta; sistemik basınç yükselir",
-   "Sol ventrikül → sağ ventrikül; sağ ventrikül büyür",
-   "Aorta → a. pulmonalis; pulmoner basınç düşer",
-   "Aorta → a. pulmonalis; pulmoner basınç yükselir",
-   "Sol atrium → sağ atrium; sağ atrium genişler"
-  ],
-  "why": "Aorta'daki yüksek basınçlı kan a. pulmonalis'e geçer, pulmoner kan dolaşımının basıncı yükselir.",
-  "trap": "Fetüste a. pulmonalis → aorta, PDA'da aorta → a. pulmonalis: yön doğumla döner.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
-  "a": "D",
-  "x": {
-   "A": "Bu yön intrauterin döneme aittir.",
-   "B": "VSD'deki geçişin tanımıdır.",
-   "C": "Yön doğru, sonuç terstir.",
-   "E": "ASD'deki geçişin tanımıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "kesilip bağlanmalıdır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Patent ductus arteriosus'ta uygulanan cerrahi işlem hangisidir?",
-  "o": [
-   "Lig. arteriosum'un gerilerek açılması",
-   "Septum interatriale'nin yama ile kapatılması",
-   "Ductus arteriosus'un kesilip bağlanması",
-   "V. umbilicalis'in bağlanması",
-   "A. pulmonalis'in genişletilmesi"
-  ],
-  "why": "Cerrahi olarak ductus arteriosus kesilip bağlanmalıdır.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
-  "a": "C",
-  "x": {
-   "A": "Amaç geçişi açmak değil, kapatmaktır.",
-   "B": "Atriumlar arası defekte yönelik olurdu.",
-   "D": "V. umbilicalis zaten 2-5 günde kapanır.",
-   "E": "PDA'da a. pulmonalis darlığı yoktur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "tek başına konjenital bir anomali olabileceği gibi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Patent ductus arteriosus ile ilgili aşağıdakilerden hangisi yanlıştır?",
-  "o": [
-   "Doğumdan sonra ductus arteriosus'un açık kalmasıdır",
-   "Aorta'daki kanın a. pulmonalis'e geçmesine yol açar",
-   "Pulmoner kan dolaşımının basıncını yükseltir",
-   "Cerrahi olarak kesilip bağlanması gerekir",
-   "Yalnız diğer kalp anomalileriyle birlikte görülür"
-  ],
-  "why": "Tek başına konjenital bir anomali olabileceği gibi, diğer anomalilerle birlikte de bulunabilir.",
-  "bolum": "Patent ductus arteriosus (PDA)",
-  "akilda": "Patent ductus arteriosus|Yer: **aorta descendens – sol a. pulmonalis** · Fetüste akım: a. pulmonalis → aorta · Açık kalırsa: **aorta → a. pulmonalis** (yüksek basınç) → **pulmoner basınç ↑** · Tek başına ya da başka anomaliyle · Cerrahi: **kesilip bağlanır**",
-  "a": "E",
-  "x": {
-   "A": "Doğru: hastalığın tanımı budur.",
-   "B": "Doğru: basınç aorta'da daha yüksektir.",
-   "C": "Doğru: aorta'nın yüksek basınçlı kanı a. pulmonalis'e geçer.",
-   "D": "Doğru: önerilen girişim budur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 23,
-  "hl": "septum primum ve septum secundum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Foramen ovale'nin kapanması için normalde hangi iki yapının kaynaşması gerekir?",
-  "o": [
-   "Septum primum ve septum secundum",
-   "Septum primum ve pars muscularis",
-   "Pars membranacea ve pars muscularis",
-   "Septum secundum ve pars membranacea",
-   "Septum interatriale ve septum interventriculare"
-  ],
-  "why": "Septum primum ve septum secundum, atriumlar arasında hiçbir delik bırakmayacak şekilde kaynaşır.",
-  "bolum": "Atriyal septal defekt (ASD)",
-  "akilda": "Atriyal septal defekt|Normalde **septum primum + septum secundum** kaynaşır · **%25** küçük açıklık kalır; **küçük ASD önemsiz** · Geniş ASD: kan **sol atrium → sağ atrium** · Aşırı yük → **sağ atrium, sağ ventrikül, truncus pulmonalis** dilatasyonu",
-  "a": "A",
-  "x": {
-   "B": "Biri atrium, diğeri ventrikül septumuna aittir.",
-   "C": "Septum interventriculare'nin bölümleridir.",
-   "D": "Pars membranacea foramen interventriculare'yi kapatır.",
-   "E": "İki ayrı septumdur, birbiriyle kaynaşıp deliği kapatmaz."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 23,
-  "hl": "sol atriumdaki oksijenize kanın sağ artium’a geçmesine",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Geniş ASD'de klinik bulguya yol açan kan geçişi hangisidir?",
-  "o": [
-   "Aorta'dan a. pulmonalis'e",
-   "Sol atriumdan sağ atriuma",
-   "Sağ atriumdan sol atriuma",
-   "Sol ventrikülden sağ ventriküle",
-   "Sağ ventrikülden aorta'ya"
-  ],
-  "why": "Geniş ASD'ler sol atriumdaki oksijenize kanın sağ atriuma geçmesine neden olur.",
-  "bolum": "Atriyal septal defekt (ASD)",
-  "akilda": "Atriyal septal defekt|Normalde **septum primum + septum secundum** kaynaşır · **%25** küçük açıklık kalır; **küçük ASD önemsiz** · Geniş ASD: kan **sol atrium → sağ atrium** · Aşırı yük → **sağ atrium, sağ ventrikül, truncus pulmonalis** dilatasyonu",
-  "a": "B",
-  "x": {
-   "A": "PDA'daki geçiştir.",
-   "C": "Fetal foramen ovale'deki yöndür.",
-   "D": "VSD'deki geçiştir.",
-   "E": "Fallot tetralojisinde aorta'nın yer değiştirmesiyle ilgilidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 23,
-  "hl": "sağ atrium, sağ ventrikül ve truncus pulmonalis’de dilatasyon",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Geniş ASD'de pulmoner sistemin aşırı yüklenmesi sonucu hangi yapılarda dilatasyon görülür?",
-  "o": [
-   "Sol atrium, sağ ventrikül, vv. pulmonales",
-   "Yalnız sağ atrium, v. cava superior",
-   "Sol atrium, sol ventrikül, aorta",
-   "Sağ atrium, sol ventrikül, aorta",
-   "Sağ atrium, sağ ventrikül, truncus pulmonalis"
-  ],
-  "why": "Pulmoner sistemdeki aşırı yüklenme sonucu sağ atrium, sağ ventrikül ve truncus pulmonalis'te dilatasyon gözlenir.",
-  "bolum": "Atriyal septal defekt (ASD)",
-  "akilda": "Atriyal septal defekt|Normalde **septum primum + septum secundum** kaynaşır · **%25** küçük açıklık kalır; **küçük ASD önemsiz** · Geniş ASD: kan **sol atrium → sağ atrium** · Aşırı yük → **sağ atrium, sağ ventrikül, truncus pulmonalis** dilatasyonu",
-  "a": "E",
-  "x": {
-   "A": "Genişleyen atrium sağdakidir.",
-   "B": "Yüklenme ventriküle ve truncus pulmonalis'e de yansır.",
-   "C": "Kan sağa geçtiği için yük sol kalpte değil sağ kalptedir.",
-   "D": "Sol ventrikül ve aorta yüklenmez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 23,
-  "hl": "Küçük bir ASD klinik önem taşımaz",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Atriyal septal defekt ile ilgili aşağıdakilerden hangisi doğrudur?",
-  "o": [
-   "Küçük ASD klinik önem taşımaz",
-   "Sol kalp boşlukları genişler",
-   "Küçük ASD her zaman siyanoz yapar",
-   "Septum interventriculare'nin defektidir",
-   "Geniş ASD'de kan sağdan sola geçer"
-  ],
-  "why": "Küçük bir ASD klinik önem taşımaz; ancak geniş ASD'ler klinik bulgu verir.",
-  "bolum": "Atriyal septal defekt (ASD)",
-  "akilda": "Atriyal septal defekt|Normalde **septum primum + septum secundum** kaynaşır · **%25** küçük açıklık kalır; **küçük ASD önemsiz** · Geniş ASD: kan **sol atrium → sağ atrium** · Aşırı yük → **sağ atrium, sağ ventrikül, truncus pulmonalis** dilatasyonu",
-  "a": "A",
-  "x": {
-   "B": "Genişleyen boşluklar sağdadır.",
-   "C": "Klinik bulgu geniş ASD'lerde beklenir.",
-   "D": "Defekt septum interatriale'dedir.",
-   "E": "Kan sol atriumdan sağ atriuma geçer."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 23,
-  "hl": "foramen ovale kapanır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ekokardiyografide sağ atrium, sağ ventrikül ve truncus pulmonalis'i genişlemiş bir hastada en olası konjenital anomali hangisidir?",
-  "o": [
-   "Küçük ASD",
-   "Fossa ovalis varlığı",
-   "Lig. arteriosum varlığı",
-   "Geniş ASD",
-   "Dextrocardi"
-  ],
-  "why": "Geniş ASD'de sağ atrium, sağ ventrikül ve truncus pulmonalis dilatasyonu gözlenir.",
-  "bolum": "Atriyal septal defekt (ASD)",
-  "akilda": "Atriyal septal defekt|Normalde **septum primum + septum secundum** kaynaşır · **%25** küçük açıklık kalır; **küçük ASD önemsiz** · Geniş ASD: kan **sol atrium → sağ atrium** · Aşırı yük → **sağ atrium, sağ ventrikül, truncus pulmonalis** dilatasyonu",
-  "a": "D",
-  "x": {
-   "A": "Klinik önem taşımaz, boşlukları genişletmez.",
-   "B": "Foramen ovale'nin normal kapanma sonucudur.",
-   "C": "Ductus arteriosus'un normal artığıdır.",
-   "E": "Kalbin sağda yerleşmesidir, boşluk genişlemesi yapmaz."
+   "A": "Slaytta truncus pulmonalis verilir.",
+   "B": "Pulmoner yüklenme dilatasyon yapar.",
+   "C": "Slaytta soldan sağa geçiş verilir.",
+   "D": "Sağ taraf boşluklarında dilatasyon olur."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 27,
-  "hl": "pars membranacea’nın kapanma defekti",
+  "hl": "pars / membranacea’sı",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "VSD en sık septum interventriculare'nin hangi bölümünün kapanma defekti olarak görülür?",
+  "stem": "VSD en sık septum interventricularenin hangi bölümünde görülür ve sıklığı nedir?",
   "o": [
-   "Crista dividens",
-   "Septum secundum",
-   "Pars membranacea",
-   "Pars muscularis",
-   "Septum primum"
+   "Konjenital kalp hastalıklarının %9'udur",
+   "Pars muscularisin defektidir",
+   "%0,01-0,02 sıklıktadır",
+   "Pars membranaceanın kapanma defekti olarak görülür; izole VSD'ler konjenital kalp hastalıklarının %25'idir",
+   "Foramen ovalenin kapanmamasıdır"
   ],
-  "why": "Septum interventriculare'nin açık kalması, pars membranacea'nın kapanma defekti olarak görülür.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "C",
-  "x": {
-   "A": "Fetal dolaşım şemasında atrium düzeyinde gösterilir.",
-   "B": "Septum primum ile kaynaşan atrium bölmesidir.",
-   "D": "Bu bölüm ayrı gelişir; anomali onu ancak “kapsayabilir”.",
-   "E": "Atriumlar arasındadır; foramen ovale'nin kapanmasına katılır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 27,
-  "hl": "foramen interventriculare’nin kapanmasıyla şekillenir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Septum interventriculare'nin pars membranacea'sı hangi açıklığın kapanmasıyla şekillenir?",
-  "o": [
-   "Ductus arteriosus",
-   "Foramen interventriculare",
-   "Foramen ovale",
-   "Ductus venosus",
-   "Ostium sinus coronarii"
-  ],
-  "why": "Pars membranacea gelişim sürecinde foramen interventriculare'nin kapanmasıyla şekillenir; kapanmazsa VSD oluşur.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "B",
-  "x": {
-   "A": "Kapanınca lig. arteriosum oluşur.",
-   "C": "Kapanınca fossa ovalis oluşur.",
-   "D": "Kapanınca lig. venosum oluşur.",
-   "E": "Sağ atriumdaki normal bir açıklıktır, kapanmaz."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 27,
-  "hl": "yaklaşık %25 sıklıkla gözlenirler",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İzole VSD, konjenital kalp hastalıklarının yaklaşık yüzde kaçını oluşturur?",
-  "o": [
-   "%0,02",
-   "%50",
-   "%9",
-   "%75",
-   "%25"
-  ],
-  "why": "İzole VSD'ler konjenital kalp hastalıklarının tümü içinde yaklaşık %25 sıklıkla gözlenir.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "E",
-  "x": {
-   "A": "Dextrocardi için verilen üst orandır.",
-   "B": "Slaytta verilen oranın iki katıdır.",
-   "C": "Fallot tetralojisi için verilen orandır.",
-   "D": "İzole VSD tüm olguların dörtte biridir, dörtte üçü değil."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 28,
-  "hl": "kan sol ventrikülden sağ ventriküle geçer",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Pars membranacea'da 1-2 cm çapında açıklığı olan hastada kan akımının yönü ve erken sonucu hangisidir?",
-  "o": [
-   "Sol → sağ ventrikül; sol ventrikül hipertrofisi",
-   "Sağ → sol ventrikül; sol ventrikül hipertrofisi",
-   "Sol → sağ ventrikül; sağ ventrikül hipertrofisi",
-   "Sol → sağ atrium; truncus pulmonalis dilatasyonu",
-   "Aorta → a. pulmonalis; pulmoner basınç artışı"
-  ],
-  "why": "Kan sol ventrikülden sağ ventriküle geçer; kısa zamanda sağ ventrikül hipertrofisi gelişir.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "C",
-  "x": {
-   "A": "Yön doğru, hipertrofi sağ ventriküldedir.",
-   "B": "Hem yön hem büyüyen ventrikül yanlıştır.",
-   "D": "Bu tablo geniş ASD'ye aittir.",
-   "E": "Bu tablo PDA'ya aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 28,
-  "hl": "büyüklüğü 1-25mm arasında değişir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Septum interventriculare'deki defektin büyüklüğü hangi sınırlar arasında değişir?",
-  "o": [
-   "1-5 mm",
-   "25-50 mm",
-   "10-20 mm",
-   "1-25 mm",
-   "5-10 mm"
-  ],
-  "why": "Defektin büyüklüğü 1-25 mm arasında değişir.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
+  "why": "pars / membranacea’sı",
+  "kod": "VSD: **pars membranacea**, konjenitallerin %25'i.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "D",
   "x": {
-   "A": "Üst sınır çok daha büyüktür; 1-2 cm'lik açıklıklar da görülür.",
-   "B": "25 mm alt değil, üst sınırdır.",
-   "C": "Bu aralık yalnız belirgin sağ ventrikül hipertrofisi yapan açıklıkları tarif eder.",
-   "E": "Defekt hem daha küçük hem daha büyük olabilir."
+   "A": "Bu oran Fallot tetralojisine aittir.",
+   "B": "Slaytta pars membranacea verilir.",
+   "C": "Bu oran dekstrokardiye aittir.",
+   "E": "Bu durum ASD'dir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 28,
-  "hl": "büyük damarların yer değiştirmesi (transpozisyon)",
+  "hl": "Pars membranacea’da 1-2cm çapında bir açıklık",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Pars muscularis'i de kapsayan septum interventriculare anomalisi hangileriyle birlikte görülür?",
+  "stem": "Pars membranaceada 1-2 cm açıklık olduğunda kan hangi yöne geçer ve ne gelişir?",
   "o": [
-   "Büyük damar transpozisyonu ve sağ ventrikül hipertrofisi",
-   "Fossa ovalis ve lig. arteriosum",
-   "Sol atrium genişlemesi ve pulmoner basınç düşüşü",
-   "Situs inversus totalis ve dextrocardi",
-   "A. pulmonalis stenozu ve aorta'nın sağdan çıkması"
+   "Sağ ventrikülden sol ventriküle geçer",
+   "Sol ventrikül hipertrofisi gelişir",
+   "Sol ventrikülden sağ ventriküle geçer; kısa zamanda sağ ventrikül hipertrofisi gelişir",
+   "Aort darlığı gelişir",
+   "Hiçbir değişiklik olmaz"
   ],
-  "why": "Bu anomali büyük damarların yer değiştirmesi (transpozisyon) ve sağ ventrikül hipertrofisi ile birlikte görülür.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "A",
+  "why": "Pars membranacea’da 1-2cm çapında bir açıklık",
+  "kod": "VSD: sol → sağ şant, **sağ ventrikül hipertrofisi**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "C",
   "x": {
-   "B": "Normal erişkin kalbinde bulunan artıklardır.",
-   "C": "Slayttaki tablo sağ ventrikülle ilgilidir.",
-   "D": "Bunlar yer değiştirme anomalileridir.",
-   "E": "Fallot tetralojisinin özellikleridir."
+   "A": "Slaytta soldan sağa geçiş verilir.",
+   "B": "Slaytta hipertrofinin sağ ventrikülde olduğu yazılıdır.",
+   "D": "Slaytta gelişen değişiklik sağ ventrikül hipertrofisidir.",
+   "E": "Hipertrofi gelişir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 28,
-  "hl": "insanın görünüşü mavi renklidir",
+  "hl": "Septum interventriculare’deki defektin büyüklüğü 1-25mm",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Pars muscularis'i kapsayan defekt ile transpozisyonu olan hastanın mavi görünmesinin nedeni hangisidir?",
+  "stem": "Septum interventriculare defektinin büyüklüğü hangi aralıkta değişir?",
   "o": [
-   "Alt extremite arterlerinin bükülmesi",
-   "Arteriyel ve venöz kanın karışması",
-   "V. umbilicalis'in kapanması",
-   "Akciğerlerin havalanmaması",
-   "Karaciğerin aşırı büyümesi"
+   "1-2 cm sabit",
+   "5-10 mm",
+   "1-25 cm",
+   "Her zaman 1 mm",
+   "1-25 mm"
   ],
-  "why": "Arteriyel ve venöz kanların karışmasından dolayı insanın görünüşü mavi renklidir.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "B",
-  "x": {
-   "A": "Fallot'lu çocuğun çömelmesiyle ilgilidir.",
-   "C": "Normal bir olaydır, renk değişikliği yapmaz.",
-   "D": "Akciğerler doğumda hava ile dolar; sorun kalptedir.",
-   "E": "Fetal döneme özgü bir durumdur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 27,
-  "hl": "daha nadir rastlanılan bir durum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "VSD ile ilgili,\nI. Pars membranacea ile pars muscularis ayrı ayrı gelişir.\nII. Foramen interventriculare'nin kapanmaması ile oluşur.\nIII. İzole VSD konjenital kalp hastalıklarının yaklaşık %25'idir.\nifadelerinden hangileri doğrudur?",
-  "o": [
-   "Yalnız II",
-   "I ve II",
-   "I ve III",
-   "II ve III",
-   "I, II ve III"
-  ],
-  "why": "Üç ifade de doğrudur.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
+  "why": "Septum interventriculare’deki defektin büyüklüğü 1-25mm",
+  "kod": "VSD çapı: **1-25 mm**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "E",
   "x": {
-   "A": "I ve III de doğrudur.",
-   "B": "III de doğrudur; oran %25 olarak verilir.",
-   "C": "II de doğrudur; VSD bu deliğin kapanmamasıdır.",
-   "D": "I de doğrudur; iki bölüm birbirinden ayrı gelişir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 30,
-  "hl": "Opening between ventricles",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "VSD şemasında “opening between ventricles” ile gösterilen açıklık hangi odacıklar arasındadır?",
-  "o": [
-   "Sol ventrikül – sağ ventrikül",
-   "Sağ atrium – sağ ventrikül",
-   "Sol atrium – sağ atrium",
-   "Sağ ventrikül – sol atrium",
-   "Sol atrium – sol ventrikül"
-  ],
-  "why": "Şemada açıklık sol (LV) ve sağ (RV) ventriküller arasındadır.",
-  "bolum": "Ventriküler septal defekt (VSD)",
-  "akilda": "Ventriküler septal defekt|**Pars membranacea**'nın kapanma defekti (pars muscularis'ten ayrı gelişir) · İzole VSD: konjenital kalp hastalıklarının **%25**'i · Büyüklük **1-25 mm** · 1-2 cm açıklık: **sol → sağ ventrikül** → **sağ ventrikül hipertrofisi** · Pars muscularis'i de tutarsa + **transpozisyon** → mavi görünüm",
-  "a": "A",
-  "x": {
-   "B": "Burada normal ostium atrioventriculare dextrum vardır.",
-   "C": "Bu açıklık ASD'de görülür.",
-   "D": "Şemada böyle bir geçiş yoktur; bu iki odacık karşı karşıya değildir.",
-   "E": "Burada normal ostium atrioventriculare sinistrum vardır."
+   "A": "Slaytta aralık 1-25 mm verilir.",
+   "B": "Slaytta 1-25 mm aralığı verilir.",
+   "C": "Slaytta milimetre verilir.",
+   "D": "Slaytta geniş bir aralık verilir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 32,
-  "hl": "a. pulmonalis stenozu",
+  "hl": "Fallot tetralojisi: Toplumda %9 sıklıkla",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Aşağıdakilerden hangisi Fallot tetralojisinin bileşenlerinden biri değildir?",
+  "stem": "Fallot tetralojisinin sıklığı ve başlıca yakınmaları hangisidir?",
   "o": [
-   "Aorta'nın sağdan çıkması",
-   "Sağ ventrikül hipertrofisi",
+   "%25 sıklıktadır",
+   "%9 sıklıktadır; siyanoz ve nefes darlığına yol açar",
+   "Yakınma yaratmaz",
+   "%0,01-0,02 sıklıktadır",
+   "Yalnız erişkinde görülür"
+  ],
+  "why": "Fallot tetralojisi: Toplumda %9 sıklıkla",
+  "kod": "Fallot: **%9**, siyanoz + nefes darlığı.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "B",
+  "x": {
+   "A": "Bu oran izole VSD'ye aittir.",
+   "C": "Siyanoz ve nefes darlığı yapar.",
+   "D": "Bu oran dekstrokardiye aittir.",
+   "E": "Konjenital bir anomalidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 32,
+  "hl": "1-a. pulmonalis stenozu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fallot tetralojisinin bileşenleri arasında hangisi yer almaz?",
+  "o": [
+   "Atriyal septal defekt",
    "A. pulmonalis stenozu",
-   "Septum interatriale'nin açık kalması",
-   "Septum interventriculare'nin açık kalması"
+   "Aortanın sağdan çıkması",
+   "Septum interventricularenin açık kalması",
+   "Sağ ventrikül hipertrofisi"
   ],
-  "why": "Fallot: a. pulmonalis stenozu, septum interventriculare'nin açık kalması, aorta'nın sağdan çıkması ve sağ ventrikül hipertrofisi.",
-  "trap": "Dörtlüde ASD yok, VSD var.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "D",
+  "why": "1-a. pulmonalis stenozu",
+  "kod": "Fallot: pulmoner stenoz + VSD + **ata binen aorta** + sağ vent. hipertrofisi.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "A",
   "x": {
-   "A": "Bileşendir (3. bulgu).",
-   "B": "Bileşendir (4. bulgu).",
-   "C": "Bileşendir (1. bulgu).",
-   "E": "Bileşendir (2. bulgu)."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 32,
-  "hl": "sağ ventriküldeki yüksek",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fallot tetralojisinde sağ ventrikül hipertrofisinin nedeni hangisidir?",
-  "o": [
-   "Aorta'daki düşük basınç",
-   "Pulmoner direncin düşmesi",
-   "Ductus arteriosus'un kapanması",
-   "Sol atriumdaki yüksek basınç",
-   "Sağ ventriküldeki yüksek basınç"
-  ],
-  "why": "Sağ ventriküldeki yüksek basınç nedeniyle sağ ventrikül hipertrofisi görülür.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "E",
-  "x": {
-   "A": "Aorta'da basınç yüksektir.",
-   "B": "Direnç düşseydi sağ ventrikülün yükü azalırdı.",
-   "C": "Doğumdan sonraki normal bir olaydır.",
-   "D": "Doğumdan sonra foramen ovale'yi kapatan normal değişikliktir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 32,
-  "hl": "Toplumda %9 sıklıkla rastlanılan",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fallot tetralojisinin sıklığı ve temel yakınması hangisinde doğru verilmiştir?",
-  "o": [
-   "%0,01 – çarpıntı ve bayılma",
-   "%25 – baş ağrısı ve ödem",
-   "%9 – siyanoz ve nefes darlığı",
-   "%9 – yutma güçlüğü ve ses kısıklığı",
-   "%25 – siyanoz ve nefes darlığı"
-  ],
-  "why": "Toplumda %9 sıklıkla rastlanan, siyanoz ve nefes darlığına yol açan konjenital bir anomalidir.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "C",
-  "x": {
-   "A": "Bu oran dextrocardi'ye aittir.",
-   "B": "Hem oran hem yakınma yanlıştır.",
-   "D": "Oran doğru, yakınmalar yanlıştır.",
-   "E": "%25, izole VSD için verilen orandır."
+   "B": "Pulmoner darlık ilk bileşendir.",
+   "C": "Ata binen aorta bileşenlerdendir.",
+   "D": "Ventriküller arası delik bileşenlerdendir.",
+   "E": "Yüksek basınç sonucu gelişen bileşendir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 34,
-  "hl": "çömelme pozisyonunda kalmayı tercih eder",
+  "hl": "çocuk çömelme pozisyonunda kalmayı tercih eder",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Koşarken morarıp yere çömelen, kilo alamayan bir çocukta en olası tanı hangisidir?",
+  "stem": "Fallot tetralojili çocuk neden çömelme pozisyonunu tercih eder?",
   "o": [
-   "Küçük ASD",
-   "Fallot tetralojisi",
-   "Lig. arteriosum oluşumu",
-   "Foramen ovale'nin fizyolojik kapanması",
-   "Dextrocardi"
+   "Çömelmeyle karın içi venlerden dönüş artar ve alt ekstremite arterlerinin bükülmesiyle sistemik arteriyel dayanıklılık sağlanır",
+   "Kalp hızını yavaşlattığı için",
+   "Ağrıyı azalttığı için",
+   "Alışkanlık olduğu için",
+   "Akciğer kapasitesini artırdığı için"
   ],
-  "why": "Fallot'lu çocuk, efor sırasında veya sonrasında solunum yetmezliği nedeniyle çömelme pozisyonunu tercih eder.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "B",
+  "why": "çocuk çömelme pozisyonunda kalmayı tercih eder",
+  "kod": "Çömelme: venöz dönüş ↑ + **sistemik direnç ↑**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "A",
   "x": {
-   "A": "Klinik önem taşımaz.",
-   "C": "Ductus arteriosus'un normal kapanma sonucudur.",
-   "D": "Normal bir süreçtir; siyanoz yalnız şiddetli ağlamada olur.",
-   "E": "Kalbin sağda yerleşmesidir; çömelme ile ilişkisi yoktur."
+   "B": "Slaytta venöz dönüş ve arteriyel direnç verilir.",
+   "C": "Slaytta dolaşım nedeni verilir.",
+   "D": "Slaytta fizyolojik neden verilir.",
+   "E": "Slaytta damar mekanizması verilir."
   }
  },
  {
   "sec": "full",
   "deck": "k1_an_fetal",
   "p": 34,
-  "hl": "karın içi venlerindeki kanın geri dönüşü arttırılıp",
+  "hl": "Fallot tetralojisi olan çocuklarda morarma, kilo kaybı",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Fallot tetralojili çocuğun çömelmesinin dolaşıma yararı hangisidir?",
-  "o": [
-   "Sağ ventrikül hipertrofisinin gerilemesi, VSD'nin kapanması",
-   "A. pulmonalis'in genişlemesi, aorta'nın sola kayması",
-   "Karın içi venöz dönüşün azalması, pulmoner damar direncinin artması",
-   "Karın içi venöz dönüşün artması, alt extremite arterlerinin bükülmesi",
-   "Üst extremite arterlerinin genişlemesi, kalbin yavaşlaması"
-  ],
-  "why": "Çömelerek karın içi venlerindeki kanın geri dönüşü artırılır, alt extremite arterlerinin bükülmesiyle sistemik arteriyel dayanıklılık sağlanır.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "D",
-  "x": {
-   "A": "Yapısal bozukluk pozisyonla düzelmez.",
-   "B": "Damarların yeri pozisyonla değişmez.",
-   "C": "Çömelme venöz dönüşü azaltmaz, artırır.",
-   "E": "Etki alt extremite arterleri üzerindedir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 34,
-  "hl": "morarma, kilo kaybı, fiziksel aktivitede bulunamama",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fallot tetralojisi olan çocukta aşağıdakilerden hangisi beklenmez?",
+  "stem": "Fallot tetralojili çocuklarda görülen bulgular arasında hangisi sayılmamıştır?",
   "o": [
    "Morarma",
-   "Efor sonrası çömelme",
    "Kilo kaybı",
-   "Fiziksel aktivitede bulunamama",
-   "Eforla yakınmaların azalması"
+   "Efor sonrası solunum yetmezliği",
+   "Aşırı kilo alımı",
+   "Fiziksel aktivitede bulunamama"
   ],
-  "why": "Yakınmalar efor sırasında veya sonrasında artar; çocuk çömelerek rahatlar.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
+  "why": "Fallot tetralojisi olan çocuklarda morarma, kilo kaybı",
+  "kod": "Fallot: morarma, **kilo kaybı**, efor intoleransı.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
+  "a": "D",
+  "x": {
+   "A": "Siyanoza bağlı bulgudur.",
+   "B": "Beslenme güçlüğüne bağlı bulgudur.",
+   "C": "Slaytta belirtilen bulgulardandır.",
+   "E": "Efor kapasitesi düşüktür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_fetal",
+  "p": 71,
+  "hl": "en sık / görüleni dextrocardi’dir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin yer değiştirme anomalilerinin en sık görüleni ve sıklığı nedir?",
+  "o": [
+   "Fallot tetralojisi; %9",
+   "Dekstrokardi; %10",
+   "ASD; %25",
+   "VSD; %25",
+   "Dekstrokardi; toplumun %0,01-0,02'sinde görülür"
+  ],
+  "why": "en sık / görüleni dextrocardi’dir",
+  "kod": "En sık yer anomalisi: **dekstrokardi**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "E",
   "x": {
-   "A": "Beklenen bulgudur.",
-   "B": "Tipik davranıştır.",
-   "C": "Beklenen bulgudur; gelişme etkilenir.",
-   "D": "Beklenen bulgudur; efor solunum yetmezliği yaratır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 35,
-  "hl": "Normal Tetralogy of Fallot",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fallot tetralojisi ile normal kalbi karşılaştıran bir öğrenci,\nI. A. pulmonalis dar,\nII. Aorta sağdan çıkıyor,\nIII. Sağ ventrikül duvarı ince\nnotlarını almıştır. Hangileri Fallot tetralojisine uyar?",
-  "o": [
-   "Yalnız I",
-   "Yalnız III",
-   "I ve II",
-   "II ve III",
-   "I, II ve III"
-  ],
-  "why": "Fallot'ta a. pulmonalis stenozu, sağdan çıkan aorta, VSD ve sağ ventrikül hipertrofisi vardır.",
-  "bolum": "Fallot tetralojisi",
-  "akilda": "Fallot tetralojisi|**Siyanoz + nefes darlığı** yapan konjenital anomali, sıklık **%9** · **1)** a. pulmonalis stenozu · **2)** VSD · **3)** aorta'nın sağdan çıkması · **4)** sağ ventrikül hipertrofisi · Eforda **çömelir**: karın içi venöz dönüş ↑, alt extremite arterleri bükülür → sistemik direnç · Cerrahi",
-  "a": "C",
-  "x": {
-   "A": "II de doğrudur; aorta sağdan çıkar.",
-   "B": "III yanlıştır; sağ ventrikül hipertrofiktir (kalındır).",
-   "D": "III yanlıştır; yüksek basınç duvarı kalınlaştırır.",
-   "E": "III uymadığı için üçü birden seçilemez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 71,
-  "hl": "en sık görüleni dextrocardi’dir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalbin yer değiştirme anomalileri arasında en sık görüleni hangisidir?",
-  "o": [
-   "Dextrocardi",
-   "Patent ductus arteriosus",
-   "Büyük damar transpozisyonu",
-   "Fallot tetralojisi",
-   "Ventriküler septal defekt"
-  ],
-  "why": "Kalbin yer değiştirme anomalileri arasında en sık görüleni dextrocardi'dir.",
-  "bolum": "Kalbin yer değiştirme anomalisi",
-  "akilda": "Dextrocardi|Kalbin yer değiştirme anomalilerinin **en sık** görüleni · Kalp göğsün **sağ** yarısında · **%0,01-0,02** · İki tip: **situs inversus totalis** (tüm organlar ters) veya **yalnız kalp** sağda",
-  "a": "A",
-  "x": {
-   "B": "Açık kalan damar bağlantısıdır.",
-   "C": "Kalbin değil, büyük damarların yer değiştirmesidir.",
-   "D": "Yer değiştirme değil, dört bileşenli yapısal bir anomalidir.",
-   "E": "Septum interventriculare'nin açık kalmasıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 71,
-  "hl": "%0.01-0.02’sinde görülür",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Dextrocardi'nin toplumda görülme sıklığı hangisidir?",
-  "o": [
-   "%25",
-   "%0,01-0,02",
-   "%1-2",
-   "%10-15",
-   "%9"
-  ],
-  "why": "Tüm popülasyonun %0,01-0,02'sinde görülür.",
-  "bolum": "Kalbin yer değiştirme anomalisi",
-  "akilda": "Dextrocardi|Kalbin yer değiştirme anomalilerinin **en sık** görüleni · Kalp göğsün **sağ** yarısında · **%0,01-0,02** · İki tip: **situs inversus totalis** (tüm organlar ters) veya **yalnız kalp** sağda",
-  "a": "B",
-  "x": {
-   "A": "İzole VSD için verilen orandır.",
-   "C": "Slaytta verilen oranın yaklaşık yüz katıdır.",
-   "D": "Foramen ovale'nin anatomik kapanmama oranıdır.",
-   "E": "Fallot tetralojisi için verilen orandır."
+   "A": "Bu bir yer değiştirme anomalisi değildir.",
+   "B": "Slaytta %0,01-0,02 verilir.",
+   "C": "Atriumlar arası septum defektidir.",
+   "D": "Ventriküller arası septum defektidir."
   }
  },
  {
@@ -2172,127 +762,24 @@
   "hl": "situs inversus totalis",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Kalbin sağda olmasına tüm iç organların ters yerleşiminin eşlik ettiği durum hangisidir?",
+  "stem": "Dekstrokardi hangi biçimlerde görülebilir?",
   "o": [
-   "Transpozisyon",
-   "Geniş ASD",
-   "Situs inversus totalis",
-   "İzole dextrocardi",
-   "Fallot tetralojisi"
+   "Yalnız yenidoğanda görülür",
+   "Yalnız akciğerlerin yer değiştirmesiyle",
+   "Tüm iç organların ters döndüğü situs inversus totalis şeklinde veya yalnız kalbin sağda olduğu tipte",
+   "Yalnız situs inversus totalis şeklinde",
+   "Her zaman Fallot ile birlikte"
   ],
-  "why": "Dextrocardi, tüm iç organların ters döndüğü ve sağ tarafta yerleştiği situs inversus totalis şeklinde olabilir.",
-  "bolum": "Kalbin yer değiştirme anomalisi",
-  "akilda": "Dextrocardi|Kalbin yer değiştirme anomalilerinin **en sık** görüleni · Kalp göğsün **sağ** yarısında · **%0,01-0,02** · İki tip: **situs inversus totalis** (tüm organlar ters) veya **yalnız kalp** sağda",
+  "why": "situs inversus totalis",
+  "kod": "Dekstrokardi: izole ya da **situs inversus totalis**.",
+  "bolum": "Fetal dolaşım",
+  "akilda": "Göbek kordonu|1 ven + 2 arter · V. umbilicalis temiz kan (sol kalır) · A. umbilicalis kirli kan, a. iliaca interna dalı",
   "a": "C",
   "x": {
-   "A": "Büyük damarların yer değiştirmesidir.",
-   "B": "Atriumlar arası açıklıktır.",
-   "D": "Yalnız kalp sağdadır, diğer organlar normaldir.",
-   "E": "Kalp içi dört bulgudan oluşur, organ yerleşimi değişmez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 71,
-  "hl": "göğüsün sağ yarısında yerleşim gösterir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Tepe atımı sağda alınan bir gencin karın organlarının yerleşimi normal bulunuyor. Tanı hangisidir?",
-  "o": [
-   "Fallot tetralojisi",
-   "İzole dextrocardi",
-   "Büyük damar transpozisyonu",
-   "Situs inversus totalis",
-   "Patent ductus arteriosus"
-  ],
-  "why": "Dextrocardi, sadece kalbin sağda yerleşim gösterdiği tipte de olabilir.",
-  "bolum": "Kalbin yer değiştirme anomalisi",
-  "akilda": "Dextrocardi|Kalbin yer değiştirme anomalilerinin **en sık** görüleni · Kalp göğsün **sağ** yarısında · **%0,01-0,02** · İki tip: **situs inversus totalis** (tüm organlar ters) veya **yalnız kalp** sağda",
-  "a": "B",
-  "x": {
-   "A": "Aorta sağdan çıkar ama kalp sağa taşınmaz.",
-   "C": "Kalbin göğüsteki yerini değiştirmez.",
-   "D": "Bunda tüm iç organlar ters yerleşir.",
-   "E": "Kalp yerleşimini etkilemez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 27,
-  "hl": "Bu deliğin kapanmaması ile ventriküler septal defekt",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Anomali – anormal kan geçişi eşleştirmelerinden hangisi doğrudur?",
-  "o": [
-   "ASD: aorta → a. pulmonalis",
-   "PDA: sol ventrikül → sağ ventrikül",
-   "VSD: sol atrium → sağ atrium",
-   "VSD: sol ventrikül → sağ ventrikül",
-   "PDA: sağ atrium → sol atrium"
-  ],
-  "why": "VSD'de kan sol ventrikülden sağ ventriküle geçer.",
-  "bolum": "Karşılaştırma soruları",
-  "akilda": "Hangi geçiş, hangi yön?|**ASD**: sol atrium → sağ atrium · **VSD**: sol ventrikül → sağ ventrikül · **PDA**: aorta → a. pulmonalis · Ortak: kan **yüksek basınçtan (sol)** **sağa/pulmonere** · Fetüste ise: sağ atrium → sol atrium; a. pulmonalis → aorta",
-  "a": "D",
-  "x": {
-   "A": "PDA'nın geçişidir.",
-   "B": "VSD'nin geçişidir.",
-   "C": "ASD'nin geçişidir.",
-   "E": "Fetal foramen ovale'deki normal yöndür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 18,
-  "hl": "Patent ductus arteriosus",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aşağıdaki doğumsal durumların hangisinde sağ ventrikül hipertrofisi tablonun bileşeni olarak sayılmaz?",
-  "o": [
-   "Fallot tetralojisi",
-   "1-2 cm'lik pars membranacea defekti",
-   "Pars muscularis'i kapsayan VSD",
-   "Transpozisyonla giden geniş VSD",
-   "Dextrocardi"
-  ],
-  "why": "Dextrocardi bir yer değiştirme anomalisidir; kalp göğsün sağ yarısındadır.",
-  "bolum": "Karşılaştırma soruları",
-  "akilda": "Hangi geçiş, hangi yön?|**ASD**: sol atrium → sağ atrium · **VSD**: sol ventrikül → sağ ventrikül · **PDA**: aorta → a. pulmonalis · Ortak: kan **yüksek basınçtan (sol)** **sağa/pulmonere** · Fetüste ise: sağ atrium → sol atrium; a. pulmonalis → aorta",
-  "a": "E",
-  "x": {
-   "A": "Dördüncü bileşeni sağ ventrikül hipertrofisidir.",
-   "B": "Kısa zamanda sağ ventrikül hipertrofisi gelişir.",
-   "C": "Sağ ventrikül hipertrofisi eşlik eder.",
-   "D": "Sağ ventrikül hipertrofisi ile birlikte görülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_fetal",
-  "p": 22,
-  "hl": "ductus venosus lig. teres hepatis lig. venosum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Fetal dolaşımdaki üç geçiş yapısının bulunduğu bölgeler hangisinde doğru verilmiştir?",
-  "o": [
-   "Ductus venosus karaciğer, foramen ovale atriumlar, ductus arteriosus büyük damarlar",
-   "Ductus venosus göbek, foramen ovale ventriküller, ductus arteriosus karaciğer",
-   "Ductus venosus atriumlar, foramen ovale karaciğer, ductus arteriosus büyük damarlar",
-   "Ductus venosus karaciğer, foramen ovale ventriküller, ductus arteriosus atriumlar",
-   "Ductus venosus büyük damarlar, foramen ovale atriumlar, ductus arteriosus karaciğer"
-  ],
-  "why": "Ductus venosus karaciğeri, foramen ovale sağ kalbi, ductus arteriosus akciğeri atlatır.",
-  "bolum": "Karşılaştırma soruları",
-  "akilda": "Hangi geçiş, hangi yön?|**ASD**: sol atrium → sağ atrium · **VSD**: sol ventrikül → sağ ventrikül · **PDA**: aorta → a. pulmonalis · Ortak: kan **yüksek basınçtan (sol)** **sağa/pulmonere** · Fetüste ise: sağ atrium → sol atrium; a. pulmonalis → aorta",
-  "a": "A",
-  "x": {
-   "B": "Üçünün de yeri yanlıştır.",
-   "C": "İlk ikisi yer değiştirmiştir.",
-   "D": "Foramen ovale atriumlar arasındadır.",
-   "E": "Venosus ile arteriosus yer değiştirmiştir."
+   "A": "Yaşam boyu süren bir yerleşim anomalisidir.",
+   "B": "Slaytta iç organların tümü verilir.",
+   "D": "İzole tipi de vardır.",
+   "E": "Slaytta böyle bir birliktelik verilmez."
   }
  }
 ]
