@@ -27,56 +27,6 @@
  {
   "deck": "fz_motilite",
   "sec": "full",
-  "stem": "Yutma refleksi ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
-  "o": [
-   "Özofageal faz 1-2 saniye sürer.",
-   "Faringeal faz 1 saniyeden uzun sürer.",
-   "Oral faz otomatik kontroldedir.",
-   "Faringeal fazda yumuşak damak yükselerek nazofarinksi orofarinksten ayırır.",
-   "Özofagusun üst 1/3'ü düz kas yapısındadır."
-  ],
-  "a": "D",
-  "src": "Arel çıkmış – 24-25 · S46",
-  "tag": "fakulte",
-  "why": "Yutma fazları: **oral faz (istemli)**; **faringeal faz (refleks, ~1 sn)**: **yumuşak damak yükselir (nazofarinks kapanır)**, larinks yükselir, epiglottis kapanır, üst özofagus sfinkteri gevşer; **özofageal faz (primer peristaltizm, 8-10 sn)**. Özofagusun **üst 1/3'ü çizgili**, alt 1/3'ü düz kastır.",
-  "x": {
-   "A": "Özofageal faz 8-10 saniye sürer.",
-   "B": "Faringeal faz yaklaşık 1 saniye sürer.",
-   "C": "Oral faz istemli kontroldedir.",
-   "E": "Üst 1/3 çizgili kastır."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Yutma: oral (istemli) → faringeal (refleks ~1 sn, yumuşak damak ↑) → özofageal (8-10 sn)."
- },
- {
-  "deck": "fz_motilite",
-  "sec": "full",
-  "stem": "Gastrointestinal sistem düz kas hücrelerinde görülen elektriksel aktivite ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
-  "o": [
-   "Parasempatik uyarı yavaş dalgaların genliğini ve sıklığını artırır.",
-   "Dikensi potansiyeller gerçek aksiyon potansiyelleridir.",
-   "Yavaş dalgalar Cajal'ın interstisyel hücreleri tarafından oluşturulur.",
-   "Yavaş dalgaların frekansı midede 3-4/dk, duodenumda 12/dk'dır.",
-   "Dikensi potansiyeller sadece sodyum girişi ile oluşur."
-  ],
-  "a": "E",
-  "src": "Arel çıkmış – 24-25 · S47",
-  "tag": "fakulte",
-  "why": "GİS düz kasında: **yavaş dalgalar (bazal elektriksel ritim)** **Cajal interstisyel hücreleri** tarafından oluşturulur (mide 3/dk, duodenum 12/dk, ileum 8-9/dk, kolon 3-12/dk); kasılma oluşturmaz. **Dikensi potansiyeller (gerçek aksiyon potansiyelleri)** yavaş dalga eşiği aşınca **Ca²⁺ (L-tipi, yavaş Ca-Na kanalları)** girişiyle oluşur; **yalnız Na⁺** ile değil. Parasempatik uyarı dikensi potansiyel sıklığını artırır.",
-  "x": {
-   "A": "Doğru ifade.",
-   "B": "Doğru ifade.",
-   "C": "Doğru ifade.",
-   "D": "Doğru ifade."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Yavaş dalga = Cajal (kasılma yok) · dikensi potansiyel = Ca²⁺ → kasılma."
- },
- {
-  "deck": "fz_motilite",
-  "sec": "full",
   "stem": "6 aylık bebek, her beslenme sonrası kusma şikayeti ile pediatri polikliniğine getiriliyor. Fizik muayenede büyüme-gelişme normal sınırlarda bulundu, sistemik muayenede herhangi bir bulgu görülmedi. Anne bebeğin her öğünden sonra beslenmesini tamamladıktan birkaç dakika içinde kustuğunu, ancak bebeğin rahatsız görünmediğini belirtiyor. Bu bebekteki durumu en iyi açıklayan fizyolojik mekanizma aşağıda verilenlerden hangisidir?",
   "o": [
    "Mide boşalmasında gecikme",
@@ -120,34 +70,9 @@
    "D": "Glottis kapalı tutulur (Valsalva).",
    "E": "Eksternal sfinkter istemli gevşer."
   },
-  "p": "0",
-  "hl": "",
+  "p": "5",
+  "hl": "5. Çeneyi otomatik olarak yükselten ve dişleri yiyecek",
   "akilda": "İç sfinkter = istemsiz (düz kas) · dış sfinkter = istemli (pudendal)."
- },
- {
-  "deck": "fz_motilite",
-  "sec": "full",
-  "stem": "Göç Eden Motor Kompleks (MMC) ile ilgili aşağıdakilerden hangisi yanlıştır?",
-  "o": [
-   "Açlık döneminde aktiftir.",
-   "Bakteriyel aşırı çoğalmayı önler.",
-   "Faz III en aktif aşamasıdır.",
-   "Mideden terminal ileuma kadar etki gösterir.",
-   "Tokluk durumunda peristaltik hareketlerle birlikte artar."
-  ],
-  "a": "E",
-  "src": "Arel çıkmış – 24-25 · S51",
-  "tag": "fakulte",
-  "why": "**MMC (göç eden motor kompleks)** **açlıkta (yemekten 90-120 dk sonra)** mideden terminal ileuma kadar ilerleyen, **motilin** ile tetiklenen, **temizleyici (housekeeper)** dalgalardır; **bakteriyel aşırı çoğalmayı** ve artıkları önler. **Faz I (sessiz), II (düzensiz), III (en aktif, 5-10 dk)**. **Yemek yenince MMC kesilir** (yerini fed pattern/karıştırma-peristalsis alır); tokluk durumunda artmaz.",
-  "x": {
-   "A": "Doğru: açlıkta.",
-   "B": "Doğru: bakteriyel çoğalmayı önler.",
-   "C": "Doğru: Faz III en aktif.",
-   "D": "Doğru: mide → terminal ileum."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "MMC = AÇLIK temizlikçisi (motilin); yemekle kesilir."
  },
  {
   "deck": "fz_motilite",

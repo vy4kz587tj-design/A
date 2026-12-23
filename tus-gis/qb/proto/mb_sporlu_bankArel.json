@@ -20,8 +20,8 @@
    "D": "Brucella zengin besiyerinde yavaş ürer.",
    "E": "Leptospira özel sıvı besiyerlerinde (EMJH) ürer."
   },
-  "p": "0",
-  "hl": "",
+  "p": "3",
+  "hl": "Treponema",
   "akilda": "T. pallidum = in vitro ÜREMEZ (darkfield + serolojik tanı)."
  },
  {
@@ -45,33 +45,8 @@
    "D": "Leptospira idrar/sular, ateş+sarılık+böbrek.",
    "E": "B. recurrentis bit ile bulaşan tekrarlayan ateş."
   },
-  "p": "0",
-  "hl": "",
+  "p": "3",
+  "hl": "Bacteroides Borrelia",
   "akilda": "Kene + eritema migrans = Lyme (Borrelia burgdorferi)."
- },
- {
-  "deck": "mb_sporlu",
-  "sec": "full",
-  "stem": "Riketsiyal hastalıkların epidemiyolojik dağılımını, konak/vektör dağılımı belirler. Vektör; kene ise enfeksiyonun dağılımı ………… dır. Vektör; bit, pire, akar ise enfeksiyon ………… dır. Boşlukları uygun tamamlayınız.",
-  "o": [
-   "Endemik / Sporadik",
-   "Sporadik / Epidemik",
-   "Endemik / Endemik",
-   "Epidemik / Endemik",
-   "Endemik / Epidemik"
-  ],
-  "a": "E",
-  "src": "Arel çıkmış – 24-25 · S44",
-  "tag": "fakulte",
-  "why": "**Riketsiyal hastalıklarda dağılım vektöre bağlıdır**: **kene** ile bulaşan (RMSF, Q ateşi vs.) hastalıklar kenenin yaşadığı coğrafyaya bağlı **endemik**; **bit (epidemik tifüs), pire (endemik tifüs), akar (tsutsugamushi)** vektörleriyle bulaşanlar çoğunlukla **epidemik** seyreder (insanlar arası hızlı yayılım, savaş, kalabalık). Sınav anahtarı: **Endemik / Epidemik**.",
-  "x": {
-   "A": "Eşleşme hatalı.",
-   "B": "Eşleşme hatalı.",
-   "C": "Eşleşme hatalı.",
-   "D": "Eşleşme hatalı."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Kene = endemik · bit/pire/akar = epidemik (sınav anahtarı)."
  }
 ]

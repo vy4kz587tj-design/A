@@ -20,84 +20,9 @@
    "D": "Doku ekspresyonu hormonal/besinsel düzenlenir (bilimsel olarak doğru).",
    "E": "Hepatik lipaz TG lipaz aktivitesi LPL'ye göre düşüktür."
   },
-  "p": "0",
-  "hl": "",
+  "p": "10",
+  "hl": "Serbest yağ asidi az miktarda bulunur, albumine bağlı",
   "akilda": "LPL: kapiller endotel yüzeyi · Apo C-II aktive · C-III inhibe · insülin yağda artırır."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "VLDL metabolizması ile ilgili aşağıdaki seçeneklerden hangisi/hangileri doğrudur?\nI. Karaciğerde sentezlenir.\nII. Mikrozomal trigliserid transfer proteini VLDL sentezinde görev alır.\nIII. Yarı ömrü 30 dk'dır.\nIV. Dolaşımdaki VLDL'nin tümü LDL'e dönüşür.\nV. Yapısındaki trigliseridlerin en önemli kaynağı besinsel karbonhidratlardır.",
-  "o": [
-   "Yalnız I",
-   "Yalnız II",
-   "II, III",
-   "I, II, V",
-   "II, IV"
-  ],
-  "a": "D",
-  "src": "Arel çıkmış – 24-25 · S69",
-  "tag": "fakulte",
-  "why": "**VLDL**: **karaciğerde (hepatosit ER/Golgi)** sentezlenir (I ✓); **MTP (mikrozomal TG transfer proteini)** TG'yi apo B-100'e yükler (II ✓); trigliseridlerinin başlıca kaynağı **de novo lipojenez (diyet karbonhidratlarından)** (V ✓); **yarı ömrü yaklaşık 1-3 saat** (III ✗); dolaşımda LPL ile **IDL**'e ve bir kısmı LDL'ye dönüşür, **bir kısmı IDL olarak karaciğerce alınır** (IV ✗).",
-  "x": {
-   "A": "I, II ve V ile birlikte doğrudur; tek başına eksik.",
-   "B": "I ve V de doğru.",
-   "C": "III yanlış (yarı ömür 1-3 saat).",
-   "E": "IV yanlış (tümü LDL'e dönüşmez)."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "VLDL: karaciğer + MTP + karbonhidrattan TG · yarı ömür saat · hepsi LDL olmaz."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Yağ asidi beta-oksidasyonu ve yağ asidi sentezi ile ilgili ifadelerin doğru olarak eşleştirildiği seçenek aşağıdakilerden hangisidir?\nI. Malik enzim\nII. Karnitin açil transferaz-I\nIII. Sitrat\nIV. Asetil KoA karboksilaz\nA. Malonil KoA sentezlenmesini sağlar.\nB. NADPH sentezinden sorumludur.\nC. Sitozole asetil KoA taşınmasından sorumludur.\nD. Dış mitokondri membranında bulunur.",
-  "o": [
-   "I-B, II-D, III-C, IV-A",
-   "I-A, II-D, III-C, IV-B",
-   "I-D, II-C, III-A, IV-B",
-   "I-C, II-B, III-D, IV-A",
-   "I-A, II-B, III-C, IV-D"
-  ],
-  "a": "A",
-  "src": "Arel çıkmış – 24-25 · S70",
-  "tag": "fakulte",
-  "why": "**Malik enzim** (malat → pirüvat + CO₂): **NADPH** üretir (B). **CPT-I (karnitin açil transferaz-I)** **dış mitokondri membranında** bulunur, uzun zincirli YA'ların mitokondriye girişini sağlar (D). **Sitrat**, mitokondriden **asetil-KoA'yı sitozole taşır** (sitrat mekiği; C). **ACC** asetil-KoA'yı **malonil-KoA**'ya çevirir (A).",
-  "x": {
-   "B": "Eşleşme hatalı.",
-   "C": "Eşleşme hatalı.",
-   "D": "Eşleşme hatalı.",
-   "E": "Eşleşme hatalı."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Malik enzim = NADPH · CPT-I = dış zar · sitrat = asetil-KoA taşıyıcı · ACC = malonil-KoA."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Kolesterol metabolizması ve ateroskleroz ile ilgili aşağıdaki tanımlamalardan hangisi doğrudur?",
-  "o": [
-   "İnsülin, HMG KoA redüktaz enziminin ekspresyonunu azaltır.",
-   "Primer safra asitleri bağırsakta hidroliz edilerek feçesle atılır.",
-   "Kanda HDL-kolesterol düzeylerinin yüksek olması ateroskleroz riskini azaltır.",
-   "%75'den fazla daralma olan fibröz plakların yırtılma riski daha yüksektir.",
-   "ABCA1 reseptörü makrofajların yüzeyinde bulunur ve oksitlenmiş LDL'yi kontrolsüz bağlar."
-  ],
-  "a": "C",
-  "src": "Arel çıkmış – 24-25 · S72",
-  "tag": "fakulte",
-  "why": "**Yüksek HDL-kolesterol** (ters kolesterol taşınması: ABCA1 → apoA-I → LCAT) **ateroskleroz riskini azaltır**. **İnsülin HMG-KoA redüktaz ekspresyonunu artırır** (a ✗). **Safra asitlerinin %95'i enterohepatik dolaşımla geri emilir** (b ✗); sekonder safra asitleri bağırsak bakterilerince oluşur. **Plak yırtılması**, daralma yüzdesinden çok **ince fibröz kapak ve büyük lipit çekirdekli (vulnerable) plaklarda** olur (d ✗). **ABCA1**, kolesterol/fosfolipit **çıkışını** sağlar; oksitlenmiş LDL'yi bağlayan **scavenger reseptörler (SR-A, CD36)**'dir (e ✗).",
-  "x": {
-   "A": "İnsülin redüktaz ekspresyonunu artırır.",
-   "B": "Safra asitleri geri emilir (enterohepatik).",
-   "D": "Yırtılma riski ince fibröz kapak/lipit çekirdeği ile ilişkilidir.",
-   "E": "Oksitlenmiş LDL'yi scavenger reseptörler bağlar; ABCA1 kolesterol çıkışını sağlar."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "HDL yüksek = koruyucu · scavenger (CD36) oksLDL bağlar · ABCA1 = kolesterol çıkışı."
  },
  {
   "deck": "bk_lipit",
@@ -120,34 +45,9 @@
    "D": "145 hesaplanmaz.",
    "E": "160 hesaplanmaz."
   },
-  "p": "0",
-  "hl": "",
+  "p": "123",
+  "hl": "Total kolesterol < 200 mg/dL",
   "akilda": "LDL = TK − HDL − TG/5 (TG < 400)."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Total kolesterolün ölçümündeki enzimatik reaksiyonda kolesterolün oksidasyonuyla oluşan, renkli bileşik oluşmasına olanak sağlayan ve bu sayede spektrofotometrede ölçüm yapılmasını kolaylaştıran substrat aşağıdakilerden hangisidir?",
-  "o": [
-   "Kolesterol",
-   "Yağ asitleri",
-   "Trigliserit",
-   "H₂O₂",
-   "H₂O"
-  ],
-  "a": "D",
-  "src": "Arel çıkmış – 24-25 · S81",
-  "tag": "fakulte",
-  "why": "**Enzimatik kolesterol ölçümü (CHOD-PAP)**: kolesterol esterleri **kolesterol esteraz** ile serbest kolesterole; **kolesterol oksidaz** kolesterolü **kolest-4-en-3-on + H₂O₂**'ye oksitler; **H₂O₂ peroksidaz** varlığında **fenol + 4-aminoantipirin** ile **kırmızı-mor kinonimin boyası** oluşturur → **spektrofotometrik** ölçüm. Renkli bileşiği oluşturan substrat **H₂O₂**'dir.",
-  "x": {
-   "A": "Kolesterol ölçülecek analittir, reaksiyon substratı değil.",
-   "B": "Yağ asitleri bu reaksiyonda ürün değildir (esterden ayrılır).",
-   "C": "Trigliserit lipaz/GPO ile ayrı bir testte ölçülür.",
-   "E": "Su, renkli bileşik oluşturmaz."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Kolesterol → (oksidaz) → H₂O₂ → (peroksidaz) → renkli boya."
  },
  {
   "deck": "bk_lipit",
@@ -195,8 +95,8 @@
    "D": "Kolesterol esteraz kolesterol esterlerini yıkar.",
    "E": "Fosfolipaz A2 fosfolipitleri yıkar (tripsinle aktive olur)."
   },
-  "p": "0",
-  "hl": "",
+  "p": "27",
+  "hl": "hareketi (etkinliği) çok artar (Örnek lipoprotein lipaz)",
   "akilda": "LPL = ENDOTEL (kan), lümen değil; apoC-II ile aktive."
  },
  {
@@ -270,8 +170,8 @@
    "D": "Su çıkmaz, girer; elektron açığa çıkar.",
    "E": "Açığa çıkan elektron 4'tür (FADH2 + NADH)."
   },
-  "p": "0",
-  "hl": "",
+  "p": "174",
+  "hl": "beslenme sonrası) sitrat mitokondriden sitozole çıkar ve asetil",
   "akilda": "β-oks döngüsü: OKSİDASYON–HİDRASYON–OKSİDASYON–TİYOLİZ → 1 FADH2 + 1 NADH + 1 asetil KoA."
  },
  {
@@ -295,134 +195,9 @@
    "D": "E vitamini antioksidandır.",
    "E": "K vitamini pıhtılaşma faktörlerinin karboksilasyonunda görevlidir."
   },
-  "p": "0",
-  "hl": "",
+  "p": "206",
+  "hl": "Karaciğerde kolesterolün safra asitlerine dönüşümünü hızlandırır,",
   "akilda": "7α-hidroksilaz → C VİTAMİNİ ister."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Lipid metabolizması ile ilgili tanımlamaların doğru olarak eşleştirildiği seçenek aşağıdakilerden hangisidir? I. Malonil KoA; II. Beta-hidroksibütirat; III. İnsülin; IV. Kolik asit — A. Yağ asidi sentezini düzenleyen hormon; B. Primer safra asidi; C. Alternatif yakıt molekülü; D. Beta oksidasyon yolu inhibitörü",
-  "o": [
-   "I-B, II-D, III-C, IV-A",
-   "I-A, II-D, III-C, IV-B",
-   "I-D, II-C, III-A, IV-B",
-   "I-C, II-B, III-D, IV-A",
-   "I-A, II-B, III-C, IV-D"
-  ],
-  "a": "C",
-  "src": "Arel çıkmış – 21-22 · S54",
-  "tag": "fakulte",
-  "why": "**Malonil KoA** karnitin açiltransferaz-I'i inhibe ederek β-oksidasyonu durdurur (D); **β-hidroksibütirat** açlıkta beyin ve kasın alternatif yakıtıdır (C); **insülin** asetil KoA karboksilazı aktive ederek yağ asidi sentezini düzenler (A); **kolik asit** karaciğerde kolesterolden yapılan primer safra asididir (B).",
-  "x": {
-   "A": "Malonil KoA karbon kaynağıdır ama burada β-oksidasyon inhibitörüdür; kolik asit hormon değildir.",
-   "B": "Malonil KoA hormon değildir; insülin yakıt değildir.",
-   "D": "Malonil KoA yakıt değil, CAT-I inhibitörüdür.",
-   "E": "Malonil KoA hormon, kolik asit inhibitör değildir."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "MALONİL KoA ⟂ CAT-I (β-oks durur); İNSÜLİN → ACC aktif."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Lipit sindirimi ile ilgili ifadelerin doğru olarak eşleştirildiği seçenek aşağıdakilerden hangisidir? I. Gastrik lipaz; II. Sekretin; III. Enterostatin; IV. Fosfolipaz A2 — A. Tripsin ile kısmi hidrolize uğrayarak aktifleşir. B. Pankreastan bikarbonattan zengin sıvının salgılanmasını uyarır. C. Trigliseritleri 3. ester bağından hidroliz eder. D. Tokluk sinyali olarak salınır.",
-  "o": [
-   "I-B, II-D, III-C, IV-A",
-   "I-A, II-D, III-C, IV-B",
-   "I-D, II-C, III-A, IV-B",
-   "I-C, II-B, III-D, IV-A",
-   "I-A, II-B, III-C, IV-D"
-  ],
-  "a": "D",
-  "src": "Arel çıkmış – 23-24 · S50",
-  "tag": "fakulte",
-  "why": "**Gastrik lipaz** trigliseritleri tercihen **3. (sn-3) ester bağından** hidroliz eder (**I-C**); **sekretin** pankreastan **bikarbonattan zengin sıvı** salgısını uyarır (**II-B**); **enterostatin** prokolipazdan ayrılan peptittir, **tokluk sinyali** olarak yağ alımını azaltır (**III-D**); **fosfolipaz A2** proenzim olarak salgılanır, **tripsinle kısmi hidrolizle aktifleşir** (**IV-A**).",
-  "x": {
-   "A": "Gastrik lipaz bikarbonat salgısını uyarmaz; fosfolipaz A2 tripsinle aktifleşir ama sekretin tokluk sinyali değildir.",
-   "B": "Gastrik lipaz tripsinle aktifleşmez; sekretin tokluk sinyali değildir.",
-   "C": "Gastrik lipaz tokluk sinyali değildir; enterostatin tripsinle aktifleşen enzim değildir.",
-   "E": "Gastrik lipaz tripsinle aktifleşmez; fosfolipaz A2 tokluk sinyali değildir."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "Gastrik lipaz sn-3 · SEKRETİN → HCO3⁻ · ENTEROSTATİN = tokluk · PLA2 tripsinle aktif."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Lipoprotein lipaz enziminin hidroliz ettiği lipit aşağıdakilerden hangisidir?",
-  "o": [
-   "Trigliserit",
-   "Kolesterol esteri",
-   "Fosfolipit",
-   "Kolesterol",
-   "Sfingolipit"
-  ],
-  "a": "A",
-  "src": "Arel çıkmış – 23-24 · S51",
-  "tag": "fakulte",
-  "why": "**Lipoprotein lipaz**, kapiller endotel yüzeyinde **şilomikron ve VLDL'deki trigliseritleri** yağ asidi ve gliserole hidroliz eder; **apoC-II** ile aktive olur, yağ dokusunda insülinle artar.",
-  "x": {
-   "B": "Kolesterol esterlerini kolesterol esteraz gibi enzimler hidroliz eder.",
-   "C": "Fosfolipitleri fosfolipazlar yıkar.",
-   "D": "Serbest kolesterol hidroliz edilecek ester bağı içermez.",
-   "E": "Sfingolipitler lizozomal enzimlerle yıkılır."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "LPL (endotel, apoC-II) → şilomikron/VLDL TRİGLİSERİDİ."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "LDL metabolizması ile ilgili aşağıdaki seçeneklerden hangisi/hangileri doğrudur? I- Bağırsakta sentezlenir. II- Mikrozomal trigliserit transfer proteini aracılığı ile sentezlenir. III- Yarı ömrü iki gündür. IV- Yapısal apoproteini Apo B-100'dür. V- Yapısındaki trigliseritlerin en önemli kaynağı besinsel karbonhidratlardır.",
-  "o": [
-   "Yalnız I",
-   "III, IV",
-   "II, III",
-   "I, II, V",
-   "II, IV"
-  ],
-  "a": "B",
-  "src": "Arel çıkmış – 23-24 · S52",
-  "tag": "fakulte",
-  "why": "**LDL**, karaciğerde sentezlenen **VLDL'nin dolaşımda (IDL üzerinden) dönüşmesiyle** oluşur; doğrudan sentezlenmez (I, II yanlış). Yapısal apoproteini **apo B-100**'dür (IV), plazma yarı ömrü **yaklaşık 2-3 gündür** (III). En çok **kolesterol esteri** taşır; karbonhidrattan yapılan trigliseritlerin asıl taşıyıcısı **VLDL**'dir (V yanlış).",
-  "x": {
-   "A": "I yanlıştır: LDL bağırsakta sentezlenmez.",
-   "C": "II yanlıştır: MTP, VLDL ve şilomikron yapımında görev alır; LDL dolaşımda oluşur.",
-   "D": "I, II ve V yanlıştır.",
-   "E": "II yanlıştır; LDL doğrudan sentezlenmez."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "LDL = VLDL → IDL → LDL (dolaşımda) · apo B-100 · kolesterol taşır."
- },
- {
-  "deck": "bk_lipit",
-  "sec": "full",
-  "stem": "Yağ asidi beta-oksidasyonu ve yağ asidi sentezi ile ilgili ifadelerin doğru olarak eşleştirildiği seçenek aşağıdakilerden hangisidir? I- Karnitin; II- Malonil KoA; III- Sitrat; IV- NADPH — A. Sitozolden mitokondriye yağ asidi taşıyıcısı. B. Yağ asidi sentezinde karbon kaynağı. C. Mitokondriden sitozole asetil taşıyıcısı. D. Yağ asidi sentezinde elektron verici.",
-  "o": [
-   "I-B, II-D, III-C, IV-A",
-   "I-A, II-D, III-C, IV-B",
-   "I-D, II-C, III-A, IV-B",
-   "I-C, II-B, III-D, IV-A",
-   "I-A, II-B, III-C, IV-D"
-  ],
-  "a": "E",
-  "src": "Arel çıkmış – 23-24 · S53",
-  "tag": "fakulte",
-  "why": "**Karnitin** uzun zincirli yağ asitlerini sitozolden mitokondriye taşır (**I-A**); **malonil KoA** yağ asidi sentezinde 2 karbonluk birimlerin kaynağıdır (**II-B**); **sitrat** asetil KoA'yı mitokondriden sitozole taşır (**III-C**, sitrat liyaz); **NADPH** yağ asidi sentezinde indirgeyici (elektron verici) güçtür (**IV-D**).",
-  "x": {
-   "A": "Karnitin karbon kaynağı değildir; NADPH taşıyıcı değildir.",
-   "B": "Malonil KoA elektron verici değildir; NADPH karbon kaynağı değildir.",
-   "C": "Karnitin elektron verici değildir; sitrat yağ asidi taşıyıcısı değildir.",
-   "D": "Karnitin asetil taşımaz; sitrat elektron verici değildir."
-  },
-  "p": "0",
-  "hl": "",
-  "akilda": "KARNİTİN → YA mitokondriye · SİTRAT → asetil sitozole · MALONİL KoA = karbon · NADPH = elektron."
  },
  {
   "deck": "bk_lipit",
@@ -470,8 +245,8 @@
    "D": "Aterosklerotik süreç trigliserit artışının nedeni değil sonucudur.",
    "E": "Düşük kolesterol alımı yağ asidi sentezini uyarmaz."
   },
-  "p": "0",
-  "hl": "",
+  "p": "170",
+  "hl": "Trigliserit = 150 mg/dL",
   "akilda": "FAZLA KARBONHİDRAT → insülin → de novo lipogenez → VLDL-TG ↑."
  },
  {

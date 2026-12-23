@@ -1,202 +1,102 @@
 [
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Kanlı ishali olan hastada Shigella dysenteriae'nin kesin tanısı hangi özelliği ile konulur?",
-    "o": [
-      "H₂S pozitiftir",
-      "Laktoz pozitiftir",
-      "Hareketsizdir",
-      "Trofozoitleri görülür",
-      "4 çekirdekli kistleri görülür"
-    ],
-    "a": "C",
-    "src": "Arel çıkmış – 24-25 · S34",
-    "tag": "fakulte",
-    "why": "**Shigella** türleri **hareketsiz (flagellasız), laktoz negatif (S. sonnei geç), H₂S negatif, gaz yapmaz, üreaz negatif** Gram negatif basillerdir; **invaziv (M hücreleri, Shiga toksini - S. dysenteriae tip 1)**. Kesin tanıda **hareketsizlik** ve biyokimyasal profil (TSI: K/A, gaz yok, H₂S yok) kullanılır. Trofozoit/kist görülmesi **Entamoeba histolytica** için ayırıcı tanıdır.",
-    "x": {
-      "A": "Shigella türleri biyokimyasal olarak H₂S negatiftir; H₂S pozitifliği Salmonella türlerinin karakteristik bir özelliğidir ve tanıda ayırıcı kriter olarak kullanılır.",
-      "B": "Shigella laktoz negatiftir (sonnei geç).",
-      "D": "Trofozoit görülmesi amipli dizanteri (E. histolytica).",
-      "E": "Kist görülmesi amipte/Giardia'da."
-    },
-    "p": "16",
-    "hl": "Klebsiella ve Shigella gibi haraketsiz olanlarda bu antijen bulunmaz.",
-    "akilda": "Shigella = hareketsiz, laktoz (−), H₂S (−), gaz (−), üreaz (−)."
+ {
+  "deck": "mb_enterik",
+  "sec": "full",
+  "stem": "Kanlı ishali olan hastada Shigella dysenteriae'nin kesin tanısı hangi özelliği ile konulur?",
+  "o": [
+   "H₂S pozitiftir",
+   "Laktoz pozitiftir",
+   "Hareketsizdir",
+   "Trofozoitleri görülür",
+   "4 çekirdekli kistleri görülür"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 24-25 · S34",
+  "tag": "fakulte",
+  "why": "**Shigella** türleri **hareketsiz (flagellasız), laktoz negatif (S. sonnei geç), H₂S negatif, gaz yapmaz, üreaz negatif** Gram negatif basillerdir; **invaziv (M hücreleri, Shiga toksini - S. dysenteriae tip 1)**. Kesin tanıda **hareketsizlik** ve biyokimyasal profil (TSI: K/A, gaz yok, H₂S yok) kullanılır. Trofozoit/kist görülmesi **Entamoeba histolytica** için ayırıcı tanıdır.",
+  "x": {
+   "A": "Shigella türleri biyokimyasal olarak H₂S negatiftir; H₂S pozitifliği Salmonella türlerinin karakteristik bir özelliğidir ve tanıda ayırıcı kriter olarak kullanılır.",
+   "B": "Shigella laktoz negatiftir (sonnei geç).",
+   "D": "Trofozoit görülmesi amipli dizanteri (E. histolytica).",
+   "E": "Kist görülmesi amipte/Giardia'da."
   },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Kabuklu deniz hayvanı yenmesinden 16-72 saat sonra kramp tarzında karın ağrısı ve sulu ishal etkeni aşağıdakilerden hangisidir?",
-    "o": [
-      "Giardia lamblia",
-      "Salmonella enteritidis",
-      "Yersinia enterocolitica",
-      "Bacillus cereus",
-      "Vibrio parahaemolyticus"
-    ],
-    "a": "E",
-    "src": "Arel çıkmış – 24-25 · S35",
-    "tag": "fakulte",
-    "why": "**Vibrio parahaemolyticus**: **tuzlu su (halofilik)**, **çiğ/az pişmiş deniz ürünleri (kabuklu deniz hayvanları)** ile bulaşır; **kuluçka 12-24 (16-72) saat**, kramplı karın ağrısı, sulu (bazen kanlı) ishal, bulantı-kusma; **Kanagawa fenomeni (termostabil direkt hemolizin)**. **B. cereus** pirinç, **Salmonella** tavuk/yumurta, **Yersinia** domuz/süt.",
-    "x": {
-      "A": "Giardia kistli sudan (yağlı, kokulu ishal).",
-      "B": "Salmonella yumurta/tavuk kaynaklıdır.",
-      "C": "Yersinia soğukta üreyen, domuz etiyle ilişkili.",
-      "D": "B. cereus pirinç (emetik/diyareik)."
-    },
-    "p": "0",
-    "hl": "",
-    "akilda": "Deniz ürünü ishali = V. parahaemolyticus (halofilik) · pirinç = B. cereus."
+  "p": "16",
+  "hl": "Klebsiella ve Shigella gibi haraketsiz olanlarda bu antijen bulunmaz.",
+  "akilda": "Shigella = hareketsiz, laktoz (−), H₂S (−), gaz (−), üreaz (−)."
+ },
+ {
+  "deck": "mb_enterik",
+  "sec": "full",
+  "stem": "Diyabetli bir hastada gelişen ve hızla ilerleyen ağır otitis eksterna tablosundan sorumlu olan bakteri aşağıdakilerden hangisidir?",
+  "o": [
+   "Staphylococcus aureus",
+   "Clostridium perfringens",
+   "Pseudomonas aeruginosa",
+   "Streptococcus pneumonia",
+   "Proteus vulgaris"
+  ],
+  "a": "C",
+  "src": "Arel çıkmış – 24-25 · S38",
+  "tag": "fakulte",
+  "why": "**Malign (nekrotizan) otitis eksterna**: **diyabetli ve immünyetmezlikli yaşlılarda**, **Pseudomonas aeruginosa** ile; temporal kemik/kafa tabanı osteomiyeliti, fasiyal paralizi yapar. **P. aeruginosa**: oksidaz (+), laktoz (−), piyosiyanin/piyoverdin (mavi-yeşil), üzüm kokusu; yanık, kistik fibrozis, ventilatör pnömonisi, **'yüzücü kulağı'**.",
+  "x": {
+   "A": "S. aureus basit otitis eksterna/impetigo yapar.",
+   "B": "C. perfringens gaz gangreni etkenidir.",
+   "D": "Proteus üreaz (+), idrar taşı/enfeksiyon.",
+   "E": "Doğru. **P. aeruginosa** malign otitis eksterna."
   },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Aşağıdaki enzimlerden hangisi Helicobacter pylori'nin tanımlanmasında kullanılır?",
-    "o": [
-      "Hyalorinidaz",
-      "DNAaz",
-      "Lesitinaz",
-      "Kinaz",
-      "Üreaz"
-    ],
-    "a": "E",
-    "src": "Arel çıkmış – 24-25 · S36",
-    "tag": "fakulte",
-    "why": "**H. pylori güçlü üreaz** üretir: **üre → NH₃ + CO₂** (mide asidini nötralize eder, mukozaya yerleşme). Tanıda **hızlı üreaz testi (endoskopik biyopsi)**, **üre nefes testi (¹³C/¹⁴C)** kullanılır; ayrıca oksidaz (+), katalaz (+). **Hyaluronidaz/DNaz/kinaz** stafilokok-streptokok virülans enzimleri, **lesitinaz (α-toksin)** Clostridium perfringens'tir.",
-    "x": {
-      "A": "Hyaluronidaz yayılma faktörü (Staph/Strep).",
-      "B": "DNaz Staph aureus tanısında kullanılır.",
-      "C": "Lesitinaz C. perfringens α-toksinidir.",
-      "D": "Kinaz (streptokinaz/stafilokinaz) fibrinolitik."
-    },
-    "p": "0",
-    "hl": "",
-    "akilda": "H. pylori = ÜREAZ (+) → hızlı üreaz testi, nefes testi."
+  "p": "30",
+  "hl": "TSI agarda Reaksiyonlar 1 Üst alkali / dip alkali Karbonhidrat fermantasyonu yok, Fermantatif olmayan Pseudomonas aeruginosa gibi bakterinin özelliği Üst alkali/ dip asit Glukoz fermante olmuş, laktoz veya sukroz fermante olmamış.",
+  "akilda": "Diyabetik + malign otitis eksterna = PSEUDOMONAS."
+ },
+ {
+  "deck": "mb_enterik",
+  "sec": "full",
+  "stem": "Turist diyaresi oluşturabilen E. coli suşu aşağıdakilerden hangisidir?",
+  "o": [
+   "ETEC",
+   "EIEC",
+   "EHEC",
+   "EPEC",
+   "EAEC"
+  ],
+  "a": "A",
+  "src": "Arel çıkmış – 24-25 · S32",
+  "tag": "fakulte",
+  "why": "**ETEC (enterotoksijenik E. coli)** **seyyah/turist diyaresi**nin en sık etkenidir: **ısıya duyarlı (LT, cAMP ↑) ve ısıya dayanıklı (ST, cGMP ↑) enterotoksinler** → **sulu, kansız ishal**, kolonizasyon faktörleri (CFA) ile tutunur. **EIEC** Shigella benzeri invaziv, **EHEC (O157:H7)** Shiga toksini ile kanlı ishal/HUS, **EPEC** bebek ishali (A/E lezyonu), **EAEC** kalıcı ishal.",
+  "x": {
+   "B": "EIEC invazyon ve epitel üremesi ile şigelloz benzeri mukozalı kanlı diyare oluşturur; turist diyaresi ise daha çok ETEC ile ilişkilidir.",
+   "C": "EHEC hemorajik kolit/HUS.",
+   "D": "EPEC özellikle bir yaşın altındaki çocuklarda lokalize aderenz ve attaching-effacing lezyonları ile seyreden kronik veya akut sulu diyareye yol açmaktadır.",
+   "E": "EAEC agregatif aderenz ve EAST-1 toksini ile özellikle 14 günden uzun süren persistan sulu diyare tablosuna neden olan bir E. coli grubudur."
   },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Diyabetli bir hastada gelişen ve hızla ilerleyen ağır otitis eksterna tablosundan sorumlu olan bakteri aşağıdakilerden hangisidir?",
-    "o": [
-      "Staphylococcus aureus",
-      "Clostridium perfringens",
-      "Pseudomonas aeruginosa",
-      "Streptococcus pneumonia",
-      "Proteus vulgaris"
-    ],
-    "a": "C",
-    "src": "Arel çıkmış – 24-25 · S38",
-    "tag": "fakulte",
-    "why": "**Malign (nekrotizan) otitis eksterna**: **diyabetli ve immünyetmezlikli yaşlılarda**, **Pseudomonas aeruginosa** ile; temporal kemik/kafa tabanı osteomiyeliti, fasiyal paralizi yapar. **P. aeruginosa**: oksidaz (+), laktoz (−), piyosiyanin/piyoverdin (mavi-yeşil), üzüm kokusu; yanık, kistik fibrozis, ventilatör pnömonisi, **'yüzücü kulağı'**.",
-    "x": {
-      "A": "S. aureus basit otitis eksterna/impetigo yapar.",
-      "B": "C. perfringens gaz gangreni etkenidir.",
-      "D": "Proteus üreaz (+), idrar taşı/enfeksiyon.",
-      "E": "Doğru. **P. aeruginosa** malign otitis eksterna."
-    },
-    "p": "30",
-    "hl": "TSI agarda Reaksiyonlar 1 Üst alkali / dip alkali Karbonhidrat fermantasyonu yok, Fermantatif olmayan Pseudomonas aeruginosa gibi bakterinin özelliği Üst alkali/ dip asit Glukoz fermante olmuş, laktoz veya sukroz fermante olmamış.",
-    "akilda": "Diyabetik + malign otitis eksterna = PSEUDOMONAS."
+  "p": "59",
+  "hl": "EIEC Mukozalı, kanlı diyare İnvazyon ve bağırsak (dizanteri), şigelloz benzeri ETEC Sulu diyere (kolera benzeri), seyahat ishali ısıya dirençli (ST) enterotoksin oluşumu, konak spesifik bağ.",
+  "akilda": "ETEC = turist ishali (LT/ST) · EHEC = kanlı + HUS · EPEC = bebek."
+ },
+ {
+  "deck": "mb_enterik",
+  "sec": "full",
+  "stem": "Bazı suşları kırmızı koloniler yapan bakteri aşağıdakilerden hangisidir?",
+  "o": [
+   "Mycobacterium tuberculosis",
+   "Klebsiella pneumoniae",
+   "Pseudomonas aeruginosa",
+   "Yersinia enterocolitica",
+   "Serratia marcescens"
+  ],
+  "a": "E",
+  "src": "Arel çıkmış – 24-25 · S37",
+  "tag": "fakulte",
+  "why": "**Serratia marcescens**, oda ısısında **prodigiosin** pigmenti üreterek **kırmızı koloniler** yapar (**'kırmızı bakteri'**; hastane enfeksiyonu, idrar yolu, sondalı hasta). Pseudomonas piyosiyanin (mavi-yeşil) ve piyoverdin üretir; Klebsiella mukoid; Mycobacterium krem-sarı; Yersinia yuvarlak soluk.",
+  "x": {
+   "A": "M. tuberculosis krem renkli, kuru koloni.",
+   "B": "Klebsiella mukoid (müköz) koloni.",
+   "C": "Pseudomonas mavi-yeşil pigment.",
+   "D": "Yersinia 'boğa gözü' koloni (CIN agar)."
   },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Aşağıdaki bakterilerden hangisi, kanlı agar besiyerinde, stafilokok kolonileri çevresinde yoğun olarak ürer (süt annelik-satellizm)?",
-    "o": [
-      "Bacillus anthracis",
-      "Branhamella cataralis",
-      "Bordotella pertussis",
-      "Haemophilus influenzae",
-      "Pseudomonas aeruginosa"
-    ],
-    "a": "D",
-    "src": "Arel çıkmış – 24-25 · S39",
-    "tag": "fakulte",
-    "why": "**Haemophilus influenzae**, **X (hemin) ve V (NAD) faktörleri** gerektirir. **Kanlı agarda yalnız stafilokok kolonileri çevresinde ürer** (stafilokoklar eritrosit lizisi yapıp V faktörünü ortama verir): **satellizm**. **Çikolata agarda** (X+V) ürer.",
-    "x": {
-      "A": "B. anthracis kanlı agarda tek başına ürer.",
-      "B": "M. catarrhalis kanlı agarda tek başına ürer.",
-      "C": "B. pertussis Bordet-Gengou/Regan-Lowe agar ister.",
-      "E": "P. aeruginosa kanlı agarda tek başına ürer."
-    },
-    "p": "0",
-    "hl": "",
-    "akilda": "Satellizm = H. influenzae (V faktörü stafilokoktan)."
-  },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Turist diyaresi oluşturabilen E. coli suşu aşağıdakilerden hangisidir?",
-    "o": [
-      "ETEC",
-      "EIEC",
-      "EHEC",
-      "EPEC",
-      "EAEC"
-    ],
-    "a": "A",
-    "src": "Arel çıkmış – 24-25 · S32",
-    "tag": "fakulte",
-    "why": "**ETEC (enterotoksijenik E. coli)** **seyyah/turist diyaresi**nin en sık etkenidir: **ısıya duyarlı (LT, cAMP ↑) ve ısıya dayanıklı (ST, cGMP ↑) enterotoksinler** → **sulu, kansız ishal**, kolonizasyon faktörleri (CFA) ile tutunur. **EIEC** Shigella benzeri invaziv, **EHEC (O157:H7)** Shiga toksini ile kanlı ishal/HUS, **EPEC** bebek ishali (A/E lezyonu), **EAEC** kalıcı ishal.",
-    "x": {
-      "B": "EIEC invazyon ve epitel üremesi ile şigelloz benzeri mukozalı kanlı diyare oluşturur; turist diyaresi ise daha çok ETEC ile ilişkilidir.",
-      "C": "EHEC hemorajik kolit/HUS.",
-      "D": "EPEC özellikle bir yaşın altındaki çocuklarda lokalize aderenz ve attaching-effacing lezyonları ile seyreden kronik veya akut sulu diyareye yol açmaktadır.",
-      "E": "EAEC agregatif aderenz ve EAST-1 toksini ile özellikle 14 günden uzun süren persistan sulu diyare tablosuna neden olan bir E. coli grubudur."
-    },
-    "p": "59",
-    "hl": "EIEC Mukozalı, kanlı diyare İnvazyon ve bağırsak (dizanteri), şigelloz benzeri ETEC Sulu diyere (kolera benzeri), seyahat ishali ısıya dirençli (ST) enterotoksin oluşumu, konak spesifik bağ.",
-    "akilda": "ETEC = turist ishali (LT/ST) · EHEC = kanlı + HUS · EPEC = bebek."
-  },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Bazı suşları kırmızı koloniler yapan bakteri aşağıdakilerden hangisidir?",
-    "o": [
-      "Mycobacterium tuberculosis",
-      "Klebsiella pneumoniae",
-      "Pseudomonas aeruginosa",
-      "Yersinia enterocolitica",
-      "Serratia marcescens"
-    ],
-    "a": "E",
-    "src": "Arel çıkmış – 24-25 · S37",
-    "tag": "fakulte",
-    "why": "**Serratia marcescens**, oda ısısında **prodigiosin** pigmenti üreterek **kırmızı koloniler** yapar (**'kırmızı bakteri'**; hastane enfeksiyonu, idrar yolu, sondalı hasta). Pseudomonas piyosiyanin (mavi-yeşil) ve piyoverdin üretir; Klebsiella mukoid; Mycobacterium krem-sarı; Yersinia yuvarlak soluk.",
-    "x": {
-      "A": "M. tuberculosis krem renkli, kuru koloni.",
-      "B": "Klebsiella mukoid (müköz) koloni.",
-      "C": "Pseudomonas mavi-yeşil pigment.",
-      "D": "Yersinia 'boğa gözü' koloni (CIN agar)."
-    },
-    "p": "8",
-    "hl": " Salmonella enterica  Serratia marcescens  Shigella sonnei, Shigella flexneri  Yersinia pestis, Yersinia enterocolitica, Yersinia pseudotuberculosis",
-    "akilda": "Kırmızı pigment = Serratia (prodigiosin) · mavi-yeşil = Pseudomonas."
-  },
-  {
-    "deck": "mb_enterik",
-    "sec": "full",
-    "stem": "Pontiac ateşinin etkeni aşağıdakilerden hangisidir?",
-    "o": [
-      "Chlamydia pneumoniae",
-      "Legionella pneumophila",
-      "Chlamydia psittaci",
-      "Klebsiella pneumoniae",
-      "Streptococcus pneumoniae"
-    ],
-    "a": "B",
-    "src": "Arel çıkmış – 24-25 · S40",
-    "tag": "fakulte",
-    "why": "**Legionella pneumophila**: **legionnaires hastalığı** (ağır atipik pnömoni, GİS ve nörolojik bulgular, hiponatremi) ve **Pontiac ateşi** (grip benzeri, **pnömonisiz, kendini sınırlayan**). Kaynak su sistemleri/klima (aerosol); **BCYE agar**, idrarda antijen testi; tedavi makrolid/florokinolon.",
-    "x": {
-      "A": "C. pneumoniae atipik pnömoni (TWAR).",
-      "C": "C. psittaci papağan hastalığı.",
-      "D": "Klebsiella 'currant jelly' balgam, alkolik.",
-      "E": "S. pneumoniae tipik lober pnömoni."
-    },
-    "p": "0",
-    "hl": "",
-    "akilda": "Legionella: Legionnaires (pnömoni) + Pontiac ateşi (hafif) · klima/su."
-  }
+  "p": "8",
+  "hl": " Salmonella enterica  Serratia marcescens  Shigella sonnei, Shigella flexneri  Yersinia pestis, Yersinia enterocolitica, Yersinia pseudotuberculosis",
+  "akilda": "Kırmızı pigment = Serratia (prodigiosin) · mavi-yeşil = Pseudomonas."
+ }
 ]
