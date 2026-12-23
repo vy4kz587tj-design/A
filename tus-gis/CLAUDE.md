@@ -51,6 +51,7 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Kullanıcı yalnız BEYAZ TAHTA istiyor (`.goodnotes` + `.pdf`, sorular içinde). Kitap/checklist/spot PDF'i gönderme.
 - Kullanıcının kendi fosforları ve altçizgileri silinir (`fosforsil.py`); el yazısı not, yıldız, ok, tik, çerçeve kalır ve onlara sarı/altçizgi YAPILMAZ.
 - Karışım modu (multiply) kullanma: GoodNotes'ta yazı sarının altında kayboluyor. Sarı bant yazının ALTINA pişirilir, denetim teslim edilen dosyanın kendisinde yapılır (`okunur.py --urun`, `--kayip`); "okunmayan", "slayttan farklı", "kaybolan" sayılarını mutlaka oku.
+- Beyaz tahtadaki gri alan GoodNotes'un kendi yapışkan notudur (tür 20, `#E4E2DC`), slaytlar ve sorular o notun üyesidir. Gri zemini PDF parçası yapma: GoodNotes onu slaytların ve kalem yazısının üstüne çiziyor. Gri tahtada slaytlar FOSFORLU durur, soldaki ızgarayla aynı eki paylaşır; slayt tahtada gerçek boyunda (yatay slayt 841,5 pt yüksek) ve resimler özgün çözünürlüktedir. Her üretimden sonra `bin/arac/gnciz.py` ile dosyanın kendi kayıtlarından çizilmiş tahtaya bak.
 - Kesit cevabı göstermeli: çerçeve metni `=` cümlesiyle ölçülür (`kanit.py`); tablo/sütun/şekilde `-@x0,y0,x1,y1` bölgesi kullan. Kapağı/başlığı gösteren kesit hatadır.
 - Şekil etiketleri ya hepsi sarı ya hiçbiri; okunaksız resim yazısı `idx/kapali` ile sarısız; "Yükleniyor…" yer tutucusu fosforlanmaz; iki renkli zemine düşen madde işareti boyanmaz.
 - Boş çizgili/kareli sayfa tahtaya girmez; aynı slaydın kopyası bir kez girer (`kopya.py`, elle: `AYNI`).

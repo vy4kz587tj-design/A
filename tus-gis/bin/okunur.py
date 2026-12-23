@@ -90,7 +90,7 @@ def urun(d):
     K = pikepdf.open(f"{o}{ders} - {konu}.pdf"); kutu = [[float(v) for v in p.mediabox] for p in K.pages]; W_, H_, _, og = tahta.yerlesim([(k[2] - k[0], k[3] - k[1]) for k in kutu], n); S = [g for g in og if g[0] == "S"]
     slss.words(d); slss.ocr_sayfa(d); slss.resim_yazi(d)
     with tempfile.TemporaryDirectory() as t, cf.ProcessPoolExecutor(4) as ex:
-        z = zipfile.ZipFile(f"{o}BEYAZ TAHTA - {konu}.goodnotes"); E = [i for i in z.infolist() if i.filename.startswith("attachments/")][2:]; sira = sorted(og, key=lambda g: "QKSY".index(g[0])); D = pikepdf.new(); Q = pikepdf.new(); qs = []
+        z = zipfile.ZipFile(f"{o}BEYAZ TAHTA - {konu}.goodnotes"); E = [i for i in z.infolist() if i.filename.startswith("attachments/")]; sira = gntahta.ekler(d, og); D = pikepdf.new(); Q = pikepdf.new(); qs = []
         for g, i in zip(sira, E):
             if g[0] in "SQ":
                 with pikepdf.open(io.BytesIO(z.read(i))) as e: (D if g[0] == "S" else Q).pages.extend(e.pages)

@@ -32,12 +32,16 @@ def bak(a):
             b = okunur._benzer(A, son[y0 - K:y1 + K, x0 - K:x1 + K], K)
             if b < 0.4: r.append((t, round(b, 2), [round(float(w[u]), 1) for u in ("x0", "top", "x1", "bottom")]))
     H, O = (np.asarray(Image.open(f).convert("L").resize(boy, Image.BICUBIC), np.int16) for f in (hf, sf)); M = (O < 70) & (H > 130)
-    for u0, v0, u1, v1, *_ in ISA.get(p, {}).get("op", []): M[max(0, int(v0 * k) - 2):int(v1 * k) + 3, max(0, int(u0 * k) - 2):int(u1 * k) + 3] = False      # kendi altçizgimiz
+    for u0, v0, u1, v1, *_ in (ISA.get(p) or {}).get("op", []): M[max(0, int(v0 * k) - 2):int(v1 * k) + 3, max(0, int(u0 * k) - 2):int(u1 * k) + 3] = False      # kendi altçizgimiz
     D = Image.fromarray(M.astype(np.uint8) * 255); n = max(5, int(4.2 * k) | 1); E = np.asarray(D.filter(ImageFilter.MinFilter(n))) > 0
     if E.any():
         ys, xs = np.nonzero(E); kut = {}
         for y, x in zip(ys, xs): q = kut.setdefault((y // 40, x // 60), [x, y, x, y, 0]); q[0] = min(q[0], x); q[1] = min(q[1], y); q[2] = max(q[2], x); q[3] = max(q[3], y); q[4] += 1
-        for q in kut.values(): r.append(("LEKE", q[4], [round(float(v) / k, 1) for v in q[:4]]))
+        kb = [(w["x0"] * k, w["top"] * k, w["x1"] * k, w["bottom"] * k) for w in ws + slss.resim_yazi(d).get(p, [])]
+        for q in kut.values():
+            cx, cy = (q[0] + q[2]) / 2, (q[1] + q[3]) / 2; b = [b for b in kb if b[0] - 3 <= cx <= b[2] + 3 and b[1] - 3 <= cy <= b[3] + 3]
+            if any(0 < (H[max(0, int(b0[1])):int(b0[3]) + 1, max(0, int(b0[0])):int(b0[2]) + 1] > 130).mean() < 0.45 for b0 in b): continue      # koyu zemindeki kalın açık renkli harfin siyaha dönmesi leke değil
+            r.append(("LEKE", q[4], [round(float(v) / k, 1) for v in q[:4]]))
     return p, r
 
 

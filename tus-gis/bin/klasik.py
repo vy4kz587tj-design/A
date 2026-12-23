@@ -208,9 +208,12 @@ class K:
     def bol(g, kap):
         """satırı kelime arasından dengeli parçalara böl (en az parça, sonra en eşit genişlik); her parça en çok kap (slayt pt) geniş"""
         n = len(g); en = lambda i, j: g[j - 1]["x1"] - g[i]["x0"]; iyi = [(0, 0.0, 0)] + [None] * n
+        bag = {i for i in range(1, n) if g[i]["x0"] - g[i - 1]["x1"] < 0.12 * max(g[i]["bottom"] - g[i]["top"], g[i - 1]["bottom"] - g[i - 1]["top"])}      # O₂, Na⁺: alt/üst simge ayrı kelime gibi durur ama harfinden ayrılmaz
         for j in range(1, n + 1):
+            if j in bag: continue
             for i in range(j - 1, -1, -1):
-                if en(i, j) > kap and j - i > 1: break
+                if en(i, j) > kap and any(m not in bag for m in range(i + 1, j)): break
+                if i in bag: continue
                 v = (iyi[i][0] + 1, iyi[i][1] + (kap - en(i, j)) ** 2, i)
                 if iyi[j] is None or v[:2] < iyi[j][:2]: iyi[j] = v
         par, j = [], n

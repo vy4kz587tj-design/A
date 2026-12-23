@@ -378,8 +378,10 @@ def _segments(ws, s):
     for g in _parcalar(ws):
         cur = None
         for w in g:
-            h = w["bottom"] - w["top"]
-            if cur and w["x0"] - cur[2] / s < 2.2 * h and abs((w["bottom"] - w["top"]) - (cur[3] - cur[1]) / s) < 0.6 * h:
+            h = w["bottom"] - w["top"]; H = (cur[3] - cur[1]) / s if cur else 0; bos = w["x0"] - cur[2] / s if cur else 9e9
+            ic = lambda u, a, U, B, b: u >= U - 0.3 * b and a <= B + 0.25 * b      # küçük kutu büyüğün satırında mı
+            us = w.get("asil") and bos < 0.45 * max(h, H) and (ic(w["top"], w["bottom"], cur[1] / s, cur[3] / s, H) if h < H else ic(cur[1] / s, cur[3] / s, w["top"], w["bottom"], h))      # Na⁺, Ca²⁺: satırdan çok küçük üs ayrı parça sayılınca sarının dışında kalıyordu
+            if cur and (bos < 2.2 * h and abs(h - H) < 0.6 * h or us):
                 cur[2] = max(cur[2], w["x1"] * s); cur[1] = min(cur[1], w["top"] * s); cur[3] = max(cur[3], w["bottom"] * s)
             else:
                 if cur: out.append(tuple(cur))
