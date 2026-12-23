@@ -332,3 +332,16 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   kalpkas s52 ve kalpkas2 s26 "sükun MP daha negatif"; siklus s18 atriyum basıncı 80 mmHg; hi_dolasim s41 vWF; hi_kalpdamar s70 arteriyol
   intiması, s93 AV şant (fizyolojiyle ters, notlu); hi_kan s8 eritrosit birimi (mm³).
 - Tahtaya bakma: `cok.sh <png> <genişlik> <sütun> <deste>:<slayt,..>...` birden çok dersten slayt, `kartbak.py` kart ve checklist sayfaları.
+
+### 23.12 — 31 dersin (YENİ) gönderimi
+- Kullanıcının ekran görüntüsündeki iki hata (gri tahtada kalem görünmüyor, fosforlu slaytlar yok/soluk) kökünden giderildi; 31 ders tek tek
+  özgünle karşılaştırılıp adının sonuna "(YENİ)" eklenerek yeniden gönderildi (`GN_AD_EKI=" (YENİ)"`). Eski adlı dosyalar geçersiz.
+- Hat: `bin/arac/oto.sh <deste>...` (etiket temizliği, üretim, gndenet/tasma/bosalt/dpi, kirli, 30'lu toplu sayfa) → gözle bak → `son.sh -u <deste>`
+  (yeniden üret + `okunur.py --urun`). `sonq.sh` arka planda kuyruk işler: `echo "-u <deste>" >> $S/oto/sonq.txt`. Betikler `$S` (çalışma klasörü) ister.
+- Etiket düzeltme: `kesik.py <deste>... --png <klasör>` sarı kutusu yazıya oturmayanları, `kars2.py` özgün/teslim yan yana kesitleri, `kut.py` kutu
+  koordinatlarını verir; ölçü `etiketoku.py` ya da `izgara.py`, düzeltme `etiketduz.duz(deste, sayfa, cikar, ekle, sil)`.
+- `qb/ekyazi.json` bayrakları: 0 düz beyaz zemin · 1 renkli zemin (kutu komşu harfe uzayabilir) · 2 fotoğraf/doku üstünde koyu yazı · 2.5 düz renkli zeminde ince,
+  soluk yazı · 2.6 parlayıp kararan zeminde (tüp, oval) koyu yazı · 3 koyu zeminde beyaz yazı · 3.6 parlayan koyu zeminde beyaz yazı.
+- `vektor.SUTUN` {deste: {sayfa: ((x, üst, alt), …)}} yan yana etiketleri ayırır; düz (x, …) bütün sayfayı, başlığı da böler. `vektor.NOT_KUTU` sarı
+  konmayacak yer (üst üste binmiş yazı, kesir çizgisi olan formül).
+- Sırada: Kurul 1 mikrobiyoloji (konak1/2, mikrobiyota1/2 soruları hazır; staf, strep, coryne, bacillus, lab yazılacak), sonra Kurul 1 anatomi tahtaları.

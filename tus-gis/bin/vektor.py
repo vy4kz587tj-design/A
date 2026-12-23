@@ -21,7 +21,7 @@ SARI = (1.0, 0.941, 0.0)
 # basılı tablosunun üstü el yazısıyla kapatılmış sayfalar: slayt olarak durur, sarı fosfor ve altçizgi almaz
 EL_YAZISI = {"k1_hi_hemato": {23}, "k1_em_kalpgel": {46}}
 # kullanıcının slayta yapıştırdığı not kartı ve ekran görüntüsü (nokta, üst-sol köken): not olduğu için üstüne sarı ve altçizgi gelmez
-NOT_KUTU = {"k1_fz_kalpkas": {12: [(0, 0, 384, 540)]}, "k1_fz_duzen": {17: [(538, 252, 650, 290)]}, "k1_bf_kalpelektrik": {27: [(290, 62, 448, 243)], 28: [(326, 175, 586, 369)], 29: [(262, 125, 472, 349)], 30: [(310, 163, 410, 376)]}, "k1_fz_ekg": {50: [(520, 395, 640, 520)], 59: [(741, 283, 780, 320)]}}
+NOT_KUTU = {"k1_bf_dolasimdin": {60: [(278, 375, 305, 440)], 81: [(190, 110, 300, 170), (160, 298, 306, 362)]}, "k1_fz_kalpkas": {12: [(0, 0, 384, 540)], 29: [(488, 464, 558, 490)]}, "k1_fz_kalpkas2": {21: [(488, 464, 558, 490)]}, "k1_fz_duzen": {17: [(538, 252, 650, 290)]}, "k1_fz_arterbasinc": {27: [(240, 285, 350, 307)]}, "k1_bf_biyoelektrik": {38: [(405.2, 212.4, 487, 231.6)], 43: [(785, 200, 815, 240)]}, "k1_bf_kalpelektrik": {27: [(290, 62, 448, 243)], 28: [(326, 175, 586, 369)], 29: [(262, 125, 472, 349)], 30: [(310, 163, 410, 376)]}, "k1_fz_ekg": {50: [(520, 395, 640, 520)], 59: [(741, 283, 780, 320)]}}
 OLC = 10.0           # _line4 piksel tabanlı: 10 kat büyüt, sonra böl
 SURE = os.path.join(slss.ROOT, "idx", "slsure"); os.makedirs(SURE, exist_ok=True)
 
@@ -454,7 +454,7 @@ def _koyu_alt(G, k, c):
     return q.size > 0 and float(np.median(q[..., :3] @ np.array([0.2126, 0.7152, 0.0722], np.float32))) < 0.6
 
 
-SUTUN = {"k1_hi_hemato": {22: (316, 560), 24: (150, 303)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt), sarı ve altçizgi çizginin öbür yanına geçmesin
+SUTUN = {"k1_bf_dolasimdin": {21: ((172, 205, 235),)}, "k1_fz_serebral": {7: ((515, 395, 440),)}, "k1_fz_ozeldolasim": {3: ((642, 85, 540), (720, 85, 540), (830, 85, 540))}, "k1_fz_pihtilasma": {26: ((455, 255, 320),)}, "k1_fz_mikro": {44: ((415, 300, 380),)}, "k1_fz_basincreg": {20: ((534, 445, 485),), 28: ((550, 430, 470),)}, "k1_fz_arterbasinc": {8: ((130, 95, 145), (350, 470, 530))}, "k1_hi_hemato": {22: (316, 560), 24: (150, 303)}, "k1_fz_kapak": {10: tuple((x, 395, 425) for x in (180, 230, 270, 308, 360)), 28: (100, 165, 230, 350)}, "k1_fz_giris": {10: (113, 203), 11: (120, 206)}}      # hücre yazıları birbirine çok yakın tablo: sütun sınırları (pt; yalnız bir şeritte geçerliyse (x, üst, alt)), sarı ve altçizgi çizginin öbür yanına geçmesin
 
 
 def _cizgi_kirp(op, K):
@@ -487,7 +487,7 @@ def isaret(deck, p, im=None):
     nk = NOT_KUTU.get(deck, {}).get(p, ()); ws, rz = ([w for w in L if not any(b[0] <= (w["x0"] + w["x1"]) / 2 <= b[2] and b[1] <= (w["top"] + w["bottom"]) / 2 <= b[3] for b in nk)] for L in (ws, rz)) if nk else (ws, rz)
     if not ws and not rz: return ""
     st = SUTUN.get(deck, {}).get(p)
-    if st: ws = [dict(w, sut=sum(w["x0"] > x for x in st)) for w in ws]
+    if st: st = [x if isinstance(x, tuple) else (x, 0, 9e9) for x in st]; ws, rz = ([dict(w, sut=sum(w["x0"] > x and u <= w["top"] <= v for x, u, v in st)) for w in L] for L in (ws, rz))
     if not oc: ws = [dict(w, asil=1) for w in ws]      # PDF'in kendi yazısı: kutu boyu güvenilir (slss._parcalar büyük başlığı küçük metinden ayırır)
     im2 = _ham(deck, p, 144, True); im = im or im2.resize((im2.width // 2, im2.height // 2), Image.BOX); k = im.width / pw
     if rz: rz = [dict(w) for w in rz]; rz = _tamamla(im2, im2.width / pw, _ocr_temiz(im2, im2.width / pw, rz), ws)
@@ -731,9 +731,15 @@ class _Harf:
         return out
 
 
-def _koyu_harf(K):
-    """doku fotoğrafı üstündeki gri/siyah yazı → beyaz zeminde aynı yazı. Boyalı doku en parlak kanalında açık, yazı üç kanalda da koyudur"""
-    m = K.max(axis=2).astype(np.float32); lo, hi = np.percentile(m, 1.5), np.percentile(m, 60); e = lo + 0.5 * (hi - lo); g = 0.16 * (hi - lo); a = np.clip((e + g - m) / max(1, 2 * g), 0, 1)[..., None]
+def _koyu_harf(K, silik=False, parlak=False):
+    """doku fotoğrafı üstündeki gri/siyah yazı → beyaz zeminde aynı yazı. Boyalı doku en parlak kanalında açık, yazı üç kanalda da koyudur.
+    silik (ekyazi'de elle 2.5): zemin düz renkli, harf ince ve soluk; yarı koyuluktan kesilirse i, t, s çizgileri kayboluyor → geçiş zemine kadar uzanır
+    parlak (elle 2.6 koyu, 3.6 beyaz yazı): zemin yatayda parlayıp kararan tüp, oval gibi çizim; tek eşik yarısını siyaha boyar, yarısındaki harfi siler → her sütun kendi zeminine göre ölçülür"""
+    m = K.max(axis=2).astype(np.float32)
+    if parlak:
+        t, z, w = np.percentile(m, 1.5), np.percentile(m, 92, axis=0), max(3, m.shape[0] // 3) | 1
+        z = np.convolve(np.pad(z, w // 2, "edge"), np.ones(w) / w, "valid"); m = 255 - 255 * np.clip((z - t - 12) / 24, 0, 1) * (1 - np.clip((m - t) / np.maximum(20, z - t), 0, 1))      # parlamanın tam ortasında zemin yazıyla aynı renk: orada siyah çizgi çıkmasın
+    lo, hi = np.percentile(m, 1.5), np.percentile(m, 60); e = lo + (0.68 if parlak else 0.74 if silik else 0.5) * (hi - lo); g = (0.2 if silik else 0.16) * (hi - lo); a = np.clip((e + g - m) / max(1, 2 * g), 0, 1)[..., None]
     r = np.median(K[m <= lo + 0.2 * (hi - lo)], axis=0); return (255 * (1 - a) + r * a).round().astype(np.uint8)
 
 
@@ -775,7 +781,7 @@ def pisir(a):
         c = np.ones(K.shape, np.float32) * np.array(SARI, np.float32)      # resim içi yazı: görüntünün kendisi sarıya çarpılır, altçizgi kuyrukların arkasında kalır
         for u0, v0, u1, v1, *rn in isa["op"]:
             a0, a1, b0, b1 = max(0, round(v0 * k) - Y0), max(0, round(v1 * k) - Y0), max(0, round(u0 * k) - X0), max(0, round(u1 * k) - X0); c[a0:a1, b0:b1] = rn
-        for h in isa.get("hal", []): K = _koyu_harf(255 - K if h[4] > 2 else K) if h[:4] == [x0, y0, x1, y1] else K
+        for h in isa.get("hal", []): K = _koyu_harf(255 - K if h[4] >= 3 else K, h[4] % 1 > 0, h[4] % 1 > 0.55) if h[:4] == [x0, y0, x1, y1] else K
         im = Image.fromarray((K[2:-2, 2:-2] * c[2:-2, 2:-2]).round().astype(np.uint8)); im = im.resize((max(8, round(im.width * 0.42)), max(8, round(im.height * 0.42))), Image.LANCZOS); b = io.BytesIO(); im.save(b, "JPEG", quality=84, subsampling=0, optimize=True)
         res.append((nk(X0 + 2, Y0 + 2, X1 - 2, Y1 - 2), im.width, im.height, b.getvalue()))
     op, alt = [], []

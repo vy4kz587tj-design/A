@@ -65,6 +65,7 @@ Kullanıcı slayt PDF'i yüklediğinde hiçbir şey sormadan tüm akışı çal�
 - Teslimden önce iki ek tarama şart (`okunur.py` ikisini de yakalamıyor): `solukbul.py <deste>` sarının üstünde soluk kalan kelimeler, `leke.py <deste>` yutulan işaretler ("(+)", madde işareti, ":") ve siyah lekeler; ikisi de 0 olmalı. Düzeltince `sayfasil.py <deste>:<sayfa>` + `!deste`.
 - `vektor.py` değişince `farkbul.py <eski.py> <deste>...` hangi sayfaların değiştiğini söyler: yalnız onlar yeniden üretilir, dosyanın zaman damgası korunur (yoksa bütün önbellek düşer).
 - `pgrep -f` ile bekleyen döngü kendi komut satırını eşler ve hiç bitmez: bekleme yerine komutları `;` ile sırala.
+- Şekil etiketinde sarı kutu yazıya tam oturmalı, tablodaki sayılar da sarı olmalı: her destede `kesik.py` + `kars2.py` ile özgünle yan yana bak. Zemini parlayan tüp/oval üstündeki yazı 2.6 (koyu) / 3.6 (beyaz) bayrağı ister, yoksa harfler kaybolur; kesirli formüle sarı koyma (`NOT_KUTU`).
 - Uzun süren üretimi kuyrukla (`isci.sh`) koş; bir desteyi elle üretirken aynı desteye ikinci süreç açma. Durdururken `okunur.py` ve `pdftoppm` süreçlerini de kapat.
 
 ## Komutlar
