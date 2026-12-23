@@ -355,3 +355,11 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - Sayfa gerçeği: 10 anatomi destesinin slaytı tek başına ~690 sayfa; kullanıcının "300 sayfayı aşmasın" isteği tam beyaz tahta biçiminde
   karşılanamıyor, soru sayısı slayt başına 0,5-0,8'de tutuldu.
 - Kurul 1 (kardiyovasküler + kan) artık tam: 31 fizyoloji/histoloji/embriyoloji/biyofizik + 5 mikrobiyoloji + 10 anatomi = 46 ders (YENİ) gönderildi.
+
+### 23.12 gece — GİS histoloji 4 dersi yeni kodla (YENİ) gönderildi
+- hi_sindirim 127, hi_ozmide 114, hi_tukpank 81, hi_bagirsak 104 soru; soru dosyaları zaten hazırdı, yalnız yeniden üretildi.
+- Denetim: dördünde de `SONUÇ: HEPSİ TAMAM`; okunmayan sayıları şekil etiketleri, `kars2.py` ile bakıldı.
+- `okunur.py` "cümle satırları okunmayan" ölçütü KOYU ZEMİNLİ slaytlarda yanlış alarm veriyor (hi_ozmide s11/s56: 0.06-0.16).
+  Ürün kontrol edildi: soru sayfasındaki şerit sarı zeminde koyu yazı, net okunuyor; ölçüt ham slayttaki beyaz-üstü-lacivert yazıyla
+  karşılaştırdığı için düşük çıkıyor. Koyu zeminli derslerde bu satırı dikkate alma, ürüne bak.
+- Sırada: GİS'in kalan 36 destesi (anatomi 10, biyokimya 4, fizyoloji 6, mikrobiyoloji 14, histoloji 2) — soru dosyaları henüz yazılmadı.
