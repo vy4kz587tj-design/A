@@ -371,3 +371,10 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - **Boş gerekçe:** 16 banka dosyasındaki 103 soruda çeldirici gerekçesi "—" idi; boş `x` anahtarları silindi (satır artık basılmıyor).
 - `bin/proto.py`: mbA/B/C/N/S grup desteleri artık kendi `<deste>_part*.json` dosyalarını da kapsıyor (yeni yazılan mb soruları kitaba girmiyordu).
 - Sıradaki kuyruk: mb_neisseria, mb_salmonella (yeni sorularla yeniden), mb_ozet, mb_sporlu, fz_* (6), bk_* (4); sonra mb_lab, mb_kivrik, mb_kucuk, mb_nonferm, mb_anaerob_gn, mb_anaerop, mb_chlamydia, mb_rickettsia, mb_borrelia.
+
+## 24.12 sabah — GİS tamamlandı
+- **Kritik hata bulundu ve düzeltildi:** `bin/klasik.py:479` kitap sorularını `<deste>_part*.json` + `<deste>_bank*.json` ile sabit arıyordu; mbA/mbB/mbC/mbN/mbS grup dosyalarındaki sorular (her biri ~290) hiçbir mb destesine girmiyordu. Artık `proto.BOOKS[deck][3]` globları kullanılıyor. mb_ozet 0 soruyla üretilmişti; mb_neisseria/salmonella/enterik yalnız yeni yazdığım 45-63 soruyla çıkmıştı. Beşi de yeniden üretilip gönderildi (289-384 soru).
+- `bin/arac/gndenet.py`: "gri tahtadaki slaytlarda sarı fosfor var" ölçütü düz 0.002 yerine slaytın işaret indeksindeki kutu alanının 0.25'i. bk_karb 27 (yalnız TREHALOSE başlığı olan formül slaytı) yanlış bayrak veriyordu; ürün görsel olarak doğruydu.
+- Üretilip gönderilenler (bu oturum): hi_kcsafra, hi_gelisim, an_periton, an_mide, an_bagirsak, an_karaciger, an_pankreas, an_dil, an_pharynx, an_karin, an_arter, an_agiz, fz_sindirim, fz_yapi, fz_salgi, fz_motilite, fz_emilim, fz_beslenme, bk_karb, bk_protein, bk_lipit, bk_hemostaz, mb_ozet, mb_neisseria, mb_salmonella, mb_enterik, mb_sporlu, mb_rickettsia, mb_lab, mb_kivrik, mb_kucuk, mb_nonferm, mb_anaerob_gn, mb_anaerop, mb_chlamydia, mb_borrelia.
+- 90 destenin hepsinde `out/BEYAZ TAHTA - <Konu> (YENİ).goodnotes|.pdf` var.
+- Kaynak dosyası üretimden yeni olan 5 deste yeniden üretiliyor: an_mide, hi_sindirim, hi_ozmide, hi_tukpank, hi_bagirsak.
