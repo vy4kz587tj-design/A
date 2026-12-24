@@ -606,7 +606,7 @@ def _harf_kalip(K):
     return G
 
 
-FOTO = {"k1_fz_kangrup": {1}, "k1_fz_kanbilesim": {2}, "k1_fz_kalpkas": {7}, "k1_fz_duzen": {1}, "k1_fz_lokal": {1}, "k1_fz_debi": {1}}      # yazının zemini fotoğraf: harf kalıbı renkten değil, yazının kendi örtüsünden (_yazi_farki)
+FOTO = {"fz_yapi": {1}, "k1_fz_kangrup": {1}, "k1_fz_kanbilesim": {2}, "k1_fz_kalpkas": {7}, "k1_fz_duzen": {1}, "k1_fz_lokal": {1}, "k1_fz_debi": {1}}      # yazının zemini fotoğraf: harf kalıbı renkten değil, yazının kendi örtüsünden (_yazi_farki)
 
 
 def _yazi_bas(yol, p, en, at="", zemin=(255, 255, 255, 255)):
