@@ -382,3 +382,9 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 ### 24.12 04:30 — kalite taraması (arka planda, `$S/oto/kalite.txt`)
 - `an_agiz` slayt 1 (Sindirim sistemi şeması): şekil etiketlerinin bir kısmı sarı (Pankreas, Karaciğer, Kolon…), bir kısmı değil (Yutak, Dil, Yemek borusu, Mide, İleum, Apandis). `eksiketiket.py` yalnız "Yutak" ve "Apandis"i yakalıyor; `genislet.py` kutuları ya çok geniş ("LE . Palatum") ya da yarım ("Soft" ama "palate" değil) çıkarıyor, bu yüzden yarım düzeltme yapılmadı — elle `izgara.py` ile bakılmalı.
 - `leke.py` bayrakları incelendi: `an_agiz` 52 leke = başlık WordArt'ının (mavi 3B "SİNDİRİM SİSTEMİ") sarıya boyanınca kalın siyah harfe dönmesi; `an_karaciger` 28 leke = atlas resmindeki minik siyah benekler. İkisi de okunurluğu bozmuyor, yeniden üretim yapılmadı.
+
+### 24.12 09:30 — kalite taraması bitti (40/40 deste)
+- **Düzeltildi:** `fz_yapi` slayt 1 (kapak) — fotoğraf üstündeki beyaz başlık sarıya boyanınca harf aralarında siyah lekeler kalıyordu. Slayt `vektor.FOTO`'ya eklendi (`fz_yapi: {1}`), `sayfasil.py fz_yapi:1` + yeniden üretim, kullanıcıya yollandı.
+- **Kalan kozmetik kusur (düzeltilmedi):** satır sonuna taşan son kelimede sarı bant 2-3 harf eksik kalıyor — `fz_salgi` 34 ("Düzenlenm|esi"), `fz_emilim` 21 ("mikrova|sküler", "(globotriasilseram|"), `mb_ozet` 10. Kaynak: OCR kelime kutusunun satır sonunda kısa kalması. Yazı okunuyor, bant kısa.
+- `leke.py` bayraklarının geri kalanı atlas resmi benekleri ya da kalın WordArt harfleri (an_agiz 1, an_karaciger 51, an_arter 53, bk_protein 26, fz_sindirim 39, fz_motilite 36, mb_sporlu 18/28/36). `solukbul.py` en yüksek değerler an_pharynx 66, mb_enterik 65 — örneklenenler sarı üstünde net.
+- Tarama konteyner yeniden başlatmalarında iki kez kesildi; arka plan işi uzun sürerse her uyanışta ön planda deste deste sürdürülmeli.
