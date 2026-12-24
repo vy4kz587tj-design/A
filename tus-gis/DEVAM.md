@@ -378,3 +378,7 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - Üretilip gönderilenler (bu oturum): hi_kcsafra, hi_gelisim, an_periton, an_mide, an_bagirsak, an_karaciger, an_pankreas, an_dil, an_pharynx, an_karin, an_arter, an_agiz, fz_sindirim, fz_yapi, fz_salgi, fz_motilite, fz_emilim, fz_beslenme, bk_karb, bk_protein, bk_lipit, bk_hemostaz, mb_ozet, mb_neisseria, mb_salmonella, mb_enterik, mb_sporlu, mb_rickettsia, mb_lab, mb_kivrik, mb_kucuk, mb_nonferm, mb_anaerob_gn, mb_anaerop, mb_chlamydia, mb_borrelia.
 - 90 destenin hepsinde `out/BEYAZ TAHTA - <Konu> (YENİ).goodnotes|.pdf` var.
 - Kaynak dosyası üretimden yeni olan 5 deste yeniden üretiliyor: an_mide, hi_sindirim, hi_ozmide, hi_tukpank, hi_bagirsak.
+
+### 24.12 04:30 — kalite taraması (arka planda, `$S/oto/kalite.txt`)
+- `an_agiz` slayt 1 (Sindirim sistemi şeması): şekil etiketlerinin bir kısmı sarı (Pankreas, Karaciğer, Kolon…), bir kısmı değil (Yutak, Dil, Yemek borusu, Mide, İleum, Apandis). `eksiketiket.py` yalnız "Yutak" ve "Apandis"i yakalıyor; `genislet.py` kutuları ya çok geniş ("LE . Palatum") ya da yarım ("Soft" ama "palate" değil) çıkarıyor, bu yüzden yarım düzeltme yapılmadı — elle `izgara.py` ile bakılmalı.
+- `leke.py` bayrakları incelendi: `an_agiz` 52 leke = başlık WordArt'ının (mavi 3B "SİNDİRİM SİSTEMİ") sarıya boyanınca kalın siyah harfe dönmesi; `an_karaciger` 28 leke = atlas resmindeki minik siyah benekler. İkisi de okunurluğu bozmuyor, yeniden üretim yapılmadı.
