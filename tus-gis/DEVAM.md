@@ -397,3 +397,8 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - `k1_an_thorax` soru dosyasında slayt numaraları destenin kendi sıralamasına göre (kopyalar çıkarılmış); ham slayt numarası kullanılırsa `slss.words` indeks taşıyor. hl eşleme betiği `pg<=len(W)` kontrolüyle çalıştırılmalı.
 - Dokuz destenin spot kartları ve checklist PDF'leri yeniden üretilip gönderildi.
 - Açık iş: kullanıcının el yazısı notlu `.goodnotes`/PDF dosyası bekleniyor; geldiğinde o sürüm kaynak alınacak (notlar korunacak, fosfor/altçizgi onun üzerine kurulacak).
+
+### 29.12 öğle — çıkmış soru ekleme
+- `.env` bu konteynerde yok (repoya girmiyor), Gemini anahtarsız: `bin/banka_deste.py` tüm modellerde `HTTP Error 403 Permission denied on the service` veriyor → otomatik banka/çıkmış soru hattı (89 aday) çalıştırılamadı.
+- Gemini'siz elle süzüldü: `qb/all_tt.json` içindeki 171 AN sorusundan kardiyovasküler/lenf/thorax ile ilgili 56'sı okundu; slaytta karşılığı olan 4 ÖSYM sorusu eklendi — k1_an_arter3 (a. tibialis posterior nabzı, 2021 sonbahar), k1_an_lenf (testis lenfi, 2014 sonbahar), k1_an_ven (VCİ renal üstü tıkanma 2022 sonbahar + angulus venosus 2010 sonbahar). Kalanlar slayt dışı bilgi gerektirdiği için alınmadı (chordae tendineae, pars membranacea, SA nodun yeri, plevra ponksiyon aralığı, tonsilla palatina beslenmesi, T12 dışındaki diyafram delikleri, doğrudan aortadan çıkmayan arter).
+- Üç deste yeniden üretildi (SONUÇ: HEPSİ TAMAM), spot + checklist yenilendi, dosyalar gönderildi. Yeni sayılar: ven 217, lenf 195, arter3 163.
