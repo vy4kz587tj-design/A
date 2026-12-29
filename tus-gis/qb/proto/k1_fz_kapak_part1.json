@@ -1511,5 +1511,653 @@
    "D": "Sağ kalbe aittir ama pulmoner odakta duyulmaz.",
    "E": "Üfürümü sistoliktir; burada diyastolik."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 2,
+  "hl": "Korda tendinealar aracılığı ile papiller kaslara bağlıdır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Atriyoventriküler kapaklar için doğru olan hangisidir?",
+  "o": [
+   "Kanın aorta geçişini sağlar",
+   "Korda tendinealar aracılığıyla papiller kaslara bağlıdır",
+   "Korda tendinea desteği yoktur",
+   "Diyastolde kapanır",
+   "Semilüner kapaklardan daha hızlı kapanır"
+  ],
+  "why": "Korda tendinealar aracılığı ile papiller kaslara bağlıdır.",
+  "kod": "AV kapak: korda tendinea + papiller kas; ventrikül sistolünde kapanır.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "B",
+  "x": {
+   "A": "Bu görev aort kapağınındır.",
+   "C": "Bu özellik semilüner kapaklara aittir.",
+   "D": "AV kapaklar ventrikül sistolünün başında kapanır.",
+   "E": "Semilüner kapaklar daha hızlı kapanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 3,
+  "hl": "Nedeni: Fırlatılan kanın akış hızının daha yüksek olması ve korda tendinea desteğinin olmamasıdr.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Semilüner kapakların AV kapaklara göre daha hızlı kapanmasının nedeni nedir?",
+  "o": [
+   "Papiller kasların kasılması",
+   "Atriyum basıncının yüksek olması",
+   "Korda tendinea desteğinin daha güçlü olması",
+   "Fırlatılan kanın akış hızının daha yüksek olması ve korda tendinea desteğinin olmaması",
+   "Kapak yapraklarının daha kalın olması"
+  ],
+  "why": "Nedeni: Fırlatılan kanın akış hızının daha yüksek olması ve korda tendinea",
+  "kod": "Semilüner hızlı kapanır: yüksek akış hızı + korda desteği yok.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "D",
+  "x": {
+   "A": "Papiller kaslar AV kapaklara bağlıdır.",
+   "B": "Semilüner kapaklar arter basıncıyla kapanır.",
+   "C": "Semilüner kapaklarda korda tendinea yoktur.",
+   "E": "Slaytta bu neden verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 5,
+  "hl": "Ventrikül Diyastolünün Başlangıcında: Vent. içi P < Arter P ; Semilüner kapaklar kapanır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Semilüner kapaklar hangi koşulda kapanır?",
+  "o": [
+   "Ventrikül diyastolünün başında, ventrikül içi basınç arter basıncının altına düştüğünde",
+   "Korda tendinealar gevşediğinde",
+   "Ventrikül sistolünün başında, ventrikül basıncı atriyum basıncını aştığında",
+   "Ventrikül basıncı arter basıncını aştığında",
+   "Atriyal sistol sırasında"
+  ],
+  "why": "Ventrikül Diyastolünün Başlangıcında: Vent. içi P < Arter P ; Semilüner kapaklar",
+  "kod": "Kapaklar **pasif**: sistol başı P_vent > P_atr → AV kapanır; diyastol başı P_vent < P_arter → semilüner kapanır.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "A",
+  "x": {
+   "B": "Semilüner kapaklarda korda tendinea yoktur.",
+   "C": "Bu koşulda AV kapaklar kapanır.",
+   "D": "Bu koşulda semilüner kapaklar açılır.",
+   "E": "Bu dönemde ventriküllere kan dolar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 9,
+  "hl": "3. ses ikinci sesin hemen sonrasında, ventriküllerin hızlı dolma fazı",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fonokardiyogramda seslerin karşılıkları için doğru eşleştirme hangisidir?",
+  "o": [
+   "1. ses semilüner kapakların kapanması",
+   "4. ses birinci sesin hemen sonrasında duyulur",
+   "1. ses AV kapakların kapanması, 2. ses semilüner kapakların kapanması, 3. ses hızlı dolma fazı",
+   "3. ses atriyum sistolü sırasında duyulur",
+   "2. ses AV kapakların kapanması"
+  ],
+  "why": "3. ses ikinci sesin hemen sonrasında, ventriküllerin hızlı dolma fazı",
+  "kod": "S1 = AV kapanma · S2 = semilüner kapanma · S3 = hızlı dolum · S4 = atriyal sistol.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "C",
+  "x": {
+   "A": "Semilüner kapaklar 2. sesi oluşturur.",
+   "B": "4. ses 1. sesin hemen öncesindedir.",
+   "D": "Bu dönem 4. sese aittir.",
+   "E": "AV kapaklar 1. sesi oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 10,
+  "hl": "1. ses ve 2. ses arası Sistoldür, Süre kısadır. 2. sesle 1. sesin arası ise Diastoldür.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalp sesleri arasındaki aralıklar için doğru olan hangisidir?",
+  "o": [
+   "1. ile 2. ses arası sistoldür ve kısadır; 2. ile 1. ses arası diyastoldür ve uzundur",
+   "Sistol diyastoldan uzundur",
+   "İki aralık da eşit sürededir",
+   "1. ile 2. ses arası diyastoldür",
+   "2. ile 1. ses arası sistoldür ve kısadır"
+  ],
+  "why": "1. ses ve 2. ses arası Sistoldür, Süre kısadır. 2. sesle",
+  "kod": "S1→S2 = sistol (kısa) · S2→S1 = diyastol (uzun).",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "A",
+  "x": {
+   "B": "Sistol süresi daha kısadır.",
+   "C": "Diyastol süresi daha uzundur.",
+   "D": "Bu aralık sistoldür.",
+   "E": "Bu aralık diyastoldür ve uzundur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 11,
+  "hl": "Birinci Kalp sesi Sistol Başı 1.ses İzovolümetrik Kasılma Fazı",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Birinci kalp sesi kalp döngüsünün hangi fazında oluşur?",
+  "o": [
+   "Diyastolün hızlı dolum fazında",
+   "Sistol sonunda, izovolümetrik gevşeme fazında",
+   "Atriyal sistol sırasında",
+   "Sistol başında, izovolümetrik kasılma fazında",
+   "Fırlatma fazının ortasında"
+  ],
+  "why": "Birinci Kalp sesi Sistol Başı 1.ses İzovolümetrik Kasılma Fazı",
+  "kod": "S1 = sistol başı, **izovolümetrik kasılma**.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "D",
+  "x": {
+   "A": "Bu faz üçüncü kalp sesine aittir.",
+   "B": "Bu faz ikinci kalp sesine aittir.",
+   "C": "Bu dönem dördüncü kalp sesine aittir.",
+   "E": "Slaytta bu dönem verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 12,
+  "hl": "Mitral odak: Solda 5. interkostal aralığın medioklaviküler hattı kestiği nokta (kalbin apeksi).",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mitral odak nerededir?",
+  "o": [
+   "Sağ 2. interkostal aralığın sternumu kestiği yer",
+   "Sol 2. interkostal aralığın sternumu kestiği yer",
+   "Solda 4. interkostal aralığın sternumla birleştiği nokta",
+   "Sternumun alt kenarı",
+   "Solda 5. interkostal aralığın medioklaviküler hattı kestiği nokta"
+  ],
+  "why": "Mitral odak: Solda 5. interkostal aralığın medioklaviküler hattı kestiği nokta (kalbin",
+  "kod": "Mitral odak = **sol 5. İKA midklaviküler** (apeks) · Triküspit = sol 4. İKA sternum.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "E",
+  "x": {
+   "A": "Bu nokta aort odağıdır.",
+   "B": "Bu nokta pulmoner odaktır.",
+   "C": "Bu nokta triküspit odağıdır.",
+   "D": "Burası üçüncü kalp sesinin en iyi duyulduğu yerdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 17,
+  "hl": "Aort odağı: Sağ 2. interkostal aralığın sternumu kestiği yer.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aort ve pulmoner odakların yerleri hangisidir?",
+  "o": [
+   "Her ikisi de sol 5. interkostal aralıktadır",
+   "Aort odağı sol 2., pulmoner odak sağ 2. interkostal aralık",
+   "Aort odağı sağ 2. interkostal aralık, pulmoner odak sol 2. interkostal aralık sternum hizası",
+   "Aort odağı sol 4. interkostal aralıktadır",
+   "Pulmoner odak sternumun alt kenarındadır"
+  ],
+  "why": "Aort odağı: Sağ 2. interkostal aralığın sternumu kestiği yer.",
+  "kod": "Aort = **sağ 2. İKA** · Pulmoner = **sol 2. İKA**.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "C",
+  "x": {
+   "A": "Bu nokta mitral odağıdır.",
+   "B": "Odaklar yer değiştirmiş.",
+   "D": "Bu nokta triküspit odağıdır.",
+   "E": "Bu nokta S3ün en iyi duyulduğu yerdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 21,
+  "hl": "2. sesin inspirasyonda çift duyulması fizyolojiktir (fizyolojik çiftleşme).",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İkinci sesin inspirasyonda çift duyulması için doğru olan hangisidir?",
+  "o": [
+   "Her zaman patolojiktir",
+   "Fizyolojiktir; pulmoner kapağın kapanma süresi inspirasyonda uzar",
+   "Aort kapağının kapanması gecikir",
+   "Ekspirasyonda belirginleşir",
+   "Aort ve pulmoner kapaklar aynı anda kapanır"
+  ],
+  "why": "2. sesin inspirasyonda çift duyulması fizyolojiktir (fizyolojik çiftleşme).",
+  "kod": "İnspirasyonda S2 çiftleşmesi **fizyolojik**: pulmoner kapak geç kapanır.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "B",
+  "x": {
+   "A": "Slaytta inspirasyondaki çiftleşme fizyolojik kabul edilir.",
+   "C": "İnspirasyonda aort kapağı daha önce kapanır.",
+   "D": "Çiftleşme inspirasyonda duyulur.",
+   "E": "Bu kapaklar aynı anda kapanmaz."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 23,
+  "hl": "Sağ ventrikül fırlatması uzar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnspirasyonda S2 çiftleşmesinin mekanizması nedir?",
+  "o": [
+   "Pulmoner kapillerde kapasitans azalır",
+   "Sol atriyuma gelen kan hacmi artar",
+   "Negatif intratorasik basınçla sağ ventrikül atım hacmi artar, fırlatma uzar, pulmoner kapak geç kapanır",
+   "Sol ventrikül fırlatması uzar, aort kapağı geç kapanır",
+   "Sağ atriyuma venöz dönüş azalır"
+  ],
+  "why": "Sağ ventrikül fırlatması uzar",
+  "kod": "İnspirasyon: venöz dönüş ↑ → sağ V fırlatma uzar → **pulmoner kapak geç**; sol V hacmi ↓ → aort erken.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "C",
+  "x": {
+   "A": "Kapasitans artar.",
+   "B": "Bu hacim azalır.",
+   "D": "İnspirasyonda aort kapağı daha önce kapanır.",
+   "E": "İnspirasyonda venöz dönüş artar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 24,
+  "hl": "Üçüncü Kalp Sesi (S 3 ) Süresi 0.1 sn, şiddeti ve frekansı düşük.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Üçüncü kalp sesi nerede ve hangi fazda duyulur?",
+  "o": [
+   "İzovolümetrik gevşeme fazında, aort odağından",
+   "Diyastolün erken/hızlı dolum fazında, en iyi sternumun alt kenarından",
+   "Fırlatma fazında, pulmoner odaktan",
+   "Atriyal sistol sırasında, apeksten",
+   "İzovolümetrik kasılma fazında, mitral odaktan"
+  ],
+  "why": "Üçüncü Kalp Sesi (S 3 ) Süresi 0.1 sn, şiddeti ve frekansı",
+  "kod": "S3: 0,1 sn, erken/hızlı dolum, **sternum alt kenarı**, S2'nin hemen ardından.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "B",
+  "x": {
+   "A": "Bu faz ikinci kalp sesine aittir.",
+   "C": "Slaytta böyle bir ses verilmemiştir.",
+   "D": "Bu özellikler dördüncü kalp sesine aittir.",
+   "E": "Bu faz birinci kalp sesine aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 26,
+  "hl": "40 yaşın üzerindeki yetişkinlerde duyulması patolojiktir. Öncelikle sol ventrikül yetmezliğini düşündürür.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Üçüncü kalp sesinin duyulması hangi durumda patolojiktir ve neyi düşündürür?",
+  "o": [
+   "40 yaş üzeri yetişkinlerde patolojiktir; öncelikle sol ventrikül yetmezliğini düşündürür",
+   "Atletlerde patolojiktir",
+   "Çocuklarda patolojiktir",
+   "Sağ ventrikül hipertrofisini düşündürür",
+   "Göğüs duvarı ince kişilerde patolojiktir"
+  ],
+  "why": "40 yaşın üzerindeki yetişkinlerde duyulması patolojiktir. Öncelikle sol ventrikül yetmezliğini düşündürür.",
+  "kod": "S3: çocuk/genç/atlet/ince göğüste normal; **>40 yaş patolojik → sol V yetmezliği**.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "A",
+  "x": {
+   "B": "Atletlerde duyulması normaldir.",
+   "C": "Çocuklarda duyulması normaldir.",
+   "D": "Slaytta sol ventrikül yetmezliği belirtilmiştir.",
+   "E": "Bu kişilerde duyulması normaldir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 26,
+  "hl": "Taşikardi varsa at koşusu sesine benzeyen Gallop ritmi oluşur (du-gu-tuk).",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "S3 ile birlikte taşikardi varsa hangi bulgu oluşur?",
+  "o": [
+   "Diyastolik souffle",
+   "Fizyolojik çiftleşme",
+   "Makina uğultusu",
+   "At koşusu sesine benzeyen gallop ritmi (du-gu-tuk)",
+   "Sistolik souffle"
+  ],
+  "why": "Taşikardi varsa at koşusu sesine benzeyen Gallop ritmi oluşur (du-gu-tuk).",
+  "kod": "S3 + taşikardi = **gallop ritmi**, sol V yetmezliğinin erken bulgusu.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "D",
+  "x": {
+   "A": "Bu üfürüm mitral darlıkta duyulur.",
+   "B": "Bu bulgu ikinci sesin inspirasyonda çift duyulmasıdır.",
+   "C": "Bu ses patent duktus arteriyozusta duyulur.",
+   "E": "Bu üfürüm mitral yetmezlikte duyulur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 30,
+  "hl": "Kalp ileti bloğunda, atriyum ve ventriküller ayrı ayrı kasıldığı için açıkça duyulur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Dördüncü kalp sesi hangi durumda açıkça duyulur?",
+  "o": [
+   "Aort darlığında",
+   "Hızlı dolum fazında",
+   "İzovolümetrik kasılmada",
+   "Fizyolojik çiftleşmede",
+   "Kalp ileti bloğunda, atriyum ve ventriküller ayrı ayrı kasıldığı için"
+  ],
+  "why": "Kalp ileti bloğunda, atriyum ve ventriküller ayrı ayrı kasıldığı için açıkça",
+  "kod": "S4: atriyum basıncı ↑ / ventrikül hipertrofisi / **ileti bloğu**; apeksten, çan ile.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "E",
+  "x": {
+   "A": "Bu lezyon sistolik üfürüm yapar.",
+   "B": "Bu faz üçüncü kalp sesine aittir.",
+   "C": "Bu faz birinci kalp sesine aittir.",
+   "D": "Bu bulgu ikinci sesle ilgilidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 32,
+  "hl": "Stenoz (Darlık): Kapak ağzının daralmasına denir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Stenoz ve yetmezlik tanımları için doğru olan hangisidir?",
+  "o": [
+   "Yetmezlikte kan ileri yönde hızlanır",
+   "Stenozda türbülans oluşmaz",
+   "Stenoz kapak ağzının daralması, yetmezlik kapağın tam kapanamamasıdır",
+   "İkisi de kapak ağzının daralmasıdır",
+   "Stenoz kapağın tam kapanamaması, yetmezlik daralmasıdır"
+  ],
+  "why": "Stenoz (Darlık): Kapak ağzının daralmasına denir.",
+  "kod": "Stenoz = daralma · Yetmezlik (regürjitasyon) = tam kapanamama, geri kaçış.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "C",
+  "x": {
+   "A": "Yetmezlikte kan geriye kaçar.",
+   "B": "Daralan bölgeden geçen kan türbülans oluşturur.",
+   "D": "Yetmezlik kapanma kusurudur.",
+   "E": "Tanımlar yer değiştirmiş."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 34,
+  "hl": "Bu sırada sol atriyum ve sol ventrikül arasındaki basınç farkı düşük olduğu için üfürüm şiddetti zayıftır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mitral darlıkta üfürümün şiddetinin zayıf olmasının nedeni nedir?",
+  "o": [
+   "Kapak ağzının çok geniş olması",
+   "Sol atriyum ile sol ventrikül arasındaki basınç farkının düşük olması",
+   "Korda tendinea desteğinin olmaması",
+   "Üfürümün sistolde oluşması",
+   "Türbülans oluşmaması"
+  ],
+  "why": "Bu sırada sol atriyum ve sol ventrikül arasındaki basınç farkı düşük",
+  "kod": "Mitral darlık: **diyastolik souffle**, basınç farkı düşük → zayıf, apeksten.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "B",
+  "x": {
+   "A": "Mitral darlıkta kapak ağzı daralmıştır.",
+   "C": "Bu özellik semilüner kapaklara aittir.",
+   "D": "Mitral darlık üfürümü diyastoliktir.",
+   "E": "Daralmış kapaktan geçerken türbülans oluşur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 36,
+  "hl": "Atriyal genişleme, geç evrede atriyal fibrilasyon gelişmesini tetikler ve bu durum kalp yetmezliğini ağırlaştırır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mitral darlığın klinik komplikasyonları için doğru sıralama hangisidir?",
+  "o": [
+   "Sağ atriyumda kan birikir",
+   "Aort duvarında titreşim oluşur",
+   "Önce atriyal fibrilasyon, sonra atriyum basıncı artar",
+   "Sol atriyum basıncı artar → pulmoner venöz konjesyon ve akciğer ödemi → atriyal genişleme → atriyal fibrilasyon",
+   "Sistemik ödem ilk bulgudur"
+  ],
+  "why": "Atriyal genişleme, geç evrede atriyal fibrilasyon gelişmesini tetikler ve bu durum",
+  "kod": "Mitral darlık: sol atriyum P ↑ → pulmoner konjesyon/ödem → atriyum genişler → **AF**.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "D",
+  "x": {
+   "A": "Mitral darlıkta sol atriyumda birikir.",
+   "B": "Bu bulgu aort darlığına aittir.",
+   "C": "Fibrilasyon geç evrede gelişir.",
+   "E": "Slaytta akciğer ödemi verilmiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 38,
+  "hl": "Daralmış aort kapağı akıma karşı direnci belirgin şekilde arttırır; sol ventrikül içi basınç 300 mmHg’ye kadar yükselebilir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aort darlığında sol ventrikül içi basınç hangi düzeye kadar yükselebilir?",
+  "o": [
+   "120 mmHgye kadar",
+   "80 mmHgye kadar",
+   "50 mmHgye kadar",
+   "600 mmHgye kadar",
+   "300 mmHgye kadar"
+  ],
+  "why": "Daralmış aort kapağı akıma karşı direnci belirgin şekilde arttırır; sol ventrikül",
+  "kod": "Aort darlığı: ventrikül içi basınç **300 mmHg**'ye çıkabilir, şiddetli türbülans.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "E",
+  "x": {
+   "A": "Bu değer normal sistolik arter basıncına yakındır.",
+   "B": "Bu değer diyastolik basınç düzeyindedir.",
+   "C": "Slaytta bu değer verilmemiştir.",
+   "D": "Slaytta sınır 300 mmHgdir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 40,
+  "hl": "Yüksek frekanslı, patlayıcı, ıslık niteliğinde bir ses duyulur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mitral yetmezlikte duyulan üfürümün niteliği nedir?",
+  "o": [
+   "Yüksek frekanslı, patlayıcı, ıslık niteliğinde sistolik souffle",
+   "Gallop ritmi",
+   "Makina uğultusu",
+   "Düşük frekanslı diyastolik souffle",
+   "Fizyolojik çiftleşme"
+  ],
+  "why": "Yüksek frekanslı, patlayıcı, ıslık niteliğinde bir ses duyulur.",
+  "kod": "Mitral yetmezlik: **sistolik souffle**, yüksek frekanslı, ıslık gibi, apeksten.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "A",
+  "x": {
+   "B": "Bu ritim S3 ile taşikardi birlikteliğinde oluşur.",
+   "C": "Bu ses patent duktus arteriyozusta duyulur.",
+   "D": "Bu üfürüm mitral darlığa aittir.",
+   "E": "Bu bulgu ikinci sesle ilgilidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 42,
+  "hl": "Geriye kaçış sırasında oluşan ses titreşimleri, göğüs duvarına sol ventrikül aracılığı ile iletilir .",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Mitral yetmezlikte üfürümün apeksten duyulmasının nedeni nedir?",
+  "o": [
+   "Üfürümün diyastolde oluşması",
+   "Sol atriyumun göğüs duvarına en yakın yapı olması",
+   "Korda tendinealardan iletilmesi",
+   "Sol atriyum göğüs duvarından uzak olduğundan titreşimlerin sol ventrikül aracılığıyla iletilmesi",
+   "Üfürümün aort odağında oluşması"
+  ],
+  "why": "Geriye kaçış sırasında oluşan ses titreşimleri, göğüs duvarına sol ventrikül aracılığı",
+  "kod": "Sol atriyum en arkada → ses sol V üzerinden apekse iletilir.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "D",
+  "x": {
+   "A": "Mitral yetmezlik üfürümü sistoliktir.",
+   "B": "Sol atriyum kalbin en arkasındadır.",
+   "C": "Slaytta iletim sol ventrikül aracılığıyladır.",
+   "E": "Üfürüm mitral odakta duyulur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 44,
+  "hl": "Ventrikül duvarı kalınlaşır, lümen daralır (konsantrik hipertrofi)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aort darlığı ve aort yetmezliğinde gelişen hipertrofi tipleri hangileridir?",
+  "o": [
+   "İkisinde de atım hacmi artar",
+   "Darlıkta ventrikül boşluğu genişler",
+   "İkisinde de yalnız konsantrik hipertrofi",
+   "Darlıkta eksantrik, yetmezlikte konsantrik hipertrofi",
+   "Darlıkta basınç yükü ile konsantrik, yetmezlikte hacim yükü ile eksantrik hipertrofi"
+  ],
+  "why": "Ventrikül duvarı kalınlaşır, lümen daralır (konsantrik hipertrofi)",
+  "kod": "Aort darlığı = basınç yükü → **konsantrik** · Aort yetmezliği = hacim yükü → **eksantrik**; ikisinde de atım hacmi ↓.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "E",
+  "x": {
+   "A": "Her iki durumda da atım hacmi azalır.",
+   "B": "Darlıkta lümen daralır.",
+   "C": "Yetmezlikte eksantrik hipertrofi gelişir.",
+   "D": "Tipler yer değiştirmiş."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 46,
+  "hl": "Sağ kalp üfürümlerinin şiddeti derin inspirasyonda venöz dönüş arttığı için derinleşir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sağ kalp üfürümleri için doğru olan hangisidir?",
+  "o": [
+   "Mitral odaktan en iyi duyulur",
+   "Şiddetleri sol kalptekinden zayıftır ve derin inspirasyonda derinleşir",
+   "Derin inspirasyonda zayıflar",
+   "Sol kalptekilerden şiddetlidir",
+   "Yalnız ekspirasyonda duyulur"
+  ],
+  "why": "Sağ kalp üfürümlerinin şiddeti derin inspirasyonda venöz dönüş arttığı için derinleşir.",
+  "kod": "Sağ kalp üfürümü: zayıf (basınç farkı düşük), **inspirasyonda artar**.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "B",
+  "x": {
+   "A": "Her kapağın sesi kendi odağından duyulur.",
+   "C": "İnspirasyonda venöz dönüş arttığı için derinleşir.",
+   "D": "Sağ kalpte basınç farkları düşük olduğu için üfürümler zayıftır.",
+   "E": "Slaytta ekspirasyon belirtilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 51,
+  "hl": "Ses sistol başında daha da şiddetlenir. Diyastolde zayıflar. Makina uğultusu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Patent duktus arteriyozusta duyulan ses nasıldır?",
+  "o": [
+   "Pulmoner odakta makina uğultusu şeklinde; sistol başında şiddetlenir, diyastolde zayıflar",
+   "Yalnız diyastolde duyulan zayıf bir üfürüm",
+   "Apeksten duyulan ıslık sesi",
+   "Fizyolojik çiftleşme",
+   "Gallop ritmi"
+  ],
+  "why": "Patent duktus arteriyozus Duktus yoluyla ters kan akımı pulmonener odakta çok",
+  "kod": "PDA: **makina uğultusu**, pulmoner odak, sistolde şiddetli / diyastolde zayıf.",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "A",
+  "x": {
+   "B": "Ses diyastolde zayıflar ama sürer.",
+   "C": "Bu nitelik mitral yetmezliğe aittir.",
+   "D": "Bu bulgu ikinci sesin inspirasyondaki çiftleşmesidir.",
+   "E": "Bu ritim S3 ile taşikardide oluşur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kapak",
+  "p": 32,
+  "hl": "Üfürüm (Murmur/Souffle): Normal olmayan kalp sesine denir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Üfürüm (murmur) nedir?",
+  "o": [
+   "Perikard sürtünme sesidir",
+   "Kapakların normal kapanma sesidir",
+   "Normal olmayan kalp sesidir",
+   "Yalnız diyastolde duyulan sestir",
+   "Atriyal sistolün sesidir"
+  ],
+  "why": "Üfürüm (Murmur/Souffle): Normal olmayan kalp sesine denir.",
+  "kod": "Üfürüm = anormal kalp sesi (stenoz veya yetmezlik).",
+  "bolum": "Kapak lezyonları ve üfürümler",
+  "akilda": "Üfürüm|**Üfürüm (murmur/souffle)**: normal olmayan kalp sesi · **Stenoz (darlık)**: kapak ağzının daralması; kan daralan bölgeden geçerken **akış hızı artar ve türbülans** oluşur · **Yetmezlik (regürjitasyon)**: kapağın **tam kapanamaması**; kan geriye kaçar, **dar aralıktan geriye kaçan akım üfürüm** yapar · Genellikle **aort ve mitral kapaklarda** görülür · Nedenler: **akut romatizmal ateş, sifiliz, infektif endokardit, dejeneratif süreçler** · **Sağ kalp üfürümleri** sol kalbe göre **daha zayıftır** (basınç farkları düşük), **derin inspirasyonda venöz dönüş arttığı için derinleşir** · Her kapağın patolojik sesi **ilgili kapağın dinleme odağında** en iyi duyulur",
+  "a": "C",
+  "x": {
+   "A": "Slaytta bu tanım verilmemiştir.",
+   "B": "Normal kapanma sesleri S1 ve S2dir.",
+   "D": "Üfürüm sistolde de duyulabilir.",
+   "E": "Bu ses dördüncü kalp sesidir."
+  }
  }
 ]
