@@ -389,3 +389,11 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
 - **Bant kısalığının nedeni bulundu:** PDF'teki metin kutusu ile ekrana basılan harflerin genişliği uyuşmuyor (gömülü olmayan yazı tipi pdfium'da daha geniş basılıyor). Örnek: `fz_salgi` 34, "Düzenlenmesi" kelimesinin metin kutusu 377,1→564,5 pt, basılan harfler ~613 pt'ye kadar gidiyor; sarı bant kutuya göre çizildiği için son harfler dışarıda kalıyor. Çözüm, bandı mürekkep genişliğine göre uzatmak (`vektor._tamamla` çevresi) — 40 deste teslim edildiği için kullanıcı onayıyla yapılacak.
 - `leke.py` bayraklarının geri kalanı atlas resmi benekleri ya da kalın WordArt harfleri (an_agiz 1, an_karaciger 51, an_arter 53, bk_protein 26, fz_sindirim 39, fz_motilite 36, mb_sporlu 18/28/36). `solukbul.py` en yüksek değerler an_pharynx 66, mb_enterik 65 — örneklenenler sarı üstünde net.
 - Tarama konteyner yeniden başlatmalarında iki kez kesildi; arka plan işi uzun sürerse her uyanışta ön planda deste deste sürdürülmeli.
+
+## 29.12 — Kurul 1 anatomi soru sayısı artırımı
+- Soru dosyaları genişletildi (hepsi `bin/soru.py` sorunlu 0, cevaplar A-E eşit): k1_an_kalp 38→158, k1_an_kalp2 32→112, k1_an_kalp3 34→141, k1_an_fetal 29→75, k1_an_ven 75→215, k1_an_lenf 74→194, k1_an_arter1 151→203, k1_an_arter3 129→162, k1_an_thorax 75→100. k1_an_arter2 197 ile zaten hedefteydi.
+- Her deste için `BEYAZ TAHTA - <Konu> (YENİ).goodnotes|.pdf` yeniden üretildi (hepsinde "SONUÇ: HEPSİ TAMAM"), `okunur.py --urun` + `leke.py` denetiminden geçirildi ve gönderildi.
+- Fetal (36 slaytın çoğu şekil) ve thorax (28 slayt) hedefin altında kaldı: slaytta karşılığı olmayan hiçbir bilgiden soru yazılmadı.
+- `k1_an_thorax` soru dosyasında slayt numaraları destenin kendi sıralamasına göre (kopyalar çıkarılmış); ham slayt numarası kullanılırsa `slss.words` indeks taşıyor. hl eşleme betiği `pg<=len(W)` kontrolüyle çalıştırılmalı.
+- Dokuz destenin spot kartları ve checklist PDF'leri yeniden üretilip gönderildi.
+- Açık iş: kullanıcının el yazısı notlu `.goodnotes`/PDF dosyası bekleniyor; geldiğinde o sürüm kaynak alınacak (notlar korunacak, fosfor/altçizgi onun üzerine kurulacak).
