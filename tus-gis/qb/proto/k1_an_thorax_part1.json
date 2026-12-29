@@ -2023,5 +2023,680 @@
    "D": "Bu yapı kesitte verilmez.",
    "E": "Bu organ kesitte sayılmaz."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 1,
+  "hl": "koni şeklindedir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thoraxın genel şekli için doğru olan hangisidir?",
+  "o": [
+   "Küre şeklindedir",
+   "Önden arkaya yassılaşmış bir diskdir",
+   "Tepesi aşağıda, tabanı yukarıda koni şeklindedir",
+   "Düzgün bir silindirdir",
+   "Tepesi yukarıda, tabanı aşağıda koni şeklindedir"
+  ],
+  "why": "koni şeklindedir",
+  "kod": "Thorax: **koni**, tepesi yukarıda, tabanı aşağıda.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "E",
+  "x": {
+   "A": "Slaytta koni şekli tanımlanmıştır.",
+   "B": "Bu tanım slaytta verilmemiştir.",
+   "C": "Koninin tepesi yukarıdadır.",
+   "D": "Thorax düzensiz şekilli bir silindir olarak tanımlanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 2,
+  "hl": "discus / intervertebralis’ler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thorax duvarının arkasını hangi yapılar oluşturur?",
+  "o": [
+   "Diaphragma ve arcus costalis",
+   "Costalar ve interkostal kaslar",
+   "I-XII. torakal vertebralar ve discus intervertebralisler",
+   "Sternum ve kıkırdak kaburgalar",
+   "Manubrium sterni ve clavicula"
+  ],
+  "why": "discus",
+  "kod": "Arka duvar: **T1-T12 + diskler**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "C",
+  "x": {
+   "A": "Bunlar alt sınırda yer alır.",
+   "B": "Bu yapılar yan duvarı oluşturur.",
+   "D": "Bu yapılar ön duvarı oluşturur.",
+   "E": "Bu yapılar ön-üst bölümdedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 2,
+  "hl": "processus xiphoideus, / corpus sterni ve manubrium / sterni",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thorax duvarının önünü oluşturan sternum bölümleri hangileridir?",
+  "o": [
+   "Manubrium sterni, corpus sterni ve processus xiphoideus",
+   "Arcus costalis ve kıkırdak kaburgalar",
+   "Yalnızca corpus sterni",
+   "Yalnızca processus xiphoideus",
+   "Manubrium sterni ve clavicula"
+  ],
+  "why": "processus xiphoideus,",
+  "kod": "Ön duvar: manubrium + corpus + proc. xiphoideus.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "A",
+  "x": {
+   "B": "Bunlar alt açıklığın sınırındadır.",
+   "C": "Ön duvara üç bölüm de katılır.",
+   "D": "Bu, sternumun en alt parçasıdır.",
+   "E": "Clavicula omuz kuşağına aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 3,
+  "hl": "üç tabakadan oluşan / yassı kaslar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnterkostal aralığı kapatan yassı kaslar kaç tabakadan oluşur?",
+  "o": [
+   "Dört",
+   "Tek",
+   "İki",
+   "Üç",
+   "Beş"
+  ],
+  "why": "üç tabakadan oluşan",
+  "kod": "İnterkostal: externi + interni + intimi = **3 tabaka**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "D",
+  "x": {
+   "A": "Tabaka sayısı üçtür.",
+   "B": "Aralıkta üç kas tabakası bulunur.",
+   "C": "Slaytta üç tabaka belirtilmiştir.",
+   "E": "Bu sayı slaytla uyuşmaz."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 4,
+  "hl": "düzensiz şekilli bir silindir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thoraxın üst ve alt girişleri için doğru olan hangisidir?",
+  "o": [
+   "Yukarıda geniş, aşağıda dar bir girişi vardır",
+   "Yukarıda dar, aşağıda geniş bir girişi olan düzensiz şekilli bir silindirdir",
+   "Yalnızca bir girişi vardır",
+   "İki girişi de aynı genişliktedir",
+   "Girişleri düzgün dairesel şekillidir"
+  ],
+  "why": "düzensiz şekilli bir silindir.",
+  "kod": "Üst açıklık **dar**, alt açıklık **geniş**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "B",
+  "x": {
+   "A": "Slaytta üst giriş dar olarak verilmiştir.",
+   "C": "İki açıklık tanımlanmıştır.",
+   "D": "Girişler farklı genişliktedir.",
+   "E": "Thorax düzensiz şekillidir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 5,
+  "hl": "Yanlarda 1. costa’lar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Apertura thoracis superiorun yan sınırını hangi yapı oluşturur?",
+  "o": [
+   "Claviculalar",
+   "Arcus costalis",
+   "Onbirinci ve onikinci costalar",
+   "Birinci costalar",
+   "İkinci costalar"
+  ],
+  "why": "Yanlarda 1. costa’lar",
+  "kod": "Üst açıklık: önde manubrium üst kenarı, yanda **1. costa**, arkada T1.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "D",
+  "x": {
+   "A": "Clavicula üst açıklığın sınırı değildir.",
+   "B": "Bu yapı alt açıklığın ön-yan sınırıdır.",
+   "C": "Bunlar alt açıklığın arka-yan sınırıdır.",
+   "E": "Üst açıklığın yan sınırı birinci kaburgalardır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 6,
+  "hl": "Arkada 12. torakal / vertebra",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Apertura thoracis inferiorun arka sınırını hangi yapı oluşturur?",
+  "o": [
+   "Processus xiphoideus",
+   "Onikinci torakal vertebra",
+   "Birinci torakal vertebra",
+   "Beşinci lumbal vertebra",
+   "Onbirinci costa"
+  ],
+  "why": "Arkada 12. torakal",
+  "kod": "Alt açıklık: önde ksifoid, ön-yanda arcus costalis, arka-yanda 11-12. costa, arkada **T12**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "B",
+  "x": {
+   "A": "Bu yapı ön sınırdır.",
+   "C": "Bu omur üst açıklığın arka sınırıdır.",
+   "D": "Bu omur pelvis bölgesindedir.",
+   "E": "Bu kaburga arka-yan sınırda yer alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 8,
+  "hl": "açıklığı / arkaya bakan açı.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Angulus sterninin açıklığı hangi yöne bakar?",
+  "o": [
+   "Arkaya",
+   "Sola",
+   "Öne",
+   "Yukarıya",
+   "Aşağıya"
+  ],
+  "why": "açıklığı",
+  "kod": "Louis açısı: açıklık **arkaya**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "A",
+  "x": {
+   "B": "Böyle bir yön belirtilmemiştir.",
+   "C": "Açının açıklığı arkaya bakar.",
+   "D": "Slaytta yön arka olarak verilmiştir.",
+   "E": "Açıklık arka yönlüdür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 12,
+  "hl": "Cavitas pleuralis’ler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thorax anatomisi başlığı altında incelenen bölümler arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "Mediastinum",
+   "Thorax duvarı",
+   "Cavitas abdominis",
+   "Pulmones",
+   "Cavitas pleuralisler"
+  ],
+  "why": "Cavitas pleuralis’ler",
+  "kod": "Thorax anatomisi: duvar + plevra boşlukları + akciğerler + mediastinum.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "C",
+  "x": {
+   "A": "Bu bölüm de sayılmıştır.",
+   "B": "Göğüs duvarı bu başlığın ilk bölümüdür.",
+   "D": "Akciğerler başlık altındadır.",
+   "E": "Plevra boşlukları başlık altında yer alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 13,
+  "hl": "Yanlarda: 30-35 cm.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Thoraxın yüksekliği yanlarda kaç cmdir?",
+  "o": [
+   "38-45 cm",
+   "26-30 cm",
+   "15-19 cm",
+   "6-7 cm",
+   "30-35 cm"
+  ],
+  "why": "Yanlarda: 30-35 cm.",
+  "kod": "Thorax yüksekliği: ön **15-19**, arka **26-30**, yan **30-35** cm.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "E",
+  "x": {
+   "A": "Bu uzunluk ductus thoracicusa aittir.",
+   "B": "Bu ölçü arka yükseklik içindir.",
+   "C": "Bu ölçü ön yükseklik içindir.",
+   "D": "Bu uzunluk cisterna chyliye aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 14,
+  "hl": "Sternuma sıkıca yapışır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fascia pectoralis hangi yapıya sıkıca yapışır?",
+  "o": [
+   "Processus coracoideusa",
+   "Arcus costalise",
+   "Claviculaya",
+   "Sternuma",
+   "Fascia endothoracicaya"
+  ],
+  "why": "Sternuma sıkıca yapışır.",
+  "kod": "Fascia pectoralis: pectoralis majoru örter, **sternuma** sıkı yapışır.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "D",
+  "x": {
+   "A": "Bu çıkıntı skapulaya aittir.",
+   "B": "Bu yapışma belirtilmemiştir.",
+   "C": "Slaytta yapışma yeri sternum olarak verilmiştir.",
+   "E": "Bu fasya göğsün iç yüzünü örter."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 14,
+  "hl": "m.rectus abdominis’in başlangıç kısımları bulunur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Göğüs ön duvarının yüzeyel kas katında aşağıdakilerden hangisi bulunmaz?",
+  "o": [
+   "M. pectoralis major",
+   "Hiçbiri",
+   "M. sternocleidomastoideus",
+   "M. rectus abdominisin başlangıç kısmı",
+   "M. transversus thoracis"
+  ],
+  "why": "Yüzeyel kas katı: Bu bölgede m. scm, m. pectoralis major",
+  "kod": "Yüzeyel kat: SCM + pectoralis major + rectus abdominis başlangıcı. (Transversus thoracis = **iç yüz**)",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "E",
+  "x": {
+   "A": "Bu kas yüzeyel kattadır.",
+   "B": "M. transversus thoracis iç yüzde bulunur.",
+   "C": "Bu kas yüzeyel katta sayılmıştır.",
+   "D": "Bu kısım yüzeyel kattadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 16,
+  "hl": "Yukarı ve dışa doğru uzanarak",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "M. transversus thoracisin lifleri hangi yöne doğru uzanır?",
+  "o": [
+   "Aşağı ve içe doğru",
+   "Arkaya ve yukarı doğru",
+   "Yukarı ve dışa doğru",
+   "Yalnızca aşağı doğru",
+   "Öne ve aşağı doğru"
+  ],
+  "why": "Yukarı ve dışa doğru uzanarak",
+  "kod": "Transversus thoracis: sternum alt ucundan **yukarı-dışa** → 2.-6. kıkırdak kaburga.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "C",
+  "x": {
+   "A": "Lifler yukarı-dışa uzanır.",
+   "B": "Lifler ön duvarın iç yüzünde dışa doğru gider.",
+   "D": "Yön yukarı ve dışadır.",
+   "E": "Bu yön slaytta verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 20,
+  "hl": "Kasın üst ucu omur gövdesine daha yakındır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "M. intercostalis externi için doğru olan hangisidir?",
+  "o": [
+   "Kas yalnızca iki aralıkta bulunur",
+   "Kasın üst ucu omur gövdesine daha yakındır",
+   "Kas ekspirasyon yaptırır",
+   "Kasın alt ucu omur gövdesine daha yakındır",
+   "Kas yalnızca kıkırdak kaburgalar arasında bulunur"
+  ],
+  "why": "Kasın üst ucu omur gövdesine daha yakındır.",
+  "kod": "İntercostales externi: üst ucu omura **daha yakın**, inspirasyon.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "B",
+  "x": {
+   "A": "Kas 11 aralıkta bulunur.",
+   "C": "Bu kas inspirasyon yaptırır.",
+   "D": "Slaytta üst uç belirtilmiştir.",
+   "E": "Kıkırdak bölümde membran olarak devam eder."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 22,
+  "hl": "Angulus costae’dan omurlara kadar olan alanda ise membrana / intercostalis interna olarak devam eder.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "M. intercostalis interni angulus costaeden omurlara kadar hangi yapı olarak devam eder?",
+  "o": [
+   "Membrana intercostalis interna",
+   "Fascia endothoracica",
+   "Fascia subserosa",
+   "Membrana intercostalis externa",
+   "M. intercostalis intimi"
+  ],
+  "why": "Angulus costae’dan omurlara kadar olan alanda ise membrana",
+  "kod": "İnterni: sternum→angulus costae **kas**, angulus costae→omur **membrana interna**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "A",
+  "x": {
+   "B": "Bu fasya göğüs kafesinin iç yüzünü örter.",
+   "C": "Bu tabaka fasya ile plevra arasındadır.",
+   "D": "Bu zar kıkırdak kaburgalar arasında bulunur.",
+   "E": "Bu kas damar-sinir paketinin iç tarafındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 23,
+  "hl": "İki lif grubu arasından v. a. n. intercostales’ler geçer.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnterkostal damar-sinir paketi hangi iki yapı arasından geçer?",
+  "o": [
+   "Periost ile kemik arasından",
+   "Fascia endothoracica ile pleura arasından",
+   "M. intercostalis externi ile deri arasından",
+   "Sternum ile m. transversus thoracis arasından",
+   "M. intercostalis interninin sulcus costae iç ve dış kenarına tutunan lif grupları arasından"
+  ],
+  "why": "İki lif grubu arasından v. a. n. intercostales’ler geçer.",
+  "kod": "Paket: interni liflerinin **iki grubu arasında**; içte kalan lifler = intimi.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "E",
+  "x": {
+   "A": "Böyle bir yerleşim verilmemiştir.",
+   "B": "Burada fascia subserosa bulunur.",
+   "C": "Paket kas tabakaları arasındadır.",
+   "D": "Bu alan ön duvarın iç yüzüdür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 25,
+  "hl": "Önde I. kaburganın iç kenarı boyunca skalen kasların fasciaları",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sibson fasyası nerede bulunur?",
+  "o": [
+   "Sternumun arkasında",
+   "Birinci kaburganın iç kenarı boyunca, skalen kasların fasyaları hizasında",
+   "Diaphragmanın üst yüzünde",
+   "Boyun arka bölgesinde",
+   "Plevra ile fasya arasında"
+  ],
+  "why": "Önde I. kaburganın iç kenarı boyunca skalen kasların fasciaları",
+  "kod": "**Sibson fasyası**: 1. kaburga iç kenarı, skalen kas fasyaları.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "B",
+  "x": {
+   "A": "Burada lamina pretrachealis ile devam eder.",
+   "C": "Burada fascia endothoracica fascia transversalisle devam eder.",
+   "D": "Bu yerleşim slaytta verilmemiştir.",
+   "E": "Burada fascia subserosa bulunur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 25,
+  "hl": "sternum’un arkasında da fascia cervicalis’in / lamina pretrachealis’i ile devam eder.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fascia endothoracica sternumun arkasında hangi yapı ile devam eder?",
+  "o": [
+   "Fascia clavipectoralis ile",
+   "Fascia transversalis ile",
+   "Fascia prevertebralis ile",
+   "Fascia cervicalisin lamina pretrachealisi ile",
+   "Fascia pectoralis ile"
+  ],
+  "why": "sternum’un arkasında da fascia cervicalis’in",
+  "kod": "Endothoracica: boyunda prevertebralis, sternum arkasında **lamina pretrachealis**, altta transversalis.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "D",
+  "x": {
+   "A": "Bu fasya infraklaviküler bölgededir.",
+   "B": "Bu devamlılık diyaframın altında olur.",
+   "C": "Bu devamlılık boyunda arka tarafta kurulur.",
+   "E": "Bu fasya pectoralis majoru örter."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 28,
+  "hl": "B. Truncus pulmonaris",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T5 kesitinde aşağıdaki oluşumlardan hangisi görülür?",
+  "o": [
+   "Atrium dextrum",
+   "Lobus hepatis dexter",
+   "Truncus pulmonalis",
+   "Ventriculus sinister",
+   "Pericardium"
+  ],
+  "why": "B. Truncus pulmonaris",
+  "kod": "T5: VCS + truncus pulmonalis + pulmoner arterler + azygos + aorta descendens + hiler nod.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "C",
+  "x": {
+   "A": "Bu boşluk T7 kesitinde gösterilmiştir.",
+   "B": "Bu yapı T8 kesitindedir.",
+   "D": "Bu boşluk T8 kesitinde gösterilmiştir.",
+   "E": "Bu yapı T7 kesitinde işaretlenmiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 26,
+  "hl": "F. Aorta descendens",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T5 kesitinde aorta descendensin yanında işaretlenen interkostal kaslar hangileridir?",
+  "o": [
+   "M. intercostalis interni ve m. intercostalis externi",
+   "M. scalenus anterior ve m. omohyoideus",
+   "M. intercostalis intimi ve m. sternalis",
+   "M. transversus thoracis ve m. pectoralis major",
+   "M. papillaris ve moderator band"
+  ],
+  "why": "H. M. intercostalis interni",
+  "kod": "T5 kesitinde H ve I: intercostalis **interni + externi**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "A",
+  "x": {
+   "B": "Bu kaslar boyun bölgesindedir.",
+   "C": "Bu kaslar T5 kesitinde sayılmamıştır.",
+   "D": "Bu kaslar kesitte bu adla işaretlenmemiştir.",
+   "E": "Bu yapılar T8 kesitindedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 27,
+  "hl": "B. Ventriculus dexter",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T7 kesitinde aşağıdaki kalp boşluklarından hangisi işaretlenmiştir?",
+  "o": [
+   "Truncus pulmonalis",
+   "V. cava superior",
+   "Ventriculus dexter",
+   "Aorta descendens",
+   "Ventriculus sinister"
+  ],
+  "why": "B. Ventriculus dexter",
+  "kod": "T7: atrium dx + ventriculus dx + atrium sin + pulmoner ven + ductus thoracicus + perikard + n. phrenicus.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "C",
+  "x": {
+   "A": "Bu damar T5 kesitindedir.",
+   "B": "Bu ven T5 kesitinde gösterilmiştir.",
+   "D": "Bu damar T5 kesitinde işaretlenmiştir.",
+   "E": "Bu boşluk T8 kesitinde işaretlenmiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 27,
+  "hl": "D. V. pulmonalis sinistra",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T7 kesitinde hangi ven işaretlenmiştir?",
+  "o": [
+   "V. pulmonalis sinistra",
+   "V. cava inferior",
+   "V. azygos",
+   "V. jugularis interna",
+   "V. cava superior"
+  ],
+  "why": "D. V. pulmonalis sinistra",
+  "kod": "T7 veni: **v. pulmonalis sinistra**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "A",
+  "x": {
+   "B": "Bu ven kesitlerde bu adla verilmemiştir.",
+   "C": "Bu ven T5 kesitinde işaretlenmiştir.",
+   "D": "Bu ven boyun bölgesindedir.",
+   "E": "Bu ven T5 kesitindedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 28,
+  "hl": "C. Pulmo dexter, lobus med.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T8 kesitinde sağ akciğerin hangi lobları görülür?",
+  "o": [
+   "Yalnızca üst lobu",
+   "Yalnızca alt lobu",
+   "Üst ve orta lobu",
+   "Alt ve orta lobu",
+   "Üç lobun tamamını"
+  ],
+  "why": "C. Pulmo dexter, lobus med.",
+  "kod": "T8: sağda **alt + orta** lob, solda **üst + alt** lob.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "D",
+  "x": {
+   "A": "Kesitte sağda alt ve orta lob işaretlenmiştir.",
+   "B": "Orta lob da işaretlenmiştir.",
+   "C": "Üst lob solda işaretlenmiştir.",
+   "E": "Kesitte sağ üst lob gösterilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 28,
+  "hl": "K. M. pectoralis major",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T8 kesitinde işaretlenen kas hangisidir?",
+  "o": [
+   "M. sternalis",
+   "M. transversus thoracis",
+   "M. intercostalis intimi",
+   "M. rectus abdominis",
+   "M. pectoralis major"
+  ],
+  "why": "K. M. pectoralis major",
+  "kod": "T8te K: **m. pectoralis major**.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "E",
+  "x": {
+   "A": "Bu kas bazen deri altında bulunur, kesitte gösterilmemiştir.",
+   "B": "Bu kas kesitte işaretlenmemiştir.",
+   "C": "En iç interkostal kas kesitlerde bu adla verilmemiştir.",
+   "D": "Karın ön duvarı kası bu kesitte etiketlenmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_thorax",
+  "p": 28,
+  "hl": "I. Pericardial yağ dokusu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "T8 kesitinde perikard çevresinde işaretlenen yapı nedir?",
+  "o": [
+   "Ductus thoracicus",
+   "Perikardiyal yağ dokusu",
+   "Spinal cord",
+   "Cartilago costae",
+   "Hiler lenf nodu"
+  ],
+  "why": "I. Pericardial yağ dokusu",
+  "kod": "T8: perikardiyal **yağ dokusu** + spinal cord + sağ koroner arter.",
+  "bolum": "Thorax duvarı ve kesitler (ek)",
+  "akilda": "Thorax sınırları|Üst giriş: manubrium üst kenarı + 1. costa + T1 · Alt giriş: xiphoid + arcus costalis + 11-12. costa + T12 · Angulus sterni = T4-T5 diski",
+  "a": "B",
+  "x": {
+   "A": "Bu yapı T7 kesitinde işaretlenmiştir.",
+   "C": "Bu yapı ayrı olarak işaretlenmiştir.",
+   "D": "Bu yapı T7 kesitinde gösterilmiştir.",
+   "E": "Bu yapı T5 kesitindedir."
+  }
  }
 ]
