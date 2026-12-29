@@ -1510,5 +1510,302 @@
    "D": "Üreme ortamının adıdır.",
    "E": "Mikroorganizma üremiş besiyeridir."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 11,
+  "hl": "Etüv: Kültürü yapılan mikroorganizmaların inkübe edildiği ortamdır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Etüv ne işe yarar ve genellikle hangi sıcaklıkta kullanılır?",
+  "o": [
+   "Katı besiyerlerini eritmek için kullanılır",
+   "Basınçlı su buharıyla sterilizasyon yapar",
+   "Farklı yoğunluktaki maddeleri ayırır",
+   "Kültürü yapılan mikroorganizmaların inkübe edildiği ortamdır, genellikle 35-37 °Cde kullanılır",
+   "pH değerini ölçer"
+  ],
+  "why": "Etüv: Kültürü yapılan mikroorganizmaların inkübe edildiği ortamdır.",
+  "kod": "Etüv = inkübasyon ortamı, **35-37 °C**.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "D",
+  "x": {
+   "A": "Bu işlem benmaride yapılır.",
+   "B": "Bu görev otoklava aittir.",
+   "C": "Bu görev santrifüje aittir.",
+   "E": "Bu görev pH-metreye aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 12,
+  "hl": "Otoklav: Basınçlı su buharı ile nemli ısıl ortamda sterilizasyon yapmaya yarayan özel aygıtlardır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Otoklav hangi ilkeyle çalışır ve nerede kullanılır?",
+  "o": [
+   "Mikroorganizmaları inkübe eder",
+   "Sıvıları homojen karıştırır",
+   "Kuru sıcak hava ile sterilizasyon yapar",
+   "Preparatları lam üzerine sabitler",
+   "Basınçlı su buharıyla nemli ısıl ortamda sterilizasyon yapar; çoğunlukla besiyeri ve kültürlerin sterilizasyonunda kullanılır"
+  ],
+  "why": "Otoklav: Basınçlı su buharı ile nemli ısıl ortamda sterilizasyon yapmaya yarayan",
+  "kod": "Otoklav = **basınçlı su buharı**, nemli ısı; besiyeri ve kültür sterilizasyonu.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "E",
+  "x": {
+   "A": "İnkübasyon etüvde yapılır.",
+   "B": "Bu görev vortekse aittir.",
+   "C": "Slaytta ilke nemli ısıl ortamdır.",
+   "D": "Bu işlem fiksasyondur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 13,
+  "hl": "Kültür hazırlarken inkübatör olarak kullanılabilir.Katı besiyerlerinin eritilmesi amacıyla da kullanılabilir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Su banyosu (benmari) için doğru olan hangisidir?",
+  "o": [
+   "Merkezkaç kuvvetiyle çalışır",
+   "Basınçlı buharla sterilizasyon yapar",
+   "İçinde damıtılmış su bulunur, sabit termostat sistemine sahiptir; inkübatör olarak ve katı besiyerlerinin eritilmesinde kullanılabilir",
+   "pH ölçer",
+   "Sıvıyı filtreden geçirir"
+  ],
+  "why": "Su banyosu (benmari): İçinde damıtılmış su bulunan ve bu suyu istenilen",
+  "kod": "Benmari: damıtılmış su + sabit termostat; inkübatör ve **katı besiyeri eritme**.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "C",
+  "x": {
+   "A": "Bu ilke santrifüje aittir.",
+   "B": "Bu görev otoklava aittir.",
+   "D": "Bu görev pH-metreye aittir.",
+   "E": "Bu işlem membran filtrasyon düzeneğiyle yapılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 14,
+  "hl": "0-14 arasında değer verir. (pH: H iyonu konsantrasyonunun logaritması)",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "pH-metre ne için kullanılır ve hangi aralıkta değer verir?",
+  "o": [
+   "0-7 arasında değer verir",
+   "Besiyeri ve örneklerin pH değerlerini ölçmek ve kontrol etmek için kullanılır, 0-14 arasında değer verir",
+   "Mikroorganizmaları inkübe eder",
+   "Kolonileri sayar",
+   "Sıvıları steril eder"
+  ],
+  "why": "pH-metre: Hazırlanan besiyerleri ve örneklerin pH değerlerini ölçmek ve kontrol etmek",
+  "kod": "pH-metre: besiyeri/örnek pH'ı, **0-14**; pH = H iyonu konsantrasyonunun logaritması.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "B",
+  "x": {
+   "A": "Slaytta aralık 0-14tür.",
+   "C": "İnkübasyon etüvde yapılır.",
+   "D": "Slaytta böyle bir görev verilmemiştir.",
+   "E": "Sterilizasyon otoklav veya pastör fırınıyla yapılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 16,
+  "hl": "Membran filtrasyon düzeneği: belirli hacimlerdeki sıvının belirli gözenek çapına sahip bir filtreden emilerek geçirilmesi",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Membran filtrasyon düzeneği ne sağlar?",
+  "o": [
+   "Farklı yoğunluktaki maddeleri çökeltir",
+   "Preparat hazırlamada kullanılır",
+   "Belirli hacimdeki sıvının belirli gözenek çapına sahip filtreden emilerek geçirilmesini ve mikroorganizmaların filtre üzerinde tutulmasını sağlar",
+   "Sıvıların hızlı ve homojen karışmasını sağlar",
+   "Nemli ısıl sterilizasyon sağlar"
+  ],
+  "why": "Membran filtrasyon düzeneği: belirli hacimlerdeki sıvının belirli gözenek çapına sahip",
+  "kod": "Membran filtrasyon: sıvı filtreden emilir, **mikroorganizmalar filtre üzerinde tutulur**.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "C",
+  "x": {
+   "A": "Bu görev santrifüje aittir.",
+   "B": "Preparat lam ve lamelle hazırlanır.",
+   "D": "Bu görev vortekse aittir.",
+   "E": "Bu görev otoklava aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 18,
+  "hl": "Öze alevde tutularak steril edilir. Alevde kor haline gelinceye kadar tutulduğunda sterilite sağlanmış olur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Öze için doğru olan hangisidir?",
+  "o": [
+   "Ucuna pamuk sarılmıştır",
+   "Isıyı az ileten metal sap ile platin veya nikel-krom telden yapılmıştır, alevde kor haline gelinceye kadar tutularak steril edilir ve örneklerin besiyerine aktarılmasında kullanılır",
+   "Yalnız preparat sabitlemede kullanılır",
+   "Cam çubuktan yapılmıştır",
+   "Otoklavda steril edilir"
+  ],
+  "why": "Öze: ısıyı az ileten metal bir sap ile, platin veya nikel-krom",
+  "kod": "Öze: metal sap + platin/nikel-krom tel; **alevde kor** olunca steril; ekim ve yayma.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "B",
+  "x": {
+   "A": "Bu tanım eküvyona aittir.",
+   "C": "Öze ekim ve yayma işleminde kullanılır.",
+   "D": "Öze platin veya nikel-krom telden yapılır.",
+   "E": "Öze alevde kor haline gelinceye kadar tutularak steril edilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 19,
+  "hl": "Drigalski spatülü: besiyerinin yaymada Petri yüzeyine kullanılır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Drigalski spatülü nedir ve ne için kullanılır?",
+  "o": [
+   "Üçgen şeklinde kıvrılmış L cam çubuktur, petri kutusundaki katı besiyeri yüzeyine aktarılan sıvıyı yaymada kullanılır",
+   "Platin telden yapılmıştır",
+   "Ucuna pamuk sarılmış çubuktur",
+   "Sıvıları filtreden geçirir",
+   "Preparatların sabitlenmesinde kullanılır"
+  ],
+  "why": "Drigalski spatülü: besiyerinin yaymada Petri yüzeyine kullanılır.",
+  "kod": "Drigalski = L/üçgen cam çubuk → katı besiyeri yüzeyine **yayma**.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "A",
+  "x": {
+   "B": "Platin tel özede bulunur.",
+   "C": "Bu tanım eküvyona aittir.",
+   "D": "Bu işlem membran filtrasyonla yapılır.",
+   "E": "Bu işlem fiksasyondur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 22,
+  "hl": "Fiksasyon (tespit): Mikroskopta incelenecek olan preparatların bek alevinden birkaç kez geçirilerek lam üzerine sabitlenmesi işlemidir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Fiksasyon (tespit) nedir?",
+  "o": [
+   "Mikroorganizmaların örnekten ayrılması",
+   "Üreme için gerekli sıcaklık ve atmosferin sağlanması",
+   "Mikroorganizmaların besiyerine ekimi",
+   "Mikroskopta incelenecek preparatların bek alevinden birkaç kez geçirilerek lam üzerine sabitlenmesi işlemi",
+   "Mikroorganizmaların canlıya bulaşması"
+  ],
+  "why": "Fiksasyon (tespit): Mikroskopta incelenecek olan preparatların bek alevinden birkaç kez geçirilerek",
+  "kod": "Fiksasyon = preparatı **bek alevinden geçirip lama sabitleme**.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "D",
+  "x": {
+   "A": "Bu izolasyondur.",
+   "B": "Bu inkübasyondur.",
+   "C": "Bu işlem inokülasyondur.",
+   "E": "Bu enfeksiyondur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 23,
+  "hl": "İnokülüm: İnokülasyon yapılırken bir defada aktarılan miktar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnokülasyon, inokülüm ve izolasyon nasıl tanımlanır?",
+  "o": [
+   "İnokülüm koloni sayısıdır",
+   "İzolasyon besiyerine ekimdir",
+   "İnokülasyon cansız materyale bulaşmadır",
+   "İnokülüm ekim işleminin kendisidir",
+   "İnokülasyon besiyerine ekim işlemi, inokülüm bir defada aktarılan miktar, izolasyon mikroorganizmanın özel yöntemlerle örnekten seçilerek ayrılmasıdır"
+  ],
+  "why": "İnokülasyon: Mikroorganizmanın • besiyerine ekimi işlemi.",
+  "kod": "İnokülasyon = ekim · İnokülüm = **bir defada aktarılan miktar** · İzolasyon = örnekten ayırma.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "E",
+  "x": {
+   "A": "İnokülüm aktarılan miktardır.",
+   "B": "İzolasyon örnekten ayırmadır.",
+   "C": "Bu kontaminasyondur.",
+   "D": "Ekim işlemi inokülasyondur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 24,
+  "hl": "Koloni: Bir bakteri/maya hücresinin katı besiyerine düştüğü herhangi bir noktada çok sayıda bölünmeler geçirerek oluşturduğu",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kontaminasyon ve koloni nasıl tanımlanır?",
+  "o": [
+   "Koloni sıvı besiyerinde oluşur",
+   "Kontaminasyon ekim işlemidir",
+   "Kontaminasyon mikroorganizmaların çevreye ve cansız materyale bulaşması, koloni ise katı besiyerinde bir hücreden çok sayıda bölünmeyle oluşan çıplak gözle görülebilen hücre topluluğudur",
+   "Koloni mikroskopla görülebilen tek hücredir",
+   "Kontaminasyon canlıya bulaşmadır"
+  ],
+  "why": "Kontaminasyon: Mikroorganizmaların çevreye ve cansız materyale bulaşmasıdır.",
+  "kod": "Kontaminasyon = cansız materyale/çevreye bulaşma · Koloni = katı besiyerinde **çıplak gözle görülen** hücre topluluğu.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "C",
+  "x": {
+   "A": "Slaytta koloni katı besiyerinde tanımlanmıştır.",
+   "B": "Ekim inokülasyondur.",
+   "D": "Koloni çıplak gözle görülebilen hücre topluluğudur.",
+   "E": "Canlıya bulaşma enfeksiyondur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_mb_lab",
+  "p": 25,
+  "hl": "Kültür: Üzerinde veya içinde mikroorganizma üretilmiş veya üremiş besiyeri.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kültür ve preparat nasıl tanımlanır?",
+  "o": [
+   "Kültür mikroorganizmanın üremesi için gerekli besin ortamıdır",
+   "Kültür üzerinde veya içinde mikroorganizma üretilmiş ya da üremiş besiyeri, preparat ise lam üzerine damlatılan ve çoğunlukla lamelle kapatılan veya fiksasyonla hazırlanan deney örneğidir",
+   "Preparat çıplak gözle görülen hücre topluluğudur",
+   "Kültür bir defada aktarılan miktardır",
+   "Preparat ekim yapılan petri kutusudur"
+  ],
+  "why": "Kültür: Üzerinde veya içinde mikroorganizma üretilmiş veya üremiş besiyeri.",
+  "kod": "Kültür = mikroorganizma üremiş besiyeri · Preparat = lam üzerindeki deney örneği.",
+  "bolum": "Ek sorular",
+  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
+  "a": "B",
+  "x": {
+   "A": "Bu tanım besiyerine aittir.",
+   "C": "Bu koloni tanımıdır.",
+   "D": "Bu inokülümdür.",
+   "E": "Preparat lam üzerinde hazırlanan deney örneğidir."
+  }
  }
 ]
