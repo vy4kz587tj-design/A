@@ -2810,33 +2810,6 @@
  {
   "sec": "full",
   "deck": "k1_an_arter3",
-  "p": 17,
-  "hl": "M.transversus abdominis ve / m.obliguus internus’ u besler",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. circumflexa ilium profunda hangi kasları besler?",
-  "o": [
-   "M. gluteus maximus'u",
-   "M. transversus abdominis ve m. obliquus internus'u",
-   "M. adductor magnus'u",
-   "M. rectus abdominis'i",
-   "M. psoas major'u"
-  ],
-  "why": "M.transversus abdominis ve / m.obliguus internus’ u besler",
-  "kod": "Circumflexa ilium profunda: **transversus + obliquus internus**.",
-  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
-  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "B",
-  "x": {
-   "A": "Bunu gluteal dallar besler.",
-   "C": "Bunu obturator ve femoral dallar besler.",
-   "D": "Bunu epigastrik dallar besler.",
-   "E": "Bunu a. iliolumbalis besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter3",
   "p": 19,
   "hl": "A. femoralis: Alt extremiteyi besleyen ana / damar",
   "tag": "slayt",
@@ -2844,20 +2817,20 @@
   "stem": "Alt ekstremiteyi besleyen ana damar hangisidir?",
   "o": [
    "A. obturatoria",
+   "A. femoralis",
    "A. glutea superior",
    "A. profunda femoris",
-   "A. femoralis",
    "A. iliaca interna"
   ],
   "why": "A. femoralis: Alt extremiteyi besleyen ana / damar",
   "kod": "Alt ekstremite ana damarı: **a. femoralis**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu dal uyluk iç tarafına gider.",
-   "B": "Bu dal gluteal bölgede dağılır.",
-   "C": "Bu femoralisin dalıdır.",
+   "C": "Bu dal gluteal bölgede dağılır.",
+   "D": "Bu femoralisin dalıdır.",
    "E": "Bu arter pelvis organlarını besler."
   }
  },
@@ -2870,22 +2843,22 @@
   "src": "Komite slaytı",
   "stem": "İnguinal bölge ve skrotuma giden a. femoralis dalı hangisidir?",
   "o": [
-   "A. obturatoria",
-   "Aa. pudendae externae",
    "A. iliolumbalis",
+   "A. vesicalis inferior",
    "A. pudenda interna",
-   "A. vesicalis inferior"
+   "Aa. pudendae externae",
+   "A. obturatoria"
   ],
   "why": "aa. pudendae externae,",
   "kod": "Femoralis dalı: **aa. pudendae externae**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu dal da internadandır.",
-   "C": "Bu dal parietal gruptandır.",
-   "D": "Bu dal a. iliaca internadandır.",
-   "E": "Bu dal visseral gruptandır."
+   "A": "Bu dal parietal gruptandır.",
+   "B": "Bu dal visseral gruptandır.",
+   "C": "Bu dal a. iliaca internadandır.",
+   "E": "Bu dal da internadandır."
   }
  },
  {
@@ -2897,22 +2870,22 @@
   "src": "Komite slaytı",
   "stem": "Aa. pudendae externae kaç dal hâlinde doğar?",
   "o": [
-   "Üç dal hâlinde",
    "Tek dal hâlinde",
    "İki dal hâlinde",
-   "Beş dal hâlinde",
-   "Dört dal hâlinde"
+   "Dört dal hâlinde",
+   "Üç dal hâlinde",
+   "Beş dal hâlinde"
   ],
   "why": "İki dal / halinde doğarlar",
   "kod": "Pudendae externae: **2 dal**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Slaytta iki dal verilir.",
-   "B": "Slayt çoğul dal belirtir.",
-   "D": "Slaytta bu sayı geçmez.",
-   "E": "Bu sayı aa. lumbales için verilir."
+   "A": "Slayt çoğul dal belirtir.",
+   "C": "Bu sayı aa. lumbales için verilir.",
+   "D": "Slaytta iki dal verilir.",
+   "E": "Slaytta bu sayı geçmez."
   }
  },
  {
@@ -2925,21 +2898,21 @@
   "stem": "A. profunda femoris'in kalınlık ve seyir özelliği nedir?",
   "o": [
    "İnce bir daldır, doğrudan dize iner",
-   "Canalis obturatorius'tan geçer",
-   "Lig. inguinale üstünde ayrılır",
    "Uyluğun ön yüzünde yüzeyel seyreder",
-   "Kalın bir daldır, aşağı doğru biraz ilerleyip dallarına ayrılır"
+   "Kalın bir daldır, aşağı doğru biraz ilerleyip dallarına ayrılır",
+   "Lig. inguinale üstünde ayrılır",
+   "Canalis obturatorius'tan geçer"
   ],
   "why": "Kalın olan bu dal aşağı doğru / biraz ilerler",
   "kod": "Profunda femoris: **kalın**, kısa seyirden sonra dallanır.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Bu tanım a. descendens genus içindir.",
-   "B": "Buradan a. obturatoria geçer.",
-   "C": "Orada epigastrik dallar ayrılır.",
-   "D": "Yüzeyel dallar başkadır."
+   "B": "Yüzeyel dallar başkadır.",
+   "D": "Orada epigastrik dallar ayrılır.",
+   "E": "Buradan a. obturatoria geçer."
   }
  },
  {
@@ -2951,22 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "A. femoralis hangi bölgeye gelince a. poplitea adını alır?",
   "o": [
-   "Fossa poplitea'ya",
+   "Trigonum femorale'ye",
+   "Ayak sırtına",
    "Ayak tabanına",
    "Lacuna vasorum'a",
-   "Trigonum femorale'ye",
-   "Ayak sırtına"
+   "Fossa poplitea'ya"
   ],
   "why": "A. poplitea: A. femoralis / canalis adductorius’tan çıkıp / fossa poplitea’ya gelince",
   "kod": "Fossa poplitea → **a. poplitea**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Orada plantar dallar bulunur.",
-   "C": "Orası uyluğa giriş kapısıdır.",
-   "D": "Orada hâlâ a. femoralis'tir.",
-   "E": "Orada dorsalis pedis bulunur."
+   "A": "Orada hâlâ a. femoralis'tir.",
+   "B": "Orada dorsalis pedis bulunur.",
+   "C": "Orada plantar dallar bulunur.",
+   "D": "Orası uyluğa giriş kapısıdır."
   }
  },
  {
@@ -2980,9 +2953,9 @@
   "o": [
    "N. tibialis",
    "N. femoralis",
-   "N. pudendus",
+   "N. obturatorius",
    "N. fibularis profundus",
-   "N. obturatorius"
+   "N. pudendus"
   ],
   "why": "A. ve v.poplitea",
   "kod": "Fossa poplitea: a.-v. poplitea + **n. tibialis**.",
@@ -2991,9 +2964,9 @@
   "a": "A",
   "x": {
    "B": "Bu sinir uyluk ön bölgesindedir.",
-   "C": "Bu sinir Alcock kanalındadır.",
+   "C": "Bu sinir obturator kanaldan geçer.",
    "D": "Bu sinir a. tibialis anterior ile seyreder.",
-   "E": "Bu sinir obturator kanaldan geçer."
+   "E": "Bu sinir Alcock kanalındadır."
   }
  },
  {
@@ -3005,22 +2978,22 @@
   "src": "Komite slaytı",
   "stem": "Fossa poplitea'nın lateral kenarında slaytta hangi sinir gösterilir?",
   "o": [
-   "N. ischiadicus'un alt ucu",
-   "N. tibialis",
-   "N. obturatorius",
    "N. fibularis (peroneus) communis",
-   "N. cutaneus surae medialis"
+   "N. ischiadicus'un alt ucu",
+   "N. obturatorius",
+   "N. cutaneus surae medialis",
+   "N. tibialis"
   ],
   "why": "N. fibularis / (peroneus) / communis",
   "kod": "Fossa poplitea laterali: **n. fibularis communis**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu ad verilmez.",
-   "B": "Bu sinir fossanın ortasındadır.",
+   "B": "Slaytta bu ad verilmez.",
    "C": "Bu sinir uyluk iç tarafındadır.",
-   "E": "Bu sinir medial tarafta verilir."
+   "D": "Bu sinir medial tarafta verilir.",
+   "E": "Bu sinir fossanın ortasındadır."
   }
  },
  {
@@ -3032,22 +3005,22 @@
   "src": "Komite slaytı",
   "stem": "Fossa poplitea şemasında hangi yüzeyel ven gösterilir?",
   "o": [
-   "V. femoralis",
    "V. tibialis anterior",
+   "V. femoralis",
    "V. poplitea",
-   "V. saphena magna",
-   "V. saphena parva"
+   "V. saphena parva",
+   "V. saphena magna"
   ],
   "why": "V.saphena / parva",
   "kod": "Fossa poplitea: **v. saphena parva**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu ven uylukta derindedir.",
-   "B": "Slaytta bu ven gösterilmez.",
+   "A": "Slaytta bu ven gösterilmez.",
+   "B": "Bu ven uylukta derindedir.",
    "C": "Bu ven arterle birlikte derindedir.",
-   "D": "Slaytta bu ven verilmez."
+   "E": "Slaytta bu ven verilmez."
   }
  },
  {
@@ -3060,21 +3033,21 @@
   "stem": "A. poplitea'nın diz çevresi dallarından biri hangisidir?",
   "o": [
    "A. plantaris lateralis",
-   "A. inferior lateralis genus",
-   "A. recurrens tibialis posterior",
+   "A. descendens genus",
    "A. fibularis",
-   "A. descendens genus"
+   "A. recurrens tibialis posterior",
+   "A. inferior lateralis genus"
   ],
   "why": "A.inferior / lateralis genus,",
   "kod": "Poplitea: superior ve **inferior genus** dalları.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bu dal tibialis posterior'un uç dalıdır.",
-   "C": "Bu dal tibialis anterior'dandır.",
-   "D": "Bu dal da tibialis posterior'dandır.",
-   "E": "Bu dal a. femoralis'tendir."
+   "B": "Bu dal a. femoralis'tendir.",
+   "C": "Bu dal da tibialis posterior'dandır.",
+   "D": "Bu dal tibialis anterior'dandır."
   }
  },
  {
@@ -3086,22 +3059,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis anterior nerede başlar?",
   "o": [
-   "Canalis adductorius çıkışında",
-   "Fibula başının lateralinde",
+   "Malleolus medialis arkasında",
    "M. popliteus'un alt kenarı hizasında, a. popliteanın terminal dalı olarak",
+   "Canalis adductorius çıkışında",
    "Birinci metatarsal aralıkta",
-   "Malleolus medialis arkasında"
+   "Fibula başının lateralinde"
   ],
   "why": "M. / popliteus’un alt kenarı hizasında / a. poplitea’nın terminal dalı / olarak başlar",
   "kod": "Tibialis anterior: **popliteus alt kenarı**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Orada a. poplitea başlar.",
-   "B": "Slaytta medial komşuluk verilir.",
+   "A": "Oradan tibialis posterior geçer.",
+   "C": "Orada a. poplitea başlar.",
    "D": "Orada plantaris profundus ayrılır.",
-   "E": "Oradan tibialis posterior geçer."
+   "E": "Slaytta medial komşuluk verilir."
   }
  },
  {
@@ -3113,22 +3086,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis anterior ön yüze nasıl geçer?",
   "o": [
-   "Canalis adductorius'tan geçerek",
-   "Membrana interossea cruris'teki delikten geçerek",
-   "Fibula boynunu dolanarak",
    "Malleolus medialis arkasından dolanarak",
-   "Birinci metatarsal aralıktan geçerek"
+   "Birinci metatarsal aralıktan geçerek",
+   "Membrana interossea cruris'teki delikten geçerek",
+   "Canalis adductorius'tan geçerek",
+   "Fibula boynunu dolanarak"
   ],
   "why": "Bacağın arka tarafında biraz / ilerler ve membrana interossea / cruris’de / bulunan / delikten",
   "kod": "Tibialis anterior: **interosseal membran deliği**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Buradan a. femoralis geçer.",
-   "C": "Slaytta böyle bir seyir yoktur.",
-   "D": "Oradan tibialis posterior geçer.",
-   "E": "Buradan plantaris profundus geçer."
+   "A": "Oradan tibialis posterior geçer.",
+   "B": "Buradan plantaris profundus geçer.",
+   "D": "Buradan a. femoralis geçer.",
+   "E": "Slaytta böyle bir seyir yoktur."
   }
  },
  {
@@ -3140,22 +3113,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis anterior hangi sinirle birlikte seyreder?",
   "o": [
+   "N. pudendus ile",
    "N. fibularis profundus ile",
-   "N. femoralis ile",
    "N. obturatorius ile",
    "N. tibialis ile",
-   "N. pudendus ile"
+   "N. femoralis ile"
   ],
   "why": "N.fibularis profundus ile / seyreder",
   "kod": "Tibialis anterior: **n. fibularis profundus**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu sinir uyluk ön bölgesindedir.",
+   "A": "Bu sinir Alcock kanalındadır.",
    "C": "Bu sinir uyluk iç tarafındadır.",
    "D": "Bu sinir fossa poplitea ve arka bölgededir.",
-   "E": "Bu sinir Alcock kanalındadır."
+   "E": "Bu sinir uyluk ön bölgesindedir."
   }
  },
  {
@@ -3167,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis anterior'un rekürren dallarından biri hangisidir?",
   "o": [
-   "A. media genus",
-   "Rr. calcanei",
    "A. recurrens tibialis anterior",
    "Aa. surales",
-   "A. plantaris medialis"
+   "Rr. calcanei",
+   "A. plantaris medialis",
+   "A. media genus"
   ],
   "why": "A.recurrens tibialis anterior,",
   "kod": "Tibialis anterior: **rekürren tibial** dallar.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu dal a. popliteadandır.",
-   "B": "Bu dallar da tibialis posterior'dandır.",
-   "D": "Bu dallar da popliteadandır.",
-   "E": "Bu dal tibialis posterior'un uç dalıdır."
+   "B": "Bu dallar da popliteadandır.",
+   "C": "Bu dallar da tibialis posterior'dandır.",
+   "D": "Bu dal tibialis posterior'un uç dalıdır.",
+   "E": "Bu dal a. popliteadandır."
   }
  },
  {
@@ -3194,22 +3167,22 @@
   "src": "Komite slaytı",
   "stem": "A. dorsalis pedis hangi yapılara dal verir?",
   "o": [
-   "Uyluğun arka kaslarına",
-   "Diz eklemine",
    "Gluteal bölgeye",
-   "Bacağın arka kaslarına",
-   "Ayak sırtındaki oluşumlara ve ayak parmaklarına"
+   "Uyluğun arka kaslarına",
+   "Ayak sırtındaki oluşumlara ve ayak parmaklarına",
+   "Diz eklemine",
+   "Bacağın arka kaslarına"
   ],
   "why": "A. dorsalis pedis: Ayak sırtındaki / oluşumlara ve ayak parmaklarına",
   "kod": "Dorsalis pedis: ayak sırtı + **parmaklar**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Burayı profunda femoris dalları besler.",
-   "B": "Burayı genus dalları besler.",
-   "C": "Burayı gluteal dallar besler.",
-   "D": "Burayı tibialis posterior besler."
+   "A": "Burayı gluteal dallar besler.",
+   "B": "Burayı profunda femoris dalları besler.",
+   "D": "Burayı genus dalları besler.",
+   "E": "Burayı tibialis posterior besler."
   }
  },
  {
@@ -3221,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "A. dorsalis pedis ayak tabanına hangi adla geçer?",
   "o": [
+   "A. plantaris medialis olarak",
+   "A. malleolaris anterior medialis olarak",
    "A. fibularis olarak",
    "A. plantaris lateralis olarak",
-   "A. plantaris medialis olarak",
-   "A. plantaris profundus olarak",
-   "A. malleolaris anterior medialis olarak"
+   "A. plantaris profundus olarak"
   ],
   "why": "bu / aralıktan a. plantaris profundus / olarak ayak tabanına geçer",
   "kod": "Dorsalis pedis → **a. plantaris profundus**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Bu dal bacakta seyreder.",
-   "B": "Bu dal tibialis posterior'dandır.",
-   "C": "Bu dal da tibialis posterior'dandır.",
-   "E": "Bu dal bilek çevresindedir."
+   "A": "Bu dal da tibialis posterior'dandır.",
+   "B": "Bu dal bilek çevresindedir.",
+   "C": "Bu dal bacakta seyreder.",
+   "D": "Bu dal tibialis posterior'dandır."
   }
  },
  {
@@ -3248,9 +3221,9 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis posterior nerede başlar?",
   "o": [
+   "Membrana interossea deliğinden",
    "Malleolus medialis arkasından",
    "Canalis adductorius içinden",
-   "Membrana interossea deliğinden",
    "M. popliteus'un alt kenarı hizasından, a. popliteanın terminal dalı olarak",
    "Beşinci metatars tabanından"
   ],
@@ -3260,9 +3233,9 @@
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
   "a": "D",
   "x": {
-   "A": "Orası ayak tabanına geçiş yeridir.",
-   "B": "Orada a. descendens genus ayrılır.",
-   "C": "Oradan tibialis anterior geçer.",
+   "A": "Oradan tibialis anterior geçer.",
+   "B": "Orası ayak tabanına geçiş yeridir.",
+   "C": "Orada a. descendens genus ayrılır.",
    "E": "Orada plantaris lateralis döner."
   }
  },
@@ -3278,19 +3251,19 @@
    "A. dorsalis pedis ve a. plantaris profundus",
    "A. tibialis anterior ve a. fibularis",
    "Aa. surales ve a. media genus",
-   "Rr. malleolares mediales ve rr. calcanei",
-   "A. plantaris medialis ve a. plantaris lateralis"
+   "A. plantaris medialis ve a. plantaris lateralis",
+   "Rr. malleolares mediales ve rr. calcanei"
   ],
   "why": "A. plantaris medialis / ve lateralis’e ayrılır",
   "kod": "Tibialis posterior uçları: **medial + lateral plantar**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Bunlar ön tibial sistemdendir.",
    "B": "Tibialis anterior ayrı bir uç daldır.",
    "C": "Bunlar popliteadandır.",
-   "D": "Bunlar yan dallardır."
+   "E": "Bunlar yan dallardır."
   }
  },
  {
@@ -3302,22 +3275,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis posterior'un topuk bölgesine giden dalları hangileridir?",
   "o": [
-   "Rr. calcanei",
+   "Rr. malleolares mediales",
+   "Aa. surales",
    "Rr. pectorales",
    "Aa. vesicales",
-   "Aa. surales",
-   "Rr. malleolares mediales"
+   "Rr. calcanei"
   ],
   "why": "Rr. calcanei",
   "kod": "Tibialis posterior: **rr. calcanei**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dallar göğüs bölgesindedir.",
-   "C": "Bu dallar mesaneye gider.",
-   "D": "Bu dallar baldır kaslarına gider.",
-   "E": "Bu dallar iç malleol çevresine gider."
+   "A": "Bu dallar iç malleol çevresine gider.",
+   "B": "Bu dallar baldır kaslarına gider.",
+   "C": "Bu dallar göğüs bölgesindedir.",
+   "D": "Bu dallar mesaneye gider."
   }
  },
  {
@@ -3329,22 +3302,22 @@
   "src": "Komite slaytı",
   "stem": "A. tibialis posterior hangi yapıları besler?",
   "o": [
-   "Bacağın ön ve yan kısmını",
-   "Ayak sırtını",
    "Bacağın arka kaslarını, bölge kemiklerini ve diz eklemini",
+   "Uyluğun ön yüzünü",
    "Karın duvarını",
-   "Uyluğun ön yüzünü"
+   "Ayak sırtını",
+   "Bacağın ön ve yan kısmını"
   ],
   "why": "A. tibialis posterior bacağın arka / kısmındaki kaslara, bölge kemiklerine",
   "kod": "Tibialis posterior: bacak **arka** kasları + diz eklemi.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Burayı tibialis anterior besler.",
-   "B": "Burayı dorsalis pedis besler.",
-   "D": "Burayı epigastrik dallar besler.",
-   "E": "Burayı femoral dallar besler."
+   "B": "Burayı femoral dallar besler.",
+   "C": "Burayı epigastrik dallar besler.",
+   "D": "Burayı dorsalis pedis besler.",
+   "E": "Burayı tibialis anterior besler."
   }
  },
  {
@@ -3356,22 +3329,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus plantaris profundus'tan çıkan dallar nereye uzanır?",
   "o": [
-   "Malleolus medialis arkasına",
+   "Topuğa doğru geriye",
+   "Ayak sırtına doğru yukarı",
    "Ayak parmaklarına doğru",
    "Bacağın ön yüzüne",
-   "Ayak sırtına doğru yukarı",
-   "Topuğa doğru geriye"
+   "Malleolus medialis arkasına"
   ],
   "why": "Bu arkustan çıkan dallar / parmaklarına doğru uzanır",
   "kod": "Derin plantar kavis → **parmak dalları**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Orası geçiş yeridir.",
-   "C": "Burayı tibialis anterior besler.",
-   "D": "Orası dorsalis pedis alanıdır.",
-   "E": "Oraya rr. calcanei gider."
+   "A": "Oraya rr. calcanei gider.",
+   "B": "Orası dorsalis pedis alanıdır.",
+   "D": "Burayı tibialis anterior besler.",
+   "E": "Orası geçiş yeridir."
   }
  },
  {
@@ -3383,21 +3356,21 @@
   "src": "Komite slaytı",
   "stem": "A. iliaca communis hangi hizada iki dalına ayrılır?",
   "o": [
-   "Lig. inguinale altında",
    "Canalis obturatorius girişinde",
-   "Fossa poplitea'da",
    "Art. sacroiliaca hizasında",
+   "Fossa poplitea'da",
+   "Lig. inguinale altında",
    "4. bel omuru hizasında"
   ],
   "why": "burada a. iliaca interna ve a. / iliaca externa isminde iki dala",
   "kod": "İliaca communis: **sakroiliak eklem** hizasında bölünür.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Orada femoralis adını alır.",
-   "B": "Oradan obturator damar geçer.",
+   "A": "Oradan obturator damar geçer.",
    "C": "Orada poplitea dallanır.",
+   "D": "Orada femoralis adını alır.",
    "E": "Orada aorta bifurkasyonu olur."
   }
  },
@@ -3410,22 +3383,22 @@
   "src": "Komite slaytı",
   "stem": "A. femoralis hangi iki oluşumda seyreder?",
   "o": [
-   "Membrana interossea ve ayak sırtında",
    "Canalis obturatorius ve Alcock kanalında",
    "Lacuna musculorum ve fossa iliaca'da",
-   "Fossa poplitea ve fossa cubiti'de",
-   "Trigonum femorale ve canalis adductorius'ta"
+   "Membrana interossea ve ayak sırtında",
+   "Trigonum femorale ve canalis adductorius'ta",
+   "Fossa poplitea ve fossa cubiti'de"
   ],
   "why": "Trigonum femorale ve / Canalis adductorius’ta A. femoralis olarak devam eder",
   "kod": "Femoralis: **trigonum femorale → adduktor kanal**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Orası tibialis anterior yoludur.",
-   "B": "Bunlardan pelvik dallar geçer.",
-   "C": "Slaytta bu oluşumlar verilmez.",
-   "D": "Fossa cubiti üst ekstremitededir."
+   "A": "Bunlardan pelvik dallar geçer.",
+   "B": "Slaytta bu oluşumlar verilmez.",
+   "C": "Orası tibialis anterior yoludur.",
+   "E": "Fossa cubiti üst ekstremitededir."
   }
  },
  {
@@ -3437,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "A. iliaca externa uyluğa hangi aralıktan geçer?",
   "o": [
-   "Lacuna musculorum'dan",
+   "Canalis adductorius'tan",
    "Canalis obturatorius'tan",
-   "Lacuna vasorum'dan",
    "Alcock kanalından",
-   "Canalis adductorius'tan"
+   "Lacuna musculorum'dan",
+   "Lacuna vasorum'dan"
   ],
   "why": "lig. inguinale’nin altından lacuna / vasorum’dan geçer",
   "kod": "Externa: lig. inguinale altı, **lacuna vasorum**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Slaytta damar aralığı belirtilir.",
+   "A": "Buradan femoralis popliteaya geçer.",
    "B": "Buradan a. obturatoria geçer.",
-   "D": "Buradan a. pudenda interna geçer.",
-   "E": "Buradan femoralis popliteaya geçer."
+   "C": "Buradan a. pudenda interna geçer.",
+   "D": "Slaytta damar aralığı belirtilir."
   }
  },
  {
@@ -3464,22 +3437,940 @@
   "src": "Komite slaytı",
   "stem": "Pars abdominalis aortae hangi hizada sonlanır?",
   "o": [
-   "2. bel omuru hizasında",
-   "4. bel omuru hizasında",
    "12. göğüs omuru hizasında",
    "Art. sacroiliaca hizasında",
+   "4. bel omuru hizasında",
+   "2. bel omuru hizasında",
    "1. sakral omur hizasında"
   ],
   "why": "Pars abdominalis / aorta 4. bel omuru hizasında / iki uç dala ayrılarak sonlanır",
   "kod": "Aorta sonu: **L4**.",
   "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
   "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Orası hiatus aorticus düzeyidir.",
+   "B": "Orada iliaca communis bölünür.",
+   "D": "Slaytta bu düzey verilmez.",
+   "E": "Bifurkasyon daha yukarıdadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 1,
+  "hl": "iki uç dala ayrılarak sonlanır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Pars abdominalis aorta kaç uç dala ayrılarak sonlanır?",
+  "o": [
+   "Beş",
+   "İki",
+   "Üç",
+   "Dört",
+   "Tek dal olarak devam eder"
+  ],
+  "why": "iki uç dala ayrılarak sonlanır.",
+  "kod": "Aorta abdominalis **L4**te 2 uç dal: iliaca communis dextra + sinistra.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
   "a": "B",
   "x": {
-   "A": "Slaytta bu düzey verilmez.",
-   "C": "Orası hiatus aorticus düzeyidir.",
-   "D": "Orada iliaca communis bölünür.",
-   "E": "Bifurkasyon daha yukarıdadır."
+   "A": "Aortanın uç dal sayısı ikidir.",
+   "C": "Slaytta iki uç dal belirtilmiştir.",
+   "D": "Bu sayı slaytla uyuşmaz.",
+   "E": "Aorta iki dala ayrılarak sonlanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 2,
+  "hl": "Sağ ve sol a. iliaca communis’ler dışa ve aşağı doğru uzanarak",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliaca communisler hangi yöne doğru uzanır?",
+  "o": [
+   "Dışa ve aşağı doğru",
+   "Arkaya ve yukarı doğru",
+   "Orta hatta doğru",
+   "Öne ve yukarı doğru",
+   "İçe ve yukarı doğru"
+  ],
+  "why": "Sağ ve sol a. iliaca communis’ler dışa ve aşağı doğru uzanarak",
+  "kod": "İliaca communis: **dışa + aşağı** → art. sacroiliaca.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Seyir aşağı yönlüdür.",
+   "C": "Arterler orta hattan uzaklaşır.",
+   "D": "Bu yön slaytta verilmemiştir.",
+   "E": "Arterler dışa ve aşağı uzanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 3,
+  "hl": "lacuna / vasorum’dan geçer ve adı a. femoralis olur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliaca externa hangi aralıktan geçerek a. femoralis adını alır?",
+  "o": [
+   "Canalis adductoriustan",
+   "Canalis obturatoriustan",
+   "Lacuna vasorumdan",
+   "Foramen ischiadicum majustan",
+   "Lacuna musculorumdan"
+  ],
+  "why": "lacuna",
+  "kod": "İliaca externa → lig. inguinale altı **lacuna vasorum** → femoralis.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Buradan a. femoralis geçip a. poplitea olur.",
+   "B": "Buradan a. obturatoria geçer.",
+   "D": "Buradan gluteal damarlar geçer.",
+   "E": "Buradan m. iliopsoas ve n. femoralis geçer."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 4,
+  "hl": "- A. obturatoria—corona mortis",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Corona mortis hangi arterle ilişkili olarak anılır?",
+  "o": [
+   "A. glutea superior",
+   "A. obturatoria",
+   "A. iliolumbalis",
+   "A. pudenda interna",
+   "A. umbilicalis"
+  ],
+  "why": "- A. obturatoria—corona mortis",
+  "kod": "**Corona mortis** → a. obturatoria.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Bu arter iliaca internanın en kalın dalıdır.",
+   "C": "Bu arter m. psoas majoru besler.",
+   "D": "Bu arter Alcock kanalı ile anılır.",
+   "E": "Bu arterin göbeğe yakın kısmı doğumdan sonra kapanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 4,
+  "hl": "- A. glutea superior",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliaca internanın parietal dalları arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "A. glutea superior",
+   "Aa. sacrales laterales",
+   "A. iliolumbalis",
+   "A. obturatoria",
+   "A. vesicalis inferior"
+  ],
+  "why": "* PARIETAL DALLAR",
+  "kod": "Parietal: obturatoria + glutea sup/inf + iliolumbalis + sacrales laterales.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu arter de parietal gruptadır.",
+   "B": "Bu arterler parietal gruptadır.",
+   "C": "Bu arter parietal dallar arasındadır.",
+   "D": "Bu arter parietal dallardandır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 4,
+  "hl": "a. rectalis inferlor",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. pudenda internanın dalları arasında aşağıdakilerden hangisi yer alır?",
+  "o": [
+   "A. rectalis media",
+   "A. ductus deferentis",
+   "A. uterina",
+   "A. rectalis inferior",
+   "A. vesicalis inferior"
+  ],
+  "why": "a. rectalis inferlor",
+  "kod": "Pudenda interna dalları: rectalis inferior + profunda penis + dorsalis penis.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu arter a. iliaca internanın visseral dalıdır.",
+   "B": "Bu arter ductus deferensi besler.",
+   "C": "Bu arter uterusu besleyen visseral daldır.",
+   "E": "Bu arter mesaneyi besleyen ayrı bir visseral daldır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 5,
+  "hl": "pelvis duvarını,",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliaca interna aşağıdaki bölgelerden hangisini beslemez?",
+  "o": [
+   "Uyluğun ön yüzündeki kasları",
+   "Pelvis içindeki organları",
+   "Genital organları",
+   "Gluteal bölge kaslarını",
+   "Pelvis duvarını"
+  ],
+  "why": "A. iliaca interna: Pelvis içerisindeki organları, pelvis duvarını,",
+  "kod": "İliaca interna: pelvis organ + duvar + genital + gluteal kaslar.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Bu bölge arterin besleme alanındadır.",
+   "C": "Bu organlar besleme alanındadır.",
+   "D": "Bu kaslar da arter tarafından beslenir.",
+   "E": "Bu bölge de beslenir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 6,
+  "hl": "İntrauterin dönemde bebeğin kirli kanını anneye",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. umbilicalis intrauterin dönemde hangi görevi yapar?",
+  "o": [
+   "Bebeğin kirli kanını anneye taşır",
+   "Ductus venosusa açılır",
+   "Mesaneyi besler",
+   "Anneden bebeğe temiz kan taşır",
+   "Plasentadan oksijen taşır"
+  ],
+  "why": "A. umbilicalis: İntrauterin dönemde bebeğin kirli kanını anneye",
+  "kod": "Umbilical **arter**: bebekten anneye **kirli** kan.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Bu bağlantı umbilikal vene aittir.",
+   "C": "Bu görev doğumdan sonra açık kalan bölüme aittir.",
+   "D": "Temiz kanı v. umbilicalis getirir.",
+   "E": "Oksijenli kanı taşıyan damar vendir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 7,
+  "hl": "A. vesicalis inferior: Mesaneyi ve vesicula seminalis’i besler.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. vesicalis inferior hangi organları besler?",
+  "o": [
+   "Scrotum ve penis",
+   "Rectum ve prostat",
+   "Uterus ve vagina",
+   "Mesane ve ureterin üst kısmı",
+   "Mesane ve vesicula seminalis"
+  ],
+  "why": "A. vesicalis inferior: Mesaneyi ve vesicula seminalis’i besler.",
+  "kod": "Vesicalis inferior: **mesane + vesicula seminalis**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu bölgeleri a. pudenda interna besler.",
+   "B": "Rectuma a. rectalis media katılır.",
+   "C": "Bu organları a. uterina ve a. vaginalis besler.",
+   "D": "Üreter üst kısmını başka dallar besler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 9,
+  "hl": "ureterin alt kısmını besler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. uterina aşağıdaki yapılardan hangisini beslemez?",
+  "o": [
+   "Uterusu",
+   "Mesanenin tabanını",
+   "Ureterin alt kısmını",
+   "Ovariumu",
+   "Tuba uterinayı"
+  ],
+  "why": "ureterin alt kısmını besler",
+  "kod": "Uterina: uterus + tuba + ovarium + vagina + üreter alt kısmı.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Bu organ arterin ana besleme alanıdır.",
+   "C": "Bu bölüm besleme alanındadır.",
+   "D": "Arter overi de besler.",
+   "E": "Bu yapı da beslenir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 10,
+  "hl": "pelvis / duvarında öne ve aşağı doğru uzanarak",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. obturatoria pelvis duvarında hangi yöne doğru uzanır?",
+  "o": [
+   "Dışa ve yukarı doğru",
+   "Yukarı ve içe doğru",
+   "Orta hatta doğru",
+   "Öne ve aşağı doğru",
+   "Arkaya ve yukarı doğru"
+  ],
+  "why": "pelvis",
+  "kod": "Obturatoria: öne-aşağı → canalis obturatorius → uyluk içi.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu yön slaytta verilmemiştir.",
+   "B": "Bu yön a. iliolumbalise aittir.",
+   "C": "Seyri ön-aşağı yönlüdür.",
+   "E": "Arter öne ve aşağı seyreder."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 11,
+  "hl": "clitoris ve / perineyi besleyen dallar verir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. pudenda interna kadınlarda hangi yapıyı besler?",
+  "o": [
+   "Mesane ve üretra",
+   "Vagina ve ureter",
+   "Labium majus ve bulbus vestibuli",
+   "Labium majus ve uterus",
+   "Ovarium ve tuba uterina"
+  ],
+  "why": "A. pudenda interna: Rectum, scrotum (kadınlarda labium majus),",
+  "kod": "Pudenda interna: rectum + scrotum/labium majus + penis/clitoris + perine.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Mesaneyi vesikal arterler besler.",
+   "B": "Bu yapıları a. vaginalis ve a. uterina besler.",
+   "D": "Uterusu a. uterina besler.",
+   "E": "Bu organları a. uterina ve a. ovarica besler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 12,
+  "hl": "m. iliacus’u, m. psoas major, m. quadratus / lumborum",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliolumbalis aşağıdaki kaslardan hangisini beslemez?",
+  "o": [
+   "M. gluteus maximusu",
+   "Hiçbirini",
+   "M. quadratus lumborumu",
+   "M. psoas majoru",
+   "M. iliacusu"
+  ],
+  "why": "m. iliacus’u, m. psoas major, m. quadratus",
+  "kod": "İliolumbalis: iliacus + psoas major + quadratus lumborum + medulla spinalis alt ucu.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Arter sayılan üç kası besler.",
+   "C": "Bu kas besleme alanındadır.",
+   "D": "Bu kas da beslenir.",
+   "E": "Bu kas arterin besleme alanındadır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 15,
+  "hl": "A.epigastrica inferior, / • A.circumflexa / ilium / profunda.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. iliaca externanın dalları hangileridir?",
+  "o": [
+   "A. epigastrica superficialis ve a. circumflexa ilium superficialis",
+   "A. obturatoria ve a. glutea superior",
+   "A. profunda femoris ve a. descendens genus",
+   "A. epigastrica inferior ve a. circumflexa ilium profunda",
+   "A. uterina ve a. vaginalis"
+  ],
+  "why": "• A.epigastrica",
+  "kod": "İliaca externa dalları: **epigastrica inferior + circumflexa ilium profunda**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu dallar a. femoralisten ayrılır.",
+   "B": "Bu dallar a. iliaca internaya aittir.",
+   "C": "Bu dallar a. femoralisten çıkar.",
+   "E": "Bu dallar visseral gruptandır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 15,
+  "hl": "Plica / umblicalis lateralisi yapar.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. epigastrica inferior parietal peritonu kaldırarak hangi kıvrımı oluşturur?",
+  "o": [
+   "Plica vesicalis transversa",
+   "Plica umbilicalis lateralis",
+   "Plica umbilicalis mediana",
+   "Plica umbilicalis medialis",
+   "Plica rectouterina"
+  ],
+  "why": "Parietal",
+  "kod": "Epigastrica inferior → **plica umbilicalis lateralis**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Bu kıvrım mesane üzerindedir.",
+   "C": "Bu kıvrımı urachus kalıntısı oluşturur.",
+   "D": "Bu kıvrımı kapanan a. umbilicalis kalıntısı yapar.",
+   "E": "Bu kıvrım pelviste arka bölümdedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 16,
+  "hl": "a. circumflexa / iliaca profunda adında iki dal verir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. epigastrica inferior hangi arterin dallarıyla anastomoz yapar?",
+  "o": [
+   "A. circumflexa ilium superficialis",
+   "A. iliolumbalis",
+   "A. pudenda externa",
+   "A. obturatoria",
+   "A. epigastrica superior"
+  ],
+  "why": "M. rectus abdominis’in arkasında",
+  "kod": "Epigastrica inferior ↔ **superior** anastomozu (rectus kılıfında).",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu arter yüzeyel bir femoral daldır.",
+   "B": "Bu arter karın arka duvarı kaslarını besler.",
+   "C": "Bu arter inguinal bölgeyi besler.",
+   "D": "Bu arter uyluğun iç tarafına gider."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 17,
+  "hl": "A.circumflexa ilium profunda: lig. / inguinale’nin yukarısında a.iliaca / externa’ nın lateral tarafından ayrılır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. circumflexa ilium profunda a. iliaca externanın hangi tarafından ayrılır?",
+  "o": [
+   "Ön yüzünden",
+   "Arka yüzünden",
+   "Lateral tarafından",
+   "Medial tarafından",
+   "Uç kısmından"
+  ],
+  "why": "A.circumflexa ilium profunda: lig.",
+  "kod": "Circumflexa ilium profunda: iliaca externanın **lateralinden**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Slaytta ayrılma yeri lateral olarak verilmiştir.",
+   "B": "Arka yüzden ayrılma a. profunda femoris için geçerlidir.",
+   "D": "Bu taraftan a. epigastrica inferior ayrılır.",
+   "E": "Arter lig. inguinale üzerinde yan taraftan ayrılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 17,
+  "hl": "A.gluteus superior ve a. iliolumbalis’ / in dalları ile anastomoz yapar.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. circumflexa ilium profunda hangi arterlerin dallarıyla anastomoz yapar?",
+  "o": [
+   "A. epigastrica superior ve a. thoracica interna",
+   "A. profunda femoris ve a. poplitea",
+   "A. glutea superior ve a. iliolumbalis",
+   "A. obturatoria ve a. pudenda interna",
+   "A. uterina ve a. ovarica"
+  ],
+  "why": "A.gluteus superior ve a. iliolumbalis’",
+  "kod": "Circumflexa ilium profunda ↔ glutea superior + iliolumbalis.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Bu anastomoz epigastrik arterler arasındadır.",
+   "B": "Bu arterler uyluk ve diz bölgesindedir.",
+   "D": "Bu arterlerle anastomoz slaytta verilmemiştir.",
+   "E": "Bu anastomoz pelviste kurulur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 19,
+  "hl": "Bu arter önce uyluğun ön yüzünde ve femoral / üçgenin içerisinde ilerler.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. femoralis uyluğa geldiğinde önce nerede ilerler?",
+  "o": [
+   "Adduktor kanal içinde",
+   "Uyluğun ön yüzünde ve femoral üçgen içinde",
+   "Uyluğun arka yüzünde",
+   "Fossa poplitea içinde",
+   "Canalis obturatorius içinde"
+  ],
+  "why": "Bu arter önce uyluğun ön yüzünde ve femoral",
+  "kod": "Femoralis: **trigonum femorale** → canalis adductorius → poplitea.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Arter buraya femoral üçgenden sonra girer.",
+   "C": "Arka yüze a. profunda femorisin dalları geçer.",
+   "D": "Buraya geldiğinde adı a. poplitea olur.",
+   "E": "Buradan a. obturatoria geçer."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 20,
+  "hl": "a. epigastrica superficialis,",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. femoralisin dalları arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "A. epigastrica superficialis",
+   "Aa. pudendae externae",
+   "A. profunda femoris",
+   "A. descendens genus",
+   "A. circumflexa ilium profunda"
+  ],
+  "why": "a. epigastrica superficialis,",
+  "kod": "Femoralis dalları: epigastrica superf + circumflexa ilium superf + pudendae ext + profunda femoris + descendens genus.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu dal a. femoralisten çıkar.",
+   "B": "Bu dallar femoral arterin dallarıdır.",
+   "C": "Bu dal femoral arterin en kalın dalıdır.",
+   "D": "Bu dal adduktor kanalda ayrılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 21,
+  "hl": "Femoral arterden ayrıldıktan / sonra göbeğe doğru yükselir",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. epigastrica superficialis hangi yöne doğru yükselir?",
+  "o": [
+   "Göbeğe doğru",
+   "Diz eklemine doğru",
+   "Spina iliaca anterior superiora doğru",
+   "Crista iliacaya paralel olarak dışa doğru",
+   "Uyluğun arkasına doğru"
+  ],
+  "why": "A. epigastrica superficialis: / Femoral arterden a",
+  "kod": "Epigastrica superficialis: göbeğe yükselir, epigastrica superior ile anastomoz.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Bu yön a. descendens genusa aittir.",
+   "C": "Bu seyir a. circumflexa ilium profundaya aittir.",
+   "D": "Bu seyir a. circumflexa ilium superficialise aittir.",
+   "E": "Bu yön a. profunda femoris dallarınındır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 23,
+  "hl": "Bu dallar uyluğun arkasına / geçerler ve bu bölgedeki kasları / beslerler.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. profunda femorisin dalları hangi bölgeyi besler?",
+  "o": [
+   "Ayak tabanını",
+   "Diz ekleminin ön yüzünü",
+   "Bacağın ön yüzünü",
+   "Uyluğun arkasındaki kasları",
+   "Gluteal bölgeyi"
+  ],
+  "why": "Bu dallar uyluğun arkasına",
+  "kod": "Profunda femoris dalları → **uyluk arka** kasları.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu bölgeyi plantar arterler besler.",
+   "B": "Bu bölgeyi a. descendens genus besler.",
+   "C": "Bu bölgeyi a. tibialis anterior besler.",
+   "E": "Bu bölgeyi gluteal arterler besler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 24,
+  "hl": "Diz ekleminde / ve çevresinde dağılır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. descendens genus nerede dağılır?",
+  "o": [
+   "Diz ekleminde ve çevresinde",
+   "Uyluğun arka yüzünde",
+   "Fossa poplitea tabanında",
+   "Ayak sırtında",
+   "Gluteal bölgede"
+  ],
+  "why": "Diz ekleminde",
+  "kod": "Descendens genus: canalis adductoriusta ayrılır → **diz çevresi**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Burada a. profunda femoris dalları dağılır.",
+   "C": "Burada a. poplitea dalları dağılır.",
+   "D": "Burada a. dorsalis pedis dağılır.",
+   "E": "Burada gluteal arterler dağılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 25,
+  "hl": "Bu arter diz eklemine, uyluk / kaslarına ve femura giden / dallar verir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. poplitea aşağıdakilerden hangisine dal vermez?",
+  "o": [
+   "Femura",
+   "Hiçbirine",
+   "Diz eklemine",
+   "Karın ön duvarına",
+   "Uyluk kaslarına"
+  ],
+  "why": "Bu arter diz eklemine, uyluk",
+  "kod": "Poplitea: diz eklemi + uyluk kasları + femur.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu kemiğe dal verir.",
+   "B": "Arter sayılan üç yapıya dal verir.",
+   "C": "Bu ekleme dal verir.",
+   "E": "Bu kaslara dal verir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 27,
+  "hl": "Aa.surales, A.inferior / lateralis genus,",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. popliteanın dalları arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "Aa. surales",
+   "A. media genus",
+   "A. descendens genus",
+   "A. inferior medialis genus",
+   "A. superior lateralis genus"
+  ],
+  "why": "Aa.surales, A.inferior",
+  "kod": "Poplitea: sup lat/med genus + media genus + surales + inf lat/med genus. (Descendens genus = femoralis)",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Bu dallar a. popliteanındır.",
+   "B": "Bu dal da a. popliteadan çıkar.",
+   "D": "Bu dal a. popliteadan ayrılır.",
+   "E": "Bu dal a. popliteanındır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 28,
+  "hl": "a. poplitea’nın terminal dalı / olarak başlar.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis anterior nerede a. popliteanın terminal dalı olarak başlar?",
+  "o": [
+   "Membrana interossea crurisin alt ucunda",
+   "M. popliteusun alt kenarı hizasında",
+   "Malleolus medialis arkasında",
+   "Canalis adductorius çıkışında",
+   "Fossa popliteanın üst köşesinde"
+  ],
+  "why": "A.",
+  "kod": "Poplitea **m. popliteus alt kenarında** ikiye ayrılır.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Arter bu zarı üst bölümde deler.",
+   "C": "Buradan a. tibialis posterior ayak tabanına geçer.",
+   "D": "Burada a. femoralis a. poplitea olur.",
+   "E": "Burada a. femoralis a. poplitea adını alır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 29,
+  "hl": "Fibula başının medialinden / geçer.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis anterior fibula başının hangi tarafından geçer?",
+  "o": [
+   "Önünden",
+   "Üzerinden",
+   "Lateralinden",
+   "Arkasından",
+   "Medialinden"
+  ],
+  "why": "Fibula başının medialinden",
+  "kod": "Tibialis anterior: **fibula başı mediali**, n. fibularis profundus ile.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Slaytta geçiş yeri medial olarak verilmiştir.",
+   "B": "Arter başın iç tarafından geçer.",
+   "C": "Arter fibula başının iç tarafından geçer.",
+   "D": "Bu yön a. tibialis posteriora aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 29,
+  "hl": "A.malleolaris anterior lateralis",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis anteriorun dalları arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "A. malleolaris anterior lateralis",
+   "A. fibularis",
+   "A. recurrens tibialis posterior",
+   "A. recurrens tibialis anterior",
+   "A. malleolaris anterior medialis"
+  ],
+  "why": "A.malleolaris anterior lateralis",
+  "kod": "Tibialis ant: recurrens tib ant/post + malleolaris ant lat/med. (A. fibularis = tib. post dalı)",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "B",
+  "x": {
+   "A": "Dış ön malleol dalı bu arterden ayrılır.",
+   "C": "Arka tibial geri dönen dal da bu arterin dalıdır.",
+   "D": "Ön tibial geri dönen dal bu arterden çıkar.",
+   "E": "İç ön malleol dalı da bu arterden ayrılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 30,
+  "hl": "Burada laterale doğru kıvrılır ve a.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. dorsalis pedis ayak tabanına geçtikten sonra hangi yöne kıvrılır?",
+  "o": [
+   "Laterale doğru",
+   "Arkaya doğru",
+   "Mediale doğru",
+   "Yukarı doğru",
+   "Öne doğru"
+  ],
+  "why": "Burada laterale doğru kıvrılır ve a.",
+  "kod": "Plantaris profundus tabanda **laterale** kıvrılır → arcus plantaris profundus.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "A",
+  "x": {
+   "B": "Bu yön slaytta verilmemiştir.",
+   "C": "Bu yön a. plantaris lateralise aittir.",
+   "D": "Arter tabanda yatay seyreder.",
+   "E": "Arter tabanda yana kıvrılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 32,
+  "hl": "alt bölümünde tibia’nın arkasında yer alır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis posterior alt bölümünde nerede yer alır?",
+  "o": [
+   "Membrana interossea önünde",
+   "Tibianın önünde",
+   "Tibianın arkasında",
+   "Malleolus lateralis arkasında",
+   "Fibulanın lateralinde"
+  ],
+  "why": "Aşağıya doğru inerken tibia’ya yaklaşır",
+  "kod": "Tibialis posterior: aşağıda **tibia arkası** → malleolus medialis arkası.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "C",
+  "x": {
+   "A": "Bu zarın ön yüzünde tibialis anterior seyreder.",
+   "B": "Bu yerleşim a. tibialis anterioradır.",
+   "D": "Arter iç malleol arkasından geçer.",
+   "E": "Bu yerleşim slaytta verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 33,
+  "hl": "Rr.malleolaris mediales,",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis posteriorun dalları arasında aşağıdakilerden hangisi yer almaz?",
+  "o": [
+   "A. fibularis",
+   "Rr. malleolares mediales",
+   "A. plantaris medialis",
+   "Rr. calcanei",
+   "A. malleolaris anterior lateralis"
+  ],
+  "why": "Dalları: A.fibularis",
+  "kod": "Tibialis post: fibularis + malleolares med + calcanei + plantaris med/lat.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu dal a. tibialis posteriorundur.",
+   "B": "Bu dallar aynı arterden çıkar.",
+   "C": "Bu dal a. tibialis posteriorun uç dalıdır.",
+   "D": "Bu dallar da aynı arterindir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 34,
+  "hl": "A. tibialis posterior bacağın arka / kısmındaki kaslara, bölge kemiklerine,",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. tibialis posterior aşağıdakilerden hangisine dal vermez?",
+  "o": [
+   "Bölge kemiklerine",
+   "Diz eklemine",
+   "Ayak tabanına",
+   "Bacağın ön yüzündeki kaslara",
+   "Bacağın arka kısmındaki kaslara"
+  ],
+  "why": "A. tibialis posterior bacağın arka",
+  "kod": "Tibialis post: arka kaslar + kemikler + diz eklemi + ayak tabanı.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Bu yapılara dal verir.",
+   "B": "Bu ekleme dal verir.",
+   "C": "Uç dalları ayak tabanına gider.",
+   "E": "Bu kaslara dal verir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 36,
+  "hl": "Beşinci metatarsın tabanında mediale / doğru dönerek",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "A. plantaris lateralis hangi noktada mediale doğru döner?",
+  "o": [
+   "Birinci metatarsın tabanında",
+   "Malleolus medialis arkasında",
+   "Ayak sırtının ortasında",
+   "Beşinci metatarsın tabanında",
+   "Calcaneus üzerinde"
+  ],
+  "why": "Beşinci metatarsın tabanında mediale",
+  "kod": "Plantaris lateralis: kalın uç dal, **5. metatars tabanında** mediale döner.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "D",
+  "x": {
+   "A": "Buradan a. dorsalis pedis tabana geçer.",
+   "B": "Burada a. tibialis posterior uç dallarına ayrılır.",
+   "C": "Burada a. dorsalis pedis seyreder.",
+   "E": "Bu nokta slaytta verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter3",
+  "p": 36,
+  "hl": "I. ve II. metatarsların / tabanları arasında",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus plantaris profundus hangi iki arterin birleşmesiyle oluşur?",
+  "o": [
+   "Aa. surales ile a. poplitea",
+   "A. tibialis posterior ile a. fibularis",
+   "A. plantaris medialis ile a. tibialis anterior",
+   "A. dorsalis pedis ile a. plantaris medialis",
+   "A. plantaris lateralis ile a. dorsalis pedisin a. plantaris profundus dalı"
+  ],
+  "why": "I. ve II. metatarsların",
+  "kod": "Arcus plantaris profundus: plantaris lateralis + plantaris profundus, **1.-2. metatars tabanı arası**.",
+  "bolum": "Pelvis-alt ekstremite: bölge ve komşuluklar",
+  "akilda": "Geçitler|Lacuna vasorum: a. femoralis · Canalis adductorius: femoralis → poplitea · Canalis obturatorius: obturatoria · Alcock: pudenda interna · Membrana interossea: tibialis anterior · İç malleol arkası: tibialis posterior",
+  "a": "E",
+  "x": {
+   "A": "Bu arterler baldır bölgesindedir.",
+   "B": "Bu arterler bacağın arka bölümündedir.",
+   "C": "Arkusu plantaris lateralis kurar.",
+   "D": "Birleşme lateral plantar arterle olur."
   }
  }
 ]
