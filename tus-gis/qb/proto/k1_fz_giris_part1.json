@@ -819,7 +819,7 @@
   "stem": "Metarteriyol ve prekapiller sfinkterlerin innervasyonu nasıldır?",
   "o": [
    "Her ikisi de yoğun parasempatik innervasyon alır",
-   "Metarteriyolünki kesin değil, sfinkterlerin innervasyonu yok",
+   "Metarteriyolde kesin değil, sfinkterde yoktur",
    "Her ikisinin de innervasyonu yoktur",
    "Her ikisi de yoğun innerve edilir",
    "Metarteriyolde yok, sfinkterde vardır"
@@ -845,7 +845,7 @@
   "src": "Komite slaytı",
   "stem": "Prekapiller sfinkterler kan akımını neye yanıt vererek düzenler?",
   "o": [
-   "Lokal metabolitler ve dolaşımdaki vazoaktif maddelere",
+   "Lokal ve vazoaktif maddelere",
    "Yalnız vagal uyarıya",
    "Sempatik sinir uyarılarına",
    "Yalnız ısı değişimine",
@@ -900,7 +900,7 @@
   "stem": "Venlerin büyük hacimde kan depolamasını sağlayan özellik nedir?",
   "o": [
    "Kapaklarının bol olması",
-   "Yüksek kompliyanslı (kolay genişleyen) yapıları",
+   "Yüksek kompliyanslı yapıları",
    "Elastik laminalarının bol olması",
    "Kalın kas tabakalı duvarları",
    "Yüksek iç basınçları"
@@ -1008,7 +1008,7 @@
   "stem": "Hangi venlerde kapak bulunmaz?",
   "o": [
    "Yalnız orta çaplı kol ve ön kol venlerinde",
-   "Çok küçük venlerde, büyük venlerde, beyin ve iç organ venlerinde",
+   "Beyin ve iç organ venlerinde",
    "Hiçbir vende kapak bulunmaz",
    "Yalnız ekstremite venlerinde",
    "Yalnız yüzeyel bacak venlerinde"
@@ -1253,7 +1253,7 @@
    "Arter basıncını düşürür",
    "Kapiller akımı tamamen durdurur",
    "Kapiller duvarını kalınlaştırır",
-   "Kapilleri yüksek basınç hasarından koruyup düşük basınçta tutar",
+   "Kapilleri yüksek basınçtan korur",
    "Kapiller basıncı yükselterek filtrasyon ve ödemi artırır"
   ],
   "why": "Arteriyollerdeki bu direnç; arter basıncın yüksek kalmasını sağlarken, kapillerleri yüksek basıncın hasarından koruyarak düşük basınçta tutar.",
@@ -1845,7 +1845,7 @@
   "src": "Komite slaytı",
   "stem": "Türbülan akıma neden olan etkenler hangileridir?",
   "o": [
-   "Yüksek hız, stenoz, keskin dönüş, pürüzlü yüzey",
+   "Yüksek hız, stenoz, pürüzlü yüzey",
    "Yüksek viskozite ve düz yüzey",
    "Düşük akım hızı, geniş lümen ve düz yüzey",
    "Yüksek venöz dönüş ve kapaklar",
@@ -1983,7 +1983,7 @@
    "Tek bir arterin kesit yüzeyi aorttan büyüktür",
    "Toplam kesit alanı aortta en büyüktür",
    "Toplam kesit alanı kapillerlere doğru küçülür",
-   "Yaklaşık 4 mm çaplı arterlerin tek tek kesit yüzeyleri aorttan küçüktür, ancak dallandıkça sayıları arttığı için toplam enine kesit alanı kılcal damarlara doğru büyür",
+   "Toplam kesit alanı kapillerlere doğru büyür",
    "Dallanma damar sayısını azaltır"
   ],
   "why": "Ancak damarlar dallandıkça sayıları artığı için toplam enine kesit alanı kılcal",
@@ -2007,7 +2007,7 @@
   "src": "Komite slaytı",
   "stem": "Periferik vasküler direnç arteriyol yarıçapıyla nasıl ilişkilidir?",
   "o": [
-   "R = 8ηL/πr⁴ denklemine göre direnç yarıçapın dördüncü kuvvetiyle ters orantılıdır; vazodilatasyonda direnç düşer ve doku kan akımı artar",
+   "Direnç r⁴ ile ters orantılıdır",
    "Direnç yarıçapla doğru orantılıdır",
    "Vazodilatasyonda doku kan akımı azalır",
    "Direnç yarıçapın karesiyle ters orantılıdır",
@@ -2037,7 +2037,7 @@
    "Tüm tabakalar aynı hızda akar",
    "En fazla sürtünme merkezdeki tabakadadır",
    "En yüksek hız damar duvarına yakın tabakadadır",
-   "En fazla sürtünme damar duvarı (endotel) ile temas eden en dış tabakada, en yüksek akım hızı lümenin merkezindedir",
+   "Sürtünme duvarda, hız merkezde en yüksektir",
    "Laminer akımda sürtünme oluşmaz"
   ],
   "why": "En fazla sürtünmeye maruz kalan kısım, damarın duvarı (endotel) ile temas",
@@ -2061,9 +2061,9 @@
   "src": "Komite slaytı",
   "stem": "Reynold sayısı akım tipini nasıl belirler?",
   "o": [
-   "2000den az olduğunda akım lineer, 2000 üstünde türbülan (girdaplı/eddy) akım oluşur",
+   "2000'den azsa lineer, üstündeyse türbülandır",
    "Reynold sayısı damar çapını içermez",
-   "2000den az olduğunda türbülan akım oluşur",
+   "2000'den az olduğunda türbülan akım oluşur",
    "Reynold sayısı viskoziteden bağımsızdır",
    "200 sınır değerdir"
   ],
@@ -2074,9 +2074,9 @@
   "a": "A",
   "x": {
    "B": "Formülde damar çapı yer alır.",
-   "C": "2000den azsa akım lineerdir.",
+   "C": "2000'den azsa akım lineerdir.",
    "D": "Formülde viskozite yer alır.",
-   "E": "Slaytta sınır 2000dir."
+   "E": "Slaytta sınır 2000'dir."
   }
  }
 ]

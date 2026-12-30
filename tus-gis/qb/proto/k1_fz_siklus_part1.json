@@ -254,7 +254,7 @@
    "Sağ atriyuma yalnızca sinus coronarius'tan kan gelir",
    "Sağa vena pulmonales, sola vena kavalardan gelir",
    "Her ikisine de yalnız vena kavalardan",
-   "Sağa vena kavalar ve sinus coronarius, sola vena pulmonales",
+   "Sağa vena kavalar, sola vena pulmonales",
    "Sola yalnız sinüs koronariustan kan gelir"
   ],
   "why": "Bu sürede, vena cava superior , vena cava inferior ve sinus coronarius'tan gelen kan sağ atriuma, vena pulmonales'ten gelen kan sol atriuma dökülür.",
@@ -279,7 +279,7 @@
   "stem": "Atriyumlarla venler arasında kapak var mıdır, geri akım nasıl önlenir?",
   "o": [
    "Kapak yoktur; basınç farkıyla önlenir",
-   "Kapak yoktur; halka şeklindeki kas düzenlenmesiyle önlenir",
+   "Kapak yoktur; kas halkasıyla önlenir",
    "Semilunar kapaklar burada da bulunur",
    "Kapak yoktur; geri akım hiç önlenemez",
    "Kapak vardır; geri akımı bu kapakçıklar önler"
@@ -470,7 +470,7 @@
    "Venöz dönüş bu fazda birden arttığı için",
    "AV kapaklar açılıp kan geri kaçtığı için",
    "Atriyum kası bu fazda kasıldığı için",
-   "Kapalı AV kapaklara aşağıdan yukarı baskı olduğu için",
+   "Kapalı AV kapaklara baskı olduğu için",
    "Semilunar kapaklar faz başında açıldığı için"
   ],
   "why": "Ventrikül içi ani artan basınç kapanmış AV kapaklara aşağıdan yukarı doğru baskı yapar ve bu durum atrium içi basıncının artmasına neden olur.",
@@ -1497,7 +1497,7 @@
   "o": [
    "Kasılma sırasında yenilmesi gereken damar direnci",
    "Kalp kasının kasılma gücünün ölçüsü",
-   "Kasılma öncesi kanın kalpte oluşturduğu gerilme miktarı",
+   "Kasılma öncesi kalpteki gerilme miktarı",
    "Diyastolde ventrikülde kalan kan miktarı",
    "Sistolde pompalanan toplam kan miktarı"
   ],
@@ -1984,7 +1984,7 @@
    "Alveolleri kapatır, pulmoner damar direncini artırır",
    "Yalnız alveolleri dışa doğru çeker",
    "Yalnız kalp hızını yükseltir",
-   "Alveolleri açık tutar, pulmoner direnci azaltıp dönüşü artırır",
+   "Alveolleri açık tutar, venöz dönüşü artırır",
    "Yalnız venöz dönüşü azaltır"
   ],
   "why": "Negatif İnterplevral basınç hava dolu alveoll keseciklerini dışa doğru çekerek, açık tutulmalarını sağlıyor ve pulmonel damar direncini azaltarak venöz kan döneşimini arttırır.",
@@ -2009,7 +2009,7 @@
   "stem": "Kalp siklusunun evreleri nasıl sıralanır?",
   "o": [
    "Dolma fazı ventrikül sistolüne aittir",
-   "Atriyum sistolü, ventrikül sistolü (izovolumetrik kasılma, fırlatma fazı) ve ventrikül diyastolü (proto-diyastol, izovolumetrik gevşeme, dolma fazı)",
+   "Atriyum sistolü, ventrikül sistolü ve diyastolü",
    "İzovolumetrik gevşeme sistolde olur",
    "Ventrikül sistolü yalnız fırlatma fazından oluşur",
    "Ventrikül diyastolünde proto-diyastol bulunmaz"
@@ -2037,7 +2037,7 @@
   "o": [
    "Dolumun tamamı pasif akar",
    "AV kapaklar dolum sırasında kapalıdır",
-   "Kanın yaklaşık %70i açık AV kapaklardan pasif akar, kalan %30u atriyum sistolüyle itilir",
+   "Pasif akış %70, atriyum sistolü %30",
    "Pasif akış %30, atriyum sistolü %70",
    "Dolumun tamamı atriyum sistoluyla olur"
   ],
@@ -2062,7 +2062,7 @@
   "src": "Komite slaytı",
   "stem": "Aort kapağının açılma koşulu nedir?",
   "o": [
-   "Sistolde sol ventrikül içi basıncın o andaki aort basıncını aşması",
+   "Sol ventrikül basıncının aort basıncını aşması",
    "Aort basıncının ventrikül basıncını aşması",
    "Sol ventrikül basıncının sol atriyum basıncını aşması",
    "Atriyum sistolünün başlaması",

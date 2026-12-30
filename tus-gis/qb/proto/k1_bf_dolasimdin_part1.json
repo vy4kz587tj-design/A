@@ -927,7 +927,7 @@
   "stem": "Akmaya başladıktan sonra sabit akış gösteren akışkan ve örneği hangisidir?",
   "o": [
    "Dilatant - bataklık",
-   "Pseudoplastik - kan",
+   "Pseudoplastik - insan kanı",
    "Newtoniyen - su",
    "Bingham plastik - diş macunu",
    "Dilatant - ıslak çimento"
@@ -1093,7 +1093,7 @@
    "Eritrosit deformabilitesi",
    "Damar uzunluğu",
    "Trombosit agregasyonu",
-   "Eritrosit agregasyonu"
+   "Eritrosit agregasyon düzeyi"
   ],
   "why": "Mikrosirkülasyon: Eritrosit Deformabilitesi, Plazma Viskozitesi",
   "kod": "Mikro damardan geçmek için **şekil değiştir: deformabilite**.",
@@ -1146,7 +1146,7 @@
    "Trombositler",
    "Eritrositler",
    "Erimiş gazlar",
-   "Plazma proteinleri",
+   "Proteinler",
    "Tuzlar ve glikoz"
   ],
   "why": "Bu farkın %98’inden plazma proteinleri (albumin, globulinler, fibrinojen), %2’sinden ise tuzlar ve glikoz sorumludur.",
@@ -2388,7 +2388,7 @@
   "stem": "Transmural basınç nedir?",
   "o": [
    "Arter ile ven arasındaki basınç farkı",
-   "Damarın içi ile dışı arasındaki basınç farkı",
+   "Damarın iç ve dış basıncı arasındaki fark",
    "Damarın iki ucu arasındaki basınç farkı",
    "Damar duvarında doğan toplam gerilme",
    "Sistolik ile diyastolik basıncın farkı"
@@ -2714,7 +2714,7 @@
    "Sağ ventrikül basıncının 120 olmasıyla",
    "Kanının viskozitesinin düşük olmasıyla",
    "Yarıçapının çok daha küçük olmasıyla",
-   "Transmural basıncının daha yüksek olmasıyla",
+   "Transmural basıncının yüksekliğiyle",
    "İçindeki akışın girdaplı olmasıyla"
   ],
   "why": "Aynı büyüklükte fakat transmural basıncı büyük olan kalpte daha büyük gerilme oluşur. Sol ventrikülde P=120 mmHg ve sağ ventrikülde P= 20 mmHg. Sol ventrikül duvarı, sağ ventrikül duvarından yaklaşık 2,5 kat daha kalın.",
@@ -3118,7 +3118,7 @@
   "o": [
    "Üst kola sarılan manşon ve steteskopla",
    "Deri üstünden arterin palpe edilmesiyle",
-   "Arter içi kateter, sıvı dolu hat ve transdüserle",
+   "Arter içi kateter ve transdüserle",
    "Göğüs üzerine konan yüzey elektrotlarıyla",
    "U-borulu manometrenin kola bağlanmasıyla"
   ],
@@ -3279,7 +3279,7 @@
   "stem": "Damar sistemi için doğru olan hangisidir?",
   "o": [
    "Yalnız seri bağlı devreye benzerler",
-   "Kanın taşındığı silindirik borulardır, sistemik dolaşımdaki damarların boyut ve yapıları birbirinden farklıdır, seri ve paralel bağlı elektrik devrelerine benzerler",
+   "Silindirik borulardır, boyutları farklıdır",
    "Tüm damarların boyut ve yapısı aynıdır",
    "Damarlar küresel yapılardır",
    "Damarlar basit tek hatlı bir sistemdir"
@@ -3305,9 +3305,9 @@
   "src": "Komite slaytı",
   "stem": "Dolaşımdaki biyofizik kavramlar hangileridir?",
   "o": [
-   "Yalnız basınç ve direnç",
+   "Yalnız basınç, direnç ve damarın çapı",
    "Yalnız viskozite",
-   "Kanın yoğunluğu, kanı iten kuvvet olan basınç, dolaşımda rastlanan direnç, kan akımının hızı ve dolaşan kanın hacmi",
+   "Yoğunluk, basınç, direnç, hız ve hacim",
    "Yalnız akım hızı ve hacim",
    "Yalnız kanın yoğunluğu"
   ],
@@ -3332,7 +3332,7 @@
   "src": "Komite slaytı",
   "stem": "Viskozluk katsayısı için doğru olan hangisidir?",
   "o": [
-   "Hemen tüm akışkanlarda sabit olmayıp makaslama zoru ile değişir",
+   "Makaslama zoru ile değişir",
    "Yalnız Newtoniyen akışkanlarda değişir",
    "Yalnız sıcaklıkla değişir",
    "Tüm akışkanlarda sabittir",
@@ -3363,7 +3363,7 @@
    "Yalnız Bingham plastik akışkanları kapsar",
    "Viskozitesi makaslama kuvvetinden bağımsız akışkanlardır",
    "Yalnız dilatant akışkanları kapsar",
-   "Viskozitesi makaslama kuvvetlerine bağlı olan akışkanlardır: Bingham plastik, pseudoplastik ve dilatant akışkanlar"
+   "Bingham plastik, pseudoplastik ve dilatant"
   ],
   "why": "Newtoniyen Olmayan Viskos Akışkanlar Viskozitesi makaslama kuvvetlerine bağlı olan akışkanlardır. 1.",
   "kod": "Non-Newtoniyen: viskozite makaslamaya bağlı → **Bingham plastik, pseudoplastik, dilatant**.",
@@ -3386,11 +3386,11 @@
   "src": "Komite slaytı",
   "stem": "Akış direnci (R) neye bağlıdır ve birimi nedir?",
   "o": [
-   "Debinin kendisidir",
-   "Birimi mmHgdir",
-   "Akışkanın niteliğine ve akış yatağının özelliklerine bağlıdır, birimi Pa.s/m³tür",
-   "Basınç farkının birimidir",
-   "Yalnız basınç farkına bağlıdır"
+   "Yalnız debiye bağlı; birimi m³/s",
+   "Akışkan ve yatağa bağlı; birimi mmHg",
+   "Akışkan ve yatağa bağlı; birimi Pa.s/m³",
+   "Yalnız yarıçapa bağlı; birimi ΔP",
+   "Yalnız basınç farkına bağlı; birimi Pa.s/m³"
   ],
   "why": "Akışkanın niteliğine ve akış yatağının özelliklerine bağlı R parametresine akış direnci",
   "kod": "R = akış direnci (**Pa.s/m³**); akışkan niteliği + yatak özellikleri.",
@@ -3399,7 +3399,7 @@
   "a": "C",
   "x": {
    "A": "Debi Q ile gösterilir.",
-   "B": "Birim Pa.s/m³tür.",
+   "B": "Birim Pa.s/m³'tür.",
    "D": "ΔP basınç farkını gösterir.",
    "E": "Direnç akışkan ve yatak özelliklerine bağlıdır."
   }
@@ -3414,10 +3414,10 @@
   "stem": "Yarıçapı y olan silindirde akışkana etki eden kuvvetler nelerdir?",
   "o": [
    "Sürtünme kuvveti akışı hızlandırır",
-   "Basınç farkından kaynaklanan Fp = πy²(P1−P2) kuvveti harekete zorlar, sürtünmeden doğan Fs = n(dv/dy)·2πyl kuvveti engeller",
+   "Basınç farkı harekete zorlar, sürtünme engeller",
    "Sürtünme kuvveti viskoziteden bağımsızdır",
    "Fp yarıçapla ters orantılıdır",
-   "Basınç kuvveti akışı engeller"
+   "Sürtünme harekete zorlar, basınç farkı engeller"
   ],
   "why": "Yarıçapı y olan bir silindirde; Basınç farkından kaynaklanan; harekete zorlanırken; F",
   "kod": "Fp = πy²(P1−P2) iter · Fs = n(dv/dy)·2πyl engeller.",
@@ -3471,7 +3471,7 @@
    "Dolaşım sistemi için hiç geçerli değildir",
    "Yalnız kapiller yatakta geçerlidir",
    "Yalnız kalp için geçerlidir",
-   "Seri ve paralel bağlanma kural ve bağıntıları dolaşımdaki seri ve paralel bağlı damar sistemleri için de geçerlidir"
+   "Seri ve paralel damarlar için geçerlidir"
   ],
   "why": "Elektriksel dirençlerin seri ve paralel bağlanmaları ile ilgili kural ve bağıntılar, dolaşım",
   "kod": "Elektrik devre kuralları (seri/paralel) **damar sistemlerinde de geçerli**.",
@@ -3494,7 +3494,7 @@
   "src": "Komite slaytı",
   "stem": "Borularda laminer (düzgün) akışta direnç nasıl ifade edilir?",
   "o": [
-   "Akış düzgünse akışa karşı oluşan direnç akışkanın viskozitesi terimleri cinsinden ifade edilebilir",
+   "Direnç viskozite cinsinden ifade edilir",
    "Direnç yalnız basınç farkıyla ifade edilir",
    "Laminer akışta direnç oluşmaz",
    "Direnç yalnız debiyle ifade edilir",
@@ -3521,7 +3521,7 @@
   "src": "Komite slaytı",
   "stem": "Sıvılı manometreler ve sfigmomanometre nasıl çalışır?",
   "o": [
-   "U-borulu ve geniş hazneli manometreler basıncı hidrostatik yükseklik farkına dönüştürür; sfigmomanometrede manşon basıncı manometreyle izlenirken brakiyal arter akımındaki değişiklikler sistolik ve diyastolik basıncı verir",
+   "Manometreler basıncı yükseklik farkına çevirir",
    "Sfigmomanometrede manşon basıncı izlenmez",
    "Manometreler yalnız akım hızını ölçer",
    "Sfigmomanometre radial arterden ölçer",

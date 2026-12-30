@@ -1066,7 +1066,7 @@
    "Yalnız dış uyarıyla eşik değere ulaşır",
    "Sürekli hiperpolarize kalır ve uyarılmaz",
    "Sabit dinlenim potansiyeli hep -90 mV düzeyinde kalır",
-   "Sabit dinlenim potansiyeli yoktur, kendiliğinden eşiğe ulaşır"
+   "Sabit değildir, kendiliğinden eşiğe ulaşır"
   ],
   "why": "S-A düğüm hücrelerinde sabit bir dinlenim potansiyeli yoktur; membran potansiyeli kendiliğinden pozitifleşerek eşik değere ulaşır.",
   "kod": "SA: **sabit DMP yok, kendiliğinden depolarize**.",
@@ -1575,7 +1575,7 @@
   "src": "Komite slaytı",
   "stem": "Ca²⁺ troponinden ayrılınca ne olur?",
   "o": [
-   "Troponin-tropomiyozin kompleksi aktinin etkin noktalarını örter",
+   "Aktinin etkin noktaları örtülür",
    "SR'den yeniden kalsiyum salınır",
    "Aktinin etkin noktaları örtülmeden uzun süre açık kalır",
    "Hücreye yeni kalsiyum girer",
@@ -1791,7 +1791,7 @@
   "src": "Komite slaytı",
   "stem": "Sempatik sinirler kalbin hangi bölümlerine uyarı gönderir?",
   "o": [
-   "SA, AV düğüm, atriyal ve özellikle ventriküler kas liflerine",
+   "SA, AV düğüm, atriyum ve ventriküle",
    "Yalnız ventriküler ve atriyal kas liflerinin tümüne",
    "Yalnız SA ve AV düğüme",
    "Yalnız atriyal kas liflerine",
@@ -2170,7 +2170,7 @@
   "stem": "Parasempatik etkinin anında başlayıp bitmesinin nedeni nedir?",
   "o": [
    "Vagal liflerin kalın ve miyelinli olması",
-   "SA ve AV'de asetilkolinesterazın yoğun bulunması",
+   "Asetilkolinesterazın yoğun bulunması",
    "Asetilkolinin hiç yıkılmaması",
    "cAMP'nin hızla yıkılması",
    "Noradrenalinin geri alınması"
@@ -2254,7 +2254,7 @@
    "Muskarinik agonist, iskemi, hipoksi",
    "Hipotiroidi ve dolaşımdaki katekolaminler",
    "Sodyum ve kalsiyum kanal blokerleri",
-   "Sempatik uyarı, muskarinik antagonist, β-agonist, hipertiroidi"
+   "Sempatik uyarı, β-agonist, hipertiroidi"
   ],
   "why": "Arttıranlar: Sempatik Uyarı. Muskarinik reseptör antagonistileri. β-Adrenoreseptör agonistleri. Dolaşımdaki katekolaminler. Hipertroidi",
   "kod": "Artıran: **sempatik, M-antagonist, β-agonist, hipertiroidi**.",
@@ -2549,7 +2549,7 @@
   "o": [
    "Ventrikül repolarizasyonunu; 0,22 sn",
    "Atriyum depolarizasyonunu; 0,09 sn",
-   "Atriyumdan ventriküler kas liflerine iletimi; 0,16 sn",
+   "Atriyumdan ventriküle iletimi; 0,16 sn",
    "Ventrikül depolarizasyonunun süresini; 0,16 sn",
    "Tüm kalp döngüsünü; 0,06 sn"
   ],
@@ -2819,9 +2819,9 @@
   "o": [
    "Pulmoner trunkus ven olarak sayılır",
    "Major venler arasında aorta sayılır",
-   "Üç boşluk içerir",
+   "Üç boşluk, kapaklar, major ven ve arterler",
    "Kalpte kapak bulunmaz",
-   "Dört boşluk (2 atriyum, 2 ventrikül), kapaklar, major venler (süperior ve inferior vena cava, pulmoner venler) ve major arterler (aorta, pulmoner trunkus)"
+   "Dört boşluk, kapaklar, major ven ve arterler"
   ],
   "why": "Kalbin yapısı  Dört boşluk içerir  2 atrium  2 ventrikül",
   "kod": "Kalp: 4 boşluk + kapaklar + major venler (VCS, VCİ, vv. pulmonales) + major arterler (aorta, truncus pulmonalis).",
@@ -2848,7 +2848,7 @@
    "Kapakların açılma sırası",
    "AV düğümden çıkan uyarının izlediği yol",
    "Koroner damarların dağılımı",
-   "Sinüs düğümünden çıkan aksiyon potansiyelinin kalp kası kitlesi içinde izlediği belirli yol"
+   "SA düğümden çıkan uyarının izlediği yol"
   ],
   "why": "Kalpte İleti Sistemi  Sinüs düğümünden çıkan uyarı (aksiyon potansiyeli) kalp",
   "kod": "İleti sistemi = SA düğüm uyarısının kas kitlesinde izlediği **belirli yol**.",
@@ -2874,7 +2874,7 @@
    "Riyanodin reseptörünün uyarılmasıyla başlar",
    "Aktin-miyozin etkileşimi gerekmez",
    "Kalsiyum akımı olmadan kasılma gelişir",
-   "Dihidropiridin reseptörlerinin uyarılmasıyla başlayan kalsiyum akımı, kalsiyumla indüklenen kalsiyum salıverilmesi ve aktin-miyozin çapraz köprüleri",
+   "Dihidropiridin reseptörünün uyarılmasıyla başlar",
    "Kalsiyum yalnız hücre dışından gelir"
   ],
   "why": "Kasılma Dihidropridin reseptörlerinin uyarılması ile başlatılan kalsiyum akımı Kalsiyumla indüklenen kalsiyumun salıverilmesi",
@@ -2899,7 +2899,7 @@
   "stem": "Kalbin otonom inervasyonunun işlevi nedir?",
   "o": [
    "Otonom sinirler yalnız kasılma gücünü etkiler",
-   "Kalbe gelen otonom sinirler prepotansiyel oluşumunu artırır ya da azaltır ve kalp çalışmasının ekstrensek düzenlenmesinde rol oynar",
+   "Prepotansiyeli artırır ya da azaltır",
    "Prepotansiyel otonom etkiden bağımsızdır",
    "Otonom sinirler yalnız prepotansiyeli artırır",
    "Otonom inervasyon intrensek düzenlemedir"
@@ -2925,11 +2925,11 @@
   "src": "Komite slaytı",
   "stem": "Kalpte eksitasyon hangi sırayı izler?",
   "o": [
-   "His demetinden sonra AV düğüme geçer",
-   "Purkinje liflerinden başlar",
-   "Sinoatriyal düğüm → atriyal internodal yollar → AV düğüm → His demeti → Purkinje lifleri ile ventriküllere",
-   "AV düğümden başlar",
-   "İnternodal yollar ventriküllerdedir"
+   "SA düğüm → internodal yollar → His → AV düğüm → Purkinje",
+   "Purkinje → His → AV düğüm → internodal yollar → SA düğüm",
+   "SA düğüm → internodal yollar → AV düğüm → His → Purkinje",
+   "AV düğüm → internodal yollar → SA düğüm → His → Purkinje",
+   "SA düğüm → AV düğüm → His → internodal yollar → Purkinje"
   ],
   "why": "Kalpte Eksitasyon 1. Kalpte eksitasyon Sino Atriyal Düğüm’ den başlar. 2.",
   "kod": "Eksitasyon: **SA → internodal → AV → His → Purkinje**.",

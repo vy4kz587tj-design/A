@@ -281,7 +281,7 @@
    "Septum transversuma gömülür",
    "Toraks ön duvarına yapışarak sabitlenir",
    "Perikard duvarına yapışık kalır",
-   "Perikardiyal boşlukta damarlarla asılı kalır",
+   "Damarlarla asılı kalır",
    "Ventral mezokardiyumla asılır"
   ],
   "why": "Gelişimin ilerleyen dönemlerinde dorsal mezokardiyum da ortadan kalkar ve kalp perikardial boşluk içerisinde damarlarla asılı hale gelir.",
@@ -381,53 +381,26 @@
   "sec": "full",
   "deck": "k1_em_kalpgel",
   "p": 32,
-  "hl": "Kalp tüpü 23.günde bükülmeye",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp tüpünün bükülmesi hangi günde başlar?",
-  "o": [
-   "23. günde",
-   "30. günde",
-   "35. günde",
-   "19. günde",
-   "26. günde"
-  ],
-  "why": "Kalp tüpü 23.günde bükülmeye başlar.",
-  "kod": "Bükülme: **23. gün**.",
-  "bolum": "Kardiyak halka ve bölümlerin yazgısı",
-  "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "A",
-  "x": {
-   "B": "Bölümler belirginleşmiştir.",
-   "C": "Septasyon dönemidir.",
-   "D": "Bükülme daha sonradır.",
-   "E": "O gün bükülme ilerlemiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 32,
   "hl": "Sefalik kısım",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Bükülmede sefalik ve kaudal kısımlar nereye yer değiştirir?",
   "o": [
-   "Sefalik dorsokranial ve sola, kaudal ventrokaudal ve sağa",
    "Sefalik ventrokaudal ve sağa, kaudal dorsokranial ve sola",
-   "Sefalik sola, kaudal sağa kıvrılır",
    "Her ikisi de dorsokranial ve sola",
+   "Sefalik sola, kaudal sağa kıvrılır",
+   "Sefalik dorsokranial ve sola, kaudal ventrokaudal ve sağa",
    "Her ikisi de ventrokaudal ve sağa"
   ],
   "why": "Sefalik kısım ventrokaudal ve sağa doğru, kaudal(atrial) kısım dorsokranial ve sola doğru yer değiştirir.",
   "kod": "Sefalik: **sağa-aşağı**, kaudal: **sola-yukarı**.",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Yönler yer değiştirmiştir.",
+   "B": "Sefalik kısım sağa gider.",
    "C": "Yönler bunun tersidir.",
-   "D": "Sefalik kısım sağa gider.",
+   "D": "Yönler yer değiştirmiştir.",
    "E": "Kaudal kısım sola gider."
   }
  },
@@ -440,22 +413,22 @@
   "src": "Komite slaytı",
   "stem": "Ortak atriyum nasıl oluşur?",
   "o": [
-   "Bulbus kordisin genişlemesinden",
-   "Sinüs venozusun bölünmesinden",
    "Tek ve perikard içindeki primitif ventrikülden",
    "Çift ve perikard dışındaki atriyal kısımdan",
-   "Konus kordisin ikiye ayrılmasından"
+   "Sinüs venozusun bölünmesinden",
+   "Konus kordisin ikiye ayrılmasından",
+   "Bulbus kordisin genişlemesinden"
   ],
   "why": "Çift ve perikard dışında olan atrial kısım ortak atriumu oluşturur ve perikard içine girer.",
   "kod": "Atriyal kısım → **ortak atriyum** (perikard içine girer).",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Sağ ventrikülü oluşturur.",
-   "B": "Sinüs venarumu yapar.",
-   "C": "Ventrikül sol ventrikülü yapar.",
-   "E": "Çıkış kanalını yapar."
+   "A": "Ventrikül sol ventrikülü yapar.",
+   "C": "Sinüs venarumu yapar.",
+   "D": "Çıkış kanalını yapar.",
+   "E": "Sağ ventrikülü oluşturur."
   }
  },
  {
@@ -467,22 +440,22 @@
   "src": "Komite slaytı",
   "stem": "Primitif ventrikül neyi oluşturur?",
   "o": [
+   "Her iki ventrikülün çıkış kanalını",
    "Sağ atriyumun düz duvarlı kısmını",
-   "Aort ve pulmoner arter köklerini",
-   "Sol ventrikülü",
    "Sağ ventrikülün trabeküler kısmını",
-   "Her iki ventrikülün çıkış kanalını"
+   "Sol ventrikülü",
+   "Aort ve pulmoner arter köklerini"
   ],
   "why": "Ventrikül-sol ventrikülü",
   "kod": "Primitif ventrikül = **sol ventrikül**.",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Sinüs venozus yapar.",
-   "B": "Trunkus arteriozus yapar.",
-   "D": "Bulbus kordis yapar.",
-   "E": "Konus kordis yapar."
+   "A": "Konus kordis yapar.",
+   "B": "Sinüs venozus yapar.",
+   "C": "Bulbus kordis yapar.",
+   "E": "Trunkus arteriozus yapar."
   }
  },
  {
@@ -494,22 +467,22 @@
   "src": "Komite slaytı",
   "stem": "Bulbus kordis neyi oluşturur?",
   "o": [
-   "Her iki ventrikülün çıkış kanalını",
    "Ortak atriyumun duvarını",
    "Aort ve pulmoner trunkus köklerini",
+   "Sağ ventrikülün trabeküler kısmını",
    "Sol ventrikülün trabeküler kısmını",
-   "Sağ ventrikülün trabeküler kısmını"
+   "Her iki ventrikülün çıkış kanalını"
   ],
   "why": "Bulbus kordis-sağ ventrikülün trabeküler kısmını",
   "kod": "Bulbus kordis = **sağ ventrikül trabeküler kısmı**.",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Konus kordisin işidir.",
-   "B": "Atriyal kısımdan gelişir.",
-   "C": "Trunkus arteriozusa aittir.",
-   "D": "Sol ventrikül primitiftir."
+   "A": "Atriyal kısımdan gelişir.",
+   "B": "Trunkus arteriozusa aittir.",
+   "D": "Sol ventrikül primitiftir.",
+   "E": "Konus kordisin işidir."
   }
  },
  {
@@ -521,22 +494,22 @@
   "src": "Komite slaytı",
   "stem": "Konus kordis neyi oluşturur?",
   "o": [
-   "Aort ve pulmoner arterin proksimalini",
+   "Sağ ventrikülün trabeküler kısmını",
    "Atriyoventriküler kanalın duvarını",
-   "Her iki ventrikülün akım çıkış kanalını",
+   "Aort ve pulmoner arterin proksimalini",
    "Yalnız sol ventrikülün çıkış kanalını",
-   "Sağ ventrikülün trabeküler kısmını"
+   "Her iki ventrikülün akım çıkış kanalını"
   ],
   "why": "Konus kordis her iki ventrikülün akım çıkış kanalını",
   "kod": "Konus kordis = **çıkış kanalları**.",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Trunkus arteriozus yapar.",
+   "A": "Bulbus kordisten olur.",
    "B": "Endokardiyal yastık bölgesidir.",
-   "D": "Her iki ventriküle aittir.",
-   "E": "Bulbus kordisten olur."
+   "C": "Trunkus arteriozus yapar.",
+   "D": "Her iki ventriküle aittir."
   }
  },
  {
@@ -548,22 +521,22 @@
   "src": "Komite slaytı",
   "stem": "Trunkus arteriozus neyi oluşturur?",
   "o": [
-   "Her iki ventrikülün akım çıkış kanallarını",
-   "Yalnız arkus aortanın tamamını",
+   "Sağ ventrikülün trabeküler kısmını",
    "Vena kava ve koroner sinüsü",
    "Aort ve pulmoner arterin kök ve proksimalini",
-   "Sağ ventrikülün trabeküler kısmını"
+   "Yalnız arkus aortanın tamamını",
+   "Her iki ventrikülün akım çıkış kanallarını"
   ],
   "why": "Trunkus arteriosus da aort ve pulmoner arterin köklerini ve proksimal kısımlarını yapar.",
   "kod": "Trunkus arteriozus → **aort + pulmoner kök**.",
   "bolum": "Kardiyak halka ve bölümlerin yazgısı",
   "akilda": "Kalp halkası|**23. günde bükülme** başlar: **sefalik kısım ventrokaudal ve sağa**, **kaudal (atriyal) kısım dorsokranial ve sola** · Kardiyak halkada **genişlemeler** olur · **Yazgılar**: **atriyal kısım → ortak atriyum** (çiftti ve perikard dışındaydı, perikard içine girer) · **Ventrikül → sol ventrikül** · **Bulbus kordis → sağ ventrikülün trabeküler kısmı** · **Konus kordis → her iki ventrikülün akım çıkış kanalı** · **Trunkus arteriozus → aort ve pulmoner arterin kökleri ve proksimali**",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Konus kordisin işidir.",
-   "B": "Arkuslar ayrı gelişir.",
-   "C": "Sinüs venozustan gelişir.",
-   "E": "Bulbus kordisten olur."
+   "A": "Bulbus kordisten olur.",
+   "B": "Sinüs venozustan gelişir.",
+   "D": "Arkuslar ayrı gelişir.",
+   "E": "Konus kordisin işidir."
   }
  },
  {
@@ -603,22 +576,22 @@
   "src": "Komite slaytı",
   "stem": "Sol umbilikal venin proksimali ve vitellin ven ne zaman oblitere olur?",
   "o": [
-   "3. haftada",
    "7. haftada",
+   "3. haftada",
    "20. haftada",
-   "10. haftada",
-   "5. haftada"
+   "5. haftada",
+   "10. haftada"
   ],
   "why": "Sol umblikal venin proksimali ve vitellin ven 5.haftada oblitere olur.",
   "kod": "Sol umbilikal proksimal + vitellin: **5. hafta**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "O dönem anjiyogenez başlangıcıdır.",
-   "B": "Obliterasyon daha erkendir.",
+   "A": "Obliterasyon daha erkendir.",
+   "B": "O dönem anjiyogenez başlangıcıdır.",
    "C": "Kalp dört odalı hale gelmiştir.",
-   "D": "Sol ortak kardinal ven kapanır."
+   "E": "Sol ortak kardinal ven kapanır."
   }
  },
  {
@@ -630,22 +603,22 @@
   "src": "Komite slaytı",
   "stem": "Umbilikal venlerden hangisi tamamen oblitere olur?",
   "o": [
-   "Sağ umbilikal ven",
    "Sol umbilikal venin tamamı",
-   "Yalnız vitellin venler kapanır",
    "Her iki umbilikal ven de kalır",
-   "Hiçbiri kapanmaz, ikisi de kalır"
+   "Hiçbiri kapanmaz, ikisi de kalır",
+   "Yalnız vitellin venler kapanır",
+   "Sağ umbilikal ven"
   ],
   "why": "Sağ umblikal ven oblitere olur.",
   "kod": "**Sağ umbilikal ven kapanır**, sol kalır.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Yalnız proksimali kapanır.",
-   "C": "Sağ umbilikal de kapanır.",
-   "D": "Sağ olanı kapanır.",
-   "E": "Obliterasyon olur."
+   "A": "Yalnız proksimali kapanır.",
+   "B": "Sağ olanı kapanır.",
+   "C": "Obliterasyon olur.",
+   "D": "Sağ umbilikal de kapanır."
   }
  },
  {
@@ -657,8 +630,8 @@
   "src": "Komite slaytı",
   "stem": "Sol ortak kardinal ven ne zaman oblitere olur ve yerine ne oluşur?",
   "o": [
-   "5. haftada; sağ brakiyosefalik ven oluşur",
    "8-10. haftada; sol brakiyosefalik ven oluşur",
+   "5. haftada; sağ brakiyosefalik ven oluşur",
    "12. haftada; vena kava inferior oluşur",
    "3. haftada; koroner sinüs oluşur",
    "20. haftada; sinüs venarum oluşur"
@@ -667,9 +640,9 @@
   "kod": "Sol ortak kardinal: **8-10. hafta** → **sol brakiyosefalik ven**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Dönem ve taraf farklıdır.",
+   "B": "Dönem ve taraf farklıdır.",
    "C": "Böyle bir süre verilmez.",
    "D": "Koroner sinüs sol boynuzdandır.",
    "E": "Sinüs venarum sağ boynuzdandır."
@@ -685,20 +658,20 @@
   "stem": "Sol sinüs boynuzundan hangi yapılar oluşur?",
   "o": [
    "Sinüs venarum ve krista terminalis çizgisi",
+   "Sol atriyumun oblik veni ve koroner sinüs",
    "Septum spirum ve foramen ovale",
    "Vena kava superior ve inferior",
-   "Sol atriyumun oblik veni ve koroner sinüs",
    "Duktus arteriozus ve venozus"
   ],
   "why": "Sol sinüs boynuzundan, -Sol atriumun oblik veni -Koroner sinüs oluşur.",
   "kod": "Sol sinüs boynuzu → **oblik ven + koroner sinüs**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Sağ boynuzdan gelişir.",
-   "B": "Septasyon yapılarıdır.",
-   "C": "Kardinal sistemden gelişir.",
+   "C": "Septasyon yapılarıdır.",
+   "D": "Kardinal sistemden gelişir.",
    "E": "Fetal şantlardır."
   }
  },
@@ -711,22 +684,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ sinüs boynuzu neye katılır ve neyi yapar?",
   "o": [
-   "Sağ atriyum duvarına katılır, sinüs venarumu yapar",
-   "Ventrikül duvarına katılır, trabekülü yapar",
    "Sol atriyum duvarına katılır, oblik veni yapar",
-   "Krista terminalisi tek başına yapar",
-   "Koroner sinüsü ve oblik veni oluşturur"
+   "Koroner sinüsü ve oblik veni oluşturur",
+   "Ventrikül duvarına katılır, trabekülü yapar",
+   "Sağ atriyum duvarına katılır, sinüs venarumu yapar",
+   "Krista terminalisi tek başına yapar"
   ],
   "why": "Sağ sinüs boynuzu sağ atrium duvarına katılır. Sinus venarumu yapar.",
   "kod": "Sağ sinüs boynuzu → **sinüs venarum**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bulbus kordisten olur.",
-   "C": "Taraf ve ürün farklıdır.",
-   "D": "Krista sınır çizgisidir.",
-   "E": "Sol boynuzdan gelişir."
+   "A": "Taraf ve ürün farklıdır.",
+   "B": "Sol boynuzdan gelişir.",
+   "C": "Bulbus kordisten olur.",
+   "E": "Krista sınır çizgisidir."
   }
  },
  {
@@ -738,9 +711,9 @@
   "src": "Komite slaytı",
   "stem": "Krista terminalis neyi ayırır?",
   "o": [
-   "Sağ atriyumla sol atriyumu",
-   "Atriyumla ventrikülü",
    "Orijinal atriyumla sinüs venarumu",
+   "Atriyumla ventrikülü",
+   "Sağ atriyumla sol atriyumu",
    "Ventrikülleri birbirinden",
    "Sinüs venarumla koroner sinüsü"
   ],
@@ -748,10 +721,10 @@
   "kod": "Krista terminalis: **eski atriyum ↔ sinüs venarum sınırı**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bunu atriyal septum ayırır.",
    "B": "Ayrımı AV kanal yapar.",
+   "C": "Bunu atriyal septum ayırır.",
    "D": "IV septumun işidir.",
    "E": "Böyle bir ayrım verilmez."
   }
@@ -766,21 +739,21 @@
   "stem": "Sinoatriyal orifisin venöz kapakları kranialde kaynaşınca ne oluşur?",
   "o": [
    "Septum primum",
-   "Septum aortikopulmonale",
    "Septum sekundum",
-   "Krista terminalis",
-   "Septum spirum"
+   "Septum spirum",
+   "Septum aortikopulmonale",
+   "Krista terminalis"
   ],
   "why": "Sinoatrial orifisin sağ ve sol venöz kapakları kranialde kaynaşarak septum spirum'u yapar",
   "kod": "Venöz kapaklar kaynaşır → **septum spirum**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Atriyum tavanından büyür.",
-   "B": "Trunkusu böler.",
-   "C": "Primumun sağında gelişir.",
-   "D": "Sinüs venarum sınırıdır."
+   "B": "Primumun sağında gelişir.",
+   "D": "Trunkusu böler.",
+   "E": "Sinüs venarum sınırıdır."
   }
  },
  {
@@ -792,22 +765,22 @@
   "src": "Komite slaytı",
   "stem": "Sol venöz kapak ve septum spirum neyin yapısına katılır?",
   "o": [
-   "Perikardiyal kesenin",
-   "Atriyal septumun",
-   "Aortikopulmoner septumun",
    "İnterventriküler septumun",
-   "Atriyoventriküler kapakların"
+   "Perikardiyal kesenin",
+   "Aortikopulmoner septumun",
+   "Atriyoventriküler kapakların",
+   "Atriyal septumun"
   ],
   "why": "Sol venöz kapak ve septum spirum atrial septumun yapısına katılır.",
   "kod": "Sol venöz kapak + septum spirum → **atriyal septum**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Böyle bir katılım verilmez.",
+   "A": "Bulbar çıkıntılar katılır.",
+   "B": "Böyle bir katılım verilmez.",
    "C": "Trunkus bölünmesindedir.",
-   "D": "Bulbar çıkıntılar katılır.",
-   "E": "Endokardiyal yastıktan olur."
+   "D": "Endokardiyal yastıktan olur."
   }
  },
  {
@@ -819,22 +792,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ venöz kapağın alt kısmından hangi yapılar gelişir?",
   "o": [
-   "İnferior vena kava ve koroner sinüs kapağı",
-   "Triküspit ve biküspit kapaklar",
-   "Superior vena kava ve krista terminalis",
    "Semilunar kapakların yaprakları",
-   "Foramen ovale kapağı ve septum primum"
+   "İnferior vena kava ve koroner sinüs kapağı",
+   "Foramen ovale kapağı ve septum primum",
+   "Superior vena kava ve krista terminalis",
+   "Triküspit ve biküspit kapaklar"
   ],
   "why": "Sağ venöz kapağın üst kısmı kaybolur. Alt kısmından İnferior vena kava ve koroner sinüs kapağı gelişir.",
   "kod": "Sağ venöz kapak altı → **VCI + koroner sinüs kapağı**.",
   "bolum": "Sinüs venozus ve venlerin yazgısı",
   "akilda": "Venöz sistem|**5. hafta**: **sol umbilikal venin proksimali ve vitellin ven oblitere** olur; **sağ umbilikal ven oblitere** olur · **8-10. hafta**: **sol ortak kardinal ven oblitere**, **sol brakiyosefalik ven** oluşur · **Sol sinüs boynuzundan**: **sol atriyumun oblik veni** ve **koroner sinüs** · **Sağ sinüs boynuzu** sağ atriyum duvarına katılır → **sinüs venarum**; **krista terminalis** orijinal atriyumla sinüs venarumu ayırır · **Sinoatriyal orifisin sağ ve sol venöz kapakları kranialde kaynaşıp septum spirumu** yapar; **sol venöz kapak ve septum spirum atriyal septuma katılır** · **Sağ venöz kapağın üst kısmı kaybolur**, alt kısmından **inferior vena kava ve koroner sinüs kapağı** gelişir",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Endokardiyal yastıktan gelişir.",
-   "C": "Üst kısım kaybolur.",
-   "D": "Subendokardiyal şişkinliklerdendir.",
-   "E": "Septum primumdan olur."
+   "A": "Subendokardiyal şişkinliklerdendir.",
+   "C": "Septum primumdan olur.",
+   "D": "Üst kısım kaybolur.",
+   "E": "Endokardiyal yastıktan gelişir."
   }
  },
  {
@@ -928,21 +901,21 @@
   "src": "Komite slaytı",
   "stem": "Ana septalar hangi günler arasında oluşur?",
   "o": [
-   "18-22. günlerde",
-   "80-90. günlerde",
    "27-37. günlerde",
    "56-70. günlerde",
+   "18-22. günlerde",
+   "80-90. günlerde",
    "40-50. günlerde"
   ],
   "why": "Ana septalar 27-37.günlerde oluşur.",
   "kod": "Ana septalar: **27-37. gün**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Kalp tüpü yeni oluşur.",
-   "B": "Çok geç bir dönemdir.",
-   "D": "Fetal dönem başlamıştır.",
+   "B": "Fetal dönem başlamıştır.",
+   "C": "Kalp tüpü yeni oluşur.",
+   "D": "Çok geç bir dönemdir.",
    "E": "Septumlar tamamlanmıştır."
   }
  },
@@ -955,22 +928,22 @@
   "src": "Komite slaytı",
   "stem": "Birinci septum oluşum yolunda ne olur?",
   "o": [
+   "İnce doku büyümez, yanları genişler",
    "Kan akımı duvarı aşındırıp böler",
    "Aktif büyüyen iki doku kütlesi birleşir",
-   "Tek kütle ortadan ikiye ayrılır",
-   "İnce doku büyümez, yanları genişler",
-   "Hücreler kanala göç edip kapatır"
+   "Hücreler kanala göç edip kapatır",
+   "Tek kütle ortadan ikiye ayrılır"
   ],
   "why": "1-Aktif alarak büyüyen iki doku kütlesinin birleşmesi; Endokardial yastıklar bu şekilde atrioventriküler ve konotrunkal bölgede gelişir.",
   "kod": "1. yol: **iki kütle birleşir** (endokardiyal yastık).",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Kapak oluşumunda geçer.",
-   "C": "Böyle bir yol verilmez.",
-   "D": "Bu ikinci yoldur.",
-   "E": "Tanım bu değildir."
+   "A": "Bu ikinci yoldur.",
+   "B": "Kapak oluşumunda geçer.",
+   "D": "Tanım bu değildir.",
+   "E": "Böyle bir yol verilmez."
   }
  },
  {
@@ -982,21 +955,21 @@
   "src": "Komite slaytı",
   "stem": "Endokardiyal yastıklar hangi bölgelerde gelişir?",
   "o": [
-   "Yalnız sinüs venozus bölgesinde",
-   "Yalnız ventrikül tabanında",
    "Perikardiyal boşluğun dorsalinde",
    "Atriyoventriküler ve konotrunkal bölgede",
+   "Yalnız ventrikül tabanında",
+   "Yalnız sinüs venozus bölgesinde",
    "Atriyum tavanı ve krista terminalis bölgesinde"
   ],
   "why": "Endokardial yastıklar bu şekilde atrioventriküler ve konotrunkal bölgede gelişir.",
   "kod": "Yastıklar: **AV + konotrunkal**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Oradan epikard göçer.",
-   "B": "Müsküler IV septum oradadır.",
-   "C": "Mezokardiyum oradadır.",
+   "A": "Mezokardiyum oradadır.",
+   "C": "Müsküler IV septum oradadır.",
+   "D": "Oradan epikard göçer.",
    "E": "Septum primum oradadır."
   }
  },
@@ -1009,22 +982,22 @@
   "src": "Komite slaytı",
   "stem": "Endokardiyal yastıklar septumların hangi kısmını oluşturur?",
   "o": [
-   "Yalnız dış perikard yaprağını",
-   "Yalnız krista terminalisi",
-   "Yalnız kaslı trabeküllerini",
    "Müsküler kısımlarını",
-   "Membranöz kısımlarını"
+   "Yalnız kaslı trabeküllerini",
+   "Yalnız krista terminalisi",
+   "Membranöz kısımlarını",
+   "Yalnız dış perikard yaprağını"
   ],
   "why": "Atrial ve ventriküler septumların memranöz kısımlarını oluşturur, atrioventriküler, aortik ve pulmoner kanal oluşumunu sağlarlar.",
   "kod": "Yastık → **membranöz kısım**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Mezotelden gelişir.",
-   "B": "Sinüs venarum sınırıdır.",
-   "C": "Bulbus kordisten olur.",
-   "D": "Ventrikül tabanından gelişir."
+   "A": "Ventrikül tabanından gelişir.",
+   "B": "Bulbus kordisten olur.",
+   "C": "Sinüs venarum sınırıdır.",
+   "E": "Mezotelden gelişir."
   }
  },
  {
@@ -1036,22 +1009,22 @@
   "src": "Komite slaytı",
   "stem": "İkinci septum oluşum yolu nasıl işler?",
   "o": [
+   "Mezotel hücreleri göçerek kaplar",
    "Damarlar duvarı delip geçer",
    "Kan akımı dokuyu oyarak böler",
-   "Mezotel hücreleri göçerek kaplar",
-   "İnce doku büyümez, iki yanı genişler",
-   "İki doku kütlesi aktif büyüyüp birleşir"
+   "İki doku kütlesi aktif büyüyüp birleşir",
+   "İnce doku büyümez, iki yanı genişler"
   ],
   "why": "2-İnce bir doku büyümezken iki yanındaki bölgelerin genişlemesi.",
   "kod": "2. yol: **yanlar büyür, dar kanal kalır**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Böyle bir yol verilmez.",
-   "B": "Kapak gelişiminde görülür.",
-   "C": "Epikard oluşumudur.",
-   "E": "Bu birinci yoldur."
+   "A": "Epikard oluşumudur.",
+   "B": "Böyle bir yol verilmez.",
+   "C": "Kapak gelişiminde görülür.",
+   "D": "Bu birinci yoldur."
   }
  },
  {
@@ -1063,22 +1036,22 @@
   "src": "Komite slaytı",
   "stem": "İkinci yolda oluşan dar kanal nasıl kapanır?",
   "o": [
+   "Damar duvarının kalınlaşmasıyla",
+   "Kan akımının oymasıyla",
    "Mezotel hücrelerinin kaplamasıyla",
    "Sekonder olarak hücre çoğalmasıyla",
-   "Damar duvarının kalınlaşmasıyla",
-   "Endokardiyal yastık göçüyle",
-   "Kan akımının oymasıyla"
+   "Endokardiyal yastık göçüyle"
   ],
   "why": "Bu şekilde geniş bölgeler arasında dar bir kanal oluşur. Bu da sekonder olarak hücre çoğalmasıyla kapanır.",
   "kod": "Dar kanal: **hücre çoğalmasıyla kapanır**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Epikardı oluşturur.",
-   "C": "Böyle bir kapanma yoktur.",
-   "D": "Yastık birinci yoldadır.",
-   "E": "Oyma kapak yapar."
+   "A": "Böyle bir kapanma yoktur.",
+   "B": "Oyma kapak yapar.",
+   "C": "Epikardı oluşturur.",
+   "E": "Yastık birinci yoldadır."
   }
  },
  {
@@ -1090,21 +1063,21 @@
   "src": "Komite slaytı",
   "stem": "İkinci yolla oluşan gelişim atriyum ve ventrikülleri nasıl ayırır?",
   "o": [
-   "Tam olarak ayırır",
    "Yalnız atriyumları ayırır",
    "Kısmen ayırır",
    "Yalnız ventrikülleri ayırır",
+   "Tam olarak ayırır",
    "Hiç ayırmaz"
   ],
   "why": "Bu şekildeki gelişim atrium ve ventrikülleri kısmen ayırır.",
   "kod": "2. yol: **kısmi ayrım**.",
   "bolum": "Kardiyak septaların oluşum ilkeleri",
   "akilda": "Septasyon|**Ana septalar 27-37. günlerde** oluşur · **1. yol**: **aktif büyüyen iki doku kütlesinin birleşmesi** → **endokardiyal yastıklar** atriyoventriküler ve **konotrunkal** bölgede gelişir; atriyal ve ventriküler septumların **membranöz kısımlarını** yapar, **AV, aortik ve pulmoner kanal** oluşumunu sağlar · **2. yol**: **ince bir doku büyümezken iki yanındaki bölgelerin genişlemesi** → geniş bölgeler arasında **dar bir kanal**; sonra **hücre çoğalmasıyla kapanır**; bu yol **atriyum ve ventrikülleri kısmen ayırır**",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Ayrım kısmidir.",
-   "B": "Ventriküller de etkilenir.",
-   "D": "Atriyumlar da ayrılır.",
+   "A": "Ventriküller de etkilenir.",
+   "C": "Atriyumlar da ayrılır.",
+   "D": "Ayrım kısmidir.",
    "E": "Kısmi ayrım olur."
   }
  },
@@ -1117,22 +1090,22 @@
   "src": "Komite slaytı",
   "stem": "Septum primum nerede ve hangi biçimde büyür?",
   "o": [
-   "Konus bölgesinde, şişkinlik biçiminde",
-   "Sinüs venarum duvarında, krista olarak",
    "Ventrikül tabanında, müsküler çıkıntı olarak",
-   "Atriyum tabanında, yastık biçiminde",
-   "Ortak atriyumun tavanında, krista biçiminde"
+   "Sinüs venarum duvarında, krista olarak",
+   "Ortak atriyumun tavanında, krista biçiminde",
+   "Konus bölgesinde, şişkinlik biçiminde",
+   "Atriyum tabanında, yastık biçiminde"
   ],
   "why": "4.hf sonunda ortak atriumun tavanında septum primumun ilk kısmı krista şeklinde büyür.",
   "kod": "Septum primum: **atriyum tavanı, krista gibi**.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Konotrunkal çıkıntıdır.",
+   "A": "Bu IV septumdur.",
    "B": "Krista terminalis oradadır.",
-   "C": "Bu IV septumdur.",
-   "D": "Yastıklar AV kanaldadır."
+   "D": "Konotrunkal çıkıntıdır.",
+   "E": "Yastıklar AV kanaldadır."
   }
  },
  {
@@ -1144,22 +1117,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium primum hangi açıklıktır?",
   "o": [
-   "Septum primumla endokardiyal yastıklar arası",
    "İki ventrikül arasındaki geçit",
-   "Septum sekundumla sol venöz kapağın arası",
    "Sinüs venarumla atriyum arası",
-   "Septum primumla septum sekundum arası"
+   "Septum primumla septum sekundum arası",
+   "Septum sekundumla sol venöz kapağın arası",
+   "Septum primumla endokardiyal yastıklar arası"
   ],
   "why": "Septum primumla endokardial yastıkçıklar arasındaki açıklığa osteum primum denir.",
   "kod": "Ostium primum: **primum ↔ yastık arası**.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "İnterventriküler foramendir.",
-   "C": "Bu yapılar birleşir.",
-   "D": "Krista terminalis ayırır.",
-   "E": "Böyle bir açıklık adlandırılmaz."
+   "A": "İnterventriküler foramendir.",
+   "B": "Krista terminalis ayırır.",
+   "C": "Böyle bir açıklık adlandırılmaz.",
+   "D": "Bu yapılar birleşir."
   }
  },
  {
@@ -1171,22 +1144,22 @@
   "src": "Komite slaytı",
   "stem": "28. günde septum primumda ne olur?",
   "o": [
-   "Tümüyle rezorbe olup ortadan kalkar",
+   "Orta kısmında perforasyonlar oluşur",
    "Tavan bağlantısı kopar",
-   "Sağına septum sekundum büyür",
    "Kaudal kısmı tamamen erir",
-   "Orta kısmında perforasyonlar oluşur"
+   "Sağına septum sekundum büyür",
+   "Tümüyle rezorbe olup ortadan kalkar"
   ],
   "why": "Septum primumun orta kısmında perforasyonlar olurken septum primumun kaudal kısmı endokardial yastıkçıklarla birleşir ve foramen primumu kapatır.",
   "kod": "28. gün: **ortada delikler**, kaudal uç yapışır.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Septum primum kalır.",
    "B": "Böyle bir kopma verilmez.",
-   "C": "O 35. günde olur.",
-   "D": "Kaudal kısım birleşir."
+   "C": "Kaudal kısım birleşir.",
+   "D": "O 35. günde olur.",
+   "E": "Septum primum kalır."
   }
  },
  {
@@ -1198,22 +1171,22 @@
   "src": "Komite slaytı",
   "stem": "Foramen primum nasıl kapanır?",
   "o": [
-   "Septum primumun kaudal kısmı yastıklarla birleşerek",
    "Septum sekundumun büyümesiyle",
    "Bulbar çıkıntıların endokardiyal yastıkla birleşmesiyle",
+   "Krista terminalisin uzamasıyla",
    "Sol venöz kapağın kaymasıyla",
-   "Krista terminalisin uzamasıyla"
+   "Septum primumun kaudal kısmı yastıklarla birleşerek"
   ],
   "why": "Septum primumun kaudal kısmı endokardial yastıkçıklarla birleşir ve foramen primumu kapatır.",
   "kod": "Foramen primum: **kaudal uç + yastık** ile kapanır.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "O ostium sekundumu örter.",
-   "C": "IV septumu ilgilendirir.",
-   "D": "Atriyal septuma katılır.",
-   "E": "Sinüs sınırını çizer."
+   "A": "O ostium sekundumu örter.",
+   "B": "IV septumu ilgilendirir.",
+   "C": "Sinüs sınırını çizer.",
+   "D": "Atriyal septuma katılır."
   }
  },
  {
@@ -1225,22 +1198,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium sekundum nasıl ve nerede oluşur?",
   "o": [
-   "Sol venöz kapağın delinmesiyle",
    "Septum primumun kranial kısmındaki perforasyonlarla",
-   "Endokardiyal yastıkların erimesiyle",
+   "Septum sekundumun ortasında açılan perforasyonla",
    "Krista terminalisin yarılmasıyla",
-   "Septum sekundumun ortasında açılan perforasyonla"
+   "Endokardiyal yastıkların erimesiyle",
+   "Sol venöz kapağın delinmesiyle"
   ],
   "why": "Osteum primum kapanmadan septum primumun kranial kısmında perforasyonlar olur ve osteum sekundum oluşur.",
   "kod": "Ostium sekundum: **primumun kranialinde**.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Kapak septuma katılır.",
-   "C": "Yastıklar birleşir.",
-   "D": "Krista bir sınırdır.",
-   "E": "Sekundumda böyle delik verilmez."
+   "B": "Sekundumda böyle delik verilmez.",
+   "C": "Krista bir sınırdır.",
+   "D": "Yastıklar birleşir.",
+   "E": "Kapak septuma katılır."
   }
  },
  {
@@ -1253,8 +1226,8 @@
   "stem": "Septum sekundum nerede oluşur ve neyle birleşir?",
   "o": [
    "Atriyum tabanında; endokardiyal yastıkla",
-   "Ventrikül tabanında; bulbar çıkıntılarla",
    "Septum primumun sağında; sol venöz kapak ve septum spirumla",
+   "Ventrikül tabanında; bulbar çıkıntılarla",
    "Sinüs venarumda; sağ venöz kapakla",
    "Septum primumun solunda; krista terminalis ve spirumla"
   ],
@@ -1262,10 +1235,10 @@
   "kod": "Septum sekundum: **primumun sağında**.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Primum oraya birleşir.",
-   "B": "Bu IV septumdur.",
+   "C": "Bu IV septumdur.",
    "D": "Sağ kapak VCI kapağını yapar.",
    "E": "Yerleşim sağdadır."
   }
@@ -1279,22 +1252,22 @@
   "src": "Komite slaytı",
   "stem": "Foramen ovale neyin açıkta kalan kısmıdır?",
   "o": [
-   "Ostium primumun",
-   "Sinoatriyal orifisin",
    "İnterventriküler foramenin",
+   "Foramen primumun",
    "Ostium sekundumun",
-   "Foramen primumun"
+   "Sinoatriyal orifisin",
+   "Ostium primumun"
   ],
   "why": "Osteum sekundumun açıkta kalan kısmı foramen ovaleyi oluşturur.",
   "kod": "Foramen ovale = **ostium sekundumun açık kalanı**.",
   "bolum": "Atriyal septumun oluşumu",
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Yastıklarla kapanır.",
-   "B": "Sinüs girişidir.",
-   "C": "Ventriküller arasındadır.",
-   "E": "O tamamen kapanır."
+   "A": "Ventriküller arasındadır.",
+   "B": "O tamamen kapanır.",
+   "D": "Sinüs girişidir.",
+   "E": "Yastıklarla kapanır."
   }
  },
  {
@@ -1306,11 +1279,11 @@
   "src": "Komite slaytı",
   "stem": "Foramen ovale kapağı neyden oluşur?",
   "o": [
+   "Septum sekundumun alt kısmından",
    "Krista terminalisin uzantısından",
-   "Sağ venöz kapağın üst kısmından",
    "Endokardiyal yastıkların artığından",
    "Septum primumun alt kısmından",
-   "Septum sekundumun alt kısmından"
+   "Sağ venöz kapağın üst kısmından"
   ],
   "why": "Septum primumun alt kısmı foramen ovale kapağını oluşturur.",
   "kod": "Foramen ovale kapağı = **septum primum alt kısmı**.",
@@ -1318,10 +1291,10 @@
   "akilda": "Atriyal septum|**4. hafta sonunda** ortak atriyumun **tavanında septum primum** krista biçiminde büyür · Septum primumla endokardiyal yastıklar arasındaki açıklık: **ostium (foramen) primum** · **28. gün**: septum primumun **orta kısmında perforasyonlar**, **kaudal kısmı yastıklarla birleşir** ve **foramen primumu kapatır** · **32. gün**: ostium primum kapanmadan **kranial kısımda perforasyonlar** → **ostium sekundum** · **35. gün**: **septum primumun sağında septum sekundum** oluşur, **sol venöz kapak ve septum spirumla birleşir** · **8. hafta**: septum tamamlanır; **ostium sekundumun açıkta kalan kısmı foramen ovale**, **septum primumun alt kısmı foramen ovale kapağı**",
   "a": "D",
   "x": {
-   "A": "Krista sınır çizgisidir.",
-   "B": "Üst kısım kaybolur.",
+   "A": "Sekundum sağda kalır.",
+   "B": "Krista sınır çizgisidir.",
    "C": "Yastık membranöz kısmı yapar.",
-   "E": "Sekundum sağda kalır."
+   "E": "Üst kısım kaybolur."
   }
  },
  {
@@ -1388,22 +1361,22 @@
   "src": "Komite slaytı",
   "stem": "Primordiyal interventriküler septum nasıl ve nerede oluşur?",
   "o": [
-   "Ventrikül tabanında müsküler çıkıntı olarak",
-   "Atriyum tavanında krista biçiminde",
-   "Konus bölgesinde şişkinlik olarak",
    "Endokardiyal yastıktan köprü olarak",
-   "Sinüs venarum duvarında kabartı biçiminde"
+   "Konus bölgesinde şişkinlik olarak",
+   "Sinüs venarum duvarında kabartı biçiminde",
+   "Ventrikül tabanında müsküler çıkıntı olarak",
+   "Atriyum tavanında krista biçiminde"
   ],
   "why": "Primordial interventriküler septum ventrikül tabanında müsküler bir çıkıntı olarak oluşur.",
   "kod": "Müsküler IV septum: **ventrikül tabanı çıkıntısı**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu septum primumdur.",
-   "C": "Konotrunkal çıkıntıdır.",
-   "D": "Membranöz kısmı yapar.",
-   "E": "Krista terminalistir."
+   "A": "Membranöz kısmı yapar.",
+   "B": "Konotrunkal çıkıntıdır.",
+   "C": "Krista terminalistir.",
+   "E": "Bu septum primumdur."
   }
  },
  {
@@ -1415,22 +1388,22 @@
   "src": "Komite slaytı",
   "stem": "Müsküler IV septum ventrikülleri nasıl ayırır?",
   "o": [
-   "Yalnız atriyumları ayırır",
+   "Tam olmayan biçimde ayırır",
    "Tamamen ve kesin olarak ayırır",
-   "Yalnız çıkış kanallarını ayırır",
    "Hiçbir ayrım sağlamaz",
-   "Tam olmayan biçimde ayırır"
+   "Yalnız atriyumları ayırır",
+   "Yalnız çıkış kanallarını ayırır"
   ],
   "why": "İki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri tam olmayan bir şekilde ayırır.",
   "kod": "Müsküler septum: **tam ayırmaz**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Atriyal septumun işidir.",
    "B": "Ayrım tam değildir.",
-   "C": "Konotrunkal septum yapar.",
-   "D": "Kısmi ayrım vardır."
+   "C": "Kısmi ayrım vardır.",
+   "D": "Atriyal septumun işidir.",
+   "E": "Konotrunkal septum yapar."
   }
  },
  {
@@ -1442,22 +1415,22 @@
   "src": "Komite slaytı",
   "stem": "İnterventriküler foramen ne zaman ve nasıl kapanır?",
   "o": [
-   "5. hafta sonunda, septum primumun kaudal büyümesiyle",
    "Doğumda, foramen ovale kapağıyla",
-   "7. hafta sonunda, bulbar çıkıntı ve yastık birleşerek",
+   "5. hafta sonunda, septum primumun kaudal büyümesiyle",
+   "12. haftada, sol venöz kapakla",
    "10. haftada, krista terminalisle",
-   "12. haftada, sol venöz kapakla"
+   "7. hafta sonunda, bulbar çıkıntı ve yastık birleşerek"
   ],
   "why": "7. haftanın sonunda İV foramen bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle kapanır.",
   "kod": "IV foramen: **7. hafta sonu** kapanır.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Primum atriyumdadır.",
-   "B": "O atriyal açıklığı kapar.",
-   "D": "Krista sinüs sınırıdır.",
-   "E": "Kapak atriyal septuma katılır."
+   "A": "O atriyal açıklığı kapar.",
+   "B": "Primum atriyumdadır.",
+   "C": "Kapak atriyal septuma katılır.",
+   "D": "Krista sinüs sınırıdır."
   }
  },
  {
@@ -1470,20 +1443,20 @@
   "stem": "İnterventriküler septumun membranöz kısmı hangi yapılardan gelişir?",
   "o": [
    "Septum primum ve sol venöz kapaktan",
+   "Konus kordis ve trunkus artığından",
    "Sağ ve sol bulbar çıkıntı ile endokardiyal yastıktan",
    "Krista terminalis ile septum spirum artıklarından",
-   "Konus kordis ve trunkus artığından",
    "Sinüs venarum ve koroner sinüsten"
   ],
   "why": "Sağ bulbar çıkıntı, sol bulbar çıkıntı ve endokardial yastıktan gelişir.",
   "kod": "Membranöz IV septum: **sağ + sol bulbar + yastık**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Atriyal septuma katılırlar.",
-   "C": "Atriyal bölgeye aittir.",
-   "D": "Çıkış kanalını yapar.",
+   "B": "Çıkış kanalını yapar.",
+   "D": "Atriyal bölgeye aittir.",
    "E": "Venöz yapılardır."
   }
  },
@@ -1497,20 +1470,20 @@
   "stem": "Endokardiyal yastığın sağ tarafından ne uzanır?",
   "o": [
    "Atriyal septuma uzanan krista şeklinde doku",
-   "Papiller kasa uzanan korda",
-   "Koroner sinüse uzanan kapak",
    "IV septumun müsküler kısmına uzanan doku",
+   "Koroner sinüse uzanan kapak",
+   "Papiller kasa uzanan korda",
    "Trunkusa uzanan spiral septum"
   ],
   "why": "Endokardial yastığın sağ tarafından İV septumun müsküler kısmına uzanan bir doku farklanır.",
   "kod": "Yastığın sağından **müsküler septuma uzantı**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Septum primum oradadır.",
-   "B": "Kapak aygıtına aittir.",
    "C": "Sağ venöz kapaktan olur.",
+   "D": "Kapak aygıtına aittir.",
    "E": "Aortikopulmoner septumdur."
   }
  },
@@ -1523,22 +1496,22 @@
   "src": "Komite slaytı",
   "stem": "Bulbar çıkıntılar hangi yapılarla birleşir?",
   "o": [
-   "Sol venöz kapak ve septum spirumla",
    "Septum primum ve septum sekundumla",
    "Koroner sinüs ve oblik venle",
    "Krista terminalis ve sinüs venarum duvarıyla",
-   "Aortikopulmoner septum ve müsküler IV septumla"
+   "Aortikopulmoner septum ve müsküler IV septumla",
+   "Sol venöz kapak ve septum spirumla"
   ],
   "why": "Bu sırada bulbus kordiste oluşan sağ ve sol bulbar çıkıntılar aortikopulmoner septumla ve İV septumun müsküler parçasıyla birleşir.",
   "kod": "Bulbar çıkıntı ↔ **aortikopulmoner + müsküler septum**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Atriyal septuma katılır.",
-   "B": "Atriyal septum öğeleridir.",
-   "C": "Sol boynuz ürünleridir.",
-   "D": "Venöz bölgeye aittir."
+   "A": "Atriyal septum öğeleridir.",
+   "B": "Sol boynuz ürünleridir.",
+   "C": "Venöz bölgeye aittir.",
+   "E": "Atriyal septuma katılır."
   }
  },
  {
@@ -1551,21 +1524,21 @@
   "stem": "Altıncı haftada bulbus kordis ne durumdadır?",
   "o": [
    "Trunkusa dönüşmüştür",
-   "Ventriküllere katılmıştır",
    "Henüz oluşmamıştır",
+   "Tamamen kaybolmuştur",
    "Ortak atriyuma katılmıştır",
-   "Tamamen kaybolmuştur"
+   "Ventriküllere katılmıştır"
   ],
   "why": "6.hafta Bulbus cordis ventriküllere katılmış",
   "kod": "6. hafta: **bulbus ventriküllere katılır**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Trunkus ayrı bölümdür.",
-   "C": "Erken dönemde vardır.",
-   "D": "Katılım ventriküleredir.",
-   "E": "Kaybolmaz, katılır."
+   "B": "Erken dönemde vardır.",
+   "C": "Kaybolmaz, katılır.",
+   "D": "Katılım ventriküleredir."
   }
  },
  {
@@ -1578,21 +1551,21 @@
   "stem": "Altıncı haftada interventriküler forameni küçülten nedir?",
   "o": [
    "Sol venöz kapağın büyümesi",
-   "Krista terminalisin kalınlaşması",
    "Subendokardiyal dokunun proliferasyonu",
    "Endokardiyal yastıkların erimeye başlaması",
-   "Septum primumun perforasyonu"
+   "Septum primumun perforasyonu",
+   "Krista terminalisin kalınlaşması"
   ],
   "why": "6.hafta Foramen interventrikülareyi küçülten subendokardial dokunun proliferasyonu",
   "kod": "Forameni küçülten: **subendokardiyal proliferasyon**.",
   "bolum": "İnterventriküler septum",
   "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Atriyal septuma katılır.",
-   "B": "Sinüs sınırını belirler.",
-   "D": "Yastıklar birleşir.",
-   "E": "Atriyal septumdadır."
+   "C": "Yastıklar birleşir.",
+   "D": "Atriyal septumdadır.",
+   "E": "Sinüs sınırını belirler."
   }
  },
  {
@@ -1621,33 +1594,6 @@
    "C": "Membranöz kısmı yapan üç öğeden biridir.",
    "D": "Müsküler kısmı oluşturur.",
    "E": "Membranöz kısma katılır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 82,
-  "hl": "İV septumun membranöz",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Membranöz interventriküler septumu oluşturan yapılar hangileridir?",
-  "o": [
-   "Sağ bulbar çıkıntı, sol bulbar çıkıntı ve endokardiyal yastık",
-   "Septum spirum ve krista terminalis",
-   "Sağ bulbar çıkıntı ve septum spirum",
-   "Endokardiyal yastık ve septum primum",
-   "Sol bulbar çıkıntı, krista terminalis ve septum spirum"
-  ],
-  "why": "Sağ bulbar çıkıntı, sol bulbar çıkıntı ve endokardial yastıktan gelişir.",
-  "kod": "Membranöz septum üçlüsü: **sağ + sol bulbar + yastık**.",
-  "bolum": "İnterventriküler septum",
-  "akilda": "IV septum|**5. hafta**: **primordiyal IV septum ventrikül tabanında müsküler çıkıntı** olarak oluşur; iki yanında ventriküllerin genişlemesi ve proliferasyonla ventrikülleri **tam olmayan biçimde** ayırır · **7. hafta sonunda IV foramen**, **bulbar çıkıntıların endokardiyal yastıklarla birleşmesiyle** kapanır · **Membranöz kısım**: **sağ bulbar çıkıntı + sol bulbar çıkıntı + endokardiyal yastık**; yastığın sağ tarafından müsküler kısma uzanan doku farklanır; bulbar çıkıntılar **aortikopulmoner septum** ve IV septumun **müsküler parçasıyla** birleşir · **6. hafta**: bulbus kordis ventriküllere katılmıştır",
-  "a": "A",
-  "x": {
-   "B": "İkisi de ventriküle katılmaz.",
-   "C": "Spirum atriyal septuma katılır.",
-   "D": "Primum atriyum tavanındadır.",
-   "E": "Krista sinüs sınırıdır."
   }
  },
  {
@@ -1686,21 +1632,21 @@
   "src": "Komite slaytı",
   "stem": "Endokardiyal yastıklar kaynaştıktan sonra orifisler neyle çevrelenir?",
   "o": [
+   "Elastik kıkırdak ile",
+   "Yağ dokusu ile",
    "Mezenşimal doku ile",
    "Kalp kası dokusu ile",
-   "Yağ dokusu ile",
-   "Elastik kıkırdak ile",
    "Mezotel tabakası ile"
   ],
   "why": "Endokardial yastıklar kaynaştıktan sonra orifisler mezenşimal doku ile çevrelenir.",
   "kod": "Orifis çevresi: **mezenşim**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Çevreleyen doku mezenşimdir.",
-   "C": "Böyle bir çevreleme yoktur.",
-   "D": "Kalpte kıkırdak verilmez.",
+   "A": "Kalpte kıkırdak verilmez.",
+   "B": "Böyle bir çevreleme yoktur.",
+   "D": "Çevreleyen doku mezenşimdir.",
    "E": "Epikardı oluşturur."
   }
  },
@@ -1713,21 +1659,21 @@
   "src": "Komite slaytı",
   "stem": "Kapak yapısı hangi süreçle şekillenir?",
   "o": [
-   "Papiller kasın çekmesiyle",
-   "Endokardiyal yastığın erimesiyle",
-   "Atriyuma bakan yüzün kan akımıyla aşınmasıyla",
    "Ventriküle bakan yüzün kan akımıyla oyulmasıyla",
+   "Papiller kasın çekmesiyle",
+   "Atriyuma bakan yüzün kan akımıyla aşınmasıyla",
+   "Endokardiyal yastığın erimesiyle",
    "Hücrelerin programlı ölümüyle"
   ],
   "why": "Bu dokunun ventriküle bakan yüzü kan akımıyla oyulur.",
   "kod": "Kapak: **kan akımı oyar**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Kas kapağı tutar.",
-   "B": "Yastık kaynaşır.",
+   "B": "Kas kapağı tutar.",
    "C": "Oyulan ventrikül yüzüdür.",
+   "D": "Yastık kaynaşır.",
    "E": "Slaytta oyulma anlatılır."
   }
  },
@@ -1740,22 +1686,22 @@
   "src": "Komite slaytı",
   "stem": "Kapaklar ventrikül duvarına neyle bağlı kalır?",
   "o": [
-   "Endokardiyal yastık artıklarıyla",
-   "Anuli fibrosi halkalarıyla",
    "Korda tendinea ve papiller kas ile",
+   "Anuli fibrosi halkalarıyla",
+   "Subendokardiyal bağ dokusuyla",
    "Trabeküler kas köprüleriyle",
-   "Subendokardiyal bağ dokusuyla"
+   "Endokardiyal yastık artıklarıyla"
   ],
   "why": "Kapaklar ventrikül duvarındaki trabeküllere korda tendinea ve papiller kas ile bağlı endokardla kaplı bağ dokusundan ibaret kalır.",
   "kod": "Kapak bağlantısı: **korda + papiller kas**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Yastık kapağı yapar.",
    "B": "Taban halkaya oturur.",
+   "C": "Bu tabaka Purkinje taşır.",
    "D": "Bağ korda ve kasladır.",
-   "E": "Bu tabaka Purkinje taşır."
+   "E": "Yastık kapağı yapar."
   }
  },
  {
@@ -1767,22 +1713,22 @@
   "src": "Komite slaytı",
   "stem": "Sol ve sağ atriyoventriküler kapaklar hangileridir?",
   "o": [
-   "Her iki tarafta da triküspit",
+   "Solda semilunar, sağda biküspit",
    "Her iki tarafta da biküspit",
    "Solda triküspit, sağda biküspit",
-   "Solda semilunar, sağda biküspit",
-   "Solda biküspit, sağda triküspit"
+   "Solda biküspit, sağda triküspit",
+   "Her iki tarafta da triküspit"
   ],
   "why": "Solda biküspid, sağda triküspid kapak oluşur.",
   "kod": "**Sol: biküspit**, **sağ: triküspit**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Solda iki yaprak olur.",
+   "A": "Semilunar çıkış kapağıdır.",
    "B": "Sağda üç yaprak olur.",
    "C": "Taraflar yer değiştirmiştir.",
-   "D": "Semilunar çıkış kapağıdır."
+   "E": "Solda iki yaprak olur."
   }
  },
  {
@@ -1795,8 +1741,8 @@
   "stem": "Kalbin ilk pacemaker'ı nerede oluşur?",
   "o": [
    "Konus kordisin çıkışında",
-   "Sol kalp tüpünün kaudalinde",
    "Sağ kalp tüpünün kranialinde",
+   "Sol kalp tüpünün kaudalinde",
    "Endokardiyal yastık içinde",
    "Trunkus arteriozus kökünde"
   ],
@@ -1804,10 +1750,10 @@
   "kod": "Pacemaker: **sol tüp kaudali**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Çıkış kanalı bölgesidir.",
-   "C": "Yerleşim sol ve kaudaldir.",
+   "B": "Yerleşim sol ve kaudaldir.",
    "D": "Yastık kapak yapar.",
    "E": "Büyük damar köküdür."
   }
@@ -1821,22 +1767,22 @@
   "src": "Komite slaytı",
   "stem": "Sinüs venozus sağ atriyuma katılınca SA düğüm nereye yerleşir?",
   "o": [
-   "Vena kava inferior ağzının yanına",
    "Koroner sinüs ağzının yanına",
-   "Vena kava superior ağzının yanına",
+   "İnterventriküler septumun üstüne",
+   "Vena kava inferior ağzının yanına",
    "Sol atriyumun tavanına",
-   "İnterventriküler septumun üstüne"
+   "Vena kava superior ağzının yanına"
   ],
   "why": "Sinüs venosus sağ atriuma katılınca Sinoatrial düğüm V.Cava Superior ağzının yanında yer alır.",
   "kod": "SA düğüm: **VCS ağzı yanında**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Yerleşim üst kavadır.",
-   "B": "AV düğüme yakın bölgedir.",
-   "D": "Düğüm sağ atriyumdadır.",
-   "E": "His demeti oradan geçer."
+   "A": "AV düğüme yakın bölgedir.",
+   "B": "His demeti oradan geçer.",
+   "C": "Yerleşim üst kavadır.",
+   "D": "Düğüm sağ atriyumdadır."
   }
  },
  {
@@ -1848,22 +1794,22 @@
   "src": "Komite slaytı",
   "stem": "AV düğüm ve His demeti hangi hücrelerden oluşur?",
   "o": [
-   "Konus kordis ve trunkus hücrelerinden",
-   "Septum primum ve sekundum hücrelerinden",
-   "Sağ sinüs boynuzu ve krista terminalis hücrelerinden",
    "Endokardiyal yastık ve bulbar hücrelerden",
-   "Sinüs venozusun sol duvarı ve AV kanal hücrelerinden"
+   "Sinüs venozusun sol duvarı ve AV kanal hücrelerinden",
+   "Sağ sinüs boynuzu ve krista terminalis hücrelerinden",
+   "Konus kordis ve trunkus hücrelerinden",
+   "Septum primum ve sekundum hücrelerinden"
   ],
   "why": "Atriventriküler düğüm ve His demeti; *Sinus venosusun sol duvar hücreleri ve *Atriventriküler kanal hücrelerinden oluşur",
   "kod": "AV düğüm + His: **sinüs sol duvarı + AV kanal**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Çıkış yolunu yapar.",
-   "B": "Atriyal septumdadır.",
+   "A": "Septumları oluşturur.",
    "C": "Sinüs venarumu yapar.",
-   "D": "Septumları oluşturur."
+   "D": "Çıkış yolunu yapar.",
+   "E": "Atriyal septumdadır."
   }
  },
  {
@@ -1875,22 +1821,22 @@
   "src": "Komite slaytı",
   "stem": "Konus kordis ve trunkus arteriozusun bölünmesi hangi şişkinliklerle olur?",
   "o": [
-   "Septum spirum ve venöz kapaklarla",
-   "Sağ üst ve sol alt trunkus şişkinlikleri ve konus şişkinliği",
-   "Krista terminalis ve sinüs venarum sınırıyla",
    "Sağ ve sol bulbar çıkıntılarla",
-   "Endokardiyal yastıkların orta hatta kaynaşmalarıyla"
+   "Endokardiyal yastıkların orta hatta kaynaşmalarıyla",
+   "Trunkus ve konus şişkinlikleriyle",
+   "Krista terminalis ve sinüs venarum sınırıyla",
+   "Septum spirum ve venöz kapaklarla"
   ],
   "why": "5.hafta; konus kordis ve trunkus arteriosusun bölünmesi. Sağ üst ve sol alt trunkus şişkinlikleri, Konus şişkinliği.",
   "kod": "Bölen: **sağ üst + sol alt trunkus + konus şişkinliği**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Atriyal septuma katılır.",
-   "C": "Venöz bölge yapılarıdır.",
-   "D": "IV septuma katılırlar.",
-   "E": "AV bölgeyi böler."
+   "A": "IV septuma katılırlar.",
+   "B": "AV bölgeyi böler.",
+   "D": "Venöz bölge yapılarıdır.",
+   "E": "Atriyal septuma katılır."
   }
  },
  {
@@ -1902,22 +1848,22 @@
   "src": "Komite slaytı",
   "stem": "Konotrunkal bölünme hangi haftada tamamlanır?",
   "o": [
-   "6. haftada",
-   "8. haftada",
-   "4. haftada",
+   "10. haftada",
    "12. haftada",
-   "10. haftada"
+   "4. haftada",
+   "8. haftada",
+   "6. haftada"
   ],
   "why": "6.Hf bölünme tamamlanmış",
   "kod": "Konotrunkal bölünme: **6. hafta**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Septumlar tamamlanmıştır.",
+   "A": "Çok geç bir dönemdir.",
+   "B": "Fetal dönemdedir.",
    "C": "Bölünme henüz başlamamıştır.",
-   "D": "Fetal dönemdedir.",
-   "E": "Çok geç bir dönemdir."
+   "D": "Septumlar tamamlanmıştır."
   }
  },
  {
@@ -1930,20 +1876,20 @@
   "stem": "Semilunar kapaklar nasıl gelişir?",
   "o": [
    "Korda tendinea uzantılarından",
+   "Üçer şişkinlikten, akımla oyularak",
    "Papiller kasların incelmesinden",
    "Endokardiyal yastık dokularının kaynaşmasından",
-   "Açıklıklar çevresinde üçer şişkinlikten, akımla oyularak",
    "Bulbar çıkıntıların bölünmesinden"
   ],
   "why": "Aortiko pulmoner bölünme sonrası açıklıklar çevresinde subendokardial dokuda üçer şişkinlik oluşur ve kan akımıyla oyularak incelir.",
   "kod": "Semilunar: **üçer şişkinlik, akım oyar**.",
   "bolum": "Kapakların ve iletim sisteminin gelişimi",
   "akilda": "Kapaklar ve iletim|**AV kapaklar**: yastıklar kaynaştıktan sonra orifisler **mezenşimal doku** ile çevrelenir; bu dokunun **ventriküle bakan yüzü kan akımıyla oyulur** · Kapaklar trabeküllere **korda tendinea ve papiller kasla** bağlı, **endokardla kaplı bağ dokusu** olarak kalır · **Solda biküspit, sağda triküspit** · **İletim**: **pacemaker sol kalp tüpünün kaudalinde**; sinüs venozus sağ atriyuma katılınca **SA düğüm VCS ağzının yanında**; **AV düğüm ve His demeti**: **sinüs venozusun sol duvar hücreleri** ve **AV kanal hücrelerinden** · **Semilunar kapaklar**: aortikopulmoner bölünme sonrası açıklıklar çevresinde **subendokardiyal dokuda üçer şişkinlik**, **kan akımıyla oyularak incelir**",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "AV kapağa aittir.",
-   "B": "Kas ventrikül duvarındadır.",
-   "C": "AV kapakları yapar.",
+   "C": "Kas ventrikül duvarındadır.",
+   "D": "AV kapakları yapar.",
    "E": "Septuma katılır."
   }
  },
@@ -1956,22 +1902,22 @@
   "src": "Komite slaytı",
   "stem": "Ektopik kordise hangi bulgular eşlik eder?",
   "o": [
-   "Renal agenezi ve hidronefroz",
+   "Sternum yarığı ve bilateral dudak yarığı",
    "Spina bifida ve ensefalosel",
-   "Yarık damak ve kulak yokluğu",
    "Diyafragma hernisi ve omfalosel kesesi",
-   "Sternum yarığı ve bilateral dudak yarığı"
+   "Renal agenezi ve hidronefroz",
+   "Yarık damak ve kulak yokluğu"
   ],
   "why": "Ektopik cordis. Sternum yarığı. Bilateral dudak yarığı",
   "kod": "Ektopik kordis + **sternum yarığı + dudak yarığı**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Üriner anomalilerdir.",
    "B": "Nöral tüp defektleridir.",
-   "C": "Böyle bir birliktelik verilmez.",
-   "D": "Slaytta bu ikili geçmez."
+   "C": "Slaytta bu ikili geçmez.",
+   "D": "Üriner anomalilerdir.",
+   "E": "Böyle bir birliktelik verilmez."
   }
  },
  {
@@ -1985,20 +1931,20 @@
   "o": [
    "Beyin kanaması ve nöbet",
    "Bağırsak tıkanıklığı ve sepsis",
+   "Böbrek yetmezliği ve asidoz",
    "Kalp yetmezliği, enfeksiyon ve hipoksemi",
-   "Karaciğer yetmezliği ve ağır sarılık",
-   "Böbrek yetmezliği ve asidoz"
+   "Karaciğer yetmezliği ve ağır sarılık"
   ],
   "why": "Neonatal dönemde kalp yetmezliği,enfeksiyon ve hipoksemi nedeniyle ölmüş.",
   "kod": "Ektopik kordis ölüm nedeni: **yetmezlik + enfeksiyon + hipoksemi**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Bu tablo anlatılmaz.",
    "B": "Neden olarak sayılmaz.",
-   "D": "Böyle bir neden verilmez.",
-   "E": "Slaytta bu nedenler geçmez."
+   "C": "Slaytta bu nedenler geçmez.",
+   "E": "Böyle bir neden verilmez."
   }
  },
  {
@@ -2010,22 +1956,22 @@
   "src": "Komite slaytı",
   "stem": "Atriyal septal defektin sıklığı ve cinsiyet dağılımı nedir?",
   "o": [
-   "12/10.000, erkeklerde daha sık",
-   "6.4/10.000, kadın/erkek 2/1",
    "50/10.000, kadınlarda daha sık",
+   "6.4/10.000, erkeklerde daha sık",
    "1/10.000, kadın ve erkekte eşit",
-   "6.4/10.000, erkeklerde daha sık"
+   "12/10.000, erkeklerde daha sık",
+   "6.4/10.000, kadın/erkek 2/1"
   ],
   "why": "Atrial septal defekt; 6,4/10000 K/E=2/1",
   "kod": "ASD: **6.4/10.000, K/E = 2/1**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu VSD verileridir.",
-   "C": "Sıklık çok daha düşüktür.",
-   "D": "Oran kadın lehinedir.",
-   "E": "Kadınlarda daha sıktır."
+   "A": "Sıklık çok daha düşüktür.",
+   "B": "Kadınlarda daha sıktır.",
+   "C": "Oran kadın lehinedir.",
+   "D": "Bu VSD verileridir."
   }
  },
  {
@@ -2037,22 +1983,22 @@
   "src": "Komite slaytı",
   "stem": "Yüksek ASD hangi mekanizmayla oluşur?",
   "o": [
-   "Endokardiyal yastık defektiyle",
+   "Foramen ovalenin erken kapanmasıyla",
    "Bulbar çıkıntıların kaynaşmamasıyla",
-   "Septum primumun aşırı rezorpsiyonuyla",
    "Sinüs venozusun anormal katılımıyla",
-   "Foramen ovalenin erken kapanmasıyla"
+   "Endokardiyal yastık defektiyle",
+   "Septum primumun aşırı rezorpsiyonuyla"
   ],
   "why": "F-Yüksek ASD-sinus venosusun anormal katılımı",
   "kod": "Yüksek ASD: **sinüs venozus katılım kusuru**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Ayrı bir ASD tipidir.",
+   "A": "Sol kalp hipoplazisi yapar.",
    "B": "Ventrikül septumunu ilgilendirir.",
-   "C": "Büyük ASD nedenidir.",
-   "E": "Sol kalp hipoplazisi yapar."
+   "D": "Ayrı bir ASD tipidir.",
+   "E": "Büyük ASD nedenidir."
   }
  },
  {
@@ -2064,22 +2010,22 @@
   "src": "Komite slaytı",
   "stem": "Büyük ASD hangi iki değişikliğin sonucudur?",
   "o": [
-   "Büyük foramen ovale ve septum primumun aşırı rezorpsiyonu",
    "Küçük foramen ovale ve kısa flap",
+   "Büyük foramen ovale ve septum primumun aşırı rezorpsiyonu",
    "Septum sekundumun erken kapanması",
-   "Endokardiyal yastık defekti ve bulbar çıkıntı kusuru",
-   "Sinüs venozusun anormal katılımı"
+   "Sinüs venozusun anormal katılımı",
+   "Endokardiyal yastık defekti ve bulbar çıkıntı kusuru"
   ],
   "why": "Büyük ASD. Büyük foramen ovale ve septum primumun aşırı rezorpsiyonu sonucu oluşmuş.",
   "kod": "Büyük ASD: **büyük foramen ovale + aşırı rezorpsiyon**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Defekt büyümez.",
+   "A": "Defekt büyümez.",
    "C": "Böyle bir neden verilmez.",
-   "D": "Ayrı bir mekanizmadır.",
-   "E": "Yüksek ASD nedenidir."
+   "D": "Yüksek ASD nedenidir.",
+   "E": "Ayrı bir mekanizmadır."
   }
  },
  {
@@ -2091,11 +2037,11 @@
   "src": "Komite slaytı",
   "stem": "Ventriküler septal defektin sıklığı ve yeri nedir?",
   "o": [
-   "1/10.000, orta sıklıkta malformasyon",
    "12/10.000, en nadir malformasyon",
+   "50/10.000, en sık malformasyon",
    "6.4/10.000, en sık görülen ikinci malformasyon",
    "12/10.000, en sık konjenital kalp malformasyonu",
-   "50/10.000, en sık malformasyon"
+   "1/10.000, orta sıklıkta malformasyon"
   ],
   "why": "VSD; 12/10 000 En sık görülen konjenital kalp malformasyonudur.",
   "kod": "VSD: **12/10.000, en sık**.",
@@ -2103,10 +2049,10 @@
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
   "a": "D",
   "x": {
-   "A": "Sıklık daha yüksektir.",
-   "B": "En sık görülendir.",
+   "A": "En sık görülendir.",
+   "B": "Verilen oran 12/10.000'dir.",
    "C": "Bu ASD verisidir.",
-   "E": "Verilen oran 12/10.000'dir."
+   "E": "Sıklık daha yüksektir."
   }
  },
  {
@@ -2119,10 +2065,10 @@
   "stem": "Ventriküler septal defekt hangi cinsiyette daha sıktır?",
   "o": [
    "Erkeklerde",
-   "Yalnız prematürelerde",
    "Kadınlarda",
-   "Yalnız ikizlerde",
-   "Her iki cinste eşit"
+   "Yalnız prematürelerde",
+   "Her iki cinste eşit",
+   "Yalnız ikizlerde"
   ],
   "why": "Erkeklerde daha sıktır.",
   "kod": "VSD: **erkeklerde sık** (ASD kadında).",
@@ -2130,10 +2076,10 @@
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
   "a": "A",
   "x": {
-   "B": "Doğum haftasıyla ilişki verilmez.",
-   "C": "ASD kadınlarda sıktır.",
-   "D": "Böyle bir dağılım verilmez.",
-   "E": "Erkek üstünlüğü vardır."
+   "B": "ASD kadınlarda sıktır.",
+   "C": "Doğum haftasıyla ilişki verilmez.",
+   "D": "Erkek üstünlüğü vardır.",
+   "E": "Böyle bir dağılım verilmez."
   }
  },
  {
@@ -2173,21 +2119,21 @@
   "stem": "Fallot tetralojisinin dört bileşeni nedir?",
   "o": [
    "ASD, pulmoner stenoz, sağ hipoplazi, PDA",
-   "VSD, aort atrezisi, sol hipoplazi, PDA",
    "VSD, mitral stenoz, sol hipertrofi, PDA",
    "ASD, aort stenozu, sol ventrikül hipertrofisi, patent duktus arteriozus",
-   "VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz"
+   "VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz",
+   "VSD, aort atrezisi, sol hipoplazi, PDA"
   ],
   "why": "Fallot tetrolojisi. VSD. Aortun ata biner pozisyonu. Sağ ventrikül hipertrofisi. Pulmoner stenoz",
   "kod": "Fallot: **VSD + ata biner aort + sağ hipertrofi + pulmoner stenoz**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Triküspit atrezisine yakındır.",
-   "B": "Aort kapak atrezisi tablosudur.",
-   "C": "Tabloya uymaz.",
-   "D": "Bileşenler bunlar değildir."
+   "B": "Tabloya uymaz.",
+   "C": "Bileşenler bunlar değildir.",
+   "E": "Aort kapak atrezisi tablosudur."
   }
  },
  {
@@ -2199,22 +2145,22 @@
   "src": "Komite slaytı",
   "stem": "Fallot tetralojisinin temelindeki gelişimsel kusur nedir?",
   "o": [
-   "Sinüs venozusun anormal katılımı",
    "Trunkus arteriozusun eşitsiz bölünmesi",
-   "Foramen ovalenin doğumdan önce kapanması",
+   "Sinüs venozusun anormal katılımı",
    "Endokardiyal yastık defekti",
-   "Septum primumun rezorpsiyonu"
+   "Septum primumun rezorpsiyonu",
+   "Foramen ovalenin doğumdan önce kapanması"
   ],
   "why": "Turunkus arteriosusun eşitsiz bölünmesi",
   "kod": "Fallot kökeni: **eşitsiz trunkus bölünmesi**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Yüksek ASD nedenidir.",
-   "C": "Sol kalp hipoplazisi yapar.",
-   "D": "Persistan AV kanal yapar.",
-   "E": "ASD nedenidir."
+   "B": "Yüksek ASD nedenidir.",
+   "C": "Persistan AV kanal yapar.",
+   "D": "ASD nedenidir.",
+   "E": "Sol kalp hipoplazisi yapar."
   }
  },
  {
@@ -2226,22 +2172,22 @@
   "src": "Komite slaytı",
   "stem": "Hipoplastik sol kalbe ne yol açar?",
   "o": [
-   "Foramen ovalenin açık kalması",
-   "Duktus arteriozusun erken kapanması",
-   "Foramen ovalenin erken kapanması",
+   "Endokardiyal yastık defekti",
    "Trunkusun eşitsiz bölünmesi",
-   "Endokardiyal yastık defekti"
+   "Duktus arteriozusun erken kapanması",
+   "Foramen ovalenin açık kalması",
+   "Foramen ovalenin erken kapanması"
   ],
   "why": "Hipoblastik sol kalp. Foramen ovalenin erken kapanması yol açar.",
   "kod": "Sol kalp hipoplazisi: **foramen ovale erken kapanır**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Erken kapanma sorundur.",
-   "B": "Böyle bir neden verilmez.",
-   "D": "Fallot tetralojisi yapar.",
-   "E": "AV kanal açık kalır."
+   "A": "AV kanal açık kalır.",
+   "B": "Fallot tetralojisi yapar.",
+   "C": "Böyle bir neden verilmez.",
+   "D": "Erken kapanma sorundur."
   }
  },
  {
@@ -2253,21 +2199,21 @@
   "src": "Komite slaytı",
   "stem": "Persistan atriyoventriküler kanalın temelinde ne vardır?",
   "o": [
-   "Endokardiyal yastık defekti",
    "Trunkusun eşitsiz bölünmesi",
-   "Bulbar çıkıntı kaynaşmaması",
+   "Endokardiyal yastık defekti",
    "Septum sekundum yokluğu",
+   "Bulbar çıkıntı kaynaşmaması",
    "Sinüs venozus katılım kusuru"
   ],
   "why": "Persistan atrioventriküler kanal; Endokardial yastık defekti.",
   "kod": "Persistan AV kanal = **yastık defekti**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Fallot tetralojisi yapar.",
-   "C": "Membranöz VSD yapar.",
-   "D": "ASD ile ilişkilidir.",
+   "A": "Fallot tetralojisi yapar.",
+   "C": "ASD ile ilişkilidir.",
+   "D": "Membranöz VSD yapar.",
    "E": "Yüksek ASD nedenidir."
   }
  },
@@ -2280,22 +2226,22 @@
   "src": "Komite slaytı",
   "stem": "Triküspit atrezisine hangi bulgular eşlik eder?",
   "o": [
-   "Pulmoner stenoz, ata biner aort, VSD",
-   "Büyük foramen ovale, yüksek ASD",
    "Patent foramen ovale, ASD, sol ventrikül hipoplazisi",
-   "Geniş duktus arteriozus, sol hipoplazi",
-   "Patent foramen ovale, VSD, sağ hipoplazi, sol hipertrofi"
+   "Pulmoner stenoz, ata biner aort, VSD",
+   "Patent foramen ovale, VSD, sağ hipoplazi, sol hipertrofi",
+   "Büyük foramen ovale, yüksek ASD",
+   "Geniş duktus arteriozus, sol hipoplazi"
   ],
   "why": "Triküspit atrezisi; Patent foramen ovale,VSD, sağ ventrikül hipoplazisi,Sol ventrikül hipertrofisi",
   "kod": "Triküspit atrezisi: **PFO + VSD + sağ hipoplazi + sol hipertrofi**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Fallot tetralojisidir.",
-   "B": "Atriyal defekt tablosudur.",
-   "C": "Hipoplazi sağdadır.",
-   "D": "Aort kapak atrezisidir."
+   "A": "Hipoplazi sağdadır.",
+   "B": "Fallot tetralojisidir.",
+   "D": "Atriyal defekt tablosudur.",
+   "E": "Aort kapak atrezisidir."
   }
  },
  {
@@ -2307,22 +2253,22 @@
   "src": "Komite slaytı",
   "stem": "Aort kapak atrezisine hangi bulgular eşlik eder?",
   "o": [
-   "Endokardiyal yastık defekti ve ASD",
-   "Pulmoner stenoz ve sağ hipertrofi",
    "Sol kalp hipoplazisi ve geniş duktus arteriozus",
+   "Patent foramen ovale ve VSD",
    "Sağ kalp hipoplazisi ve dar duktus arteriozus",
-   "Patent foramen ovale ve VSD"
+   "Pulmoner stenoz ve sağ hipertrofi",
+   "Endokardiyal yastık defekti ve ASD"
   ],
   "why": "Aort kapak atrezisi; Sol kalp hipoplazisi ve geniş duktus arteriosus",
   "kod": "Aort kapak atrezisi: **sol hipoplazi + geniş duktus**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Persistan AV kanaldır.",
-   "B": "Fallot bileşenleridir.",
-   "D": "Hipoplazi soldadır.",
-   "E": "Triküspit atrezisinde görülür."
+   "B": "Triküspit atrezisinde görülür.",
+   "C": "Hipoplazi soldadır.",
+   "D": "Fallot bileşenleridir.",
+   "E": "Persistan AV kanaldır."
   }
  },
  {
@@ -2382,150 +2328,15 @@
  {
   "sec": "full",
   "deck": "k1_em_kalpgel",
-  "p": 34,
-  "hl": "Konus kordis her iki ventrikülün akım çıkış kanalını",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Konus kordisten hangi yapı gelişir?",
-  "o": [
-   "Aort ve pulmoner arterin kökleri",
-   "Her iki ventrikülün akım çıkış kanalı",
-   "Sol ventrikül",
-   "Ortak atrium",
-   "Sağ ventrikülün trabeküler kısmı"
-  ],
-  "why": "Konus kordis her iki ventrikülün akım çıkış kanalını",
-  "kod": "Ventrikül → sol V · Bulbus → sağ V trabeküler · **Konus → çıkış yolları** · Trunkus → aort/pulmoner kök.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
-  "x": {
-   "A": "Bu yapılar trunkus arteriosustan gelişir.",
-   "C": "Bu bölüm primitif ventrikülden gelişir.",
-   "D": "Bu yapı perikard dışındaki atrial kısımdan gelişir.",
-   "E": "Bu bölüm bulbus kordisten gelişir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 42,
-  "hl": "Sol umblikal venin proksimali ve vitellin ven 5.haftada oblitere olur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sol umbilikal venin proksimali ve vitellin ven kaçıncı haftada oblitere olur?",
-  "o": [
-   "8-10. haftalarda",
-   "20. haftada",
-   "7. haftada",
-   "5. haftada",
-   "4. haftada"
-  ],
-  "why": "Sol umblikal venin proksimali ve vitellin ven 5.haftada oblitere olur.",
-  "kod": "5. hafta: sol umbilikal ven proksimali + vitellin ven oblitere.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
-  "x": {
-   "A": "Bu dönemde sol ortak kardinal ven oblitere olur.",
-   "B": "Bu hafta kapak gelişiminin ileri dönemidir.",
-   "C": "Bu hafta interventriküler foramenin kapandığı dönemdir.",
-   "E": "Bu dönemde septum primum büyümeye başlar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 50,
-  "hl": "Krista terminalis orijinal atriumla sinüs venarumu ayırır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Krista terminalis hangi iki yapıyı birbirinden ayırır?",
-  "o": [
-   "Orijinal atriumu ve sinus venarumu",
-   "Sağ ve sol atriumu",
-   "Sağ ve sol ventrikülü",
-   "Atrium ve ventrikülü",
-   "Koroner sinüs ile VCİ ağzını"
-  ],
-  "why": "Krista terminalis orijinal atriumla sinüs venarumu ayırır.",
-  "kod": "Krista terminalis: orijinal atrium | sinus venarum sınırı.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
-  "x": {
-   "B": "Bu ayrımı atrial septum yapar.",
-   "C": "Bu ayrımı interventriküler septum yapar.",
-   "D": "Bu ayrımı atriyoventriküler kanal yapıları sağlar.",
-   "E": "Bu ağızların kapakları sağ venöz kapaktan gelişir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 56,
-  "hl": "Ana septalar 27-37.günlerde oluşur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalpte ana septalar hangi günler arasında oluşur?",
-  "o": [
-   "15-20. günlerde",
-   "40-50. günlerde",
-   "20-25. günlerde",
-   "27-37. günlerde",
-   "50-60. günlerde"
-  ],
-  "why": "Ana septalar 27-37.günlerde oluşur.",
-  "kod": "Ana septalar **27-37. gün**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
-  "x": {
-   "A": "Bu dönemde kalp tüpleri henüz oluşmaktadır.",
-   "B": "Slaytta ana septa dönemi 27-37. günlerdir.",
-   "C": "Bu dönemde kalp tüpü bükülmeye başlar.",
-   "E": "Bu dönemde septum oluşumu tamamlanmıştır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 56,
-  "hl": "Endokardial yastıklar bu şekilde atrioventriküler ve konotrunkal bölgede gelişir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Endokardiyal yastıklar hangi bölgelerde gelişir ve hangi yapıları oluşturur?",
-  "o": [
-   "Atrial septumun müsküler kısmını oluşturur",
-   "Atriyoventriküler ve konotrunkal bölgede gelişir; atrial ve ventriküler septumların membranöz kısımlarını oluşturur",
-   "Yalnız ventrikül tabanında gelişir",
-   "Perikardı oluşturur",
-   "Yalnız sinüs venosusta gelişir"
-  ],
-  "why": "Endokardial yastıklar bu şekilde atrioventriküler ve konotrunkal bölgede gelişir. Atrial ve",
-  "kod": "Endokardiyal yastık: AV + konotrunkal bölge → **membranöz septumlar**, AV/aortik/pulmoner kanal.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
-  "x": {
-   "A": "Yastıklar membranöz kısımları oluşturur.",
-   "C": "Ventrikül tabanında müsküler İV septum oluşur.",
-   "D": "Perikard gelişimi farklı bir süreçtir.",
-   "E": "Bu bölgeden epikardiyum hücreleri göçer."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
   "p": 64,
   "hl": "Septum primumla endokardial yastıkçıklar arasındaki açıklığa osteum primum denir.",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Septum primum ile endokardiyal yastıkçıklar arasındaki açıklığın adı nedir?",
   "o": [
+   "Foramen ovale",
    "Sinus venarum",
    "Ostium sekundum",
-   "Foramen ovale",
    "Foramen interventrikülare",
    "Ostium primum"
   ],
@@ -2535,172 +2346,10 @@
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
   "a": "E",
   "x": {
-   "A": "Bu yapı sağ atrium duvarının bir bölümüdür.",
-   "B": "Bu açıklık septum primumun kranial kısmındaki perforasyonlarla oluşur.",
-   "C": "Bu açıklık ostium sekundumun açıkta kalan kısmıdır.",
+   "A": "Bu açıklık ostium sekundumun açıkta kalan kısmıdır.",
+   "B": "Bu yapı sağ atrium duvarının bir bölümüdür.",
+   "C": "Bu açıklık septum primumun kranial kısmındaki perforasyonlarla oluşur.",
    "D": "Bu açıklık ventriküller arasındadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 69,
-  "hl": "Osteum primum kapanmadan septum primumun kranial kısmında perforasyonlar olur ve osteum sekundum oluşur. 32.gün",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ostium sekundum nasıl ve kaçıncı günde oluşur?",
-  "o": [
-   "İnterventriküler foramenin kapanmasıyla",
-   "Septum sekundumun kaudal kısmının erimesiyle",
-   "Septum primumun kranial kısmındaki perforasyonlarla, 32. günde",
-   "Sağ venöz kapağın kaybolmasıyla",
-   "Endokardiyal yastıkların kaynaşmasıyla"
-  ],
-  "why": "Osteum primum kapanmadan septum primumun kranial kısmında perforasyonlar olur ve osteum",
-  "kod": "Ostium sekundum: septum primum kranial perforasyonları, **32. gün**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
-  "x": {
-   "A": "Bu olay ventriküller arasındadır.",
-   "B": "Perforasyonlar septum primumda oluşur.",
-   "D": "Bu olay sinüs venosus bölgesindedir.",
-   "E": "Yastıkların kaynaşması ostium primumu kapatır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 71,
-  "hl": "Kranialde septum primumun sağında septum sekundum olusur, sol venöz kapak ve septum spirumla birleşir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Septum sekundum nerede oluşur ve hangi yapılarla birleşir?",
-  "o": [
-   "Krista terminalisle birleşir",
-   "Septum primumun sağında oluşur; sol venöz kapak ve septum spuriumla birleşir",
-   "Endokardiyal yastıklarla birleşerek ostium primumu kapatır",
-   "Septum primumun solunda oluşur",
-   "İnterventriküler septumla birleşir"
-  ],
-  "why": "Kranialde septum primumun sağında septum sekundum olusur, sol venöz kapak ve septum",
-  "kod": "Septum sekundum: primumun **sağında**, sol venöz kapak + septum spurium ile birleşir.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
-  "x": {
-   "A": "Krista terminalis sinus venarum sınırıdır.",
-   "C": "Bu olay septum primumun kaudal kısmına aittir.",
-   "D": "Septum sekundum sağda oluşur.",
-   "E": "Bu septum ventrikülleri ayırır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 73,
-  "hl": "Septum primumun alt kısmı foramen ovale kapağını oluşturur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Foramen ovale kapağını hangi yapı oluşturur?",
-  "o": [
-   "Endokardiyal yastıklar",
-   "Sağ venöz kapak",
-   "Septum sekundumun alt kısmı",
-   "Septum primumun alt kısmı",
-   "Krista terminalis"
-  ],
-  "why": "Septum primumun alt kısmı foramen ovale kapağını oluşturur.",
-  "kod": "Foramen ovale kapağı = **septum primumun alt kısmı**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
-  "x": {
-   "A": "Bu yapılar membranöz septumları oluşturur.",
-   "B": "Bu kapaktan VCİ ve koroner sinüs kapağı gelişir.",
-   "C": "Septum sekundum foramen ovalenin kenarını oluşturur.",
-   "E": "Bu yapı sinus venarum sınırıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 79,
-  "hl": "Primordial interventriküler septum ventrikül tabanında müsküler bir çıkıntı olarak oluşur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Primordiyal interventriküler septum nerede ve hangi yapıda oluşur?",
-  "o": [
-   "Endokardiyal yastıklardan membranöz olarak",
-   "Sinüs venosusun duvarında",
-   "Ortak atriumun tavanında krista şeklinde",
-   "Bulbus kordisin içinde spiral olarak",
-   "Ventrikül tabanında müsküler bir çıkıntı olarak"
-  ],
-  "why": "Primordial interventriküler septum ventrikül tabanında müsküler bir çıkıntı olarak oluşur.",
-  "kod": "İV septum müsküler kısmı: ventrikül tabanında çıkıntı.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
-  "x": {
-   "A": "Membranöz kısım daha sonra oluşur.",
-   "B": "Bu bölgeden iletim sistemi hücreleri gelişir.",
-   "C": "Bu tanım septum primuma aittir.",
-   "D": "Bu tanım aortikopulmoner septuma yakındır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 87,
-  "hl": "Foramen interventrikülareyi küçülten subendokardial dokunun proliferasyonu",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "6. haftada foramen interventrikülareyi küçülten nedir?",
-  "o": [
-   "Endokardiyal yastıkların erimesi",
-   "Koroner sinüsün oluşması",
-   "Subendokardiyal dokunun proliferasyonu",
-   "Septum primumun perforasyonu",
-   "Sağ venöz kapağın kaybolması"
-  ],
-  "why": "Foramen interventrikülareyi küçülten subendokardial dokunun proliferasyonu",
-  "kod": "6. hafta: **subendokardiyal proliferasyon** → İV foramen küçülür.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
-  "x": {
-   "A": "Yastıklar birleşerek kapanmaya katkıda bulunur.",
-   "B": "Bu yapı sol sinüs boynuzundan gelişir.",
-   "D": "Bu olay atrial septumda ostium sekundumu oluşturur.",
-   "E": "Bu olay sinüs venosus bölgesindedir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 93,
-  "hl": "Pacemaker sol kalp tüpünün kaudalinde oluşur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalbin iletim sisteminde pacemaker ilk olarak nerede oluşur?",
-  "o": [
-   "Sol kalp tüpünün kaudalinde",
-   "Endokardiyal yastıklarda",
-   "Trunkus arteriosusta",
-   "Sağ kalp tüpünün kranialinde",
-   "Bulbus kordis içinde"
-  ],
-  "why": "Pacemaker sol kalp tüpünün kaudalinde oluşur.",
-  "kod": "Pacemaker ilk yer: **sol kalp tüpü kaudali**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
-  "x": {
-   "B": "Bu yapılar septum ve kapak gelişimine katılır.",
-   "C": "Bu bölüm aort ve pulmoner kökleri yapar.",
-   "D": "Slaytta yer sol kalp tüpünün kaudalidir.",
-   "E": "Bu bölümden sağ ventrikülün trabeküler kısmı gelişir."
   }
  },
  {
@@ -2712,22 +2361,22 @@
   "src": "Komite slaytı",
   "stem": "En sık görülen konjenital kalp malformasyonu hangisidir?",
   "o": [
-   "Fallot tetralojisi",
    "Triküspit atrezisi",
+   "Fallot tetralojisi",
+   "Ventriküler septal defekt",
    "Atrial septal defekt",
-   "Ektopia kordis",
-   "Ventriküler septal defekt"
+   "Ektopia kordis"
   ],
   "why": "VSD; 12/10 000 En sık görülen konjenital kalp malformasyonudur.",
   "kod": "**VSD en sık** (12/10.000), erkeklerde daha sık.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu anomali dört bileşenli bir tablodur.",
-   "B": "Bu anomali slaytta ayrı bir başlıkta verilmiştir.",
-   "C": "Slaytta en sık görülen VSDdir.",
-   "D": "Bu anomali sternum yarığıyla birliktedir."
+   "A": "Bu anomali slaytta ayrı bir başlıkta verilmiştir.",
+   "B": "Bu anomali dört bileşenli bir tablodur.",
+   "D": "Slaytta en sık görülen VSD'dir.",
+   "E": "Bu anomali sternum yarığıyla birliktedir."
   }
  },
  {
@@ -2739,211 +2388,22 @@
   "src": "Komite slaytı",
   "stem": "Fallot tetralojisinin bileşenleri arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "Pulmoner stenoz",
-   "Aortun ata biner pozisyonu",
+   "Sağ ventrikül hipertrofisi",
    "Atrial septal defekt",
    "Ventriküler septal defekt",
-   "Sağ ventrikül hipertrofisi"
+   "Pulmoner stenoz",
+   "Aortun ata biner pozisyonu"
   ],
   "why": "Fallot tetrolojisi  VSD  Aortun ata biner pozisyonu  Sağ ventrikül hipertrofisi",
   "kod": "Fallot: **VSD + ata biner aort + sağ V hipertrofisi + pulmoner stenoz**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
-  "x": {
-   "A": "Bu bulgu da tetralojide bulunur.",
-   "B": "Bu bulgu tetralojide yer alır.",
-   "D": "Bu bileşen tetralojinin parçasıdır.",
-   "E": "Bu bulgu tetralojinin bileşenidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 117,
-  "hl": "Hipoblastik sol kalp  Foramen ovalenin erken kapanması yol açar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Hipoplastik sol kalbe hangi durum yol açar?",
-  "o": [
-   "İnterventriküler foramenin kapanmaması",
-   "Foramen ovalenin erken kapanması",
-   "Foramen ovalenin açık kalması",
-   "Trunkus arteriosusun eşit bölünmesi",
-   "Endokardiyal yastık defekti"
-  ],
-  "why": "Hipoblastik sol kalp  Foramen ovalenin erken kapanması yol açar.",
-  "kod": "Hipoplastik sol kalp ← **foramen ovale erken kapanması**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
   "a": "B",
   "x": {
-   "A": "Bu durum VSDye yol açar.",
-   "C": "Bu durum patent foramen ovaledir.",
-   "D": "Eşitsiz bölünme darlığa yol açar.",
-   "E": "Bu defekt persistan atriyoventriküler kanala yol açar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 118,
-  "hl": "Triküspit atrezisi; Patent foramen ovale,VSD, sağ ventrikül hipoplazisi,Sol ventrikül hipertrofisi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Triküspit atrezisine eşlik eden bulgular hangileridir?",
-  "o": [
-   "Pulmoner stenoz ve ata biner aort",
-   "Yalnız geniş duktus arteriosus",
-   "Patent foramen ovale, VSD, sol ventrikül hipoplazisi, sağ ventrikül hipertrofisi",
-   "Patent foramen ovale, VSD, sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi",
-   "Endokardiyal yastık defekti"
-  ],
-  "why": "Triküspit atrezisi; Patent foramen ovale,VSD, sağ ventrikül hipoplazisi,Sol ventrikül hipertrofisi",
-  "kod": "Triküspit atrezisi: PFO + VSD + **sağ V hipoplazisi** + sol V hipertrofisi.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
-  "x": {
-   "A": "Bu bulgular Fallot tetralojisindedir.",
-   "B": "Bu bulgu aort kapak atrezisinde verilmiştir.",
-   "C": "Hipoplazi ve hipertrofi yer değiştirmiş.",
-   "E": "Bu defekt persistan atriyoventriküler kanala aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 118,
-  "hl": "Aort kapak atrezisi; Sol kalp hipoplazisi ve geniş duktus arteriosus",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aort kapak atrezisinde hangi bulgular görülür?",
-  "o": [
-   "Sol kalp hipoplazisi ve geniş duktus arteriosus",
-   "Sağ kalp hipoplazisi ve dar duktus arteriosus",
-   "Endokardiyal yastık defekti",
-   "Yalnız pulmoner stenoz",
-   "Patent foramen ovale ve sağ ventrikül hipoplazisi"
-  ],
-  "why": "Aort kapak atrezisi; Sol kalp hipoplazisi ve geniş duktus arteriosus",
-  "kod": "Aort kapak atrezisi: **sol kalp hipoplazisi + geniş duktus**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
-  "x": {
-   "B": "Bulgular ters verilmiştir.",
-   "C": "Bu defekt persistan AV kanala yol açar.",
-   "D": "Bu bulgu trunkusun eşitsiz bölünmesiyle ilişkilidir.",
-   "E": "Bu bulgular triküspit atrezisine aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 118,
-  "hl": "Persistan atrioventriküler kanal; Endokardial yastık defekti.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Persistan atriyoventriküler kanalın temelinde hangi defekt vardır?",
-  "o": [
-   "Sağ venöz kapağın kaybolması",
-   "Aortikopulmoner septumun eşitsiz bölünmesi",
-   "Septum sekundum defekti",
-   "Foramen ovalenin erken kapanması",
-   "Endokardiyal yastık defekti"
-  ],
-  "why": "Persistan atrioventriküler kanal; Endokardial yastık defekti.",
-  "kod": "Persistan AV kanal = **endokardiyal yastık defekti**.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "E",
-  "x": {
-   "A": "Bu olay normal gelişimin bir parçasıdır.",
-   "B": "Bu durum semilunar kapak darlıklarına yol açar.",
-   "C": "Bu defekt atrial septumun farklı bir bölümünü ilgilendirir.",
-   "D": "Bu durum hipoplastik sol kalbe yol açar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 105,
-  "hl": "F-Yüksek ASD-sinus venosusun anormal katılımı",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "ASD tiplerinden \"yüksek ASD\" hangi mekanizmayla oluşur?",
-  "o": [
-   "Kısa flap rezorpsiyonuyla",
-   "Büyük foramen ovale nedeniyle",
-   "Sinüs venosusun anormal katılımıyla",
-   "Endokardiyal yastık defektiyle",
-   "Septum primumun anormal lokalizasyonda rezorpsiyonuyla"
-  ],
-  "why": "F-Yüksek ASD-sinus venosusun anormal katılımı",
-  "kod": "Yüksek ASD = sinüs venosusun anormal katılımı.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
-  "x": {
-   "A": "Bu mekanizma ayrı bir tip olarak verilmiştir.",
-   "B": "Bu da ayrı bir ASD tipidir.",
-   "D": "Bu mekanizma ayrı bir tip olarak sayılmıştır.",
-   "E": "Bu mekanizma başka bir ASD tipidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 103,
-  "hl": "Ektopik cordis  Sternum yarığı",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ektopia kordise hangi bulgu eşlik eder?",
-  "o": [
-   "Sternum yarığı",
-   "Sağ ventrikül hipoplazisi",
-   "Pulmoner stenoz",
-   "Endokardiyal yastık defekti",
-   "Geniş duktus arteriosus"
-  ],
-  "why": "Ektopik cordis  Sternum yarığı",
-  "kod": "Ektopia kordis: sternum yarığı + bilateral dudak yarığı.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "A",
-  "x": {
-   "B": "Bu bulgu triküspit atrezisindedir.",
-   "C": "Bu bulgu Fallot tetralojisindedir.",
-   "D": "Bu defekt persistan AV kanala yol açar.",
-   "E": "Bu bulgu aort kapak atrezisinde verilmiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_em_kalpgel",
-  "p": 26,
-  "hl": "Sinus venosus bölgesinden mezotel hücreleri kalbin üzerine göçerek epikardiyumu oluştururlar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Epikardiyumu oluşturan hücreler nereden göç eder?",
-  "o": [
-   "Nöral kristadan",
-   "Splanknik mezodermin kalınlaşmasından",
-   "Endokardiyal yastıklardan",
-   "Sinüs venosus bölgesinden göçen mezotel hücrelerinden",
-   "Dorsal aortadan"
-  ],
-  "why": "Sinus venosus bölgesinden mezotel hücreleri kalbin üzerine göçerek epikardiyumu oluştururlar.",
-  "kod": "Epikardiyum ← sinüs venosus **mezoteli**; miyokardiyum ← splanknik mezoderm.",
-  "bolum": "Konjenital anomaliler",
-  "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "D",
-  "x": {
-   "A": "Slaytta epikardiyum kaynağı sinüs venosus mezotelidir.",
-   "B": "Bu kalınlaşma miyokardiyumu oluşturur.",
-   "C": "Bu yapılar septum ve kapak gelişimine katılır.",
-   "E": "Bu damar kalp tüpleriyle ağızlanır."
+   "A": "Bu bulgu tetralojinin bileşenidir.",
+   "C": "Bu bileşen tetralojinin parçasıdır.",
+   "D": "Bu bulgu da tetralojide bulunur.",
+   "E": "Bu bulgu tetralojide yer alır."
   }
  },
  {
@@ -2955,22 +2415,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp tüpünün mezokardiyumu için doğru olan hangisidir?",
   "o": [
-   "Hiçbiri oluşmaz",
-   "Dorsal mezokardiyum oluşur, ventral mezokardiyum hiçbir zaman oluşmaz",
-   "Ventral mezokardiyum oluşur, dorsal oluşmaz",
    "Her ikisi de oluşur ve kalıcıdır",
-   "Dorsal mezokardiyum doğuma kadar kalır"
+   "Dorsal mezokardiyum doğuma kadar kalır",
+   "Ventral mezokardiyum oluşur, dorsal oluşmaz",
+   "Dorsal oluşur, ventral hiç oluşmaz",
+   "Hiçbiri oluşmaz"
   ],
   "why": "Ventral mezokardiyum hiçbir zaman oluşmaz.",
   "kod": "Dorsal mezokardiyum var (sonra kaybolur), **ventral hiç oluşmaz**.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Dorsal mezokardiyum başlangıçta vardır.",
+   "A": "Dorsal mezokardiyum sonradan kaybolur.",
+   "B": "Gelişimin ilerleyen döneminde ortadan kalkar.",
    "C": "Slaytta oluşmayan ventral mezokardiyumdur.",
-   "D": "Dorsal mezokardiyum sonradan kaybolur.",
-   "E": "Gelişimin ilerleyen döneminde ortadan kalkar."
+   "E": "Dorsal mezokardiyum başlangıçta vardır."
   }
  },
  {
@@ -2982,22 +2442,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp tüpü kaçıncı günde bükülmeye başlar ve sefalik kısım hangi yöne gider?",
   "o": [
+   "23. günde; sefalik kısım ventrokaudal ve sağa doğru",
    "23. günde; sefalik kısım dorsokranial ve sola doğru",
    "18. günde; sefalik kısım sola doğru",
-   "23. günde; sefalik kısım ventrokaudal ve sağa doğru",
-   "35. günde; sefalik kısım yukarı doğru",
-   "30. günde; sefalik kısım sağa doğru"
+   "30. günde; sefalik kısım sağa doğru",
+   "35. günde; sefalik kısım yukarı doğru"
   ],
   "why": "Kalp tüpü 23.günde bükülmeye başlar. Sefalik kısım ventrokaudal ve sağa doğru,",
   "kod": "**23. gün** bükülme: sefalik → ventrokaudal/sağ, kaudal → dorsokranial/sol.",
   "bolum": "Konjenital anomaliler",
   "akilda": "Anomaliler|**Ektopik kordis**: sternum yarığı, bilateral dudak yarığı; neonatal dönemde kalp yetmezliği, enfeksiyon, hipoksemiyle ölüm · **ASD**: **6.4/10.000, K/E = 2/1**; nedenleri: septum primumun anormal yerde rezorpsiyonu, kısa flap rezorpsiyonu, büyük foramen ovale, endokardiyal yastık defekti, **yüksek ASD (sinüs venozusun anormal katılımı)** · **VSD**: **12/10.000, en sık konjenital kalp malformasyonu**, **erkeklerde sık** · **Fallot tetralojisi**: **VSD, aortun ata biner pozisyonu, sağ ventrikül hipertrofisi, pulmoner stenoz**; **trunkusun eşitsiz bölünmesi** · **Hipoplastik sol kalp**: **foramen ovalenin erken kapanması** · **Triküspit atrezisi**: patent foramen ovale, VSD, **sağ ventrikül hipoplazisi, sol ventrikül hipertrofisi** · **Aort kapak atrezisi**: sol kalp hipoplazisi, geniş duktus arteriozus · **Persistan AV kanal: endokardiyal yastık defekti**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu yön kaudal (atrial) kısma aittir.",
-   "B": "Slaytta gün ve yön farklıdır.",
-   "D": "Bu gün septum sekundumun oluştuğu dönemdir.",
-   "E": "Bükülme 23. günde başlar."
+   "B": "Bu yön kaudal (atrial) kısma aittir.",
+   "C": "Slaytta gün ve yön farklıdır.",
+   "D": "Bükülme 23. günde başlar.",
+   "E": "Bu gün septum sekundumun oluştuğu dönemdir."
   }
  }
 ]
