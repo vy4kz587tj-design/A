@@ -1999,5 +1999,113 @@
    "C": "Alıcının plazması majör testte kullanılır.",
    "E": "Cross-match testinde karşılaştırılan hücre bu değildir."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kangrup",
+  "p": 10,
+  "hl": "IgG yapısındaki antikorlar plasentayı GEÇER!",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İmmün antikorlar (IgG) nasıl gelişir ve hangi özelliği taşır?",
+  "o": [
+   "Fetal-maternal kanama veya kan transfüzyonu (immünizasyon) sonucu gelişir ve plasentayı geçer",
+   "Doğal olarak plazmada bulunur",
+   "Yalnız fetüste yapılır",
+   "Plasentayı geçmez",
+   "Yalnız ABO uygunsuz transfüzyonda oluşur"
+  ],
+  "why": "İmmün Antikorlar (IgG): Fetal-maternal kanama veya kan transfüzyonu (immünizasyon) sonucu gelişen",
+  "kod": "İmmün anti-A/anti-B = **IgG**, immünizasyonla oluşur, **plasentayı geçer**.",
+  "bolum": "Transfüzyon reaksiyonları ve uyum",
+  "akilda": "Cross-match|**Majör**: **alıcının plazması** + **vericinin eritrositi** · **Minör**: vericinin plazması + alıcının eritrositi · Transfüzyondan önce **mutlaka**",
+  "a": "A",
+  "x": {
+   "B": "Doğal antikorlar IgM yapısındadır, immün antikorlar immünizasyonla gelişir.",
+   "C": "Antikorlar annede gelişir.",
+   "D": "IgG yapısındaki antikorlar plasentayı geçer.",
+   "E": "Fetal-maternal kanama da neden olur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kangrup",
+  "p": 11,
+  "hl": "Plazmada asla kendi antijenine karşı antikor oluşmaz.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Aglütininler nedir ve plazmada hangi antikor bulunmaz?",
+  "o": [
+   "Aglütininler doğumdan sonra hiç oluşmaz",
+   "Plazmada kendi antijenine karşı antikor bulunur",
+   "Eritrosit yüzeyindeki antijenlere aglütinin denir",
+   "ABO antijenlerine karşı plazmada doğal olarak oluşan antikorlardır; plazmada asla kendi antijenine karşı antikor oluşmaz",
+   "Aglütininler yalnız transfüzyonla kazanılır"
+  ],
+  "why": "ABO kan grubu antijenlerine karşı plazmada doğal olarak oluşan antikorlara aglütinin",
+  "kod": "Aglütinin = ABO antijenlerine karşı doğal antikor; **kendi antijenine karşı antikor yok**.",
+  "bolum": "Transfüzyon reaksiyonları ve uyum",
+  "akilda": "Cross-match|**Majör**: **alıcının plazması** + **vericinin eritrositi** · **Minör**: vericinin plazması + alıcının eritrositi · Transfüzyondan önce **mutlaka**",
+  "a": "D",
+  "x": {
+   "A": "Aglütininler doğal olarak oluşur.",
+   "B": "Kendi antijenine karşı antikor oluşmaz.",
+   "C": "Antijenlere aglütinojen, antikorlara aglütinin denir.",
+   "E": "Doğal aglütininler kendiliğinden oluşur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kangrup",
+  "p": 21,
+  "hl": "Uygunsuz kan transfüzyonlarında genellikle vericinin eritrositlerinin aglütinasyonu ile karakterize transfüzyon reaksiyonu gözlenir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Uygunsuz transfüzyonda reaksiyon hangi mekanizmayla gelişir?",
+  "o": [
+   "Genellikle vericinin eritrositleri aglütine olur; anti-A ve anti-B aglütininleri A veya B aglütinojen içeren eritrositlere bağlanarak aglütinasyon ve hemolize yol açar",
+   "Yalnız Rh antijenleri sorumludur",
+   "Alıcının eritrositleri aglütine olur",
+   "Reaksiyon aglütinasyon olmadan gelişir",
+   "Aglütininler plazma proteinlerine bağlanır"
+  ],
+  "why": "Uygunsuz kan transfüzyonlarında genellikle vericinin eritrositlerinin aglütinasyonu ile karakterize transfüzyon reaksiyonu gözlenir.",
+  "kod": "Uygunsuz transfüzyon: **vericinin eritrositleri** aglütine olur → hemoliz.",
+  "bolum": "Transfüzyon reaksiyonları ve uyum",
+  "akilda": "Cross-match|**Majör**: **alıcının plazması** + **vericinin eritrositi** · **Minör**: vericinin plazması + alıcının eritrositi · Transfüzyondan önce **mutlaka**",
+  "a": "A",
+  "x": {
+   "B": "Slaytta anti-A ve anti-B aglütininleri anlatılmıştır.",
+   "C": "Genellikle vericinin eritrositleri aglütine olur.",
+   "D": "Reaksiyon aglütinasyon ve hemolizle karakterizedir.",
+   "E": "Aglütininler eritrosit yüzey antijenlerine bağlanır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kangrup",
+  "p": 23,
+  "hl": "Bu durum akut böbrek yetmezliği, Yaygın damar içi pıhtılaşma (DİK) ve Anafilaktik şok gibi ölümcül tablolara yol açabilir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Yanlış ABO transfüzyonunda hangi tablo gelişir?",
+  "o": [
+   "Yalnız hafif ateşle seyreder",
+   "Böbrek etkilenmez",
+   "Kompleman sistemi devreye girmez",
+   "Yıkım yavaş ve ekstravasküler olur",
+   "Plazmadaki doğal antikorlar verilen eritrositleri kompleman aracılı hızla yıkar (intravasküler hemoliz); akut böbrek yetmezliği, DİK ve anafilaktik şok gelişebilir"
+  ],
+  "why": "Yanlış ABO transfüzyonunda plazmadaki doğal antikorlar verilen eritrositleri hızla kompleman aracılı yıkıma",
+  "kod": "Yanlış ABO: kompleman aracılı **intravasküler hemoliz** → akut böbrek yetmezliği, DİK, anafilaktik şok.",
+  "bolum": "Transfüzyon reaksiyonları ve uyum",
+  "akilda": "Cross-match|**Majör**: **alıcının plazması** + **vericinin eritrositi** · **Minör**: vericinin plazması + alıcının eritrositi · Transfüzyondan önce **mutlaka**",
+  "a": "E",
+  "x": {
+   "A": "Tablo ölümcül olabilir.",
+   "B": "Akut böbrek yetmezliği gelişebilir.",
+   "C": "Yıkım kompleman aracılıdır.",
+   "D": "Yıkım hızlı ve intravasküler hemoliz şeklindedir."
+  }
  }
 ]
