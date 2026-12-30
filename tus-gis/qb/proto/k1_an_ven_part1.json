@@ -5861,55 +5861,28 @@
  {
   "sec": "full",
   "deck": "k1_an_ven",
-  "p": 26,
-  "hl": "V.facialis yüzün yüzeyel yapılarının venöz kanını toplar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "V. facialis hangi bölgelerin venöz kanını toplar ve nereye açılır?",
-  "o": [
-   "V. subclaviaya açılır",
-   "Yalnız alnın venöz kanını toplar",
-   "Yanakların, dudakların, göz kapaklarının, burun kökünün ve alnın venöz kanını toplar, v. jugularis internaya açılır",
-   "V. jugularis externaya açılır",
-   "Kafa içi yapıların kanını toplar"
-  ],
-  "why": "V.facialis yüzün yüzeyel yapılarının venöz kanını toplar. Yanakların, dudakların, göz kapaklarının, burun",
-  "kod": "V. facialis: yüz yüzeyel yapıları (yanak, dudak, göz kapağı, burun kökü, alın) → **v. jugularis interna**.",
-  "bolum": "Venler: genel ve baş-boyun (ek)",
-  "akilda": "Ven sistemleri|1. Pulmoner venler (4 adet, kapakçıksız) · 2. Sistemik venler (VCS + VCİ + kardiyak) · 3. Portal venler (v. portae hepatis)",
-  "a": "C",
-  "x": {
-   "A": "Açıldığı yer v. jugularis internadır.",
-   "B": "Yanak, dudak, göz kapağı ve burun kökü de dahildir.",
-   "D": "V. facialis v. jugularis internaya açılır.",
-   "E": "V. facialis yüzün yüzeyel yapılarının kanını toplar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_ven",
   "p": 50,
   "hl": "v. jugularis anterior Boyunda yüzeyel fasya içerisinde aşağı doğru uzanır.",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "V. jugularis anterior nerede seyreder?",
   "o": [
-   "Derin fasya altında seyreder",
-   "Kafa içinde seyreder",
-   "Toraks duvarında seyreder",
    "Yukarı doğru uzanır",
-   "Boyunda yüzeyel fasya içerisinde aşağı doğru uzanır"
+   "Kafa içinde seyreder",
+   "Boyunda yüzeyel fasya içerisinde aşağı doğru uzanır",
+   "Derin fasya altında seyreder",
+   "Toraks duvarında seyreder"
   ],
   "why": "v. jugularis anterior Boyunda yüzeyel fasya içerisinde aşağı doğru uzanır.",
   "kod": "V. jugularis anterior: boyunda **yüzeyel fasya** içinde aşağı doğru.",
   "bolum": "Venler: genel ve baş-boyun (ek)",
   "akilda": "Ven sistemleri|1. Pulmoner venler (4 adet, kapakçıksız) · 2. Sistemik venler (VCS + VCİ + kardiyak) · 3. Portal venler (v. portae hepatis)",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Yüzeyel fasya içerisinde uzanır.",
+   "A": "Aşağı doğru uzanır.",
    "B": "Boyunda yüzeyel olarak seyreder.",
-   "C": "Seyri boyundadır.",
-   "D": "Aşağı doğru uzanır."
+   "D": "Yüzeyel fasya içerisinde uzanır.",
+   "E": "Seyri boyundadır."
   }
  },
  {
@@ -5921,22 +5894,22 @@
   "src": "Komite slaytı",
   "stem": "Vv. lumbales ile v. lumbalis ascendens arasındaki anastomozlar hangi venlere açılır?",
   "o": [
+   "Sağda v. hemiazygosa, solda v. azygosa açılır",
    "Her iki tarafta da v. azygosa açılır",
-   "V. lumbalis ascendens sağda v. azygosa, solda v. hemiazygosa açılır",
-   "V. portae hepatise açılır",
    "Doğrudan v. cava superiora açılır",
-   "Sağda v. hemiazygosa, solda v. azygosa açılır"
+   "V. portae hepatise açılır",
+   "V. lumbalis ascendens sağda v. azygosa, solda v. hemiazygosa açılır"
   ],
   "why": "•V.lumbalis (VCI’un dalları) ile v.lumbalis ascendes (sağdaki v.azygos’a ve soldaki v.hemiazygos’a açılır) arasında",
   "kod": "Vv. lumbales ↔ v. lumbalis ascendens: sağda **v. azygos**, solda **v. hemiazygos**.",
   "bolum": "Venler: genel ve baş-boyun (ek)",
   "akilda": "Ven sistemleri|1. Pulmoner venler (4 adet, kapakçıksız) · 2. Sistemik venler (VCS + VCİ + kardiyak) · 3. Portal venler (v. portae hepatis)",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Solda v. hemiazygosa açılır.",
-   "C": "Bu anastomozlar kaval sistemdedir.",
-   "D": "Açılma azygos sistemi üzerindendir.",
-   "E": "Sağda azygos, solda hemiazygos şeklindedir."
+   "A": "Sağda azygos, solda hemiazygos şeklindedir.",
+   "B": "Solda v. hemiazygosa açılır.",
+   "C": "Açılma azygos sistemi üzerindendir.",
+   "D": "Bu anastomozlar kaval sistemdedir."
   }
  }
 ]

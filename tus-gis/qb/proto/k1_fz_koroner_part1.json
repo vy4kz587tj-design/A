@@ -1325,244 +1325,28 @@
  {
   "sec": "full",
   "deck": "k1_fz_koroner",
-  "p": 5,
-  "hl": "Küçük arterler ise endokardiyal yüzeye doğru penetre olurlar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner damarların miyokard içindeki seyri nasıldır?",
-  "o": [
-   "Büyük dallar endokardiyal yüzde seyreder",
-   "Büyük dallar epikardiyal yüzde seyreder, küçük arterler endokardiyal yüzeye doğru penetre olur",
-   "Küçük arterler epikard dışına çıkar",
-   "Kapillerler kalp kası liflerine dik uzanır",
-   "Kapiller sayısı atriyumlarda daha fazladır"
-  ],
-  "why": "Küçük arterler ise endokardiyal yüzeye doğru penetre olurlar.",
-  "kod": "Büyük dallar epikardiyal · küçük arterler endokarda penetre · kapiller liflere paralel, ventrikülde daha çok.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "B",
-  "x": {
-   "A": "Büyük dallar epikardiyal yüzdedir.",
-   "C": "Küçük arterler içe doğru penetre olur.",
-   "D": "Kapillerler liflere paraleldir.",
-   "E": "Kapiller sayısı ventriküllerde daha fazladır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 6,
-  "hl": "Arteriyosinüzoidal damarlar  Arteriyoluminal damarlar  Thebesian",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner venöz dönüş için doğru olan hangisidir?",
-  "o": [
-   "Koroner venöz kanın tamamı sol atriyuma dökülür",
-   "Kalp boşluklarına açılan damar yoktur",
-   "Sol ventrikülün koroner venöz kanının çoğu sağ atriyuma dökülür; ayrıca kalp boşluklarına doğrudan açılan arteriyosinüzoidal, arteriyolüminal ve Thebesian damarlar vardır",
-   "Koroner kapillerler doğrudan aortaya açılır",
-   "Thebesian venleri aortaya açılır"
-  ],
-  "why": "Kan, kroner kapillerlerden venüllere, oradanda venlere dökülür.",
-  "kod": "Koroner venöz kan → çoğu sağ atriyum; ayrıca arteriyosinüzoidal, arteriyolüminal, **Thebesian**.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "C",
-  "x": {
-   "A": "Çoğu sağ atriyuma dökülür.",
-   "B": "Bu damarlar slaytta sayılmıştır.",
-   "D": "Kapillerler venüllere, oradan venlere dökülür.",
-   "E": "Bu damarlar kalp boşluklarına açılır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 8,
-  "hl": "Koroner dolaşımda arteriyo-venöz O 2 farkı çok yüksektir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner dolaşım için doğru olan hangisidir?",
-  "o": [
-   "Akım dakikada 1000 mldir",
-   "Egzersizde O2 gereksinimi değişmez",
-   "Arteriyo-venöz O2 farkı çok düşüktür",
-   "Akım dakikada 250 ml (kalp debisinin %4-5i), arteriyo-venöz O2 farkı çok yüksektir",
-   "Kalp debisinin %25-30unu alır"
-  ],
-  "why": "İnsanda koroner kan akımı dakikada 250 ml’dir (kalp debisinin %4-5’i).",
-  "kod": "Koroner akım **250 ml/dak** = debinin %4-5'i; A-V O2 farkı çok yüksek.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "D",
-  "x": {
-   "A": "Slaytta değer 250 ml/dakikadır.",
-   "B": "Egzersizde gereksinim artar.",
-   "C": "Bu fark çok yüksektir.",
-   "E": "Bu oran splanknik dolaşıma aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 10,
-  "hl": "Sistolde koroner damarlar üzerinde oluşan bası subendokardiyal bölgede en fazladır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sistolde koroner damarlar üzerindeki bası nerede en fazladır?",
-  "o": [
-   "Koroner sinüste",
-   "Epikardiyal arterlerde",
-   "Aort kökünde",
-   "Sağ ventrikül duvarında",
-   "Subendokardiyal bölgede"
-  ],
-  "why": "Sistolde koroner damarlar üzerinde oluşan bası subendokardiyal bölgede en fazladır.",
-  "kod": "Sistolde bası en çok **subendokardda**, epikardiyal arterlerde en az.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "E",
-  "x": {
-   "A": "Bu yapı venöz dönüş yoludur.",
-   "B": "Epikardiyal arterlerde bası çok azdır.",
-   "C": "Bası miyokard içindeki damarlar üzerindedir.",
-   "D": "Sağ ventrikülde basınç düşük olduğu için bası daha azdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 11,
-  "hl": "Sağ ventrikül içi basınç daha düşük olduğundan, sağ ventrikülü besleyen koroner damarlar üzerinde sistol sırasında oluşan baskı daha azdır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sağ ventrikülü besleyen koroner damarlarda sistol sırasında akımın sorun oluşturmamasının nedeni nedir?",
-  "o": [
-   "Sağ ventrikülün yalnız diyastolde beslenmesi",
-   "Sağ ventrikül içi basıncın daha düşük olması nedeniyle damarlar üzerindeki baskının az olması",
-   "Sağ ventrikülde kapiller bulunmaması",
-   "Sağ koroner arterin aorttan çıkmaması",
-   "Sağ ventrikülde subendokardiyal bölge olmaması"
-  ],
-  "why": "Sağ ventrikül içi basınç daha düşük olduğundan, sağ ventrikülü besleyen koroner",
-  "kod": "Sağ ventrikül basıncı düşük → sistolde bası az → akım sürer.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "B",
-  "x": {
-   "A": "Akımı sorun oluşturmadan sürer.",
-   "C": "Kapillerler ventriküllerde daha fazladır.",
-   "D": "Her iki koroner arter aorttan çıkar.",
-   "E": "Neden basınç farkıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 12,
-  "hl": "Sol ventrikül subendokardiyal bölümü, sistol sırasında kan akımı olmadığı için, iskemiye bağlı gelişen hasara daha fazla yatkındır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Miyokard enfarktüsüne en yatkın bölge neresidir ve neden?",
-  "o": [
-   "Sol ventrikül subendokardiyal bölümü; sistol sırasında kan akımı olmadığı için",
-   "Koroner sinüs çevresi",
-   "Aort kökü",
-   "Sol ventrikül epikardiyal bölümü",
-   "Sağ atriyum duvarı"
-  ],
-  "why": "Sol ventrikül subendokardiyal bölümü, sistol sırasında kan akımı olmadığı için, iskemiye",
-  "kod": "**Subendokard** = iskemiye en yatkın (sistolde akım yok).",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "A",
-  "x": {
-   "B": "Bu yapı venöz dönüş yoludur.",
-   "C": "Burası koroner arterlerin çıkış yeridir.",
-   "D": "Bu bölgede döngü boyunca akım sürer.",
-   "E": "Slaytta bu bölge belirtilmemiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 13,
-  "hl": "KPB = Koroner Arter Basıncı - Koroner Venöz Basınç",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner perfüzyon basıncı nasıl hesaplanır ve neye bağlıdır?",
-  "o": [
-   "KPB = koroner arter basıncı - koroner venöz basınç; diyastolde koroner arter basıncı aortun diyastolik basıncına bağlıdır",
-   "KPB ile koroner akım ters orantılıdır",
-   "KPB = koroner venöz basınç - koroner arter basıncı",
-   "Diyastolde koroner arter basıncı aort sistolik basıncına bağlıdır",
-   "KPB kalp debisine eşittir"
-  ],
-  "why": "KPB = Koroner Arter Basıncı - Koroner Venöz Basınç",
-  "kod": "KPB = koroner arter P − koroner venöz P; akımla doğru orantılı; diyastolik aort basıncı belirleyici.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "A",
-  "x": {
-   "B": "Akım KPB ile doğru orantılıdır.",
-   "C": "Formül ters verilmiştir.",
-   "D": "Diyastolik basınca bağlıdır.",
-   "E": "KPB bir basınç farkıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 14,
-  "hl": "Eğer koroner venöz basınç artarsa (ör. Miyokart yetmezliği), koroner perfüzyon basıncı azalacağı için koroner kan akımı da azalır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Koroner venöz basınç arttığında (örneğin miyokart yetmezliğinde) ne olur?",
-  "o": [
-   "Koroner perfüzyon basıncı artar",
-   "Subendokardiyal akım iyileşir",
-   "Aort diyastolik basıncı yükselir",
-   "Koroner kan akımı artar",
-   "Koroner perfüzyon basıncı azalır ve koroner kan akımı azalır"
-  ],
-  "why": "Eğer koroner venöz basınç artarsa (ör. Miyokart yetmezliği), koroner perfüzyon basıncı",
-  "kod": "Venöz basınç ↑ (sağ atriyum P ↑) → KPB ↓ → koroner akım ↓.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "E",
-  "x": {
-   "A": "Venöz basınç artışı KPByi düşürür.",
-   "B": "Akım azaldığı için iyileşmez.",
-   "C": "Slaytta böyle bir sonuç verilmemiştir.",
-   "D": "Akım azalır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
   "p": 15,
   "hl": "Kalp istirahatteyken kendisine gelen O 2 ’nin birim başına % 70-80 alır.",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Kalp istirahatte kendisine gelen oksijenin ne kadarını alır?",
   "o": [
-   "Tamamını",
-   "%10unu",
    "%25-30unu",
    "%70-80ini",
-   "%4-5ini"
+   "Tamamını",
+   "%4-5ini",
+   "%10unu"
   ],
   "why": "Kalp istirahatteyken kendisine gelen O 2 ’nin birim başına % 70-80",
   "kod": "Kalp istirahatte gelen O2'nin **%70-80**'ini alır → gereksinim artınca akım artmalı.",
   "bolum": "Miyokard iskemisi",
   "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Slaytta oran %70-80 olarak verilmiştir.",
-   "B": "Slaytta oran %70-80dir.",
-   "C": "Bu oran splanknik dolaşımın kalp debisi payıdır.",
-   "E": "Bu oran koroner akımın kalp debisindeki payıdır."
+   "A": "Bu oran splanknik dolaşımın kalp debisi payıdır.",
+   "C": "Slaytta oran %70-80 olarak verilmiştir.",
+   "D": "Bu oran koroner akımın kalp debisindeki payıdır.",
+   "E": "Slaytta oran %70-80dir."
   }
  },
  {
@@ -1574,11 +1358,11 @@
   "src": "Komite slaytı",
   "stem": "Koroner kan akımının lokal/metabolik düzenlenmesi için doğru olan hangisidir?",
   "o": [
-   "Adenozin koronerlerde konstriksiyon yapar",
    "Sinirsel düzenleme lokal düzenlemeden daha önemlidir",
+   "Adenozin koronerlerde konstriksiyon yapar",
    "O2 azlığı, CO2, H+, K+, laktik asit, prostaglandinler, NO ve adenozin dilatasyon yapar; lokal düzenleme sinirsel etkiden daha önemlidir",
-   "CO2 artışı koroner akımı azaltır",
-   "O2 azlığı vazokonstriksiyon yapar"
+   "O2 azlığı vazokonstriksiyon yapar",
+   "CO2 artışı koroner akımı azaltır"
   ],
   "why": "Metabolizmaya bağlı olarak; O 2 azlığı, CO 2 , H +",
   "kod": "Lokal dilatatörler: O2 ↓, CO2, H+, K+, laktik asit, PG, NO, adenozin → **lokal > sinirsel**.",
@@ -1586,10 +1370,10 @@
   "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
   "a": "C",
   "x": {
-   "A": "Adenozin dilatasyon yapar.",
-   "B": "Slaytta lokal düzenleme daha önemlidir.",
-   "D": "CO2 dilatasyon yaparak akımı artırır.",
-   "E": "O2 azlığı dilatasyon yapar."
+   "A": "Slaytta lokal düzenleme daha önemlidir.",
+   "B": "Adenozin dilatasyon yapar.",
+   "D": "O2 azlığı dilatasyon yapar.",
+   "E": "CO2 dilatasyon yaparak akımı artırır."
   }
  },
  {
@@ -1601,49 +1385,22 @@
   "src": "Komite slaytı",
   "stem": "Koroner arteriyollerdeki adrenerjik reseptörler ve sinirsel etkiler için doğru olan hangisidir?",
   "o": [
+   "α1 vazodilatasyon, β2 vazokonstriksiyon yapar",
+   "Koroner arteriyollerde adrenerjik reseptör yoktur",
    "Sempatik uyarı koronerlerde konstriksiyon yapar",
    "α1 vazokonstriksiyon, β2 vazodilatasyon yapar; sempatik ve vagal uyarı koronerlerde dilatasyon oluşturur",
-   "Vagal uyarı koronerlerde konstriksiyon yapar",
-   "α1 vazodilatasyon, β2 vazokonstriksiyon yapar",
-   "Koroner arteriyollerde adrenerjik reseptör yoktur"
+   "Vagal uyarı koronerlerde konstriksiyon yapar"
   ],
   "why": "Koroner arteriollerde vazokonstriksiyon yapan α 1 -adrenerjik reseptörler ve vazodilatasyona aracılık",
   "kod": "Koronerde α1 (konstriksiyon) + β2 (dilatasyon); sempatik ve vagal uyarı → **dilatasyon**.",
   "bolum": "Miyokard iskemisi",
   "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Sempatik uyarı dilatasyona neden olur.",
-   "C": "Vagal uyarı da dilatasyon oluşturur.",
-   "D": "Reseptör etkileri yer değiştirmiş.",
-   "E": "α1 ve β2 reseptörler bulunur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_koroner",
-  "p": 18,
-  "hl": "Koroner kan akımı azalırsa P maddesi birikir ve Angina Pektoris tablosu ortaya çıkar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Angina pektoris nasıl ortaya çıkar ve nasıl bir ağrı yapar?",
-  "o": [
-   "Sağ kola yansıyan ağrı yapar",
-   "Koroner akım artınca ortaya çıkar",
-   "Koroner akım azalınca P maddesi birikir; göğüste ve sol kola yansıyan ağrı olur",
-   "Adenozin birikimine bağlıdır",
-   "Ağrısız seyreder"
-  ],
-  "why": "Koroner kan akımı azalırsa P maddesi birikir ve Angina Pektoris tablosu",
-  "kod": "Akım ↓ → **P maddesi** birikir → angina (göğüs + sol kola yansıyan ağrı); uzun sürerse MI.",
-  "bolum": "Miyokard iskemisi",
-  "akilda": "Miyokard infarktüsü|Angina **şiddetli ve uzun** sürerse · **EKG** değişir, lifler kasılamaz, debi ve doku akımı azalır: **kardiyojenik şok**",
-  "a": "C",
-  "x": {
-   "A": "Ağrı sol kola yansır.",
-   "B": "Akım azalınca ortaya çıkar.",
-   "D": "Slaytta biriken madde P maddesidir.",
-   "E": "Göğüs ağrısı tipik bulgudur."
+   "A": "Reseptör etkileri yer değiştirmiş.",
+   "B": "α1 ve β2 reseptörler bulunur.",
+   "C": "Sempatik uyarı dilatasyona neden olur.",
+   "E": "Vagal uyarı da dilatasyon oluşturur."
   }
  }
 ]

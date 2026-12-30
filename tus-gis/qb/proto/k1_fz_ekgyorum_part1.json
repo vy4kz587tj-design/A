@@ -1359,82 +1359,28 @@
  {
   "sec": "full",
   "deck": "k1_fz_ekgyorum",
-  "p": 5,
-  "hl": "Kalp hızı= 300 2 QRS arasındaki büyük kare sayısı",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "EKGde kalp hızı nasıl hesaplanır?",
-  "o": [
-   "İki QRS arasındaki büyük kare sayısının 300 ile çarpılmasıyla",
-   "1500in küçük kare sayısına bölünmesiyle",
-   "300 sayısının iki QRS arasındaki büyük kare sayısına bölünmesiyle",
-   "QT aralığının ölçülmesiyle",
-   "İki P dalgası arasındaki süreyle"
-  ],
-  "why": "Kalp hızı= 300 2 QRS arasındaki büyük kare sayısı",
-  "kod": "Hız = **300 / (2 QRS arası büyük kare sayısı)**.",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "C",
-  "x": {
-   "A": "İşlem bölmedir.",
-   "B": "Slaytta formül 300 üzerinden verilmiştir.",
-   "D": "QT aralığı hız hesabında kullanılmaz.",
-   "E": "Slaytta ölçüt QRS aralığıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
-  "p": 6,
-  "hl": "Aritmi: SA noddan çıkan düzensiz uyarımlar ya da ektopik odakların etkisi ile kalbin çalışma düzeninin bozulması",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sinüs ritmi ve aritmi nasıl tanımlanır?",
-  "o": [
-   "Sinüs ritmi ektopik odaklardan çıkan uyarımlarla oluşur",
-   "Aritmide kalp hızı her zaman artar",
-   "Aritmi yalnız AV düğüm kaynaklıdır",
-   "Sinüs ritmi SA noddan çıkan uyarımlarla düzenli çalışma, aritmi ise düzensiz uyarımlar ya da ektopik odaklarla düzenin bozulmasıdır",
-   "Sinüs ritmi düzensiz çalışmadır"
-  ],
-  "why": "Ritim: Kalbin çalışma düzeni Sinüs Ritmi: Kalbin, SA noddan çıkan",
-  "kod": "Sinüs ritmi = SA nod, düzenli · Aritmi = düzensiz uyarı veya ektopik odak.",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "D",
-  "x": {
-   "A": "Sinüs ritmi SA nod kaynaklıdır.",
-   "B": "Aritmide hız artabilir veya azalabilir.",
-   "C": "Aritmi SA nod düzensizliği veya ektopik odaklarla olur.",
-   "E": "Sinüs ritmi düzenli çalışmadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
   "p": 8,
   "hl": "PR aralığı : 0.12 - 0.20 sn  QRS kompleksi : 0.04 - 0.10 sn  QT: 0.39- 0.44 sn",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Normal EKG ölçütleri nelerdir?",
   "o": [
-   "QT 0.20-0.30 sn",
    "PR 0.20-0.40 sn",
-   "Hız 40-60 atım/dk",
    "QRS 0.12-0.20 sn",
-   "Hız 60-100 atım/dk, normal sinüs ritmi, PR 0.12-0.20 sn, QRS 0.04-0.10 sn, QT 0.39-0.44 sn"
+   "Hız 60-100 atım/dk, normal sinüs ritmi, PR 0.12-0.20 sn, QRS 0.04-0.10 sn, QT 0.39-0.44 sn",
+   "Hız 40-60 atım/dk",
+   "QT 0.20-0.30 sn"
   ],
   "why": "Normal EKG  Kalp hızı: 60 – 100 atım/dk  Ritim",
   "kod": "Normal: hız 60-100 · **PR 0.12-0.20** · **QRS 0.04-0.10** · **QT 0.39-0.44 sn**.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Normal QT 0.39-0.44 sndir.",
-   "B": "Normal PR 0.12-0.20 sndir.",
-   "C": "Normal hız 60-100 atım/dkdır.",
-   "D": "Normal QRS 0.04-0.10 sndir."
+   "A": "Normal PR 0.12-0.20 sndir.",
+   "B": "Normal QRS 0.04-0.10 sndir.",
+   "D": "Normal hız 60-100 atım/dkdır.",
+   "E": "Normal QT 0.39-0.44 sndir."
   }
  },
  {
@@ -1446,22 +1392,22 @@
   "src": "Komite slaytı",
   "stem": "Ateşin kalp hızına etkisi nedir?",
   "o": [
-   "Ateş kalp hızını azaltır",
-   "1 derecelik artış dakikada 18 atımlık artışa neden olur",
    "1 derecelik artış dakikada 5 atımlık artış yapar",
+   "Ateşin kalp hızına etkisi yoktur",
    "1 derecelik artış dakikada 30 atımlık artış yapar",
-   "Ateşin kalp hızına etkisi yoktur"
+   "1 derecelik artış dakikada 18 atımlık artışa neden olur",
+   "Ateş kalp hızını azaltır"
   ],
   "why": "- Ateş (1 derecelik bir artış dakikada 18 atımlık bir artışa",
   "kod": "Ateş: 1 °C → **+18 atım/dk**.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Ateş taşikardi yapar.",
-   "C": "Slaytta verilen artış bundan daha fazladır.",
-   "D": "Slaytta verilen artış bundan daha azdır.",
-   "E": "Ateş taşikardi nedenidir."
+   "A": "Slaytta verilen artış bundan daha fazladır.",
+   "B": "Ateş taşikardi nedenidir.",
+   "C": "Slaytta verilen artış bundan daha azdır.",
+   "E": "Ateş taşikardi yapar."
   }
  },
  {
@@ -1473,49 +1419,22 @@
   "src": "Komite slaytı",
   "stem": "Atriyal fibrilasyonda atriyum uyarı hızı kaçtır?",
   "o": [
-   "400-600 atım/dk",
    "60-100 atım/dk",
-   "250-300 atım/dk",
    "180-250 atım/dk",
-   "100-150 atım/dk"
+   "250-300 atım/dk",
+   "100-150 atım/dk",
+   "400-600 atım/dk"
   ],
   "why": "Atriyumlardan 400-600 atım/dk hızında düzensiz uyarıların çıkması durumunda atrial fibrilasyondan bahsedilir.",
   "kod": "AF: atriyumdan **400-600/dk** düzensiz uyarı.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu normal kalp hızıdır.",
+   "A": "Bu normal kalp hızıdır.",
+   "B": "Bu hız ventriküler flatter için verilmiştir.",
    "C": "Slaytta AF hızı 400-600 atım/dkdır.",
-   "D": "Bu hız ventriküler flatter için verilmiştir.",
-   "E": "Bu düzey sinüs taşikardisine uyar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
-  "p": 14,
-  "hl": "AV blok sebepleri: - AV düğümün iskemisi - AV düğüm inflamasyonu",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Atriyoventriküler blok nasıl tanımlanır ve nedenleri nelerdir?",
-  "o": [
-   "İletinin atriyumlardan ventriküllere geçişinde hızın azalması veya tamamen durmasıdır; nedenleri AV düğümün iskemisi ve inflamasyonudur",
-   "Nedeni yalnız hiperpotasemidir",
-   "İletinin SA noddan çıkamamasıdır",
-   "Yalnız ventrikül içi iletim bozukluğudur",
-   "Nedeni yalnız ateştir"
-  ],
-  "why": "İletinin atriyumlardan ventriküllere geçişte hızının azalması veya tamamen durması Atriyoventriküler Blok",
-  "kod": "AV blok = atriyum→ventrikül iletisinin yavaşlaması/durması; neden: AV düğüm **iskemisi, inflamasyonu**.",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "A",
-  "x": {
-   "B": "Slaytta iskemi ve inflamasyon verilmiştir.",
-   "C": "Tanım AV geçişle ilgilidir.",
-   "D": "Blok atriyoventriküler geçiştedir.",
-   "E": "Nedenler iskemi ve inflamasyondur."
+   "D": "Bu düzey sinüs taşikardisine uyar."
   }
  },
  {
@@ -1527,49 +1446,22 @@
   "src": "Komite slaytı",
   "stem": "Tip I ikinci derece AV blok (Wenckebach) nasıl tanımlanır?",
   "o": [
-   "PR aralığının sabit kalması ve bazı P dalgalarını QRSin izlememesi",
-   "QRS kompleksinin genişlemesi",
    "Yalnız PR aralığının 0.20 sn üzerinde sabit uzaması",
+   "PR aralığının bir ventrikül atımı tamamen oluşmayana kadar uzaması ve bu döngünün tekrarlaması",
+   "PR aralığının sabit kalması ve bazı P dalgalarını QRSin izlememesi",
    "Atriyum ve ventrikül ritminin tümüyle bağımsız olması",
-   "PR aralığının bir ventrikül atımı tamamen oluşmayana kadar uzaması ve bu döngünün tekrarlaması"
+   "QRS kompleksinin genişlemesi"
   ],
   "why": "PR aralığının bir ventrikül atımının tamamen oluşmamasına yol açana kadar uzaması",
   "kod": "Wenckebach (Tip I): PR giderek uzar → bir vuru düşer → döngü tekrarlar.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bu tanım Tip II ikinci derece bloğa aittir.",
-   "B": "Bu bulgu hipertrofi ve dal bloğunda görülür.",
-   "C": "Bu tanım birinci derece bloğa aittir.",
-   "D": "Bu tanım üçüncü derece bloğa aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
-  "p": 17,
-  "hl": "PR aralıkları sabittir. Ancak bazı P dalgalarını QRS kompleksi takip etmez.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Tip II ikinci derece AV blokun EKG bulgusu nedir?",
-  "o": [
-   "P dalgası hiç görülmez",
-   "Atriyum ve ventrikül ritmi tümüyle bağımsızdır",
-   "PR aralığı giderek uzar",
-   "PR aralıkları sabittir, bazı P dalgalarını QRS kompleksi izlemez ve kayıp ventrikül vurusu görülür",
-   "Her P dalgasını QRS izler"
-  ],
-  "why": "PR aralıkları sabittir. Ancak bazı P dalgalarını QRS kompleksi takip",
-  "kod": "Tip II: **PR sabit**, bazı P'den sonra QRS yok → kayıp vuru.",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "D",
-  "x": {
-   "A": "P dalgaları görülür.",
-   "B": "Bu bulgu tam bloktadır.",
-   "C": "PR uzaması Tip I bloğun özelliğidir.",
-   "E": "Tip IIde bazı P dalgalarını QRS izlemez."
+   "A": "Bu tanım birinci derece bloğa aittir.",
+   "C": "Bu tanım Tip II ikinci derece bloğa aittir.",
+   "D": "Bu tanım üçüncü derece bloğa aittir.",
+   "E": "Bu bulgu hipertrofi ve dal bloğunda görülür."
   }
  },
  {
@@ -1581,76 +1473,22 @@
   "src": "Komite slaytı",
   "stem": "Üçüncü derece (tam) AV blokta EKG nasıl görülür?",
   "o": [
-   "PR sabit, bazı P dalgalarını QRS izlemez",
-   "PR aralığı giderek uzar",
    "Atriyum ve ventrikül ritmi arasında düzen kalmaz, birbirinden bağımsız P dalgaları ve QRS kompleksleri görülür",
    "P dalgaları hiç görülmez",
-   "QRS kompleksleri hiç görülmez"
+   "QRS kompleksleri hiç görülmez",
+   "PR aralığı giderek uzar",
+   "PR sabit, bazı P dalgalarını QRS izlemez"
   ],
   "why": "Uyarının atriyumlardan ventriküllere geçişinin tamamen kesilmesi üçüncü derece AV bloktur.",
   "kod": "Tam blok: atriyum-ventrikül ilişkisi yok → **bağımsız P ve QRS**.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu bulgu Tip II bloğa aittir.",
-   "B": "Bu bulgu Tip I bloğa aittir.",
-   "D": "Bağımsız P dalgaları görülür.",
-   "E": "Bağımsız QRS kompleksleri görülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
-  "p": 20,
-  "hl": "1) Kalp hipertrofisi, QRS komplekslerini uzatır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp hipertrofisinde QRS kompleksinin uzamasının nedeni nedir?",
-  "o": [
-   "SA nod hızının azalması",
-   "Uyarının ventriküller boyunca iletiminin daha uzun sürmesi, uyarının daha uzun yol katetmek zorunda kalmasıdır",
-   "P dalgasının kaybolması",
-   "AV düğümde iletinin durması",
-   "ST segmentinin yükselmesi"
-  ],
-  "why": "Uzamış QRS kompleksleri 1) Kalp hipertrofisi, QRS komplekslerini uzatır.",
-  "kod": "Hipertrofi → uyarı daha uzun yol → **QRS uzar** (0.14 sn'ye kadar).",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "B",
-  "x": {
-   "A": "Bu durum sinüs bradikardisidir.",
-   "C": "Bu bulgu farklı aritmilerde görülür.",
-   "D": "Bu durum AV bloktur.",
-   "E": "Bu bulgu miyokard infarktüsünde görülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_ekgyorum",
-  "p": 22,
-  "hl": "ST segment elevasyonu en yaygın Miyokard infarktüs (MI)’da görülür.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "ST segment elevasyonu nedir ve en yaygın hangi durumda görülür?",
-  "o": [
-   "En yaygın atriyal fibrilasyonda görülür",
-   "ST segmentinin taban çizginin altına inmesidir",
-   "ST segmentinin taban çizgiye göre anormal derecede yüksek olmasıdır, en yaygın miyokard infarktüsünde görülür",
-   "En yaygın AV blokta görülür",
-   "QRS kompleksinin genişlemesidir"
-  ],
-  "why": "ST yükselmesi (ST elevasyonu): ST segmentinin taban çizgiye göre anormal",
-  "kod": "ST elevasyonu = taban çizgiye göre yükselme → en sık **MI**.",
-  "bolum": "Ventriküler aritmiler",
-  "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "C",
-  "x": {
-   "A": "Atriyal fibrilasyonda düzensiz atriyal uyarılar ön plandadır.",
-   "B": "Elevasyon yükselmedir.",
-   "D": "AV blokta bulgu PR aralığı ve P-QRS ilişkisiyle ilgilidir.",
-   "E": "Elevasyon ST segmentine aittir."
+   "B": "Bağımsız P dalgaları görülür.",
+   "C": "Bağımsız QRS kompleksleri görülür.",
+   "D": "Bu bulgu Tip I bloğa aittir.",
+   "E": "Bu bulgu Tip II bloğa aittir."
   }
  },
  {
@@ -1662,22 +1500,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriküler taşikardinin EKG özellikleri nelerdir?",
   "o": [
-   "QRS kompleksi dar, P dalgası belirgindir",
-   "Ventrikül hızı düşüktür",
-   "ST segmenti yükselir",
    "QRS kompleksi geniş, ventrikül hızı yüksek ve P dalgası görülmez",
-   "PR aralığı giderek uzar"
+   "ST segmenti yükselir",
+   "QRS kompleksi dar, P dalgası belirgindir",
+   "PR aralığı giderek uzar",
+   "Ventrikül hızı düşüktür"
   ],
   "why": "QRS kompleksi geniş Ventrikül hızı yüksek P dalgası görülmez",
   "kod": "VT: **geniş QRS**, hız yüksek, **P yok**; tedavisiz ölümcül olabilir.",
   "bolum": "Ventriküler aritmiler",
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Ventriküler taşikardide QRS geniştir ve P görülmez.",
-   "B": "Ventrikül hızı yüksektir.",
-   "C": "ST elevasyonu MInin bulgusudur.",
-   "E": "Bu bulgu Tip I AV bloğa aittir."
+   "B": "ST elevasyonu MInin bulgusudur.",
+   "C": "Ventriküler taşikardide QRS geniştir ve P görülmez.",
+   "D": "Bu bulgu Tip I AV bloğa aittir.",
+   "E": "Ventrikül hızı yüksektir."
   }
  },
  {
@@ -1689,9 +1527,9 @@
   "src": "Komite slaytı",
   "stem": "Ventriküler flatter ve ventriküler fibrilasyon nasıl ayrılır?",
   "o": [
-   "Flatter hızı 60-100 atım/dakikadır",
-   "İkisi de atriyum kaynaklıdır",
    "Flatterde ritim düzensizdir",
+   "İkisi de atriyum kaynaklıdır",
+   "Flatter hızı 60-100 atım/dakikadır",
    "Fibrilasyonda ritim düzenlidir",
    "Flatterde ritim çok hızlı (180-250 atım/dakika) ve düzenlidir, fibrilasyonda düzensizdir"
   ],
@@ -1701,9 +1539,9 @@
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
   "a": "E",
   "x": {
-   "A": "Flatter hızı 180-250 atım/dakikadır.",
+   "A": "Flatterde ritim düzenlidir.",
    "B": "İkisi de ventrikül kaynaklıdır.",
-   "C": "Flatterde ritim düzenlidir.",
+   "C": "Flatter hızı 180-250 atım/dakikadır.",
    "D": "Fibrilasyonda ritim düzensizdir."
   }
  }

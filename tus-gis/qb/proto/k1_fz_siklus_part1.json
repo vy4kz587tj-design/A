@@ -2002,33 +2002,6 @@
  {
   "sec": "full",
   "deck": "k1_fz_siklus",
-  "p": 2,
-  "hl": "Kalp kasının kasılmasına Sistol ve gevşemesine Diyastol denir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp siklusu nasıl tanımlanır ve sistol-diyastol neye karşılık gelir?",
-  "o": [
-   "Yaşamın belli dönemlerinde durur",
-   "Kasılma ve gevşemelerin birbirini takip ederek tekrarlama döngüsüdür; kasılma sistol, gevşeme diyastoldür",
-   "Önce ventriküller sonra atriyumlar kasılır",
-   "Kasılma diyastol, gevşeme sistoldür",
-   "Yalnız ventriküllerin kasılmasıdır"
-  ],
-  "why": "Kalp kasının kasılmasına Sistol ve gevşemesine Diyastol denir.",
-  "kod": "Siklus = kasılma-gevşeme döngüsü · **Sistol = kasılma**, **diyastol = gevşeme**; önce atriyum.",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "B",
-  "x": {
-   "A": "Düzen yaşam boyunca devam eder.",
-   "C": "Önce atriyumlar kasılır.",
-   "D": "Tanımlar yer değiştirmiş.",
-   "E": "Siklus atriyum ve ventrikülleri kapsar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
   "p": 4,
   "hl": "Ventrikül diyastolü: 0- Proto-diyastol fazı 1- İzovolumetrik (eş hacimli) gevşeme 2- Dolma fazı",
   "tag": "slayt",
@@ -2036,8 +2009,8 @@
   "stem": "Kalp siklusunun evreleri nasıl sıralanır?",
   "o": [
    "Dolma fazı ventrikül sistolüne aittir",
-   "İzovolumetrik gevşeme sistolde olur",
    "Atriyum sistolü, ventrikül sistolü (izovolumetrik kasılma, fırlatma fazı) ve ventrikül diyastolü (proto-diyastol, izovolumetrik gevşeme, dolma fazı)",
+   "İzovolumetrik gevşeme sistolde olur",
    "Ventrikül sistolü yalnız fırlatma fazından oluşur",
    "Ventrikül diyastolünde proto-diyastol bulunmaz"
   ],
@@ -2045,66 +2018,12 @@
   "kod": "Sistol: izovolumetrik kasılma + fırlatma · Diyastol: proto-diyastol + izovolumetrik gevşeme + dolma.",
   "bolum": "Asinkronite",
   "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Dolma fazı diyastoldedir.",
-   "B": "İzovolumetrik gevşeme diyastoldedir.",
+   "C": "İzovolumetrik gevşeme diyastoldedir.",
    "D": "İzovolumetrik kasılma da vardır.",
    "E": "Proto-diyastol diyastolün ilk fazıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
-  "p": 5,
-  "hl": "Ventrikül diyastolü 0.53 sn 0) Proto-diyastol 0.04 sn 1) İzovolumetrik gevşeme 0.08 sn",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ventrikül diyastolünün fazları ve süreleri nedir?",
-  "o": [
-   "Ventrikül diyastolü 0.53 sn: proto-diyastol 0.04 sn, izovolumetrik gevşeme 0.08 sn, dolma fazı (hızlı ve yavaş)",
-   "Ventrikül diyastolü 0.27 sn sürer",
-   "Proto-diyastol 0.08 sn, izovolumetrik gevşeme 0.04 sn",
-   "İzovolumetrik gevşeme 0.22 sn sürer",
-   "Diyastolde dolma fazı bulunmaz"
-  ],
-  "why": "Ventrikül diyastolü 0.53 sn 0) Proto-diyastol 0.04 sn 1) İzovolumetrik gevşeme",
-  "kod": "Diyastol **0.53 sn** = proto-diyastol **0.04** + izovolumetrik gevşeme **0.08** + dolma (hızlı 0.11, yavaş 0.19).",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "A",
-  "x": {
-   "B": "0.27 sn ventrikül sistolünün süresidir.",
-   "C": "Süreler yer değiştirmiş.",
-   "D": "0.22 sn fırlatma fazına aittir.",
-   "E": "Dolma fazı diyastolün son evresidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
-  "p": 7,
-  "hl": "Bu sürede, vena cava superior , vena cava inferior ve sinus coronarius'tan gelen kan sağ atriuma, vena pulmonales'ten gelen kan sol atriuma dökülür.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ventrikül diyastolünün dolma fazında atriyumlara kan hangi damarlardan gelir?",
-  "o": [
-   "Her iki atriyuma da aorttan",
-   "Sağ atriyuma yalnız sinus coronariustan",
-   "Sağ atriyuma vena pulmonalesten",
-   "Sağ atriyuma vena cava superior, vena cava inferior ve sinus coronariustan, sol atriyuma vena pulmonalesten",
-   "Sol atriyuma vena cava superiordan"
-  ],
-  "why": "Bu sürede, vena cava superior , vena cava inferior ve sinus",
-  "kod": "Sağ atriyum ← VCS + VCİ + sinus coronarius · Sol atriyum ← **vv. pulmonales**.",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "D",
-  "x": {
-   "A": "Aorta sol ventrikülden çıkar.",
-   "B": "Her iki vena cava da sağ atriyuma açılır.",
-   "C": "Vena pulmonales sol atriyuma açılır.",
-   "E": "Vena cava superior sağ atriyuma açılır."
   }
  },
  {
@@ -2116,76 +2035,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriküllerin dolumunda pasif akış ve atriyum sistolünün payı nedir?",
   "o": [
-   "AV kapaklar dolum sırasında kapalıdır",
-   "Dolumun tamamı atriyum sistoluyla olur",
    "Dolumun tamamı pasif akar",
+   "AV kapaklar dolum sırasında kapalıdır",
+   "Kanın yaklaşık %70i açık AV kapaklardan pasif akar, kalan %30u atriyum sistolüyle itilir",
    "Pasif akış %30, atriyum sistolü %70",
-   "Kanın yaklaşık %70i açık AV kapaklardan pasif akar, kalan %30u atriyum sistolüyle itilir"
+   "Dolumun tamamı atriyum sistoluyla olur"
   ],
   "why": "Her iki atriuma gelen bu kanın büyük bir kısmı (%70) bu",
   "kod": "Dolum: **%70 pasif** (açık AV kapak) + **%30 atriyum sistolü**.",
   "bolum": "Asinkronite",
   "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "E",
-  "x": {
-   "A": "Dolum sırasında AV kapaklar açıktır.",
-   "B": "Büyük kısım pasif akar.",
-   "C": "Kalan %30 atriyum sistoluyla itilir.",
-   "D": "Oranlar yer değiştirmiş."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
-  "p": 10,
-  "hl": "Her iki ventrikül içindeki basınç hızla yükselir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İzovolumetrik kasılma fazında AV kapakların kapanma koşulu nedir?",
-  "o": [
-   "Aort basıncının düşmesi",
-   "Ventrikül içi basıncın ilgili atriyum içi basıncı aşması",
-   "Ventrikül hacminin artması",
-   "Atriyum basıncının ventrikül basıncını aşması",
-   "Ventrikül basıncının aort basıncını aşması"
-  ],
-  "why": "Ventrikül sistol sürecinin başlaması ile her iki ventrikül içindeki basınç hızla",
-  "kod": "İzovolumetrik kasılma: ventrikül P > atriyum P → **AV kapaklar kapanır** (hacim sabit).",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "B",
-  "x": {
-   "A": "Bu durum semilüner kapakların kapanmasıyla ilgilidir.",
-   "C": "İzovolumetrik fazda hacim değişmez.",
-   "D": "Bu koşulda AV kapaklar açıktır.",
-   "E": "Bu koşul semilüner kapakların açılmasıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
-  "p": 34,
-  "hl": "Bu ventriküllerin Hızlı dolma fazıdır, 0.11 sn kadar sü",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Hızlı dolma fazı nasıl başlar ve ne kadar sürer?",
-  "o": [
-   "Faz 0.19 sn sürer",
-   "Faz 0.05 sn sürer",
-   "İzovolumetrik gevşeme sonunda ventrikül içi basınç atriyum içi basıncın altına düşünce AV kapaklar açılır, birikmiş kan hızla ventriküllere dökülür ve faz 0.11 sn sürer",
-   "Ventrikül basıncı atriyum basıncını aşınca başlar",
-   "AV kapaklar kapanırken başlar"
-  ],
-  "why": "Bu ventriküllerin Hızlı dolma fazıdır, 0.11 sn kadar sü",
-  "kod": "Hızlı dolma: ventrikül P < atriyum P → AV kapak açılır → **0.11 sn**.",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
   "a": "C",
   "x": {
-   "A": "0.19 sn yavaş dolma (diastasis) süresidir.",
-   "B": "0.05 sn izovolumetrik kasılma süresidir.",
-   "D": "Faz ventrikül basıncı atriyum basıncının altına düşünce başlar.",
-   "E": "Faz AV kapakların açılmasıyla başlar."
+   "A": "Kalan %30 atriyum sistoluyla itilir.",
+   "B": "Dolum sırasında AV kapaklar açıktır.",
+   "D": "Oranlar yer değiştirmiş.",
+   "E": "Büyük kısım pasif akar."
   }
  },
  {
@@ -2197,49 +2062,22 @@
   "src": "Komite slaytı",
   "stem": "Aort kapağının açılma koşulu nedir?",
   "o": [
-   "Aort basıncının ventrikül basıncını aşması",
-   "Atriyum sistolünün başlaması",
-   "Sol ventrikül basıncının sol atriyum basıncını aşması",
    "Sistolde sol ventrikül içi basıncın o andaki aort basıncını aşması",
+   "Aort basıncının ventrikül basıncını aşması",
+   "Sol ventrikül basıncının sol atriyum basıncını aşması",
+   "Atriyum sistolünün başlaması",
    "Ventrikül hacminin azalması"
   ],
   "why": "Sistolde sol ventrikül içi basınç hızla yükselir ve o andaki aort",
   "kod": "Aort kapağı açılır: **sol ventrikül P > aort P**.",
   "bolum": "Asinkronite",
   "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu durumda aort kapağı kapalı kalır.",
-   "B": "Atriyum sistolü ventrikül dolumuna katkı sağlar.",
+   "B": "Bu durumda aort kapağı kapalı kalır.",
    "C": "Bu koşulda mitral kapak kapanır.",
+   "D": "Atriyum sistolü ventrikül dolumuna katkı sağlar.",
    "E": "Kapak açılışını basınç farkı belirler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_fz_siklus",
-  "p": 56,
-  "hl": "İnspirasyonda ise pulmonel kapağının kapanması biraz gecikir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Semilüner kapakların kapanmasında asinkronite nasıl oluşur?",
-  "o": [
-   "Ekspirasyonda pulmoner kapak gecikir",
-   "Kapaklar her zaman senkron kapanır",
-   "İnspirasyonda aort kapağı gecikir",
-   "Nedeni sol ventrikül fırlatma fazının uzamasıdır",
-   "Ekspirasyonda semilüner kapaklar senkron kapanır, inspirasyonda pulmoner kapağın kapanması gecikir; nedeni sağ ventrikül fırlatma fazının negatif intraplevral basınca bağlı uzamasıdır"
-  ],
-  "why": "Kapakların fonksiyonunda Asinkronite • Ekspirasyonda Semiluner kapaklar sinkron kapanır.",
-  "kod": "Ekspirasyon: senkron · **İnspirasyon: pulmoner kapak gecikir** (negatif intraplevral basınç → sağ V fırlatma uzar).",
-  "bolum": "Asinkronite",
-  "akilda": "Asinkronite|**Sağ atriyum sistolü sol atriyumdan biraz önce** başlar; nedeni **SA düğümün sağ atriyumda** olması · **Sol ventrikül sağ ventrikülden biraz önce eksite olur**; **sağ ventrikül kasılması geç başlar ama fırlatma fazı erkene alınır ve sistol erken tamamlanır**; nedeni **sağ miyokard kitlesinin daha az** olması ve **pulmoner arter basıncının aorttan çok düşük** olması · **Kasılma sırası saat yönünde**: sağ atriyum, sol atriyum, sol ventrikül, sağ ventrikül · **Ekspirasyonda semilunar kapaklar senkron kapanır**; **inspirasyonda pulmoner kapağın kapanması gecikir** (sağ ventrikül fırlatma fazı **negatif intraplevral basınca bağlı uzar**) · Negatif intraplevral basınç: **pulmoner damar yatağındaki direnci azaltır** ve **sistemik venöz dönüşü artırır** · **Plevra iki yapraklı**: viseral akciğeri, pariyetal göğüs boşluğu iç yüzü ve diyafragma üstünü örter; arada **20 mL intraplevral sıvı**; **~4 mmHg negatif basınç**; alveolleri **dışa çekerek açık tutar**, **pulmoner damar direncini azaltarak venöz dönüşü artırır**",
-  "a": "E",
-  "x": {
-   "A": "Gecikme inspirasyondadır.",
-   "B": "İnspirasyonda asinkronite oluşur.",
-   "C": "Geciken pulmoner kapaktır.",
-   "D": "Uzayan sağ ventrikül fırlatma fazıdır."
   }
  }
 ]
