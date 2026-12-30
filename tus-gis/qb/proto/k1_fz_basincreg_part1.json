@@ -334,7 +334,7 @@
   "o": [
    "Vagusun dorsal motor çekirdeğindeki nöronlar",
    "Sakral parasempatik pregangliyonik nöronlar",
-   "İntermediolateral sempatik pregangliyonik nöronlar",
+   "Sempatik pregangliyonik nöronlar",
    "Arka boynuzdaki duyusal nöronlar",
    "Ön boynuzdaki alfa motor nöronlar"
   ],
@@ -1495,7 +1495,7 @@
   "stem": "Ikınma sürerken kalp debisi ve kan basıncının düşmesi aşağıdakilerden hangisine bağlıdır?",
   "o": [
    "Koroner damarların bası altında tıkanması",
-   "Toraks içi venlere bası ile venöz dönüşün azalması",
+   "Kalbe venöz dönüşün azalması",
    "Vagal uyarının kalbi tümüyle durdurması",
    "Sempatik tonusun bütün damarlarda kaybolması",
    "Aort kapağının ıkınma sırasında açık kalması"
@@ -1794,7 +1794,7 @@
    "Hipoksik hipoksi",
    "Hipobarik hipoksi",
    "Anemik hipoksi",
-   "Stagnan (durgun) hipoksi",
+   "Stagnan hipoksi",
    "Histotoksik hipoksi"
   ],
   "why": "Kanama, hipotansiyon, stagnant (durgun) hipoksi, periferik kemoreseptörler uyarılır.",
@@ -1902,7 +1902,7 @@
    "Kalp ve kapillerler",
    "Yalnız kalp",
    "Yalnız arteriyoller",
-   "Kalp, arteriyoller ve venler",
+   "Kalp, arteriyol ve venler",
    "Venler ve lenf damarları"
   ],
   "why": "Vazomotor merkez pressör alanın uyarılması: sempatik uyarı artar (kalp, arterioller, venler). Depressör alanın inhibisyonu: parasempatik uyarı azalır (kalp).",
@@ -2088,7 +2088,7 @@
   "src": "Komite slaytı",
   "stem": "Sempatik tonus normalde hangi uyarı hızıyla sürdürülür?",
   "o": [
-   "Vazomotor merkezin saniyede 0.5-2 uyarı hızıyla sempatik vazokonstriktör sinirleri uyarmasıyla",
+   "Saniyede 0.5-2 uyarı hızıyla",
    "Saniyede 0.05-0.1 uyarı hızıyla",
    "Saniyede 10-20 uyarı hızıyla",
    "Vazodilatatör liflerin sürekli uyarılmasıyla",
@@ -2115,11 +2115,11 @@
   "src": "Komite slaytı",
   "stem": "Kan basıncı arttığında baroreseptör refleksi hangi zincirle çalışır?",
   "o": [
-   "Kalp atım hızı artar",
-   "Vazokonstriksiyon olur",
-   "Baroreseptör ateşleme hızı azalır",
-   "Arterler gerilir, baroreseptör ateşleme hızı artar, vazomotor merkez inhibe olup kardiyoinhibitör merkez uyarılır; sempatik tonus azalır, vagal tonus artar, kalp atım hızı azalır ve vazodilatasyon olur",
-   "Sempatik tonus artar"
+   "Ateşleme artar, vagal tonus azalır, hız artar",
+   "Ateşleme artar, vagal tonus artar, damar kasılır",
+   "Ateşleme azalır, sempatik tonus artar, hız artar",
+   "Ateşleme artar, vagal tonus artar, hız azalır",
+   "Ateşleme artar, sempatik tonus artar, hız artar"
   ],
   "why": "Arterler gerilir Azalmış kalp atım hızı",
   "kod": "KB ↑ → arter gerilir → baroreseptör ateşleme ↑ → vazomotor inhibe, kardiyoinhibitör uyarılır → sempatik ↓, vagal ↑ → KB ↓.",
@@ -2146,7 +2146,7 @@
    "Doku perfüzyonunu şokta artırmak",
    "Kan hacmini uzun vadede ayarlamak",
    "Uzun süreli kan basıncı düzenlemesini sağlamak",
-   "Ayağa kalkıldığında yeterli kan basıncının sürdürülmesine yardımcı olmak"
+   "Ayağa kalkınca kan basıncını sürdürmek"
   ],
   "why": "Bu refleks, ayağa kalkıldığında yeterli kan basıncının sürdürülmesine yardımcı olur.",
   "kod": "Baroreseptör refleksi = negatif geri bildirim; **ayağa kalkınca** KB'yi korur.",
@@ -2169,11 +2169,11 @@
   "src": "Komite slaytı",
   "stem": "Kemoreseptörler nerede bulunur ve ne zaman güçlü uyarılır?",
   "o": [
-   "Yalnız kan hacmini algılar",
-   "Medulla oblongatada bulunur",
-   "Glomus caroticum ve glomus aorticumda bulunur; doku perfüzyonunun azaldığı ve ağır hipotansiyonla seyreden şok durumlarında güçlü uyarılır",
-   "Normal kan basıncında en güçlü uyarılır",
-   "Karotis sinüsünde bulunur"
+   "Glomus aorticumda; yalnız kan hacmi değişince",
+   "Medulla oblongatada; ağır hipotansiyon sırasında",
+   "Glomus caroticum ve aorticumda; ağır hipotansiyonda",
+   "Glomus caroticum ve aorticumda; normal basınçta",
+   "Karotis sinüsünde; ağır hipotansiyonda"
   ],
   "why": "Kemoreseptörler Glomus caroticum Glomus aorticum O 2 , CO",
   "kod": "Kemoreseptör: **glomus caroticum + aorticum**; O2, CO2, pH, H+; şokta güçlü uyarılır.",
@@ -2196,8 +2196,8 @@
   "src": "Komite slaytı",
   "stem": "Kanama ve şokta kemoreseptör refleksi nasıl işler?",
   "o": [
-   "Uyarılar n. phrenicus ile iletilir",
-   "Hipotansiyon ve stagnant hipoksi periferik kemoreseptörleri uyarır, uyarılar n. glossopharyngeus ve n. vagus ile merkeze iletilir, kalp debisi ve periferik direnç yükselerek kan basıncı artar",
+   "Uyarılar n. phrenicus ile merkeze iletilir",
+   "Kalp debisi ve periferik direnç yükselir",
    "Kemoreseptörler kanamada baskılanır",
    "Kalp debisi düşer",
    "Periferik direnç azalır"

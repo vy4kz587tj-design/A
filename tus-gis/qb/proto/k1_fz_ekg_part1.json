@@ -38,7 +38,7 @@
    "24 saatlik izlemde",
    "Egzersiz testinde",
    "Ambulansta çekilen kayıtta",
-   "Ameliyat ya da deney sırasında",
+   "Ameliyat sırasında",
    "Rutin poliklinik çekiminde"
   ],
   "why": "Ameliyat veya deney sırasında ise kalpten direkt kayıt elde edilir.",
@@ -927,7 +927,7 @@
   "stem": "Einthoven üçgeninin köşelerine eşit uzaklıktaki merkez neyi temsil eder?",
   "o": [
    "SA düğümün yerini",
-   "Topraklama elektrodunu",
+   "Topraklama elektrodunun yerini",
    "Ortalama arter basıncını",
    "Kalbin elektriksel merkezini",
    "V4 elektrodunun yerini"
@@ -1872,7 +1872,7 @@
   "stem": "P dalgasını izleyen izoelektrik hat ne zamana kadar çizilir?",
   "o": [
    "Ventrikül repolarizasyonu başlayana kadar",
-   "Septumun sol endokardiyal yüzü uyarılana kadar",
+   "Septumun sol yüzü uyarılana kadar",
    "Posterobazal bölge uyarılana kadar",
    "Ventrikülün tümü depolarize olana kadar",
    "Atriyumun repolarizasyonu bitene kadar"
@@ -2007,7 +2007,7 @@
   "stem": "QRS süresinin 0,11 sn'yi aşması neyi gösterir?",
   "o": [
    "SA düğümün uyarı çıkaramadığını",
-   "Depolarizasyonun ventrikülde anormal yolla yayıldığını",
+   "Uyarının ventrikülde anormal yayıldığını",
    "Uyarının AV düğümde geciktiğini",
    "Ventrikül repolarizasyonunun erken başladığını",
    "Atriyumların çok hızlı çalıştığını"
@@ -2091,7 +2091,7 @@
    "Hiperkalsemi",
    "Sinüs bradikardisi",
    "Atriyal flatter",
-   "Geçirilmiş miyokard enfarktüsü"
+   "Eski miyokard enfarktüsü"
   ],
   "why": "Q'un derinleşmesi patolojik durumlarda ortaya çıkar ve geçirilmiş miyokard enfarktüsüne (kalp krizine) işaret eder.",
   "kod": "Derin **Q**uyu = kalpte **ölü** bölge.",
@@ -2413,7 +2413,7 @@
   "o": [
    "AV düğümde uyarının gecikmesi",
    "Septumun erken depolarizasyonu",
-   "Papiller kas ya da Purkinje liflerinin geç repolarizasyonu",
+   "Purkinje liflerinin geç repolarizasyonu",
    "Atriyumların geç depolarizasyonu",
    "Epikardın endokarddan önce repolarize olması"
   ],
@@ -2601,7 +2601,7 @@
   "stem": "Aşağıdakilerin hangisinde PR aralığı kısalır?",
   "o": [
    "Hipokalemi",
-   "Wolff-Parkinson-White sendromu",
+   "WPW sendromu",
    "Atriyal fibrilasyon",
    "Birinci derece AV blok",
    "Dal bloğu"
@@ -2629,7 +2629,7 @@
   "o": [
    "Ventrikül repolarizasyonunun olağandan erken bittiğini",
    "Sağ atriyumun hipertrofiye uğrayıp geç uyarıldığını",
-   "Uyarının AV kavşağa yakın çıktığını ya da anormal yoldan gittiğini",
+   "Uyarının AV kavşağa yakın çıktığını",
    "Uyarının AV düğümde olağandan uzun süre beklediğini",
    "His demetinde iletinin tümüyle kesildiğini"
   ],
@@ -3006,7 +3006,7 @@
   "stem": "EKG'de P dalgasının hiç görülmemesi ya da ters olması aşağıdakilerden hangisini düşündürür?",
   "o": [
    "Birinci derece AV blok",
-   "AV geçiş bölgesi kaynaklı ritim",
+   "AV geçiş bölgesi ritmi",
    "Sağ atriyum hipertrofisi",
    "Normal sinüs ritmi",
    "Sinüs taşikardisi"
@@ -3035,7 +3035,7 @@
    "Ventriküler ekstrasistol",
    "Birinci derece blok",
    "Dal bloğu",
-   "İkinci ya da üçüncü derece blok",
+   "İkinci derece blok",
    "Sinüs aritmisi"
   ],
   "why": "Her P dalgası için QRS kompleksi var mı? (yoksa 2. veya 3. derece blok).",
@@ -3468,7 +3468,7 @@
    "Diyastol uzayıp ventrikül aşırı dolduğu için",
    "Sistol uzayıp ventrikül fazla kan attığı için",
    "Aort kapağı kalıcı olarak kapandığı için",
-   "Diyastol kısalıp ventrikül yeterince dolamadığı için"
+   "Diyastol kısalıp ventrikül az dolduğu için"
   ],
   "why": "Atriyal taşikardi ve flatterda ventriküler hız ↑, diyastol kısalır, ventriküller yeteri kadar kanla dolamaz, perifere fırlatılan kan ↓, kalp yetersizliği bulguları.",
   "kod": "**Acele** eden kova **yarım** dolar.",
@@ -3626,7 +3626,7 @@
   "src": "Komite slaytı",
   "stem": "Göğüs ağrısı bir saat önce başlayan hastada enfarktüsün ilk EKG bulgusu aşağıdakilerden hangisidir?",
   "o": [
-   "ST yükselmesi ya da çökmesi",
+   "ST segment değişikliği",
    "Patolojik Q dalgası",
    "P dalgasının kaybolması",
    "PR aralığının kısalması",
@@ -3656,7 +3656,7 @@
    "ST yükselmesi",
    "ST çökmesi",
    "Ters T dalgası",
-   "Patolojik Q dalgası",
+   "Patolojik Q",
    "Yüksek T dalgası"
   ],
   "why": "Sırasıyla önce ST sonra T dalga değişiklikleri kaybolur. Patolojik Q dalgaları ömür boyu kalır.",
@@ -3705,11 +3705,11 @@
   "hl": "E) Tüm kas repolarize durumda bulunduğunda, tüm kasın hücre dışı pozitif yüklü olduğundan",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "EKGde izoelektrik hattın kaydedilme nedeni nedir?",
+  "stem": "EKG'de izoelektrik hattın kaydedilme nedeni nedir?",
   "o": [
    "Kasın yarısı depolarize olduğunda izoelektrik hat kaydedilir",
    "Pozitif yük bulunduğu için voltaj oluşmaz",
-   "Tüm kasın dış yüzü aynı yükte olduğunda (tümü depolarize veya tümü repolarize) potansiyel farkı oluşmaz",
+   "Kasın dış yüzünün aynı yükte olup fark oluşmaması",
    "İzoelektrik hat elektrot bağlanmadığında oluşur",
    "İzoelektrik hat yalnız repolarizasyon sırasında görülür"
   ],
@@ -3738,7 +3738,7 @@
    "İki elektrot da aynı ekstremiteye bağlanır",
    "Negatif elektrot sağ kola, pozitif elektrot sol bacağa",
    "Negatif elektrot sağ kola, pozitif elektrot sol kola",
-   "Negatif elektrot sol kola, pozitif elektrot sol bacağa bağlanır"
+   "Negatif elektrot sol kola, pozitif elektrot sol bacağa"
   ],
   "why": "Derivasyon III (D III) • Negatif elektrot soğ kola, • Pozitif",
   "kod": "DIII: **negatif sol kol**, **pozitif sol bacak**.",
@@ -3746,10 +3746,10 @@
   "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
   "a": "E",
   "x": {
-   "A": "DIIIte pozitif elektrot sol bacaktadır.",
+   "A": "DIII'te pozitif elektrot sol bacaktadır.",
    "B": "Derivasyon iki ayrı noktayı karşılaştırır.",
-   "C": "Bu bağlantı DIIye aittir.",
-   "D": "Bu bağlantı DIe aittir."
+   "C": "Bu bağlantı DII'ye aittir.",
+   "D": "Bu bağlantı DI'e aittir."
   }
  },
  {
@@ -3762,7 +3762,7 @@
   "stem": "Unipolar derivasyonlar bipolarlardan nasıl ayrılır?",
   "o": [
    "Voltajları bipolarlardan yüksektir",
-   "Bipolarlardan farklı olarak 1 pozitif ve 2 negatif olmak üzere toplam üç elektrot kullanılır, voltajları düşük olduğu için cihaz yükseltmesiyle gösterilir",
+   "1 pozitif ve 2 negatif elektrot kullanılır",
    "2 pozitif ve 1 negatif elektrot kullanılır",
    "Elektrot yerleşimi derivasyonu etkilemez",
    "İki elektrot kullanılır"
@@ -3792,7 +3792,7 @@
    "Derivasyon adı negatif elektroda göre belirlenir",
    "Pozitif elektrot göğüs duvarına konur",
    "İki araştırıcı elektrot kullanılır",
-   "Bir araştırıcı (pozitif) elektrot ile bir indifferent elektrot kullanılır; derivasyon pozitif elektrodun sağ kol, sol kol veya sol bacakta bulunmasına göre adlandırılır"
+   "Bir araştırıcı, bir indifferent elektrotla"
   ],
   "why": "Unipolar Derivasyonlar 1 - Yükseltilmiş ekstremite derivasyonları Bir araştırıcı (pozitif) elektrod",
   "kod": "Yükseltilmiş ekstremite: araştırıcı (+) + indifferent; ad **pozitif elektrodun yerine** göre.",
@@ -3813,13 +3813,13 @@
   "hl": "EKG’da, depolarizasyon ve repolarizasyon dalgaların pozitif veya negatif defleksiyonlu çizilmesi pozitif (araştıran) elektrotların yerleşim yerlerine göre değişir.",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "EKGde dalgaların pozitif ya da negatif defleksiyonlu çizilmesini ne belirler?",
+  "stem": "EKG'de dalgaların pozitif ya da negatif defleksiyonlu çizilmesini ne belirler?",
   "o": [
    "Kalp hızının düzeyi",
    "Kağıt hızının ayarı",
    "Hastanın yaşı",
-   "Pozitif (araştıran) elektrotların yerleşim yeri",
-   "Kalibrasyon voltajı"
+   "Pozitif elektrotların yeri",
+   "Kalibrasyon voltajının ayarı"
   ],
   "why": "EKG’da, depolarizasyon ve repolarizasyon dalgaların pozitif veya negatif defleksiyonlu çizilmesi pozitif (araştıran)",
   "kod": "Defleksiyon yönü ← **pozitif (araştıran) elektrodun yeri**.",
@@ -3844,7 +3844,7 @@
   "o": [
    "Dalga hiç oluşmaz",
    "Başta dalga en yüksek pozitif değerindedir",
-   "Başta iyon değişimi olmadığı için dalga yoktur, potansiyel kas lifinin yarısındayken dalga en negatif değerine ulaşır",
+   "Potansiyel lifin yarısındayken dalga en negatiftir",
    "Potansiyel lifin yarısındayken dalga en pozitif değerindedir",
    "Dalga yalnız repolarizasyonda görülür"
   ],
@@ -3867,9 +3867,9 @@
   "hl": "aVR; V1 ve V2 -- negatif fleksiyonlu; V3 -- bifaziktır",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Standart derivasyonlarda aVR, V1-V2 ve V3in defleksiyonu nasıldır?",
+  "stem": "Standart derivasyonlarda aVR, V1-V2 ve V3'ün defleksiyonu nasıldır?",
   "o": [
-   "aVR, V1 ve V2 negatif defleksiyonlu, V3 bifaziktir",
+   "aVR, V1 ve V2 negatif, V3 bifaziktir",
    "V1 ve V2 pozitif defleksiyonludur",
    "aVR bifaziktir",
    "V3 negatif defleksiyonludur",
@@ -3897,10 +3897,10 @@
   "stem": "EKG incelenirken hangi basamaklar izlenir?",
   "o": [
    "Yalnız tek derivasyon incelenir",
-   "Kayıt kalitesi, hasta adı ve tarih, kalibrasyon, P dalgası, P-QRS ilişkisi, P ve QRS hızları, aralıklar ve segmentler ile tüm derivasyonlardaki dalgaların sırayla gözden geçirilmesi",
-   "Kalibrasyona bakılmaz",
+   "Kalibrasyon, P-QRS ilişkisi, hız ve aralıklar",
+   "Kalibrasyona bakılmadan yalnız dalgalar incelenir",
    "P-QRS ilişkisi değerlendirilmez",
-   "Yalnız kalp hızına bakılır"
+   "Yalnız kalp hızına ve ritmin düzenine bakılır"
   ],
   "why": "EKG nasıl incelenir ? Kayıt kalitesi ? • Hastanın ismi ve tarih",
   "kod": "EKG inceleme: kalite → kalibrasyon → P → P-QRS ilişkisi → hızlar → aralık/segment → tüm derivasyonlar.",
@@ -3925,7 +3925,7 @@
   "o": [
    "Septum depolarizasyonunun yönü soldan sağadır",
    "Sağ ve sol ventrikül sırayla depolarize olur",
-   "Önce septumdan başlar ve yönü sağdan soladır, sonra sağ ve sol ventrikül eş zamanlı depolarize olur (sağ soldan sağa, sol sağdan sola)",
+   "Önce septum, sonra iki ventrikül birlikte",
    "Önce apeksten başlar",
    "Sol ventrikülde yön soldan sağadır"
   ],
@@ -3954,7 +3954,7 @@
    "Yalnız izoelektrik hattın süresini ölçer",
    "Kalp hızını doğrudan verir",
    "Yalnız segmentlerin süresini ölçer",
-   "Kapsadıkları dalgaların ve segmentlerin toplam süresini ölçer"
+   "Dalga ve segmentlerin toplam süresini"
   ],
   "why": "R - R Aralığı ( İntervali ) İntervaller kapsadıkları dalgaların ve",
   "kod": "İnterval = dalga + segment **toplam süresi**.",
