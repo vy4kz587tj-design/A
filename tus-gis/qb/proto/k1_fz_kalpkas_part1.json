@@ -2807,5 +2807,140 @@
    "C": "Atriyum sistolünü başlatır.",
    "D": "Dinlenim potansiyelini korur."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kalpkas",
+  "p": 5,
+  "hl": "Dört boşluk içerir  2 atrium  2 ventrikül  Kapaklar  Major venler",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin yapısında hangi bölümler sayılır?",
+  "o": [
+   "Pulmoner trunkus ven olarak sayılır",
+   "Major venler arasında aorta sayılır",
+   "Üç boşluk içerir",
+   "Kalpte kapak bulunmaz",
+   "Dört boşluk (2 atriyum, 2 ventrikül), kapaklar, major venler (süperior ve inferior vena cava, pulmoner venler) ve major arterler (aorta, pulmoner trunkus)"
+  ],
+  "why": "Kalbin yapısı  Dört boşluk içerir  2 atrium  2 ventrikül",
+  "kod": "Kalp: 4 boşluk + kapaklar + major venler (VCS, VCİ, vv. pulmonales) + major arterler (aorta, truncus pulmonalis).",
+  "bolum": "Yayılma süreleri ve kasılma",
+  "akilda": "Yayılma|**P dalgası** atriyum depolarizasyonu, **0,09 sn** · **PR aralığı** atriyumdan ventriküler kas liflerine iletim, **0,16 sn** · **QRS** ventrikül depolarizasyonu, **0,06 sn** · **SAD'den ventrikül kasına 0,16 sn**; **ventriküllerde yayılma 0,06 sn**; **SAD'den son liflere 0,22 sn**; **endokarddan epikarda 0,03 sn** · **Septal aktivasyon soldan sağa**, interventriküler septumun **sol yüzünün orta bölümünden**; **en son aktivasyon sol ventrikülün posterobazal epikardiyal yüzü** · **Depolarizasyonu kasılma (sistol), repolarizasyonu gevşeme (diyastol)** izler · Kalp kası **tüm kasılma fazında mutlak refrakter**; **tetanus oluşturulamaz**; patolojik durumda depolarizasyon komşu bölgeyi uyarabilir (**re-entry**)",
+  "a": "E",
+  "x": {
+   "A": "Pulmoner trunkus major arterler arasındadır.",
+   "B": "Aorta major arterler arasındadır.",
+   "C": "Kalp dört boşluk içerir.",
+   "D": "Kapaklar yapı bölümleri arasında sayılmıştır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kalpkas",
+  "p": 13,
+  "hl": "Sinüs düğümünden çıkan uyarı (aksiyon potansiyeli) kalp kası kitlesi içinde belirli bir yol izleyerek yayılır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin özel ileti sistemi nasıl tanımlanır?",
+  "o": [
+   "Kalp kasının kasılma sırası",
+   "Kapakların açılma sırası",
+   "AV düğümden çıkan uyarının izlediği yol",
+   "Koroner damarların dağılımı",
+   "Sinüs düğümünden çıkan aksiyon potansiyelinin kalp kası kitlesi içinde izlediği belirli yol"
+  ],
+  "why": "Kalpte İleti Sistemi  Sinüs düğümünden çıkan uyarı (aksiyon potansiyeli) kalp",
+  "kod": "İleti sistemi = SA düğüm uyarısının kas kitlesinde izlediği **belirli yol**.",
+  "bolum": "Yayılma süreleri ve kasılma",
+  "akilda": "Yayılma|**P dalgası** atriyum depolarizasyonu, **0,09 sn** · **PR aralığı** atriyumdan ventriküler kas liflerine iletim, **0,16 sn** · **QRS** ventrikül depolarizasyonu, **0,06 sn** · **SAD'den ventrikül kasına 0,16 sn**; **ventriküllerde yayılma 0,06 sn**; **SAD'den son liflere 0,22 sn**; **endokarddan epikarda 0,03 sn** · **Septal aktivasyon soldan sağa**, interventriküler septumun **sol yüzünün orta bölümünden**; **en son aktivasyon sol ventrikülün posterobazal epikardiyal yüzü** · **Depolarizasyonu kasılma (sistol), repolarizasyonu gevşeme (diyastol)** izler · Kalp kası **tüm kasılma fazında mutlak refrakter**; **tetanus oluşturulamaz**; patolojik durumda depolarizasyon komşu bölgeyi uyarabilir (**re-entry**)",
+  "a": "E",
+  "x": {
+   "A": "İleti sistemi uyarının yayılma yoludur.",
+   "B": "Kapak hareketi basınç farkına bağlıdır.",
+   "C": "Uyarı sinüs düğümünden çıkar.",
+   "D": "Bu dolaşım yapısıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kalpkas",
+  "p": 33,
+  "hl": "Dihidropridin reseptörlerinin uyarılması ile başlatılan kalsiyum akımı Kalsiyumla indüklenen kalsiyumun salıverilmesi",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalp kasında uyarılma-kasılma bağlantısı hangi zincirle işler?",
+  "o": [
+   "Riyanodin reseptörünün uyarılmasıyla başlar",
+   "Aktin-miyozin etkileşimi gerekmez",
+   "Kalsiyum akımı olmadan kasılma gelişir",
+   "Dihidropiridin reseptörlerinin uyarılmasıyla başlayan kalsiyum akımı, kalsiyumla indüklenen kalsiyum salıverilmesi ve aktin-miyozin çapraz köprüleri",
+   "Kalsiyum yalnız hücre dışından gelir"
+  ],
+  "why": "Kasılma Dihidropridin reseptörlerinin uyarılması ile başlatılan kalsiyum akımı Kalsiyumla indüklenen kalsiyumun salıverilmesi",
+  "kod": "DHP reseptörü → Ca akımı → **CICR** (riyanodin) → aktin-miyozin çapraz köprü.",
+  "bolum": "Yayılma süreleri ve kasılma",
+  "akilda": "Yayılma|**P dalgası** atriyum depolarizasyonu, **0,09 sn** · **PR aralığı** atriyumdan ventriküler kas liflerine iletim, **0,16 sn** · **QRS** ventrikül depolarizasyonu, **0,06 sn** · **SAD'den ventrikül kasına 0,16 sn**; **ventriküllerde yayılma 0,06 sn**; **SAD'den son liflere 0,22 sn**; **endokarddan epikarda 0,03 sn** · **Septal aktivasyon soldan sağa**, interventriküler septumun **sol yüzünün orta bölümünden**; **en son aktivasyon sol ventrikülün posterobazal epikardiyal yüzü** · **Depolarizasyonu kasılma (sistol), repolarizasyonu gevşeme (diyastol)** izler · Kalp kası **tüm kasılma fazında mutlak refrakter**; **tetanus oluşturulamaz**; patolojik durumda depolarizasyon komşu bölgeyi uyarabilir (**re-entry**)",
+  "a": "D",
+  "x": {
+   "A": "Zincir dihidropiridin reseptörünün uyarılmasıyla başlar.",
+   "B": "Kasılma aktin-miyozin çapraz köprüleriyle olur.",
+   "C": "Kasılma kalsiyum akımıyla başlar.",
+   "E": "Sarkoplazmik retikulumdan da kalsiyum salıverilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kalpkas",
+  "p": 39,
+  "hl": "Kalbe gelen otonom sinirler prepotansiyel oluşumunu arttırır ya da azaltır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalbin otonom inervasyonunun işlevi nedir?",
+  "o": [
+   "Otonom sinirler yalnız kasılma gücünü etkiler",
+   "Kalbe gelen otonom sinirler prepotansiyel oluşumunu artırır ya da azaltır ve kalp çalışmasının ekstrensek düzenlenmesinde rol oynar",
+   "Prepotansiyel otonom etkiden bağımsızdır",
+   "Otonom sinirler yalnız prepotansiyeli artırır",
+   "Otonom inervasyon intrensek düzenlemedir"
+  ],
+  "why": "Kalbin Otonom İnervasyonu Kalbe gelen otonom sinirler prepotansiyel oluşumunu arttırır ya da",
+  "kod": "Otonom sinirler: **prepotansiyel** oluşumunu ↑/↓ → ekstrensek düzenleme.",
+  "bolum": "Yayılma süreleri ve kasılma",
+  "akilda": "Yayılma|**P dalgası** atriyum depolarizasyonu, **0,09 sn** · **PR aralığı** atriyumdan ventriküler kas liflerine iletim, **0,16 sn** · **QRS** ventrikül depolarizasyonu, **0,06 sn** · **SAD'den ventrikül kasına 0,16 sn**; **ventriküllerde yayılma 0,06 sn**; **SAD'den son liflere 0,22 sn**; **endokarddan epikarda 0,03 sn** · **Septal aktivasyon soldan sağa**, interventriküler septumun **sol yüzünün orta bölümünden**; **en son aktivasyon sol ventrikülün posterobazal epikardiyal yüzü** · **Depolarizasyonu kasılma (sistol), repolarizasyonu gevşeme (diyastol)** izler · Kalp kası **tüm kasılma fazında mutlak refrakter**; **tetanus oluşturulamaz**; patolojik durumda depolarizasyon komşu bölgeyi uyarabilir (**re-entry**)",
+  "a": "B",
+  "x": {
+   "A": "Prepotansiyel üzerinden hız da etkilenir.",
+   "C": "Otonom sinirler prepotansiyel oluşumunu etkiler.",
+   "D": "Sinirler prepotansiyeli artırabilir ya da azaltabilir.",
+   "E": "Otonom etki ekstrensek düzenlemedir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_kalpkas",
+  "p": 51,
+  "hl": "1. Kalpte eksitasyon Sino Atriyal Düğüm’ den başlar. 2. Atrial internodal yollar ile 3. A-V düğüm",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Kalpte eksitasyon hangi sırayı izler?",
+  "o": [
+   "His demetinden sonra AV düğüme geçer",
+   "Purkinje liflerinden başlar",
+   "Sinoatriyal düğüm → atriyal internodal yollar → AV düğüm → His demeti → Purkinje lifleri ile ventriküllere",
+   "AV düğümden başlar",
+   "İnternodal yollar ventriküllerdedir"
+  ],
+  "why": "Kalpte Eksitasyon 1. Kalpte eksitasyon Sino Atriyal Düğüm’ den başlar. 2.",
+  "kod": "Eksitasyon: **SA → internodal → AV → His → Purkinje**.",
+  "bolum": "Yayılma süreleri ve kasılma",
+  "akilda": "Yayılma|**P dalgası** atriyum depolarizasyonu, **0,09 sn** · **PR aralığı** atriyumdan ventriküler kas liflerine iletim, **0,16 sn** · **QRS** ventrikül depolarizasyonu, **0,06 sn** · **SAD'den ventrikül kasına 0,16 sn**; **ventriküllerde yayılma 0,06 sn**; **SAD'den son liflere 0,22 sn**; **endokarddan epikarda 0,03 sn** · **Septal aktivasyon soldan sağa**, interventriküler septumun **sol yüzünün orta bölümünden**; **en son aktivasyon sol ventrikülün posterobazal epikardiyal yüzü** · **Depolarizasyonu kasılma (sistol), repolarizasyonu gevşeme (diyastol)** izler · Kalp kası **tüm kasılma fazında mutlak refrakter**; **tetanus oluşturulamaz**; patolojik durumda depolarizasyon komşu bölgeyi uyarabilir (**re-entry**)",
+  "a": "C",
+  "x": {
+   "A": "His demeti AV düğümden sonra gelir.",
+   "B": "Purkinje lifleri sondadır.",
+   "D": "Eksitasyon SA düğümden başlar.",
+   "E": "İnternodal yollar atriyumlardadır."
+  }
  }
 ]

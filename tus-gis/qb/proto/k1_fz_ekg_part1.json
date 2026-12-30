@@ -3697,5 +3697,275 @@
    "D": "Patolojik Q kaybolmaz.",
    "E": "ST değişikliği T'den önce düzelir."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 19,
+  "hl": "E) Tüm kas repolarize durumda bulunduğunda, tüm kasın hücre dışı pozitif yüklü olduğundan",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "EKGde izoelektrik hattın kaydedilme nedeni nedir?",
+  "o": [
+   "Kasın yarısı depolarize olduğunda izoelektrik hat kaydedilir",
+   "Pozitif yük bulunduğu için voltaj oluşmaz",
+   "Tüm kasın dış yüzü aynı yükte olduğunda (tümü depolarize veya tümü repolarize) potansiyel farkı oluşmaz",
+   "İzoelektrik hat elektrot bağlanmadığında oluşur",
+   "İzoelektrik hat yalnız repolarizasyon sırasında görülür"
+  ],
+  "why": "EKG izoelektrik hattı kaydetmeye devam eder çünkü bu süre boyunca tüm",
+  "kod": "İzoelektrik hat: kasın tümü aynı yükte (hepsi depolarize ya da hepsi repolarize) → **potansiyel farkı yok**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "C",
+  "x": {
+   "A": "Bu durumda potansiyel farkı en yüksektir.",
+   "B": "Voltaj oluşmaması pozitif yük bulunmamasına bağlıdır.",
+   "D": "Slaytta neden yük dağılımının eşitliğidir.",
+   "E": "Hem tam depolarize hem tam repolarize durumda görülür."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 27,
+  "hl": "Negatif elektrot soğ kola, • Pozitif elektrot sol bacağa bağlanarak karşılaştırılır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Derivasyon III (DIII) nasıl bağlanır?",
+  "o": [
+   "Pozitif elektrot sağ kola bağlanır",
+   "İki elektrot da aynı ekstremiteye bağlanır",
+   "Negatif elektrot sağ kola, pozitif elektrot sol bacağa",
+   "Negatif elektrot sağ kola, pozitif elektrot sol kola",
+   "Negatif elektrot sol kola, pozitif elektrot sol bacağa bağlanır"
+  ],
+  "why": "Derivasyon III (D III) • Negatif elektrot soğ kola, • Pozitif",
+  "kod": "DIII: **negatif sol kol**, **pozitif sol bacak**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "E",
+  "x": {
+   "A": "DIIIte pozitif elektrot sol bacaktadır.",
+   "B": "Derivasyon iki ayrı noktayı karşılaştırır.",
+   "C": "Bu bağlantı DIIye aittir.",
+   "D": "Bu bağlantı DIe aittir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 42,
+  "hl": "Bipolar derivasyonlardan farklı olarak burada 1 pozitif ve 2 negatif, yani toplam üç elektrot kulanılmaktadır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Unipolar derivasyonlar bipolarlardan nasıl ayrılır?",
+  "o": [
+   "Voltajları bipolarlardan yüksektir",
+   "Bipolarlardan farklı olarak 1 pozitif ve 2 negatif olmak üzere toplam üç elektrot kullanılır, voltajları düşük olduğu için cihaz yükseltmesiyle gösterilir",
+   "2 pozitif ve 1 negatif elektrot kullanılır",
+   "Elektrot yerleşimi derivasyonu etkilemez",
+   "İki elektrot kullanılır"
+  ],
+  "why": "Bipolar derivasyonlardan farklı olarak burada 1 pozitif ve 2 negatif, yani toplam",
+  "kod": "Unipolar: **1 pozitif + 2 negatif = 3 elektrot**; voltaj düşük → yükseltme gerekir.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "B",
+  "x": {
+   "A": "Unipolar derivasyonların voltajı düşüktür.",
+   "C": "1 pozitif ve 2 negatif elektrot kullanılır.",
+   "D": "Pozitif elektrodun yeri derivasyonu belirler.",
+   "E": "Unipolarda üç elektrot kullanılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 45,
+  "hl": "Pozitif (araştırıcı) elektrodun sağ kol, sol kol veya sol bacakta bulunmasına göre derivasyon",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Yükseltilmiş ekstremite derivasyonları nasıl kaydedilir?",
+  "o": [
+   "Yalnız iki derivasyon elde edilir",
+   "Derivasyon adı negatif elektroda göre belirlenir",
+   "Pozitif elektrot göğüs duvarına konur",
+   "İki araştırıcı elektrot kullanılır",
+   "Bir araştırıcı (pozitif) elektrot ile bir indifferent elektrot kullanılır; derivasyon pozitif elektrodun sağ kol, sol kol veya sol bacakta bulunmasına göre adlandırılır"
+  ],
+  "why": "Unipolar Derivasyonlar 1 - Yükseltilmiş ekstremite derivasyonları Bir araştırıcı (pozitif) elektrod",
+  "kod": "Yükseltilmiş ekstremite: araştırıcı (+) + indifferent; ad **pozitif elektrodun yerine** göre.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "E",
+  "x": {
+   "A": "Üç ekstremite yerleşimine göre üç derivasyon elde edilir.",
+   "B": "Adlandırma pozitif (araştırıcı) elektrodun yerine göredir.",
+   "C": "Göğüs yerleşimi prekordiyal derivasyonlardadır.",
+   "D": "Bir araştırıcı ve bir indifferent elektrot kullanılır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 54,
+  "hl": "EKG’da, depolarizasyon ve repolarizasyon dalgaların pozitif veya negatif defleksiyonlu çizilmesi pozitif (araştıran) elektrotların yerleşim yerlerine göre değişir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "EKGde dalgaların pozitif ya da negatif defleksiyonlu çizilmesini ne belirler?",
+  "o": [
+   "Kalp hızının düzeyi",
+   "Kağıt hızının ayarı",
+   "Hastanın yaşı",
+   "Pozitif (araştıran) elektrotların yerleşim yeri",
+   "Kalibrasyon voltajı"
+  ],
+  "why": "EKG’da, depolarizasyon ve repolarizasyon dalgaların pozitif veya negatif defleksiyonlu çizilmesi pozitif (araştıran)",
+  "kod": "Defleksiyon yönü ← **pozitif (araştıran) elektrodun yeri**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "D",
+  "x": {
+   "A": "Defleksiyon yönünü elektrot yerleşimi belirler.",
+   "B": "Kağıt hızı süreleri etkiler, yön elektrot yerleşimine bağlıdır.",
+   "C": "Slaytta belirleyici elektrot yerleşimidir.",
+   "E": "Kalibrasyon genlik ölçeğini belirler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 55,
+  "hl": "(II-B) Potansiyel kas lifinin yarısındayken dalga en negatif değerine ulaşır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Araştırıcı elektrot potansiyelin başladığı noktaya yerleştirildiğinde dalga nasıl seyreder?",
+  "o": [
+   "Dalga hiç oluşmaz",
+   "Başta dalga en yüksek pozitif değerindedir",
+   "Başta iyon değişimi olmadığı için dalga yoktur, potansiyel kas lifinin yarısındayken dalga en negatif değerine ulaşır",
+   "Potansiyel lifin yarısındayken dalga en pozitif değerindedir",
+   "Dalga yalnız repolarizasyonda görülür"
+  ],
+  "why": "(II-B) Potansiyel kas lifinin yarısındayken dalga en negatif değerine ulaşır.",
+  "kod": "Araştırıcı elektrot başlangıç noktasında: önce dalga yok → lifin yarısında **en negatif**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "C",
+  "x": {
+   "A": "Potansiyel yayıldıkça dalga oluşur.",
+   "B": "Başta iyon değişimi olmadığı için dalga yoktur.",
+   "D": "Bu noktada dalga en negatif değerine ulaşır.",
+   "E": "Depolarizasyon da dalga oluşturur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 57,
+  "hl": "aVR; V1 ve V2 -- negatif fleksiyonlu; V3 -- bifaziktır",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Standart derivasyonlarda aVR, V1-V2 ve V3in defleksiyonu nasıldır?",
+  "o": [
+   "aVR, V1 ve V2 negatif defleksiyonlu, V3 bifaziktir",
+   "V1 ve V2 pozitif defleksiyonludur",
+   "aVR bifaziktir",
+   "V3 negatif defleksiyonludur",
+   "aVR pozitif, V1-V2 bifaziktir"
+  ],
+  "why": "Prekordiyal horizontal (göğüz) derivasyonları aVR; V1 ve V2 -- negatif fleksiyonlu;",
+  "kod": "**aVR, V1, V2 negatif** · **V3 bifazik**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "A",
+  "x": {
+   "B": "V1 ve V2 negatif defleksiyonludur.",
+   "C": "aVR negatif defleksiyonludur.",
+   "D": "V3 bifaziktir.",
+   "E": "aVR ile V1 ve V2 negatif defleksiyonludur."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 59,
+  "hl": "Kalibrasyon mutlaka aranacak • P dalgası aranacak • P-QRS ilişkisi",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "EKG incelenirken hangi basamaklar izlenir?",
+  "o": [
+   "Yalnız tek derivasyon incelenir",
+   "Kayıt kalitesi, hasta adı ve tarih, kalibrasyon, P dalgası, P-QRS ilişkisi, P ve QRS hızları, aralıklar ve segmentler ile tüm derivasyonlardaki dalgaların sırayla gözden geçirilmesi",
+   "Kalibrasyona bakılmaz",
+   "P-QRS ilişkisi değerlendirilmez",
+   "Yalnız kalp hızına bakılır"
+  ],
+  "why": "EKG nasıl incelenir ? Kayıt kalitesi ? • Hastanın ismi ve tarih",
+  "kod": "EKG inceleme: kalite → kalibrasyon → P → P-QRS ilişkisi → hızlar → aralık/segment → tüm derivasyonlar.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "B",
+  "x": {
+   "A": "Tüm derivasyonlardaki dalgalar gözden geçirilir.",
+   "C": "Kalibrasyon mutlaka aranır.",
+   "D": "P-QRS ilişkisi basamaklar arasındadır.",
+   "E": "Slaytta çok sayıda basamak sayılmıştır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 65,
+  "hl": "İlk olarak Ventriküllerde depolarizasyon Septum’dan başlar. Yönü sağdan soladır.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "QRS kompleksinde ventrikül depolarizasyonu hangi sırayla ilerler?",
+  "o": [
+   "Septum depolarizasyonunun yönü soldan sağadır",
+   "Sağ ve sol ventrikül sırayla depolarize olur",
+   "Önce septumdan başlar ve yönü sağdan soladır, sonra sağ ve sol ventrikül eş zamanlı depolarize olur (sağ soldan sağa, sol sağdan sola)",
+   "Önce apeksten başlar",
+   "Sol ventrikülde yön soldan sağadır"
+  ],
+  "why": "QRS 1. Kompleksi İlk olarak Ventriküllerde depolarizasyon Septum’dan başlar. Yönü sağdan",
+  "kod": "QRS: **septum (sağ→sol)** → iki ventrikül eş zamanlı (sağ: sol→sağ, sol: sağ→sol).",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "C",
+  "x": {
+   "A": "Yönü sağdan soladır.",
+   "B": "Eş zamanlı depolarize olurlar.",
+   "D": "Depolarizasyon septumdan başlar.",
+   "E": "Sol ventrikülde yön sağdan soladır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_fz_ekg",
+  "p": 77,
+  "hl": "İntervaller kapsadıkları dalgaların ve de sigmentlerin toplam süresini ölçer.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "İnterval (aralık) ne ölçer?",
+  "o": [
+   "Yalnız dalga genliğini ölçer",
+   "Yalnız izoelektrik hattın süresini ölçer",
+   "Kalp hızını doğrudan verir",
+   "Yalnız segmentlerin süresini ölçer",
+   "Kapsadıkları dalgaların ve segmentlerin toplam süresini ölçer"
+  ],
+  "why": "R - R Aralığı ( İntervali ) İntervaller kapsadıkları dalgaların ve",
+  "kod": "İnterval = dalga + segment **toplam süresi**.",
+  "bolum": "Miyokard enfarktüsünde EKG",
+  "akilda": "Zaman sırası|**İlk saatler**: **ST** yükselmesi/çökmesi · **Saatler-günler**: patolojik **Q**, **T** ters döner · Önce **ST**, sonra **T** düzelir · **Q ömür boyu** kalır",
+  "a": "E",
+  "x": {
+   "A": "İnterval süre ölçer.",
+   "B": "Segment izoelektrik bölümdür, interval dalga + segmenti kapsar.",
+   "C": "Hız R-R aralığından hesaplanır, intervalin tanımı süredir.",
+   "D": "Dalgaların süresi de kapsanır."
+  }
  }
 ]
