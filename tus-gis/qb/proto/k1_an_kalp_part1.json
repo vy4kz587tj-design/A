@@ -36,10 +36,10 @@
   "stem": "Kalbin biçimi hangisinde doğru verilmiştir?",
   "o": [
    "Yassı disk şeklinde",
-   "Küre şeklinde",
-   "Silindir şeklinde",
+   "Her yönde eşit çaplı küre",
+   "Boydan boya eş çaplı silindir",
    "Tabanı aşağıda, tepesi yukarıda koni",
-   "Tabanı yukarıda, tepesi aşağıda koni şeklinde"
+   "Tabanı yukarıda, tepesi aşağıda koni"
   ],
   "why": "Tabanı yukarıda, tepesi aşağıda",
   "kod": "Kalp: **tabanı yukarıda** koni.",
@@ -62,11 +62,11 @@
   "src": "Komite slaytı",
   "stem": "Erişkinde kalp atım sayısı ve günlük atım sayısı hangisidir?",
   "o": [
-   "Dakikada 40-50, günde 50 bin",
-   "Dakikada 20-30",
-   "Günde 10 bin atar",
-   "Dakikada 70-80, günde yaklaşık 100 bin atım",
-   "Dakikada 100-120"
+   "Dakikada 40-50, günde yaklaşık 50 bin",
+   "Dakikada 20-30, günde yaklaşık 36 bin",
+   "Dakikada 70-80, günde yaklaşık 10 bin",
+   "Dakikada 70-80, günde yaklaşık 100 bin",
+   "Dakikada 100-120, günde yaklaşık 160 bin"
   ],
   "why": "Erişkin kalp atım sayısı dakikada / 70-80",
   "kod": "Kalp: **70-80/dk**, günde 100 bin atım.",
@@ -116,10 +116,10 @@
   "src": "Komite slaytı",
   "stem": "Kalbin orta hatta göre yerleşimi nasıldır?",
   "o": [
-   "2/3'ü orta hattın solunda, 1/3'ü sağındadır",
+   "2/3'ü solda, 1/3'ü sağda",
    "Yarısı solda, yarısı sağda",
-   "Tamamı solda",
-   "Tamamı orta hatta",
+   "Tamamı orta hattın solunda",
+   "Tamamı orta hat üzerinde",
    "2/3'ü sağda, 1/3'ü solda"
   ],
   "why": "Kalbin 2/3’ü orta hattın / solunda",
@@ -143,11 +143,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbin ölçüleri ve ağırlığı hangisinde doğru verilmiştir?",
   "o": [
-   "Erkekte 250, kadında 300 gr",
-   "9 cm boy, 12 cm genişlik",
-   "20 cm boyundadır",
-   "Ağırlığı her iki cinste 500 gr",
-   "12 cm boy, 9 cm genişlik, 6 cm kalınlık; erkekte 300 gr, kadında 250 gr"
+   "12x9x6 cm; erkekte 250, kadında 300 g",
+   "9x12x6 cm; erkekte 300, kadında 250 g",
+   "20x9x6 cm; erkekte 300, kadında 250 g",
+   "12x9x6 cm; her iki cinste 500 g",
+   "12x9x6 cm; erkekte 300, kadında 250 g"
   ],
   "why": "Kalp: 12 cm boyunda, 9 cm",
   "kod": "Kalp: **12×9×6 cm**; E 300 g, K 250 g.",
@@ -156,7 +156,7 @@
   "a": "E",
   "x": {
    "A": "Slaytta tersi verilir.",
-   "B": "Ölçüler yer değiştirmiştir.",
+   "B": "Boy ile genişlik yer değiştirmiştir.",
    "C": "Slaytta 12 cm verilir.",
    "D": "Slaytta 300 ve 250 gr verilir."
   }
@@ -170,11 +170,11 @@
   "src": "Komite slaytı",
   "stem": "Apex cordis göğüs duvarında hangi noktaya denk gelir?",
   "o": [
-   "Sternumun arkasında orta hatta",
-   "Orta hattan 2 cm dışta",
-   "Sol meme başının altında, 5. interkostal aralıkta orta hattan 8-10 cm dışta",
-   "2. interkostal aralıkta",
-   "Sağ meme başının altında"
+   "Sternumun arkasında, tam orta hat üzerinde",
+   "Sol 5. interkostal aralık, orta hattan 2 cm dışta",
+   "Sol 5. interkostal aralık, orta hattan 8-10 cm dışta",
+   "Sol 2. interkostal aralık, orta hattan 8-10 cm dışta",
+   "Sağ 5. interkostal aralık, orta hattan 8-10 cm dışta"
   ],
   "why": "Kalbin tepesine apex cordis",
   "kod": "Apeks: **5. interkostal aralık**, orta hattan 8-10 cm sol.",
@@ -197,11 +197,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbin tabanını (basis cordis) hangi boşluklar oluşturur?",
   "o": [
-   "Yalnız atrium dextrum",
-   "Yalnız ventriculus sinister",
-   "Truncus pulmonalis",
-   "Atrium sinistrumun tümü ve atrium dextrumun küçük bir bölümü",
-   "Ventriculus sinister ve dexter"
+   "Yalnız sağ atrium, sol atrium katılmadan",
+   "Yalnız sol ventrikül, atriumlar katılmadan",
+   "Truncus pulmonalis ile sağ ventrikülün üst bölümü",
+   "Sol atriumun tümü, sağ atriumun küçük bölümü",
+   "Sol ventrikülün tümü, sağ ventrikülün küçük bölümü"
   ],
   "why": "Basis cordis atrium / sinistrum’un tümü",
   "kod": "Taban: **sol atrium** (+ sağ atriumun azı).",
@@ -224,11 +224,11 @@
   "src": "Komite slaytı",
   "stem": "Basis cordisin omurga hizası yatarken ve ayaktayken nasıldır?",
   "o": [
-   "Ayakta 2-5 hizasında",
-   "Yatarken 5-8. göğüs omurları, ayakta 6-9. göğüs omurları hizasında",
-   "Yatarken 6-9, ayakta 5-8",
-   "Her iki durumda da 1-4",
-   "Pozisyonla değişmez"
+   "Yatarken 5-8., ayakta 2-5. göğüs omurları",
+   "Yatarken 5-8., ayakta 6-9. göğüs omurları",
+   "Yatarken 6-9., ayakta 5-8. göğüs omurları",
+   "Yatarken ve ayakta 1-4. göğüs omurları",
+   "Yatarken ve ayakta 5-8. göğüs omurları"
   ],
   "why": "Yatan bir şahısta basis cordis 5.-8.göğüs",
   "kod": "Yatarken **T5-8**, ayakta T6-9.",
@@ -251,11 +251,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbin kenarları ve oluşturan boşluklar hangisinde doğru verilmiştir?",
   "o": [
-   "Sağ kenarı atrium dextrum, üst kenarı atrium sinistrum oluşturur",
-   "Kalbin iki kenarı vardır",
-   "Alt kenarı atrium dextrum oluşturur",
-   "Üst kenarı ventriculus sinister oluşturur",
-   "Sağ kenarı ventriculus dexter oluşturur"
+   "Sağ kenar atrium dextrum, üst kenar atrium sinistrum",
+   "Kalbin yalnız sağ ve sol olmak üzere iki kenarı vardır",
+   "Alt kenar atrium dextrum, üst kenar atrium sinistrum",
+   "Sağ kenar atrium dextrum, üst kenar ventriculus sinister",
+   "Sağ kenar ventriculus dexter, üst kenar atrium sinistrum"
   ],
   "why": "Kalbin 4 kenarı vardır",
   "kod": "Sağ kenar sağ atrium, üst kenar sol atrium.",
@@ -305,11 +305,11 @@
   "src": "Komite slaytı",
   "stem": "Facies pulmonalis dextra ve sinistra hangi boşluklar tarafından oluşturulur?",
   "o": [
-   "Sağdaki daha dar olup sağ atrium tarafından oluşturulur",
-   "Her ikisi de sol ventrikül tarafından oluşur",
-   "Sağdaki daha geniştir",
-   "Sağdaki ventriculus dexter tarafından oluşur",
-   "Akciğerlerle temas etmez"
+   "Sağdaki sağ atrium tarafından; daha dardır",
+   "Her ikisi de yalnız sol ventrikül tarafından",
+   "Sağdaki sağ atrium tarafından; daha geniştir",
+   "Sağdaki sağ ventrikül tarafından; daha dardır",
+   "Akciğerle temas etmeyen ventriküller tarafından"
   ],
   "why": "Facies / pulmonalis / dextra-sinistra",
   "kod": "Sağ pulmoner yüz: **dar**, sağ atrium.",
@@ -332,11 +332,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbin boşlukları ve yerleşimi hangisinde doğru verilmiştir?",
   "o": [
-   "Ventriküller tabandadır",
-   "Atriumlar tepe tarafındadır",
-   "Tepeye yakın olanlar ventriküller, tabana yakın olanlar atriumlardır",
-   "Kalp üç boşluktan oluşur",
-   "Tepeye yakın olanlar atriumlardır"
+   "Dört boşluğun tümü tabana yakın yerleşir",
+   "Dört boşluğun tümü tepeye yakın yerleşir",
+   "Ventriküller tepeye, atriumlar tabana yakındır",
+   "Kalp iki atrium ve tek ventrikülden oluşur",
+   "Atriumlar tepeye, ventriküller tabana yakındır"
   ],
   "why": "Kalp 4 boşluktan / ibarettir",
   "kod": "Tepe: **ventriküller**; taban: atriumlar.",
@@ -344,8 +344,8 @@
   "akilda": "Kalp ölçüleri|12×9×6 cm · Erkek 300 g, kadın 250 g · 2/3 solda · Dakikada 70-80 atım, 70 ml/atım, 5 L/dk",
   "a": "C",
   "x": {
-   "A": "Tepeye yakındırlar.",
-   "B": "Tabana yakındırlar.",
+   "A": "Ventriküller tepeye yakındır.",
+   "B": "Atriumlar tabana yakındır.",
    "D": "Dört boşluk vardır.",
    "E": "Slaytta ventriküller verilir."
   }
@@ -386,11 +386,11 @@
   "src": "Komite slaytı",
   "stem": "Auricula nedir?",
   "o": [
-   "Perikardın çıkmazlarıdır",
-   "Koroner arter dallarıdır",
-   "Ventriküllerin çıkıntılarıdır",
-   "Kapakçıkların uzantılarıdır",
-   "Atriumların öne doğru yaptığı cep şeklindeki çıkıntılardır"
+   "Perikard kesesinin arkadaki çıkmazı",
+   "Koroner arterlerin ilk yan dalı",
+   "Ventriküllerin öne doğru cep şeklindeki çıkıntısı",
+   "Kapakçıkların ventriküle uzanan bölümü",
+   "Atriumların öne doğru cep şeklindeki çıkıntısı"
   ],
   "why": "Atriumların öne doğru yaptıkları cep",
   "kod": "Aurikula: **atriumun cep çıkıntısı**.",
@@ -440,11 +440,11 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum'un biçimi ve açılan büyük venler hangisinde doğru verilmiştir?",
   "o": [
-   "Arka-üstüne VCI açılır",
-   "Aorta buradan çıkar",
-   "Koni şeklindedir",
-   "Küp şeklindedir; arka-üst bölümüne v. cava superior, arka-alt bölümüne v. cava inferior açılır",
-   "Ön bölümüne pulmoner venler açılır"
+   "Küp; arka-üstte v. cava inferior, arka-altta v. cava superior",
+   "Küp; arka-üstte v. cava superior, önde aorta ascendens",
+   "Koni; arka-üstte v. cava superior, arka-altta v. cava inferior",
+   "Küp; arka-üstte v. cava superior, arka-altta v. cava inferior",
+   "Küp; ön bölümünde dört adet v. pulmonalis"
   ],
   "why": "Atrium dextrum (sağ atrium) / • Küp şeklindedir",
   "kod": "Sağ atrium: **küp**, üstte VCS, altta VCI.",
@@ -495,10 +495,10 @@
   "stem": "Sağ atriumun dış duvarındaki oluk ve iç yüzdeki karşılığı hangisidir?",
   "o": [
    "Dışta sulcus terminalis, içte crista terminalis",
-   "Dışta sulcus coronarius, içte crista",
-   "Dışta fossa ovalis bulunur",
+   "Dışta sulcus coronarius, içte crista terminalis",
+   "Dışta fossa ovalis, içte limbus fossae ovalis",
    "Yalnız iç yüzde oluk bulunur",
-   "Dışta crista terminalis, içte sulcus"
+   "Dışta crista terminalis, içte sulcus terminalis"
   ],
   "why": "Atrium / dextrum’un / dış / duvarında sulcus terminalis",
   "kod": "Dışta sulkus, içte **crista terminalis**.",
@@ -521,11 +521,11 @@
   "src": "Komite slaytı",
   "stem": "Fossa ovalis nerede bulunur ve belirgin kenarına ne denir?",
   "o": [
-   "Septum interventricularede bulunur",
-   "Sol atriumda bulunur",
-   "Foramen vena cava superiorisin altında",
-   "Kenarına crista terminalis denir",
-   "Foramen vena cava inferiorisin sol üst kısmında; kenarına limbus fossae ovalis denir"
+   "Septum interventricularenin üstü; limbus fossae ovalis",
+   "Sol atriumun arka duvarı; limbus fossae ovalis",
+   "V. cava superior deliğinin sol altı; limbus fossae ovalis",
+   "V. cava inferior deliğinin sol üstü; crista terminalis",
+   "V. cava inferior deliğinin sol üstü; limbus fossae ovalis"
   ],
   "why": "Fossa ovalis: For.vena cava / inferior’is in sol üst",
   "kod": "Fossa ovalis: VCI deliğinin **sol üstü**, kenarı limbus.",
@@ -548,11 +548,11 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus dexter hangi yüzün büyük bölümünü oluşturur?",
   "o": [
-   "Basis cordisi",
-   "Facies diaphragmaticanın tamamını",
-   "Facies pulmonalis dextrayı",
-   "Facies sternocostalisin büyük bölümünü",
-   "Apex cordisi"
+   "Basis cordis",
+   "Facies diaphragmatica",
+   "Facies pulmonalis dextra",
+   "Facies sternocostalis",
+   "Apex cordis"
   ],
   "why": "Kalbin facies sternocostalis’in büyük",
   "kod": "Ön yüzün çoğu: **sağ ventrikül**.",
@@ -575,11 +575,11 @@
   "src": "Komite slaytı",
   "stem": "Crista supraventricularis nerede bulunur?",
   "o": [
-   "Sol ventrikül içinde",
-   "Septum interatrialede",
-   "Ostium atrioventriculare dextrum ile ostium trunci pulmonalis arasında, yukarıda",
-   "Apex cordiste",
-   "Sağ atriumun dış duvarında"
+   "Sol AV delik ile ostium aortae arasında",
+   "Septum interatrialede limbusun çevresinde",
+   "Sağ AV delik ile ostium trunci pulmonalis arasında",
+   "Apex cordiste iki ventrikülün birleşiminde",
+   "Sağ atriumun dış duvarında sulcus boyunca"
   ],
   "why": "Crista supraventricularis ostium",
   "kod": "Krista supraventrikularis: **triküspit ile pulmoner ağız arası**.",
@@ -630,7 +630,7 @@
   "stem": "Sağ atrium ile sağ ventrikül arasındaki delikte hangi kapak bulunur?",
   "o": [
    "Valva atrioventricularis sinistra",
-   "Valva atrioventricularis dextra (triküspit kapak)",
+   "Valva atrioventricularis dextra",
    "Valva trunci pulmonalis",
    "Valva aortae",
    "Valvula sinus coronarii"
@@ -656,11 +656,11 @@
   "src": "Komite slaytı",
   "stem": "Ostium trunci pulmonalis'in çapı ve kapakçıkları hangisidir?",
   "o": [
-   "3 cm çapındadır, diastolde kapanır; 3 adet valvula semilunaris bulunur",
-   "1 cm çapındadır",
-   "2 adet kapakçığı vardır",
-   "Sistolde kapanır",
-   "Kapakçık bulunmaz"
+   "3 cm çapında; 3 semilunar kapakçık, diastolde kapanır",
+   "1 cm çapında; 3 semilunar kapakçık, diastolde kapanır",
+   "3 cm çapında; 2 semilunar kapakçık, diastolde kapanır",
+   "3 cm çapında; 3 semilunar kapakçık, sistolde kapanır",
+   "3 cm çapında; ağzında hiçbir kapakçık bulunmaz"
   ],
   "why": "Delik 3 cm çapında olup / diastolde / kapanır",
   "kod": "Pulmoner ağız: **3 cm**, 3 semilunar kapak, diastolde kapanır.",
@@ -683,11 +683,11 @@
   "src": "Komite slaytı",
   "stem": "Atrium ve ventrikül iç yüzündeki kas yapıları hangisinde doğru verilmiştir?",
   "o": [
-   "Atriumlarda musculi pectinati, ventriküllerde trabecula carnea bulunur",
-   "Ventriküllerde musculi pectinati bulunur",
-   "Atriumlarda trabecula carnea bulunur",
-   "Hiçbirinde kas çıkıntısı yoktur",
-   "İkisinde de aynı yapı bulunur"
+   "Atriumda mm. pectinati, ventrikülde trabecula carnea",
+   "Atriumda ve ventrikülde yalnız mm. pectinati",
+   "Atriumda trabecula carnea, ventrikülde mm. pectinati",
+   "Atriumda ve ventrikülde kas çıkıntısı bulunmaz",
+   "Atriumda ve ventrikülde yalnız trabecula carnea"
   ],
   "why": "Atriumlarda m.pectinati, / ventriküllerde bunun yerine",
   "kod": "Atrium: pektinat kas; ventrikül: **trabekula karnea**.",
@@ -698,7 +698,7 @@
    "B": "Bu yapı atriumlardadır.",
    "C": "Bu yapı ventriküllerdedir.",
    "D": "Her ikisinde de vardır.",
-   "E": "Yapılar farklıdır."
+   "E": "Atriumların iç yüzünde musculi pectinati bulunur."
   }
  },
  {
@@ -710,11 +710,11 @@
   "src": "Komite slaytı",
   "stem": "Atrium sinistrum'un sağ atriuma göre özellikleri hangisidir?",
   "o": [
-   "Daha büyüktür, duvarı incedir",
-   "Tabanın küçük kısmını oluşturur",
-   "Apeksi oluşturur",
-   "Daha küçüktür fakat duvarı kalındır; kalbin tabanının büyük kısmını oluşturur",
-   "Duvarı sağ atriumdan incedir"
+   "Daha büyük ve ince duvarlıdır; tabanın büyük kısmını yapar",
+   "Daha küçük ve kalın duvarlıdır; tabanın küçük kısmını yapar",
+   "Daha küçük ve kalın duvarlıdır; apeksin büyük kısmını yapar",
+   "Daha küçük ve kalın duvarlıdır; tabanın büyük kısmını yapar",
+   "Daha küçük ve ince duvarlıdır; tabanın büyük kısmını yapar"
   ],
   "why": "Atrium sinistrum (sol atrium) / • Atrium dextrumdan daha",
   "kod": "Sol atrium: **küçük ama kalın duvarlı**, tabanı yapar.",
@@ -737,11 +737,11 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus sinister'in duvar kalınlığı hangisidir?",
   "o": [
-   "Sağ ventrikülle aynıdır",
-   "20-25 mm'dir",
-   "Sağ ventrikülün yarısı kadardır",
-   "2-3 mm'dir",
-   "Sağ ventrikülün 3 katıdır (8-12 mm)"
+   "Sağ ventrikülle aynı (8-12 mm)",
+   "Sağ ventrikülün 3 katı (20-25 mm)",
+   "Sağ ventrikülün yarısı (2-3 mm)",
+   "Sağ ventrikülün 3 katı (2-3 mm)",
+   "Sağ ventrikülün 3 katı (8-12 mm)"
   ],
   "why": "Duvar kalınlığı sağ Ventriculus sinister / ventrikülde 3 kat",
   "kod": "Sol ventrikül duvarı: **8-12 mm**, sağın 3 katı.",
@@ -764,11 +764,11 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus sinister'in biçimi hangisidir?",
   "o": [
-   "Kesitte üçgen görünür",
-   "Transvers kesitte hilal şeklindedir",
-   "Sağ ventrikülden daha uzun ve koniktir; transvers kesitte oval görülür",
-   "Daha kısa ve yassıdır",
-   "Küp şeklindedir"
+   "Sağdan uzun ve konik; kesitte üçgen",
+   "Sağdan uzun ve konik; kesitte hilal",
+   "Sağdan uzun ve konik; kesitte oval",
+   "Sağdan kısa ve yassı; kesitte oval",
+   "Küp biçimli; kesitte kare"
   ],
   "why": "Ventriculus dexter’den daha / uzun ve daha konik",
   "kod": "Sol ventrikül: uzun, konik, kesitte **oval**.",
@@ -818,11 +818,11 @@
   "src": "Komite slaytı",
   "stem": "Kalp kapakçıklarının sayısı ve amacı hangisidir?",
   "o": [
-   "2 kapakçık vardır",
-   "Yalnız ventriküllerde bulunur",
-   "4 kapakçık vardır; kan akışının tek yönde ilerlemesini sağlar ve geri dönüşü engeller",
-   "6 kapakçık vardır",
-   "Kanın çift yönlü akmasını sağlar"
+   "2 kapak; kanın tek yönde akmasını sağlar",
+   "4 kapak; tümü ventriküllerin çıkışındadır",
+   "4 kapak; kanın tek yönde akmasını sağlar",
+   "6 kapak; kanın tek yönde akmasını sağlar",
+   "4 kapak; kanın çift yönde akmasını sağlar"
   ],
   "why": "Kalpte 4 kapakçık bulunur",
   "kod": "**4 kapak**, tek yönlü akış.",
@@ -872,11 +872,11 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapak prolapsusunda ne olur?",
   "o": [
-   "Kan sağ atriuma kaçar",
-   "Kan aortaya kaçar",
-   "Erkeklerde sık görülür",
-   "Kan sol ventrikülden sol atriuma kaçar (rejurjitasyon) ve karakteristik üfürüm duyulur",
-   "Üfürüm duyulmaz"
+   "Kan sağ atriuma kaçar ve üfürüm duyulur",
+   "Kan aortaya kaçar ve üfürüm duyulur",
+   "Kan sol atriuma kaçar ve erkeklerde sıktır",
+   "Kan sol atriuma kaçar ve üfürüm duyulur",
+   "Kan sol atriuma kaçar ama üfürüm duyulmaz"
   ],
   "why": "Kanın ventriculus sinister den atrium",
   "kod": "MVP: **sol ventrikül → sol atrium** kaçak, üfürüm.",
@@ -899,11 +899,11 @@
   "src": "Komite slaytı",
   "stem": "Semilunar kapaklar hakkında hangisi doğrudur?",
   "o": [
-   "İki yaprakçıklıdır",
-   "Kanın ventriküllere dönmesini önler, aort kapağı daha güçlüdür",
-   "Kalbin iskeletini oluşturur",
-   "Atriumlara geri akışı önler",
-   "Pulmoner kapak aort kapağından daha kalın ve güçlüdür"
+   "İkişer yaprakçıktan oluşur",
+   "Kanın ventriküllere geri dönmesini önler",
+   "Kalbin fibröz iskeletini oluşturur",
+   "Kanın atriumlara geri dönmesini önler",
+   "Pulmoner kapak aort kapağından kalındır"
   ],
   "why": "Sol taraftaki aortik semilunar kapaktır, / daha kalın",
   "kod": "Semilunar: **aort kapağı daha güçlü**.",
@@ -926,11 +926,11 @@
   "src": "Komite slaytı",
   "stem": "Aorta ve truncus pulmonalis ağzındaki kapakların adları hangisidir?",
   "o": [
-   "Kapak bulunmaz",
-   "Pulmoner ağızda valva aortae",
-   "İkisine de valva atrioventricularis denir",
-   "Aortada valva mitralis",
-   "Aortada valva aortae, truncus pulmonaliste valva trunci pulmonalis"
+   "İki damar ağzında da kapak bulunmaz",
+   "Valva trunci pulmonalis ve valva aortae",
+   "Valva atrioventricularis dextra ve sinistra",
+   "Valva mitralis ve valva trunci pulmonalis",
+   "Valva aortae ve valva trunci pulmonalis"
   ],
   "why": "Aorta’nın ağzındaki kapağa valva aortae",
   "kod": "Aortada **valva aortae**, pulmonerde valva trunci pulmonalis.",
@@ -953,11 +953,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbin iskeletini hangi yapılar oluşturur?",
   "o": [
-   "Crista terminalis ve sulcus terminalis",
-   "Kalp deliklerinin çevresindeki 4 anulus fibrosus ile trigonum fibrosum dextrum ve sinistrum",
-   "Chordae tendineae",
-   "Yalnız septum interventriculare",
-   "Trabecula carnea ve m. papillaris"
+   "Crista terminalis ile sulcus terminalis",
+   "4 anulus fibrosus ile 2 trigonum fibrosum",
+   "Chordae tendineae ile kapak yaprakçıkları",
+   "Septum interventriculare ile septum interatriale",
+   "Trabecula carnea ile musculi papillares"
   ],
   "why": "4 adet anulus fibrosus",
   "kod": "İskelet: **4 anulus fibrosus + 2 trigonum**.",
@@ -980,11 +980,11 @@
   "src": "Komite slaytı",
   "stem": "Kalbe gelen ve kalpten çıkan damarlar hangisinde doğru eşleştirilmiştir?",
   "o": [
-   "Sağ atriuma pulmoner venler açılır",
-   "Sağ ventrikülden aorta çıkar",
-   "Sağ atriuma v. cava superior ve inferior, sol atriuma 4 v. pulmonalis açılır",
-   "Sol ventrikülden truncus pulmonalis çıkar",
-   "Sol atriuma v. cava inferior açılır"
+   "Sağ atriuma 4 v. pulmonalis, sol atriuma vv. cavae açılır",
+   "Sağ ventrikülden aorta, sol atriumdan vv. pulmonales çıkar",
+   "Sağ atriuma vv. cavae, sol atriuma 4 v. pulmonalis açılır",
+   "Sol ventrikülden truncus pulmonalis, sağdan aorta çıkar",
+   "Sol atriuma v. cava inferior ile 4 v. pulmonalis açılır"
   ],
   "why": "Sağ atriuma; baş, boyun, üst tarafın",
   "kod": "Sağ atrium: kaval venler; sol atrium: **4 pulmoner ven**.",
@@ -1007,11 +1007,11 @@
   "src": "Komite slaytı",
   "stem": "Küçük dolaşım hangisinde doğru tanımlanmıştır?",
   "o": [
-   "Koroner dolaşım",
-   "Karaciğer dolaşımı",
-   "Sol ventrikülden aorta ile vücuda dağılması",
-   "Sağ atriumdan sağ ventriküle geçiş",
-   "Sağ ventrikülden truncus pulmonalis ile akciğerlere giden kanın temizlenip v. pulmonalislerle sol atriuma gelmesi"
+   "Sol ventrikülden koronerlere, sinus coronariusa",
+   "Bağırsaktan v. portae ile karaciğere",
+   "Sol ventrikülden aorta ile vücuda, sağ atriuma",
+   "Sağ atriumdan sağ ventriküle, triküspitten",
+   "Sağ ventrikülden akciğere, oradan sol atriuma"
   ],
   "why": "kirli kanın akciğerlere gidip orada",
   "kod": "Küçük dolaşım: **sağ ventrikül → akciğer → sol atrium**.",
@@ -1062,10 +1062,10 @@
   "stem": "Dolaşım sisteminin slaytta sayılan görevlerinden biri hangisidir?",
   "o": [
    "Besinleri kimyasal olarak parçalamak",
-   "Uyarı iletmek",
-   "Havayı ısıtıp nemlendirmek",
-   "Endokrin bezlerde üretilen hormonları hedef organlara ulaştırmak",
-   "İdrar oluşturmak"
+   "Uyarıyı kaslara iletmek",
+   "Solunan havayı ısıtıp nemlendirmek",
+   "Hormonları hedef organlara ulaştırmak",
+   "Süzme yoluyla idrar oluşturmak"
   ],
   "why": "endokrin bezlerde / üretilen hormonları hedef organlara",
   "kod": "Dolaşım: besin + oksijen + atık + **hormon** taşır.",
@@ -1115,11 +1115,11 @@
   "src": "Komite slaytı",
   "stem": "Kapillerlerin işlevi slaytta nasıl verilir?",
   "o": [
-   "Hormon üretirler",
-   "Kanı kalbe geri getirirler",
-   "Lenfi toplarlar",
-   "Kanı yüksek basınçla pompalarlar",
-   "Çok ince duvarlı olmaları nedeniyle damar dışı doku alışverişinin yapıldığı yerlerdir"
+   "Hormon üretip kana salgılamak",
+   "Kirli kanı kalbe geri getirmek",
+   "Doku aralığındaki lenfi toplamak",
+   "Kanı yüksek basınçla pompalamak",
+   "Doku ile madde alışverişini sağlamak"
   ],
   "why": "kapillerler, / damar / dışındaki / yerlerdir",
   "kod": "Kapiller: ince duvar, **doku alışverişi**.",
@@ -1170,10 +1170,10 @@
   "stem": "Dolaşım (sirkülasyon) nasıl tanımlanır?",
   "o": [
    "Kanın yalnız akciğerlerde temizlenmesi",
-   "Kanın yalnız arterlerde ilerlemesi",
-   "Kanın kalpten çıkıp vücuda dağılması ve tekrar kalbe dönmesi",
-   "Kanın kapillerlerde durması",
-   "Lenfin tek yönlü taşınması"
+   "Kanın yalnız arterlerde ileri taşınması",
+   "Kanın kalpten vücuda dağılıp kalbe dönmesi",
+   "Kanın kapillerlerde durup beklemesi",
+   "Lenfin dokudan venlere tek yönlü taşınması"
   ],
   "why": "kanın kalpten çıkarak vücuda dağılması ve / sonunda tekrar kalbe dönmesine",
   "kod": "Sirkülasyon: kalpten çık → **kalbe dön**.",
@@ -1196,10 +1196,10 @@
   "src": "Komite slaytı",
   "stem": "Doku sıvısının venöz kapillerlerce alınamayan kısmını ne alır?",
   "o": [
-   "Vas capillare'nin arteryel ucu",
+   "Arteryel kapillerler",
    "Venüller",
    "Sinus coronarius",
-   "Bir uçları kapalı başlayan lenf kapillerleri",
+   "Lenf kapillerleri",
    "Arterioller"
   ],
   "why": "Hücreler / arasında kalan bu sıvı ve büyük / moleküllü bileşikler bir uçları kapalı",
@@ -1277,11 +1277,11 @@
   "src": "Komite slaytı",
   "stem": "Pericardium'un önünde hangi yapılar bulunur?",
   "o": [
-   "Oesophagus ve aorta thoracica",
-   "N. vagus",
-   "Diaphragma",
+   "Oesophagus ve pars thoracica aortae",
+   "N. vagus ve plexus oesophageus",
+   "Diaphragma ve karaciğerin üst yüzü",
    "Sternum ve 3.-6. kıkırdak kaburgalar",
-   "Akciğerler"
+   "Sağ ve sol akciğerin iç yüzleri"
   ],
   "why": "önünde / sternum ve 3.-6. kıkırdak / kaburgalar",
   "kod": "Perikard önü: sternum + **3-6. kıkırdak kaburga**.",
@@ -1326,54 +1326,27 @@
   "sec": "full",
   "deck": "k1_an_kalp",
   "p": 8,
-  "hl": "Günde 100 bin defa atar",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp günde kaç defa atar?",
-  "o": [
-   "10 bin defa",
-   "Yaklaşık 100 bin defa",
-   "96 bin defa",
-   "1 milyon defa",
-   "70-80 defa"
-  ],
-  "why": "Günde 100 bin defa atar",
-  "kod": "Kalp: günde **100 bin** atım.",
-  "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
-  "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
-  "x": {
-   "A": "Slaytta daha yüksek bir sayı verilir.",
-   "C": "96 bin km damar ağının uzunluğudur.",
-   "D": "Slayt 100 bin değerini verir.",
-   "E": "Bu değer dakikadaki atım sayısıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 8,
   "hl": "Bu kan 96 bin km uzunluğunda bir / damar ağında",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Kalbin pompaladığı kan kaç km uzunluğunda damar ağında dolaşır?",
   "o": [
-   "12 km",
    "100 bin km",
+   "96 bin km",
    "5 km",
    "70 km",
-   "96 bin km"
+   "12 km"
   ],
   "why": "Bu kan 96 bin km uzunluğunda bir / damar ağında",
   "kod": "Damar ağı: **96 bin km**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "12 cm kalbin boyudur.",
-   "B": "100 bin günlük atım sayısıdır.",
+   "A": "100 bin günlük atım sayısıdır.",
    "C": "5 litre dakikadaki debidir.",
-   "D": "70 ml bir atımdaki kan miktarıdır."
+   "D": "70 ml bir atımdaki kan miktarıdır.",
+   "E": "12 cm kalbin boyudur."
   }
  },
  {
@@ -1385,22 +1358,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin büyüklüğü slaytta neye benzetilir?",
   "o": [
-   "Bir avuç içine",
-   "Kişinin kendi sol yumruğuna",
-   "Bir portakala",
-   "İki yumruk büyüklüğüne",
-   "Bir elmaya"
+   "Kişinin sağ avuç içine",
+   "Orta boy bir portakala",
+   "Orta boy bir elmaya",
+   "Kişinin iki yumruğuna",
+   "Kişinin kendi sol yumruğuna"
   ],
   "why": "Her / şahsın / sol / yumruğu / büyüklüğündedir",
   "kod": "Kalp: **sol yumruk** büyüklüğünde.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Slaytta bu ifade geçmez.",
-   "C": "Slaytta bu benzetme yoktur.",
-   "D": "Slayt tek yumruk der.",
-   "E": "Slayt bu benzetmeyi kullanmaz."
+   "B": "Slaytta bu benzetme yoktur.",
+   "C": "Slayt bu benzetmeyi kullanmaz.",
+   "D": "Slayt tek yumruk der."
   }
  },
  {
@@ -1413,21 +1386,21 @@
   "stem": "Kurbağa kalbi kaç bölmelidir?",
   "o": [
    "Üç bölmeli; üstte bir kulakçık altta iki karıncık",
-   "Beş bölmeli",
-   "Dört bölmeli; iki kulakçık iki karıncık",
    "Üç bölmeli; üstte iki kulakçık, altta bir karıncık",
-   "İki bölmeli; bir kulakçık bir karıncık"
+   "Dört bölmeli; iki kulakçık iki karıncık",
+   "İki bölmeli; bir kulakçık bir karıncık",
+   "Beş bölmeli"
   ],
   "why": "Kurbağalarda kalp üç bölmelidir",
   "kod": "Kurbağa: **2 kulakçık + 1 karıncık**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Slaytta sıralama bunun tersidir.",
-   "B": "Slaytta böyle bir yapı yoktur.",
    "C": "Bu insan kalbidir.",
-   "E": "Slaytta bu yapı verilmez."
+   "D": "Slaytta bu yapı verilmez.",
+   "E": "Slaytta böyle bir yapı yoktur."
   }
  },
  {
@@ -1439,21 +1412,21 @@
   "src": "Komite slaytı",
   "stem": "Kalbin ağırlığı kadın ve erkekte kaç gramdır?",
   "o": [
-   "Erkeklerde 300 g, kadınlarda 250 g",
+   "Erkeklerde 700 g, kadınlarda 500 g",
    "Her ikisinde de 150 g",
    "Erkeklerde 250 g, kadınlarda 300 g",
-   "Erkeklerde 700 g, kadınlarda 500 g",
+   "Erkeklerde 300 g, kadınlarda 250 g",
    "Her ikisinde de 500 g"
   ],
   "why": "Ağırlığı erkeklerde: 300 gr, / kadınlarda: 250 gr",
   "kod": "Kalp: erkek **300 g**, kadın 250 g.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Bu aralık hacim içindir.",
    "B": "Slaytta bu değer yoktur.",
    "C": "Slaytta değerler bunun tersidir.",
-   "D": "Bu aralık hacim içindir.",
    "E": "500-700 cc hacim değeridir."
   }
  },
@@ -1466,9 +1439,9 @@
   "src": "Komite slaytı",
   "stem": "Kalbin hacmi ne kadardır?",
   "o": [
-   "70 ml",
-   "100-200 cc",
    "500-700 cc",
+   "100-200 cc",
+   "70 ml",
    "300-250 cc",
    "5 litre"
   ],
@@ -1476,10 +1449,10 @@
   "kod": "Kalp hacmi: **500-700 cc**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu bir atımdaki hacimdir.",
    "B": "Slaytta bu aralık verilmez.",
+   "C": "Bu bir atımdaki hacimdir.",
    "D": "Bunlar ağırlık değerleridir.",
    "E": "Bu dakikadaki debidir."
   }
@@ -1493,21 +1466,21 @@
   "src": "Komite slaytı",
   "stem": "Apex cordis hangi yapılarla örtülüdür?",
   "o": [
-   "Sol akciğer ve plevra ile",
-   "Sağ akciğer ile",
-   "Sternum ile doğrudan",
-   "Diaphragma ile",
-   "Oesophagus ile"
+   "Diaphragma ve karaciğer",
+   "Sağ akciğer ve plevra",
+   "Sol akciğer ve plevra",
+   "Sternum, arada yapı olmadan",
+   "Oesophagus ve aorta"
   ],
   "why": "Apex cordis sol akciğer ve plevra ile / örtülmüştür",
   "kod": "Apeks: **sol akciğer + plevra** altında.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Diyafram alt yüzle komşudur.",
    "B": "Apeks sol tarafta bulunur.",
-   "C": "Arada perikard ve plevra bulunur.",
-   "D": "Diyafram alt yüzle komşudur.",
+   "D": "Arada perikard ve plevra bulunur.",
    "E": "Özofagus basis cordis komşusudur."
   }
  },
@@ -1520,22 +1493,22 @@
   "src": "Komite slaytı",
   "stem": "Basis cordis hangi yönlere bakar?",
   "o": [
-   "Yalnız aşağı",
-   "Öne, sola ve aşağı",
-   "Yalnız öne",
    "Arkaya, sağa ve yukarı",
-   "Sola ve aşağı"
+   "Sola ve aşağıya",
+   "Dik biçimde öne",
+   "Öne, sola ve aşağı",
+   "Dik biçimde aşağı"
   ],
   "why": "Kalbin tabanına basis cordis denir. / Arkaya, sağa ve yukarı doğru bakar",
   "kod": "Basis cordis: **arka-sağ-yukarı**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Aşağıda diyafram yüzü bulunur.",
-   "B": "Bu yön apekse yakındır.",
+   "B": "Slaytta bu yön verilmez.",
    "C": "Önde facies sternocostalis bulunur.",
-   "E": "Slaytta bu yön verilmez."
+   "D": "Bu yön apekse yakındır.",
+   "E": "Aşağıda diyafram yüzü bulunur."
   }
  },
  {
@@ -1548,21 +1521,21 @@
   "stem": "Basis cordis'in komşuluk yaptığı primer yapı hangisidir?",
   "o": [
    "Diaphragma",
-   "Trachea",
    "Sternum",
-   "Truncus pulmonalis",
-   "Oesophagus"
+   "Trachea",
+   "Oesophagus",
+   "Truncus pulmonalis"
   ],
   "why": "Komşuluk yaptığı primer yapı / oesophagus",
   "kod": "Basis cordis: **özofagus** komşuluğu.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Bu yapı alt yüzle komşudur.",
-   "B": "Slaytta bu komşuluk verilmez.",
-   "C": "Bu yapı ön yüzle komşudur.",
-   "D": "Bu damar kalpten çıkar."
+   "B": "Bu yapı ön yüzle komşudur.",
+   "C": "Slaytta bu komşuluk verilmez.",
+   "E": "Bu damar kalpten çıkar."
   }
  },
  {
@@ -1575,21 +1548,21 @@
   "stem": "Ayakta duran kişide basis cordis hangi omurlar hizasındadır?",
   "o": [
    "1.-4. göğüs omurları hizasında",
-   "5.-8. göğüs omurları hizasında",
-   "6.-9. göğüs omurları hizasında",
    "10.-12. göğüs omurları hizasında",
-   "4.-5. göğüs omurları arası diskte"
+   "5.-8. göğüs omurları hizasında",
+   "4.-5. göğüs omurları arası diskte",
+   "6.-9. göğüs omurları hizasında"
   ],
   "why": "ayakta ise / 6.-9. göğüs omurları hizasında",
   "kod": "Ayakta: **T6-T9**; yatarken T5-T8.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Slaytta bu düzey verilmez.",
-   "B": "Bu düzey yatan kişi içindir.",
-   "D": "Slayt daha yukarıyı belirtir.",
-   "E": "Bu angulus sterni düzeyidir."
+   "B": "Slayt daha yukarıyı belirtir.",
+   "C": "Bu düzey yatan kişi içindir.",
+   "D": "Bu angulus sterni düzeyidir."
   }
  },
  {
@@ -1601,22 +1574,22 @@
   "src": "Komite slaytı",
   "stem": "Göğüs omurları ile basis cordis arasında hangi yapılar bulunur?",
   "o": [
-   "Sternum ve kıkırdak kaburgalar",
-   "Pericardium, v. pulmonalis dextra, oesophagus ve pars thoracica aorta",
-   "Diaphragma ve karaciğer",
-   "Sağ akciğer ve plevra",
-   "Truncus pulmonalis ve aorta ascendens"
+   "Diaphragma, karaciğer ve v. cava inferior",
+   "Sternum, kıkırdak kaburgalar ve timus artığı",
+   "Pericardium, oesophagus ve pars thoracica aortae",
+   "Truncus pulmonalis ve aorta ascendens",
+   "Sağ akciğer, plevra ve n. phrenicus"
   ],
   "why": "Göğüs omurları / ile basis cordis arasında pericardium, v.pulmonalis dextra",
   "kod": "Arada: perikard, **sağ pulmoner ven**, özofagus, aorta.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bunlar ön komşuluktur.",
-   "C": "Bunlar alt komşuluktur.",
-   "D": "Bunlar yan komşuluktur.",
-   "E": "Bunlar önde çıkan damarlardır."
+   "A": "Bunlar alt komşuluktur.",
+   "B": "Bunlar ön komşuluktur.",
+   "D": "Bunlar önde çıkan damarlardır.",
+   "E": "Bunlar yan komşuluktur."
   }
  },
  {
@@ -1628,22 +1601,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin sağ kenarını hangi boşluk oluşturur?",
   "o": [
-   "Ventriculus sinister",
-   "Auricula dextra",
-   "Atrium dextrum",
    "Atrium sinistrum",
-   "Ventriculus dexter"
+   "Atrium dextrum",
+   "Ventriculus dexter",
+   "Auricula dextra",
+   "Ventriculus sinister"
   ],
   "why": "sağ kenar (margo / dexter) / atrium / dextrum",
   "kod": "Margo dexter: **sağ atriyum**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Bu boşluk künt kenarı yapar.",
-   "B": "Bu bir atriyum çıkıntısıdır.",
-   "D": "Bu boşluk üst kenarı yapar.",
-   "E": "Bu boşluk keskin kenarı yapar."
+   "A": "Bu boşluk üst kenarı yapar.",
+   "C": "Bu boşluk keskin kenarı yapar.",
+   "D": "Bu bir atriyum çıkıntısıdır.",
+   "E": "Bu boşluk künt kenarı yapar."
   }
  },
  {
@@ -1656,8 +1629,8 @@
   "stem": "Kalbin üst kenarını hangi boşluk oluşturur?",
   "o": [
    "Ventriculus sinister",
-   "Atrium sinistrum",
    "Auricula sinistra",
+   "Atrium sinistrum",
    "Atrium dextrum",
    "Ventriculus dexter"
   ],
@@ -1665,10 +1638,10 @@
   "kod": "Margo superior: **sol atriyum**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Bu boşluk künt kenarı yapar.",
-   "C": "Bu bir atriyum çıkıntısıdır.",
+   "B": "Bu bir atriyum çıkıntısıdır.",
    "D": "Bu boşluk sağ kenarı yapar.",
    "E": "Bu boşluk keskin kenarı yapar."
   }
@@ -1682,22 +1655,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin keskin kenarını (margo acutus) hangi boşluk oluşturur?",
   "o": [
+   "Atrium sinistrum",
    "Ventriculus dexter",
-   "Atrium dextrum",
-   "Ventriculus sinister",
    "Auricula dextra",
-   "Atrium sinistrum"
+   "Ventriculus sinister",
+   "Atrium dextrum"
   ],
   "why": "keskin kenar (margo acutus) / ventriculus dexter",
   "kod": "Margo acutus: **sağ ventrikül**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu boşluk sağ kenarı yapar.",
-   "C": "Bu boşluk künt kenarı yapar.",
-   "D": "Bu yapı kenar oluşturmaz.",
-   "E": "Bu boşluk üst kenarı yapar."
+   "A": "Bu boşluk üst kenarı yapar.",
+   "C": "Bu yapı kenar oluşturmaz.",
+   "D": "Bu boşluk künt kenarı yapar.",
+   "E": "Bu boşluk sağ kenarı yapar."
   }
  },
  {
@@ -1709,22 +1682,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin künt kenarını hangi boşluk oluşturur?",
   "o": [
-   "Atrium dextrum",
-   "Auricula sinistra",
-   "Ventriculus dexter",
    "Ventriculus sinister",
-   "Atrium sinistrum"
+   "Atrium sinistrum",
+   "Ventriculus dexter",
+   "Auricula sinistra",
+   "Atrium dextrum"
   ],
   "why": "künt kenar (margo optusus) / ventriculus sinister",
   "kod": "Margo obtusus: **sol ventrikül**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu boşluk sağ kenarı yapar.",
-   "B": "Bu yapı kenar oluşturmaz.",
+   "B": "Bu boşluk üst kenarı yapar.",
    "C": "Bu boşluk keskin kenarı yapar.",
-   "E": "Bu boşluk üst kenarı yapar."
+   "D": "Bu yapı kenar oluşturmaz.",
+   "E": "Bu boşluk sağ kenarı yapar."
   }
  },
  {
@@ -1736,22 +1709,22 @@
   "src": "Komite slaytı",
   "stem": "İki ventrikül arasındaki öndeki oluğun adı nedir?",
   "o": [
-   "Incisura apicis cordis",
-   "Sulcus terminalis",
    "Sulcus interventricularis posterior",
+   "Incisura apicis cordis",
    "Sulcus coronarius",
-   "Sulcus interventricularis anterior"
+   "Sulcus interventricularis anterior",
+   "Sulcus terminalis"
   ],
   "why": "iki ventrikül arasında bulunan öndeki oluğa sulcus / interventricularis anterior",
   "kod": "Ön oluk: **sulcus interventricularis anterior**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu bir çentiktir.",
-   "B": "Bu oluk sağ atriyum dış duvarındadır.",
-   "C": "Bu oluk alt yüzdedir.",
-   "D": "Bu oluk atriyum-ventrikül arasındadır."
+   "A": "Bu oluk alt yüzdedir.",
+   "B": "Bu bir çentiktir.",
+   "C": "Bu oluk atriyum-ventrikül arasındadır.",
+   "E": "Bu oluk sağ atriyum dış duvarındadır."
   }
  },
  {
@@ -1763,22 +1736,22 @@
   "src": "Komite slaytı",
   "stem": "Ön ve arka interventriküler oluklar nerede ve ne oluşturarak birleşir?",
   "o": [
-   "Margo acutus üzerinde birleşir",
-   "Hiç birleşmezler",
-   "Apex cordis'in sağında birleşerek incisura apicis cordis'i oluşturur",
-   "Basis cordis'te birleşerek crista terminalis'i yapar",
-   "Apeksin solunda birleşerek sulcus coronarius'u yapar"
+   "Birbirleriyle hiçbir yerde birleşmezler",
+   "Basis cordiste; crista terminalisi yapar",
+   "Margo acutusta; sulcus terminalisi yapar",
+   "Apeksin solunda; sulcus coronariusu yapar",
+   "Apeksin sağında; incisura apicis cordisi yapar"
   ],
   "why": "Bu iki oluk apex cordisin sağında / birleşerek incisura apicis cordis’i",
   "kod": "İki oluk apeksin sağında → **incisura apicis cordis**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Slaytta bu konum verilmez.",
-   "B": "Slayt birleşmeyi belirtir.",
-   "D": "Crista terminalis sağ atriyum içindedir.",
-   "E": "Sulcus coronarius atriyum-ventrikül arasındadır."
+   "A": "Slayt birleşmeyi belirtir.",
+   "B": "Crista terminalis sağ atriyum içindedir.",
+   "C": "Slaytta birleşme yeri apeksin sağı olarak verilir.",
+   "D": "Sulcus coronarius atriyum-ventrikül arasındadır."
   }
  },
  {
@@ -1790,22 +1763,22 @@
   "src": "Komite slaytı",
   "stem": "Facies pulmonalis dextra'nın özelliği nedir?",
   "o": [
-   "Daha geniştir ve sağ ventrikül yapar",
-   "Daha dardır ve sağ atrium tarafından oluşturulur",
+   "Daha geniştir; sol ventrikül yapar",
    "Diaphragma ile komşudur",
-   "Yalnız ventriculus sinister yapar",
-   "Sol atrium ve auricula sinistra yapar"
+   "Daha dardır; sağ atrium yapar",
+   "Daha dardır; sol atrium yapar",
+   "Daha geniştir; sağ ventrikül yapar"
   ],
   "why": "Facies pulmonalis dexter / daha dar olup, sağ atrium / tarafından",
   "kod": "Sağ akciğer yüzü: **dar**, sağ atriyum.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Slaytta dar olduğu belirtilir.",
-   "C": "Diyafram alt yüzle komşudur.",
-   "D": "Bu sol yüzün alt bölümüdür.",
-   "E": "Bunlar sol yüzü oluşturur."
+   "A": "Bu sol yüzün alt bölümüdür.",
+   "B": "Diyafram alt yüzle komşudur.",
+   "D": "Bunlar sol yüzü oluşturur.",
+   "E": "Slaytta dar olduğu belirtilir."
   }
  },
  {
@@ -1817,22 +1790,22 @@
   "src": "Komite slaytı",
   "stem": "Facies pulmonalis sinistra'nın büyük alt bölümünü hangi boşluk oluşturur?",
   "o": [
-   "Auricula sinistra",
-   "Ventriculus dexter",
    "Atrium sinistrum",
    "Ventriculus sinister",
-   "Atrium dextrum"
+   "Ventriculus dexter",
+   "Atrium dextrum",
+   "Auricula sinistra"
   ],
   "why": "aşağıda kalan büyük / bölümünü ise ventriculus / sinister",
   "kod": "Sol akciğer yüzü altı: **sol ventrikül**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu çıkıntı üst bölümde katkı verir.",
-   "B": "Bu boşluk ön yüzü oluşturur.",
-   "C": "Bu boşluk üstteki küçük bölümü yapar.",
-   "E": "Bu boşluk sağ yüzü oluşturur."
+   "A": "Bu boşluk üstteki küçük bölümü yapar.",
+   "C": "Bu boşluk ön yüzü oluşturur.",
+   "D": "Bu boşluk sağ yüzü oluşturur.",
+   "E": "Bu çıkıntı üst bölümde katkı verir."
   }
  },
  {
@@ -1844,22 +1817,22 @@
   "src": "Komite slaytı",
   "stem": "Kalpte tepeye yakın boşluklar hangileridir?",
   "o": [
-   "Atrium dextrum ve atrium sinistrum",
-   "Conus arteriosus ve bulbus aortae",
    "Auricula dextra ve sinistra",
-   "Sinus coronarius ve v. cava",
-   "Ventriculus dexter ve ventriculus sinister"
+   "Conus arteriosus ve bulbus aortae",
+   "Atrium dextrum ve sinistrum",
+   "Ventriculus dexter ve sinister",
+   "Sinus coronarius ve v. cava"
   ],
   "why": "Bunların tepeye yakın olanlarına / ventrikül",
   "kod": "Tepeye yakın: **ventriküller**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bunlar tabana yakındır.",
+   "A": "Bunlar atriyum çıkıntılarıdır.",
    "B": "Bunlar çıkış bölgeleridir.",
-   "C": "Bunlar atriyum çıkıntılarıdır.",
-   "D": "Bunlar venöz yapılardır."
+   "C": "Bunlar tabana yakındır.",
+   "E": "Bunlar venöz yapılardır."
   }
  },
  {
@@ -1871,22 +1844,22 @@
   "src": "Komite slaytı",
   "stem": "Atriumları birbirinden ayıran bölme hangisidir?",
   "o": [
-   "Septum interatriale",
-   "Trabecula septomarginalis",
-   "Crista supraventricularis",
    "Septum interventriculare",
-   "Anulus fibrosus"
+   "Anulus fibrosus",
+   "Crista supraventricularis",
+   "Trabecula septomarginalis",
+   "Septum interatriale"
   ],
   "why": "-septum interatriale-",
   "kod": "Atriyumlar arası: **septum interatriale**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu köprü şeklinde bir yapıdır.",
+   "A": "Bu bölme ventrikülleri ayırır.",
+   "B": "Bu kalp iskeletinin parçasıdır.",
    "C": "Bu bir kabartıdır.",
-   "D": "Bu bölme ventrikülleri ayırır.",
-   "E": "Bu kalp iskeletinin parçasıdır."
+   "D": "Bu köprü şeklinde bir yapıdır."
   }
  },
  {
@@ -1898,22 +1871,22 @@
   "src": "Komite slaytı",
   "stem": "Septum interventriculare'nin hangi kısmındaki açıklığa VSD denir?",
   "o": [
-   "Anulus fibrosus'taki",
-   "Pars muscularis'teki",
-   "Limbus fossa ovalis'teki",
    "Pars membranacea'daki",
-   "Fossa ovalis'teki"
+   "Limbus fossa ovalis'teki",
+   "Fossa ovalis'teki",
+   "Pars muscularis'teki",
+   "Anulus fibrosus'taki"
   ],
   "why": "Pars membraneceada açıklığın kapanmamasına Ventricular septal / defekt (VSD)",
   "kod": "VSD: **pars membranacea**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu kalp iskeletinin parçasıdır.",
-   "B": "Slaytta membranöz kısım belirtilir.",
-   "C": "Bu fossanın kenarıdır.",
-   "E": "Buradaki açıklık ASD'dir."
+   "B": "Bu fossanın kenarıdır.",
+   "C": "Buradaki açıklık ASD'dir.",
+   "D": "Slaytta membranöz kısım belirtilir.",
+   "E": "Bu kalp iskeletinin parçasıdır."
   }
  },
  {
@@ -1925,22 +1898,22 @@
   "src": "Komite slaytı",
   "stem": "Doğum öncesi atriumlar arası kan geçişini sağlayan delik hangisidir?",
   "o": [
-   "Ostium atrioventriculare dextrum",
    "Ostium trunci pulmonalis",
-   "Ostium venae cavae inferioris",
    "Ostium sinus coronarius",
-   "Foramen ovale"
+   "Ostium atrioventriculare dextrum",
+   "Foramen ovale",
+   "Ostium venae cavae inferioris"
   ],
   "why": "Doğum öncesi sağ atrium ile sol atrium arasında kan geçişini / sağlayan foramen ovale",
   "kod": "Fetal geçiş: **foramen ovale**, doğumdan sonra kapanır.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu atriyum-ventrikül deliğidir.",
-   "B": "Bu çıkış deliğidir.",
-   "C": "Bu VCİ'nin açıldığı deliktir.",
-   "D": "Bu delik sinus coronariusa aittir."
+   "A": "Bu çıkış deliğidir.",
+   "B": "Bu delik sinus coronariusa aittir.",
+   "C": "Bu atriyum-ventrikül deliğidir.",
+   "E": "Bu VCİ'nin açıldığı deliktir."
   }
  },
  {
@@ -1952,22 +1925,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum'un arka üst bölümüne hangi damar açılır?",
   "o": [
+   "V. pulmonalis dextra",
    "Truncus pulmonalis",
-   "V. cava superior",
    "Sinus coronarius",
    "V. cava inferior",
-   "V. pulmonalis dextra"
+   "V. cava superior"
   ],
   "why": "Arka üst bölümüne v. / cava superior açılır",
   "kod": "Sağ atriyum: üstte **VCS**, altta VCİ.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu damar sağ ventrikülden çıkar.",
+   "A": "Bu ven sol atriyuma açılır.",
+   "B": "Bu damar sağ ventrikülden çıkar.",
    "C": "Bu yapı ayrı bir delikle açılır.",
-   "D": "Bu ven arka alt bölüme açılır.",
-   "E": "Bu ven sol atriyuma açılır."
+   "D": "Bu ven arka alt bölüme açılır."
   }
  },
  {
@@ -1979,21 +1952,21 @@
   "src": "Komite slaytı",
   "stem": "Sulcus terminalis'in iç yüzdeki karşılığı hangisidir?",
   "o": [
-   "Crista terminalis",
-   "Limbus fossa ovalis",
-   "Crista supraventricularis",
    "Musculi pectinati",
+   "Crista terminalis",
+   "Crista supraventricularis",
+   "Limbus fossa ovalis",
    "Trabecula carnea"
   ],
   "why": "Bu oluğun iç yüzde / yapmış olduğu çıkıntıya crista / terminalis",
   "kod": "Sulcus terminalis (dış) = **crista terminalis** (iç).",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu fossa ovalisin kenarıdır.",
+   "A": "Bunlar aurikula iç yüzündedir.",
    "C": "Bu sağ ventrikülde bulunur.",
-   "D": "Bunlar aurikula iç yüzündedir.",
+   "D": "Bu fossa ovalisin kenarıdır.",
    "E": "Bu ventrikül kas kabartısıdır."
   }
  },
@@ -2006,22 +1979,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum'un iç tarafında hangi damarlar komşudur?",
   "o": [
-   "Sağ akciğerin mediastinal yüzü",
-   "V. cava superior ve inferior",
    "Truncus pulmonalis ve aorta ascendens",
-   "V. pulmonalis dextra",
-   "Sol atrium"
+   "V. cava superior ve v. cava inferior",
+   "Vv. pulmonales dextrae ve sinistrae",
+   "A. thoracica interna ve v. azygos",
+   "Sinus coronarius ve v. cardiaca magna"
   ],
   "why": "İç tarafta truncus pulmonalis ve / aorta asscendens",
   "kod": "Sağ atriyum içi: **truncus pulmonalis + aorta ascendens**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu yapı ön ve dış komşuluktur.",
    "B": "Bunlar atriyuma açılan venlerdir.",
-   "D": "Bu ven arka-sağ komşuluktadır.",
-   "E": "Bu boşluk arka-sol komşuluktadır."
+   "C": "Sağ v. pulmonalis arka-sağ komşuluktadır.",
+   "D": "Slaytta iç komşuluk olarak truncus pulmonalis ve aorta verilir.",
+   "E": "Slaytta iç komşuluk olarak iki büyük arter verilir."
   }
  },
  {
@@ -2033,22 +2006,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum'un arka-sol tarafında hangi yapı bulunur?",
   "o": [
-   "Truncus pulmonalis",
    "Diaphragma",
    "V. pulmonalis dextra",
-   "Sağ akciğerin mediastinal yüzü",
-   "Sol atrium"
+   "Sol atrium",
+   "Truncus pulmonalis",
+   "Sağ akciğerin mediastinal yüzü"
   ],
   "why": "Arka-sol tarafta sol atrium",
   "kod": "Sağ atriyum arka-solu: **sol atriyum**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu damar iç tarafta komşudur.",
-   "B": "Bu yapı alt yüzle komşudur.",
-   "C": "Bu ven arka-sağ taraftadır.",
-   "D": "Bu yapı dış taraftadır."
+   "A": "Bu yapı alt yüzle komşudur.",
+   "B": "Bu ven arka-sağ taraftadır.",
+   "D": "Bu damar iç tarafta komşudur.",
+   "E": "Bu yapı dış taraftadır."
   }
  },
  {
@@ -2060,22 +2033,22 @@
   "src": "Komite slaytı",
   "stem": "Sinus coronarius kalbin venöz kanının ne kadarını toplar?",
   "o": [
-   "Yaklaşık %80'ini",
    "Yaklaşık %20'sini",
-   "Yaklaşık %60'ını",
+   "Yaklaşık %40'ını",
    "Yaklaşık %100'ünü",
-   "Yaklaşık %40'ını"
+   "Yaklaşık %80'ini",
+   "Yaklaşık %60'ını"
   ],
   "why": "Kalbin venöz kanın / yaklaşık %60’ını toplayarak sağ atriuma",
   "kod": "Sinus coronarius: venöz kanın **%60**'ı.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Slaytta bu oran geçmez.",
-   "B": "Slayt %60 değerini verir.",
-   "D": "Slaytta oran daha düşüktür.",
-   "E": "Slayt farklı bir oran verir."
+   "A": "Slayt %60 değerini verir.",
+   "B": "Slayt farklı bir oran verir.",
+   "C": "Slaytta oran daha düşüktür.",
+   "D": "Slaytta bu oran geçmez."
   }
  },
  {
@@ -2087,22 +2060,22 @@
   "src": "Komite slaytı",
   "stem": "V. cava inferior'un sağ atriuma açıldığı deliğin özelliği nedir?",
   "o": [
-   "Ostium venae cavae inferioris'tir ve rudimenter kapağı vardır",
-   "Yarım ay şeklinde üç kapakçığı vardır",
+   "Üç semilunar kapakçığı vardır",
+   "Üç yapraklı kapağı vardır",
+   "Rudimenter kapağı vardır",
    "Kapağı hiç yoktur",
-   "Mitral kapağı vardır",
-   "Üç yapraklı kapağı vardır"
+   "Mitral kapağı vardır"
   ],
   "why": "2.V.cava inferior: Kalbe açılan deliğine / ostium vena cava inferioris",
   "kod": "VCİ ağzı: **rudimenter kapak**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu semilunar kapaklardır.",
-   "C": "Slaytta rudimenter kapak belirtilir.",
-   "D": "Bu kapak sol tarafta bulunur.",
-   "E": "Bu triküspit kapak özelliğidir."
+   "A": "Bu semilunar kapaklardır.",
+   "B": "Bu triküspit kapak özelliğidir.",
+   "D": "Slaytta rudimenter kapak belirtilir.",
+   "E": "Bu kapak sol tarafta bulunur."
   }
  },
  {
@@ -2114,22 +2087,22 @@
   "src": "Komite slaytı",
   "stem": "Limbus fossa ovalis nedir?",
   "o": [
-   "Sağ atriyum dış duvarındaki oluk",
-   "Kalp deliklerini çevreleyen halka",
-   "Fossa ovalis'in tabanındaki ince zar",
    "Fossa ovalis'in belirgin olan kenarı",
-   "Sağ ventriküldeki kas köprüsü"
+   "Sağ ventriküldeki kas köprüsü",
+   "Fossa ovalis'in tabanındaki ince zar",
+   "Kalp deliklerini çevreleyen halka",
+   "Sağ atriyum dış duvarındaki oluk"
   ],
   "why": "Limbus fossa ovalis: Fossa / ovalis’in belirgin olan kenarına",
   "kod": "Limbus: fossa ovalis **kenarı**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu sulcus terminalistir.",
-   "B": "Bu anulus fibrosustur.",
+   "B": "Bu trabecula septomarginalistir.",
    "C": "Slaytta kenar tanımı verilir.",
-   "E": "Bu trabecula septomarginalistir."
+   "D": "Bu anulus fibrosustur.",
+   "E": "Bu sulcus terminalistir."
   }
  },
  {
@@ -2141,22 +2114,22 @@
   "src": "Komite slaytı",
   "stem": "Atrial septal defekt (ASD) nasıl oluşur?",
   "o": [
+   "Mitral kapağın atriuma sarkmasıyla",
+   "Triküspit kapağın yırtılmasıyla",
    "Pars membranacea'nın kapanmamasıyla",
-   "Fossa ovalis ile limbus arasında foramen ovale artığı açıklığın kalmasıyla",
-   "Aortanın darlığıyla",
-   "Mitral kapağın sarkmasıyla",
-   "Triküspit kapağın yırtılmasıyla"
+   "Foramen ovale artığı açıklığın kalmasıyla",
+   "Aortanın inen bölümünün daralmasıyla"
   ],
   "why": "Foramen ovalenin / embriyolojik artığı olan bu açıklığa / ASD",
   "kod": "ASD: **fossa ovalis-limbus** arası açıklık.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu durum VSD'dir.",
-   "C": "Bu aort koarktasyonudur.",
-   "D": "Bu mitral valv prolapsusudur.",
-   "E": "Slaytta böyle bir tanım yoktur."
+   "A": "Bu mitral valv prolapsusudur.",
+   "B": "Slaytta böyle bir tanım yoktur.",
+   "C": "Bu durum VSD'dir.",
+   "E": "Bu aort koarktasyonudur."
   }
  },
  {
@@ -2168,22 +2141,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki sağ atrium şemasında venler arasında görülen kabartı hangisidir?",
   "o": [
-   "Musculi pectinati",
-   "Trabecula septomarginalis",
    "Crista supraventricularis",
    "Tuberculum intervenosum",
-   "Limbus fossa ovalis"
+   "Limbus fossa ovalis",
+   "Trabecula septomarginalis",
+   "Musculi pectinati"
   ],
   "why": "Tuberculum / intervenosum",
   "kod": "Sağ atriyum: **tuberculum intervenosum**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bunlar aurikula içindedir.",
-   "B": "Bu yapı ventrikül duvarındadır.",
-   "C": "Bu kabartı sağ ventriküldedir.",
-   "E": "Bu fossanın kenarıdır."
+   "A": "Bu kabartı sağ ventriküldedir.",
+   "C": "Bu fossanın kenarıdır.",
+   "D": "Bu yapı ventrikül duvarındadır.",
+   "E": "Bunlar aurikula içindedir."
   }
  },
  {
@@ -2195,22 +2168,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium sinus coronarius'un ağzındaki kapağın adı nedir?",
   "o": [
-   "Valva aortae",
-   "Valva sinus coronarii",
-   "Valva venae cavae inferioris",
    "Valva atrioventricularis dextra",
-   "Valva trunci pulmonalis"
+   "Valva trunci pulmonalis",
+   "Valva venae cavae inferioris",
+   "Valva sinus coronarii",
+   "Valva aortae"
   ],
   "why": "Valva sinus / coronari",
   "kod": "Sinus coronarius ağzı: **valva sinus coronarii**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu kapak aorta ağzındadır.",
+   "A": "Bu triküspit kapaktır.",
+   "B": "Bu kapak çıkış deliğindedir.",
    "C": "Bu kapak VCİ ağzındadır.",
-   "D": "Bu triküspit kapaktır.",
-   "E": "Bu kapak çıkış deliğindedir."
+   "E": "Bu kapak aorta ağzındadır."
   }
  },
  {
@@ -2222,22 +2195,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium iç yüzünde küçük kalp venlerinin açıldığı delikler hangisidir?",
   "o": [
+   "Ostium atrioventriculare dextrum",
    "Foramina venarum minimarum",
-   "Ostium trunci pulmonalis",
    "Ostium sinus coronarius",
-   "Ostium venae cavae superioris",
-   "Ostium atrioventriculare dextrum"
+   "Ostium trunci pulmonalis",
+   "Ostium venae cavae superioris"
   ],
   "why": "Foramina venarum minimarum",
   "kod": "Küçük venler: **foramina venarum minimarum**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu çıkış deliğidir.",
+   "A": "Bu triküspit kapağın deliğidir.",
    "C": "Bu tek ve büyük bir deliktir.",
-   "D": "Bu VCS'nin açıldığı deliktir.",
-   "E": "Bu triküspit kapağın deliğidir."
+   "D": "Bu çıkış deliğidir.",
+   "E": "Bu VCS'nin açıldığı deliktir."
   }
  },
  {
@@ -2249,22 +2222,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus dexter'in sol üst bölümündeki huni şeklindeki yapı hangisidir?",
   "o": [
+   "Conus arteriosus",
    "Trigonum fibrosum",
    "Bulbus aortae",
-   "Conus arteriosus",
-   "Fossa ovalis",
-   "Crista terminalis"
+   "Crista terminalis",
+   "Fossa ovalis"
   ],
   "why": "Sol üst bölümünde huni şeklindeki / yer conus arteriosus",
   "kod": "Sağ ventrikül çıkışı: **conus arteriosus**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu kalp iskeletinin parçasıdır.",
-   "B": "Bu yapı aorta başlangıcındadır.",
-   "D": "Bu yapı septum interatrialededir.",
-   "E": "Bu yapı sağ atriyum içindedir."
+   "B": "Bu kalp iskeletinin parçasıdır.",
+   "C": "Bu yapı aorta başlangıcındadır.",
+   "D": "Bu yapı sağ atriyum içindedir.",
+   "E": "Bu yapı septum interatrialededir."
   }
  },
  {
@@ -2276,22 +2249,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus dexter'in alt yüzünün özelliği nedir?",
   "o": [
-   "Sol akciğerle komşudur",
-   "Oesophagus ile komşudur",
-   "Konvekstir ve sternumla komşudur",
    "V. cava superior ile komşudur",
-   "Düzdür ve diaphragma ile komşudur"
+   "Konvekstir ve sternumla komşudur",
+   "Düzdür ve diaphragma ile komşudur",
+   "Sol akciğerle komşudur",
+   "Oesophagus ile komşudur"
   ],
   "why": "Alt yüzü düz ve diafragma ile komşu",
   "kod": "Sağ ventrikül altı: **düz**, diyafram komşuluğu.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Sol akciğer küçük bir bölümle komşudur.",
-   "B": "Özofagus basis cordis komşusudur.",
-   "C": "Bu özellik ön-üst yüze aittir.",
-   "D": "Bu ven sağ atriyuma açılır."
+   "A": "Bu ven sağ atriyuma açılır.",
+   "B": "Bu özellik ön-üst yüze aittir.",
+   "D": "Sol akciğer küçük bir bölümle komşudur.",
+   "E": "Özofagus basis cordis komşusudur."
   }
  },
  {
@@ -2306,19 +2279,19 @@
    "Anulus fibrosus",
    "Crista terminalis",
    "Musculi pectinati",
-   "Trabecula carnea",
-   "Chorda tendinea"
+   "Chorda tendinea",
+   "Trabecula carnea"
   ],
   "why": "Duvarlarında trabecula carnea / adı verilen kas kabartıları",
   "kod": "Ventrikül: **trabecula carnea**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Bu kalp iskeleti halkasıdır.",
    "B": "Bu sağ atriyum içindeki kabartıdır.",
    "C": "Bunlar atriyum ve aurikulada bulunur.",
-   "E": "Bunlar kirişlerdir."
+   "D": "Bunlar kirişlerdir."
   }
  },
  {
@@ -2330,22 +2303,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium atrioventriculare dextrum'un çapı kaç santimetredir?",
   "o": [
-   "Her ikisinde de 1,75 cm",
-   "Erkeklerde 9 cm, kadınlarda 12 cm",
-   "Erkeklerde 3 cm, kadınlarda 3,8 cm",
    "Her ikisinde de 6 cm",
-   "Erkeklerde 3,8 cm, kadınlarda 3 cm"
+   "Her ikisinde de 1,75 cm",
+   "Erkeklerde 3 cm, kadınlarda 3,8 cm",
+   "Erkeklerde 3,8 cm, kadınlarda 3 cm",
+   "Erkeklerde 9 cm, kadınlarda 12 cm"
   ],
   "why": "Çapı erkeklerde 3.8, kadınlarda ise 3 cm",
   "kod": "Triküspit delik: **3,8 / 3 cm**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu aortanın alt uç çapıdır.",
-   "B": "Bunlar kalbin genişlik ve boyudur.",
+   "A": "6 cm kalbin kalınlığıdır.",
+   "B": "Bu aortanın alt uç çapıdır.",
    "C": "Slaytta değerler bunun tersidir.",
-   "D": "6 cm kalbin kalınlığıdır."
+   "E": "Bunlar kalbin genişlik ve boyudur."
   }
  },
  {
@@ -2357,22 +2330,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium atrioventriculare dextrum ile ilgili hangisi doğrudur?",
   "o": [
-   "Sol delikten daha dardır",
-   "Chorda tendinea içermez",
-   "Sol delikten daha geniştir ve kapakçıkları sistolde kapanır",
    "Kapakçıkları diastolde kapanır",
-   "İki parçalı bir kapağı vardır"
+   "Kapakçıklarına kiriş tutunmaz",
+   "Soldakinden daha dardır",
+   "İki parçalı kapağı vardır",
+   "Soldakinden daha geniştir"
   ],
   "why": "Sol delikten daha geniş, sistol / esnasında bu delikteki / kapakçıklar kapanır",
   "kod": "Sağ AV delik: geniş, **sistolde kapanır**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Slaytta sağ delik daha geniştir.",
+   "A": "Diastolde semilunar kapaklar kapanır.",
    "B": "Kapakçıklara kirişler tutunur.",
-   "D": "Diastolde semilunar kapaklar kapanır.",
-   "E": "Üç parçalı triküspit kapak bulunur."
+   "C": "Slaytta sağ delik daha geniştir.",
+   "D": "Üç parçalı triküspit kapak bulunur."
   }
  },
  {
@@ -2384,22 +2357,22 @@
   "src": "Komite slaytı",
   "stem": "Valva trunci pulmonalis'in kapakçıklarından biri hangisidir?",
   "o": [
+   "Cuspis anterior",
    "Trabecula septomarginalis",
    "Valvula semilunaris anterior",
-   "Crista supraventricularis",
-   "Cuspis anterior",
-   "Cuspis posterior"
+   "Cuspis posterior",
+   "Crista supraventricularis"
   ],
   "why": "1.Valvula / semilunaris / anterior",
   "kod": "Pulmoner kapak: anterior, dextra, **sinistra** semilunar.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu bir kas köprüsüdür.",
-   "C": "Bu bir kabartıdır.",
-   "D": "Bu mitral kapağın yaprağıdır.",
-   "E": "Bu da mitral kapağın yaprağıdır."
+   "A": "Bu mitral kapağın yaprağıdır.",
+   "B": "Bu bir kas köprüsüdür.",
+   "D": "Bu da mitral kapağın yaprağıdır.",
+   "E": "Bu bir kabartıdır."
   }
  },
  {
@@ -2411,22 +2384,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ ventrikülde kaç papiller kas bulunur ve hangileridir?",
   "o": [
-   "Üç; m. papillaris anterior, posterior ve septalis",
-   "Dört; her duvarda bir tane",
-   "Tek; yalnız septalis",
-   "İki; anterior ve posterior",
-   "Hiç bulunmaz"
+   "Hiç bulunmaz",
+   "Üç; anterior, posterior ve septalis",
+   "Tek; yalnız m. papillaris septalis",
+   "İki; yalnız anterior ve posterior",
+   "Dört; her duvarda birer tane"
   ],
   "why": "3 tane papiller kas vardır",
   "kod": "Sağ ventrikül: **3 papiller kas**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Slaytta bu sayı verilmez.",
+   "A": "Papiller kaslar sağ ventrikülde vardır.",
    "C": "Slayt üç kas belirtir.",
    "D": "Bu sol ventrikül özelliğidir.",
-   "E": "Papiller kaslar sağ ventrikülde vardır."
+   "E": "Slaytta bu sayı verilmez."
   }
  },
  {
@@ -2438,22 +2411,22 @@
   "src": "Komite slaytı",
   "stem": "Chorda tendinea'lar nereden başlayıp nereye tutunur?",
   "o": [
-   "Semilunar kapakçıklara tutunur",
+   "Papiller kaslardan başlayıp cuspislere tutunur",
    "Septumdan başlayıp aortaya tutunur",
-   "Anulus fibrosus'tan başlayıp duvara tutunur",
    "Trabecula carnea'dan başlayıp perikarda gider",
-   "Papiller kaslardan başlayıp cuspislere tutunur"
+   "Anulus fibrosus'tan başlayıp duvara tutunur",
+   "Semilunar kapakçıklara tutunur"
   ],
   "why": "Chorda tendinea’lar papiller / kaslardan başlar cuspislere tutunur",
   "kod": "Chorda tendinea: papiller kas → **cuspis**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Semilunar kapaklar kiriş içermez.",
    "B": "Böyle bir bağlantı yoktur.",
-   "C": "Slaytta bu seyir verilmez.",
-   "D": "Perikarda tutunmazlar."
+   "C": "Perikarda tutunmazlar.",
+   "D": "Slaytta bu seyir verilmez.",
+   "E": "Semilunar kapaklar kiriş içermez."
   }
  },
  {
@@ -2465,22 +2438,22 @@
   "src": "Komite slaytı",
   "stem": "Trabecula septomarginalis (moderatör bant) içinde ne bulunur?",
   "o": [
-   "Koroner arter dalları",
-   "Kalbin iletim sistemine ait lifler",
-   "Chorda tendinea'lar",
    "Anulus fibrosus lifleri",
-   "Musculi pectinati"
+   "Koroner arterin uç dalları",
+   "Chordae tendineae demetleri",
+   "Musculi pectinati uzantıları",
+   "İletim sistemine ait lifler"
   ],
   "why": "Trabecula septomarginalis / (moderatör bans) içerisinde kalbin / iletim",
   "kod": "Moderatör bant: **iletim sistemi** lifleri.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bunlar kalbin dış yüzünde seyreder.",
+   "A": "Bu halka delikleri çevreler.",
+   "B": "Bunlar kalbin dış yüzünde seyreder.",
    "C": "Bunlar papiller kaslardan çıkar.",
-   "D": "Bu halka delikleri çevreler.",
-   "E": "Bunlar atriyumda bulunur."
+   "D": "Bunlar atriyumda bulunur."
   }
  },
  {
@@ -2492,21 +2465,21 @@
   "src": "Komite slaytı",
   "stem": "Atrium sinistrum'un atrium dextruma göre özelliği nedir?",
   "o": [
-   "Kalbin sağ kenarını oluşturur",
    "Aynı büyüklükte ve aynı duvar kalınlığındadır",
-   "Daha büyüktür ve duvarı incedir",
    "Daha küçüktür fakat duvarı kalındır",
+   "Daha büyüktür ve duvarı incedir",
+   "Kalbin sağ kenarını oluşturur",
    "Daha küçüktür ve duvarı incedir"
   ],
   "why": "Atrium dextrumdan daha / küçük (fakat duvarı kalın)",
   "kod": "Sol atriyum: **küçük ama kalın duvarlı**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Sağ kenarı sağ atriyum yapar.",
-   "B": "Slayt farkı belirtir.",
+   "A": "Slayt farkı belirtir.",
    "C": "Slaytta küçük ve kalın duvarlı verilir.",
+   "D": "Sağ kenarı sağ atriyum yapar.",
    "E": "Slaytta duvar kalın olarak verilir."
   }
  },
@@ -2519,22 +2492,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium sinistrum'a açılan venlerin özelliği nedir?",
   "o": [
-   "İki adet v. pulmonalis açılır",
-   "V. cava superior ve inferior açılır",
-   "Dört adet v. pulmonalis açılır ve ağızlarında kapakçık bulunmaz",
-   "Dört ven açılır ve her birinde kapakçık vardır",
-   "Sinus coronarius açılır"
+   "Sinus coronarius; kapakçıklı",
+   "Dört v. pulmonalis; kapakçıklı",
+   "İki v. pulmonalis; kapakçıksız",
+   "Dört v. pulmonalis; kapakçıksız",
+   "V. cava superior ve inferior"
   ],
   "why": "4 adet v.pulmonalis buraya / açılır.Ağızlarında kapakçık / bulunmaz",
   "kod": "Sol atriyum: **4 pulmoner ven**, kapakçıksız.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Slaytta dört ven verilir.",
-   "B": "Bunlar sağ atriyuma açılır.",
-   "D": "Slayt kapakçık olmadığını belirtir.",
-   "E": "Bu yapı sağ atriyuma açılır."
+   "A": "Bu yapı sağ atriyuma açılır.",
+   "B": "Slayt kapakçık olmadığını belirtir.",
+   "C": "Slaytta dört ven verilir.",
+   "E": "Bunlar sağ atriyuma açılır."
   }
  },
  {
@@ -2546,22 +2519,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus sinister transvers kesitlerde nasıl görülür?",
   "o": [
-   "Oval görülür",
-   "Huni şeklinde görülür",
-   "Yarım ay şeklinde görülür",
    "Üçgen görülür",
-   "Daire şeklinde yassı görülür"
+   "Daire şeklinde yassı görülür",
+   "Oval görülür",
+   "Yarım ay şeklinde görülür",
+   "Huni şeklinde görülür"
   ],
   "why": "Transvers kesitlerde oval / görülür",
   "kod": "Sol ventrikül kesiti: **oval**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Huni conus arteriosus tanımıdır.",
-   "C": "Slayt bu tanımı kullanmaz.",
-   "D": "Slaytta oval görünüm verilir.",
-   "E": "Slaytta oval belirtilir."
+   "A": "Slaytta oval görünüm verilir.",
+   "B": "Slaytta oval belirtilir.",
+   "D": "Slayt bu tanımı kullanmaz.",
+   "E": "Huni conus arteriosus tanımıdır."
   }
  },
  {
@@ -2573,22 +2546,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus sinister ile sol akciğer arasında hangi yapılar bulunur?",
   "o": [
-   "Diaphragma ve karaciğer",
-   "Sternum ve kıkırdak kaburgalar",
    "Plevra, pericardium ve sol n. phrenicus",
-   "V. cava inferior",
-   "Oesophagus ve aorta thoracica"
+   "V. cava inferior ve sağ n. phrenicus",
+   "Diaphragma, karaciğer ve mide fundusu",
+   "Oesophagus, aorta thoracica ve n. vagus",
+   "Sternum, kıkırdak kaburga ve timus artığı"
   ],
   "why": "İkisi / arasında / plevra, / pericardium, ve sol tarafın / n.phernicus’u",
   "kod": "Arada: plevra, perikard, **sol n. phrenicus**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bunlar altta bulunur.",
-   "B": "Bunlar önde bulunur.",
-   "D": "Bu ven sağ atriyuma açılır.",
-   "E": "Bunlar basis cordis arkasındadır."
+   "B": "Bu ven sağ atriyuma açılır.",
+   "C": "Bunlar altta bulunur.",
+   "D": "Bunlar basis cordis arkasındadır.",
+   "E": "Bunlar önde bulunur."
   }
  },
  {
@@ -2600,22 +2573,22 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapağın yaprakları hangileridir?",
   "o": [
-   "Cuspis anterior ve cuspis posterior",
+   "Valvula semilunaris anterior ve dextra",
    "Yalnız cuspis septalis",
-   "Cuspis anterior, posterior ve septalis",
+   "Cuspis anterior ve cuspis posterior",
    "Dört cuspis",
-   "Valvula semilunaris anterior ve dextra"
+   "Cuspis anterior, posterior ve septalis"
   ],
   "why": "İki cuspisi vardır (cuspis anterior ve cuspis / posterior)",
   "kod": "Mitral: **ön + arka** yaprak.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Bunlar pulmoner kapakçıklardır.",
    "B": "Mitral kapakta septal yaprak yoktur.",
-   "C": "Bu triküspit kapak yapısıdır.",
    "D": "Slaytta iki yaprak verilir.",
-   "E": "Bunlar pulmoner kapakçıklardır."
+   "E": "Bu triküspit kapak yapısıdır."
   }
  },
  {
@@ -2627,22 +2600,22 @@
   "src": "Komite slaytı",
   "stem": "Sol ventrikülde chorda tendinea'ların özelliği nedir?",
   "o": [
-   "Sağa göre daha ince ve çok sayıdadır",
-   "Semilunar kapaklara tutunur",
-   "Hiç bulunmaz",
    "Sağa göre daha kalın ve az sayıdadır",
-   "Yalnız septuma tutunur"
+   "Semilunar kapaklara tutunur",
+   "Sağa göre daha ince ve çok sayıdadır",
+   "Yalnız septuma tutunur",
+   "Hiç bulunmaz"
   ],
   "why": "Chorda tendinea’lar sağa göre daha kalın ve az / sayıda",
   "kod": "Sol ventrikül: kirişler **kalın ve az**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Slaytta kalın ve az verilir.",
    "B": "Semilunar kapaklar kiriş içermez.",
-   "C": "Kirişler sol ventrikülde de vardır.",
-   "E": "Kirişler cuspislere tutunur."
+   "C": "Slaytta kalın ve az verilir.",
+   "D": "Kirişler cuspislere tutunur.",
+   "E": "Kirişler sol ventrikülde de vardır."
   }
  },
  {
@@ -2654,22 +2627,22 @@
   "src": "Komite slaytı",
   "stem": "Sol ventrikülde kaç papiller kas bulunur?",
   "o": [
-   "Tek",
    "Üç (anterior, posterior, septalis)",
+   "Tek",
    "Dört",
-   "Hiç",
-   "İki (anterior ve posterior)"
+   "İki (anterior ve posterior)",
+   "Hiç"
   ],
   "why": "İki adet m.papillaris bulunur",
   "kod": "Sol ventrikül: **2 papiller kas**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Slayt iki kas belirtir.",
-   "B": "Bu sağ ventrikül özelliğidir.",
+   "A": "Bu sağ ventrikül özelliğidir.",
+   "B": "Slayt iki kas belirtir.",
    "C": "Slaytta bu sayı verilmez.",
-   "D": "Papiller kaslar bulunur."
+   "E": "Papiller kaslar bulunur."
   }
  },
  {
@@ -2681,22 +2654,22 @@
   "src": "Komite slaytı",
   "stem": "Atrioventriküler kapakların işlevi nedir?",
   "o": [
+   "Koroner arterlerin dolumunu başlatmak",
    "Aortadaki kanın ventriküle dönmesini engellemek",
-   "Atriumlardan ventriküllere geçen kanın atriumlara geri dönmesini engellemek",
-   "Koroner dolaşımı başlatmak",
-   "Kalp hızını belirlemek",
-   "Kanı akciğere pompalamak"
+   "Kanı akciğere yüksek basınçla pompalamak",
+   "Dakikadaki kalp atım sayısını belirlemek",
+   "Kanın atriumlara geri dönmesini engellemek"
   ],
   "why": "Bu kapaklar atriumlardan ventriküllere geçen kanın atriumlara / geri dönmesini engeller",
   "kod": "AV kapaklar: **geri kaçışı** engeller.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu semilunar kapakların işidir.",
-   "C": "Bu kapakların görevi değildir.",
-   "D": "Bunu iletim sistemi yapar.",
-   "E": "Pompalama ventrikül kasının işidir."
+   "A": "Bu kapakların görevi değildir.",
+   "B": "Bu semilunar kapakların işidir.",
+   "C": "Pompalama ventrikül kasının işidir.",
+   "D": "Bunu iletim sistemi yapar."
   }
  },
  {
@@ -2708,22 +2681,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp kapakçıklarının amacı nedir?",
   "o": [
-   "Kalp hızını düzenlemek",
-   "Koroner akımı artırmak",
    "Kan basıncını yükseltmek",
-   "Kanı temizlemek",
-   "Kan akışının yalnızca tek yönde ilerlemesini sağlamak"
+   "Kanı tek yönde ilerletmek",
+   "Koroner akımı artırmak",
+   "Kanı oksijenle temizlemek",
+   "Kalp hızını düzenlemek"
   ],
   "why": "Kalp kapakçıklarının amacı kalpte kan / akışının yalnızca tek yönde",
   "kod": "Kapaklar: **tek yönlü** akım.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bunu iletim sistemi yapar.",
-   "B": "Bu kapakların amacı değildir.",
-   "C": "Basıncı ventrikül kasılması yükseltir.",
-   "D": "Temizlenme akciğerde olur."
+   "A": "Basıncı ventrikül kasılması yükseltir.",
+   "C": "Bu kapakların amacı değildir.",
+   "D": "Temizlenme akciğerde olur.",
+   "E": "Bunu iletim sistemi yapar."
   }
  },
  {
@@ -2735,22 +2708,22 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapak prolapsusu kadınlarda hangi sıklıkta görülür?",
   "o": [
-   "Erkeklerde daha sıktır",
-   "Her 100 kişide birinde",
    "Her 5 kişide birinde",
-   "Her 20 kişide birinde",
-   "Her 1000 kişide birinde"
+   "Her 1000 kişide birinde",
+   "Her 100 kişide birinde",
+   "Erkeklerde daha sıktır",
+   "Her 20 kişide birinde"
   ],
   "why": "Kadınlarda sık görülür (her 20 kişide / birinde)",
   "kod": "MVP: kadınlarda **20'de 1**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Slayt kadınlarda sık olduğunu belirtir.",
-   "B": "Slaytta daha yüksek sıklık verilir.",
-   "C": "Slayt 20'de bir değerini verir.",
-   "E": "Slaytta bu oran yoktur."
+   "A": "Slayt 20'de bir değerini verir.",
+   "B": "Slaytta bu oran yoktur.",
+   "C": "Slaytta daha yüksek sıklık verilir.",
+   "D": "Slayt kadınlarda sık olduğunu belirtir."
   }
  },
  {
@@ -2762,22 +2735,22 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapak prolapsusunun slaytta verilen bulgularından biri hangisidir?",
   "o": [
-   "Göğüs ağrısı ve yorgunluk",
    "Ateş ve döküntü",
-   "Baş dönmesi ve bayılma",
-   "Bacaklarda ödem",
-   "Karın ağrısı"
+   "Bacaklarda yaygın ödem",
+   "Karın ağrısı ve bulantı",
+   "Göğüs ağrısı ve yorgunluk",
+   "Baş dönmesi ve bayılma"
   ],
   "why": "Göğüs ağrısı ve yorgunluk yapar",
   "kod": "MVP: göğüs ağrısı, **yorgunluk**, üfürüm.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bunlar slaytta geçmez.",
-   "C": "Slaytta bu bulgular yoktur.",
-   "D": "Slaytta bu bulgu verilmez.",
-   "E": "Slayt bu belirtiyi saymaz."
+   "A": "Bunlar slaytta geçmez.",
+   "B": "Slaytta bu bulgu verilmez.",
+   "C": "Slayt bu belirtiyi saymaz.",
+   "E": "Slaytta bu bulgular yoktur."
   }
  },
  {
@@ -2789,20 +2762,20 @@
   "src": "Komite slaytı",
   "stem": "Semilunar kapakların işlevi nedir?",
   "o": [
-   "Koroner arterleri açmak",
-   "Kalp iskeletini oluşturmak",
-   "Pulmoner arter ve aortadaki kanın ventriküllere geri dönmesini önlemek",
-   "Atriumlardan ventriküllere kan geçişini engellemek",
-   "Kanı akciğere yönlendirmek"
+   "Kanın ventriküllere geri dönmesini önlemek",
+   "Kalbin fibröz iskeletini oluşturmak",
+   "Koroner arterlerin ağzını açmak",
+   "Atriumdan ventriküle kan geçişini engellemek",
+   "Kanı akciğere doğru yönlendirmek"
   ],
   "why": "Semilunar kapaklar ise pulmoner arter / ve aortadaki kanın ventriküllere geri / dönmesini önler",
   "kod": "Semilunar: büyük damardan **geri kaçışı** önler.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu kapakların işlevi değildir.",
    "B": "Bunu anulus fibrosuslar yapar.",
+   "C": "Bu kapakların işlevi değildir.",
    "D": "Kapaklar bu geçişe izin verir.",
    "E": "Yönlendirmeyi damar yapısı sağlar."
   }
@@ -2817,8 +2790,8 @@
   "stem": "Valva aortae ve valva trunci pulmonalis kaçar kapakçık içerir?",
   "o": [
    "Birer kapakçık",
-   "Üçer adet semilunar kapakçık",
    "Beşer kapakçık",
+   "Üçer kapakçık",
    "İkişer kapakçık",
    "Dörder kapakçık"
   ],
@@ -2826,10 +2799,10 @@
   "kod": "Aort ve pulmoner kapak: **3'er** semilunar.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Slayt üç kapakçık belirtir.",
-   "C": "Slaytta böyle bir sayı yoktur.",
+   "B": "Slaytta böyle bir sayı yoktur.",
    "D": "İki yapraklı olan mitral kapaktır.",
    "E": "Slaytta bu sayı verilmez."
   }
@@ -2844,20 +2817,20 @@
   "stem": "Semilunar kapakların chorda tendinea açısından özelliği nedir?",
   "o": [
    "Papiller kaslara tutunurlar",
+   "Chorda tendinea içermezler",
    "Musculi pectinati'ye tutunurlar",
    "Kalın chorda tendinea içerirler",
-   "Chorda tendinea içermezler",
    "Az sayıda kiriş içerirler"
   ],
   "why": "Bunlar chorda tendinea içermez",
   "kod": "Semilunar kapak: **kirişsiz**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu AV kapakların özelliğidir.",
-   "B": "Bunlar atriyum yapılarıdır.",
-   "C": "Bu özellik AV kapaklara aittir.",
+   "C": "Bunlar atriyum yapılarıdır.",
+   "D": "Bu özellik AV kapaklara aittir.",
    "E": "Semilunar kapaklarda kiriş yoktur."
   }
  },
@@ -2870,22 +2843,22 @@
   "src": "Komite slaytı",
   "stem": "Nabız dalgasının hareket hızı aortada ve küçük arterlerde kaçtır?",
   "o": [
-   "Her ikisinde de 4 m/s",
-   "Aortada yaklaşık 4 m/s, küçük arterlerde 16 m/s",
    "Aortada 1 m/s, küçük arterlerde 2 m/s",
+   "Her ikisinde de kan akış hızına eşittir",
    "Aortada 16 m/s, küçük arterlerde 4 m/s",
-   "Kan akış hızıyla aynıdır"
+   "Aortada 4 m/s, küçük arterlerde 16 m/s",
+   "Aortada 4 m/s, küçük arterlerde 4 m/s"
   ],
   "why": "aortada yaklaşık 4 m/s, küçük arterlerde 16 m/s'dir",
   "kod": "Nabız dalgası: aorta **4 m/s**, küçük arter 16 m/s.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Slayt iki farklı değer verir.",
-   "C": "Slaytta bu değerler yoktur.",
-   "D": "Slaytta değerler bunun tersidir.",
-   "E": "Dalga hızı akış hızından çok fazladır."
+   "A": "Slaytta bu değerler yoktur.",
+   "B": "Dalga hızı akış hızından çok fazladır.",
+   "C": "Slaytta değerler bunun tersidir.",
+   "E": "Slayt iki farklı değer verir."
   }
  },
  {
@@ -2897,22 +2870,22 @@
   "src": "Komite slaytı",
   "stem": "Nabız kuvveti neyle belirlenir?",
   "o": [
-   "Ortalama arter basıncı ile",
    "Kalp hızı ile",
-   "Nabız basıncı ile; ortalama basınçla ilgisi yoktur",
-   "Damar çapı ile",
-   "Kan akış hızı ile"
+   "Nabız basıncı ile",
+   "Kan akış hızı ile",
+   "Ortalama arter basıncı ile",
+   "Damar çapı ile"
   ],
   "why": "Nabız kuvveti nabız basıncı ile tayin edilir",
   "kod": "Nabız kuvveti: **nabız basıncı**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Slaytta ortalama basınçla ilgisi olmadığı yazar.",
-   "B": "Slayt bu ilişkiyi vermez.",
-   "D": "Slaytta bu ölçüt verilmez.",
-   "E": "Dalga hızı akış hızından bağımsızdır."
+   "A": "Slayt bu ilişkiyi vermez.",
+   "C": "Dalga hızı akış hızından bağımsızdır.",
+   "D": "Slaytta ortalama basınçla ilgisi olmadığı yazar.",
+   "E": "Slaytta bu ölçüt verilmez."
   }
  },
  {
@@ -2924,22 +2897,22 @@
   "src": "Komite slaytı",
   "stem": "Sistolik basınç ne zaman oluşur?",
   "o": [
-   "Kardiyak gevşeme sırasında",
-   "Semilunar kapaklar kapalıyken",
-   "Koroner dolum sırasında",
-   "Atriyum dolumu sırasında",
-   "Ventriküler kontraksiyon sırasında"
+   "Ventrikül gevşerken",
+   "Atriyum dolarken",
+   "Ventrikül kasılırken",
+   "Koronerler dolarken",
+   "Semilunar kapaklar kapalıyken"
   ],
   "why": "Sistolik basınç / e Ventriküler kontraksiyon sırasında meydana",
   "kod": "Sistolik: **ventrikül kasılması**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Bu diyastolik basınçtır.",
-   "B": "Sistolde bu kapaklar açıktır.",
-   "C": "Slayt bu ilişkiyi kurmaz.",
-   "D": "Slaytta bu tanım verilmez."
+   "B": "Slaytta bu tanım verilmez.",
+   "D": "Slayt bu ilişkiyi kurmaz.",
+   "E": "Sistolde bu kapaklar açıktır."
   }
  },
  {
@@ -2951,49 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "Diyastolik basınç ne zaman oluşur?",
   "o": [
-   "Kardiyak gevşeme sırasında",
+   "Ventriküler kontraksiyon sırasında",
+   "AV kapaklar kapalıyken",
    "Aort kapağı açıkken",
    "Apeks vuruşu sırasında",
-   "Ventriküler kontraksiyon sırasında",
-   "AV kapaklar kapalıyken"
+   "Kardiyak gevşeme sırasında"
   ],
   "why": "Kardiyak gevşeme sırasında oluşur",
   "kod": "Diyastolik: **gevşeme**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu durum sistolde görülür.",
-   "C": "Slaytta bu tanım yoktur.",
-   "D": "Bu sistolik basınçtır.",
-   "E": "Diyastolde AV kapaklar açıktır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 54,
-  "hl": "bunlar arasında bulunan / trigonum fibrosum dextrum / ve / sinistrum",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalbin iskeletini oluşturan yapılar hangileridir?",
-  "o": [
-   "Dört anulus fibrosus ile trigonum fibrosum dextrum ve sinistrum",
-   "Crista terminalis ve supraventricularis",
-   "Septum interatriale ve interventriculare",
-   "Trabecula carnea ve musculi pectinati",
-   "Chorda tendinea ve papiller kaslar"
-  ],
-  "why": "bunlar arasında bulunan / trigonum fibrosum dextrum / ve / sinistrum",
-  "kod": "İskelet: 4 anulus + **2 trigonum fibrosum**.",
-  "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
-  "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "A",
-  "x": {
-   "B": "Bunlar kabartılardır.",
-   "C": "Bunlar bölmelerdir.",
-   "D": "Bunlar kas kabartılarıdır.",
-   "E": "Bunlar kapak destek yapılarıdır."
+   "A": "Bu sistolik basınçtır.",
+   "B": "Diyastolde AV kapaklar açıktır.",
+   "C": "Bu durum sistolde görülür.",
+   "D": "Slaytta bu tanım yoktur."
   }
  },
  {
@@ -3005,22 +2951,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp iskeletinin işlevi nedir?",
   "o": [
-   "Kalbi perikarda bağlamak",
-   "Uyarıyı iletmek",
-   "Koroner akımı düzenlemek",
-   "Kalp kaslarının hem başlangıç hem de sonlanma yeri olmak",
-   "Kanın tek yönlü akışını sağlamak"
+   "Kalp kaslarına başlangıç ve sonlanma yeri olmak",
+   "Kalbi fibröz perikarda sıkıca bağlamak",
+   "Uyarıyı atriumdan ventriküle iletmek",
+   "Kanın kapaklardan tek yönde akmasını sağlamak",
+   "Koroner arterlerdeki kan akımını düzenlemek"
   ],
   "why": "Bu / iskelet kalp kaslarının hem / başlangıcı / hem / de / sonlanma yeri",
   "kod": "İskelet: kas **başlangıç + sonlanma** yeri.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu görev verilmez.",
-   "B": "Bunu iletim sistemi yapar.",
-   "C": "Bu iskeletin görevi değildir.",
-   "E": "Bunu kapakçıklar yapar."
+   "B": "Slaytta bu görev verilmez.",
+   "C": "Bunu iletim sistemi yapar.",
+   "D": "Bunu kapakçıklar yapar.",
+   "E": "Bu iskeletin görevi değildir."
   }
  },
  {
@@ -3032,22 +2978,22 @@
   "src": "Komite slaytı",
   "stem": "V. cava inferior hangi bölgelerin kirli kanını toplar?",
   "o": [
-   "Kalbin kendi kanını",
+   "Karın ve alt tarafın",
    "Yalnız pelvis organlarının",
    "Akciğerlerin kanını",
    "Baş, boyun ve üst tarafın",
-   "Karın ve alt tarafın"
+   "Kalbin kendi kanını"
   ],
   "why": "karın ve alt tarafın kirli kanını toplayan / v. cava inferior",
   "kod": "VCİ: **karın + alt taraf**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bunu sinus coronarius toplar.",
    "B": "Slaytta daha geniş alan verilir.",
    "C": "Bunu pulmoner venler getirir.",
-   "D": "Bunları VCS toplar."
+   "D": "Bunları VCS toplar.",
+   "E": "Bunu sinus coronarius toplar."
   }
  },
  {
@@ -3059,22 +3005,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ ventrikülden çıkan damar hangisidir ve ne taşır?",
   "o": [
-   "V. cava superior; kirli kan getirir",
-   "Truncus pulmonalis; akciğerlere kirli kan götürür",
-   "Aorta; tüm vücuda temiz kan dağıtır",
-   "V. pulmonalis; temiz kan getirir",
-   "Sinus coronarius; kalbin kanını toplar"
+   "Sinus coronarius; kirli kan",
+   "V. cava superior; kirli kan",
+   "V. pulmonalis; temiz kan",
+   "Truncus pulmonalis; kirli kan",
+   "Aorta; temiz kan"
   ],
   "why": "Sağ ventrikülden akciğerlere kirli kan götüren truncus pulmonalis",
   "kod": "Sağ ventrikül → **truncus pulmonalis**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu ven sağ atriyuma açılır.",
-   "C": "Bu sol ventrikülden çıkar.",
-   "D": "Bu ven sol atriyuma açılır.",
-   "E": "Bu yapı sağ atriyuma açılır."
+   "A": "Bu yapı sağ atriyuma açılır.",
+   "B": "Bu ven sağ atriyuma açılır.",
+   "C": "Bu ven sol atriyuma açılır.",
+   "E": "Bu sol ventrikülden çıkar."
   }
  },
  {
@@ -3086,22 +3032,22 @@
   "src": "Komite slaytı",
   "stem": "Sol ventrikülden çıkan damar hangisidir?",
   "o": [
-   "Truncus pulmonalis",
+   "V. pulmonalis",
    "Sinus coronarius",
-   "Aorta",
    "V. cava superior",
-   "V. pulmonalis"
+   "Truncus pulmonalis",
+   "Aorta"
   ],
   "why": "Sol ventrikülden tüm vücuda temiz kan dağıtan / aorta çıkar",
   "kod": "Sol ventrikül → **aorta**.",
   "bolum": "Kalbin dış yüzü ve boşlukları (ek)",
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu damar sağ ventrikülden çıkar.",
+   "A": "Bu ven sol atriyuma açılır.",
    "B": "Bu yapı venöz kanı toplar.",
-   "D": "Bu ven sağ atriyuma açılır.",
-   "E": "Bu ven sol atriyuma açılır."
+   "C": "Bu ven sağ atriyuma açılır.",
+   "D": "Bu damar sağ ventrikülden çıkar."
   }
  },
  {
@@ -3113,11 +3059,11 @@
   "src": "Komite slaytı",
   "stem": "Büyük dolaşım nasıl tanımlanır?",
   "o": [
+   "Lenfin dokulardan toplanıp venlere dökülmesi",
+   "Kanın aortayla vücuda dağılıp sağ atriuma dönmesi",
+   "Kanın akciğerde temizlenip sol atriuma gelmesi",
    "Kalbin kendi kanının sinus coronariusta toplanması",
-   "Aorta ile temiz kanın vücuda dağılıp venlerle kirli kan olarak sağ atriuma dönmesi",
-   "Lenfin toplanıp venlere dökülmesi",
-   "Kirli kanın akciğerde temizlenip sol atriuma gelmesi",
-   "Kanın yalnız kapillerlerde dolaşması"
+   "Kanın yalnız kapiller ağ içinde dolaşması"
   ],
   "why": "Sol ventrikülden çıkan aorta ile temiz kanın tüm vücuda dağıldıktan sonra",
   "kod": "Büyük dolaşım: sol ventrikül → vücut → **sağ atriyum**.",
@@ -3125,9 +3071,9 @@
   "akilda": "Kalp ölçüleri|12x9x6 cm · Erkek 300 g, kadın 250 g · Hacim 500-700 cc · Atım 70-80/dk, atım hacmi 70 ml, debi 5 L/dk",
   "a": "B",
   "x": {
-   "A": "Bu koroner dönüştür.",
-   "C": "Bu lenf dolaşımıdır.",
-   "D": "Bu küçük dolaşımdır.",
+   "A": "Bu lenf dolaşımıdır.",
+   "C": "Bu küçük dolaşımdır.",
+   "D": "Bu koroner dönüştür.",
    "E": "Slaytta böyle bir tanım yoktur."
   }
  },
@@ -3140,76 +3086,22 @@
   "src": "Komite slaytı",
   "stem": "Kardiyovasküler sistemin slaytta sayılan bileşenlerinden biri hangisidir?",
   "o": [
-   "Kapillerler (vas capillare)",
-   "Bronşioller",
-   "Alveoller",
    "Lenf düğümleri",
-   "Nefronlar"
+   "Bronşioller",
+   "Kapillerler",
+   "Nefronlar",
+   "Alveoller"
   ],
   "why": "Kapillerler (vas capillare)",
   "kod": "Sistem: kalp, arter, ven, **kapiller**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
-  "x": {
-   "B": "Bunlar hava yollarıdır.",
-   "C": "Bunlar akciğer yapılarıdır.",
-   "D": "Bunlar lenf sisteminin parçasıdır.",
-   "E": "Bunlar böbrek birimleridir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 12,
-  "hl": "atrium / dextrum’un da / küçük / bir / bölümü",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Basis cordis'i oluşturan boşluklar hangileridir?",
-  "o": [
-   "Yalnız ventriculus dexter",
-   "Yalnız ventriculus sinister",
-   "Atrium sinistrumun tümü ve atrium dextrumun küçük bir bölümü",
-   "Her iki ventrikül birlikte",
-   "Atrium dextrumun tümü ve sol atriyumun bir bölümü"
-  ],
-  "why": "atrium / dextrum’un da / küçük / bir / bölümü",
-  "kod": "Basis cordis: **sol atriyum** + sağ atriyumun azı.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "C",
   "x": {
-   "A": "Bu boşluk ön yüzü yapar.",
-   "B": "Bu boşluk künt kenarı yapar.",
-   "D": "Tabanı atriyumlar oluşturur.",
-   "E": "Slaytta ağırlık sol atriyumdadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 16,
-  "hl": "ventirküllerle atriumlar arasında gözlenen oluğa / sulcus coronarius",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Atriumlar ile ventriküller arasındaki oluğun adı nedir?",
-  "o": [
-   "Sulcus terminalis",
-   "Sulcus interventricularis posterior",
-   "Incisura apicis cordis",
-   "Sulcus interventricularis anterior",
-   "Sulcus coronarius"
-  ],
-  "why": "ventirküllerle atriumlar arasında gözlenen oluğa / sulcus coronarius",
-  "kod": "Atriyum-ventrikül sınırı: **sulcus coronarius**.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
-  "x": {
-   "A": "Bu oluk sağ atriyum dışındadır.",
-   "B": "Bu oluk alt yüzdedir.",
-   "C": "Bu bir çentiktir.",
-   "D": "Bu oluk ventriküller arasındadır."
+   "A": "Bunlar lenf sisteminin parçasıdır.",
+   "B": "Bunlar hava yollarıdır.",
+   "D": "Bunlar böbrek birimleridir.",
+   "E": "Bunlar akciğer yapılarıdır."
   }
  },
  {
@@ -3222,20 +3114,20 @@
   "stem": "Facies diaphragmatica'daki interventriküler oluğun adı nedir?",
   "o": [
    "Crista terminalis",
-   "Sulcus interventricularis anterior",
-   "Sulcus coronarius",
    "Sulcus interventricularis posterior",
+   "Sulcus coronarius",
+   "Sulcus interventricularis anterior",
    "Sulcus terminalis"
   ],
   "why": "alttaki (facies diaphragmatica’daki) oluğa ise / sulcus interventricularis posterior",
   "kod": "Alt yüz oluğu: **IV posterior**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu bir iç kabartıdır.",
-   "B": "Bu oluk ön yüzdedir.",
    "C": "Bu oluk atriyum-ventrikül arasındadır.",
+   "D": "Bu oluk ön yüzdedir.",
    "E": "Bu oluk sağ atriyum dışındadır."
   }
  },
@@ -3248,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin ön yüzünün adı nedir?",
   "o": [
-   "Facies diaphragmatica",
-   "Facies pulmonalis dextra",
-   "Basis cordis",
    "Facies sternocostalis",
-   "Apex cordis"
+   "Apex cordis",
+   "Facies pulmonalis dextra",
+   "Facies diaphragmatica",
+   "Basis cordis"
   ],
   "why": "Kalbin / ön / yüzüne / facies",
   "kod": "Ön yüz: **facies sternocostalis**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu alt yüzün adıdır.",
-   "B": "Bu sağ yan yüzdür.",
-   "C": "Bu kalbin tabanıdır.",
-   "E": "Bu kalbin tepesidir."
+   "B": "Bu kalbin tepesidir.",
+   "C": "Bu sağ yan yüzdür.",
+   "D": "Bu alt yüzün adıdır.",
+   "E": "Bu kalbin tabanıdır."
   }
  },
  {
@@ -3275,22 +3167,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin akciğerlere temas eden yan yüzlerinin adı nedir?",
   "o": [
-   "Facies sternocostalis",
-   "Facies diaphragmatica",
    "Basis cordis",
+   "Facies diaphragmatica",
+   "Facies pulmonalis",
    "Margo acutus",
-   "Facies pulmonalis dextra ve sinistra"
+   "Facies sternocostalis"
   ],
   "why": "Kalbin / akciğerlere temas eden yan / yüzlerine facies pulmonalis",
   "kod": "Yan yüzler: **facies pulmonalis** dextra-sinistra.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu ön yüzün adıdır.",
+   "A": "Bu tabandır.",
    "B": "Bu alt yüzün adıdır.",
-   "C": "Bu tabandır.",
-   "D": "Bu bir kenardır."
+   "D": "Bu bir kenardır.",
+   "E": "Bu ön yüzün adıdır."
   }
  },
  {
@@ -3302,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "Facies pulmonalis sinistra'nın üstteki küçük bölümünü hangi yapılar oluşturur?",
   "o": [
-   "Atrium sinistrum ve auricula sinistra",
-   "Ventriculus sinister",
-   "Truncus pulmonalis",
-   "Ventriculus dexter",
-   "Atrium dextrum ve auricula dextra"
+   "Ventriculus dexter ve conus arteriosus",
+   "Truncus pulmonalis ve aorta ascendens",
+   "Ventriculus sinister ve apex cordis",
+   "Atrium dextrum ve auricula dextra",
+   "Atrium sinistrum ve auricula sinistra"
   ],
   "why": "yukarıda / kalan küçük bir bölümünü / atrium sinistrum ve auricula / sinistra",
   "kod": "Sol yüz üstü: sol atriyum + **auricula sinistra**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu boşluk alttaki büyük bölümü yapar.",
-   "C": "Bu damar kalpten çıkar.",
-   "D": "Bu boşluk ön yüzü oluşturur.",
-   "E": "Bunlar sağ yüzü ilgilendirir."
+   "A": "Bu boşluk ön yüzü oluşturur.",
+   "B": "Bu damar kalpten çıkar.",
+   "C": "Bu boşluk alttaki büyük bölümü yapar.",
+   "D": "Bunlar sağ yüzü ilgilendirir."
   }
  },
  {
@@ -3329,49 +3221,22 @@
   "src": "Komite slaytı",
   "stem": "Kalpte tabana yakın boşluklar hangileridir?",
   "o": [
+   "Conus arteriosus ve bulbus aortae",
    "Ventriculus dexter ve sinister",
    "Auricula dextra ve sinistra",
    "Atrium dextrum ve atrium sinistrum",
-   "Sinus coronarius ve v. cava",
-   "Conus arteriosus ve bulbus aortae"
+   "Sinus coronarius ve v. cava"
   ],
   "why": "Tabana yakın olanlarına atrium",
   "kod": "Tabana yakın: **atriyumlar**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bunlar tepeye yakındır.",
-   "B": "Bunlar atriyum çıkıntılarıdır.",
-   "D": "Bunlar venöz yapılardır.",
-   "E": "Bunlar çıkış yapılarıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 21,
-  "hl": "Bu septumun Pars muscularis ve pars membranecea",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Septum interventriculare'nin iki kısmı hangisidir?",
-  "o": [
-   "Crista ve trabecula",
-   "Pars muscularis ve pars membranacea",
-   "Anulus ve trigonum fibrosum",
-   "Limbus ve fossa ovalis",
-   "Pars superior ve pars inferior"
-  ],
-  "why": "Bu septumun Pars muscularis ve pars membranecea",
-  "kod": "IV septum: **kaslı + membranöz** kısım.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
-  "x": {
-   "A": "Bunlar kas kabartılarıdır.",
-   "C": "Bunlar kalp iskeletindendir.",
-   "D": "Bunlar septum interatriale yapılarıdır.",
-   "E": "Slaytta bu ayrım verilmez."
+   "A": "Bunlar çıkış yapılarıdır.",
+   "B": "Bunlar tepeye yakındır.",
+   "C": "Bunlar atriyum çıkıntılarıdır.",
+   "E": "Bunlar venöz yapılardır."
   }
  },
  {
@@ -3383,11 +3248,11 @@
   "src": "Komite slaytı",
   "stem": "Atriumların öne doğru yaptığı cep şeklindeki çıkıntıların adı nedir?",
   "o": [
+   "Conus arteriosus",
    "Fossa ovalis",
    "Sinus coronarius",
-   "Trabecula carnea",
    "Auricula",
-   "Conus arteriosus"
+   "Trabecula carnea"
   ],
   "why": "Atriumların öne doğru yaptıkları cep / şeklindeki çıkıntılara auricula",
   "kod": "Atriyum çıkıntısı: **auricula** (dextra-sinistra).",
@@ -3395,10 +3260,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "D",
   "x": {
-   "A": "Bu septumdaki çukurdur.",
-   "B": "Bu venöz toplayıcıdır.",
-   "C": "Bu ventrikül kas kabartısıdır.",
-   "E": "Bu sağ ventrikül çıkışıdır."
+   "A": "Bu sağ ventrikül çıkışıdır.",
+   "B": "Bu septumdaki çukurdur.",
+   "C": "Bu venöz toplayıcıdır.",
+   "E": "Bu ventrikül kas kabartısıdır."
   }
  },
  {
@@ -3410,11 +3275,11 @@
   "src": "Komite slaytı",
   "stem": "Sol kalp hangi boşluklardan oluşur ve içinde nasıl kan bulunur?",
   "o": [
-   "Her iki ventrikül; temiz kan",
-   "Sol atrium ile sağ ventrikül; temiz kan",
-   "Her iki atrium; kirli kan",
    "Sağ atrium ile sağ ventrikül; temiz kan",
-   "Sol atrium ile sol ventrikül; içinde devamlı temiz kan bulunur"
+   "Sol atrium ile sağ ventrikül; temiz kan",
+   "Sağ ve sol atrium; kirli kan",
+   "Sağ ve sol ventrikül; temiz kan",
+   "Sol atrium ile sol ventrikül; temiz kan"
   ],
   "why": "Sol atrium ile sol ventriküle / birlikte sol kalp denir ve / içerisinde devamlı temiz kan",
   "kod": "Sol kalp: sol atriyum + sol ventrikül, **temiz kan**.",
@@ -3422,10 +3287,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "E",
   "x": {
-   "A": "Sağ ventrikülde kirli kan vardır.",
+   "A": "Sağ kalpte kirli kan bulunur.",
    "B": "Bu eşleşme yanlıştır.",
    "C": "Slaytta bu tanım verilmez.",
-   "D": "Sağ kalpte kirli kan bulunur."
+   "D": "Sağ ventrikülde kirli kan vardır."
   }
  },
  {
@@ -3437,22 +3302,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum'un şekli nasıl tanımlanır?",
   "o": [
-   "Koni şeklindedir",
-   "Huni şeklindedir",
    "Küp şeklindedir",
    "Oval ve uzundur",
-   "Yarım ay şeklindedir"
+   "Yarım ay şeklindedir",
+   "Huni şeklindedir",
+   "Koni şeklindedir"
   ],
   "why": "Küp şeklindedir",
   "kod": "Sağ atriyum: **küp** şeklinde.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Koni kalbin genel biçimidir.",
-   "B": "Huni conus arteriosus tanımıdır.",
-   "D": "Bu sol ventrikül tanımına yakındır.",
-   "E": "Slaytta bu tanım yoktur."
+   "B": "Bu sol ventrikül tanımına yakındır.",
+   "C": "Slaytta bu tanım yoktur.",
+   "D": "Huni conus arteriosus tanımıdır.",
+   "E": "Koni kalbin genel biçimidir."
   }
  },
  {
@@ -3464,22 +3329,22 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrum kalbin hangi bölgesinde bulunur?",
   "o": [
-   "Alt yüzde diyafram üzerinde",
-   "Sağ-üst tarafında",
    "Sol-alt tarafında",
    "Tam ön yüzde",
-   "Apeks çevresinde"
+   "Sağ-üst tarafında",
+   "Apeks çevresinde",
+   "Alt yüzde diyafram üzerinde"
   ],
   "why": "Kalbin sağ-üst / tarafında bulunur",
   "kod": "Sağ atriyum: kalbin **sağ-üst**'ü.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Burayı ventriküller oluşturur.",
-   "C": "Burada sol ventrikül bulunur.",
-   "D": "Ön yüzü sağ ventrikül yapar.",
-   "E": "Apeksi sol ventrikül yapar."
+   "A": "Burada sol ventrikül bulunur.",
+   "B": "Ön yüzü sağ ventrikül yapar.",
+   "D": "Apeksi sol ventrikül yapar.",
+   "E": "Burayı ventriküller oluşturur."
   }
  },
  {
@@ -3491,8 +3356,8 @@
   "src": "Komite slaytı",
   "stem": "Auricula dextra nerede bulunur?",
   "o": [
-   "Atrium dextrumun ön üst bölümünde, sola doğru uzanır",
    "Septum interatriale üzerinde",
+   "Sağ atriumun ön üst bölümünde",
    "Sulcus coronarius içinde",
    "Sağ ventrikülün çıkış bölümünde",
    "Sol atriyumun üst sol köşesinde"
@@ -3501,9 +3366,9 @@
   "kod": "Auricula dextra: ön-üstte, **sola** uzanır.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Burada fossa ovalis bulunur.",
+   "A": "Burada fossa ovalis bulunur.",
    "C": "Bu bir oluktur.",
    "D": "Burası conus arteriosustur.",
    "E": "Burası auricula sinistranın yeridir."
@@ -3518,21 +3383,21 @@
   "src": "Komite slaytı",
   "stem": "V. cava superior'un sağ atriuma açıldığı deliğin adı nedir?",
   "o": [
-   "Ostium trunci pulmonalis",
    "Ostium atrioventriculare dextrum",
-   "Ostium venae cavae superioris",
+   "Ostium trunci pulmonalis",
    "Ostium aortae",
+   "Ostium venae cavae superioris",
    "Ostium sinus coronarius"
   ],
   "why": "1.V.cava superior: Kalbe açılan / deliğine ostium vena cava superioris",
   "kod": "VCS ağzı: **ostium venae cavae superioris**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu çıkış deliğidir.",
-   "B": "Bu triküspit deliktir.",
-   "D": "Bu aortanın başlangıç deliğidir.",
+   "A": "Bu triküspit deliktir.",
+   "B": "Bu çıkış deliğidir.",
+   "C": "Bu aortanın başlangıç deliğidir.",
    "E": "Bu sinus coronariusun deliğidir."
   }
  },
@@ -3545,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "Sinus coronarius'un sağ atriuma açıldığı deliğin adı nedir?",
   "o": [
+   "Ostium atrioventriculare sinistrum",
    "Foramina venarum minimarum",
-   "Ostium sinus coronarius",
    "Fossa ovalis",
    "Ostium venae cavae inferioris",
-   "Ostium atrioventriculare sinistrum"
+   "Ostium sinus coronarius"
   ],
   "why": "Atrium dextruma açılan / deliğine ostium sinus coronarius",
   "kod": "Sinus coronarius ağzı: **ostium sinus coronarius**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bunlar küçük venlerin delikleridir.",
+   "A": "Bu mitral deliktir.",
+   "B": "Bunlar küçük venlerin delikleridir.",
    "C": "Bu septumdaki çukurdur.",
-   "D": "Bu VCİ'nin deliğidir.",
-   "E": "Bu mitral deliktir."
+   "D": "Bu VCİ'nin deliğidir."
   }
  },
  {
@@ -3572,22 +3437,22 @@
   "src": "Komite slaytı",
   "stem": "Fossa ovalis nerede bulunur?",
   "o": [
-   "Ostium sinus coronariusun sağında",
-   "Crista supraventricularis yanında",
-   "Septum interventriculare üzerinde",
-   "VCS deliğinin hemen altında",
-   "Foramen venae cavae inferioris'in sol üst kısmında"
+   "V. cava superior deliğinin hemen altında",
+   "Ostium sinus coronariinin sağ yanında",
+   "V. cava inferior deliğinin sol üstünde",
+   "Septum interventricularenin üst bölümünde",
+   "Crista supraventricularisin hemen yanında"
   ],
   "why": "Fossa ovalis: For.vena cava / inferior’is in sol üst kısmında",
   "kod": "Fossa ovalis: VCİ deliğinin **sol üstü**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Slaytta bu konum yoktur.",
-   "B": "Bu yapı sağ ventriküldedir.",
-   "C": "Fossa ovalis atriyum septumundadır.",
-   "D": "Slaytta konum VCİ'ye göre verilir."
+   "A": "Slaytta konum VCİ'ye göre verilir.",
+   "B": "Slaytta bu konum yoktur.",
+   "D": "Fossa ovalis atriyum septumundadır.",
+   "E": "Bu yapı sağ ventriküldedir."
   }
  },
  {
@@ -3599,22 +3464,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada V. cava inferior ağzındaki kapağın adı nedir?",
   "o": [
-   "Valva sinus coronarii",
-   "Valva aortae",
    "Valva atrioventricularis dextra",
    "Valva venae cavae inferioris",
-   "Valva trunci pulmonalis"
+   "Valva sinus coronarii",
+   "Valva trunci pulmonalis",
+   "Valva aortae"
   ],
   "why": "Valva venae cavae / inferioris",
   "kod": "VCİ ağzı: **valva venae cavae inferioris**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu kapak sinus coronarius ağzındadır.",
-   "B": "Bu kapak aorta ağzındadır.",
-   "C": "Bu triküspit kapaktır.",
-   "E": "Bu kapak çıkış deliğindedir."
+   "A": "Bu triküspit kapaktır.",
+   "C": "Bu kapak sinus coronarius ağzındadır.",
+   "D": "Bu kapak çıkış deliğindedir.",
+   "E": "Bu kapak aorta ağzındadır."
   }
  },
  {
@@ -3627,10 +3492,10 @@
   "stem": "Ventriculus dexter'in ön-üst yüzünün özelliği nedir?",
   "o": [
    "Konvekstir",
-   "Düzdür",
    "Oluklarla kaplıdır",
    "Oval kesitlidir",
-   "İçbükeydir"
+   "İçbükeydir",
+   "Düzdür"
   ],
   "why": "Ön-üst yüzü konvekstir",
   "kod": "Sağ ventrikül ön-üstü: **konveks**.",
@@ -3638,10 +3503,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "A",
   "x": {
-   "B": "Düz olan alt yüzdür.",
-   "C": "Oluklar kalbin dış sınırlarındadır.",
-   "D": "Bu sol ventrikül özelliğidir.",
-   "E": "Slaytta konveks verilir."
+   "B": "Oluklar kalbin dış sınırlarındadır.",
+   "C": "Bu sol ventrikül özelliğidir.",
+   "D": "Slaytta konveks verilir.",
+   "E": "Düz olan alt yüzdür."
   }
  },
  {
@@ -3653,49 +3518,22 @@
   "src": "Komite slaytı",
   "stem": "Ventriculus dexter'in ön yüzü neyle örtülüdür?",
   "o": [
-   "Pericardium aracılığıyla göğüs ön duvarıyla",
-   "Oesophagus ile",
-   "Sol akciğerin tamamıyla",
-   "Doğrudan sternumla",
-   "Diaphragma ile"
+   "Diaphragma ve karaciğer",
+   "Sol akciğerin bütün ön kenarı",
+   "Pericardium ve göğüs ön duvarı",
+   "Oesophagus ve pars thoracica aortae",
+   "Arada yapı olmadan sternum"
   ],
   "why": "Ön yüzü pericardium aracılığı ile / göğüs ön duvarıyla",
   "kod": "Sağ ventrikül önü: perikard → **göğüs ön duvarı**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Özofagus arka komşuluktadır.",
-   "C": "Sol akciğer küçük bir bölümle komşudur.",
-   "D": "Arada perikard bulunur.",
-   "E": "Diyafram alt yüzle komşudur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 34,
-  "hl": "Crista supraventricularis ostium / atrioventricularis dextrum ile / ostium trunci pulmonalis / arasında",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Crista supraventricularis hangi iki delik arasında bulunur?",
-  "o": [
-   "Sinus coronarius ile VCİ arasında",
-   "VCS ile VCİ delikleri arasında",
-   "Fossa ovalis ile limbus arasında",
-   "Ostium aortae ile ostium atrioventriculare sinistrum arasında",
-   "Ostium atrioventriculare dextrum ile ostium trunci pulmonalis arasında"
-  ],
-  "why": "Crista supraventricularis ostium / atrioventricularis dextrum ile / ostium trunci pulmonalis / arasında",
-  "kod": "Crista supraventricularis: triküspit ile **pulmoner delik** arası.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
-  "x": {
-   "A": "Slaytta bu konum verilmez.",
-   "B": "Burada tuberculum intervenosum vardır.",
-   "C": "Burada ASD açıklığı olabilir.",
-   "D": "Bunlar sol tarafta bulunur."
+   "A": "Diyafram alt yüzle komşudur.",
+   "B": "Sol akciğer küçük bir bölümle komşudur.",
+   "D": "Özofagus arka komşuluktadır.",
+   "E": "Arada perikard bulunur."
   }
  },
  {
@@ -3707,11 +3545,11 @@
   "src": "Komite slaytı",
   "stem": "Atrium dextrumdaki venöz kan hangi delikten geçer?",
   "o": [
-   "Ostium trunci pulmonalis'ten",
+   "Ostium atrioventriculare sinistrum'dan",
    "Ostium atrioventriculare dextrum'dan",
-   "Foramen ovale'den",
    "Ostium aortae'den",
-   "Ostium atrioventriculare sinistrum'dan"
+   "Ostium trunci pulmonalis'ten",
+   "Foramen ovale'den"
   ],
   "why": "Atrium dextrumdaki venöz kan / ostium atrioventriculare / dextrumdan geçer",
   "kod": "Sağ atriyum → **sağ AV delik** → sağ ventrikül.",
@@ -3719,10 +3557,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "B",
   "x": {
-   "A": "Buradan kan ventrikülden çıkar.",
-   "C": "Bu fetal bir geçittir.",
-   "D": "Bu sol ventrikül çıkışıdır.",
-   "E": "Bu sol taraftadır."
+   "A": "Bu sol taraftadır.",
+   "C": "Bu sol ventrikül çıkışıdır.",
+   "D": "Buradan kan ventrikülden çıkar.",
+   "E": "Bu fetal bir geçittir."
   }
  },
  {
@@ -3734,22 +3572,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki sağ ventrikül şemasında septuma tutunan papiller kas hangisidir?",
   "o": [
-   "Musculi pectinati",
    "M. papillaris posterior",
    "Trabecula carnea",
-   "M. papillaris septalis",
-   "M. papillaris anterior"
+   "Musculi pectinati",
+   "M. papillaris anterior",
+   "M. papillaris septalis"
   ],
   "why": "M. papillaris septalis",
   "kod": "Sağ ventrikülde ayrıca **septal** papiller kas.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Bunlar atriyum içindedir.",
-   "B": "Bu kas arka duvarda bulunur.",
-   "C": "Bu genel kas kabartısıdır.",
-   "E": "Bu kas ön duvarda bulunur."
+   "A": "Bu kas arka duvarda bulunur.",
+   "B": "Bu genel kas kabartısıdır.",
+   "C": "Bunlar atriyum içindedir.",
+   "D": "Bu kas ön duvarda bulunur."
   }
  },
  {
@@ -3761,21 +3599,21 @@
   "src": "Komite slaytı",
   "stem": "Atrioventriküler kapakçıklar hangi tabakanın katlantısıdır?",
   "o": [
+   "Myocardium'un",
    "Fascia endothoracica'nın",
    "Pericardium fibrosum'un",
    "Endokardium'un",
-   "Myocardium'un",
    "Epicardium'un"
   ],
   "why": "Kapakçıklar endokardium’",
   "kod": "Kapakçıklar: **endokard** katlantısı.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu göğüs kafesi fasyasıdır.",
-   "B": "Bu dış kesedir.",
-   "D": "Bu kas tabakasıdır.",
+   "A": "Bu kas tabakasıdır.",
+   "B": "Bu göğüs kafesi fasyasıdır.",
+   "C": "Bu dış kesedir.",
    "E": "Bu dış tabakadır."
   }
  },
@@ -3789,10 +3627,10 @@
   "stem": "Ostium trunci pulmonalis'in çapı ve kapanma zamanı nedir?",
   "o": [
    "3 cm çapındadır, diastolde kapanır",
-   "3 cm çapındadır, sistolde kapanır",
+   "3,8 cm çapındadır, sistolde kapanır",
    "6 cm çapındadır, diastolde kapanır",
-   "1,75 cm çapındadır, sistolde kapanır",
-   "3,8 cm çapındadır, sistolde kapanır"
+   "3 cm çapındadır, sistolde kapanır",
+   "1,75 cm çapındadır, sistolde kapanır"
   ],
   "why": "Delik 3 cm çapında olup / diastolde / kapanır",
   "kod": "Pulmoner delik: **3 cm**, diastolde kapanır.",
@@ -3800,10 +3638,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "A",
   "x": {
-   "B": "Semilunar kapak diastolde kapanır.",
+   "B": "Bu değer sağ AV delik içindir.",
    "C": "6 cm kalbin kalınlığıdır.",
-   "D": "Bu değer aortanın alt uç çapıdır.",
-   "E": "Bu değer sağ AV delik içindir."
+   "D": "Semilunar kapak diastolde kapanır.",
+   "E": "Bu değer aortanın alt uç çapıdır."
   }
  },
  {
@@ -3815,22 +3653,22 @@
   "src": "Komite slaytı",
   "stem": "Atriumlarda m. pectinati'nin ventriküllerdeki karşılığı nedir?",
   "o": [
-   "Chorda tendinea",
-   "Anulus fibrosus",
-   "Crista terminalis",
    "Trabecula carnea",
-   "Conus arteriosus"
+   "Conus arteriosus",
+   "Anulus fibrosus",
+   "Chorda tendinea",
+   "Crista terminalis"
   ],
   "why": "Atriumlarda m.pectinati, / ventriküllerde bunun yerine / trabecula carnea",
   "kod": "Atriyum m. pectinati ↔ ventrikül **trabecula carnea**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bunlar kapak kirişleridir.",
-   "B": "Bu iskelet halkasıdır.",
-   "C": "Bu atriyum kabartısıdır.",
-   "E": "Bu çıkış hunisidir."
+   "B": "Bu çıkış hunisidir.",
+   "C": "Bu iskelet halkasıdır.",
+   "D": "Bunlar kapak kirişleridir.",
+   "E": "Bu atriyum kabartısıdır."
   }
  },
  {
@@ -3842,22 +3680,22 @@
   "src": "Komite slaytı",
   "stem": "Papiller kaslar hangi yapıdan oluşur?",
   "o": [
-   "Chorda tendinealardan",
-   "Trabekulalardan oluşan bir kısım liflerden",
-   "Anulus fibrosus liflerinden",
-   "Endokardiyum katlantısından",
-   "Musculi pectinati'den"
+   "Musculi pectinatinin uzantılarından",
+   "Anulus fibrosusun uzantılarından",
+   "Chordae tendineaenin birleşmesinden",
+   "Endokardiyumun katlantılarından",
+   "Trabekulaların bir kısım liflerinden"
   ],
   "why": "Trabekulalardan oluşan bir kısım / lifler m.papillaris’leri",
   "kod": "Papiller kas: **trabekül** liflerinden.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Kirişler papiller kastan çıkar.",
-   "C": "Bu iskelet yapısıdır.",
-   "D": "Bu kapakçıkların yapısıdır.",
-   "E": "Bunlar atriyumda bulunur."
+   "A": "Bunlar atriyumda bulunur.",
+   "B": "Bu iskelet yapısıdır.",
+   "C": "Kirişler papiller kastan çıkar.",
+   "D": "Bu kapakçıkların yapısıdır."
   }
  },
  {
@@ -3870,21 +3708,21 @@
   "stem": "Kalbin tabanının büyük kısmını hangi boşluk oluşturur?",
   "o": [
    "Atrium dextrum",
-   "Ventriculus dexter",
+   "Atrium sinistrum",
    "Auricula sinistra",
-   "Ventriculus sinister",
-   "Atrium sinistrum"
+   "Ventriculus dexter",
+   "Ventriculus sinister"
   ],
   "why": "Kalbin tabanın büyük kısmını / oluşturur",
   "kod": "Taban: ağırlıklı **sol atriyum**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Bu boşluk tabanın küçük bölümünü yapar.",
-   "B": "Bu boşluk ön yüzü yapar.",
    "C": "Bu bir çıkıntıdır.",
-   "D": "Bu boşluk künt kenarı ve apeksi yapar."
+   "D": "Bu boşluk ön yüzü yapar.",
+   "E": "Bu boşluk künt kenarı ve apeksi yapar."
   }
  },
  {
@@ -3896,49 +3734,22 @@
   "src": "Komite slaytı",
   "stem": "Auricula sinistra nerede bulunur ve içinde ne vardır?",
   "o": [
-   "Septum interatriale üzerinde",
-   "Sol ventrikülün çıkış bölümünde",
-   "Sol atriumun üst sol köşesinde; içinde mm. pectinati bulunur",
-   "Sağ atriumun ön üst bölümünde",
-   "Sulcus coronarius içinde"
+   "Septum interatrialenin üzerinde; fossa ovalis",
+   "Sol ventrikülün çıkışında; trabecula carnea",
+   "Sulcus coronariusun içinde; sinus coronarius",
+   "Sol atriumun üst sol köşesinde; mm. pectinati",
+   "Sağ atriumun ön üst bölümünde; mm. pectinati"
   ],
   "why": "Üst sol köşesinde ön tarafa / doğru uzanan çıkıntısına / auricula sinistra",
   "kod": "Auricula sinistra: üst-sol köşe, **mm. pectinati**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Burada fossa ovalis bulunur.",
    "B": "Burada ostium aortae bulunur.",
-   "D": "Burası auricula dextranın yeridir.",
-   "E": "Bu bir oluktur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 41,
-  "hl": "Duvar kalınlığı sağ Ventriculus sinister / ventrikülde 3 kat daha / fazladır (8-12 mm)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ventriculus sinister'in duvar kalınlığı nedir?",
-  "o": [
-   "Sağ ventrikülle aynıdır",
-   "3-5 mm'dir",
-   "Sağ ventrikülün 3 katıdır; 8-12 mm",
-   "Sağ ventrikülün yarısı kadardır",
-   "20-25 mm'dir"
-  ],
-  "why": "Duvar kalınlığı sağ Ventriculus sinister / ventrikülde 3 kat daha / fazladır (8-12 mm)",
-  "kod": "Sol ventrikül duvarı: **8-12 mm**, 3 kat kalın.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
-  "x": {
-   "A": "Slayt kalınlık farkını belirtir.",
-   "B": "Slaytta bu aralık verilmez.",
-   "D": "Sol ventrikül duvarı daha kalındır.",
-   "E": "Slayt daha ince bir değer verir."
+   "C": "Bu bir oluktur.",
+   "E": "Burası auricula dextranın yeridir."
   }
  },
  {
@@ -3950,22 +3761,22 @@
   "src": "Komite slaytı",
   "stem": "Ostium atrioventriculare sinistrum'un sağdakine göre özelliği nedir?",
   "o": [
-   "Daha büyüktür",
-   "Daha küçüktür",
+   "Kapak taşımaz",
    "Üç parçalı kapak taşır",
-   "Aynı büyüklüktedir",
-   "Kapak taşımaz"
+   "Daha küçüktür",
+   "Daha büyüktür",
+   "Aynı büyüklüktedir"
   ],
   "why": "Ostium atrioventriculare sinistrum: Sağ / taraftakinden daha küçük",
   "kod": "Sol AV delik: **daha küçük**, mitral kapak.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Slaytta sağ delik daha geniştir.",
-   "C": "Burada iki parçalı kapak bulunur.",
-   "D": "Slayt fark belirtir.",
-   "E": "Mitral kapak buradadır."
+   "A": "Mitral kapak buradadır.",
+   "B": "Burada iki parçalı kapak bulunur.",
+   "D": "Slaytta sağ delik daha geniştir.",
+   "E": "Slayt fark belirtir."
   }
  },
  {
@@ -3977,22 +3788,22 @@
   "src": "Komite slaytı",
   "stem": "Sol ventrikülün çıkış deliği ve kapağı hangisidir?",
   "o": [
-   "Ostium trunci pulmonalis; valva trunci pulmonalis",
-   "Ostium atrioventriculare sinistrum; mitral kapak",
-   "Ostium venae cavae superioris; kapaksız",
+   "Ostium aortae; valva aortae",
    "Ostium sinus coronarius; valva sinus coronarii",
-   "Ostium aortae; valva aortae"
+   "Ostium venae cavae superioris; kapaksız",
+   "Ostium atrioventriculare sinistrum; mitral kapak",
+   "Ostium trunci pulmonalis; valva trunci pulmonalis"
   ],
   "why": "Ostium aorta: bu delikte valva aorta adı v",
   "kod": "Sol ventrikül çıkışı: **ostium aortae + valva aortae**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu sağ ventrikül çıkışıdır.",
-   "B": "Bu giriş deliğidir.",
+   "B": "Bu da sağ atriyumdadır.",
    "C": "Bu sağ atriyuma açılır.",
-   "D": "Bu da sağ atriyumdadır."
+   "D": "Bu giriş deliğidir.",
+   "E": "Bu sağ ventrikül çıkışıdır."
   }
  },
  {
@@ -4004,49 +3815,22 @@
   "src": "Komite slaytı",
   "stem": "Sol atrioventriküler delikteki kapağın adları hangisidir?",
   "o": [
-   "Valva atrioventricularis sinistra; biküspit (mitral) kapak",
-   "Valva sinus coronarii",
-   "Valva aortae; semilunar kapak",
-   "Valva atrioventricularis dextra; triküspit kapak",
-   "Valva trunci pulmonalis"
+   "Triküspit kapak",
+   "Aortik semilunar kapak",
+   "Pulmoner semilunar kapak",
+   "Biküspit (mitral) kapak",
+   "Valvula sinus coronarii"
   ],
   "why": "Bu delikte valva / atrioventriculare sinistra (biküspit kapak: mitral kapak)",
   "kod": "Sol AV kapak: **mitral / biküspit**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
-  "x": {
-   "B": "Bu sağ atriyumdadır.",
-   "C": "Bu çıkış kapağıdır.",
-   "D": "Bu sağ taraftadır.",
-   "E": "Bu da çıkış kapağıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp",
-  "p": 46,
-  "hl": "Mitral denmesinin sebebi psikopos tacına benzemesi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Mitral kapağa bu adın verilme nedeni nedir?",
-  "o": [
-   "Yarım ay şeklinde olması",
-   "İki yapraklı olması",
-   "Sol tarafta bulunması",
-   "Piskopos tacına benzemesi",
-   "Kirişlerinin kalın olması"
-  ],
-  "why": "Mitral denmesinin sebebi psikopos tacına benzemesi",
-  "kod": "Mitral adı: **piskopos tacı** benzetmesi.",
-  "bolum": "Kalp: ek ayrıntılar",
-  "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "D",
   "x": {
-   "A": "Bu semilunar kapakların biçimidir.",
-   "B": "Slaytta ad benzetmeyle açıklanır.",
-   "C": "Slaytta ad bu nedenle verilmez.",
-   "E": "Bu ayrı bir özelliktir."
+   "A": "Bu sağ taraftadır.",
+   "B": "Bu çıkış kapağıdır.",
+   "C": "Bu da çıkış kapağıdır.",
+   "E": "Bu sağ atriyumdadır."
   }
  },
  {
@@ -4058,21 +3842,21 @@
   "src": "Komite slaytı",
   "stem": "Mitral kapak prolapsusunda kan nereye kaçar?",
   "o": [
-   "Sol ventrikülden sol atriuma",
    "Sol atriumdan pulmoner vene",
-   "Sağ ventrikülden sağ atriuma",
+   "Sol ventrikülden sol atriuma",
    "Aortadan sol ventriküle",
+   "Sağ ventrikülden sağ atriuma",
    "Sağ atriumdan sol atriuma"
   ],
   "why": "Kanın ventriculus sinister den atrium / sinistere kaçması (rejurjitasyon)",
   "kod": "MVP: sol ventrikül → **sol atriyum** regürjitasyonu.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Slaytta bu tanım verilmez.",
-   "C": "Bu triküspit yetmezliğidir.",
-   "D": "Bu aort yetmezliğidir.",
+   "A": "Slaytta bu tanım verilmez.",
+   "C": "Bu aort yetmezliğidir.",
+   "D": "Bu triküspit yetmezliğidir.",
    "E": "Bu ASD'deki geçiştir."
   }
  },
@@ -4085,22 +3869,22 @@
   "src": "Komite slaytı",
   "stem": "Aortik semilunar kapağın özelliği nedir?",
   "o": [
-   "İki kapakçıklıdır",
-   "Sağ ventrikülden çıkar",
    "Daha ince ve zayıftır",
-   "Daha kalın ve daha güçlüdür",
-   "Kirişlerle desteklenir"
+   "İki kapakçıktan oluşur",
+   "Sağ ventrikülden çıkar",
+   "Kirişlerle desteklenir",
+   "Daha kalın ve güçlüdür"
   ],
   "why": "Sol taraftaki aortik semilunar kapaktır, / daha kalın ve daha güçlüdür",
   "kod": "Aortik kapak: **kalın ve güçlü**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Üç kapakçıklıdır.",
-   "B": "Aorta sol ventrikülden çıkar.",
-   "C": "Slaytta kalın ve güçlü verilir.",
-   "E": "Semilunar kapaklar kiriş içermez."
+   "A": "Slaytta kalın ve güçlü verilir.",
+   "B": "Üç kapakçıklıdır.",
+   "C": "Aorta sol ventrikülden çıkar.",
+   "D": "Semilunar kapaklar kiriş içermez."
   }
  },
  {
@@ -4115,8 +3899,8 @@
    "Valva sinus coronarii ve valva venae cavae inferioris",
    "Mitral ve triküspit kapak",
    "Valva aortae ve valva trunci pulmonalis",
-   "Cuspis anterior ve posterior",
-   "Valva atrioventricularis dextra ve sinistra"
+   "Valva atrioventricularis dextra ve sinistra",
+   "Cuspis anterior ve posterior"
   ],
   "why": "Aorta’nın ağzındaki kapağa valva aortae, truncus pulmonalis’in / ağzındaki kapağa valva trunci pulmonalis",
   "kod": "Çıkış kapakları: **valva aortae + valva trunci pulmonalis**.",
@@ -4126,8 +3910,8 @@
   "x": {
    "A": "Bunlar sağ atriyumdadır.",
    "B": "Bunlar da AV kapaklardır.",
-   "D": "Bunlar mitral yapraklardır.",
-   "E": "Bunlar AV kapaklardır."
+   "D": "Bunlar AV kapaklardır.",
+   "E": "Bunlar mitral yapraklardır."
   }
  },
  {
@@ -4139,22 +3923,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki kapak kesiti şemasında aort kapağı çevresinde görülen arterler hangileridir?",
   "o": [
-   "A. carotis communis ve subclavia",
-   "A. coronaria dextra ve a. coronaria sinistra",
+   "A. pulmonalis dextra ve sinistra",
    "A. thoracica interna dalları",
-   "Aa. intercostales posteriores",
-   "A. pulmonalis dextra ve sinistra"
+   "A. coronaria dextra ve sinistra",
+   "A. carotis communis ve subclavia",
+   "Aa. intercostales posteriores"
   ],
   "why": "A. coronaria sinistra",
   "kod": "Aort sinüsleri: **koroner arterler** çıkar.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bunlar arcus dallarıdır.",
-   "C": "Bunlar göğüs ön duvarındadır.",
-   "D": "Bunlar aorta thoracica dallarıdır.",
-   "E": "Bunlar pulmoner kapaktan sonra gelir."
+   "A": "Bunlar pulmoner kapaktan sonra gelir.",
+   "B": "Bunlar göğüs ön duvarındadır.",
+   "D": "Bunlar arcus dallarıdır.",
+   "E": "Bunlar aorta thoracica dallarıdır."
   }
  },
  {
@@ -4166,22 +3950,22 @@
   "src": "Komite slaytı",
   "stem": "Arteryel nabız nasıl oluşur?",
   "o": [
-   "Venöz dolumun artmasıyla",
-   "Lenf akımının hızlanmasıyla",
-   "Diyastolde kanın geri dönmesiyle",
-   "Kapillerlerde akımın yavaşlamasıyla",
-   "Sistolde aortaya itilen kanın oluşturduğu basınç dalgasının arter duvarını genişletmesiyle"
+   "Diyastolde kanın aortadan ventriküle geri dönmesiyle",
+   "Sistolde basınç dalgasının arter duvarını genişletmesiyle",
+   "Kapillerlerde kan akımının giderek yavaşlamasıyla",
+   "Venöz dolumun artıp ven duvarını genişletmesiyle",
+   "Lenf akımının hızlanıp damar duvarını itmesiyle"
   ],
   "why": "Sistol sırasında aortaya şiddetle itilen kan arterler / boyunca ilerleyen bir basınç dalgası",
   "kod": "Nabız: sistolik **basınç dalgası**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Nabız arteryel bir olaydır.",
-   "B": "Lenf nabız oluşturmaz.",
-   "C": "Geri dönüşü kapaklar engeller.",
-   "D": "Slaytta bu tanım yoktur."
+   "A": "Geri dönüşü kapaklar engeller.",
+   "C": "Slaytta bu tanım yoktur.",
+   "D": "Nabız arteryel bir olaydır.",
+   "E": "Lenf nabız oluşturmaz."
   }
  },
  {
@@ -4193,22 +3977,22 @@
   "src": "Komite slaytı",
   "stem": "V. cava superior hangi bölgelerin kirli kanını toplar?",
   "o": [
-   "Akciğerlerin temiz kanını",
-   "Baş, boyun, üst taraf ve göğsün",
-   "Kalbin kendi kanını",
-   "Karın ve alt tarafın",
-   "Yalnız göğüs duvarının"
+   "Karın, pelvis ve alt taraf",
+   "Kalp kasının kendi duvarı",
+   "Sağ ve sol akciğer",
+   "Yalnız göğüs ön duvarı",
+   "Baş, boyun, üst taraf ve göğüs"
   ],
   "why": "Sağ atriuma; baş, boyun, üst tarafın ve göğsün kirli kanını / toplayan v. cava superior",
   "kod": "VCS: baş, boyun, **üst taraf**, göğüs.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bunu pulmoner venler taşır.",
-   "C": "Bunu sinus coronarius toplar.",
-   "D": "Bunları VCİ toplar.",
-   "E": "Slaytta daha geniş alan verilir."
+   "A": "Bunları VCİ toplar.",
+   "B": "Bunu sinus coronarius toplar.",
+   "C": "Bunu pulmoner venler taşır.",
+   "D": "Slaytta daha geniş alan verilir."
   }
  },
  {
@@ -4220,11 +4004,11 @@
   "src": "Komite slaytı",
   "stem": "Küçük dolaşım nasıl tamamlanır?",
   "o": [
-   "Kirli kanın akciğerde temizlenip v. pulmonalislerle sol atriuma gelmesiyle",
-   "Lenfin venlere dökülmesiyle",
-   "Temiz kanın aorta ile vücuda dağılmasıyla",
+   "Temiz kanın sol atriuma gelmesiyle",
    "Koroner kanın sinus coronariusa dönmesiyle",
-   "Kirli kanın VCS ile sağ atriuma dönmesiyle"
+   "Kirli kanın sağ atriuma dönmesiyle",
+   "Temiz kanın aortayla vücuda dağılmasıyla",
+   "Lenfin venöz sisteme dökülmesiyle"
   ],
   "why": "v. pulmonalisler aracılığı ile sol atriuma / gelmesine küçük dolaşım",
   "kod": "Küçük dolaşım: sağ ventrikül → akciğer → **sol atriyum**.",
@@ -4232,10 +4016,10 @@
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
   "a": "A",
   "x": {
-   "B": "Bu lenf dolaşımıdır.",
-   "C": "Bu büyük dolaşımdır.",
-   "D": "Bu koroner dönüştür.",
-   "E": "Bu büyük dolaşımın sonudur."
+   "B": "Bu koroner dönüştür.",
+   "C": "Bu büyük dolaşımın sonudur.",
+   "D": "Bu büyük dolaşımdır.",
+   "E": "Bu lenf dolaşımıdır."
   }
  },
  {
@@ -4247,21 +4031,21 @@
   "src": "Komite slaytı",
   "stem": "Sağ atriyuma açılan damarlar hangileridir ve sinus coronarius ne kadar kan toplar?",
   "o": [
-   "V. cava inferiorun kapağı yoktur",
-   "Sinus coronarius venöz kanın %20sini toplar",
-   "V. cava superior, v. cava inferior (rudimenter kapaklı) ve kalbin venöz kanının yaklaşık %60ını toplayan sinus coronarius",
-   "Sinus coronarius sol atriyuma açılır",
-   "Sağ atriyuma vv. pulmonales açılır"
+   "Yalnız vv. cavae; sinus coronarius sol atriyuma açılır",
+   "Vv. cavae ve sinus coronarius; venöz kanın yaklaşık %20si",
+   "Yalnız sinus coronarius; v. cava inferior kapaksız açılır",
+   "Vv. cavae ve sinus coronarius; venöz kanın yaklaşık %60ı",
+   "Vv. pulmonales ve sinus coronarius; venöz kanın %60ı"
   ],
   "why": "Sinus coronarius: Kalbin venöz kanın yaklaşık %60’ını toplayarak sağ atriuma getiren",
   "kod": "Sağ atriyum: VCS + VCİ (rudimenter kapak) + **sinus coronarius (%60)**.",
   "bolum": "Kalp: ek ayrıntılar",
   "akilda": "Kalp yüzleri|Facies sternocostalis (ön) · Facies diaphragmatica (alt) · Facies pulmonalis dextra-sinistra (yan) · Oluklar: coronarius, IV anterior-posterior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "V. cava inferiorun rudimenter kapağı vardır.",
+   "A": "Sinus coronarius sağ atriyuma açılır.",
    "B": "Slaytta verilen oran bundan belirgin yüksektir.",
-   "D": "Sinus coronarius sağ atriyuma açılır.",
+   "C": "V. cava inferiorun rudimenter kapağı vardır.",
    "E": "Vv. pulmonales sol atriyuma açılır."
   }
  }
