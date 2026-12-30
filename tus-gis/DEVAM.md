@@ -430,3 +430,4 @@ Gönderilen: mb_neisseria, mb_anaerob_gn, mb_chlamydia, mb_rickettsia, mb_borrel
   KURAL: soru yazmadan önce slaytın TAM metnini (kırpılmış değil) ve destedeki mevcut soruları oku; aynı bilgiyi soran soru ekleme. Sorusuz slayt kalmayan destede soru sayısını şişirme.
   SLAYT HATASI (soru sorulmaz): an_kalp s8 "günde 3.784 litre" aynı satırdaki 5 lt/dk ile çelişiyor (5 × 1440 = 7200 lt); an_fetal s32 "Fallot toplumda %9" (oran konjenital kalp hastalıkları içindir).
   AÇIK: an_fetal, an_ven, an_kalp, an_kalp3, mb_lab'da doğru şık soruların %50-65'inde belirgin uzun; şık uzunlukları dengelenmeli.
+- 30.12 ŞIK DENGESİ: an_fetal 73 → 63 (eski iç tekrarlar da silindi; doğru şık belirgin uzun %65 → %9), mb_lab 57 → 56 (%57 → %1). Kalan: an_kalp %51, an_kalp3 %53, an_ven %60. Yöntem: doğru şıkkı kısalt, yanlış şıkları aynı kalıba ve uzunluğa getir, gerekçelerin yeni şıkka uyduğunu tek tek oku.

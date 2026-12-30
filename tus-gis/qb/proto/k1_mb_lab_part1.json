@@ -35,11 +35,11 @@
   "src": "Komite slaytı",
   "stem": "Laboratuvarda yeme-içme ve el davranışı konusundaki kurallar hangisinde doğru verilmiştir?",
   "o": [
-   "Eller yüze sürülebilir",
-   "Su içilebilir ama yemek yenmez",
+   "Yenilip içilmemeli ama eller yüze sürülebilir",
+   "Su içilebilir ama hiçbir yiyecek yenmemelidir",
    "Yalnız eldivenliyken yemek yenebilir",
    "Yalnız kapalı kaplarda yiyecek ve içecek bulundurulabilir",
-   "Hiçbir şey yenilip içilmemeli, çalışırken eller yüze sürülmemelidir"
+   "Yenilip içilmemeli, eller yüze sürülmemelidir"
   ],
   "why": "4. Laboratuvarda herhangi bir şey yenilmemeli-içilmemeli / 5. Çalışırken eller yüze sürülmemeli",
   "kod": "Labda **yemek yok, el yüze gitmez**.",
@@ -62,10 +62,10 @@
   "src": "Komite slaytı",
   "stem": "Çalışma sırasında kapı-pencere ve kapların durumu hangisinde doğru verilmiştir?",
   "o": [
-   "Kapı açık, pencere kapalı olmalıdır",
-   "Tüplerin ağzı yalnız inkübatörde kapatılır",
-   "Petri kutularının ağzı açık bırakılabilir",
-   "Kapı ve pencereler kapalı tutulmalı, petri ve tüplerin ağzı açık kalmamalıdır",
+   "Kapı açık, pencere ve kapların ağzı kapalı tutulmalıdır",
+   "Kapı ve pencere kapalı, tüplerin ağzı açık bırakılmalıdır",
+   "Kapı ve pencere kapalı, petri kutuları açık bırakılmalıdır",
+   "Kapı, pencere, petri ve tüplerin ağzı kapalı tutulmalıdır",
    "Havalandırma için kapı kapalı, pencere sürekli açık tutulmalıdır"
   ],
   "why": "7. Çalışma sırasında kapı ve pencereler kapalı tutulmalı / 8. Petri kutusu ve tüpler ağzı açık bırakılmamalı",
@@ -116,10 +116,10 @@
   "src": "Komite slaytı",
   "stem": "Kültürün dökülmesi veya kültür kabının kırılması durumunda ne yapılmalıdır?",
   "o": [
-   "Sorumluya haber verilmeli ve dezenfeksiyon gibi gerekenler yapılmalıdır",
-   "Ertesi gün bildirilmelidir",
-   "Çöpe atılıp işe devam edilmelidir",
-   "Suyla yıkanıp geçilmelidir",
+   "Sorumluya haber verilmeli, dezenfeksiyon yapılmalıdır",
+   "Yer silinip sorumluya ertesi gün bildirilmelidir",
+   "Kırıklar çöpe atılıp çalışmaya devam edilmelidir",
+   "Dökülen yer yalnız suyla yıkanıp geçilmelidir",
    "Dökülen yerin üzeri kâğıtla örtülüp olduğu gibi bırakılmalıdır"
   ],
   "why": "10. Kültürlerin yere ya da masaya dökülmesi veya kültür kaplarının kırılması halinde / laboratuvar sorumlusuna haber verilmeli ve gereken yapılmalıdır. (Dezenfekte / etmek gibi)",
@@ -144,10 +144,10 @@
   "stem": "Öze her kullanımdan önce ve sonra nasıl sterilize edilir?",
   "o": [
    "Kaynar suda beş dakika boyunca bekletilerek",
-   "Alkole batırılıp kurulanarak",
+   "Alkole batırılıp bezle kurulanarak",
    "Otoklavda 121 °C'de tutularak",
-   "Deterjanla yıkanarak",
-   "Bek alevinde kor haline gelinceye kadar yakılarak"
+   "Deterjanla yıkanıp havada kurutularak",
+   "Bek alevinde kor haline getirilerek"
   ],
   "why": "11. Öze her kullanımdan önce ve sonra bek alevinde kor haline gelinceye kadar / yakılarak sterilize edilmelidir.",
   "kod": "Öze: **kor olana dek yak**, önce ve sonra.",
@@ -170,11 +170,11 @@
   "src": "Komite slaytı",
   "stem": "Etil alkol gibi çabuk alev alan maddeler için kural hangisidir?",
   "o": [
-   "Etüvde saklanmalıdır",
-   "Açık kapta bekletilmelidir",
+   "Etüvde 35-37 °C altında saklanmalıdır",
+   "Ağzı açık bir kapta bekletilmelidir",
    "Bünzen bekine yaklaştırılmamalıdır",
-   "Bek alevinde ısıtılmalıdır",
-   "Benmaride ısıtılmalıdır"
+   "Bünzen beki alevinde ısıtılmalıdır",
+   "Benmaride kaynayana dek ısıtılmalıdır"
   ],
   "why": "15. Etil alkol gibi çabuk alev alan maddeler bünzen bekine / • yaklaştırılmamalıdır.",
   "kod": "Alkol **bekten uzak**.",
@@ -198,10 +198,10 @@
   "stem": "Pipet kullanımı ve el yarası konusundaki kurallar hangisinde doğru verilmiştir?",
   "o": [
    "Pipet puarsız kullanılabilir; elde yara varsa yıkamak yeterlidir",
-   "Pipet puarsız da kullanılabilir",
-   "Yaralı elle çalışılabilir",
-   "Pipet puarla kullanılmalı; elde yara varsa bantlanıp eldiven takılmalıdır",
-   "Ağızla pipetleme yapılabilir"
+   "Pipet puarsız kullanılabilir; yara bantlanıp eldiven takılmalı",
+   "Pipet puarla kullanılmalı; yaralı elle açıkta çalışılabilir",
+   "Pipet puarla kullanılmalı; yara bantlanıp eldiven takılmalı",
+   "Pipet ağızla çekilebilir; yara bantlanıp eldiven takılmalı"
   ],
   "why": "16. Pipet / mutlaka / puarla / kullanılmalı / ağızla / pipetleme / • yapılmamalıdır.",
   "kod": "**Puar şart**, ağızla pipetleme yok.",
@@ -224,11 +224,11 @@
   "src": "Komite slaytı",
   "stem": "Kullanılan cihazlar ve cam malzemeler için çalışma sonu kuralları hangisidir?",
   "o": [
-   "Cihazların temizliği gerekmez",
-   "Cihazlar temizlenip fişleri çekilmeli; cam malzemeler yıkandıktan sonra saf sudan geçirilmelidir",
+   "Cihazlar temizlenmeden bırakılmalı, cam malzeme yıkanmalıdır",
+   "Cihazların fişi çekilmeli, cam malzeme saf sudan geçirilmelidir",
    "Cihazlar fişte açık bırakılmalı, cam malzeme yalnız musluk suyuyla yıkanmalıdır",
-   "Cam malzemeler yalnız deterjanla yıkanır",
-   "Cam malzeme kullanıldığı gibi bırakılır"
+   "Cihazların fişi çekilmeli, cam malzeme yalnız deterjanla yıkanmalıdır",
+   "Cihazlar temizlenmeli, cam malzeme kullanıldığı gibi bırakılmalıdır"
   ],
   "why": "20. Kullanılan / cam / malzemeler / deterjan / veya / dezenfektanla / temizlendikten sonra saf sudan geçirilmelidir.",
   "kod": "Bitince: **fişi çek, camı yıka, saf sudan geçir**.",
@@ -306,8 +306,8 @@
   "stem": "Mikrobiyoloji laboratuvarında kullanılanlar hangisinde doğru gruplanmıştır?",
   "o": [
    "Araç gereçler, cihazlar ve kimyasal maddeler",
-   "Yalnız besiyeri ve boyalar",
-   "Yalnız cam malzemeler",
+   "Yalnız besiyerleri ve boya çözeltileri",
+   "Yalnız cam malzemeler ve plastik kaplar",
    "Yalnız cihazlar ve boyalar",
    "Yalnız mikroskop, otoklav ve etüv"
   ],
@@ -390,7 +390,7 @@
    "Antiseptikler",
    "Çözeltiler",
    "Boyalar",
-   "Besiyeri tozları"
+   "Besiyerleri"
   ],
   "why": "Kimyasal Maddeler / *Çözeltiler / *Boyalar / *Dezenfektanlar / *Antiseptikler",
   "kod": "Kimyasallar: **çözelti, boya, dezenfektan, antiseptik**.",
@@ -467,11 +467,11 @@
   "src": "Komite slaytı",
   "stem": "Otoklavın çalışma ilkesi ve kullanım alanı hangisidir?",
   "o": [
-   "Merkezkaç kuvvetiyle ayırma",
+   "Merkezkaç kuvveti; farklı yoğunlukların ayrılması",
    "Ultraviyole ışınla yüzeylerin sterilizasyonu; lam, lamel ve petri için",
-   "Basınçlı su buharıyla nemli ısıl sterilizasyon; besiyeri ve kültürlerin sterilizasyonu",
-   "Kuru sıcak hava ile sterilizasyon",
-   "Süzme yoluyla mikroorganizma tutma"
+   "Basınçlı su buharı; besiyeri ve kültürlerin sterilizasyonu",
+   "Kuru sıcak hava; cam malzemenin sterilizasyonu",
+   "Süzme; mikroorganizmanın filtre üzerinde tutulması"
   ],
   "why": "Otoklav: Basınçlı su buharı ile / nemli ısıl ortamda sterilizasyon / yapmaya yarayan özel aygıtlardır.",
   "kod": "Otoklav = **basınçlı buhar**, besiyeri ve kültür için.",
@@ -521,11 +521,11 @@
   "src": "Komite slaytı",
   "stem": "pH-metrenin işlevi ve ölçüm aralığı hangisidir?",
   "o": [
-   "Basıncı ölçer; 0-5 atmosfer arasında",
-   "Nemi ölçer; %0-100 arasında",
+   "Örneklerin basıncını ölçer; 0-5 atmosfer değer verir",
+   "Ortamın nemini ölçer; %0-100 arasında değer verir",
    "Örneklerin sıcaklığını ölçer; 0-100 arasında değer verir",
-   "Yoğunluğu ölçer; 1-10 arasında değer verir",
-   "Besiyeri ve örneklerin pH değerini ölçer; 0-14 arasında değer verir"
+   "Örneklerin yoğunluğunu ölçer; 1-10 arasında değer verir",
+   "Örneklerin pH değerini ölçer; 0-14 arasında değer verir"
   ],
   "why": "pH-metre: / Hazırlanan / besiyerleri ve örneklerin pH / değerlerini ölçmek ve kontrol / etmek üzere kullanılır. 0-14 / arasında değer verir.",
   "kod": "pH-metre: **0-14**, H iyonu logaritması.",
@@ -548,11 +548,11 @@
   "src": "Komite slaytı",
   "stem": "Santrifüjün çalışma ilkesi ve kullanım amacı hangisidir?",
   "o": [
-   "Sıvıları homojen karıştırır",
+   "Titreşimle tüpteki sıvıları homojen karıştırır",
    "Basınçlı su buharıyla besiyerini sterilize eder",
-   "Preparatları sabitler",
-   "Merkezkaç kuvvetiyle farklı yoğunluktaki maddeleri ayırır",
-   "Sıvıyı filtreden geçirir"
+   "Isıyla preparatları lam üzerine sabitler",
+   "Merkezkaç kuvvetiyle yoğunluğa göre ayırır",
+   "Emme gücüyle sıvıyı filtreden geçirir"
   ],
   "why": "Santrifüj: Merkezkaç kuvveti esasına göre / çalışırlar. Farklı yoğunluktaki maddelerin / ayrılmasının / kullanılırlar.",
   "kod": "Santrifüj = **merkezkaç**, yoğunluğa göre ayırır.",
@@ -575,11 +575,11 @@
   "src": "Komite slaytı",
   "stem": "Vorteksin işlevi hangisidir?",
   "o": [
-   "Tüpleri ısıtır",
+   "Tüpteki sıvıları sabit sıcaklıkta ısıtır",
    "Tüpteki sıvıyı ısıtarak steril eder",
-   "Tüpteki sıvıların hızlı ve homojen karışmasını sağlar",
-   "Tüpleri ayırır",
-   "Tüpleri soğutur"
+   "Tüpteki sıvıları hızla ve homojen karıştırır",
+   "Tüpteki maddeleri yoğunluğa göre ayırır",
+   "Tüpteki sıvıları hızla soğutup saklar"
   ],
   "why": "Tüp karıştırıcı (vorteks): tüp içerisine konan sıvıların hızlı / ve homojen bir şekilde karışmasını sağlar.",
   "kod": "Vorteks = **karıştırıcı**.",
@@ -603,10 +603,10 @@
   "stem": "Membran filtrasyon düzeneğinin işlevi ve parçaları hangisinde doğru verilmiştir?",
   "o": [
    "Sıvı basınçlı buharla ısıtılarak sterilize edilir; otoklav, kova ve poşetten oluşur",
-   "Sıvının pH'ı ölçülür; elektrot ve ekrandan oluşur",
-   "Sıvı döndürülerek ayrılır; rotor ve tüpten oluşur",
-   "Sıvı karıştırılır; motor ve başlıktan oluşur",
-   "Sıvı gözenekli filtreden emilir, mikroorganizma filtrede tutulur; huni, nuç erleni, filtre ve taşıyıcıdan oluşur"
+   "Sıvının pH değeri 0-14 arasında ölçülür; elektrot ve ekrandan oluşur",
+   "Sıvı hızla döndürülerek yoğunluğuna göre ayrılır; rotor ve tüpten oluşur",
+   "Sıvı tüp içinde hızla ve homojen karıştırılır; motor ve başlıktan oluşur",
+   "Sıvı filtreden emilir, mikroorganizma filtrede tutulur; huni ve nuç erleninden oluşur"
   ],
   "why": "Membran filtrasyon düzeneği: belirli hacimlerdeki sıvının / belirli gözenek çapına sahip bir filtreden emilerek / geçirilmesi",
   "kod": "Filtrasyon: **huni + nuç erleni + membran + taşıyıcı**.",
@@ -656,11 +656,11 @@
   "src": "Komite slaytı",
   "stem": "Özenin yapısı hangisinde doğru verilmiştir?",
   "o": [
-   "Isıyı az ileten metal sap ile platin ya da nikel-krom telden yapılmış uca sahiptir",
+   "Metal saplı, platin ya da nikel-krom tel uçlu araçtır",
    "Tümüyle camdan yapılmış, L ya da üçgen biçiminde kıvrılmış çubuktur",
-   "Dereceli bir cam borudur",
-   "Ucunda pamuk bulunan plastik çubuktur",
-   "İçinde su bulunan metal kaptır"
+   "Üzerinde hacim çizgileri olan dereceli cam borudur",
+   "Ucunda steril pamuk bulunan ince plastik çubuktur",
+   "İçinde ısıtılan damıtılmış su bulunan metal kaptır"
   ],
   "why": "Öze: ısıyı az ileten metal bir sap ile, platin veya nikel-krom telden / yapılmış amaca göre çember veya iğne şeklinde kullanılan uca / sahiptir.",
   "kod": "Öze: sap + **platin/nikel-krom tel**, çember ya da iğne.",
@@ -683,10 +683,10 @@
   "src": "Komite slaytı",
   "stem": "Özenin kullanım amacı hangisidir?",
   "o": [
-   "Örneklerin besiyerine aktarılması ve yayılması",
+   "Örneklerin besiyerine aktarılması",
    "Preparatın sabitlenmesi",
    "Sıvı hacminin ölçülmesi",
-   "pH'ın ayarlanması",
+   "Besiyerinin pH'ının ayarlanması",
    "Besiyerindeki koloni sayımının yapılması"
   ],
   "why": "Örneklerin besiyerine / aktarılmasında veya yayılmasında kullanılır.",
@@ -738,9 +738,9 @@
   "stem": "Lam ve lamellerin kullanım amacı hangisidir?",
   "o": [
    "Besiyeri ve kültürlerin sterilizasyonu",
-   "Sıvının karıştırılması",
-   "Sıvının filtrelenmesi",
-   "Kültürün inkübasyonu",
+   "Tüpteki sıvıların homojen karıştırılması",
+   "Sıvıdaki mikroorganizmaların filtrede tutulması",
+   "Ekim yapılan kültürlerin inkübe edilmesi",
    "Mikroskopta incelenecek preparatların hazırlanması"
   ],
   "why": "Lam ve lameller: Mikroskopta / olan / preparatların / incelenecek / hazırlanmasında / kullanılan cam malzemelerdir.",
@@ -764,11 +764,11 @@
   "src": "Komite slaytı",
   "stem": "Besiyerinin tanımı hangisidir?",
   "o": [
-   "Mikroorganizmaların süzüldüğü filtre",
-   "Mikroorganizmaların boyandığı sıvı",
-   "Mikroorganizmaların üremesi için gerekli besin elementlerini içeren ortam",
+   "Mikroorganizmaların süzülerek tutulduğu filtre",
+   "Mikroorganizmaların boyanmasında kullanılan sıvı",
+   "Mikroorganizmaların üremesi için besin içeren ortam",
    "Mikroorganizmaların öldürülmesini sağlayan kimyasal çözelti",
-   "Mikroorganizmaların sayıldığı cihaz"
+   "Mikroorganizmaların otomatik sayıldığı cihaz"
   ],
   "why": "Besiyeri: / Mikroorganizmaların / elementlerini içeren ortamdır. / üremesi / için / gerekli / besin",
   "kod": "Besiyeri = **besin ortamı**.",
@@ -791,10 +791,10 @@
   "src": "Komite slaytı",
   "stem": "Enfeksiyon ve kontaminasyon tanımları hangisinde doğru verilmiştir?",
   "o": [
-   "İkisi de aynı anlamdadır",
-   "Enfeksiyon canlıya bulaşma, kontaminasyon çevreye ve cansız materyale bulaşmadır",
-   "Enfeksiyon cansız materyale bulaşmadır",
-   "Enfeksiyon yalnız laboratuvar kazası demektir",
+   "İki terim de canlıya bulaşmayı anlatır, aynı anlamdadır",
+   "Enfeksiyon canlıya, kontaminasyon cansız materyale bulaşmadır",
+   "Enfeksiyon cansız materyale, kontaminasyon canlıya bulaşmadır",
+   "Enfeksiyon yalnız laboratuvar kazasıyla olan bulaşmadır",
    "Kontaminasyon terimi yalnız insanlar ve hayvanlar için kullanılır"
   ],
   "why": "Enfeksiyon: Mikroorganizmaların canlıya bulaşmasıdır.",
@@ -818,11 +818,11 @@
   "src": "Komite slaytı",
   "stem": "Fiksasyon (tespit) işlemi hangisidir?",
   "o": [
-   "Preparatın boyanması",
-   "Örneğin besiyerine ekilmesi",
-   "Preparatın bek alevinden geçirilerek lam üzerine sabitlenmesi",
+   "Preparatın boya çözeltisiyle boyanması",
+   "Örneğin öze ile besiyerine ekilmesi",
+   "Preparatın alevle lam üzerine sabitlenmesi",
    "Kültürün uygun sıcaklıkta inkübasyona bırakılması",
-   "Preparatın lamelle kapatılması"
+   "Preparatın üzerinin lamelle kapatılması"
   ],
   "why": "Fiksasyon (tespit): Mikroskopta incelenecek olan preparatların bek / alevinden / birkaç kez geçirilerek lam üzerine sabitlenmesi işlemidir.",
   "kod": "Fiksasyon = **alevden geçir, lama yapıştır**.",
@@ -845,11 +845,11 @@
   "src": "Komite slaytı",
   "stem": "İnkübasyonun tanımı hangisidir?",
   "o": [
-   "Gerekli sıcaklık ve atmosfer koşullarında belli süre bekletme işlemi",
-   "Preparatın sabitlenmesi işlemi",
-   "Örnekten etkenin ayrılması işlemi",
-   "Mikroorganizmaların spor şekliyle öldürülmesi işlemi",
-   "Besiyerine ekim yapılması işlemi"
+   "Uygun sıcaklık ve atmosferde belli süre bekletme",
+   "Preparatın lam üzerine sabitlenmesi",
+   "Etkenin örnekten özel yöntemle ayrılması",
+   "Mikroorganizmaların spor şekliyle öldürülmesi",
+   "Mikroorganizmanın besiyerine ekilmesi"
   ],
   "why": "İnkübasyon: Mikroorganizmaların gelişmesi ve üremesi için gerekli / sıcaklık ve atmosferik koşullarda belli süre bekletilmesi işlemidir.",
   "kod": "İnkübasyon = **uygun ısıda bekletme**.",
@@ -873,10 +873,10 @@
   "stem": "İnokülasyon ve inokülüm tanımları hangisinde doğru verilmiştir?",
   "o": [
    "İnokülasyon bir defada aktarılan miktar, inokülüm ekim işlemidir",
-   "İkisi de aynı anlamdadır",
-   "İnokülasyon preparat hazırlamaktır",
-   "İnokülasyon besiyerine ekim işlemi, inokülüm bir defada aktarılan miktardır",
-   "İnokülüm besiyerinin adıdır"
+   "İnokülasyon da inokülüm de besiyerine ekim işleminin adıdır",
+   "İnokülasyon preparat hazırlama, inokülüm preparatın kendisidir",
+   "İnokülasyon ekim işlemi, inokülüm bir defada aktarılan miktardır",
+   "İnokülasyon ekim işlemi, inokülüm ekim yapılan besiyeridir"
   ],
   "why": "• İnokülasyon: Mikroorganizmanın / • besiyerine ekimi işlemi. / • İnokülüm: İnokülasyon yapılırken bir / defada aktarılan miktar",
   "kod": "İnokülasyon **işlem**, inokülüm **miktar**.",
@@ -899,11 +899,11 @@
   "src": "Komite slaytı",
   "stem": "İzolasyonun tanımı hangisidir?",
   "o": [
-   "Mikroorganizmaların bulaşması",
-   "Mikroorganizmanın örnekten özel yöntemlerle ayrılması",
-   "Mikroorganizmaların boyanması",
-   "Mikroorganizmaların örnekte öldürülmesi",
-   "Mikroorganizmaların sayılması"
+   "Mikroorganizmanın örneğe bulaşması",
+   "Mikroorganizmanın örnekten ayrılması",
+   "Mikroorganizmanın örnekte boyanması",
+   "Mikroorganizmanın örnekte öldürülmesi",
+   "Mikroorganizmanın örnekte sayılması"
   ],
   "why": "• İzolasyon: Mikroorganizmaların / konusu / örnekten / ile / işlemidir. / özel / seçilerek / söz / yöntemler / ayrılması",
   "kod": "İzolasyon = **örnekten ayırıp saf hale getirme**.",
@@ -926,11 +926,11 @@
   "src": "Komite slaytı",
   "stem": "Koloninin tanımı hangisidir?",
   "o": [
-   "Kan agardaki hemoliz alanı",
-   "Mikroskopta görülen tek hücre",
+   "Kan agarda üremenin çevresindeki hemoliz alanı",
+   "Yalnız mikroskopta görülebilen tek bir hücre",
    "Katı besiyerinin yüzeyini kaplayan küf tabakası",
-   "Sıvı besiyerindeki bulanıklık",
-   "Tek hücreden bölünmeyle oluşan, çıplak gözle görülebilen hücre topluluğu"
+   "Sıvı besiyerinde üremeyle oluşan yaygın bulanıklık",
+   "Tek hücreden oluşan, gözle görülen hücre topluluğu"
   ],
   "why": "Koloni: Bir bakteri/maya hücresinin katı besiyerine düştüğü herhangi bir / noktada çok sayıda bölünmeler geçirerek oluşturduğu ve çıplak gözle / görülebilen hücre topluluğu.",
   "kod": "Koloni = **tek hücreden gözle görülen küme**.",
@@ -953,11 +953,11 @@
   "src": "Komite slaytı",
   "stem": "Kültürün tanımı hangisidir?",
   "o": [
-   "Mikroorganizmanın ekildiği miktar",
-   "Üzerinde veya içinde mikroorganizma üretilmiş ya da üremiş besiyeri",
-   "Mikroorganizmanın izlendiği cihaz",
+   "Besiyerine ekilen mikroorganizma miktarı",
+   "Mikroorganizma üretilmiş ya da üremiş besiyeri",
+   "Mikroorganizmanın büyütülerek izlendiği cihaz",
    "Mikroorganizmanın boyanarak incelendiği preparat",
-   "Mikroorganizmanın öldürüldüğü ortam"
+   "Mikroorganizmaların öldürüldüğü kapalı ortam"
   ],
   "why": "Kültür: Üzerinde veya içinde mikroorganizma üretilmiş veya üremiş / besiyeri.",
   "kod": "Kültür = **üremiş besiyeri**.",
@@ -981,10 +981,10 @@
   "stem": "Preparatın tanımı hangisidir?",
   "o": [
    "Katı besiyerinde gözle görülen hücre topluluğu",
-   "Ekim için ayrılan örnek miktarı",
-   "Lam üzerine damlatılıp lamelle kapatılan ya da fikse edilen deney örneği",
-   "Sterilizasyon göstergesi",
-   "Mikroorganizma üremiş besiyeri"
+   "Besiyerine ekim için ayrılan örnek miktarı",
+   "Lam üzerinde lamelle kapatılan ya da fikse edilen örnek",
+   "Sterilizasyonun yeterliliğini gösteren renkli şerit",
+   "Üzerinde ya da içinde mikroorganizma üremiş besiyeri"
   ],
   "why": "Preparat: Lam üzerine damlatılan ve çoğunlukla lamel ile kapatılan / veya lam üzerinde su ile süspanse edilen kültürün fiksasyonu ile / hazırlanan deney örneği",
   "kod": "Preparat = **lam üstündeki örnek**.",
@@ -1088,11 +1088,11 @@
   "src": "Komite slaytı",
   "stem": "Çalışma masasının üzeri için kural hangisidir?",
   "o": [
-   "Gerekli malzemeden başka bir şey bulundurulmamalıdır",
+   "Yalnız gerekli malzeme bulundurulmalıdır",
    "Ders notları ve kitaplar da bulundurulabilir",
-   "Her şey bulundurulabilir",
-   "Yiyecek bulundurulabilir",
-   "Kişisel eşya bulundurulabilir"
+   "Boş yer kaldıkça her şey bulundurulabilir",
+   "Kapalı kapta yiyecek bulundurulabilir",
+   "Çanta gibi kişisel eşya bulundurulabilir"
   ],
   "why": "6. Çalışma masasının üzerinde gerekli malzemeden başka bir şey / bulundurulmamalı",
   "kod": "Masada **yalnız gereken**.",
@@ -1115,11 +1115,11 @@
   "src": "Komite slaytı",
   "stem": "Pipetler ve sterilitesinden şüphe duyulan malzeme için kurallar hangisidir?",
   "o": [
-   "Pipet sterilizasyonu gerekmez",
-   "Şüpheli malzeme dikkatle kullanılabilir",
-   "Şüpheli malzeme yalnız yıkanır",
+   "Pipetler steril edilmeden kullanılabilir; şüpheli malzeme atılmalı",
+   "Pipetler önceden steril edilmeli; şüpheli malzeme dikkatle kullanılmalı",
+   "Pipetler önceden steril edilmeli; şüpheli malzeme yalnız yıkanmalı",
    "Pipetler yalnız kullanıldıktan sonra sterilize edilmelidir",
-   "Pipetler önceden sterilize edilmeli; şüpheli malzeme kullanılmamalıdır"
+   "Pipetler önceden steril edilmeli; şüpheli malzeme kullanılmamalı"
   ],
   "why": "12.Pipetler kullanılmadan önce sterilize edilmelidir. / 13.Sterilizasyonundan şüphe duyulan malzeme kullanılmamalıdır.",
   "kod": "Şüpheliyse **kullanma**.",
@@ -1171,7 +1171,7 @@
   "o": [
    "Otoklav, etüv, benmari, santrifüj",
    "Vacutainer, enjektör, eküvyon, öze",
-   "Balon-balon joje, erlenmayer, beher glass, mezür",
+   "Balon joje, erlenmayer, beher glass, mezür",
    "Atık kovaları, süzdürme sepetleri, etiket",
    "Boyalar, dezenfektanlar, antiseptikler"
   ],
@@ -1333,9 +1333,9 @@
   "o": [
    "Lam ve lamellerin",
    "Besiyeri ve kültürlerin",
-   "Eldivenlerin",
-   "Mikroskobun",
-   "Boyaların"
+   "Eldiven ve önlüklerin",
+   "Mikroskop ve merceklerin",
+   "Boya ve antiseptiklerin"
   ],
   "why": "Çoğunlukla besiyeri ve kültürlerin / sterilizasyonunda kullanılır.",
   "kod": "Otoklav: **besiyeri + kültür**.",
@@ -1362,7 +1362,7 @@
    "Santrifüj",
    "Güvenlik kabini",
    "Vorteks",
-   "Benmari (su banyosu)"
+   "Benmari"
   ],
   "why": "Kültür hazırlarken inkübatör / olarak / kullanılabilir.Katı / besiyerlerinin eritilmesi amacıyla da / kullanılabilir.",
   "kod": "Besiyerini eritmek: **benmari**.",
@@ -1439,11 +1439,11 @@
   "src": "Komite slaytı",
   "stem": "Özenin sterilitesi nasıl sağlanmış olur?",
   "o": [
-   "Alevde kor haline gelinceye kadar tutulduğunda",
-   "Soğutulduğunda",
-   "Bek alevinden bir kez geçirildiğinde",
-   "Saf sudan geçirildiğinde",
-   "Alkolle silindiğinde"
+   "Alevde kor haline gelene kadar tutulduğunda",
+   "Kullanıldıktan sonra havada soğutulduğunda",
+   "Bek alevinden yalnız bir kez geçirildiğinde",
+   "Saf sudan geçirilip kurutulduğunda",
+   "Alkole batırılmış pamukla silindiğinde"
   ],
   "why": "Öze alevde tutularak steril edilir. Alevde kor haline gelinceye / kadar tutulduğunda sterilite sağlanmış olur.",
   "kod": "Öze **kor olunca** sterildir.",
@@ -1509,33 +1509,6 @@
    "C": "Besiyerine ekim işlemidir.",
    "D": "Üreme ortamının adıdır.",
    "E": "Mikroorganizma üremiş besiyeridir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_mb_lab",
-  "p": 16,
-  "hl": "Membran filtrasyon düzeneği: belirli hacimlerdeki sıvının belirli gözenek çapına sahip bir filtreden emilerek geçirilmesi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Membran filtrasyon düzeneği ne sağlar?",
-  "o": [
-   "Nemli ısıl sterilizasyon sağlar",
-   "Sıvıların hızlı ve homojen karışmasını sağlar",
-   "Farklı yoğunluktaki maddeleri çökeltir",
-   "Belirli hacimdeki sıvının belirli gözenek çapına sahip filtreden emilerek geçirilmesini ve mikroorganizmaların filtre üzerinde tutulmasını sağlar",
-   "Preparat hazırlamada kullanılır"
-  ],
-  "why": "Membran filtrasyon düzeneği: belirli hacimlerdeki sıvının belirli gözenek çapına sahip",
-  "kod": "Membran filtrasyon: sıvı filtreden emilir, **mikroorganizmalar filtre üzerinde tutulur**.",
-  "bolum": "Ek sorular",
-  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "D",
-  "x": {
-   "A": "Bu görev otoklava aittir.",
-   "B": "Bu görev vortekse aittir.",
-   "C": "Bu görev santrifüje aittir.",
-   "E": "Preparat lam ve lamelle hazırlanır."
   }
  }
 ]
