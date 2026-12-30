@@ -63,9 +63,9 @@
   "stem": "Aortanın başlangıç seviyesi ve çıktığı boşluk hangisidir?",
   "o": [
    "Sağ 2. kaburga hizasında, sağ ventrikülden",
-   "4. torakal omur hizasında",
+   "4. göğüs omuru hizasında, sol ventrikülden",
    "Manubrium sterni hizasında, sağ atriumdan",
-   "Sol 3. kaburganın alt kenarı hizasında, sol ventrikülden",
+   "Sol 3. kaburga hizasında, sol ventrikülden",
    "Sol 5. kaburga hizasında, sol atriumdan"
   ],
   "why": "Başlangıç seviyesi sol 3. / kaburganın alt kenarı",
@@ -143,11 +143,11 @@
   "src": "Komite slaytı",
   "stem": "Aortanın bölümleri hangisinde doğru verilmiştir?",
   "o": [
-   "Ascendens, arcus ve pars cervicalis",
-   "Yalnız ascendens ve descendens",
-   "Pars thoracica ve pars pelvina",
-   "Yalnız arcus ve bifurcatio",
-   "Aorta ascendens, arcus aortae ve aorta descendens (pars thoracica ve abdominalis)"
+   "Aorta ascendens, arcus aortae ve pars cervicalis",
+   "Aorta ascendens ve aorta descendens; iki bölüm",
+   "Pars thoracica, pars abdominalis ve pars pelvina",
+   "Arcus aortae, isthmus ve bifurcatio aortae",
+   "Aorta ascendens, arcus aortae ve aorta descendens"
   ],
   "why": "AORTA’ NIN / BÖLÜMLERİ",
   "kod": "Üç parça: **ascendens, arcus, descendens**.",
@@ -170,11 +170,11 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortae'nin uzunluğu ve bulunduğu kese hangisidir?",
   "o": [
-   "Yaklaşık 15 cm; karın boşluğunda",
-   "Yaklaşık 2 cm; mediastinum posteriusta",
-   "Yaklaşık 5 cm; perikard kesesi içinde truncus pulmonalis ile birlikte",
-   "Yaklaşık 10 cm; plevra kesesi içinde",
-   "Yaklaşık 5 cm; mediastinum posteriusta"
+   "15 cm; karın boşluğu",
+   "2 cm; mediastinum posterius",
+   "5 cm; perikard kesesi",
+   "10 cm; plevra kesesi",
+   "5 cm; mediastinum posterius"
   ],
   "why": "yaklaşık 5 cm uzunluğundadır",
   "kod": "Ascendens **5 cm**, perikard içinde truncus pulmonalis ile.",
@@ -200,7 +200,7 @@
    "Pleura parietalis",
    "Peritoneum",
    "Fascia pectoralis",
-   "Vagina serosum arteriorum (perikardın seröz zarı)",
+   "Perikardın seröz zarı",
    "Fascia endothoracica"
   ],
   "why": "vagina serosum arteriorum",
@@ -224,11 +224,11 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortae nerede sonlanır?",
   "o": [
-   "12. torakal omur hizasında",
-   "2. kıkırdak kaburganın üst kenarı hizasında, sternumun sağ yarısı arkasında",
+   "12. göğüs omuru hizasında",
+   "Sağ 2. kıkırdak kaburga hizasında",
    "Sol 3. kıkırdak kaburga hizasında",
-   "4. torakal omur hizasında",
-   "Manubrium sterni alt kenarında"
+   "4. göğüs omurunun alt kenarı hizasında",
+   "Manubrium sterninin alt kenarında"
   ],
   "why": "2.kıkırdak kaburganın üst kenarı",
   "kod": "Ascendens **2. kıkırdak kaburga üstünde** biter.",
@@ -281,7 +281,7 @@
    "Ostium aortae; fossa ovalis",
    "Arcus aortae; sinus caroticus",
    "Bulbus pulmonalis; sinus coronarius",
-   "Bulbus aortae; içindeki üç boşluk sinus aortae (sinus Valsalva)",
+   "Bulbus aortae; sinus aortae",
    "Conus arteriosus; sinus venosus"
   ],
   "why": "bulbus aortae",
@@ -307,7 +307,7 @@
   "o": [
    "Sol atrium ve a. pulmonalis dextra",
    "Sternum ve timus artıkları",
-   "Sağ atrium ve v. cava superior",
+   "Sağ atrium ve vena cava superior",
    "Trachea ve oesophagus",
    "Sol akciğer ve plevra"
   ],
@@ -332,11 +332,11 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae nerede başlar ve nerede sonlanır?",
   "o": [
-   "Diyafram hizasında biter",
-   "Manubrium alt kenarında başlar",
-   "Sağ 2. kıkırdak eklem üstünde başlar, sol 2. kıkırdak hizasında (T4) biter",
-   "T4'te başlar, L4'te biter",
-   "Sol 3. kaburga alt kenarı hizasında başlar ve T12'de sonlanır"
+   "Sağ 2. kıkırdak eklemden diyafram hizasına",
+   "Manubrium alt kenarından sol 2. kıkırdağa",
+   "Sağ 2. kıkırdak eklemden sol 2. kıkırdağa",
+   "T4 alt kenarından L4 alt kenarına",
+   "Sol 3. kaburga alt kenarından T12 hizasına"
   ],
   "why": "sağ / ikinci kıkırdak kostal eklemin üst kenarı",
   "kod": "Arcus: **sağ 2. kıkırdaktan sol 2. kıkırdağa (T4)**.",
@@ -386,11 +386,11 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae trachea ile ilişkisi hangisinde doğru verilmiştir?",
   "o": [
-   "Trachea ile komşuluğu yoktur",
-   "Trachea'yı delerek geçer",
-   "Trachea'nın hep sağında seyreder",
-   "Trachea'nın arkasından başlar",
-   "Önce trachea'nın önünde yukarı-sola, sonra trachea'nın solunda arkasına doğru geçer"
+   "Tracheadan uzakta, komşuluksuz seyreder",
+   "Tracheayı delerek arkaya geçer",
+   "Baştan sona sağında seyreder",
+   "Önce arkasında, sonra solunda seyreder",
+   "Önce önünde, sonra solunda seyreder"
   ],
   "why": "önce trachea’nın / önünde",
   "kod": "Arcus trakeanın **önünden soluna** döner.",
@@ -413,11 +413,11 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae ile sol plevra mediastinalis arasında bulunan dört sinir hangileridir?",
   "o": [
-   "Sağ n. phrenicus ve sağ n. vagus",
-   "Sol n. phrenicus, n. vagusun kardiak dalı, sempatik sistemin kardiak dalı ve sol n. vagus",
-   "N. intercostalis dalları",
-   "Yalnız sol n. vagus",
-   "N. laryngeus recurrens ve ductus thoracicus"
+   "Sağ n. phrenicus, sağ n. vagus ve iki kardiak dal",
+   "Sol n. phrenicus, sol n. vagus ve iki kardiak dal",
+   "Dört adet n. intercostalisin ön dalları",
+   "Yalnız sol n. vagus ve ondan ayrılan üç dal",
+   "N. laryngeus recurrens, ductus thoracicus ve iki kardiak dal"
   ],
   "why": "4 adet sinir",
   "kod": "Arcus solunda **4 sinir**: frenik, vagus ve iki kardiak dal.",
@@ -440,11 +440,11 @@
   "src": "Komite slaytı",
   "stem": "Sol n. vagus arcus aortae ile ilişkisinde ne yapar?",
   "o": [
-   "Hiçbir dal vermeden geçer",
-   "Ductus thoracicus ile birleşir",
-   "Arcus aortae'yi arkadan çaprazlar",
-   "Arcus aortae'yi önden çaprazlayıp n. laryngeus recurrens dalını verir",
-   "Trachea'yı deler"
+   "Önden çaprazlayıp hiçbir dal vermeden iner",
+   "Önden çaprazlayıp ductus thoracicusa katılır",
+   "Arkadan çaprazlayıp n. laryngeus recurrensi verir",
+   "Önden çaprazlayıp n. laryngeus recurrensi verir",
+   "Önden çaprazlayıp tracheanın içine girer"
   ],
   "why": "Sol n.vagus arcus / aorta’yı önden çaprazlayarak",
   "kod": "Sol vagus arcusu **önden çaprazlar**, rekürrensi verir.",
@@ -467,9 +467,9 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae'nin sağ tarafında hangi yapılar bulunur?",
   "o": [
-   "Thymus artıkları",
-   "Truncus pulmonalis çatalı",
-   "Oesophagus, trachea, ductus thoracicus ve sağ n. laryngeus recurrens",
+   "Thymus artıkları ve manubrium sterni",
+   "Truncus pulmonalis ve iki uç dalı",
+   "Oesophagus, trachea ve ductus thoracicus",
    "Sol akciğer ve plevra mediastinalis",
    "Sol n. phrenicus ve sol n. vagus"
   ],
@@ -546,13 +546,13 @@
   "hl": "Arcus aortae’nin dalları",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Arcus aortae'nin dalları sağdan sola hangi sırayla çıkar?",
+  "stem": "Arcus aortae'den doğrudan kaç ana dal çıkar?",
   "o": [
-   "A. carotis communis dextra, a. subclavia dextra",
-   "A. subclavia sinistra, a. carotis communis sinistra, truncus brachiocephalicus",
-   "Yalnız truncus brachiocephalicus",
-   "Truncus brachiocephalicus, a. carotis communis sinistra, a. subclavia sinistra",
-   "Truncus brachiocephalicus ve yalnız a. subclavia sinistra"
+   "İki",
+   "Bir",
+   "Beş",
+   "Üç",
+   "Dört"
   ],
   "why": "Arcus aortae’nin dalları",
   "kod": "Arcustan **3 dal**: TB, sol karotis, sol subklavia.",
@@ -560,10 +560,10 @@
   "akilda": "Arcus aortae|Sağ 2. kıkırdak kostal eklem → sol 2. kıkırdak (T4) · Mediastinum superius · Dalları: truncus brachiocephalicus, sol a. carotis communis, sol a. subclavia",
   "a": "D",
   "x": {
-   "A": "Bunlar truncus brachiocephalicus dallarıdır.",
-   "B": "Sıra tersidir.",
-   "C": "Üç dal çıkar.",
-   "E": "Sol karotis de arcustan çıkar."
+   "A": "Sol karotis ile sol subklavia ayrı ayrı çıkar.",
+   "B": "Truncus brachiocephalicus tek dal değildir.",
+   "C": "Sağ taraf dalları doğrudan arcustan çıkmaz.",
+   "E": "Sağ karotis ile sağ subklavia trunkustan ayrılır."
   }
  },
  {
@@ -575,11 +575,11 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus'un özelliği ve ayrıldığı dallar hangisidir?",
   "o": [
-   "Arcus aortae'nin son dalıdır",
-   "A. carotis communis sinistra ve a. subclavia sinistraya ayrılır",
-   "Arcusun ilk ve en kalın dalıdır; sağ sternoklaviküler eklem hizasında ikiye ayrılır",
-   "Aorta ascendensten çıkar",
-   "Hiç dal vermeden sonlanır"
+   "Arcusun son dalı; a. subclavia ve a. carotis communis dextra",
+   "Arcusun ilk dalı; a. subclavia ve a. carotis communis sinistra",
+   "Arcusun ilk dalı; a. subclavia ve a. carotis communis dextra",
+   "Aorta ascendens dalı; a. subclavia ve a. carotis communis dextra",
+   "Arcusun ilk dalı; uç dallara ayrılmadan boyunda sonlanır"
   ],
   "why": "Arcus aortae’nin ilk ve en kalın dalıdır",
   "kod": "TB: **ilk ve en kalın**, sağ karotis + sağ subklavia.",
@@ -602,11 +602,11 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus'un arka ve sol komşuluğu hangisidir?",
   "o": [
-   "Arkasında oesophagus, solunda v. cava superior",
-   "Arkasında sol atrium",
-   "Arkasında sternum, solunda thymus",
-   "Solunda v. brachiocephalica dextra",
-   "Arkasında trachea, solunda a. carotis communis sinistra ve trachea"
+   "Arkada oesophagus, solda v. cava superior",
+   "Arkada sol atrium, solda a. carotis communis sinistra",
+   "Arkada sternum, solda thymus artıkları",
+   "Arkada trachea, solda v. brachiocephalica dextra",
+   "Arkada trachea, solda a. carotis communis sinistra"
   ],
   "why": "Arkasında trachea",
   "kod": "TB arkasında **trakea**.",
@@ -656,11 +656,11 @@
   "src": "Komite slaytı",
   "stem": "Aort koarktasyonu nerede yerleşir?",
   "o": [
-   "İnen aortada, sol subklavian arterin çıkış yerinden hemen sonra",
-   "Aorta ascendenste, ostium aortae hizasında",
-   "Bifurcatio aortae hizasında",
-   "Arcus aortae'nin başlangıcında",
-   "Hiatus aorticusta"
+   "Sol subklavian arter çıkışının hemen sonrasında",
+   "Aorta ascendensin ostium aortae hizasında",
+   "Aortanın çatallandığı bifurcatio hizasında",
+   "Arcus aortaenin truncus brachiocephalicus öncesinde",
+   "Diyaframdaki hiatus aorticus hizasında"
   ],
   "why": "Aort koarktasyonu aortadaki darlık",
   "kod": "Koarktasyon: **sol subklavianın hemen sonrası**.",
@@ -683,11 +683,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis hangi düzeyde ve hangi dallara ayrılır?",
   "o": [
-   "Cartilago thyroideanın üst kenarı seviyesinde a. carotis externa ve a. carotis interna olarak",
-   "Os hyoideum hizasında üç dala ayrılır",
-   "Art. sternoclavicularis hizasında ikiye ayrılır",
-   "Clavicula hizasında ayrılır",
-   "Mandibula açısı hizasında ayrılır"
+   "Cartilago thyroidea üstünde; externa ve interna",
+   "Os hyoideum hizasında; externa, interna ve vertebralis",
+   "Art. sternoclavicularis hizasında; externa ve interna",
+   "Clavicula alt kenarında; externa ve interna",
+   "Mandibula açısı hizasında; externa ve interna"
   ],
   "why": "cartilago throidea’nın üst kenarı",
   "kod": "Karotis ikiye ayrılır: **tiroid kıkırdak üst kenarı**.",
@@ -710,11 +710,11 @@
   "src": "Komite slaytı",
   "stem": "Sağ ve sol a. carotis communis arasındaki fark hangisidir?",
   "o": [
-   "Sağ daha uzundur; sağ arcus aortaeden çıkar",
-   "İkisi de arcus aortaeden çıkar",
-   "İkisi de aynı uzunluktadır",
-   "Sol daha uzundur; sol arcus aortaeden, sağ truncus brachiocephalicustan çıkar",
-   "İkisi de truncus brachiocephalicustan çıkar"
+   "Sağ daha uzundur; arcus aortaeden çıkar",
+   "Uzunlukları farklıdır; ikisi de arcustan çıkar",
+   "Uzunlukları aynıdır; çıkış yerleri farklıdır",
+   "Sol daha uzundur; arcus aortaeden çıkar",
+   "Uzunlukları farklıdır; ikisi de trunkustan çıkar"
   ],
   "why": "Sol a. carotis / communis daha uzundur",
   "kod": "**Sol karotis uzun** (arcustan), sağ kısa (TB'den).",
@@ -737,11 +737,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis dextra ve sinistranın seyri hangisinde doğru verilmiştir?",
   "o": [
-   "Sağ olanın göğüs parçası vardır",
-   "İkisi de yalnız göğüste uzanır",
-   "Sol olanı yalnız boyunda uzanır",
-   "İkisinin de göğüs parçası vardır",
-   "Sağ olanı yalnız boyunda uzanır; sol olanın hem göğüs hem boyun parçası vardır"
+   "Sağ göğüs ve boyunda; sol göğüs ve boyunda",
+   "Sağ yalnız göğüste; sol yalnız göğüste",
+   "Sağ yalnız boyunda; sol yalnız boyunda",
+   "Sağ göğüs ve boyunda; sol yalnız boyunda",
+   "Sağ yalnız boyunda; sol göğüs ve boyunda"
   ],
   "why": "sadece / boyunda uzanır",
   "kod": "Sağ karotis **sadece boyunda**; sol önce göğüste.",
@@ -764,11 +764,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communislerin boyun bölümü nerede başlayıp nerede biter?",
   "o": [
-   "Proc. mastoideus hizasında biter",
-   "Arcus aortaede başlar",
-   "Art. sternoclavicularis hizasında başlar, cartilago thyroidea hizasına kadar uzanır",
-   "Clavicula altında başlar, mandibulada biter",
-   "Os hyoideum hizasında başlar"
+   "Art. sternoclavicularis - processus mastoideus",
+   "Arcus aortae - cartilago thyroidea",
+   "Art. sternoclavicularis - cartilago thyroidea",
+   "Clavicula alt kenarı - angulus mandibulae",
+   "Os hyoideum - collum mandibulae"
   ],
   "why": "art.sternoclavicularis / hizasında başlar",
   "kod": "Boyun parçası: **sternoklaviküler eklemden tiroid kıkırdağa**.",
@@ -818,11 +818,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communislerin arkasında hangi yapılar bulunur?",
   "o": [
-   "Gl. thyroidea ve larynx",
+   "Gl. thyroidea, larynx ve pharynx",
    "Trachea ve oesophagus",
-   "M. longus colli, m. longus capitis ve aradaki truncus sympathicus",
+   "M. longus colli ve truncus sympathicus",
    "M. sternocleidomastoideus ve m. omohyoideus",
-   "V. jugularis interna"
+   "V. jugularis interna ve platysma"
   ],
   "why": "truncus / sympathicus’un boyun bölümü",
   "kod": "Karotisin arkasında **longus kasları + sempatik trunkus**.",
@@ -845,11 +845,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communislerden biri bağlanırsa kollateral dolaşım nasıl sağlanır?",
   "o": [
-   "İki tarafın karotis dalları arasındaki kafa içi ve dışı anastomozlarla",
-   "Yalnız aorta ile",
-   "Hiçbir şekilde sağlanamaz",
-   "Yalnız a. vertebralis üzerinden gelen kanla",
-   "Yalnız a. subclavia ile"
+   "İki taraf karotis dallarının anastomozlarıyla",
+   "Aorta thoracicanın interkostal dallarıyla",
+   "Kollateral dolaşım hiçbir yoldan sağlanamaz",
+   "Yalnız a. vertebralisten gelen kanla",
+   "Yalnız karşı taraf a. subclavia dallarıyla"
   ],
   "why": "Kollateral dolaşım",
   "kod": "Karotis bağlanınca **karşı taraf anastomozları** devreye girer.",
@@ -872,11 +872,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna'nın beslediği alanlar hangisinde doğru verilmiştir?",
   "o": [
-   "Yüz ve çene bölgesi",
-   "Yalnız tiroid bezi",
-   "Dil ve tonsiller",
-   "Aynı taraf beyin hemisferinin büyük kısmı, göz, alnın ön kısmı, burun boşluğunun bir bölümü",
-   "Kafa derisinin arka kısmı ve ense bölgesi"
+   "Yüz, çene bölgesi ve üst dudak",
+   "Tiroid bezi, larynx ve trachea",
+   "Dil, tonsiller ve ağız tabanı",
+   "Beyin hemisferi, göz ve alnın ön kısmı",
+   "Kafa derisinin arkası ve ense bölgesi"
   ],
   "why": "A.carotis interna aynı tarafın beyin",
   "kod": "İnterna: **beyin + göz**; externa: yüz-boyun.",
@@ -899,11 +899,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis externa nerede başlar ve nereye doğru uzanır?",
   "o": [
-   "Proc. mastoideus hizasında başlar",
-   "Cartilago thyroidea üst kenarında başlar, fossa retromandibularise uzanır",
-   "Fossa pterygopalatinada başlar",
-   "Arcus aortaeden çıkar",
-   "Art. sternoclavicularis hizasında başlar, mandibulada biter"
+   "Processus mastoideustan fossa retromandibularise",
+   "Cartilago thyroidea üstünden fossa retromandibularise",
+   "Fossa pterygopalatinadan collum mandibulaeye",
+   "Arcus aortaeden cartilago thyroidea üst kenarına",
+   "Art. sternoclavicularisten fossa retromandibularise"
   ],
   "why": "A.carotis externa; cartilago thyroidea’nın üst kenarı",
   "kod": "Externa **tiroid kıkırdak üstünde** başlar, retromandibüler çukura gider.",
@@ -1007,11 +1007,11 @@
   "src": "Komite slaytı",
   "stem": "A. lingualis nerede ayrılır?",
   "o": [
-   "Fossa pterygopalatinada",
+   "Fossa pterygopalatina içinde",
    "Collum mandibulae hizasında",
    "Cartilago thyroidea üst kenarı hizasında",
-   "Proc. mastoideus hizasında",
-   "Os hyoideum cornu majus üst ucu hizasında, tiroidea superior ile fasyalis arasında"
+   "Processus mastoideus ucu hizasında",
+   "Os hyoideum cornu majus hizasında"
   ],
   "why": "Arteria Lingualis: Os hyoideum’un cornu majus’unun üst ucu",
   "kod": "Lingualis: **hyoid cornu majus** hizası.",
@@ -1115,11 +1115,11 @@
   "src": "Komite slaytı",
   "stem": "A. occipitalis nereden çıkar ve nerede dağılır?",
   "o": [
-   "Yüzün ön kısmında dağılır",
-   "Collum mandibulae hizasında çıkar",
-   "Fossa pterygopalatinada dağılır",
-   "Proc. mastoideus tepesi hizasında ön yüzden çıkar",
-   "Proc. mastoideus ucunun biraz altında externanın arkasından çıkar, saçlı derinin arkasında dağılır"
+   "Externanın arkasından; yüzün ön kısmında",
+   "Collum mandibulae hizasından; saçlı derinin arkasında",
+   "Externanın arkasından; fossa pterygopalatinada",
+   "Externanın önünden; saçlı derinin arkasında",
+   "Externanın arkasından; saçlı derinin arkasında"
   ],
   "why": "A.occipitalis / Proc. mastoideus’un",
   "kod": "Oksipitalis: **sulcus a. occipitalis**ten geçip saçlı derinin arkasına.",
@@ -1142,11 +1142,11 @@
   "src": "Komite slaytı",
   "stem": "A. auricularis posterior nereden çıkar ve nerede uzanır?",
   "o": [
-   "Fossa pterygopalatinada uzanır",
-   "A. occipitalisin biraz üstünde externanın arka yüzünden çıkar; parotis içinde proc. styloideus yüzeyelinde uzanır",
-   "Fossa retromandibularisin ön tarafından çıkar",
-   "Kafa derisinin ön kısmında dağılır",
-   "A. occipitalisin aşağısından çıkar"
+   "A. occipitalis üstünden; fossa pterygopalatinada",
+   "A. occipitalis üstünden; parotis içinde",
+   "Externanın ön yüzünden; parotis içinde",
+   "A. occipitalis üstünden; kafa derisinin önünde",
+   "A. occipitalis altından; parotis içinde"
   ],
   "why": "A. occipitalis’in biraz yukarısında",
   "kod": "Aurikularis posterior: **oksipitalin biraz üstü**, ince dal.",
@@ -1169,11 +1169,11 @@
   "src": "Komite slaytı",
   "stem": "A. maxillaris'in bölümleri hangisinde doğru verilmiştir?",
   "o": [
-   "Servikal, torasik ve abdominal bölümler",
-   "Ön ve arka bölümler",
-   "Mandibular, pterygoid ve pterygopalatin bölümler",
-   "Yüzeyel ve derin bölümler",
-   "Petroz, kavernöz ve serebral bölümler"
+   "Servikal, torasik ve abdominal",
+   "Ön, arka ve lateral",
+   "Mandibular, pterygoid ve pterygopalatin",
+   "Yüzeyel, orta ve derin",
+   "Petroz, kavernöz ve serebral"
   ],
   "why": "1.bölüm: Collum mandibulaya yakın",
   "kod": "Maxillaris: **mandibular, pterygoid, pterygopalatin**.",
@@ -1223,11 +1223,11 @@
   "src": "Komite slaytı",
   "stem": "A. maxillaris'in pterygoid bölüm dalları hangileridir?",
   "o": [
-   "A. temporalis profunda anterior-posterior, rr. pterygoidei, a. masseterica, a. buccalis",
+   "A. masseterica ve a. buccalis",
    "A. alveolaris inferior ve a. meningea media",
    "A. infraorbitalis ve a. sphenopalatina",
-   "A. tympanica anterior",
-   "A. palatina descendens"
+   "A. tympanica anterior ve a. auricularis profunda",
+   "A. palatina descendens ve a. alveolaris superior"
   ],
   "why": "3-A. masseterica",
   "kod": "Pterygoid bölüm: **kaslara giden dallar**.",
@@ -1277,11 +1277,11 @@
   "src": "Komite slaytı",
   "stem": "A. temporalis superficialis nerede başlar ve hangi uç dallara ayrılır?",
   "o": [
-   "Fossa pterygopalatinada başlar",
-   "Hiç dal vermeden sonlanır",
-   "Proc. mastoideus hizasında başlar",
-   "Parotis içinde collum mandibulae hizasında başlar; r. frontalis ve r. parietalise ayrılır",
-   "A. maxillaris ve a. facialis olarak iki dala ayrılır"
+   "Fossa pterygopalatina; r. frontalis ve r. parietalis",
+   "Collum mandibulae; uç dallara ayrılmaz",
+   "Processus mastoideus; r. frontalis ve r. parietalis",
+   "Collum mandibulae; r. frontalis ve r. parietalis",
+   "Collum mandibulae; a. maxillaris ve a. facialis"
   ],
   "why": "r. frontalis ve r. / parietalis",
   "kod": "Temporalis superficialis: **frontal + pariyetal** dal.",
@@ -1439,11 +1439,11 @@
   "src": "Komite slaytı",
   "stem": "A. iliaca interna hangi bölgeyi besler?",
   "o": [
-   "Pelvis organları ve pelvis duvarı",
-   "Mide ve dalak",
-   "Yalnız alt ekstremite kasları",
-   "Böbrek ve sürrenal bez",
-   "Yalnız karın ön duvarı"
+   "Pelvis organları ve duvarını",
+   "Mide, dalak ve karaciğeri",
+   "Alt ekstremitenin kaslarını",
+   "Böbrek ve sürrenal bezleri",
+   "Karın ön duvarının kaslarını"
   ],
   "why": "A.iliaca interna da pelvis / organları ve duvarını besleyen dallar verir",
   "kod": "İnterna: **pelvis** organ + duvar.",
@@ -1541,33 +1541,6 @@
  {
   "sec": "full",
   "deck": "k1_an_arter1",
-  "p": 11,
-  "hl": "sinus aortae (sinus valsalvae)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Bulbus aortae içindeki üç boşluğun adı nedir?",
-  "o": [
-   "Sinus transversus",
-   "Sinus caroticus",
-   "Sinus coronarius",
-   "Sinus sagittalis",
-   "Sinus aortae (sinus Valsalvae)"
-  ],
-  "why": "sinus aortae (sinus valsalvae)",
-  "kod": "Bulbus içi 3 boşluk: **sinus Valsalvae**.",
-  "bolum": "Aorta: seyir ve bölümler (ek)",
-  "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "E",
-  "x": {
-   "A": "Bu perikard boşluğudur.",
-   "B": "Bu karotis genişlemesidir.",
-   "C": "Bu kalbin ven sinüsüdür.",
-   "D": "Bu dura venöz sinüsüdür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
   "p": 12,
   "hl": "Alt bölümünde truncus pulmonalis",
   "tag": "slayt",
@@ -1575,21 +1548,21 @@
   "stem": "Pars ascendens aortanın alt bölümünde hangi yapı komşudur?",
   "o": [
    "Oesophagus",
-   "Vena cava inferior",
-   "Truncus pulmonalis",
    "Trachea",
-   "Ductus thoracicus"
+   "Vena cava inferior",
+   "Ductus thoracicus",
+   "Truncus pulmonalis"
   ],
   "why": "Alt bölümünde truncus pulmonalis",
   "kod": "Ascendens altı: **truncus pulmonalis**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Özofagus arcus'un sağında yer alır.",
-   "B": "VCİ bu komşulukta sayılmaz.",
-   "D": "Trakea arcus ile komşudur.",
-   "E": "Bu da arcus'un sağ komşusudur."
+   "B": "Trakea arcus ile komşudur.",
+   "C": "VCİ bu komşulukta sayılmaz.",
+   "D": "Bu da arcus'un sağ komşusudur."
   }
  },
  {
@@ -1601,22 +1574,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortanın önünde hangi boşluk bulunur?",
   "o": [
+   "Sağ ventrikül",
    "Sol atrium",
    "Sağ atrium",
-   "Sağ ventrikül",
-   "Sinus coronarius",
-   "Sol ventrikül"
+   "Sol ventrikül",
+   "Sinus coronarius"
   ],
   "why": "önde sağ atrium",
   "kod": "Ascendens önü: **sağ atrium**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Sol atrium arka yüzde komşudur.",
-   "C": "Slaytta önde sağ atrium verilir.",
-   "D": "Bu yapı arka yüzde yer alır.",
-   "E": "Sol ventrikül aortanın çıktığı boşluktur."
+   "A": "Slaytta önde sağ atrium verilir.",
+   "B": "Sol atrium arka yüzde komşudur.",
+   "D": "Sol ventrikül aortanın çıktığı boşluktur.",
+   "E": "Bu yapı arka yüzde yer alır."
   }
  },
  {
@@ -1628,22 +1601,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortanın sağ tarafında arkada hangi damar bulunur?",
   "o": [
-   "V. pulmonalis dextra",
-   "V. brachiocephalica sinistra",
-   "V. cava superior",
    "V. cava inferior",
-   "V. azygos"
+   "V. cava superior",
+   "V. azygos",
+   "V. brachiocephalica sinistra",
+   "V. pulmonalis dextra"
   ],
   "why": "Sağ tarafında arkada V.cava superior",
   "kod": "Ascendens sağ-arka: **VCS**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Bu damar arka yüzle ilişkilidir.",
-   "B": "Bu damar daha yukarıdadır.",
-   "D": "VCİ diyafram altından gelir.",
-   "E": "Azygos arka mediastinumdadır."
+   "A": "VCİ diyafram altından gelir.",
+   "C": "Azygos arka mediastinumdadır.",
+   "D": "Bu damar daha yukarıdadır.",
+   "E": "Bu damar arka yüzle ilişkilidir."
   }
  },
  {
@@ -1655,20 +1628,20 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortanın en üst noktası nerededir?",
   "o": [
-   "Angulus sterni'nin 5 cm altında",
-   "Manubrium sterni'nin ortaları hizasında",
+   "Angulus sterninin 5 cm altında",
    "Clavicula üst kenarı hizasında",
+   "Manubrium sterni ortası hizasında",
    "Processus xiphoideus hizasında",
-   "Corpus sterni'nin alt ucunda"
+   "Corpus sterninin alt ucu hizasında"
   ],
   "why": "En üst / noktası manibrium sterni’nin ortaları hizasında",
   "kod": "Arcus tepesi: **manubrium ortası**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Slayt böyle bir ölçü vermez.",
-   "C": "Arcus bu seviyenin altındadır.",
+   "B": "Arcus bu seviyenin altındadır.",
    "D": "Burası çok aşağıdadır.",
    "E": "Arcus bu kadar aşağı inmez."
   }
@@ -1682,22 +1655,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae hangi omur hizasında sonlanır?",
   "o": [
-   "4. göğüs omurunun alt kenarı hizasında",
-   "4. lumbal omur hizasında",
-   "12. göğüs omuru hizasında",
+   "1. göğüs omuru hizasında",
+   "4. göğüs omuru hizasında",
    "7. göğüs omuru hizasında",
-   "1. göğüs omuru hizasında"
+   "12. göğüs omuru hizasında",
+   "4. lumbal omur hizasında"
   ],
   "why": "4.göğüs omurunun alt kenarı hizasında",
   "kod": "Arcus sonu: **T4 alt kenarı**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Burası bifurkasyon seviyesidir.",
-   "C": "Burası hiatus aorticus seviyesidir.",
-   "D": "Slaytta bu seviye verilmez.",
-   "E": "Burası apertura superior sınırıdır."
+   "A": "Burası apertura superior sınırıdır.",
+   "C": "Slaytta bu seviye verilmez.",
+   "D": "Burası hiatus aorticus seviyesidir.",
+   "E": "Burası bifurkasyon seviyesidir."
   }
  },
  {
@@ -1709,22 +1682,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortanın sol tarafında hangi yapılar bulunur?",
   "o": [
-   "Thymus artıkları ve sternum",
-   "V. cava superior ve sağ plevra",
+   "Sol akciğer ve sol plevra",
+   "Oesophagus ve ductus thoracicus",
    "Sağ akciğer ve trachea",
-   "Sol akciğer ve pleura mediastinalis",
-   "Oesophagus ve ductus thoracicus"
+   "V. cava superior ve sağ plevra",
+   "Thymus artıkları ve sternum"
   ],
   "why": "Sol tarafında sol / akciğer ve plevra / mediastinalis",
   "kod": "Arcus solu: **sol akciğer + plevra**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bunlar ön komşuluktur.",
-   "B": "Bunlar sağ taraf yapılarıdır.",
+   "B": "Bunlar sağ tarafta yer alır.",
    "C": "Trakea arcus'un sağ-arka komşusudur.",
-   "E": "Bunlar sağ tarafta yer alır."
+   "D": "Bunlar sağ taraf yapılarıdır.",
+   "E": "Bunlar ön komşuluktur."
   }
  },
  {
@@ -1736,49 +1709,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae ile sol plevra mediastinalis arasındaki sinirlerden biri hangisidir?",
   "o": [
-   "N. accessorius",
-   "N. hypoglossus",
    "N. glossopharyngeus",
+   "N. accessorius",
    "Sağ n. phrenicus",
-   "Sol n. phrenicus"
+   "Sol n. phrenicus",
+   "N. hypoglossus"
   ],
   "why": "sol n.phrenicus",
   "kod": "Arcus-plevra arası: **sol n. phrenicus**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu sinir boyun kaslarına gider.",
-   "B": "Bu sinir boyunda dil kaslarına gider.",
-   "C": "Bu sinir pharynx bölgesindedir.",
-   "D": "Sağ frenik sinir truncus brachiocephalicus sağındadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 17,
-  "hl": "n.laryngeus recurrens dalını verir",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sol n. vagus arcus aortayı çaprazladıktan sonra hangi dalı verir?",
-  "o": [
-   "N. splanchnicus major",
-   "Chorda tympani",
-   "N. laryngeus recurrens",
-   "N. intercostalis",
-   "N. phrenicus"
-  ],
-  "why": "n.laryngeus recurrens dalını verir",
-  "kod": "Sol vagus arcus önünde → **n. laryngeus recurrens**.",
-  "bolum": "Aorta: seyir ve bölümler (ek)",
-  "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "C",
-  "x": {
-   "A": "Bu sinir sempatik zincirden çıkar.",
-   "B": "Bu dal n. facialis'e aittir.",
-   "D": "Bu sinirler spinal kökenlidir.",
-   "E": "Frenik sinir servikal pleksustan çıkar."
+   "A": "Bu sinir pharynx bölgesindedir.",
+   "B": "Bu sinir boyun kaslarına gider.",
+   "C": "Sağ frenik sinir truncus brachiocephalicus sağındadır.",
+   "E": "Bu sinir boyunda dil kaslarına gider."
   }
  },
  {
@@ -1790,22 +1736,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortanın sağ tarafındaki yapılardan biri hangisidir?",
   "o": [
-   "Sol n. phrenicus",
-   "Ductus thoracicus",
    "Bronchus principalis sinister",
+   "Pleura mediastinalis sinistra",
    "Lig. arteriosum",
-   "Pleura mediastinalis sinistra"
+   "Sol n. phrenicus",
+   "Ductus thoracicus"
   ],
   "why": "ductus thoracicus",
   "kod": "Arcus sağı: özofagus, trakea, **ductus thoracicus**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu sinir sol tarafta uzanır.",
-   "C": "Bu yapı aşağıda yer alır.",
-   "D": "Bu yapı arcus'un altındadır.",
-   "E": "Bu yapı sol komşuluktur."
+   "A": "Bu yapı aşağıda yer alır.",
+   "B": "Bu yapı sol komşuluktur.",
+   "C": "Bu yapı arcus'un altındadır.",
+   "D": "Bu sinir sol tarafta uzanır."
   }
  },
  {
@@ -1817,22 +1763,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortanın aşağısında bulunan pleksus hangisidir?",
   "o": [
-   "Plexus coeliacus",
+   "Plexus pulmonalis anterior",
    "Plexus oesophageus",
-   "Plexus brachialis",
-   "Plexus cardiacus superficialis",
-   "Plexus pulmonalis anterior"
+   "Plexus cardiacus",
+   "Plexus coeliacus",
+   "Plexus brachialis"
   ],
   "why": "plexus cardiacus superficialis",
   "kod": "Arcus altı: **yüzeyel kardiyak pleksus**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu pleksus karın bölgesindedir.",
+   "A": "Slaytta bu yapı sayılmaz.",
    "B": "Bu ağ özofagus çevresindedir.",
-   "C": "Bu pleksus boyun kökündedir.",
-   "E": "Slaytta bu yapı sayılmaz."
+   "D": "Bu pleksus karın bölgesindedir.",
+   "E": "Bu pleksus boyun kökündedir."
   }
  },
  {
@@ -1845,21 +1791,21 @@
   "stem": "Truncus brachiocephalicus hangi hizada uç dallarına ayrılır?",
   "o": [
    "Sol art. sternoclavicularis hizasında",
+   "Sağ art. sternoclavicularis hizasında",
    "Os hyoideum hizasında",
-   "Cartilago thyroidea üst kenarında",
    "Angulus sterni hizasında",
-   "Sağ art. sternoclavicularis hizasında"
+   "Cartilago thyroidea üst kenarında"
   ],
   "why": "sağ art.sternoclavicularis / hizasında",
   "kod": "Truncus brachiocephalicus: **sağ SK eklem** hizasında bölünür.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Bu hizada sol CCA boyun parçası başlar.",
-   "B": "Bu seviye varyasyon olarak geçer.",
-   "C": "Burada CCA ikiye ayrılır.",
-   "D": "Bu hiza T4-T5 diski seviyesidir."
+   "C": "Bu seviye varyasyon olarak geçer.",
+   "D": "Bu hiza T4-T5 diski seviyesidir.",
+   "E": "Burada CCA ikiye ayrılır."
   }
  },
  {
@@ -1871,22 +1817,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus'un sağında hangi ven bulunur?",
   "o": [
-   "V. brachiocephalica dextra",
-   "V. jugularis interna",
    "V. azygos",
+   "V. pulmonalis dextra",
    "V. brachiocephalica sinistra",
-   "V. pulmonalis dextra"
+   "V. brachiocephalica dextra",
+   "V. jugularis interna"
   ],
   "why": "Sağında v.brachiocephalica dextra",
   "kod": "Truncus sağı: **sağ brakiyosefalik ven**, VCS, sağ frenik.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu ven boyunda karotisin lateralindedir.",
-   "C": "Bu ven arka mediastinumdadır.",
-   "D": "Sol ven önde yer alır.",
-   "E": "Bu ven akciğerden döner."
+   "A": "Bu ven arka mediastinumdadır.",
+   "B": "Bu ven akciğerden döner.",
+   "C": "Sol ven önde yer alır.",
+   "E": "Bu ven boyunda karotisin lateralindedir."
   }
  },
  {
@@ -1898,22 +1844,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus'un solunda hangi yapılar bulunur?",
   "o": [
-   "Sol n. vagus ve sol akciğer",
    "V. cava superior ve sağ n. phrenicus",
+   "Sol n. vagus ve sol akciğer",
+   "Oesophagus ve ductus thoracicus",
    "Thymus artıkları ve manubrium",
-   "A. carotis communis sinistra ve trachea",
-   "Oesophagus ve ductus thoracicus"
+   "A. carotis communis sinistra ve trachea"
   ],
   "why": "Solunda a.carotis commununis sinistra ve trachea",
   "kod": "Truncus solu: **sol CCA + trakea**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Bunlar arcus solunda sayılır.",
-   "B": "Bunlar sağ taraftadır.",
-   "C": "Bunlar ön komşuluktur.",
-   "E": "Bunlar arcus'un sağ komşusudur."
+   "A": "Bunlar sağ taraftadır.",
+   "B": "Bunlar arcus solunda sayılır.",
+   "C": "Bunlar arcus'un sağ komşusudur.",
+   "D": "Bunlar ön komşuluktur."
   }
  },
  {
@@ -1925,22 +1871,22 @@
   "src": "Komite slaytı",
   "stem": "A. thyroidea ima hangi bölgeyi besler?",
   "o": [
+   "Tiroid bezinin alt kısmını",
    "Trakeanın tamamını",
-   "Timus bezini",
    "Larynxin tamamını",
    "Tiroid bezinin üst kısmını",
-   "Tiroid bezinin alt kısmını"
+   "Timus bezini"
   ],
   "why": "troid beziniz alt kısmını besler",
   "kod": "A. thyroidea ima: tiroidin **alt** kısmı.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Trakeal dallar ayrı verilir.",
-   "B": "Timus dalları farklıdır.",
+   "B": "Trakeal dallar ayrı verilir.",
    "C": "Larynx'i laringeal dallar besler.",
-   "D": "Üst kısmı a. thyroidea superior besler."
+   "D": "Üst kısmı a. thyroidea superior besler.",
+   "E": "Timus dalları farklıdır."
   }
  },
  {
@@ -1952,22 +1898,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis externa hangi bölgeleri besler?",
   "o": [
-   "Omuriliği",
-   "Baş, yüz ve boynun büyük kısmını",
-   "Yalnız burun boşluğunu",
-   "Beyni ve orbita yapılarını",
-   "Yalnız alın ön kısmını"
+   "Omuriliği ve zarlarını",
+   "Beyni ve orbitayı",
+   "Yalnız alın ön kısmını",
+   "Baş, yüz ve boynu",
+   "Yalnız burun boşluğunu"
   ],
   "why": "A. carotis / externa / baş, yüz ve boynun büyük kısmını besler",
   "kod": "ECA: **baş + yüz + boyun**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Omuriliği spinal dallar besler.",
-   "C": "Burun bir kısmını interna besler.",
-   "D": "Bunları a. carotis interna besler.",
-   "E": "Burası interna alanıdır."
+   "B": "Bunları a. carotis interna besler.",
+   "C": "Burası interna alanıdır.",
+   "E": "Burun bir kısmını interna besler."
   }
  },
  {
@@ -1979,22 +1925,22 @@
   "src": "Komite slaytı",
   "stem": "Beyni besleyen, a. subclavia dalı olan damar hangisidir?",
   "o": [
-   "A. vertebralis",
-   "A. thyroidea superior",
-   "A. facialis",
+   "A. maxillaris",
    "A. occipitalis",
-   "A. maxillaris"
+   "A. facialis",
+   "A. thyroidea superior",
+   "A. vertebralis"
   ],
   "why": "Beyni aynı zamanda / a.subclavia’nın dalı olan a.vretebralis’lerde besler",
   "kod": "Beyin: ICA + **a. vertebralis** (subklavian dalı).",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dal a. carotis externa'dandır.",
+   "A": "Bu dal çoğunlukla kafa içi yapıları besler.",
+   "B": "Bu dal kafa derisinin arkasına gider.",
    "C": "Bu dal yüzü besler.",
-   "D": "Bu dal kafa derisinin arkasına gider.",
-   "E": "Bu dal çoğunlukla kafa içi yapıları besler."
+   "D": "Bu dal a. carotis externa'dandır."
   }
  },
  {
@@ -2007,20 +1953,20 @@
   "stem": "Sol a. carotis communis nereden çıkar?",
   "o": [
    "Aorta thoracica'dan",
+   "Arcus aorta'dan",
+   "Pars ascendens aorta'dan",
    "Truncus brachiocephalicus'tan",
-   "Arcus aortanın en yüksek kısmından",
-   "Pars ascendens aortadan",
    "A. subclavia sinistra'dan"
   ],
   "why": "A. carotis / communis sinistra ise arcus / aortae’nin en yüksek / kısmından çıkar",
   "kod": "Sol CCA: **arcus**; sağ CCA: truncus brachiocephalicus.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Buradan interkostal dallar çıkar.",
-   "B": "Bu sağ tarafın normal çıkışıdır.",
-   "D": "Buradan koroner arterler çıkar.",
+   "C": "Buradan koroner arterler çıkar.",
+   "D": "Bu sağ tarafın normal çıkışıdır.",
    "E": "Bu ayrı bir arcus dalıdır."
   }
  },
@@ -2033,22 +1979,22 @@
   "src": "Komite slaytı",
   "stem": "Sol a. carotis communis'in göğüs bölümü nerede uzanır?",
   "o": [
+   "Mediastinum superius'ta",
+   "Mediastinum posterius'ta",
    "Cavitas pleuralis içinde",
    "Boyun kökünde fascia prevertebralis altında",
-   "Mediastinum posterius'ta",
-   "Pericardium içinde",
-   "Mediastinum superius'ta"
+   "Pericardium içinde"
   ],
   "why": "önce mediastinum / superius’ta uzanır",
   "kod": "Sol CCA göğüs parçası: **mediastinum superius**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Damar plevra boşluğunda seyretmez.",
-   "B": "Bu bölüm boyun parçasıdır.",
-   "C": "Burada aorta thoracica ve özofagus bulunur.",
-   "D": "Perikard içinde ascendens aorta bulunur."
+   "B": "Burada aorta thoracica ve özofagus bulunur.",
+   "C": "Damar plevra boşluğunda seyretmez.",
+   "D": "Bu bölüm boyun parçasıdır.",
+   "E": "Perikard içinde ascendens aorta bulunur."
   }
  },
  {
@@ -2060,11 +2006,11 @@
   "src": "Komite slaytı",
   "stem": "Sol a. carotis communis göğüs bölümünün arkasında hangi yapılar vardır?",
   "o": [
-   "Truncus brachiocephalicus",
-   "Sol akciğer ve plevra",
-   "Trachea, oesophagus ve ductus thoracicus",
+   "V. brachiocephalica sinistra",
    "Manubrium sterni ve thymus artıkları",
-   "V. brachiocephalica sinistra"
+   "Trachea, oesophagus ve ductus thoracicus",
+   "Sol akciğer ve plevra",
+   "Truncus brachiocephalicus"
   ],
   "why": "Arkada / trachea, oesophagus ve ductus thoracicus",
   "kod": "Sol CCA arkası: trakea, özofagus, **duktus torasikus**.",
@@ -2072,10 +2018,10 @@
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
   "a": "C",
   "x": {
-   "A": "Bu yapı sağ tarafta kalır.",
-   "B": "Bunlar sol komşuluktur.",
-   "D": "Bunlar ön komşuluktur.",
-   "E": "Bu ven önde yer alır."
+   "A": "Bu ven önde yer alır.",
+   "B": "Bunlar ön komşuluktur.",
+   "D": "Bunlar sol komşuluktur.",
+   "E": "Bu yapı sağ tarafta kalır."
   }
  },
  {
@@ -2087,22 +2033,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in lateralinde hangi yapı bulunur?",
   "o": [
-   "V. jugularis interna",
-   "Oesophagus",
-   "N. vagus",
+   "Truncus sympathicus",
    "Gl. thyroidea",
-   "Truncus sympathicus"
+   "N. vagus",
+   "Oesophagus",
+   "V. jugularis interna"
   ],
   "why": "A.carotis communislerin lateralinde v.jugularis interna",
   "kod": "CCA laterali: **VJI**; arada-arkada n. vagus.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Özofagus medialde yer alır.",
+   "A": "Bu zincir arterin arkasındadır.",
+   "B": "Tiroid medialde bulunur.",
    "C": "Vagus iki yapı arasında ve arkadadır.",
-   "D": "Tiroid medialde bulunur.",
-   "E": "Bu zincir arterin arkasındadır."
+   "D": "Özofagus medialde yer alır."
   }
  },
  {
@@ -2114,22 +2060,22 @@
   "src": "Komite slaytı",
   "stem": "Boyun damar-sinir paketini saran kılıfın adı nedir?",
   "o": [
+   "Vagina serosum arteriorum",
    "Fascia pectoralis",
-   "Fascia prevertebralis",
-   "Fascia endothoracica",
    "Vagina carotica",
-   "Vagina serosum arteriorum"
+   "Fascia endothoracica",
+   "Fascia prevertebralis"
   ],
   "why": "vagina carotica",
   "kod": "Paket kılıfı: **vagina carotica**.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu fasya pektoral kası örter.",
-   "B": "Bu yaprak omurga önünü örter.",
-   "C": "Bu fasya göğüs kafesi içini örter.",
-   "E": "Bu perikardın seröz zarıdır."
+   "A": "Bu perikardın seröz zarıdır.",
+   "B": "Bu fasya pektoral kası örter.",
+   "D": "Bu fasya göğüs kafesi içini örter.",
+   "E": "Bu yaprak omurga önünü örter."
   }
  },
  {
@@ -2141,22 +2087,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in üst kısmı hangi kasın medial kenarıyla örtülüdür?",
   "o": [
-   "M. omohyoideus",
    "M. sternocleidomastoideus",
    "M. platysma",
-   "M. digastricus",
-   "M. longus colli"
+   "M. omohyoideus",
+   "M. longus colli",
+   "M. digastricus venter posterior"
   ],
   "why": "m. / sternocleidomastoideus’un medial kenarı tarafından / örtülmüştür",
   "kod": "CCA üst kısmı: **SCM medial kenarı** altında.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu kas alt kısmı örten tabakalarda sayılır.",
-   "C": "Platysma yüzeyel bir kas tabakasıdır.",
-   "D": "Bu kas daha yukarıda yer alır.",
-   "E": "Bu kas arterin arkasındadır."
+   "B": "Platysma yüzeyel bir kas tabakasıdır.",
+   "C": "Bu kas alt kısmı örten tabakalarda sayılır.",
+   "D": "Bu kas arterin arkasındadır.",
+   "E": "Bu kas daha yukarıda yer alır."
   }
  },
  {
@@ -2168,8 +2114,8 @@
   "src": "Komite slaytı",
   "stem": "SCM arkaya çekildiğinde a. carotis communis hangi üçgende görülür?",
   "o": [
-   "Fossa pterygopalatina",
    "Trigonum omotracheale",
+   "Fossa pterygopalatina",
    "Trigonum submandibulare",
    "Trigonum caroticum",
    "Fossa retromandibularis"
@@ -2180,8 +2126,8 @@
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
   "a": "D",
   "x": {
-   "A": "Burası maxillaris'in 3. bölümüdür.",
-   "B": "Slaytta bu üçgen verilmez.",
+   "A": "Slaytta bu üçgen verilmez.",
+   "B": "Burası maxillaris'in 3. bölümüdür.",
    "C": "Bu üçgende gl. submandibularis bulunur.",
    "E": "Burada ECA uç dallarına ayrılır."
   }
@@ -2195,11 +2141,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in arkasında hangi kaslar bulunur?",
   "o": [
-   "M. digastricus ve m. stylohyoideus",
-   "M. longus colli ve m. longus capitis",
    "M. sternohyoideus ve m. sternothyroideus",
-   "M. hyoglossus ve m. genioglossus",
-   "M. scalenus anterior ve m. trapezius"
+   "M. longus colli ve m. longus capitis",
+   "M. digastricus ve m. stylohyoideus",
+   "M. scalenus anterior ve m. trapezius",
+   "M. hyoglossus ve m. genioglossus"
   ],
   "why": "m.longus colli ve m.longus capitis",
   "kod": "CCA arkası: **longus colli + capitis**, arada sempatik zincir.",
@@ -2207,10 +2153,10 @@
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
   "a": "B",
   "x": {
-   "A": "Bunlar lingualis seyriyle ilgilidir.",
-   "C": "Bunlar ön tabakadadır.",
-   "D": "Bunlar dil kaslarıdır.",
-   "E": "Bunlar başka komşulukta sayılır."
+   "A": "Bunlar ön tabakadadır.",
+   "C": "Bunlar lingualis seyriyle ilgilidir.",
+   "D": "Bunlar başka komşulukta sayılır.",
+   "E": "Bunlar dil kaslarıdır."
   }
  },
  {
@@ -2222,21 +2168,21 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in varyasyonlarından biri hangisidir?",
   "o": [
-   "Sol a. carotis communis truncus brachiocephalicus'tan çıkabilir",
-   "Her iki arter tek gövde olarak kalır",
-   "Sol a. carotis communis hiç bulunmayabilir",
-   "Sağ a. carotis communis daima iki kat uzundur",
-   "Uç dalları yalnız göğüste verilir"
+   "İki arterin tek gövde olarak kalması",
+   "Sağın solun iki katı uzunlukta olması",
+   "Sol a. carotis communisin hiç bulunmaması",
+   "Solun truncus brachiocephalicus'tan çıkması",
+   "Uç dalların yalnız göğüste ayrılması"
   ],
   "why": "A.carotis communis sinistra truncus brachiocephalicus’tan / çıkabilir",
   "kod": "Varyasyon: sol CCA **truncus brachiocephalicus**'tan.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta böyle bir varyasyon yoktur.",
+   "A": "Slaytta böyle bir varyasyon yoktur.",
+   "B": "Slaytta uzun olan soldur.",
    "C": "Slaytta yokluk varyasyonu verilmez.",
-   "D": "Slaytta uzun olan soldur.",
    "E": "Uç dallar boyunda ayrılır."
   }
  },
@@ -2249,76 +2195,22 @@
   "src": "Komite slaytı",
   "stem": "Varyasyon olarak a. carotis communis'in bölünme yeri nereye kadar yükselebilir?",
   "o": [
-   "Arcus zygomaticus seviyesine",
-   "Angulus sterni seviyesine",
-   "Os hyoideum seviyesine",
    "Processus mastoideus ucuna",
+   "Os hyoideum seviyesine",
+   "Angulus sterni seviyesine",
+   "Arcus zygomaticus seviyesine",
    "Clavicula seviyesine"
   ],
   "why": "os / hyoideum seviyesinde olabilir",
   "kod": "Bölünme varyasyonu: **os hyoideum** hizasına kadar.",
   "bolum": "Aorta: seyir ve bölümler (ek)",
   "akilda": "Aorta bölümleri|Ascendens → arcus → descendens · Descendens: thoracica + abdominalis · Bifurcatio aortae L4",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Burası temporal bölgedir.",
-   "B": "Bu seviye çok aşağıdadır.",
-   "D": "Burası occipitalis çıkış hizasıdır.",
+   "A": "Burası occipitalis çıkış hizasıdır.",
+   "C": "Bu seviye çok aşağıdadır.",
+   "D": "Burası temporal bölgedir.",
    "E": "Burası arterin başlangıç bölgesidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 19,
-  "hl": "Üst tarafında sırasıyla sağdan sola doğru buradan çıkan damarlar",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Arcus aortanın üst yüzünden çıkan dallar sağdan sola hangi sırayı izler?",
-  "o": [
-   "Sağ subklavian, sol subklavian, sol CCA",
-   "Sol CCA, sağ CCA, sol subklavian",
-   "A. subclavia sinistra, truncus brachiocephalicus, sol CCA",
-   "Truncus brachiocephalicus, sağ subklavian, sol CCA",
-   "Truncus brachiocephalicus, a. carotis communis sinistra, a. subclavia sinistra"
-  ],
-  "why": "Üst tarafında sırasıyla sağdan sola doğru buradan çıkan damarlar",
-  "kod": "Arcus dalları: **TB → sol CCA → sol subklavian**.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
-  "x": {
-   "A": "Sağ subklavian truncus'un dalıdır.",
-   "B": "Sağ CCA doğrudan arcus'tan çıkmaz.",
-   "C": "Slaytta sıra sağdan sola verilir.",
-   "D": "Sağ subklavian ayrı arcus dalı değildir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 27,
-  "hl": "Koarktasyon inen aortada sol subklavian arterin / (SA) çıkış yerinden hemen sonra",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aort koarktasyonunun tipik yerleşim yeri neresidir?",
-  "o": [
-   "Hiatus aorticus hizasında",
-   "Truncus brachiocephalicus çıkışından önce",
-   "Pars ascendens aortanın başlangıcında",
-   "İnen aortada sol subklavian arterin çıkışından hemen sonra",
-   "Bifurcatio aortae hizasında"
-  ],
-  "why": "Koarktasyon inen aortada sol subklavian arterin / (SA) çıkış yerinden hemen sonra",
-  "kod": "Koarktasyon: **sol subklavian sonrası** darlık.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "D",
-  "x": {
-   "A": "Burası diyafram geçiş yeridir.",
-   "B": "Slaytta darlık yeri daha distaldedir.",
-   "C": "Burada ostium ve sinüsler bulunur.",
-   "E": "Burası terminal dalların ayrıldığı yerdir."
   }
  },
  {
@@ -2330,76 +2222,22 @@
   "src": "Komite slaytı",
   "stem": "Sol a. carotis communis'in sağdakine göre uzunluk özelliği nedir?",
   "o": [
-   "İkisi de aynı uzunluktadır",
+   "Sol olan daha uzundur",
    "Sağ olan arcus aortadan çıkar",
    "Sağ olan daha uzundur",
-   "Sol olan yalnız boyunda uzanır",
-   "Sol olan daha uzundur"
+   "İkisi de aynı uzunluktadır",
+   "Sol olan yalnız boyunda uzanır"
   ],
   "why": "Sol a. carotis / communis daha uzundur",
   "kod": "**Sol CCA uzun** (göğüs + boyun parçası).",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Slayt uzunluk farkını vurgular.",
    "B": "Sağ olan truncus brachiocephalicus'tan çıkar.",
    "C": "Slaytta uzun olan sol taraftır.",
-   "D": "Yalnız boyunda uzanan sağ taraftır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 33,
-  "hl": "cart.thyroidea / hizasına kadar uzanır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communis'in boyun bölümü nerede sonlanır?",
-  "o": [
-   "Os hyoideum hizasında",
-   "Processus mastoideus ucunda",
-   "Cartilago thyroidea'nın üst kenarı hizasında",
-   "Angulus mandibulae hizasında",
-   "Clavicula alt kenarında"
-  ],
-  "why": "cart.thyroidea / hizasına kadar uzanır",
-  "kod": "CCA bölünme: **cartilago thyroidea üst kenarı**.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "C",
-  "x": {
-   "A": "Bu düzey varyasyon olarak verilir.",
-   "B": "Burası occipitalis çıkışıyla ilgilidir.",
-   "D": "Burası fossa retromandibularis bölgesidir.",
-   "E": "Burası arterin başlangıç düzeyinin altıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 38,
-  "hl": "her iki tarafın a.carotis / externa ve a.carotis interna arasında",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Bir a. carotis communis bağlandığında kollateral dolaşımı ne sağlar?",
-  "o": [
-   "Yalnız ductus thoracicus",
-   "Her iki tarafın ECA ve ICA'ları arasındaki anastomozlar",
-   "Yalnız sinus coronarius",
-   "Yalnız aynı tarafın vertebral veni",
-   "Yalnız a. pulmonalis dalları"
-  ],
-  "why": "her iki tarafın a.carotis / externa ve a.carotis interna arasında",
-  "kod": "Kollateral: iki taraf **ECA-ICA anastomozları**.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
-  "x": {
-   "A": "Bu kanal lenf taşır.",
-   "C": "Bu yapı kalbin venöz dönüşüdür.",
-   "D": "Ven kollateral arter dolaşımı sağlamaz.",
-   "E": "Akciğer dolaşımı bu işe katılmaz."
+   "D": "Slayt uzunluk farkını vurgular.",
+   "E": "Yalnız boyunda uzanan sağ taraftır."
   }
  },
  {
@@ -2411,22 +2249,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna slayda göre hangi bölgeleri besler?",
   "o": [
-   "Beyin hemisferinin büyük kısmı, göz ve yardımcı oluşumları, alnın ön kısmı",
-   "Kafa derisinin arka kısmı",
-   "Parotis bezi ve dış kulak",
-   "Dil ve tonsilla palatina",
-   "Tiroid bezinin tamamı"
+   "Tiroid bezi, larynx ve trachea",
+   "Dil, tonsilla palatina ve ağız tabanı",
+   "Beyin hemisferi, göz ve alnın önü",
+   "Parotis bezi, dış kulak ve çene",
+   "Kafa derisinin arkası ve ense"
   ],
   "why": "göz / ve yardımcı oluşumlarını",
   "kod": "ICA: beyin + **göz** + alın önü.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Burayı a. occipitalis besler.",
-   "C": "Bunları ECA dalları besler.",
-   "D": "Bunları lingualis ve tonsiller dal besler.",
-   "E": "Tiroidi tiroid arterleri besler."
+   "A": "Tiroidi tiroid arterleri besler.",
+   "B": "Bunları lingualis ve tonsiller dal besler.",
+   "D": "Bunları ECA dalları besler.",
+   "E": "Burayı a. occipitalis besler."
   }
  },
  {
@@ -2438,11 +2276,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis externa uç dallarına nerede ayrılır?",
   "o": [
-   "Sulcus arteriae occipitalis'te",
-   "Fossa pterygopalatina'da",
-   "Trigonum caroticum'da",
    "Canalis caroticus girişinde",
-   "Collum mandibulae arkasındaki fossa retromandibularis'te"
+   "Fossa pterygopalatina içinde",
+   "Trigonum caroticum içinde",
+   "Sulcus arteriae occipitalis'te",
+   "Fossa retromandibularis'te"
   ],
   "why": "fossa retromandibularis’e gelir",
   "kod": "ECA uçları: **fossa retromandibularis**.",
@@ -2450,10 +2288,10 @@
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
   "a": "E",
   "x": {
-   "A": "Burası occipitalis seyri ile ilgilidir.",
+   "A": "Buradan a. carotis interna geçer.",
    "B": "Burası maxillaris'in son bölümüdür.",
    "C": "Burada facialis gibi dallar ayrılır.",
-   "D": "Buradan a. carotis interna geçer."
+   "D": "Burası occipitalis seyri ile ilgilidir."
   }
  },
  {
@@ -2465,22 +2303,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis externa'nın iki uç dalı hangisidir?",
   "o": [
+   "A. thyroidea superior ve a. pharyngea ascendens",
    "A. occipitalis ve a. auricularis posterior",
-   "A. maxillaris ve a. temporalis superficialis",
    "A. facialis ve a. lingualis",
-   "A. vertebralis ve a. thoracica interna",
-   "A. thyroidea superior ve a. pharyngea ascendens"
+   "A. maxillaris ve a. temporalis superficialis",
+   "A. vertebralis ve a. thoracica interna"
   ],
   "why": "a. / maxillaris ve a. temporalis superficialis olmak üzere 2 uç dalına",
   "kod": "ECA uç: **maxillaris + temporalis superficialis**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bunlar arka dallardır.",
+   "A": "Bunlar ilk dallardandır.",
+   "B": "Bunlar arka dallardır.",
    "C": "Bunlar ECA'nın ön dallarıdır.",
-   "D": "Bunlar a. subclavia dallarıdır.",
-   "E": "Bunlar ilk dallardandır."
+   "E": "Bunlar a. subclavia dallarıdır."
   }
  },
  {
@@ -2492,22 +2330,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis externa'nın ilk dalı hangisidir?",
   "o": [
-   "A. maxillaris",
    "A. facialis",
+   "A. maxillaris",
    "A. lingualis",
-   "A. thyroidea superior",
-   "A. occipitalis"
+   "A. occipitalis",
+   "A. thyroidea superior"
   ],
   "why": "Arteria Thyroidea Superior: A. carotis externa’nın ilk dalıdır",
   "kod": "ECA ilk dal: **a. thyroidea superior**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Maxillaris uç dallardandır.",
-   "B": "Facialis trigonum caroticum'da ayrılır.",
+   "A": "Facialis trigonum caroticum'da ayrılır.",
+   "B": "Maxillaris uç dallardandır.",
    "C": "Lingualis daha sonra ayrılır.",
-   "E": "Occipitalis arka yüzden çıkar."
+   "D": "Occipitalis arka yüzden çıkar."
   }
  },
  {
@@ -2520,10 +2358,10 @@
   "stem": "A. carotis externa dalları arasında hangisi yer alır?",
   "o": [
    "A. ophtalmica",
-   "A. thoracica interna",
+   "A. cerebri media",
    "A. pharyngea ascendens",
    "A. vertebralis",
-   "A. cerebri media"
+   "A. thoracica interna"
   ],
   "why": "b-A. pharyngea ascendens",
   "kod": "ECA listesi: **pharyngea ascendens** dahil.",
@@ -2532,9 +2370,9 @@
   "a": "C",
   "x": {
    "A": "Bu dal a. carotis interna'dan çıkar.",
-   "B": "Bu dal da subklavian kökenlidir.",
+   "B": "Bu dal ICA'nın uç dalıdır.",
    "D": "Bu dal a. subclavia'dan çıkar.",
-   "E": "Bu dal ICA'nın uç dalıdır."
+   "E": "Bu dal da subklavian kökenlidir."
   }
  },
  {
@@ -2546,22 +2384,22 @@
   "src": "Komite slaytı",
   "stem": "A. temporalis superficialis'in dallarından biri hangisidir?",
   "o": [
-   "A. transversa faciei",
    "A. stylomastoidea",
-   "A. palatina descendens",
+   "A. transversa faciei",
+   "A. submentalis",
    "A. alveolaris inferior",
-   "A. submentalis"
+   "A. palatina descendens"
   ],
   "why": "1-a.transversa faciei",
   "kod": "Temporalis sup.: **transversa faciei**, temporalis media, frontal, medial dal.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu dal auricularis posterior'dandır.",
-   "C": "Bu dal pterygopalatin bölümdendir.",
+   "A": "Bu dal auricularis posterior'dandır.",
+   "C": "Bu dal a. facialis'in boyun dalıdır.",
    "D": "Bu dal maxillaris mandibular bölümündendir.",
-   "E": "Bu dal a. facialis'in boyun dalıdır."
+   "E": "Bu dal pterygopalatin bölümdendir."
   }
  },
  {
@@ -2573,22 +2411,22 @@
   "src": "Komite slaytı",
   "stem": "A. thyroidea superior'un dallarından biri hangisidir?",
   "o": [
+   "A. laryngea superior",
    "A. profunda linguae",
    "A. palatina ascendens",
-   "A. laryngea superior",
-   "A. tympanica anterior",
-   "A. laryngea inferior"
+   "A. laryngea inferior",
+   "A. tympanica anterior"
   ],
   "why": "A. laryngea superior",
   "kod": "Thyroidea sup. dalı: **a. laryngea superior**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu dal a. lingualis'in dalıdır.",
-   "B": "Bu dal a. facialis'in dalıdır.",
-   "D": "Bu dal a. maxillaris'in dalıdır.",
-   "E": "Slaytta bu dal sayılmaz."
+   "B": "Bu dal a. lingualis'in dalıdır.",
+   "C": "Bu dal a. facialis'in dalıdır.",
+   "D": "Slaytta bu dal sayılmaz.",
+   "E": "Bu dal a. maxillaris'in dalıdır."
   }
  },
  {
@@ -2600,22 +2438,22 @@
   "src": "Komite slaytı",
   "stem": "A. thyroidea superior'un dalları arasında hangisi vardır?",
   "o": [
-   "R. cricothyroideus",
-   "Rr. dorsales linguae",
-   "R. mastoideus",
    "Rr. pterygoidei",
-   "R. tonsillaris"
+   "R. tonsillaris",
+   "R. mastoideus",
+   "Rr. dorsales linguae",
+   "R. cricothyroideus"
   ],
   "why": "R. cricothyroideus",
   "kod": "Thyroidea sup.: infrahyoid, SCM, laringeal, **krikotiroid**, glandüler dallar.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dallar a. lingualis'e aittir.",
+   "A": "Bu dallar a. maxillaris'e aittir.",
+   "B": "Bu dal a. facialis'e aittir.",
    "C": "Bu dal a. occipitalis'e aittir.",
-   "D": "Bu dallar a. maxillaris'e aittir.",
-   "E": "Bu dal a. facialis'e aittir."
+   "D": "Bu dallar a. lingualis'e aittir."
   }
  },
  {
@@ -2627,22 +2465,22 @@
   "src": "Komite slaytı",
   "stem": "A. lingualis a. carotis externa'dan hangi iki dal arasında ayrılır?",
   "o": [
-   "A. facialis ile a. occipitalis arasında",
-   "A. maxillaris ile a. temporalis superficialis arasında",
    "A. occipitalis ile a. auricularis posterior arasında",
    "A. thyroidea superior ile a. facialis arasında",
-   "A. pharyngea ascendens ile a. thyroidea superior arasında"
+   "A. facialis ile a. occipitalis arasında",
+   "A. pharyngea ascendens ile a. thyroidea superior arasında",
+   "A. maxillaris ile a. temporalis superficialis arasında"
   ],
   "why": "a. thyroidea superior ile a. facialis arasında ayrılır",
   "kod": "Lingualis: **thyroidea sup. ile facialis arası**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu aralıkta lingualis ayrılmaz.",
-   "B": "Burası uç dalların ayrım yeridir.",
-   "C": "Burada occipital bölge dalları çıkar.",
-   "E": "Slaytta bu sıra verilmez."
+   "A": "Burada occipital bölge dalları çıkar.",
+   "C": "Bu aralıkta lingualis ayrılmaz.",
+   "D": "Slaytta bu sıra verilmez.",
+   "E": "Burası uç dalların ayrım yeridir."
   }
  },
  {
@@ -2654,22 +2492,22 @@
   "src": "Komite slaytı",
   "stem": "A. lingualis hangi kasların derininden geçer?",
   "o": [
-   "M. masseter ve m. temporalis",
-   "M. sternohyoideus ve m. omohyoideus",
-   "M. longus colli ve m. longus capitis",
    "M. platysma ve m. sternocleidomastoideus",
-   "M. digastricus venter posterior ve m. stylohyoideus"
+   "M. longus colli ve m. longus capitis",
+   "M. sternohyoideus ve m. omohyoideus",
+   "M. digastricus ve m. stylohyoideus",
+   "M. masseter ve m. temporalis"
   ],
   "why": "m. / stylohyoideus’un derininden geçerek",
   "kod": "Lingualis: **digastrik arka karın + stilohyoid** derininden.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bunlar çiğneme kaslarıdır.",
-   "B": "Bunlar infrahyoid ön tabakadır.",
-   "C": "Bunlar prevertebral kaslardır.",
-   "D": "Bunlar yüzeyel boyun kaslarıdır."
+   "A": "Bunlar yüzeyel boyun kaslarıdır.",
+   "B": "Bunlar prevertebral kaslardır.",
+   "C": "Bunlar infrahyoid ön tabakadır.",
+   "E": "Bunlar çiğneme kaslarıdır."
   }
  },
  {
@@ -2682,21 +2520,21 @@
   "stem": "A. lingualis hangi kasın derininde yatay ilerler?",
   "o": [
    "M. genioglossus",
-   "M. hyoglossus",
    "M. mylohyoideus",
-   "M. digastricus venter anterior",
-   "M. styloglossus"
+   "M. hyoglossus",
+   "M. styloglossus",
+   "M. digastricus venter anterior"
   ],
   "why": "m. hyoglossus’un / derininde horizontal olarak ilerler",
   "kod": "Lingualis: **hyoglossus** derininde yatay.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Slaytta bu kas belirtilmez.",
-   "C": "Bu kas ağız tabanındadır.",
-   "D": "Seyirde arka karın belirtilir.",
-   "E": "Bu kas seyirde adı geçmez."
+   "B": "Bu kas ağız tabanındadır.",
+   "D": "Bu kas seyirde adı geçmez.",
+   "E": "Seyirde arka karın belirtilir."
   }
  },
  {
@@ -2708,22 +2546,22 @@
   "src": "Komite slaytı",
   "stem": "A. lingualis'in dallarından biri hangisidir?",
   "o": [
-   "A. angularis",
-   "A. buccalis",
-   "A. labialis inferior",
+   "A. profunda linguae",
    "A. infraorbitalis",
-   "A. profunda linguae"
+   "A. angularis",
+   "A. labialis inferior",
+   "A. buccalis"
   ],
   "why": "4-A. profunda linguae",
   "kod": "Lingualis: suprahyoid, sublingual, dorsal dallar, **profunda linguae**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu dal da facialis'in uç dalıdır.",
-   "B": "Bu dal maxillaris pterygoid bölümündendir.",
-   "C": "Bu dal a. facialis'e aittir.",
-   "D": "Bu dal pterygopalatin bölümdendir."
+   "B": "Bu dal pterygopalatin bölümdendir.",
+   "C": "Bu dal da facialis'in uç dalıdır.",
+   "D": "Bu dal a. facialis'e aittir.",
+   "E": "Bu dal maxillaris pterygoid bölümündendir."
   }
  },
  {
@@ -2735,22 +2573,22 @@
   "src": "Komite slaytı",
   "stem": "A. facialis a. carotis externa'dan nerede ayrılır?",
   "o": [
-   "Processus mastoideus ucunda",
-   "Fossa retromandibularis'te",
    "Fossa pterygopalatina'da",
+   "Os hyoideum cornu majus hizasında",
    "Trigonum caroticum'da",
-   "Os hyoideum cornu majus hizasında"
+   "Processus mastoideus ucunda",
+   "Fossa retromandibularis'te"
   ],
   "why": "Arteria Facialis: Trigonum caroticum’da ayrılır",
   "kod": "Facialis: **trigonum caroticum**'da ayrılır.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Burası auricularis posterior hizasıdır.",
-   "B": "Burada ECA uç dallarına ayrılır.",
-   "C": "Burası maxillaris bölümüdür.",
-   "E": "Bu hiza lingualis ile ilgilidir."
+   "A": "Burası maxillaris bölümüdür.",
+   "B": "Bu hiza lingualis ile ilgilidir.",
+   "D": "Burası auricularis posterior hizasıdır.",
+   "E": "Burada ECA uç dallarına ayrılır."
   }
  },
  {
@@ -2763,9 +2601,9 @@
   "stem": "A. facialis'in boyun dallarından biri hangisidir?",
   "o": [
    "R. tonsillaris",
-   "A. alveolaris inferior",
    "A. temporalis media",
    "A. labialis superior",
+   "A. alveolaris inferior",
    "A. angularis"
   ],
   "why": "2-R. tonsillaris",
@@ -2774,9 +2612,9 @@
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
   "a": "A",
   "x": {
-   "B": "Bu dal maxillaris'e aittir.",
-   "C": "Bu dal temporalis superficialis'e aittir.",
-   "D": "Bu dal yüz bölümündendir.",
+   "B": "Bu dal temporalis superficialis'e aittir.",
+   "C": "Bu dal yüz bölümündendir.",
+   "D": "Bu dal maxillaris'e aittir.",
    "E": "Bu dal yüzdeki uç daldır."
   }
  },
@@ -2789,22 +2627,22 @@
   "src": "Komite slaytı",
   "stem": "A. facialis'in hangi dalı a. ophtalmica ile anastomoz yapar?",
   "o": [
-   "A. palatina ascendens",
-   "A. labialis inferior",
-   "A. angularis",
    "A. submentalis",
-   "R. glandularis"
+   "A. palatina ascendens",
+   "R. glandularis",
+   "A. angularis",
+   "A. labialis inferior"
   ],
   "why": "7-A. angularis: A. ophtalmica / ile anastomozu var",
   "kod": "**A. angularis** ↔ a. ophtalmica.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu dal damağa çıkar.",
-   "B": "Bu dal alt dudağı besler.",
-   "D": "Bu dal boyun bölümünde seyreder.",
-   "E": "Bu dal bezlere gider."
+   "A": "Bu dal boyun bölümünde seyreder.",
+   "B": "Bu dal damağa çıkar.",
+   "C": "Bu dal bezlere gider.",
+   "E": "Bu dal alt dudağı besler."
   }
  },
  {
@@ -2817,21 +2655,21 @@
   "stem": "Alt ve üst dudak arterleri birleşerek hangi yapıyı oluşturur?",
   "o": [
    "Plexus cardiacus",
-   "Circulus arteriosus labiorum",
-   "Arcus palmaris superficialis",
    "Circulus arteriosus cerebri",
-   "Sinus caroticus"
+   "Sinus caroticus",
+   "Arcus palmaris superficialis",
+   "Circulus arteriosus labiorum"
   ],
   "why": "Circulus / arteriosus labiorum",
   "kod": "Dudak arterleri → **circulus arteriosus labiorum**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bu ağ kalp çevresindedir.",
-   "C": "Bu kavis el ayasındadır.",
-   "D": "Bu halka kafa tabanındadır.",
-   "E": "Bu yapı karotis genişlemesidir."
+   "B": "Bu halka kafa tabanındadır.",
+   "C": "Bu yapı karotis genişlemesidir.",
+   "D": "Bu kavis el ayasındadır."
   }
  },
  {
@@ -2843,21 +2681,21 @@
   "src": "Komite slaytı",
   "stem": "A. facialis'in boyundaki anastomozlarından biri hangisiyledir?",
   "o": [
-   "A. mentalis ile",
-   "A. dorsalis nasi ile",
    "A. infraorbitalis ile",
    "A. pharyngea ascendens ile",
+   "A. mentalis ile",
+   "A. dorsalis nasi ile",
    "A. transversa faciei ile"
   ],
   "why": "A. sublingualis ile, A. pharyngea / ascendens",
   "kod": "Boyunda: sublingual, **faringeal asendens**, palatina descendens.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu da yüz bölgesi anastomozudur.",
-   "B": "Bu da yüzdeki anastomozlardandır.",
-   "C": "Bu anastomoz yüzde sayılır.",
+   "A": "Bu anastomoz yüzde sayılır.",
+   "C": "Bu da yüz bölgesi anastomozudur.",
+   "D": "Bu da yüzdeki anastomozlardandır.",
    "E": "Bu da yüz anastomozudur."
   }
  },
@@ -2870,22 +2708,22 @@
   "src": "Komite slaytı",
   "stem": "A. occipitalis hangi oluktan geçerek ilerler?",
   "o": [
-   "Foramen spinosum'dan",
-   "Sulcus arteriae occipitalis'ten",
-   "Canalis opticus'tan",
-   "Canalis caroticus'tan",
-   "Foramen stylomastoideum'dan"
+   "Foramen spinosum'un içinden",
+   "Canalis opticus'un içinden",
+   "Canalis caroticus'un içinden",
+   "Foramen stylomastoideum'dan",
+   "Sulcus arteriae occipitalis'ten"
   ],
   "why": "sulcus / arteriae occipitalis’den",
   "kod": "Occipitalis: **sulcus a. occipitalis**'ten kafa derisi arkasına.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Buradan a. meningea media geçer.",
-   "C": "Buradan a. ophtalmica geçer.",
-   "D": "Buradan a. carotis interna geçer.",
-   "E": "Buradan a. stylomastoidea geçer."
+   "B": "Buradan a. ophtalmica geçer.",
+   "C": "Buradan a. carotis interna geçer.",
+   "D": "Buradan a. stylomastoidea geçer."
   }
  },
  {
@@ -2897,21 +2735,21 @@
   "src": "Komite slaytı",
   "stem": "A. occipitalis'in dallarından biri hangisidir?",
   "o": [
+   "A. submentalis",
    "R. cricothyroideus",
    "A. sublingualis",
    "R. mastoideus",
-   "A. submentalis",
    "A. masseterica"
   ],
   "why": "1-R. mastoideus;",
   "kod": "Occipitalis: **mastoid**, auriküler, SCM, oksipital, descendens dalları.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu dal thyroidea superior'a aittir.",
-   "B": "Bu dal lingualis'e aittir.",
-   "D": "Bu dal facialis'e aittir.",
+   "A": "Bu dal facialis'e aittir.",
+   "B": "Bu dal thyroidea superior'a aittir.",
+   "C": "Bu dal lingualis'e aittir.",
    "E": "Bu dal maxillaris pterygoid bölümündendir."
   }
  },
@@ -2924,22 +2762,22 @@
   "src": "Komite slaytı",
   "stem": "A. auricularis posterior nereden çıkar?",
   "o": [
-   "Cartilago thyroidea üst kenarında ön yüzden",
-   "Os hyoideum hizasında ön yüzden",
-   "Angulus mandibulae altında iç yüzden",
-   "Fossa retromandibularis'te medial yüzden",
-   "Processus mastoideus tepesi hizasında ECA'nın arka yüzünden"
+   "Proc. mastoideus hizasında arka yüzden",
+   "Angulus mandibulae hizasında iç yüzden",
+   "Os hyoideum cornu majus hizasında ön yüzden",
+   "Cartilago thyroidea hizasında ön yüzden",
+   "Fossa retromandibularis içinde medial yüzden"
   ],
   "why": "proc. mastoideus’un tepesi / hizasında a. carotis / externa’nın arka yüzünden",
   "kod": "Auricularis post.: **mastoid tepesi** hizası, arka yüz.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Burada thyroidea superior çıkar.",
-   "B": "Bu hiza lingualis içindir.",
-   "C": "Slaytta böyle bir çıkış verilmez.",
-   "D": "Burada uç dallar ayrılır."
+   "B": "Slaytta böyle bir çıkış verilmez.",
+   "C": "Bu hiza lingualis içindir.",
+   "D": "Burada thyroidea superior çıkar.",
+   "E": "Burada uç dallar ayrılır."
   }
  },
  {
@@ -2951,22 +2789,22 @@
   "src": "Komite slaytı",
   "stem": "A. auricularis posterior'un dallarından biri hangisidir?",
   "o": [
-   "A. stylomastoidea",
+   "A. palatina descendens",
    "A. laryngea superior",
-   "A. temporalis profunda anterior",
+   "A. stylomastoidea",
    "A. meningea media",
-   "A. palatina descendens"
+   "A. temporalis profunda anterior"
   ],
   "why": "1-A. stylomastoidea",
   "kod": "Auricularis post.: **stylomastoidea**, auriküler, oksipital dal.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Bu dal pterygopalatin bölümdendir.",
    "B": "Bu dal thyroidea superior'a aittir.",
-   "C": "Bu dal pterygoid bölümdendir.",
    "D": "Bu dal maxillaris mandibular bölümündendir.",
-   "E": "Bu dal pterygopalatin bölümdendir."
+   "E": "Bu dal pterygoid bölümdendir."
   }
  },
  {
@@ -2978,20 +2816,20 @@
   "src": "Komite slaytı",
   "stem": "A. maxillaris'in ikinci bölümü hangi kasa komşudur?",
   "o": [
-   "M. pterygoideus lateralis",
-   "M. digastricus",
    "M. buccinator",
-   "M. masseter",
+   "M. pterygoideus lateralis",
+   "M. digastricus venter posterior",
+   "M. masseterin derin parçası",
    "M. temporalis"
   ],
   "why": "2.bölüm: M.pterygoideus lateralis’e komşu olan bölüm pterygoid bölüm",
   "kod": "Maxillaris 2. bölüm: **pterygoideus lateralis** komşuluğu.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu kas lingualis seyriyle ilgilidir.",
-   "C": "Bu kasa a. buccalis gider.",
+   "A": "Bu kasa a. buccalis gider.",
+   "C": "Bu kas lingualis seyriyle ilgilidir.",
    "D": "Bu kasa a. masseterica gider.",
    "E": "Bu kası temporal derin dallar besler."
   }
@@ -3005,11 +2843,11 @@
   "src": "Komite slaytı",
   "stem": "A. maxillaris'in üçüncü bölümü nerede bulunur?",
   "o": [
-   "Sulcus arteriae occipitalis'te",
-   "Trigonum caroticum'da",
    "Canalis caroticus'ta",
+   "Sulcus arteriae occipitalis'te",
+   "Fossa retromandibularis'te",
    "Fossa pterygopalatina'da",
-   "Fossa retromandibularis'te"
+   "Trigonum caroticum'da"
   ],
   "why": "3.bölüm: Fossa pterygopalatina’da",
   "kod": "Maxillaris 3. bölüm: **fossa pterygopalatina**.",
@@ -3017,10 +2855,10 @@
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
   "a": "D",
   "x": {
-   "A": "Burada occipitalis geçer.",
-   "B": "Burada facialis ayrılır.",
-   "C": "Burada ICA seyreder.",
-   "E": "Burada ECA ikiye ayrılır."
+   "A": "Burada ICA seyreder.",
+   "B": "Burada occipitalis geçer.",
+   "C": "Burada ECA ikiye ayrılır.",
+   "E": "Burada facialis ayrılır."
   }
  },
  {
@@ -3033,48 +2871,21 @@
   "stem": "A. maxillaris'in mandibular bölüm dallarından biri hangisidir?",
   "o": [
    "A. sphenopalatina",
-   "A. transversa faciei",
+   "A. meningea media",
    "A. infraorbitalis",
    "A. buccalis",
-   "A. meningea media"
+   "A. transversa faciei"
   ],
   "why": "4-A. meningea media",
   "kod": "Mandibular bölüm: auricularis profunda, timpanik, **alveolaris inf., meningea media**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "E",
-  "x": {
-   "A": "Bu dal pterygopalatin bölümdendir.",
-   "B": "Bu dal temporalis superficialis'e aittir.",
-   "C": "Bu dal da pterygopalatin bölümdendir.",
-   "D": "Bu dal pterygoid bölümdendir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 56,
-  "hl": "1-A. temporalis profunda / anterior ve posterior:",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. maxillaris'in pterygoid bölüm dallarından biri hangisidir?",
-  "o": [
-   "A. palatina descendens",
-   "A. temporalis profunda anterior ve posterior",
-   "A. alveolaris inferior",
-   "A. tympanica anterior",
-   "A. stylomastoidea"
-  ],
-  "why": "1-A. temporalis profunda / anterior ve posterior:",
-  "kod": "Pterygoid bölüm: derin temporal, pterygoid, **masseterik, bukkal**.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
   "a": "B",
   "x": {
-   "A": "Palatina descendens pterygopalatin bölüm dalıdır.",
-   "C": "Bu dal mandibular bölümdendir.",
-   "D": "Timpanik dal mandibular bölümde sayılır.",
-   "E": "Bu dal auricularis posterior'a aittir."
+   "A": "Bu dal pterygopalatin bölümdendir.",
+   "C": "Bu dal da pterygopalatin bölümdendir.",
+   "D": "Bu dal pterygoid bölümdendir.",
+   "E": "Bu dal temporalis superficialis'e aittir."
   }
  },
  {
@@ -3087,10 +2898,10 @@
   "stem": "A. maxillaris'in pterygopalatin bölüm dallarından biri hangisidir?",
   "o": [
    "A. alveolaris inferior",
-   "A. temporalis media",
+   "A. masseterica",
    "A. alveolaris superior posterior",
-   "A. auricularis profunda",
-   "A. masseterica"
+   "A. temporalis media",
+   "A. auricularis profunda"
   ],
   "why": "1-A. alveolaris superior / posterior",
   "kod": "Pterygopalatin: **alveolaris sup. post.**, infraorbital, palatina desc., sfenopalatin.",
@@ -3099,36 +2910,9 @@
   "a": "C",
   "x": {
    "A": "Bu dal mandibular bölümdendir.",
-   "B": "Bu dal temporalis superficialis'e aittir.",
-   "D": "Derin auriküler dal mandibular bölümdendir.",
-   "E": "Masseterik dal pterygoid bölümden ayrılır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 59,
-  "hl": "Gl. parotidea içinde ve / collum mandibulae / seviyesinde başlayan bu / arter",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. temporalis superficialis nerede başlar?",
-  "o": [
-   "Canalis caroticus girişinde",
-   "Gl. parotidea içinde, collum mandibulae seviyesinde",
-   "Trigonum caroticum içinde",
-   "Fossa pterygopalatina içinde",
-   "Foramen stylomastoideum'da"
-  ],
-  "why": "Gl. parotidea içinde ve / collum mandibulae / seviyesinde başlayan bu / arter",
-  "kod": "Temporalis sup.: parotis içinde, **collum mandibulae** hizası.",
-  "bolum": "Carotis externa dalları",
-  "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "B",
-  "x": {
-   "A": "Buradan ICA geçer.",
-   "C": "Burada facialis ayrılır.",
-   "D": "Burası maxillaris'in bölümüdür.",
-   "E": "Buradan stylomastoid dal çıkar."
+   "B": "Masseterik dal pterygoid bölümden ayrılır.",
+   "D": "Bu dal temporalis superficialis'e aittir.",
+   "E": "Derin auriküler dal mandibular bölümdendir."
   }
  },
  {
@@ -3140,22 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "A. temporalis superficialis'in iki uç dalı hangisidir?",
   "o": [
-   "R. frontalis ve r. parietalis",
+   "R. mastoideus ve r. auricularis",
+   "A. angularis ve a. labialis superior",
    "A. supraorbitalis ve a. supratrochlearis",
    "A. transversa faciei ve a. buccalis",
-   "R. mastoideus ve r. auricularis",
-   "A. angularis ve a. labialis superior"
+   "R. frontalis ve r. parietalis"
   ],
   "why": "r. frontalis ve r. / parietalis olmak üzere 2 / uç dalına",
   "kod": "Temporalis sup. uçları: **frontal + parietal**.",
   "bolum": "Carotis externa dalları",
   "akilda": "ECA 8 dal|Thyroidea sup · Pharyngea ascendens · Lingualis · Facialis · Occipitalis · Auricularis post · Temporalis sup · Maxillaris",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Slaytta bu dallar verilmez.",
-   "C": "Bukkal dal maxillaris'e aittir.",
-   "D": "Bunlar occipitalis dallarıdır.",
-   "E": "Bunlar facialis dallarıdır."
+   "A": "Bunlar occipitalis dallarıdır.",
+   "B": "Bunlar facialis dallarıdır.",
+   "C": "Slaytta bu dallar verilmez.",
+   "D": "Bukkal dal maxillaris'e aittir."
   }
  },
  {
@@ -3167,22 +2951,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortae manubrium ortasına çıktıktan sonra hangi yöne döner?",
   "o": [
-   "Sola ve öne doğru",
-   "Doğrudan aşağı doğru",
    "Sola ve arkaya doğru",
    "Sağa ve arkaya doğru",
-   "Sağa ve öne doğru"
+   "Doğrudan aşağı doğru",
+   "Sağa ve öne doğru",
+   "Sola ve öne doğru"
   ],
   "why": "sola ve arkaya doğru yön / değiştirir",
   "kod": "Ascendens tepesi: **sola + arkaya** döner.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Slaytta arkaya dönüş belirtilir.",
-   "B": "Aşağı iniş descendens bölümündedir.",
-   "D": "Bu yön truncus brachiocephalicus seyridir.",
-   "E": "Bu yön ascendens'in ilk seyridir."
+   "B": "Bu yön truncus brachiocephalicus seyridir.",
+   "C": "Aşağı iniş descendens bölümündedir.",
+   "D": "Bu yön ascendens'in ilk seyridir.",
+   "E": "Slaytta arkaya dönüş belirtilir."
   }
  },
  {
@@ -3194,22 +2978,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica göğüs boşluğunda nerede iner?",
   "o": [
-   "Perikard kesesi içinde",
+   "Arka duvarda ve sol tarafta",
    "Mediastinum anterius'ta",
    "Cavitas pleuralis içinde",
    "Ön duvarda ve sağ tarafta",
-   "Arka duvarda ve sol tarafta"
+   "Perikard kesesi içinde"
   ],
   "why": "Göğüs boşluğunun arka duvarında ve sol / tarafta aşağı doğru iner",
   "kod": "Aorta thoracica: **arka duvar, sol taraf**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Perikard içinde ascendens bulunur.",
    "B": "Burada timus artıkları bulunur.",
    "C": "Damar plevra boşluğunda seyretmez.",
-   "D": "Slaytta arka-sol konum verilir."
+   "D": "Slaytta arka-sol konum verilir.",
+   "E": "Perikard içinde ascendens bulunur."
   }
  },
  {
@@ -3221,11 +3005,11 @@
   "src": "Komite slaytı",
   "stem": "A. iliaca communis hangi iki dala ayrılır?",
   "o": [
-   "A. mesenterica inferior ve a. iliaca interna",
-   "A. femoralis ve a. poplitea",
+   "A. sacralis mediana ve a. iliaca externa",
    "A. iliaca externa ve a. femoralis",
+   "A. mesenterica inferior ve a. iliaca interna",
    "A. iliaca externa ve a. iliaca interna",
-   "A. sacralis mediana ve a. iliaca externa"
+   "A. femoralis ve a. poplitea"
   ],
   "why": "a.iliaca communis’lerde / a.iliaca externa ve a.iliaca interna",
   "kod": "İliaca communis → **externa + interna**.",
@@ -3233,10 +3017,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "D",
   "x": {
-   "A": "Mezenterik dal aortadan çıkar.",
-   "B": "Bunlar daha distal damarlardır.",
-   "C": "Femoralis externa'nın devamıdır.",
-   "E": "Slaytta bu ayrım verilmez."
+   "A": "Slaytta bu ayrım verilmez.",
+   "B": "Femoralis externa'nın devamıdır.",
+   "C": "Mezenterik dal aortadan çıkar.",
+   "E": "Bunlar daha distal damarlardır."
   }
  },
  {
@@ -3248,22 +3032,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortae perikard kesesi içinde hangi damarla birliktedir?",
   "o": [
-   "V. cava superior",
    "Aorta thoracica",
+   "V. azygos",
    "Ductus thoracicus",
-   "Truncus pulmonalis",
-   "V. azygos"
+   "V. cava superior",
+   "Truncus pulmonalis"
   ],
   "why": "Pericardium kesesi / içerisinde truncus pulmanalis ile birlikte",
   "kod": "Perikard içinde: aorta + **truncus pulmonalis**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "VCS sağ-arkada komşudur.",
-   "B": "Bu bölüm göğüs arka duvarındadır.",
+   "A": "Bu bölüm göğüs arka duvarındadır.",
+   "B": "Bu ven arka mediastinumdadır.",
    "C": "Bu kanal arcus'un sağındadır.",
-   "E": "Bu ven arka mediastinumdadır."
+   "D": "VCS sağ-arkada komşudur."
   }
  },
  {
@@ -3275,22 +3059,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortanın başlangıç deliğinin adı nedir?",
   "o": [
-   "Ostium venae cavae",
    "Ostium atrioventriculare",
+   "Ostium aortae",
+   "Ostium venae cavae",
    "Hiatus aorticus",
-   "Sinus caroticus",
-   "Ostium aortae"
+   "Sinus caroticus"
   ],
   "why": "Başlangıç deliğine ostium aorta / denilir",
   "kod": "Başlangıç deliği: **ostium aortae**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bu delik sağ atriyuma aittir.",
-   "B": "Bu delik kapak ağzıdır.",
-   "C": "Bu diyaframdaki geçittir.",
-   "D": "Bu karotisteki genişlemedir."
+   "A": "Bu delik kapak ağzıdır.",
+   "C": "Bu delik sağ atriyuma aittir.",
+   "D": "Bu diyaframdaki geçittir.",
+   "E": "Bu karotisteki genişlemedir."
   }
  },
  {
@@ -3302,49 +3086,22 @@
   "src": "Komite slaytı",
   "stem": "Pars ascendens aortanın üst bölümünde hangi yapılar komşudur?",
   "o": [
-   "Sternum, sağ plevra ve sağ akciğerin ön kenarı",
-   "Oesophagus ve trachea",
+   "Sol atrium ve a. pulmonalis dextra",
    "V. azygos ve ductus thoracicus",
-   "Sağ atrium ve sinus coronarius",
-   "Sol atrium ve a. pulmonalis dextra"
+   "Sternum ve sağ plevra",
+   "Oesophagus ve trachea",
+   "Sağ atrium ve sinus coronarius"
   ],
   "why": "üst bölümünde sternum, sağ plevra",
   "kod": "Ascendens üstü: sternum, **sağ plevra**, timus artıkları.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Bunlar arcus komşusudur.",
-   "C": "Bunlar arka mediastinum yapılarıdır.",
-   "D": "Sağ atrium ön komşuluktur.",
-   "E": "Bunlar arka yüz komşusudur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 15,
-  "hl": "Arcus aortae’nın tümü / mediastinum superius’ta",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Arcus aortae hangi mediastinum bölümünde yer alır?",
-  "o": [
-   "Mediastinum anterius",
-   "Mediastinum posterius",
-   "Mediastinum superius",
-   "Cavitas pleuralis",
-   "Mediastinum medium"
-  ],
-  "why": "Arcus aortae’nın tümü / mediastinum superius’ta",
-  "kod": "Arcus tamamı: **mediastinum superius**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "C",
   "x": {
-   "A": "Burada timus artıkları bulunur.",
-   "B": "Burada aorta thoracica uzanır.",
-   "D": "Burası akciğer boşluğudur.",
-   "E": "Burada perikard ve kalp bulunur."
+   "A": "Bunlar arka yüz komşusudur.",
+   "B": "Bunlar arka mediastinum yapılarıdır.",
+   "D": "Bunlar arcus komşusudur.",
+   "E": "Sağ atrium ön komşuluktur."
   }
  },
  {
@@ -3358,9 +3115,9 @@
   "o": [
    "7. göğüs omuru gövdesinin solunda",
    "4. göğüs omuru gövdesinin solunda",
-   "2. göğüs omuru gövdesinin sağında",
    "12. göğüs omuru hizasında",
-   "1. göğüs omuru gövdesinin sağında"
+   "1. göğüs omuru gövdesinin sağında",
+   "2. göğüs omuru gövdesinin sağında"
   ],
   "why": "4.göğüs omurunun gövdesinin / sol tarafında aşağı doğru pars / thoracica aortae",
   "kod": "Arcus → T4 solunda **aorta thoracica**.",
@@ -3369,9 +3126,9 @@
   "a": "B",
   "x": {
    "A": "Slaytta bu hiza verilmez.",
-   "C": "Slaytta böyle bir devam yeri yoktur.",
-   "D": "Burası hiatus aorticus seviyesidir.",
-   "E": "Burası apertura superior sınırıdır."
+   "C": "Burası hiatus aorticus seviyesidir.",
+   "D": "Burası apertura superior sınırıdır.",
+   "E": "Slaytta böyle bir devam yeri yoktur."
   }
  },
  {
@@ -3383,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada a. subclavia ile ilişkili tiroid dalı hangisidir?",
   "o": [
-   "A. thyroidea ima",
-   "A. laryngea superior",
-   "A. facialis",
    "A. thyroidea inferior",
-   "A. thyroidea superior"
+   "A. facialis",
+   "A. thyroidea ima",
+   "A. thyroidea superior",
+   "A. laryngea superior"
   ],
   "why": "A. thyroidea inferior",
   "kod": "Şema: **a. thyroidea inferior** (subklavian kökenli).",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu dal truncus brachiocephalicus'tan çıkabilir.",
-   "B": "Bu dal thyroidea superior'a aittir.",
-   "C": "Bu dal yüze gider.",
-   "E": "Bu dal a. carotis externa'dandır."
+   "B": "Bu dal yüze gider.",
+   "C": "Bu dal truncus brachiocephalicus'tan çıkabilir.",
+   "D": "Bu dal a. carotis externa'dandır.",
+   "E": "Bu dal thyroidea superior'a aittir."
   }
  },
  {
@@ -3410,22 +3167,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada a. subclavia'dan çıkan truncus hangisidir?",
   "o": [
-   "Ductus thoracicus",
-   "Truncus coeliacus",
    "Truncus pulmonalis",
-   "Truncus brachiocephalicus",
-   "Truncus thyrocervicalis"
+   "Truncus coeliacus",
+   "Truncus thyrocervicalis",
+   "Ductus thoracicus",
+   "Truncus brachiocephalicus"
   ],
   "why": "Truncus / thyrocervicalis",
   "kod": "Subklavian dalı: **truncus thyrocervicalis**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu bir lenf kanalıdır.",
+   "A": "Bu damar sağ ventrikülden çıkar.",
    "B": "Bu dal aorta abdominalis'ten çıkar.",
-   "C": "Bu damar sağ ventrikülden çıkar.",
-   "D": "Bu arcus aortanın ilk dalıdır."
+   "D": "Bu bir lenf kanalıdır.",
+   "E": "Bu arcus aortanın ilk dalıdır."
   }
  },
  {
@@ -3437,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada göğüs ön duvarına giden subklavian dalı hangisidir?",
   "o": [
-   "A. vertebralis",
    "A. intercostalis suprema",
-   "A. thoracica interna",
+   "A. gastrica sinistra",
    "A. phrenica inferior sinistra",
-   "A. gastrica sinistra"
+   "A. vertebralis",
+   "A. thoracica interna"
   ],
   "why": "A. thoracica interna",
   "kod": "Şema: **a. thoracica interna**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu dal beyne gider.",
-   "B": "Bu dal truncus costocervicalis'tendir.",
-   "D": "Bu dal aorta abdominalis'tendir.",
-   "E": "Bu dal truncus coeliacus'tandır."
+   "A": "Bu dal truncus costocervicalis'tendir.",
+   "B": "Bu dal truncus coeliacus'tandır.",
+   "C": "Bu dal aorta abdominalis'tendir.",
+   "D": "Bu dal beyne gider."
   }
  },
  {
@@ -3465,20 +3222,20 @@
   "stem": "Aorta thoracica'dan çıkan segmental dallar hangisidir?",
   "o": [
    "Aa. renales",
-   "Aa. intercostales",
    "Aa. coronariae",
    "Aa. iliacae communes",
+   "Aa. intercostales",
    "Aa. cerebri"
   ],
   "why": "Aa.intercostales Rr. esophageales",
   "kod": "Aorta thoracica: **interkostal dallar**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Bunlar aorta abdominalis dallarıdır.",
-   "C": "Bunlar ascendens aortadan çıkar.",
-   "D": "Bunlar bifurkasyon dallarıdır.",
+   "B": "Bunlar ascendens aortadan çıkar.",
+   "C": "Bunlar bifurkasyon dallarıdır.",
    "E": "Bunlar kafa içi damarlardır."
   }
  },
@@ -3491,22 +3248,22 @@
   "src": "Komite slaytı",
   "stem": "Şemada aorta abdominalis'in mide ve karaciğere giden dallarını veren gövdesi hangisidir?",
   "o": [
-   "Truncus coeliacus",
-   "Truncus brachiocephalicus",
-   "Truncus pulmonalis",
+   "Truncus thyrocervicalis",
    "Truncus costocervicalis",
-   "Truncus thyrocervicalis"
+   "Truncus brachiocephalicus",
+   "Truncus coeliacus",
+   "Truncus pulmonalis"
   ],
   "why": "Truncus coeliacus",
   "kod": "Abdominal: **truncus coeliacus** → gastrica sinistra, hepatica communis.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu gövde arcus aortadan çıkar.",
-   "C": "Bu damar akciğere gider.",
-   "D": "Bu gövde de subklavian dalıdır.",
-   "E": "Bu gövde boyun kökündedir."
+   "A": "Bu gövde boyun kökündedir.",
+   "B": "Bu gövde de subklavian dalıdır.",
+   "C": "Bu gövde arcus aortadan çıkar.",
+   "E": "Bu damar akciğere gider."
   }
  },
  {
@@ -3518,22 +3275,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortanın aşağısında hangi bronş bulunur?",
   "o": [
-   "Bronchus lobaris superior dexter",
+   "Bronchus principalis dexter",
    "Trachea bifurkasyonunun sağ yarısı",
-   "Bronchus principalis sinister",
+   "Bronchus lobaris superior dexter",
    "Bronchiolus terminalis",
-   "Bronchus principalis dexter"
+   "Bronchus principalis sinister"
   ],
   "why": "bronchus principalis sinister (sol / ana bronş)",
   "kod": "Arcus altı: **sol ana bronş**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu dal daha periferiktir.",
+   "A": "Sağ ana bronş bu komşulukta sayılmaz.",
    "B": "Slaytta sol ana bronş verilir.",
-   "D": "Bu yapı akciğer içindedir.",
-   "E": "Sağ ana bronş bu komşulukta sayılmaz."
+   "C": "Bu dal daha periferiktir.",
+   "D": "Bu yapı akciğer içindedir."
   }
  },
  {
@@ -3545,49 +3302,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus ile manubrium arasında hangi kaslar bulunur?",
   "o": [
-   "M. scalenus anterior ve m. omohyoideus",
    "M. sternohyoideus ve m. sternothyroideus",
    "M. pectoralis major ve m. sternalis",
-   "M. longus colli ve m. longus capitis",
-   "M. digastricus ve m. stylohyoideus"
+   "M. digastricus ve m. stylohyoideus",
+   "M. scalenus anterior ve m. omohyoideus",
+   "M. longus colli ve m. longus capitis"
   ],
   "why": "aralaraında m.sternohyoideus, / m.sternothroideus",
   "kod": "TB önü: manubrium, **sternohyoid + sternotiroid**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu komşuluk verilmez.",
-   "C": "Bunlar göğüs ön duvarı tabakasındadır.",
-   "D": "Bunlar arterin arkasındadır.",
-   "E": "Bunlar yukarıdaki üçgenlerdedir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 25,
-  "hl": "aralarına trachea girer",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Truncus brachiocephalicus ile sol a. carotis communis arasına yukarıda hangi yapı girer?",
-  "o": [
-   "Gl. thyroidea",
-   "Ductus thoracicus",
-   "Thymus",
-   "Oesophagus",
-   "Trachea"
-  ],
-  "why": "aralarına trachea girer",
-  "kod": "TB ile sol CCA arasına **trakea** girer.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Tiroid yukarıda karotisler arasına girer.",
-   "B": "Bu kanal solda ve arkadadır.",
-   "C": "Timus artıkları önde bulunur.",
-   "D": "Özofagus daha arkada kalır."
+   "B": "Bunlar göğüs ön duvarı tabakasındadır.",
+   "C": "Bunlar yukarıdaki üçgenlerdedir.",
+   "D": "Slaytta bu komşuluk verilmez.",
+   "E": "Bunlar arterin arkasındadır."
   }
  },
  {
@@ -3600,21 +3330,21 @@
   "stem": "A. thyroidea ima hangi sıklıkta görülür?",
   "o": [
    "%50-60",
-   "%70-80",
-   "%30-40",
+   "%1-2",
    "%10-20",
-   "%1-2"
+   "%70-80",
+   "%30-40"
   ],
   "why": "Bazen / a.thyroidea ima isimli ince bir dal verebilir (%10-20 arasında)",
   "kod": "A. thyroidea ima: **%10-20**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Slaytta bu oran verilmez.",
-   "B": "Bu oran slaytla uyuşmaz.",
-   "C": "Slaytta belirtilen aralık farklıdır.",
-   "E": "Slayt daha yüksek oran verir."
+   "B": "Slayt daha yüksek oran verir.",
+   "D": "Bu oran slaytla uyuşmaz.",
+   "E": "Slaytta belirtilen aralık farklıdır."
   }
  },
  {
@@ -3626,49 +3356,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna slayda göre hangi yapıları besler?",
   "o": [
-   "Beyni ve orbitadaki yapıların büyük kısmını",
-   "Yüz ve boynun büyük kısmını",
    "Dili ve tonsillayı",
-   "Alt çene dişlerini",
-   "Kafa derisinin arkasını"
+   "Beyni ve orbita yapılarını",
+   "Alt çene ve dişlerini",
+   "Kafa derisinin arkasını",
+   "Yüzü ve boynun büyük kısmını"
   ],
   "why": "A.carotis interna ise beyni ve / orbitada bulunan yapıların büyük bir kısmını",
   "kod": "ICA: **beyin + orbita**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Burası a. carotis externa alanıdır.",
-   "C": "Bunlar ECA dallarının alanıdır.",
-   "D": "Bunları alveolaris inferior besler.",
-   "E": "Burayı a. occipitalis besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 33,
-  "hl": "Her iki tarafın arterlerinin bu / parçası art.sternoclavicularis / hizasında başlar",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communis'in boyun bölümü nerede başlar?",
-  "o": [
-   "Art. sternoclavicularis hizasında",
-   "Processus mastoideus ucunda",
-   "Angulus sterni hizasında",
-   "Cartilago thyroidea üst kenarında",
-   "Os hyoideum hizasında"
-  ],
-  "why": "Her iki tarafın arterlerinin bu / parçası art.sternoclavicularis / hizasında başlar",
-  "kod": "Boyun parçası: **SK eklem → tiroid kıkırdağı**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Burası occipitalis çıkışıdır.",
-   "C": "Bu hiza T4-T5 diskidir.",
-   "D": "Burada boyun bölümü sonlanır.",
-   "E": "Bu hiza varyasyonla ilgilidir."
+   "A": "Bunlar ECA dallarının alanıdır.",
+   "C": "Bunları alveolaris inferior besler.",
+   "D": "Burayı a. occipitalis besler.",
+   "E": "Burası a. carotis externa alanıdır."
   }
  },
  {
@@ -3680,22 +3383,22 @@
   "src": "Komite slaytı",
   "stem": "N. vagus boyunda hangi konumda bulunur?",
   "o": [
-   "Omurga önünde prevertebral kaslar içinde",
    "Venin lateralinde",
    "Arterin tam önünde",
-   "Arterin medialinde",
-   "Arter ile ven arasında ve arkada"
+   "Omurga önünde prevertebral kaslar içinde",
+   "Arter ile ven arasında ve arkada",
+   "Arterin medialinde"
   ],
   "why": "bu / iki yapı arasında ve arkada ise n.vagus",
   "kod": "Vagus: CCA ile VJI **arasında, arkada**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Burada sempatik zincir uzanır.",
-   "B": "Lateralde yapı olarak ven sayılır.",
-   "C": "Önde kas ve fasya tabakaları vardır.",
-   "D": "Medialde larynx ve pharynx bulunur."
+   "A": "Lateralde yapı olarak ven sayılır.",
+   "B": "Önde kas ve fasya tabakaları vardır.",
+   "C": "Burada sempatik zincir uzanır.",
+   "E": "Medialde larynx ve pharynx bulunur."
   }
  },
  {
@@ -3707,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "Vagina carotica içindeki üç yapıya birlikte ne ad verilir?",
   "o": [
-   "Trigonum caroticum",
-   "Boyun damar sinir paketi",
    "Circulus arteriosus",
+   "Plexus cardiacus",
    "Truncus sympathicus",
-   "Plexus cardiacus"
+   "Trigonum caroticum",
+   "Damar sinir paketi"
   ],
   "why": "boyun damar sinir paketi",
   "kod": "CCA + VJI + vagus = **damar-sinir paketi**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu bir üçgen bölgedir.",
-   "C": "Bu bir arter halkasıdır.",
-   "D": "Bu sempatik zincirin adıdır.",
-   "E": "Bu kalp çevresindeki sinir ağıdır."
+   "A": "Bu bir arter halkasıdır.",
+   "B": "Bu kalp çevresindeki sinir ağıdır.",
+   "C": "Bu sempatik zincirin adıdır.",
+   "D": "Bu bir üçgen bölgedir."
   }
  },
  {
@@ -3734,22 +3437,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in alt kısmını önden örten tabakalardan biri hangisidir?",
   "o": [
-   "M. masseter",
+   "M. longus capitis",
    "M. hyoglossus",
-   "M. pterygoideus lateralis",
-   "M. omohyoideus venter superior",
-   "M. longus capitis"
+   "M. omohyoideus",
+   "M. masseter",
+   "M. pterygoideus lateralis"
   ],
   "why": "m. omohyoideus (venter superior)",
   "kod": "CCA alt kısmı önü: platysma, SCM, sternohyoid, sternotiroid, **omohyoid**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu kas çiğneme kasıdır.",
+   "A": "Bu kas arterin arkasındadır.",
    "B": "Bu kas lingualis seyriyle ilgilidir.",
-   "C": "Bu kas maxillaris 2. bölüm komşusudur.",
-   "E": "Bu kas arterin arkasındadır."
+   "D": "Bu kas çiğneme kasıdır.",
+   "E": "Bu kas maxillaris 2. bölüm komşusudur."
   }
  },
  {
@@ -3761,22 +3464,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in medialinde hangi yapılar bulunur?",
   "o": [
-   "Thymus artıkları ve manubrium",
    "Platysma ve fascia superficialis",
-   "Oesophagus, trachea, gl. thyroidea, larynx ve pharynx",
+   "Oesophagus, trachea ve larynx",
    "V. jugularis interna ve n. vagus",
-   "M. longus colli ve truncus sympathicus"
+   "M. longus colli ve truncus sympathicus",
+   "Thymus artıkları ve manubrium"
   ],
   "why": "Medialde oesophagus, trachea, gl.thyroidea",
   "kod": "CCA mediali: özofagus, trakea, **tiroid, larynx, pharynx**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Bunlar göğüs parçasının önündedir.",
-   "B": "Bunlar ön yüzeyel tabakalardır.",
-   "D": "Bunlar lateral ve arka komşuluktur.",
-   "E": "Bunlar arka komşuluktur."
+   "A": "Bunlar ön yüzeyel tabakalardır.",
+   "C": "Bunlar lateral ve arka komşuluktur.",
+   "D": "Bunlar arka komşuluktur.",
+   "E": "Bunlar göğüs parçasının önündedir."
   }
  },
  {
@@ -3789,8 +3492,8 @@
   "stem": "A. carotis communis'in medialinde hangi damar-sinir çifti yer alır?",
   "o": [
    "A. thyroidea inferior ve n. laryngeus recurrens",
-   "A. occipitalis ve n. accessorius",
    "A. facialis ve n. hypoglossus",
+   "A. subscapularis ve n. laryngeus superior",
    "A. vertebralis ve n. phrenicus",
    "A. thyroidea superior ve n. vagus"
   ],
@@ -3800,8 +3503,8 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "A",
   "x": {
-   "B": "Slaytta bu komşuluk verilmez.",
-   "C": "Bunlar yukarıdaki üçgenlerdedir.",
+   "B": "Bunlar yukarıdaki üçgenlerdedir.",
+   "C": "Slaytta bu komşuluk verilmez.",
    "D": "Bu yapılar farklı planlardadır.",
    "E": "Vagus arkada-lateralde bulunur."
   }
@@ -3815,22 +3518,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis uç dalları doğrudan arcus aortadan çıkarsa ne olur?",
   "o": [
-   "Boyunda hiç arter kalmaz",
-   "Arterler yalnız göğüste kalır",
-   "Tek taraflı dolaşım kesilir",
-   "Boynun her bir yanında iki arter bulunur",
-   "Kollateral dolaşım imkânsızlaşır"
+   "Boynun bir yanında dolaşım kesilir",
+   "İki arter de yalnız göğüste uzanır",
+   "Boynun iki yanında ikişer arter bulunur",
+   "Kollateral dolaşım yolu ortadan kalkar",
+   "Boynun iki yanında da arter kalmaz"
   ],
   "why": "Uç dalları doğrudan arcus aortadan çıkabilir",
   "kod": "Varyasyon: her yanda **iki arter**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Dallar yine boyunda uzanır.",
+   "A": "Slaytta böyle bir sonuç verilmez.",
    "B": "Dallar boyuna çıkmaya devam eder.",
-   "C": "Slaytta böyle bir sonuç verilmez.",
-   "E": "Anastomozlar yine kollateral sağlar."
+   "D": "Anastomozlar yine kollateral sağlar.",
+   "E": "Dallar yine boyunda uzanır."
   }
  },
  {
@@ -3842,11 +3545,11 @@
   "src": "Komite slaytı",
   "stem": "Kollateral dolaşıma katkı sağlayan ikinci anastomoz grubu hangisidir?",
   "o": [
-   "Yalnız truncus coeliacus dalları ile olanlar",
-   "Bağlanan arterin üstündeki dallar ile a. subclavia dalları arasındakiler",
-   "Yalnız aorta thoracica dalları ile olanlar",
-   "Yalnız karşı tarafın vertebral veni ile olanlar",
-   "Yalnız a. pulmonalis dalları ile olanlar"
+   "Aorta thoracica dalları ile a. subclavia dalları",
+   "Bağlanan arterin üst dalları ile a. subclavia dalları",
+   "Truncus coeliacus dalları ile a. carotis dalları",
+   "Karşı tarafın vertebral veni ile a. subclavia dalları",
+   "A. pulmonalis dalları ile a. carotis dalları"
   ],
   "why": "Ayrıca bağlanan arterin yukarısında kalan / dallar ile a.subclavia’nın dalları",
   "kod": "Kollateral 2: üst dallar ↔ **subklavian dalları**.",
@@ -3854,8 +3557,8 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "B",
   "x": {
-   "A": "Bu dallar karın bölgesindedir.",
-   "C": "Slaytta bu grup sayılmaz.",
+   "A": "Slaytta bu grup sayılmaz.",
+   "C": "Bu dallar karın bölgesindedir.",
    "D": "Ven bu dolaşıma katılmaz.",
    "E": "Akciğer dolaşımı katkı vermez."
   }
@@ -3869,10 +3572,10 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna'nın kemik yapı içindeki bölümlerinden biri hangi adla verilir?",
   "o": [
-   "Pars thoracica",
-   "Pterygoid bölüm",
-   "Mandibular bölüm",
    "Pars abdominalis",
+   "Mandibular bölüm",
+   "Pterygoid bölüm",
+   "Pars thoracica",
    "Pars petrosa"
   ],
   "why": "A. carotis interna / (Pars petrosa)",
@@ -3881,10 +3584,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "E",
   "x": {
-   "A": "Bu ad aortanın bölümüdür.",
-   "B": "Bu bölüm a. maxillaris'e aittir.",
-   "C": "Bu bölüm de maxillaris'e aittir.",
-   "D": "Bu ad da aortaya aittir."
+   "A": "Bu ad da aortaya aittir.",
+   "B": "Bu bölüm de maxillaris'e aittir.",
+   "C": "Bu bölüm a. maxillaris'e aittir.",
+   "D": "Bu ad aortanın bölümüdür."
   }
  },
  {
@@ -3896,22 +3599,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna hangi kemik kanaldan geçer?",
   "o": [
-   "Foramen stylomastoideum",
-   "Foramen spinosum",
-   "Canalis caroticus",
    "Canalis opticus",
-   "Sulcus arteriae occipitalis"
+   "Sulcus arteriae occipitalis",
+   "Foramen stylomastoideum",
+   "Canalis caroticus",
+   "Foramen spinosum"
   ],
   "why": "canalis caroticus’un",
   "kod": "ICA: **canalis caroticus**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Buradan a. stylomastoidea geçer.",
-   "B": "Buradan a. meningea media geçer.",
-   "D": "Buradan a. ophtalmica geçer.",
-   "E": "Buradan a. occipitalis geçer."
+   "A": "Buradan a. ophtalmica geçer.",
+   "B": "Buradan a. occipitalis geçer.",
+   "C": "Buradan a. stylomastoidea geçer.",
+   "E": "Buradan a. meningea media geçer."
   }
  },
  {
@@ -3923,22 +3626,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada truncus costocervicalis ile birlikte verilen dal hangisidir?",
   "o": [
+   "A. intercostalis suprema",
    "A. thoracica interna",
    "A. palatina ascendens",
-   "A. intercostalis suprema",
-   "A. thyroidea superior",
-   "A. sphenopalatina"
+   "A. sphenopalatina",
+   "A. thyroidea superior"
   ],
   "why": "A. intercostalis suprema",
   "kod": "Costocervicalis: **a. intercostalis suprema**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu dal doğrudan subklavian dalıdır.",
-   "B": "Bu dal facialis'e aittir.",
-   "D": "Bu dal ECA'nın ilk dalıdır.",
-   "E": "Bu dal maxillaris'e aittir."
+   "B": "Bu dal doğrudan subklavian dalıdır.",
+   "C": "Bu dal facialis'e aittir.",
+   "D": "Bu dal maxillaris'e aittir.",
+   "E": "Bu dal ECA'nın ilk dalıdır."
   }
  },
  {
@@ -3950,22 +3653,22 @@
   "src": "Komite slaytı",
   "stem": "Şemada vertebral arterlerin birleşmesiyle oluşan damar hangisidir?",
   "o": [
-   "A. carotis interna",
    "A. basilaris",
-   "A. spinalis anterior",
+   "A. ophtalmica",
    "A. cerebri media",
-   "A. ophtalmica"
+   "A. carotis interna",
+   "A. spinalis anterior"
   ],
   "why": "A. basillaris",
   "kod": "Vertebraller → **a. basilaris**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu damar ayrı bir kaynaktan gelir.",
-   "C": "Bu dal omuriliğe gider.",
-   "D": "Bu dal ICA'nın uç dalıdır.",
-   "E": "Bu dal orbitaya gider."
+   "B": "Bu dal orbitaya gider.",
+   "C": "Bu dal ICA'nın uç dalıdır.",
+   "D": "Bu damar ayrı bir kaynaktan gelir.",
+   "E": "Bu dal omuriliğe gider."
   }
  },
  {
@@ -3977,10 +3680,10 @@
   "src": "Komite slaytı",
   "stem": "Şemada karotis sistemi ile arka serebral dolaşımı bağlayan damar hangisidir?",
   "o": [
-   "A. choroidea anterior",
+   "A. ophtalmica",
    "A. cerebri media",
    "A. spinalis posterior",
-   "A. ophtalmica",
+   "A. choroidea anterior",
    "A. communicans posterior"
   ],
   "why": "A. communicans posterior",
@@ -3989,10 +3692,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "E",
   "x": {
-   "A": "Bu dal koroid pleksusa gider.",
+   "A": "Bu dal orbitaya yönelir.",
    "B": "Bu dal beynin yan yüzünü besler.",
    "C": "Bu dal omurilik arkasına gider.",
-   "D": "Bu dal orbitaya yönelir."
+   "D": "Bu dal koroid pleksusa gider."
   }
  },
  {
@@ -4004,22 +3707,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna'dan ayrılan, orbitaya giden dal hangisidir?",
   "o": [
+   "A. angularis",
    "A. ophtalmica",
    "A. auricularis profunda",
-   "A. infraorbitalis",
-   "A. angularis",
-   "A. temporalis profunda"
+   "A. temporalis profunda",
+   "A. infraorbitalis"
   ],
   "why": "A. ophtalmica",
   "kod": "ICA dalı: **a. ophtalmica**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu dal mandibular bölümdendir.",
-   "C": "Bu dal maxillaris'tendir.",
-   "D": "Bu dal facialis'in uç dalıdır.",
-   "E": "Bu dal da maxillaris'tendir."
+   "A": "Bu dal facialis'in uç dalıdır.",
+   "C": "Bu dal mandibular bölümdendir.",
+   "D": "Bu dal da maxillaris'tendir.",
+   "E": "Bu dal maxillaris'tendir."
   }
  },
  {
@@ -4031,11 +3734,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis'in bölünme bölgesinde görülen genişlemenin adı nedir?",
   "o": [
-   "Bulbus aortae",
-   "Sinus aortae",
    "Sinus sigmoideus",
+   "Sinus coronarius",
+   "Bulbus aortae",
    "Sinus caroticus",
-   "Sinus coronarius"
+   "Sinus aortae"
   ],
   "why": "Sinus caroticus",
   "kod": "Karotis bölünmesi: **sinus caroticus**.",
@@ -4043,10 +3746,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "D",
   "x": {
-   "A": "Bu aortanın başlangıç şişkinliğidir.",
-   "B": "Bu yapı bulbus aortae içindedir.",
-   "C": "Bu bir dura venöz sinüsüdür.",
-   "E": "Bu yapı kalbin arka yüzündedir."
+   "A": "Bu bir dura venöz sinüsüdür.",
+   "B": "Bu yapı kalbin arka yüzündedir.",
+   "C": "Bu aortanın başlangıç şişkinliğidir.",
+   "E": "Bu yapı bulbus aortae içindedir."
   }
  },
  {
@@ -4058,130 +3761,22 @@
   "src": "Komite slaytı",
   "stem": "Alt çene dişlerini besleyen arter hangisidir?",
   "o": [
-   "A. alveolaris inferior",
+   "A. lingualis",
    "A. buccalis",
+   "A. alveolaris inferior",
    "A. alveolaris superior posterior",
-   "A. palatina descendens",
-   "A. lingualis"
+   "A. palatina descendens"
   ],
   "why": "Alt ve üst çene dişlerinin arterleri",
   "kod": "Alt çene dişleri: **a. alveolaris inferior**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Bu dal yanak bölgesine gider.",
-   "C": "Bu dal üst çene dişlerine gider.",
-   "D": "Bu dal damağa gider.",
-   "E": "Bu dal dili besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 5,
-  "hl": "1.75 cm’e / kadar iner.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aortanın çapı bifurcatio aortae hizasında kaç cmye iner?",
-  "o": [
-   "1 cm",
-   "2,5 cm",
-   "3 cm",
-   "1,75 cm",
-   "2 cm"
-  ],
-  "why": "1.75 cm’e",
-  "kod": "Aorta: başta **3 cm** → bifurkasyoda **1,75 cm**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Bu çap slaytta verilmemiştir.",
-   "B": "Bu uzunluk v. brachiocephalica dextraya aittir.",
-   "C": "Bu çap aortanın başlangıç çapıdır.",
-   "E": "Bu değer v. cava superiorun genişliğidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 6,
-  "hl": "Buradan manibrium sterni’nin / orta hizasına kadar çıktıktan / sonra sola ve arkaya doğru yön",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aorta manubrium sterninin orta hizasına çıktıktan sonra hangi yöne döner?",
-  "o": [
-   "Sağa ve arkaya doğru",
-   "Yalnızca aşağıya doğru",
-   "Sola ve arkaya doğru",
-   "Öne ve yukarı doğru",
-   "Sağa ve öne doğru"
-  ],
-  "why": "Buradan manibrium sterni’nin",
-  "kod": "Aorta manubrium ortasında **sola + arkaya** döner.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "C",
   "x": {
-   "A": "Kavis sola doğrudur.",
-   "B": "Yön değişimi sola ve arkayadır.",
-   "D": "Bu yön pars ascendensin seyridir.",
-   "E": "Çıkan aorta öne-sağa gider, sonra yön sola-arkaya döner."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 9,
-  "hl": "vagina serosum arteriorum (pericardium’un seröz zarı) tarafından",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aorta ascendens ile truncus pulmonalisi birlikte saran yapı nedir?",
-  "o": [
-   "Lamina parietalis pericardii",
-   "Vagina serosa arteriorum",
-   "Fascia endothoracica",
-   "Pleura mediastinalis",
-   "Pericardium fibrosum"
-  ],
-  "why": "vagina serosum arteriorum (pericardium’un seröz zarı) tarafından",
-  "kod": "Aorta ascendens + truncus pulmonalis = **vagina serosa arteriorum** içinde.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
-  "x": {
-   "A": "Bu yaprak perikard kesesinin dış yüzünü örter.",
-   "C": "Bu fasya göğüs duvarını iç yüzden örter.",
-   "D": "Bu zar mediastinumun yan yüzünü örter.",
-   "E": "Bu, perikardın dış fibröz tabakasıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 10,
-  "hl": "Burada yaklaşık / sternum’un 6 cm derininde / bulunur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Pars ascendens aortae sternumun yaklaşık kaç cm derininde bulunur?",
-  "o": [
-   "3 cm",
-   "12 cm",
-   "2 cm",
-   "5 cm",
-   "6 cm"
-  ],
-  "why": "Burada yaklaşık",
-  "kod": "Aorta ascendens: sternumun **6 cm** derininde.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Bu ölçü aortanın çapıdır.",
-   "B": "Bu derinlik slaytta verilmemiştir.",
-   "C": "Bu değer v. thoracica internanın sternuma uzaklığıdır.",
-   "D": "Bu uzunluk pars ascendensin boyudur."
+   "A": "Bu dal dili besler.",
+   "B": "Bu dal yanak bölgesine gider.",
+   "D": "Bu dal üst çene dişlerine gider.",
+   "E": "Bu dal damağa gider."
   }
  },
  {
@@ -4193,76 +3788,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta ascendensin başlangıcındaki şişkin bölüme ne ad verilir?",
   "o": [
-   "Arcus aortae",
    "Bulbus aortae",
+   "Bifurcatio aortae",
+   "Arcus aortae",
    "Ostium aortae",
-   "Sinus aortae",
-   "Bifurcatio aortae"
+   "Sinus aortae"
   ],
   "why": "Pars ascendens aorta’nın",
   "kod": "Şişlik = **bulbus aortae**; içindeki 3 boşluk = sinus aortae (valsalva).",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
-  "x": {
-   "A": "Bu, aortanın kavis yapan bölümüdür.",
-   "C": "Bu, aortanın başlangıç deliğidir.",
-   "D": "Bu ad şişliğin içindeki üç boşluk içindir.",
-   "E": "Bu, aortanın çatallandığı yerdir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 12,
-  "hl": "Arka yüzü sol atrium ve a.pulmonalis dextra ile;",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aorta ascendensin arka yüzü hangi oluşumlarla komşudur?",
-  "o": [
-   "Sol atrium ve a. pulmonalis dextra",
-   "Trachea ve oesophagus",
-   "Sağ atrium ve v. cava superior",
-   "Sağ plevra ve sağ akciğer",
-   "Truncus pulmonalis ve sternum"
-  ],
-  "why": "Arka yüzü sol atrium ve a.pulmonalis dextra ile;",
-  "kod": "Aorta ascendens ARKASI: sol atrium + a. pulmonalis dextra.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "A",
   "x": {
-   "B": "Bu oluşumlar arcus aortanın sağında bulunur.",
-   "C": "Sağ atrium önde, VCS sağ-arkada komşudur.",
-   "D": "Bunlar üst bölümün komşularıdır.",
-   "E": "Truncus pulmonalis alt ve sol tarafta komşudur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 14,
-  "hl": "En üst / noktası manibrium sterni’nin ortaları hizasında bulunur",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Arcus aortaenın en üst noktası nerededir?",
-  "o": [
-   "Processus xiphoideus hizasında",
-   "Sternumun en üst noktası hizasında",
-   "Manubrium sterninin ortaları hizasında, sternumun en üst noktasının 2-3 cm aşağısında",
-   "Claviculanın üst kenarı hizasında",
-   "Angulus sterni hizasında"
-  ],
-  "why": "En üst",
-  "kod": "Arcus aorta tepesi: manubrium ortası, sternum tepesinin **2-3 cm** altı.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
-  "x": {
-   "A": "Bu düzey kavisten çok aşağıdadır.",
-   "B": "Kavis bu noktanın 2-3 cm altında kalır.",
-   "D": "Kavis bu düzeye çıkmaz.",
-   "E": "Bu hizada kavis başlar ve biter."
+   "B": "Bu, aortanın çatallandığı yerdir.",
+   "C": "Bu, aortanın kavis yapan bölümüdür.",
+   "D": "Bu, aortanın başlangıç deliğidir.",
+   "E": "Bu ad şişliğin içindeki üç boşluk içindir."
   }
  },
  {
@@ -4274,49 +3815,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae nerede sonlanır?",
   "o": [
-   "Sağ ikinci kıkırdak kostal eklemin üst kenarında",
-   "Üçüncü kıkırdak kaburga hizasında",
-   "Dördüncü bel omuru hizasında",
-   "Onikinci göğüs omuru hizasında",
-   "Sol ikinci kıkırdak kaburganın sternuma tutunduğu yerde"
+   "Sağ 2. kıkırdak kaburga hizasında",
+   "Sol 3. kıkırdak kaburga hizasında",
+   "12. göğüs omuru hizasında",
+   "Sol 2. kıkırdak kaburga hizasında",
+   "4. bel omuru hizasında"
   ],
   "why": "sol ikinci kıkırdak kaburganın sternuma tutunduğu",
   "kod": "Arcus: sağ 2. kıkırdak kaburga → sol 2. kıkırdak kaburga (T4 alt kenarı).",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Burası kavisin başlangıç yeridir.",
    "B": "Bu hizada ostium aortae bulunur.",
-   "C": "Burada aorta çatallanır.",
-   "D": "Burada aorta hiatus aorticustan geçer."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 15,
-  "hl": "Arcus aortae önce trachea’nın / önünde yukarı ve sola doğru",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Arcus aortaenın tracheaya göre seyri için doğru olan hangisidir?",
-  "o": [
-   "Baştan sona tracheanın önünde kalır",
-   "Tracheanın içinden geçer",
-   "Tracheanın sağında kalır",
-   "Önce tracheanın önünde, sonra tracheanın solunda arkasına doğru geçer",
-   "Baştan sona tracheanın arkasında uzanır"
-  ],
-  "why": "Arcus aortae önce trachea’nın",
-  "kod": "Arcus: trakeanın **önü** → **solu** → arkası.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Kavis sonra trakeanın soluna geçer.",
-   "B": "Anatomik olarak böyle bir seyir yoktur.",
-   "C": "Trachea kavisin sağ komşusudur.",
-   "E": "Kavis önce trakeanın önündedir."
+   "C": "Burada aorta hiatus aorticustan geçer.",
+   "E": "Burada aorta çatallanır."
   }
  },
  {
@@ -4328,49 +3842,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae ile sol pleura mediastinalis arasında kaç sinir bulunur?",
   "o": [
-   "İki",
-   "Üç",
-   "Altı",
+   "Beş",
    "Dört",
-   "Beş"
+   "Üç",
+   "İki",
+   "Altı"
   ],
   "why": "Arcus aortae ile sol plevra",
   "kod": "Kavis-plevra arası **4 sinir**: sol phrenicus, vagusun kardiak dalı, sempatik kardiak dal, sol vagus.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Slaytta dört sinir sayılmıştır.",
-   "B": "Sinir sayısı dörttür.",
-   "C": "Bu sayı da uyuşmaz.",
-   "E": "Bu sayı slaytla uyuşmaz."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 17,
-  "hl": "Sol n.vagus arcus",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sol n. vagus arcus aortaeyi önden çaprazlarken hangi dalı verir?",
-  "o": [
-   "Ansa subclavia",
-   "Kardiak sempatik dal",
-   "N. phrenicus",
-   "N. intercostalis",
-   "N. laryngeus recurrens"
-  ],
-  "why": "Sol n.vagus arcus",
-  "kod": "Sol vagus kavisi önden çaprazlar → **n. laryngeus recurrens**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Bu yapı sempatik bir halkadır.",
-   "B": "Bu dal sempatik sistemden gelir.",
-   "C": "Bu sinir ayrı bir sinirdir, vagusun dalı değildir.",
-   "D": "Bu sinirler göğüs duvarına aittir."
+   "A": "Bu sayı slaytla uyuşmaz.",
+   "C": "Sinir sayısı dörttür.",
+   "D": "Slaytta dört sinir sayılmıştır.",
+   "E": "Bu sayı da uyuşmaz."
   }
  },
  {
@@ -4382,22 +3869,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortaenın sağ tarafında aşağıdakilerden hangisi bulunmaz?",
   "o": [
+   "Oesophagus",
    "Ductus thoracicus",
    "Sağ n. laryngeus recurrens",
-   "Sol n. phrenicus",
    "Trachea",
-   "Oesophagus"
+   "Sol n. phrenicus"
   ],
   "why": "Sağ tarafında oesophagus (yemek borusu), trachea (soluk",
   "kod": "Arcus SAĞI: özofagus + trakea + ductus thoracicus + sağ laryngeus recurrens.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu kanal da sağdadır.",
-   "B": "Bu sinir sağ komşuluktadır.",
-   "D": "Trachea sağda yer alır.",
-   "E": "Bu organ kavisin sağ komşusudur."
+   "A": "Bu organ kavisin sağ komşusudur.",
+   "B": "Bu kanal da sağdadır.",
+   "C": "Bu sinir sağ komşuluktadır.",
+   "D": "Trachea sağda yer alır."
   }
  },
  {
@@ -4409,22 +3896,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortaenın aşağısında aşağıdakilerden hangisi bulunmaz?",
   "o": [
-   "Sağ n. laryngeus recurrens",
-   "Sol n. laryngeus recurrens",
+   "Lig. arteriosum",
    "Bronchus principalis sinister",
+   "Sağ n. laryngeus recurrens",
    "Truncus pulmonalis çatalı",
-   "Lig. arteriosum"
+   "Sol n. laryngeus recurrens"
   ],
   "why": "Aşağısında truncus pulmonalis çatalı, bronchus principalis sinister (sol",
   "kod": "Arcus ALTI: truncus pulmonalis çatalı + sol ana bronş + lig. arteriosum + plexus cardiacus superficialis + sol recurrens.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu sinir kavisin altından döner.",
-   "C": "Sol ana bronş kavisin altındadır.",
+   "A": "Bu bağ kavisin altındadır.",
+   "B": "Sol ana bronş kavisin altındadır.",
    "D": "Bu yapı kavisin altındadır.",
-   "E": "Bu bağ kavisin altındadır."
+   "E": "Bu sinir kavisin altından döner."
   }
  },
  {
@@ -4436,49 +3923,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortaenın ilk ve en kalın dalı hangisidir?",
   "o": [
-   "A. vertebralis",
-   "Truncus brachiocephalicus",
    "A. carotis communis sinistra",
+   "A. thyroidea ima",
+   "Truncus brachiocephalicus",
    "A. subclavia sinistra",
-   "A. thyroidea ima"
+   "A. vertebralis"
   ],
   "why": "Arcus aortae’nin ilk ve en kalın dalıdır.",
   "kod": "Kavisin ilk ve **en kalın** dalı: truncus brachiocephalicus.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu arter a. subclavianın dalıdır.",
-   "C": "Bu kavisin ikinci dalıdır.",
+   "A": "Bu kavisin ikinci dalıdır.",
+   "B": "Bu, truncus brachiocephalicusun ara sıra görülen ince dalıdır.",
    "D": "Bu kavisin üçüncü dalıdır.",
-   "E": "Bu, truncus brachiocephalicusun ara sıra görülen ince dalıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 23,
-  "hl": "sağ art.sternoclavicularis / hizasında a.subclavia dextra ve a.carotis",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Truncus brachiocephalicus hangi hizada iki dalına ayrılır?",
-  "o": [
-   "Os hyoideum hizasında",
-   "Sağ art. sternoclavicularis hizasında",
-   "Sağ ikinci kıkırdak kaburga hizasında",
-   "Cartilago thyroideanın üst kenarı hizasında",
-   "Sol art. sternoclavicularis hizasında"
-  ],
-  "why": "sağ art.sternoclavicularis",
-  "kod": "Truncus brachiocephalicus **sağ sternoklaviküler eklem** hizasında ikiye ayrılır.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
-  "x": {
-   "A": "Bu hiza karotis çatallanmasının varyasyonudur.",
-   "C": "Burası trunkusun çıkış yeridir.",
-   "D": "Burada a. carotis communis ikiye ayrılır.",
-   "E": "Bu hizada a. carotis communis sinistranın boyun parçası başlar."
+   "E": "Bu arter a. subclavianın dalıdır."
   }
  },
  {
@@ -4490,22 +3950,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicusun sağında aşağıdakilerden hangisi bulunur?",
   "o": [
+   "V. brachiocephalica sinistra",
    "V. cava superior",
-   "A. carotis communis sinistra",
-   "Oesophagus",
    "Trachea",
-   "V. brachiocephalica sinistra"
+   "A. carotis communis sinistra",
+   "Oesophagus"
   ],
   "why": "Sağında v.brachiocephalica dextra,",
   "kod": "Trunkus SAĞI: v. brachiocephalica dextra + **VCS** + sağ n. phrenicus.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu arter trunkusun solundadır.",
-   "C": "Bu organ trunkusun komşuluğunda sayılmamıştır.",
-   "D": "Trachea arkada ve solda komşudur.",
-   "E": "Bu ven trunkusun önünde yer alır."
+   "A": "Bu ven trunkusun önünde yer alır.",
+   "C": "Trachea arkada ve solda komşudur.",
+   "D": "Bu arter trunkusun solundadır.",
+   "E": "Bu organ trunkusun komşuluğunda sayılmamıştır."
   }
  },
  {
@@ -4517,10 +3977,10 @@
   "src": "Komite slaytı",
   "stem": "Truncus brachiocephalicus ile a. carotis communis sinistra arasına yukarı doğru hangi yapı girer?",
   "o": [
-   "Ductus thoracicus",
+   "Oesophagus",
    "Gl. thyroidea",
    "Thymus",
-   "Oesophagus",
+   "Ductus thoracicus",
    "Trachea"
   ],
   "why": "aralarına trachea girer.",
@@ -4529,145 +3989,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "E",
   "x": {
-   "A": "Bu kanal arcus aortanın sağındadır.",
+   "A": "Bu organ daha arkada yer alır.",
    "B": "Bu bez karotis communisler arasına boyunda girer.",
    "C": "Thymus daha önde bulunur.",
-   "D": "Bu organ daha arkada yer alır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 26,
-  "hl": "Bazen / a.thyroidea ima isimli ince bir dal verebilir (%10-20 arasında).",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. thyroidea ima hangi sıklıkta görülür ve neresini besler?",
-  "o": [
-   "%50 sıklıkta görülür, tiroidin üst kısmını besler",
-   "%10-20 sıklıkta görülür, thymusu besler",
-   "%10-20 sıklıkta görülür, tiroid bezinin alt kısmını besler",
-   "Her zaman bulunur, paratiroidleri besler",
-   "Hiç görülmez"
-  ],
-  "why": "Bazen",
-  "kod": "Thyroidea ima: **%10-20**, tiroidin alt kısmı, truncus brachiocephalicustan.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
-  "x": {
-   "A": "Üst kısmı a. thyroidea superior besler.",
-   "B": "Beslediği yapı tiroid bezinin alt kısmıdır.",
-   "D": "Bu dal ancak bazen bulunur.",
-   "E": "Slaytta bu dalın bazen bulunduğu belirtilmiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 27,
-  "hl": "Koarktasyon inen aortada sol subklavian arterin / (SA) çıkış yerinden hemen sonra yerleşen bir darlıktır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Aort koarktasyonu tipik olarak nerede yerleşir?",
-  "o": [
-   "Arcus aortanın tepesinde",
-   "Bifurcatio aortae hizasında",
-   "Çıkan aortada, koroner arterlerin hemen üzerinde",
-   "İnen aortada, sol subklavyan arterin çıkış yerinden hemen sonra",
-   "Hiatus aorticus hizasında"
-  ],
-  "why": "Koarktasyon inen aortada sol subklavian arterin",
-  "kod": "Koarktasyon: sol subklavyanın hemen **distalinde**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Darlık subklavyan çıkışın hemen distalindedir.",
-   "B": "Bu düzey aortanın çatallandığı yerdir.",
-   "C": "Slaytta darlık inen aortada tanımlanmıştır.",
-   "E": "Bu düzey diyafram geçişidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 28,
-  "hl": "Beyni aynı zamanda / a.subclavia’nın dalı olan a.vretebralis’lerde besler.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Beyni a. carotis internanın yanında hangi arter besler?",
-  "o": [
-   "A. vertebralis",
-   "A. carotis externa",
-   "A. facialis",
-   "A. thyroidea superior",
-   "A. maxillaris"
-  ],
-  "why": "Beyni aynı zamanda",
-  "kod": "Beyin: carotis interna + **vertebralis** (subclavia dalı).",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Bu arter baş, yüz ve boynun büyük kısmını besler.",
-   "C": "Bu arter yüzü besler.",
-   "D": "Bu arter tiroid bezini besler.",
-   "E": "Bu arter daha çok kafa içindeki yapıları besler ama beyni beslemez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 29,
-  "hl": "Sol a. carotis / communis daha uzundur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Sağ ve sol a. carotis communis arasındaki fark nedir?",
-  "o": [
-   "İkisi de truncus brachiocephalicustan çıkar",
-   "İkisi de aynı uzunluktadır",
-   "Sağ daha uzundur ve arcus aortaeden çıkar",
-   "İkisi de arcus aortaeden çıkar",
-   "Sol daha uzundur ve arcus aortaeden çıkar, sağ truncus brachiocephalicustan orijin alır"
-  ],
-  "why": "Sol a. carotis",
-  "kod": "Sol karotis communis: **daha uzun**, kavisten; sağdaki trunkustan.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Soldaki doğrudan kavisten çıkar.",
-   "B": "Sol daha uzundur.",
-   "C": "Sol olan daha uzundur.",
-   "D": "Sağdaki trunkustan orijin alır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 30,
-  "hl": "A. / carotis / communis / sinistra ise arcus / aortae’nin en yüksek / kısmından çıkar",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communis sinistra arcus aortaenin neresinden çıkar?",
-  "o": [
-   "Son kısmından",
-   "Başlangıç kısmından",
-   "Arka yüzünden",
-   "En yüksek kısmından",
-   "Alt yüzünden"
-  ],
-  "why": "A.",
-  "kod": "Sol karotis communis: kavisin **en yüksek** noktasından.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Buradan a. subclavia sinistra çıkar.",
-   "B": "Burası truncus brachiocephalicusun çıkış yeridir.",
-   "C": "Çıkış kavisin tepesindendir.",
-   "E": "Kavisin alt yüzünden dal çıkmaz."
+   "D": "Bu kanal arcus aortanın sağındadır."
   }
  },
  {
@@ -4679,22 +4004,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis sinistranın boyun bölümü nereden itibaren başlar?",
   "o": [
-   "Cartilago thyroidea hizasından",
-   "Claviculanın orta noktasından",
    "Sol art. sternoclavicularis hizasından",
+   "Os hyoideum hizasından",
+   "Cartilago thyroidea hizasından",
    "Sağ art. sternoclavicularis hizasından",
-   "Os hyoideum hizasından"
+   "Claviculanın orta noktasından"
   ],
   "why": "sol art.sternoclavicularis hizasından",
   "kod": "Sol karotis: göğüs parçası mediastinum superius → **sol sternoklaviküler eklemden** boyun parçası.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Burada arter uç dallarına ayrılır.",
-   "B": "Bu nokta slaytta verilmemiştir.",
+   "B": "Bu hiza çatallanma varyasyonudur.",
+   "C": "Burada arter uç dallarına ayrılır.",
    "D": "Bu hiza sağ karotisin başlangıcıdır.",
-   "E": "Bu hiza çatallanma varyasyonudur."
+   "E": "Bu nokta slaytta verilmemiştir."
   }
  },
  {
@@ -4706,22 +4031,22 @@
   "src": "Komite slaytı",
   "stem": "A. subclavia sinistra, a. carotis communis sinistraya göre nerede yer alır?",
   "o": [
-   "Tam önünde",
+   "Tam lateralinde",
+   "Ön ve biraz medialinde",
+   "Tam medialinde",
    "Arka ve biraz lateralinde",
-   "Yalnızca lateralinde",
-   "Medialinde",
-   "Ön ve medialinde"
+   "Tam önünde"
   ],
   "why": "A.subclavia sinistra a. carotis",
   "kod": "Subclavia sinistra: sol karotis communisin **arka-lateralinde**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Arterin önünde kaslar ve ven yer alır.",
-   "C": "Yerleşim arka ve biraz lateraldir.",
-   "D": "Medialde trachea ve oesophagus bulunur.",
-   "E": "Önde manubrium sterni ve venler bulunur."
+   "A": "Yerleşim arka ve biraz lateraldir.",
+   "B": "Önde manubrium sterni ve venler bulunur.",
+   "C": "Medialde trachea ve oesophagus bulunur.",
+   "E": "Arterin önünde kaslar ve ven yer alır."
   }
  },
  {
@@ -4733,22 +4058,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis, v. jugularis interna ve n. vagusu saran kılıf hangisidir?",
   "o": [
-   "Fascia endothoracica",
-   "Vagina serosa arteriorum",
+   "Vagina carotica",
    "Fascia clavipectoralis",
    "Fascia superficialis",
-   "Vagina carotica"
+   "Vagina serosa arteriorum",
+   "Fascia endothoracica"
   ],
   "why": "boyun derin fasyasından ayrılan bir yaprak ile",
   "kod": "**Vagina carotica**: karotis + jugularis interna + vagus = damar-sinir paketi.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu fasya göğüs boşluğunu içten örter.",
-   "B": "Bu kılıf aorta ascendens ve truncus pulmonalisi sarar.",
-   "C": "Bu fasya göğüs ön duvarındadır.",
-   "D": "Bu tabaka deri altındadır."
+   "B": "Bu fasya göğüs ön duvarındadır.",
+   "C": "Bu tabaka deri altındadır.",
+   "D": "Bu kılıf aorta ascendens ve truncus pulmonalisi sarar.",
+   "E": "Bu fasya göğüs boşluğunu içten örter."
   }
  },
  {
@@ -4760,49 +4085,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communisin lateralinde ve iki yapı arasında arkada hangi oluşumlar bulunur?",
   "o": [
+   "Lateralde gl. thyroidea, arkada larynx",
+   "Lateralde m. longus colli, arkada truncus sympathicus",
    "Lateralde n. vagus, arkada v. jugularis interna",
    "Lateralde v. jugularis interna, arkada n. vagus",
-   "Lateralde m. longus colli, arkada truncus sympathicus",
-   "Lateralde trachea, arkada oesophagus",
-   "Lateralde gl. thyroidea, arkada larynx"
+   "Lateralde trachea, arkada oesophagus"
   ],
   "why": "A.carotis communislerin lateralinde v.jugularis interna,",
   "kod": "Paket: arter medial, **ven lateral**, vagus arkada-arada.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
-  "x": {
-   "A": "Slaytta yerleşim bunun tersidir.",
-   "C": "Bu kas ve zincir arkadadır.",
-   "D": "Bu oluşumlar medialdedir.",
-   "E": "Bu yapılar medialde bulunur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 34,
-  "hl": "yukarı doğru aralarına gl.thyroidea, larynx ve / pharynx girer.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İki a. carotis communis arasına yukarı doğru hangi yapılar girer?",
-  "o": [
-   "Thymus ve v. brachiocephalica",
-   "Yalnızca trachea",
-   "Oesophagus ve ductus thoracicus",
-   "Gl. thyroidea, larynx ve pharynx",
-   "M. longus colli ve m. longus capitis"
-  ],
-  "why": "yukarı doğru aralarına gl.thyroidea, larynx ve",
-  "kod": "Aşağıda trachea, yukarıda **tiroid + larinks + farinks** araya girer.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "D",
   "x": {
-   "A": "Bu yapılar göğüs bölümündedir.",
-   "B": "Trachea başlangıçta aralarındadır, yukarıda başka yapılar girer.",
-   "C": "Bu yapılar daha arkada yer alır.",
-   "E": "Bu kaslar arterlerin arkasındadır."
+   "A": "Bu yapılar medialde bulunur.",
+   "B": "Bu kas ve zincir arkadadır.",
+   "C": "Slaytta yerleşim bunun tersidir.",
+   "E": "Bu oluşumlar medialdedir."
   }
  },
  {
@@ -4814,11 +4112,11 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communisin alt kısmının önünde yüzeyelden derine hangi kas en derinde yer alır?",
   "o": [
-   "Platysma",
+   "M. sternohyoideus",
    "M. sternocleidomastoideus",
-   "M. omohyoideusun venter superioru",
+   "M. omohyoideus",
    "Fascia superficialis",
-   "M. sternohyoideus"
+   "Platysma"
   ],
   "why": "m. omohyoideus (venter superior)",
   "kod": "Alt kısım önü: deri → fascia → platysma → fascia prof → SCM → sternohyoideus → sternothyroideus → **omohyoideus**.",
@@ -4826,10 +4124,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "C",
   "x": {
-   "A": "Bu kas en yüzeyel tabakadadır.",
+   "A": "Bu kas omohyoideustan daha yüzeyeldir.",
    "B": "Bu kas daha yüzeyel planda bulunur.",
    "D": "Bu bir fasyadır, kas değildir.",
-   "E": "Bu kas omohyoideustan daha yüzeyeldir."
+   "E": "Bu kas en yüzeyel tabakadadır."
   }
  },
  {
@@ -4841,22 +4139,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communis ile m. longus colli arasında hangi yapı bulunur?",
   "o": [
-   "Truncus sympathicusun boyun bölümü",
-   "Ductus thoracicus",
-   "N. vagus",
+   "V. jugularis interna",
+   "Truncus sympathicus",
    "N. laryngeus recurrens",
-   "V. jugularis interna"
+   "Ductus thoracicus",
+   "N. vagus"
   ],
   "why": "Bu kaslar ile arter arasında truncus",
   "kod": "Karotis ile longus colli/capitis arasında **sempatik zincir**.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu kanal göğüs bölümündedir.",
-   "C": "Bu sinir arterin arkasında, ven ile arasında bulunur.",
-   "D": "Bu sinir medialde yer alır.",
-   "E": "Bu ven arterin lateralindedir."
+   "A": "Bu ven arterin lateralindedir.",
+   "C": "Bu sinir medialde yer alır.",
+   "D": "Bu kanal göğüs bölümündedir.",
+   "E": "Bu sinir arterin arkasında, ven ile arasında bulunur."
   }
  },
  {
@@ -4868,103 +4166,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis communisin medialinde aşağıdakilerden hangisi bulunmaz?",
   "o": [
-   "N. laryngeus recurrens",
-   "V. jugularis interna",
-   "Oesophagus",
    "Gl. thyroidea",
-   "A. thyroidea inferior"
+   "N. laryngeus recurrens",
+   "Oesophagus",
+   "A. thyroidea inferior",
+   "V. jugularis interna"
   ],
   "why": "Medialde oesophagus, trachea, gl.thyroidea,",
   "kod": "Medial: özofagus + trakea + tiroid + larinks + farinks + thyroidea inf + recurrens.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
-  "x": {
-   "A": "Bu sinir medialdedir.",
-   "C": "Bu organ medialdedir.",
-   "D": "Bu bez medial komşuluktadır.",
-   "E": "Bu arter medialde yer alır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 37,
-  "hl": "A.carotis communisler uç dallarına (a.carotis externa ve / interna) ayrılma yeri normal yerin daha yukarısında, os / hyoideum seviyesinde olabilir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communisin uç dallarına ayrılma yeri varyasyon olarak nerede olabilir?",
-  "o": [
-   "Mandibula açısı hizasında",
-   "Yalnızca art. sternoclavicularis hizasında",
-   "Yalnızca cartilago thyroidea hizasında",
-   "Göğüs boşluğunda, arcus aorta hizasında",
-   "Os hyoideum seviyesinde, normal yerin daha yukarısında"
-  ],
-  "why": "A.carotis communisler uç dallarına (a.carotis externa ve",
-  "kod": "Varyasyon: çatallanma **os hyoideum** düzeyine çıkabilir, nadiren aşağı iner.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "E",
   "x": {
-   "A": "Bu düzey slaytta verilmemiştir.",
-   "B": "Burada arterin boyun parçası başlar.",
-   "C": "Bu, varyasyon değil normal yerdir.",
-   "D": "Bu ayrı bir varyasyondur, uç dallar kavisten çıkabilir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 37,
-  "hl": "Uç dalları doğrudan arcus aortadan çıkabilir. Bu durumda / boynun her bir yanında iki arter bulunur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communisin uç dalları doğrudan arcus aortadan çıkarsa ne olur?",
-  "o": [
-   "A. vertebralis yok olur",
-   "Karotis communis iki kat kalınlaşır",
-   "Kollateral dolaşım ortadan kalkar",
-   "Boynun her bir yanında iki arter bulunur",
-   "Boyunda hiç arter bulunmaz"
-  ],
-  "why": "Uç dalları doğrudan arcus aortadan çıkabilir. Bu durumda",
-  "kod": "Uç dallar kavisten çıkarsa: her yanda **2 arter**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Bu arter a. subclavianın dalıdır.",
-   "B": "Böyle bir sonuç belirtilmemiştir.",
-   "C": "Kollateral dolaşım anastomozlarla sürer.",
-   "E": "Dallar yine boyunda uzanır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 38,
-  "hl": "A.carotis communislerden birinin tek taraflı / bağlanması",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis communislerden biri bağlandığında kollateral dolaşımı sağlayan ana yol nedir?",
-  "o": [
-   "Plexus cardiacus superficialis",
-   "Aorta ile truncus pulmonalis arasındaki bağ",
-   "Her iki tarafın a. carotis externa ve interna arasındaki kafa içi ve dışı anastomozlar",
-   "V. jugularis interna ile v. subclavia birleşmesi",
-   "Ductus thoracicus bağlantıları"
-  ],
-  "why": "A.carotis communislerden birinin tek taraflı",
-  "kod": "Kollateral: iki taraf karotis ext/int anastomozları + subclavia dalları + vertebralis-carotis interna.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
-  "x": {
-   "A": "Bu bir sinir ağıdır.",
-   "B": "Bu bağ lig. arteriosumdur ve kollateral yol değildir.",
-   "D": "Bu bir venöz birleşmedir.",
-   "E": "Bu bir lenfatik kanaldır."
+   "A": "Bu bez medial komşuluktadır.",
+   "B": "Bu sinir medialdedir.",
+   "C": "Bu organ medialdedir.",
+   "D": "Bu arter medialde yer alır."
   }
  },
  {
@@ -4976,184 +4193,22 @@
   "src": "Komite slaytı",
   "stem": "A. carotis interna aşağıdakilerden hangisini beslemez?",
   "o": [
-   "Kafa derisinin arka kısmını",
    "Alnın ön kısmını",
+   "Kafa derisinin arka kısmını",
    "Gözü ve yardımcı oluşumlarını",
-   "Burun boşluğunun bir kısmını",
-   "Aynı tarafın beyin hemisferinin büyük kısmını"
+   "Aynı tarafın beyin hemisferinin büyük kısmını",
+   "Burun boşluğunun bir kısmını"
   ],
   "why": "A.carotis interna aynı tarafın beyin",
   "kod": "Carotis interna: hemisfer + göz + alın önü + burun boşluğu bir kısmı.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Bu bölge besleme alanındadır.",
-   "C": "Bu yapılar beslenir.",
-   "D": "Bu bölge de beslenir.",
-   "E": "Bu alan arterin besleme sahasıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 41,
-  "hl": "Burada a. / maxillaris ve a. temporalis superficialis olmak üzere 2 uç dalına / ayrılır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. carotis externa hangi iki uç dalına ayrılır?",
-  "o": [
-   "A. facialis ve a. lingualis",
-   "A. carotis interna ve a. vertebralis",
-   "A. maxillaris ve a. temporalis superficialis",
-   "A. thyroidea superior ve a. pharyngea ascendens",
-   "A. occipitalis ve a. auricularis posterior"
-  ],
-  "why": "Burada a.",
-  "kod": "Carotis externa uç dalları: **maxillaris + temporalis superficialis** (fossa retromandibularis).",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
-  "x": {
-   "A": "Bu dallar karotis eksternanın yan dallarıdır.",
-   "B": "Bu arterler beyni besler.",
-   "D": "Bunlar da yan dallardır.",
-   "E": "Bu dallar arka yüzünden çıkan yan dallardır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 44,
-  "hl": "A. laryngea superior,",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. thyroidea superiorun dalları arasında aşağıdakilerden hangisi yer alır?",
-  "o": [
-   "A. palatina ascendens",
-   "A. submentalis",
-   "A. sublingualis",
-   "A. laryngea superior",
-   "A. laryngea inferior"
-  ],
-  "why": "A. laryngea superior,",
-  "kod": "Thyroidea superior: infrahyoideus + sternocleidomastoideus + **laryngea superior** + cricothyroideus + glandüler dallar.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
-  "x": {
-   "A": "Bu dal da a. facialisten çıkar.",
-   "B": "Bu dal a. facialisin boyun dalıdır.",
-   "C": "Bu dal a. lingualisin dalıdır.",
-   "E": "Bu dal a. thyroidea inferiorun alanındadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 48,
-  "hl": "Arteria Lingualis: Os hyoideum’un cornu majus’unun üst ucu / hizasında a. thyroidea superior ile a. facialis arasında ayrılır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. lingualis hangi hizada ve hangi iki dal arasında ayrılır?",
-  "o": [
-   "Collum mandibulae arkasında, uç dal olarak",
-   "Fossa pterygopalatinada",
-   "Cartilago thyroidea hizasında, ilk dal olarak",
-   "Proc. mastoideus ucu hizasında, arka yüzden",
-   "Os hyoideumun cornu majusunun üst ucu hizasında, a. thyroidea superior ile a. facialis arasında"
-  ],
-  "why": "Arteria Lingualis: Os hyoideum’un cornu majus’unun üst ucu",
-  "kod": "Lingualis: **hyoid cornu majus** hizası, thyroidea sup ile facialis arası.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Burada karotis eksterna uç dallarına ayrılır.",
-   "B": "Burası a. maxillarisin bölümüdür.",
-   "C": "İlk dal a. thyroidea superiordur.",
-   "D": "Burada a. occipitalis çıkar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 48,
-  "hl": "m. hyoglossus’un / derininde horizontal olarak ilerler.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. lingualis hangi kasın derininde horizontal olarak ilerler?",
-  "o": [
-   "M. hyoglossus",
-   "M. styloglossus",
-   "M. mylohyoideus",
-   "M. genioglossus",
-   "M. digastricus venter anterior"
-  ],
-  "why": "m. hyoglossus’un",
-  "kod": "Lingualis: digastricus arka karın + stylohyoideus derininden → **hyoglossus derini**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
-  "x": {
-   "B": "Slaytta bu kas belirtilmemiştir.",
-   "C": "Bu kas ağız döşemesini oluşturur.",
-   "D": "Bu kasın altında nodi linguales bulunur.",
-   "E": "Arter arka karnın derininden geçer."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 48,
-  "hl": "4-A. profunda linguae",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. lingualisin dalları arasında aşağıdakilerden hangisi yer almaz?",
-  "o": [
-   "Rr. dorsales linguae",
-   "A. palatina ascendens",
-   "A. sublingualis",
-   "A. profunda linguae",
-   "A. suprahyoideus"
-  ],
-  "why": "4-A. profunda linguae",
-  "kod": "Lingualis: suprahyoideus + sublingualis + dorsales linguae + profunda linguae.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "B",
   "x": {
-   "A": "Bu dallar a. lingualisten ayrılır.",
-   "C": "Bu dal da a. lingualisindir.",
-   "D": "Bu dal a. lingualisin uç dalıdır.",
-   "E": "Bu dal a. lingualisten çıkar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 49,
-  "hl": "Arteria Facialis: Trigonum caroticum’da ayrılır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. facialis nerede ayrılır?",
-  "o": [
-   "Proc. mastoideus ucu hizasında",
-   "Os hyoideum cornu majus hizasında",
-   "Trigonum caroticumda",
-   "Fossa retromandibulariste",
-   "Fossa pterygopalatinada"
-  ],
-  "why": "Arteria Facialis: Trigonum caroticum’da ayrılır.",
-  "kod": "Facialis: **trigonum caroticum**ta ayrılır, gl. submandibularis arkasına gider.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
-  "x": {
-   "A": "Burada a. occipitalis ayrılır.",
-   "B": "Burada a. lingualis ayrılır.",
-   "D": "Burada karotis eksterna uç dallarına ayrılır.",
-   "E": "Burada a. maxillarisin dalları çıkar."
+   "A": "Bu bölge besleme alanındadır.",
+   "C": "Bu yapılar beslenir.",
+   "D": "Bu alan arterin besleme sahasıdır.",
+   "E": "Bu bölge de beslenir."
   }
  },
  {
@@ -5165,22 +4220,22 @@
   "src": "Komite slaytı",
   "stem": "A. angularis hangi arterle anastomoz yapar?",
   "o": [
-   "A. temporalis media",
-   "A. pharyngea ascendens",
-   "A. infraorbitalis",
    "A. ophthalmica",
-   "A. palatina descendens"
+   "A. palatina descendens",
+   "A. infraorbitalis",
+   "A. temporalis media",
+   "A. pharyngea ascendens"
   ],
   "why": "7-A. angularis: A. ophtalmica",
   "kod": "A. angularis ↔ **a. ophthalmica** (karotis eksterna-interna bağlantısı).",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu dal a. temporalis superficialisindir.",
-   "B": "Bu anastomoz boyun bölümündedir.",
+   "B": "Bu da boyundaki anastomozlardandır.",
    "C": "Bu anastomoz yüzdeki diğer dallarla kurulur.",
-   "E": "Bu da boyundaki anastomozlardandır."
+   "D": "Bu dal a. temporalis superficialisindir.",
+   "E": "Bu anastomoz boyun bölümündedir."
   }
  },
  {
@@ -5192,22 +4247,22 @@
   "src": "Komite slaytı",
   "stem": "Circulus arteriosus labiorumu hangi arterler oluşturur?",
   "o": [
-   "A. palatina ascendens ve r. tonsillaris",
-   "A. transversa faciei ve a. temporalis media",
    "A. mentalis ve a. infraorbitalis",
    "A. angularis ve a. submentalis",
-   "A. labialis superior ve a. labialis inferior"
+   "A. labialis superior ve a. labialis inferior",
+   "A. transversa faciei ve a. temporalis media",
+   "A. palatina ascendens ve r. tonsillaris"
   ],
   "why": "ikisi Circulus",
   "kod": "**Labialis superior + inferior** = circulus arteriosus labiorum.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu dallar boyun bölümündendir.",
-   "B": "Bu dallar a. temporalis superficialisindir.",
-   "C": "Bunlar anastomoz yaptığı dallardır.",
-   "D": "Bu dallar dudak halkasını oluşturmaz."
+   "A": "Bunlar anastomoz yaptığı dallardır.",
+   "B": "Bu dallar dudak halkasını oluşturmaz.",
+   "D": "Bu dallar a. temporalis superficialisindir.",
+   "E": "Bu dallar boyun bölümündendir."
   }
  },
  {
@@ -5219,22 +4274,22 @@
   "src": "Komite slaytı",
   "stem": "A. facialisin boyundaki dalları arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "R. glandularis",
-   "A. labialis inferior",
+   "A. palatina ascendens",
    "R. tonsillaris",
    "A. submentalis",
-   "A. palatina ascendens"
+   "R. glandularis",
+   "A. labialis inferior"
   ],
   "why": "Boyundaki Dalları",
   "kod": "Facialis boyun: palatina ascendens + tonsillaris + glandularis + submentalis.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu dal boyun bölümünden çıkar.",
-   "C": "Bu dal da boyun grubundadır.",
-   "D": "Bu dal boyun dallarındandır.",
-   "E": "Bu dal boyun grubundandır."
+   "A": "Bu dal boyun grubundandır.",
+   "B": "Bu dal da boyun grubundadır.",
+   "C": "Bu dal boyun dallarındandır.",
+   "D": "Bu dal boyun bölümünden çıkar."
   }
  },
  {
@@ -5246,49 +4301,22 @@
   "src": "Komite slaytı",
   "stem": "A. facialisin boyundaki anastomozları arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "A. dorsalis nasi",
    "A. sublingualis",
    "A. pharyngea ascendens",
-   "Karşı tarafın aynı dalları",
-   "A. palatina descendens"
+   "A. palatina descendens",
+   "A. dorsalis nasi",
+   "Karşı tarafın aynı dalları"
   ],
   "why": "1-Boyundaki anastomozları; karşı",
   "kod": "Facialis YÜZ anastomozları: mentalis + transversa faciei + infraorbitalis + dorsalis nasi.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu arterle boyunda anastomoz vardır.",
-   "C": "Bu da boyun anastomozlarındandır.",
-   "D": "Bu anastomoz boyun grubundadır.",
-   "E": "Bu arterle de boyunda anastomoz kurulur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter1",
-  "p": 52,
-  "hl": "sulcus / arteriae occipitalis’den / geçerek kafa derisinin arka / kısmında dağılır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. occipitalis nereden geçerek kafa derisinin arka kısmında dağılır?",
-  "o": [
-   "Foramen spinosumdan",
-   "Fossa pterygopalatinadan",
-   "Canalis caroticustan",
-   "Canalis obturatoriustan",
-   "Sulcus arteriae occipitalisten"
-  ],
-  "why": "sulcus",
-  "kod": "Occipitalis: proc. mastoideus ucunun biraz altından çıkar → **sulcus a. occipitalis**.",
-  "bolum": "Şema ve komşuluk ayrıntıları",
-  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "E",
-  "x": {
-   "A": "Buradan a. meningea media geçer.",
-   "B": "Burası a. maxillarisin üçüncü bölümüdür.",
-   "C": "Buradan a. carotis interna geçer.",
-   "D": "Bu kanal pelviste bulunur."
+   "A": "Bu arterle boyunda anastomoz vardır.",
+   "B": "Bu da boyun anastomozlarındandır.",
+   "C": "Bu arterle de boyunda anastomoz kurulur.",
+   "E": "Bu anastomoz boyun grubundadır."
   }
  },
  {
@@ -5300,22 +4328,22 @@
   "src": "Komite slaytı",
   "stem": "A. occipitalisin dalları arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
+   "R. mastoideus",
+   "R. auricularis",
    "R. descendens",
    "A. stylomastoidea",
-   "R. auricularis",
-   "Rr. occipitales",
-   "R. mastoideus"
+   "Rr. occipitales"
   ],
   "why": "Dalları: 1-R. mastoideus;",
   "kod": "A. stylomastoidea = **a. auricularis posterior** dalı.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu dal a. occipitalisten ayrılır.",
-   "C": "Bu dal da a. occipitalisten çıkar.",
-   "D": "Bu dallar a. occipitalisindir.",
-   "E": "Bu dal a. occipitalisindir."
+   "A": "Bu dal a. occipitalisindir.",
+   "B": "Bu dal da a. occipitalisten çıkar.",
+   "C": "Bu dal a. occipitalisten ayrılır.",
+   "E": "Bu dallar a. occipitalisindir."
   }
  },
  {
@@ -5327,22 +4355,22 @@
   "src": "Komite slaytı",
   "stem": "A. auricularis posterior hangi oluşumun yüzeyelinde uzanır?",
   "o": [
-   "Processus styloideusun",
+   "Ramus mandibulaenin",
    "Collum mandibulaenin",
    "Processus mastoideusun",
    "Arcus zygomaticusun",
-   "Ramus mandibulaenin"
+   "Processus styloideusun"
   ],
   "why": "Arkaya ve yukarıya doğru gl. parotidea içinde ve proc.",
   "kod": "Auricularis posterior: parotis içinde, **proc. styloideus** yüzeyelinde.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "E",
   "x": {
+   "A": "Bu yapı a. facialis seyrinde geçer.",
    "B": "Burası karotis eksternanın uç dal bölgesidir.",
    "C": "Arter bu çıkıntının tepesi hizasında çıkar.",
-   "D": "Bu yapı a. temporalis superficialis seyrindedir.",
-   "E": "Bu yapı a. facialis seyrinde geçer."
+   "D": "Bu yapı a. temporalis superficialis seyrindedir."
   }
  },
  {
@@ -5355,9 +4383,9 @@
   "stem": "A. meningea media a. maxillarisin hangi bölümünden çıkar?",
   "o": [
    "Uç kısmından",
-   "Pterygopalatin bölümünden",
-   "Mandibular bölümünden",
    "A. temporalis superficialisten",
+   "Mandibular bölümünden",
+   "Pterygopalatin bölümünden",
    "Pterygoid bölümünden"
   ],
   "why": "4-A. meningea media",
@@ -5367,8 +4395,8 @@
   "a": "C",
   "x": {
    "A": "Arterin uç dalları fossa pterygopalatinadadır.",
-   "B": "Bu bölümden a. infraorbitalis ve a. sphenopalatina çıkar.",
-   "D": "Bu arter karotis eksternanın diğer uç dalıdır.",
+   "B": "Bu arter karotis eksternanın diğer uç dalıdır.",
+   "D": "Bu bölümden a. infraorbitalis ve a. sphenopalatina çıkar.",
    "E": "Bu bölümden kas dalları ve a. buccalis çıkar."
   }
  },
@@ -5381,22 +4409,22 @@
   "src": "Komite slaytı",
   "stem": "A. maxillarisin pterygoid bölümünün dalları arasında aşağıdakilerden hangisi yer alır?",
   "o": [
-   "A. sphenopalatina",
+   "A. masseterica",
+   "A. tympanica anterior",
    "A. infraorbitalis",
    "A. alveolaris inferior",
-   "A. masseterica",
-   "A. tympanica anterior"
+   "A. sphenopalatina"
   ],
   "why": "3-A. masseterica",
   "kod": "Pterygoid bölüm: temporalis profunda ant/post + rr. pterygoidei + **masseterica** + buccalis.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu dal da pterygopalatin bölümdendir.",
-   "B": "Bu dal pterygopalatin bölümdendir.",
-   "C": "Bu dal mandibular bölümden çıkar.",
-   "E": "Bu dal mandibular bölümdendir."
+   "B": "Bu dal mandibular bölümdendir.",
+   "C": "Bu dal pterygopalatin bölümdendir.",
+   "D": "Bu dal mandibular bölümden çıkar.",
+   "E": "Bu dal da pterygopalatin bölümdendir."
   }
  },
  {
@@ -5408,11 +4436,11 @@
   "src": "Komite slaytı",
   "stem": "A. maxillarisin pterygopalatin bölümünün dalları arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "A. infraorbitalis",
-   "A. buccalis",
-   "A. palatina descendens",
    "A. sphenopalatina",
-   "A. alveolaris superior posterior"
+   "A. buccalis",
+   "A. alveolaris superior posterior",
+   "A. infraorbitalis",
+   "A. palatina descendens"
   ],
   "why": "4ç A. sphenopalatina",
   "kod": "Pterygopalatin: alveolaris sup post + infraorbitalis + palatina descendens + sphenopalatina.",
@@ -5420,10 +4448,10 @@
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
   "a": "B",
   "x": {
-   "A": "İnfraorbital dal da bu bölümden ayrılır.",
-   "C": "İnen damak dalı bu bölümün dalıdır.",
-   "D": "Sfenopalatin dal bu bölümün uç dalıdır.",
-   "E": "Arka üst alveol dalı bu bölümden çıkar."
+   "A": "Sfenopalatin dal bu bölümün uç dalıdır.",
+   "C": "Arka üst alveol dalı bu bölümden çıkar.",
+   "D": "İnfraorbital dal da bu bölümden ayrılır.",
+   "E": "İnen damak dalı bu bölümün dalıdır."
   }
  },
  {
@@ -5435,22 +4463,22 @@
   "src": "Komite slaytı",
   "stem": "A. temporalis superficialis hangi oluşumun arka bölümü üzerinden geçer?",
   "o": [
+   "Arcus palatoglossusun",
    "Processus zygomaticusun",
    "Collum mandibulaenin",
-   "Processus styloideusun",
    "Processus mastoideusun",
-   "Arcus palatoglossusun"
+   "Processus styloideusun"
   ],
   "why": "proc.",
   "kod": "Temporalis superficialis: parotis içinde başlar, **proc. zygomaticus** arkasından geçer.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Arter bu seviyede başlar.",
-   "C": "Bu çıkıntının yüzeyelinde a. auricularis posterior uzanır.",
+   "A": "Bu yapı ağız boşluğundadır.",
+   "C": "Arter bu seviyede başlar.",
    "D": "Bu çıkıntı a. occipitalis çıkışıyla ilişkilidir.",
-   "E": "Bu yapı ağız boşluğundadır."
+   "E": "Bu çıkıntının yüzeyelinde a. auricularis posterior uzanır."
   }
  },
  {
@@ -5462,22 +4490,49 @@
   "src": "Komite slaytı",
   "stem": "A. temporalis superficialis kaç cm yukarıda uç dallarına ayrılır?",
   "o": [
+   "5 cm",
+   "3 cm",
    "10 cm",
    "6 cm",
-   "5 cm",
-   "2 cm",
-   "3 cm"
+   "2 cm"
   ],
   "why": "5 cm kadar",
   "kod": "Temporalis superficialis: **5 cm** yukarıda r. frontalis + r. parietalis.",
   "bolum": "Şema ve komşuluk ayrıntıları",
   "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu değer uyuşmaz.",
-   "B": "Bu ölçü aorta ascendensin sternum derinliğidir.",
-   "D": "Bu ölçü slaytta verilmemiştir.",
-   "E": "Bu değer saphena magnanın femoralise açılma mesafesidir."
+   "B": "Bu değer saphena magnanın femoralise açılma mesafesidir.",
+   "C": "Bu değer uyuşmaz.",
+   "D": "Bu ölçü aorta ascendensin sternum derinliğidir.",
+   "E": "Bu ölçü slaytta verilmemiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_an_arter1",
+  "p": 19,
+  "hl": "Üst tarafında sırasıyla sağdan sola doğru buradan çıkan damarlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Arcus aortanın üst yüzünden çıkan dallar sağdan sola hangi sırayı izler?",
+  "o": [
+   "Truncus brachiocephalicus, sağ subklavian, sol CCA",
+   "Sol CCA, sağ CCA, sol subklavian",
+   "Sağ subklavian, sol subklavian, sol CCA",
+   "A. subclavia sinistra, truncus brachiocephalicus, sol CCA",
+   "Truncus brachiocephalicus, a. carotis communis sinistra, a. subclavia sinistra"
+  ],
+  "why": "Üst tarafında sırasıyla sağdan sola doğru buradan çıkan damarlar",
+  "kod": "Arcus dalları: **TB → sol CCA → sol subklavian**.",
+  "bolum": "Şema ve komşuluk ayrıntıları",
+  "akilda": "Subclavia-ICA şeması|Subclavia: vertebralis, thoracica interna, thyrocervicalis, costocervicalis · ICA halkası: communicans ant./post., cerebri ant./media/post.",
+  "a": "E",
+  "x": {
+   "A": "Sağ subklavian ayrı arcus dalı değildir.",
+   "B": "Sağ CCA doğrudan arcus'tan çıkmaz.",
+   "C": "Sağ subklavian truncus'un dalıdır.",
+   "D": "Slaytta sıra sağdan sola verilir."
   }
  }
 ]
