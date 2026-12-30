@@ -65,7 +65,7 @@
    "Kanın tek yönlü akmasını sağlamak",
    "Koroner akımı düzenlemek",
    "Kalbi perikarda bağlamak",
-   "Sağ ve sol kalpteki kanın karışmasını önler",
+   "Sağ ve sol kalbin kanını ayırmak",
    "Uyarıyı ventriküllere iletmek"
   ],
   "why": "Septum: sağ ve sol kalpteki kanın karışmasına engel olur.",
@@ -554,7 +554,7 @@
    "Yalnız mekanik bağlantıları sağlar",
    "Yalnız sıkı bağlantıları oluşturur",
    "Kimyasal sinaps bağlantılarını sağlar",
-   "Mekanik ve gap junction (elektriksel) bağlantı"
+   "Mekanik ve elektriksel (gap junction)"
   ],
   "why": "Kalp kası hücreleri interkale disk adı verilen zar yapıları ile birbirine bağlı durumdadırlar.Bu diskler aracılığı ile hücreler arasında mekanik ve gap junction olarak adlandırılan elektriksel bağlantılar sağlar.",
   "kod": "İnterkale disk: **mekanik + gap junction**.",
@@ -741,7 +741,7 @@
   "o": [
    "Geçici dışarı doğru K akımları (Ito)",
    "Hızlı açılan voltaj kapılı Na kanalları",
-   "Yavaş aktive-inaktive L ve T tipi Ca kanalları",
+   "Yavaş L ve T tipi Ca kanalları",
    "İçeri doğrultucu IK1 kanalları",
    "Gecikmiş doğrultucu IK kanalları"
   ],
@@ -1496,7 +1496,7 @@
   "stem": "Sitozoldeki Ca²⁺ dinlenim düzeyine nasıl döner?",
   "o": [
    "Yalnız T-tübüller içinde birikerek",
-   "SR'ye aktif taşınma, zardan Ca-ATPaz ile atılma",
+   "SR'ye alınarak ve zardan atılarak",
    "Yalnız hücre dışına pasif difüzyonla",
    "Yalnız troponine bağlanarak",
    "Yalnız mitokondride depolanarak"
@@ -1543,54 +1543,27 @@
  {
   "sec": "full",
   "deck": "k1_bf_kalpelektrik",
-  "p": 3,
-  "hl": "Bir kalp devrinin pompalama evresine sistol, dinlenme veya gevşeme evresine de diyastol adı verilir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp devrinde sistol ve diyastolün tanımı nedir?",
-  "o": [
-   "Sistol pompalama, diyastol dinlenme/gevşeme evresidir",
-   "Diyastol kapakların kapanma sesidir",
-   "Sistol gevşeme, diyastol pompalama evresidir",
-   "Sistol yalnız atriyumlara özgüdür",
-   "İkisi de pompalama evresidir"
-  ],
-  "why": "Bir kalp devrinin pompalama evresine sistol, dinlenme veya gevşeme evresine de",
-  "kod": "Sistol = pompalama · Diyastol = gevşeme/dinlenme.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "A",
-  "x": {
-   "B": "Diyastol bir evredir, ses değildir.",
-   "C": "Tanımlar yer değiştirmiş.",
-   "D": "Sistol hem atriyum hem ventrikülü kapsar.",
-   "E": "Diyastol gevşeme evresidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
   "p": 7,
   "hl": "Sol ventrikülden başlayarak tüm vücudu dolaştıktan sonra sağ ventriküle ulaşan dolaşım bölümüne sistemik dolaşım adı",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Sistemik dolaşım hangi bölümü kapsar?",
   "o": [
+   "Sol ventrikülden sağ atriyuma giden bölüm",
+   "Yalnız portal damarlardan geçen bölüm",
    "Sağ ventrikülden akciğerlere giden bölüm",
-   "Yalnız portal dolaşım",
    "Pulmoner arterden sol atriyuma giden bölüm",
-   "Sol ventrikülden başlayıp tüm vücudu dolaştıktan sonra sağ atriyuma ulaşan bölüm",
-   "Yalnız koroner dolaşım"
+   "Yalnız koroner damarlardan geçen bölüm"
   ],
   "why": "Sol ventrikülden başlayarak tüm vücudu dolaştıktan sonra sağ ventriküle ulaşan dolaşım",
   "kod": "Sistemik: sol ventrikül → vücut → vena kavalar → sağ atriyum.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu bölüm pulmoner dolaşımdır.",
    "B": "Slaytta bu tanım verilmemiştir.",
-   "C": "Bu yol pulmoner dolaşımdır.",
+   "C": "Bu bölüm pulmoner dolaşımdır.",
+   "D": "Bu yol pulmoner dolaşımdır.",
    "E": "Koroner dolaşım sistemik dolaşımın bir parçasıdır."
   }
  },
@@ -1603,21 +1576,21 @@
   "src": "Komite slaytı",
   "stem": "Kalbin hacim iletkeni özelliği için doğru olan hangisidir?",
   "o": [
-   "Elektriksel sinyal kasılmayı etkilemez",
-   "Kalp yalnız mekanik bir pompadır",
-   "Kalp, göğüs kafesinin oluşturduğu kapalı hacim iletkeni içinde elektriksel sinyal üreten elektromekanik bir organdır",
-   "Kalp elektriği dışarıdan alır",
+   "Çalışması için gereken elektriği dışarıdan alır",
+   "Ürettiği elektriksel sinyal kasılmayı etkilemez",
+   "Elektriksel sinyal üretmeyen mekanik bir pompadır",
+   "Kapalı hacim iletkeni içinde elektriksel sinyal üretir",
    "Hacim iletkeni yalnız kalbin kendisidir"
   ],
   "why": "Kalp kendi elektriğini kendisi üretir ve kullanır.",
   "kod": "Hacim iletkeni = iletken ortamda potansiyel kaynağı; kalp kendi elektriğini üretir.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Kalp kası bu elektrikle kasılmaya sevk edilir.",
-   "B": "Kalp aynı zamanda elektriksel sinyal üretir.",
-   "D": "Kalp kendi elektriğini kendi üretir.",
+   "A": "Kalp kendi elektriğini kendi üretir.",
+   "B": "Kalp kası bu elektrikle kasılmaya sevk edilir.",
+   "C": "Kalp aynı zamanda elektriksel sinyal üretir.",
    "E": "İnsan vücudu iletken ortamdır, kalp potansiyel kaynağıdır."
   }
  },
@@ -1630,22 +1603,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp kasında aksiyon potansiyelinin iskelet kasından işlevsel farkı nedir?",
   "o": [
-   "Kalpte AP kasılmayı tetiklemekle birlikte kasılma boyunca da sürer; süresi çok uzundur",
-   "Kalpte AP süresi iskelet kasından kısadır",
-   "Kalpte AP yalnız kasılmayı tetikler",
-   "İki kasta AP biçimi aynıdır",
-   "Kalpte AP kasılmayı engeller"
+   "Kasılmayı başlatmaz, tersine engeller",
+   "Biçimi iskelet kasındakiyle aynıdır",
+   "Kasılma boyunca sürer, süresi çok uzundur",
+   "Yalnız kasılmayı tetikler, sonra biter",
+   "Süresi iskelet kasındakinden kısadır"
   ],
   "why": "İskelet kasında aksiyon potansiyelinin işlevi kasılmayı tetiklemektir.",
   "kod": "Kalpte AP uzun + kasılma süresince sürer; iskelet kasında yalnız tetikler.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Kalpte AP süresi çok uzundur.",
-   "C": "Bu işlev iskelet kasına aittir.",
-   "D": "Biçimleri oldukça farklıdır.",
-   "E": "AP kasılmayı başlatır."
+   "A": "AP kasılmayı başlatır.",
+   "B": "Biçimleri oldukça farklıdır.",
+   "D": "Bu işlev iskelet kasına aittir.",
+   "E": "Kalpte AP süresi çok uzundur."
   }
  },
  {
@@ -1657,49 +1630,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin uyarı ve ileti sistemi nasıl tanımlanır?",
   "o": [
-   "Koroner arterlerin ağı",
-   "Kalbin dış yüzündeki yağ dokusu",
-   "Kalbi saran bağ dokusu zarı",
-   "Kapakları ventriküle bağlayan lifler",
-   "Sistol ve diyastolü düzenleyen, içinde sinir elemanları bulunan özel yapıdaki kas demeti"
+   "Sistol ve diyastolü düzenleyen özel kas demeti",
+   "Kalbi besleyen koroner arterlerin oluşturduğu ağ",
+   "Kalbi dıştan saran bağ dokusu yapısındaki zar",
+   "Kalbin dış yüzünü örten yağ dokusu tabakası",
+   "Kapakları ventriküle bağlayan lifler"
   ],
   "why": "özel yapıdaki kas demetine kalbin uyarı ve ileti sistemi denir.",
   "kod": "İleti sistemi = uzmanlaşmış kas lifleri + sinir elemanları.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu ağ kalbi besler.",
-   "B": "Bu doku ileti sistemi değildir.",
+   "B": "Bu ağ kalbi besler.",
    "C": "Bu yapı perikarddır.",
-   "D": "Bunlar korda tendinealardır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 14,
-  "hl": "Uyarı, SA’da yavaş Atriyum kasında orta, AV düğümünde en yavaş His demeti ve Purkinje liflerinde çok hızlı yayılır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İleti sisteminde depolarizasyon hızı için doğru olan hangisidir?",
-  "o": [
-   "Her bölgede aynı hızdadır",
-   "AV düğümde en hızlı, Purkinjede en yavaş",
-   "SAda yavaş, atriyum kasında orta, AV düğümde en yavaş, His-Purkinjede çok hızlı",
-   "Atriyum kasında en hızlıdır",
-   "SA düğümde en hızlıdır"
-  ],
-  "why": "Uyarı, SA’da yavaş Atriyum kasında orta, AV düğümünde en yavaş His",
-  "kod": "Hız: His-Purkinje çok hızlı > atriyum orta > SA yavaş > **AV en yavaş**.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "C",
-  "x": {
-   "A": "Hız bölgelere göre değişir.",
-   "B": "Hızlar ters verilmiştir.",
-   "D": "Atriyum kasında hız ortadır.",
-   "E": "SA düğümde yayılma yavaştır."
+   "D": "Bu doku ileti sistemi değildir.",
+   "E": "Bunlar korda tendinealardır."
   }
  },
  {
@@ -1711,76 +1657,22 @@
   "src": "Komite slaytı",
   "stem": "Uyarının atriyum ve ventrikül kasında yayılmasının sonucu nedir?",
   "o": [
-   "Her ikisi de aynı anda ventrikül sistolünü oluşturur",
-   "Atriyum kasında yayılma diyastolü oluşturur",
-   "Ventrikül sistolü atriyum sistolünden önce olur",
-   "Atriyum kasında yayılma atriyum sistolünü, ventrikül kasında yayılma ventrikül sistolünü oluşturur",
-   "Yayılma yalnız elektriksel olaydır, kasılma oluşmaz"
+   "Atriyumda atriyum diyastolü, ventrikülde sistol",
+   "Yalnız elektriksel değişim olur, kasılma oluşmaz",
+   "İkisinde de aynı anda ventrikül sistolü",
+   "Önce ventrikül sistolü, ardından atriyum sistolü",
+   "Atriyumda atriyum, ventrikülde ventrikül sistolü"
   ],
   "why": "Uyarının atrium kasında yayılması sonucunda atrium sistolü, ventrikül kasında yayılması sonucu",
   "kod": "Atriyum yayılımı → atriyum sistolü · ventrikül yayılımı → ventrikül sistolü (AV gecikme 0,1 sn).",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Sistoller ardışıktır.",
-   "B": "Yayılma sistolü başlatır.",
-   "C": "Atriyum sistolü önce gelir.",
-   "E": "Yayılma kasılmayla sonuçlanır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 16,
-  "hl": "Ektopik uyarılar kalbin çeşitli bölümlerinin kasılma sıralamasını bozar, kalbin pompalayıcı etkisinin zayıflamasına yol açar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ektopik uyarıların sonucu nedir?",
-  "o": [
-   "Dinlenim potansiyelini pozitifleştirir",
-   "Kasılma sıralamasını bozar ve kalbin pompalayıcı etkisini zayıflatır",
-   "İleti hızını her bölgede eşitler",
-   "Kalbin pompalama gücünü artırır",
-   "AV düğümdeki gecikmeyi ortadan kaldırır"
-  ],
-  "why": "Ektopik uyarılar kalbin çeşitli bölümlerinin kasılma sıralamasını bozar, kalbin pompalayıcı etkisinin",
-  "kod": "Ektopik odak (AV, Purkinje) → sıralama bozulur → pompalama zayıflar.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "B",
-  "x": {
-   "A": "Bu değişim pacemaker mekanizmasıyla ilgilidir.",
-   "C": "İleti hızı bölgelere göre farklıdır.",
-   "D": "Ektopik uyarılar pompalamayı zayıflatır.",
-   "E": "Slaytta böyle bir etki verilmemiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 17,
-  "hl": "Bu hız iskelet kasının 1/10 kadar bir hızdır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp kasındaki ileti hızı iskelet kasına göre nasıldır?",
-  "o": [
-   "Purkinje liflerinden hızlıdır",
-   "AV düğümden yavaştır",
-   "İskelet kasının yaklaşık 1/10u kadardır",
-   "İskelet kasının 10 katıdır",
-   "İskelet kasıyla aynıdır"
-  ],
-  "why": "Bu hız iskelet kasının 1/10 kadar bir hızdır",
-  "kod": "Kalp kası 0,3 m/s ≈ iskelet kasının **1/10**'u.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "C",
-  "x": {
-   "A": "Purkinje liflerinde hız 2-5 m/s ile daha yüksektir.",
-   "B": "AV düğümde hız 0,05 m/s ile en düşüktür.",
-   "D": "Kalp kasında hız daha düşüktür.",
-   "E": "Hızlar farklıdır."
+   "A": "Yayılma sistolü başlatır.",
+   "B": "Yayılma kasılmayla sonuçlanır.",
+   "C": "Sistoller ardışıktır.",
+   "D": "Atriyum sistolü önce gelir."
   }
  },
  {
@@ -1792,49 +1684,22 @@
   "src": "Komite slaytı",
   "stem": "Hangi hücrelerde platolu aksiyon potansiyeli görülür?",
   "o": [
-   "Atriyum ve ventrikül kası hücrelerinde",
    "Yalnız AV düğüm hücrelerinde",
    "Yalnız SA düğüm hücrelerinde",
-   "Yalnız yavaş ileti liflerinde",
-   "Yalnız iskelet kası hücrelerinde"
+   "Atriyum ve ventrikül kasında",
+   "Yalnız iskelet kası hücrelerinde",
+   "Yalnız yavaş ileti liflerinde"
   ],
   "why": "Atrium ve ventrikül hücrelerinde platolu aksiyon potansiyeli görülür.",
   "kod": "Platolu AP: atriyum + ventrikül (hızlı lifler); DZP -85/-95 mV.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu hücrelerde depolarizasyon Ca2+ ile olur.",
-   "C": "Bu hücrelerde pacemaker potansiyeli görülür.",
-   "D": "Platolu AP hızlı liflerdedir.",
-   "E": "İskelet kasında AP kısadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 23,
-  "hl": "Faz 1: Erken Repolarizasyon Evresi",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Ventriküler aksiyon potansiyelinin fazları için doğru sıralama hangisidir?",
-  "o": [
-   "Faz 3 dinlenim evresidir",
-   "Faz 4 erken repolarizasyondur",
-   "Faz 0 plato, faz 2 hızlı depolarizasyon",
-   "Faz 0 hızlı depolarizasyon, faz 1 erken repolarizasyon, faz 2 plato, faz 3 repolarizasyon, faz 4 dinlenim",
-   "Faz 1 plato evresidir"
-  ],
-  "why": "Faz 1: Erken Repolarizasyon Evresi",
-  "kod": "0 depolarizasyon · 1 erken repolarizasyon · 2 plato · 3 repolarizasyon · 4 dinlenim.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "D",
-  "x": {
-   "A": "Dinlenim faz 4tür.",
-   "B": "Erken repolarizasyon faz 1dir.",
-   "C": "Faz 0 hızlı depolarizasyondur.",
-   "E": "Plato faz 2dir."
+   "A": "Bu hücrelerde depolarizasyon Ca2+ ile olur.",
+   "B": "Bu hücrelerde pacemaker potansiyeli görülür.",
+   "D": "İskelet kasında AP kısadır.",
+   "E": "Platolu AP hızlı liflerdedir."
   }
  },
  {
@@ -1846,76 +1711,22 @@
   "src": "Komite slaytı",
   "stem": "Plato fazında (faz 2) hangi değişiklikler olur?",
   "o": [
-   "IK1 kanalları dinlenim potansiyelini korur",
-   "Voltaj kapılı Na+ kanalları açılır",
-   "Ca2+ geçirgenliği azalır",
    "Hızlı K+ kanalları açılır, K+ çıkışı artar",
-   "Hızlı K+ kanalları kapanır, K+ çıkışı azalır, Ca2+ geçirgenliği artar"
+   "Voltaj kapılı Na+ kanalları açılır",
+   "IK1 kanalları dinlenim potansiyelini korur",
+   "K+ çıkışı azalır, Ca2+ geçirgenliği artar",
+   "Ca2+ geçirgenliği azalır"
   ],
   "why": "Faz 2: Plato Fazı. Bu fazda hızlı K+ kanalları kapanır ve",
   "kod": "Faz 2: K+ çıkışı ↓ + **Ca2+ geçirgenliği ↑** → plato.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu olay faz 4e aittir.",
-   "B": "Bu olay faz 0dır.",
-   "C": "Plato fazında kalsiyum geçirgenliği artar.",
-   "D": "Bu değişim faz 1 ve faz 3te görülür."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 27,
-  "hl": "Sinoatriyal düğüm ve atriyoventriküler düğümde ise Na kanalları yoktur/işlevsiz (inaktive) durumdadırlar.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "SA ve AV düğüm hücrelerinde depolarizasyon nasıl sağlanır?",
-  "o": [
-   "Cl- akımıyla",
-   "Na+ kanalları işlevsiz olduğu için içeri doğru Ca2+ akımıyla",
-   "Na/K pompasıyla",
-   "Gecikmiş doğrultucu K+ akımıyla",
-   "Hızlı Na+ akımıyla"
-  ],
-  "why": "Sinoatriyal düğüm ve atriyoventriküler düğümde ise Na kanalları yoktur/işlevsiz (inaktive) durumdadırlar.",
-  "kod": "SA/AV: Na+ kanalı işlevsiz → depolarizasyon **Ca2+** akımıyla.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "B",
-  "x": {
-   "A": "Bu akım erken repolarizasyona katkıda bulunur.",
-   "C": "Bu pompa iyon gradyanlarını korur.",
-   "D": "Bu akım repolarizasyonu sağlar.",
-   "E": "Bu hücrelerde Na+ kanalları yok veya inaktivedir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 29,
-  "hl": "Plato evresinin temel sorumlusu plazma zarındaki yavaş aktive ve inaktive olan Ca iyon kanalları (L ve T tipi)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Plato evresinin temel sorumlusu hangi kanallardır?",
-  "o": [
-   "Hızlı Na+ kanalları",
-   "Cl- kanalları",
-   "Yavaş aktive ve inaktive olan L ve T tipi Ca2+ kanalları",
-   "IK1 kanalları",
-   "Ito kanalları"
-  ],
-  "why": "Plato evresinin temel sorumlusu plazma zarındaki yavaş aktive ve inaktive olan",
-  "kod": "Plato: yavaş **L ve T tipi Ca2+** kanalları; Ca2+ akımı ≈ -35 mVde yüksek.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "C",
-  "x": {
-   "A": "Bu kanallar faz 0dan sorumludur.",
-   "B": "Bu kanallar faz 1e katkıda bulunur.",
-   "D": "Bu kanallar dinlenim potansiyelini korur.",
-   "E": "Bu kanallar erken repolarizasyonda rol oynar."
+   "A": "Bu değişim faz 1 ve faz 3'te görülür.",
+   "B": "Bu olay faz 0'dır.",
+   "C": "Bu olay faz 4'e aittir.",
+   "E": "Plato fazında kalsiyum geçirgenliği artar."
   }
  },
  {
@@ -1925,24 +1736,24 @@
   "hl": "Ca-Na değiş-tokuş mekanizması (1Ca2+ içeri, 3Na+ dışarı)",
   "tag": "slayt",
   "src": "Komite slaytı",
-  "stem": "Evre 3te katkıda bulunan Ca-Na değiş-tokuş mekanizması hangi yönde çalışır?",
+  "stem": "Evre 3'te katkıda bulunan Ca-Na değiş-tokuş mekanizması hangi yönde çalışır?",
   "o": [
-   "3 Na+ dışarı, 2 K+ içeri",
+   "2 Ca2+ içeri, 2 Na+ dışarı",
+   "1 Ca2+ içeri, 3 Na+ dışarı",
    "Yalnız K+ taşır",
    "1 Ca2+ dışarı, 3 Na+ içeri",
-   "1 Ca2+ içeri, 3 Na+ dışarı",
-   "2 Ca2+ içeri, 2 Na+ dışarı"
+   "3 Na+ dışarı, 2 K+ içeri"
   ],
   "why": "Ca-Na değiş-tokuş mekanizması (1Ca2+ içeri, 3Na+ dışarı)",
   "kod": "Bu slaytta evre 3: IK + IK1 + Ca-Na değiş-tokuşu (**1 Ca2+ içeri / 3 Na+ dışarı**).",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu 3Na-2K pompasıdır.",
-   "B": "Bu mekanizma Ca ve Na taşır.",
-   "C": "Slaytta yönler bunun tersidir.",
-   "E": "Oranlar slaytla uyuşmaz."
+   "A": "Oranlar slaytla uyuşmaz.",
+   "C": "Bu mekanizma Ca ve Na taşır.",
+   "D": "Slaytta yönler bunun tersidir.",
+   "E": "Bu 3Na-2K pompasıdır."
   }
  },
  {
@@ -1954,22 +1765,22 @@
   "src": "Komite slaytı",
   "stem": "Dinlenim evresinde (evre 4) rol alan yapılar hangileridir?",
   "o": [
-   "Yalnız L tipi Ca2+ kanalları",
+   "Hızlı Na+ kanalları ve içe Na+ akımı",
    "Yalnız Cl- akımları",
-   "Yalnız Ito kanalları",
-   "Hızlı Na+ kanalları",
-   "Depolarizasyonla kapanıp hiperpolarizasyonla açılan IK1 kanalları ve elektrojenik 3Na-2K pompası"
+   "IK1 kanalları ve elektrojenik Na-K pompası",
+   "Yalnız L tipi Ca2+ kanalları ve Ca2+ girişi",
+   "Yalnız Ito kanalları ve dışa K+ akımı"
   ],
   "why": "Dinlenim (evre 4) ve Pacemaker Potansiyel Evresi (IK1) Dinlenim potansiyelinin belirlenmesinde",
   "kod": "Evre 4: **IK1** + 3Na-2K pompası (3 Na+ dışarı / 2 K+ içeri, elektrojenik).",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu kanallar plato fazında rol alır.",
-   "B": "Bu akımlar faz 1e katkıda bulunur.",
-   "C": "Bu kanallar erken repolarizasyondadır.",
-   "D": "Bu kanallar faz 0da açılır."
+   "A": "Bu kanallar faz 0'da açılır.",
+   "B": "Bu akımlar faz 1'e katkıda bulunur.",
+   "D": "Bu kanallar plato fazında rol alır.",
+   "E": "Bu kanallar erken repolarizasyondadır."
   }
  },
  {
@@ -1981,11 +1792,11 @@
   "src": "Komite slaytı",
   "stem": "Repolarizasyon döneminde membranın hiperpolarize kalmasının nedeni nedir?",
   "o": [
-   "K+ kanallarının açık kalma süresinin uzun olması",
-   "Na/K pompasının durması",
-   "Ca2+ girişinin sürmesi",
-   "Na+ kanallarının açık kalması",
-   "IK1 kanallarının kapanması"
+   "K+ kanallarının uzun süre açık kalması",
+   "Ca2+ girişinin uzun süre devam etmesi",
+   "Na+ kanallarının uzun süre açık kalması",
+   "IK1 kanallarının kapanması",
+   "Na/K pompasının durması"
   ],
   "why": "Açık kalma süresi uzun olduğu için membran hiperpolarize durumdadır.",
   "kod": "K+ kanalları uzun açık → hiperpolarizasyon → yavaş kapanır + Na/K pompa → DZP.",
@@ -1993,10 +1804,10 @@
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
   "a": "A",
   "x": {
-   "B": "Pompa aktivasyonu dinlenim potansiyeline ulaştırır.",
-   "C": "Kalsiyum girişi plato fazındadır.",
-   "D": "Sodyum girişi depolarizasyon yapar.",
-   "E": "Bu kanallar hiperpolarizasyonla açılır."
+   "B": "Kalsiyum girişi plato fazındadır.",
+   "C": "Sodyum girişi depolarizasyon yapar.",
+   "D": "Bu kanallar hiperpolarizasyonla açılır.",
+   "E": "Pompa aktivasyonu dinlenim potansiyeline ulaştırır."
   }
  },
  {
@@ -2008,21 +1819,21 @@
   "src": "Komite slaytı",
   "stem": "Pacemaker hücresinin hiperpolarizasyonunda hangi kanallar açılarak eşik değere ulaşılır?",
   "o": [
-   "Gecikmiş doğrultucu K+ kanalları",
-   "Sızıntı Na kanalları olarak bilinen If kanalları",
-   "L tipi Ca2+ kanalları",
    "Ito kanalları",
+   "Gecikmiş doğrultucu K+ kanalları",
+   "L tipi Ca2+ kanalları",
+   "If (sızıntı Na) kanalları",
    "IK1 kanalları"
   ],
   "why": "sızıntı Na kanalları olarak bilinen If kanalları açılarak eşik değere ulaşır",
   "kod": "Pacemaker: hiperpolarizasyonda **If (sızıntı Na)** açılır → eşik → T/L tipi Ca2+ ile AP.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu kanallar repolarizasyonu sağlar.",
+   "A": "Bu kanallar erken repolarizasyondadır.",
+   "B": "Bu kanallar repolarizasyonu sağlar.",
    "C": "Bu kanallar depolarizasyon fazında açılır.",
-   "D": "Bu kanallar erken repolarizasyondadır.",
    "E": "Bu kanallar dinlenim potansiyelini korur."
   }
  },
@@ -2035,22 +1846,22 @@
   "src": "Komite slaytı",
   "stem": "Kalp kasında aksiyon potansiyeli ile kasılmanın zamansal ilişkisi nedir?",
   "o": [
-   "AP kasılmadan çok kısadır",
-   "AP ile kasılma hiç örtüşmez",
-   "Kasılma AP başlamadan önce başlar",
-   "AP ve kasılma birbiri üzerine binmiştir; AP bittiğinde kasılma da sona erer",
-   "AP bittikten sonra kasılma başlar"
+   "AP ile kasılma hiçbir evrede örtüşmez",
+   "Kasılma, AP başlamadan önce başlar",
+   "AP, kasılmadan çok daha kısa sürer",
+   "Kasılma, AP bittikten sonra başlar",
+   "Örtüşürler; AP bitince kasılma da biter"
   ],
   "why": "AP bittiğinde aynı zamanda kasılma da sona erer.",
   "kod": "Kalpte AP ve kasılma **üst üste biner**; AP bitince kasılma biter.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Kalpte AP uzun sürelidir.",
-   "B": "Kalpte örtüşme vardır.",
-   "C": "Elektriksel olay mekanik olaydan öncedir.",
-   "E": "Bu ilişki iskelet kasına aittir."
+   "A": "Kalpte örtüşme vardır.",
+   "B": "Elektriksel olay mekanik olaydan öncedir.",
+   "C": "Kalpte AP uzun sürelidir.",
+   "D": "Bu ilişki iskelet kasına aittir."
   }
  },
  {
@@ -2062,11 +1873,11 @@
   "src": "Komite slaytı",
   "stem": "Kalp kasında depolarizasyon sırasında hücre içi Ca2+ artışının kaynakları arasında hangisi yer alır?",
   "o": [
-   "Yalnız If kanalları",
-   "Plazma zarındaki Ca kanallarından giriş ve Na-Ca değiş-tokuşu",
-   "Yalnız K+ kanalları",
-   "Yalnız Na/K pompası",
-   "Yalnız Cl- akımları"
+   "Cl- kanallarından Cl- akımı",
+   "Zardaki Ca kanalları ve Na-Ca değişimi",
+   "If kanallarından içe Na+ akımı",
+   "K+ kanallarından dışa K+ akımı",
+   "Zardaki Na/K pompasının hızlı çalışması"
   ],
   "why": "Kalp kasının kasılması, iskelet kasındaki gibi, hücre içi Ca2+ konsantrasyonunun artması",
   "kod": "Hücre içi Ca2+ ↑: zar Ca kanalları + Na-Ca değiş-tokuşu (içeride Na+ kritik düzeyin üstünde olmalı).",
@@ -2074,10 +1885,10 @@
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
   "a": "B",
   "x": {
-   "A": "Bu kanallar pacemaker potansiyeline aittir.",
-   "C": "Potasyum akımları repolarizasyonla ilgilidir.",
-   "D": "Bu pompa sodyum ve potasyum taşır.",
-   "E": "Bu akımlar faz 1e katkıda bulunur."
+   "A": "Bu akımlar faz 1'e katkıda bulunur.",
+   "C": "Bu kanallar pacemaker potansiyeline aittir.",
+   "D": "Potasyum akımları repolarizasyonla ilgilidir.",
+   "E": "Bu pompa sodyum ve potasyum taşır."
   }
  },
  {
@@ -2090,75 +1901,21 @@
   "stem": "Kalp kasının çizgili kastan farkı olarak kasılma gücü neye bağlıdır?",
   "o": [
    "Aksiyon potansiyelinin süresinin kısalmasına",
-   "İnterkale disk sayısının azalmasına",
    "K+ çıkışının artmasına",
+   "Salınan Ca2+ miktarının artmasına",
    "Na+ girişinin azalmasına",
-   "Membran eksitasyonu sırasında salınan Ca2+ miktarının artmasına"
+   "İnterkale disk sayısının azalmasına"
   ],
   "why": "Membran eksitasyonu sırasında salgılanan Ca+2 miktarı arttıkça kalp kasında oluşan kasılma",
   "kod": "Kalpte kasılma gücü ← salınan **Ca2+ miktarı** (çizgili kastan farkı).",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "E",
-  "x": {
-   "A": "Kalpte AP süresi uzundur.",
-   "B": "Diskler iletiyi kolaylaştırır.",
-   "C": "Potasyum çıkışı repolarizasyonla ilgilidir.",
-   "D": "Sodyum girişi depolarizasyonu sağlar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 42,
-  "hl": "Kalp kasının gevşemesi için miyofilamentlerden Ca2+ un uzaklaştırılması gerekir. Bu da en az üç farklı mekanizma ile gerçekleşmektedir:",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kalp kasının gevşemesinde Ca2+ uzaklaştırma mekanizmaları hangileridir?",
-  "o": [
-   "SRdeki Ca-ATPaz pompası, hücre zarındaki Ca-ATPaz pompası ve Na-Ca değiş-tokuşu",
-   "Yalnız Ito ve IK1 kanalları",
-   "Yalnız SRdeki Ca-ATPaz pompası",
-   "Na/K pompası ve If kanalları",
-   "L tipi Ca2+ kanalları ve ryanodin reseptörleri"
-  ],
-  "why": "Kalp kasının gevşemesi için miyofilamentlerden Ca2+ un uzaklaştırılması gerekir. Bu da",
-  "kod": "Gevşeme: SR Ca-ATPaz + zar Ca-ATPaz + **Na-Ca değiş-tokuşu**.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "A",
-  "x": {
-   "B": "Bu kanallar potasyum akımlarıyla ilgilidir.",
-   "C": "Slaytta en az üç mekanizma verilmiştir.",
-   "D": "Bunlar kalsiyum uzaklaştırmaz.",
-   "E": "Bu yapılar kalsiyum girişi/salınımı sağlar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_bf_kalpelektrik",
-  "p": 43,
-  "hl": "Interkale disk zarlarının elektriksel iletkenliği hücre zarının iletkenliğinden 400 kat daha fazladır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "İnterkale disk zarlarının elektriksel iletkenliği hücre zarına göre kaç kat fazladır?",
-  "o": [
-   "40 kat",
-   "1/10 kat",
-   "400 kat",
-   "10 kat",
-   "4 kat"
-  ],
-  "why": "Interkale disk zarlarının elektriksel iletkenliği hücre zarının iletkenliğinden 400 kat daha",
-  "kod": "İnterkale disk iletkenliği hücre zarının **400 katı**.",
-  "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
-  "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
   "a": "C",
   "x": {
-   "A": "Slaytta verilen değer 400 kattır.",
-   "B": "Bu oran kalp kası ileti hızının iskelet kasına oranıdır.",
-   "D": "Slaytta oran 400 kattır.",
-   "E": "Bu değer slaytla uyuşmaz."
+   "A": "Kalpte AP süresi uzundur.",
+   "B": "Potasyum çıkışı repolarizasyonla ilgilidir.",
+   "D": "Sodyum girişi depolarizasyonu sağlar.",
+   "E": "Diskler iletiyi kolaylaştırır."
   }
  },
  {
@@ -2170,22 +1927,22 @@
   "src": "Komite slaytı",
   "stem": "Aritmi nasıl tanımlanır?",
   "o": [
-   "Kapakların tam kapanamamasıdır",
-   "Yalnız kalbin yavaş atmasıdır",
-   "Kalbin çok hızlı, çok yavaş veya düzensiz atması durumudur",
-   "Yalnız kalbin hızlı atmasıdır",
-   "Kalp seslerinin çift duyulmasıdır"
+   "Kalbin yalnız normalden yavaş atması",
+   "Kalp seslerinin çift duyulması",
+   "Kalbin yalnız normalden hızlı atması",
+   "Çok hızlı, çok yavaş veya düzensiz atım",
+   "Kapakların tam kapanamaması"
   ],
   "why": "Kalp ritim bozukluğu (ARİTMİ), kalbin çok hızlı, çok yavaş veya düzensiz",
   "kod": "Aritmi = hızlı / yavaş / düzensiz atım.",
   "bolum": "Kalp siklusu, atım sayısı ve uyarılma-kasılma",
   "akilda": "Siklus ve kasılma|**Kalp siklusu 0,8 saniye**: **0,53 sn diyastol**, **0,27 sn sistol** · Kalp hızlandıkça süreler kısalır, **en çok diyastol** etkilenir · İnsan vücudunda **4-6 litre kan** vardır; kalp her gün yaklaşık **7500 litre (7,5 ton)** kan pompalar · **Kalp atım sayısı**: dinlenmede genç sağlıklı erkekte **65-75/dk** (kadınlarda biraz yüksek); **60-100/dk sinüs ritmi**; **60 altı bradikardi**, **100 üstü taşikardi**; frekans **yaşla ve uykuda azalır**, **egzersiz, heyecan, korku, stres ve ısı artışıyla artar** · **Aritmi**: kalbin **çok hızlı, çok yavaş veya düzensiz** atması · **AP-kasılma ilişkisi**: iskelet kasında AP kısa, **AP biter bitmez kasılma ölçülebilir**; kalp kasında AP uzun, **AP ve kasılma birbiri üzerine binmiştir**, **AP bittiğinde kasılma da sona erer** · Kasılma **hücre içi Ca²⁺ artışıyla** başlar: **1) plazma zarı Ca kanallarından giriş**, **2) Na-Ca değiş tokuşu** (içerde Na⁺ kritik değerin üzerinde olmalı), **3) artan Ca²⁺ etkisiyle SR'den Ca²⁺ salınması** · **AP, T-tübül zarındaki voltaja duyarlı L-Ca kanallarını** aktive eder; **salgılanan Ca²⁺ arttıkça kasılma gücü artar (çizgili kastan farkı)** · Gevşeme için Ca²⁺ uzaklaştırılır: **SR'deki Ca-ATPaz**, **hücre zarındaki Ca-ATPaz**, **hücre zarındaki Na-Ca değiş tokuşu**",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu durum yetmezliktir.",
-   "B": "Tanım üç durumu kapsar.",
-   "D": "Yavaş ve düzensiz atım da aritmidir.",
-   "E": "Bu bulgu ikinci sesin çiftleşmesidir."
+   "A": "Tanım üç durumu kapsar.",
+   "B": "Bu bulgu ikinci sesin çiftleşmesidir.",
+   "C": "Yavaş ve düzensiz atım da aritmidir.",
+   "E": "Bu durum yetmezliktir."
   }
  }
 ]
