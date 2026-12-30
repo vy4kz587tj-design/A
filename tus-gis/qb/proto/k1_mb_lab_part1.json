@@ -1298,82 +1298,28 @@
  {
   "sec": "full",
   "deck": "k1_mb_lab",
-  "p": 11,
-  "hl": "Genellikle / kullanılan Sıcaklıkları 35-37C",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Etüvde genellikle kullanılan sıcaklık hangisidir?",
-  "o": [
-   "20-25 °C",
-   "44-45 °C",
-   "35-37 °C",
-   "121 °C",
-   "55-60 °C"
-  ],
-  "why": "Genellikle / kullanılan Sıcaklıkları 35-37C’dir.",
-  "kod": "Etüv **35-37 °C**: vücut ısısı.",
-  "bolum": "Ek sorular",
-  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "C",
-  "x": {
-   "A": "Slaytta verilen aralık daha yüksektir.",
-   "B": "Slaytta böyle bir aralık verilmez.",
-   "D": "Bu değer otoklav sıcaklığıdır.",
-   "E": "Etüv için verilen değer değildir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_mb_lab",
-  "p": 12,
-  "hl": "Çoğunlukla besiyeri ve kültürlerin",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Otoklav çoğunlukla neyin sterilizasyonunda kullanılır?",
-  "o": [
-   "Lam ve lamellerin",
-   "Besiyeri ve kültürlerin",
-   "Eldiven ve önlüklerin",
-   "Mikroskop ve merceklerin",
-   "Boya ve antiseptiklerin"
-  ],
-  "why": "Çoğunlukla besiyeri ve kültürlerin / sterilizasyonunda kullanılır.",
-  "kod": "Otoklav: **besiyeri + kültür**.",
-  "bolum": "Ek sorular",
-  "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "B",
-  "x": {
-   "A": "Slaytta besiyeri ve kültür verilir.",
-   "C": "Slaytta verilen kullanım farklıdır.",
-   "D": "Mikroskop sterilize edilmez, temiz bırakılır.",
-   "E": "Slaytta böyle bir kullanım verilmez."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_mb_lab",
   "p": 13,
   "hl": "Katı / besiyerlerinin eritilmesi",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Katı besiyerlerinin eritilmesinde hangi aygıt kullanılabilir?",
   "o": [
-   "pH-metre",
    "Santrifüj",
-   "Güvenlik kabini",
    "Vorteks",
-   "Benmari"
+   "Benmari",
+   "Güvenlik kabini",
+   "pH-metre"
   ],
   "why": "Kültür hazırlarken inkübatör / olarak / kullanılabilir.Katı / besiyerlerinin eritilmesi amacıyla da / kullanılabilir.",
   "kod": "Besiyerini eritmek: **benmari**.",
   "bolum": "Ek sorular",
   "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "pH ölçümü yapar.",
-   "B": "Ayırma işlemi yapar.",
-   "C": "Çalışma ortamı sağlar.",
-   "D": "Karıştırma işlemi yapar."
+   "A": "Ayırma işlemi yapar.",
+   "B": "Karıştırma işlemi yapar.",
+   "D": "Çalışma ortamı sağlar.",
+   "E": "pH ölçümü yapar."
   }
  },
  {
@@ -1385,11 +1331,11 @@
   "src": "Komite slaytı",
   "stem": "pH'ın slaytta verilen tanımı hangisidir?",
   "o": [
-   "Çözeltinin sıcaklık değeri",
-   "Hidrojen iyonu derişiminin logaritması",
    "Hidroksil iyonu derişiminin karekökü",
+   "Hidrojen iyonu derişiminin logaritması",
+   "Çözünmüş oksijen miktarı",
    "Çözeltinin yoğunluğunun ölçüsü",
-   "Çözünmüş oksijen miktarı"
+   "Çözeltinin sıcaklık değeri"
   ],
   "why": "(pH: H / iyonu / konsantrasyonunun / logaritması)",
   "kod": "pH = **H iyonunun logaritması**, 0-14.",
@@ -1397,10 +1343,10 @@
   "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
   "a": "B",
   "x": {
-   "A": "pH sıcaklık değildir.",
-   "C": "Slaytta hidrojen iyonu verilir.",
+   "A": "Slaytta hidrojen iyonu verilir.",
+   "C": "Slaytta böyle bir tanım yoktur.",
    "D": "pH derişimle tanımlanır.",
-   "E": "Slaytta böyle bir tanım yoktur."
+   "E": "pH sıcaklık değildir."
   }
  },
  {
@@ -1413,21 +1359,21 @@
   "stem": "Sürüntü (swab) örneği almada kullanılan gereç hangisidir?",
   "o": [
    "Pastör pipeti",
-   "Cam baget",
    "Öze",
-   "Eküvyon",
-   "Drigalski spatülü"
+   "Cam baget",
+   "Drigalski spatülü",
+   "Eküvyon"
   ],
   "why": "Swab / alma / genellikle / yapılmış / işleminde",
   "kod": "Sürüntü = **eküvyon**.",
   "bolum": "Ek sorular",
   "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Sıvı aktarımında kullanılır.",
-   "B": "Karıştırma amacıyla kullanılır.",
-   "C": "Besiyerine ekim ve yaymada kullanılır.",
-   "E": "Petride yayma için kullanılır."
+   "B": "Besiyerine ekim ve yaymada kullanılır.",
+   "C": "Karıştırma amacıyla kullanılır.",
+   "D": "Petride yayma için kullanılır."
   }
  },
  {
@@ -1439,22 +1385,22 @@
   "src": "Komite slaytı",
   "stem": "Özenin sterilitesi nasıl sağlanmış olur?",
   "o": [
-   "Alevde kor haline gelene kadar tutulduğunda",
-   "Kullanıldıktan sonra havada soğutulduğunda",
-   "Bek alevinden yalnız bir kez geçirildiğinde",
    "Saf sudan geçirilip kurutulduğunda",
-   "Alkole batırılmış pamukla silindiğinde"
+   "Alevde kor haline gelene kadar tutulduğunda",
+   "Bek alevinden yalnız bir kez geçirildiğinde",
+   "Alkole batırılmış pamukla silindiğinde",
+   "Kullanıldıktan sonra havada soğutulduğunda"
   ],
   "why": "Öze alevde tutularak steril edilir. Alevde kor haline gelinceye / kadar tutulduğunda sterilite sağlanmış olur.",
   "kod": "Öze **kor olunca** sterildir.",
   "bolum": "Ek sorular",
   "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Soğutma sterilizasyon değildir.",
+   "A": "Durulama sterilizasyon sağlamaz.",
    "C": "Kor haline gelmesi gerekir.",
-   "D": "Durulama sterilizasyon sağlamaz.",
-   "E": "Slaytta alev yöntemi verilir."
+   "D": "Slaytta alev yöntemi verilir.",
+   "E": "Soğutma sterilizasyon değildir."
   }
  },
  {
@@ -1466,21 +1412,21 @@
   "src": "Komite slaytı",
   "stem": "Drigalski spatülü petri kutusundaki besiyerine aktarılan sıvıya ne yapar?",
   "o": [
-   "Besiyerinden sıvıyı çeker",
-   "Sıvıyı steril eder",
-   "Katı besiyeri yüzeyine yayar",
    "Sıvıyı süzer",
+   "Sıvıyı steril eder",
+   "Besiyerinden sıvıyı çeker",
+   "Katı besiyeri yüzeyine yayar",
    "Sıvıyı karıştırıp homojenleştirir"
   ],
   "why": "besiyerinin / yaymada / Petri / yüzeyine / kullanılır.",
   "kod": "Drigalski: **yüzeye yay**.",
   "bolum": "Ek sorular",
   "akilda": "Sık karışan|Etüv 35-37 °C inkübasyon · Otoklav nemli ısı · Pastör fırını kuru ısı · Öze ekim, Drigalski yayma, eküvyon sürüntü",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Spatül yayma için kullanılır.",
+   "A": "Süzme membran filtreyle yapılır.",
    "B": "Sterilizasyon ayrı bir işlemdir.",
-   "D": "Süzme membran filtreyle yapılır.",
+   "C": "Spatül yayma için kullanılır.",
    "E": "Karıştırma vorteksle yapılır."
   }
  },
@@ -1495,8 +1441,8 @@
   "o": [
    "Fiksasyon",
    "İnokülüm",
-   "İnokülasyon",
    "Besiyeri",
+   "İnokülasyon",
    "Kültür"
   ],
   "why": "Mikrobiyolojide kullanılan / bazı terimler",
@@ -1506,8 +1452,8 @@
   "a": "A",
   "x": {
    "B": "Besiyerine bir defada aktarılan miktardır.",
-   "C": "Besiyerine ekim işlemidir.",
-   "D": "Üreme ortamının adıdır.",
+   "C": "Üreme ortamının adıdır.",
+   "D": "Besiyerine ekim işlemidir.",
    "E": "Mikroorganizma üremiş besiyeridir."
   }
  }

@@ -2405,55 +2405,28 @@
  {
   "sec": "full",
   "deck": "k1_an_kalp3",
-  "p": 109,
-  "hl": "sulcus / interventricularis posterior’un üstünde sağ koroner arterden ayrılır",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. interventricularis posterior (PDA) nereden ayrılır?",
-  "o": [
-   "Sağ koroner arterden",
-   "Sinus coronariustan",
-   "R. circumflexustan, her zaman",
-   "Sol koroner arter gövdesinden",
-   "Aorta ascendensten doğrudan"
-  ],
-  "why": "sulcus / interventricularis posterior’un üstünde sağ koroner arterden ayrılır",
-  "kod": "PDA: **RCA**'dan, arka oluk üstünde.",
-  "bolum": "Koroner damarlar ve aorta: ek sorular",
-  "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
-  "x": {
-   "B": "Bu bir vendir.",
-   "C": "Slaytta kaynak sağ koroner arterdir.",
-   "D": "Orada LAD ve circumflexus doğar.",
-   "E": "Buradan koroner ana gövdeler çıkar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp3",
   "p": 110,
   "hl": "septal arterlerin (rr. interventiculares septales) en büyüğü",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "PDA'dan ayrılan septal arterlerin adı nedir?",
   "o": [
-   "R. posterolateralis dexter",
+   "Rr. interventriculares septales",
    "Rr. atriales dextri et sinistri",
-   "Rr. laterales (rr. diagonales)",
    "Rr. atrioventriculares sinistri",
-   "Rr. interventriculares septales"
+   "Rr. laterales (rr. diagonales)",
+   "R. posterolateralis dexter"
   ],
   "why": "septal arterlerin (rr. interventiculares septales) en büyüğü",
   "kod": "Septal dallar: **rr. interventriculares septales**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu arka-yan daldır.",
    "B": "Bunlar atriyum dallarıdır.",
-   "C": "Bunlar LAD'nin yan dallarıdır.",
-   "D": "Bunlar circumflexus dallarıdır."
+   "C": "Bunlar circumflexus dallarıdır.",
+   "D": "Bunlar LAD'nin yan dallarıdır.",
+   "E": "Bu arka-yan daldır."
   }
  },
  {
@@ -2465,22 +2438,22 @@
   "src": "Komite slaytı",
   "stem": "R. nodi atrioventricularis hangi yapıyı besler?",
   "o": [
-   "Conus arteriosusu",
-   "Nodus atrioventricularisi",
-   "Nodus sinuatrialisi",
    "Sağ ventrikül ön duvarını",
-   "Sol ventrikül arka duvarını"
+   "Conus arteriosusu",
+   "Nodus sinuatrialisi",
+   "Sol ventrikül arka duvarını",
+   "Nodus atrioventricularisi"
   ],
   "why": "R. nodi atrioventricularis: Nodus atrioventricularis’i (A-V nodu besler)",
   "kod": "AV düğüm: **r. nodi atrioventricularis**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Burayı r. coni arteriosi besler.",
+   "A": "Burayı marginalis dexter dalları besler.",
+   "B": "Burayı r. coni arteriosi besler.",
    "C": "Burayı r. nodi sinuatrialis besler.",
-   "D": "Burayı marginalis dexter dalları besler.",
-   "E": "Burayı circumflexus dalları besler."
+   "D": "Burayı circumflexus dalları besler."
   }
  },
  {
@@ -2492,21 +2465,21 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada atriyum ile ventrikül arasına giden dalların adı nedir?",
   "o": [
-   "R. nodi sinuatrialis",
    "Rr. diagonales",
-   "Rr. interventriculares septales",
    "Rr. atrioventriculares",
+   "Rr. interventriculares septales",
+   "R. nodi sinuatrialis",
    "R. coni arteriosi"
   ],
   "why": "rr. atrioventriculares",
   "kod": "**Rr. atrioventriculares**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu dal SA düğümü besler.",
-   "B": "Bunlar LAD'nin yan dallarıdır.",
+   "A": "Bunlar LAD'nin yan dallarıdır.",
    "C": "Bunlar septumu besler.",
+   "D": "Bu dal SA düğümü besler.",
    "E": "Bu dal konus bölgesini besler."
   }
  },
@@ -2519,49 +2492,22 @@
   "src": "Komite slaytı",
   "stem": "A. coronaria dextra'nın beslediği alanlardan biri hangisidir?",
   "o": [
-   "Sol ventrikülün büyük bölümü",
-   "Sol atriumun büyük bölümü",
-   "Sağ ventrikülün büyük bölümü",
+   "His demeti bacakları",
    "Septumun ön 2/3'ü",
-   "His demeti bacakları"
+   "Sol ventrikülün büyük bölümü",
+   "Sağ ventrikülün büyük bölümü",
+   "Sol atriumun büyük bölümü"
   ],
   "why": "Ventriculus dexterin büyük / bölümü",
   "kod": "RCA: sağ atriyum + **sağ ventrikülün çoğu**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Sol ventrikülün çoğunu LCA besler.",
-   "B": "Sol atriyumu sol koroner arter besler.",
-   "D": "Bu bölümü r. interventricularis anterior besler.",
-   "E": "Bunları sol koroner arter besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_kalp3",
-  "p": 115,
-  "hl": "A. coronaria sinistra (LCA: left coronary artery); truncus pulmonalis’in arkasında, sol (ya da arka)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. coronaria sinistra nereden çıkar?",
-  "o": [
-   "Sol sinus aortaeden",
-   "Bulbus aortae dışından",
-   "Arcus aortaeden",
-   "Sağ sinus aortaeden",
-   "Truncus pulmonalisten"
-  ],
-  "why": "A. coronaria sinistra (LCA: left coronary artery); truncus pulmonalis’in arkasında, sol (ya da arka)",
-  "kod": "LCA: **sol sinus aortae**, truncus pulmonalis arkası.",
-  "bolum": "Koroner damarlar ve aorta: ek sorular",
-  "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
-  "x": {
-   "B": "Koronerler sinüslerden çıkar.",
-   "C": "Buradan büyük dallar çıkar.",
-   "D": "Buradan sağ koroner arter çıkar.",
-   "E": "Bu damar akciğere gider."
+   "A": "Bunları sol koroner arter besler.",
+   "B": "Bu bölümü r. interventricularis anterior besler.",
+   "C": "Sol ventrikülün çoğunu LCA besler.",
+   "E": "Sol atriyumu sol koroner arter besler."
   }
  },
  {
@@ -2573,11 +2519,11 @@
   "src": "Komite slaytı",
   "stem": "A. coronaria sinistra nerede uç dallarına ayrılır ve bunlar hangileridir?",
   "o": [
-   "Bulbus aortae içinde",
+   "Sulcus interventricularis posteriorda; PDA ve marginalis dexter",
    "Conus arteriosus önünde",
    "Sulcus coronariusta; r. interventricularis anterior ve r. circumflexus",
-   "Apex cordiste",
-   "Sulcus interventricularis posteriorda; PDA ve marginalis dexter"
+   "Bulbus aortae içinde",
+   "Apex cordiste"
   ],
   "why": "sulcus / coronarius’ta iki uç dalına / ayrılır",
   "kod": "LCA: sulcus coronariusta **LAD + circumflexus**.",
@@ -2585,10 +2531,10 @@
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
   "a": "C",
   "x": {
-   "A": "Burada sinüsler bulunur.",
+   "A": "Bunlar sağ koroner dallarıdır.",
    "B": "Burada konus dalı seyreder.",
-   "D": "Burada anastomoz olur.",
-   "E": "Bunlar sağ koroner dallarıdır."
+   "D": "Burada sinüsler bulunur.",
+   "E": "Burada anastomoz olur."
   }
  },
  {
@@ -2601,10 +2547,10 @@
   "stem": "LAD nerede ve hangi damarla anastomoz yapar?",
   "o": [
    "Incisura apicis cordiste r. interventricularis posterior ile",
-   "Sol atriyumun arka duvarında Kugel arteri ile",
-   "Sulcus coronariusun arkasında r. circumflexus ile",
    "Septum interventricularede r. nodi atrioventricularis ile",
-   "Conus arteriosus bölgesinde r. coni arteriosi ile"
+   "Conus arteriosus bölgesinde r. coni arteriosi ile",
+   "Sulcus coronariusun arkasında r. circumflexus ile",
+   "Sol atriyumun arka duvarında Kugel arteri ile"
   ],
   "why": "Incisura apicis cordis’te, r. interventricularis / posterior ile anastomoz yapar",
   "kod": "LAD ↔ PDA: **incisura apicis cordis**.",
@@ -2612,10 +2558,10 @@
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
   "a": "A",
   "x": {
-   "B": "Bu atriyal bir anastomozdur.",
-   "C": "Bunlar aynı ana gövdeden ayrılır.",
-   "D": "Slayt bu anastomozu tanımlamaz.",
-   "E": "Bunu konus dalları yapar."
+   "B": "Slayt bu anastomozu tanımlamaz.",
+   "C": "Bunu konus dalları yapar.",
+   "D": "Bunlar aynı ana gövdeden ayrılır.",
+   "E": "Bu atriyal bir anastomozdur."
   }
  },
  {
@@ -2627,22 +2573,22 @@
   "src": "Komite slaytı",
   "stem": "A. coronaria sinistra'nın iki ana dalı hangileridir?",
   "o": [
-   "R. interventricularis posterior ve r. marginalis dexter",
-   "Rr. atriales ve rr. atrioventriculares",
    "R. coni arteriosi ve r. nodi sinuatrialis",
+   "Rr. atriales ve rr. atrioventriculares",
    "R. interventricularis anterior ve r. circumflexus",
-   "A. pulmonalis dextra ve sinistra"
+   "A. pulmonalis dextra ve sinistra",
+   "R. interventricularis posterior ve r. marginalis dexter"
   ],
   "why": "A. coronaria sinistra dalları",
   "kod": "LCA: **LAD + circumflexus**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bunlar RCA dallarıdır.",
+   "A": "Bunlar genellikle RCA'dan çıkar.",
    "B": "Bunlar yan dallardır.",
-   "C": "Bunlar genellikle RCA'dan çıkar.",
-   "E": "Bunlar truncus pulmonalis dallarıdır."
+   "D": "Bunlar truncus pulmonalis dallarıdır.",
+   "E": "Bunlar RCA dallarıdır."
   }
  },
  {
@@ -2654,22 +2600,22 @@
   "src": "Komite slaytı",
   "stem": "R. circumflexus'un dallarından biri hangisidir?",
   "o": [
+   "R. posterior ventriculi sinistri",
    "R. coni arteriosi",
    "R. marginalis dexter",
-   "Rr. diagonales",
    "R. interventricularis posterior",
-   "R. posterior ventriculi sinistri"
+   "Rr. diagonales"
   ],
   "why": "r. posterior venticuli sinistri,",
   "kod": "Circumflexus: marginalis sinister, **sol arka ventrikül dalı**, Kugel.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu dal konus bölgesini besler.",
-   "B": "Bu dal sağ koroner arterindir.",
-   "C": "Bunlar LAD dallarıdır.",
-   "D": "Bu dal RCA'nın uç dalıdır."
+   "B": "Bu dal konus bölgesini besler.",
+   "C": "Bu dal sağ koroner arterindir.",
+   "D": "Bu dal RCA'nın uç dalıdır.",
+   "E": "Bunlar LAD dallarıdır."
   }
  },
  {
@@ -2682,21 +2628,21 @@
   "stem": "A. coronaria sinistra'nın beslediği alanlardan biri hangisidir?",
   "o": [
    "Sağ ventrikülün büyük bölümü",
-   "Sol ventrikülün büyük bölümü",
    "Nodus atrioventricularisin çoğu",
-   "Septumun arka bölümü",
-   "Sağ atriumun büyük bölümü"
+   "Sağ atriumun büyük bölümü",
+   "Sol ventrikülün büyük bölümü",
+   "Septumun arka bölümü"
   ],
   "why": "Ventriculus sinisterin / büyük bölümü",
   "kod": "LCA: sol atriyum + **sol ventrikülün çoğu**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Sağ ventrikülün çoğunu RCA besler.",
-   "C": "Burayı %80 oranında RCA besler.",
-   "D": "Burayı PDA besler.",
-   "E": "Sağ atriyumu a. coronaria dextra besler."
+   "B": "Burayı %80 oranında RCA besler.",
+   "C": "Sağ atriyumu a. coronaria dextra besler.",
+   "E": "Burayı PDA besler."
   }
  },
  {
@@ -2708,9 +2654,9 @@
   "src": "Komite slaytı",
   "stem": "Sinus coronarius'un taşıdığı kan miktarı nasıl tanımlanır?",
   "o": [
-   "Yalnız sağ ventrikülün kanını",
    "Yalnız sol atriyumun kanını",
    "Kalbin venöz kanının çok küçük bir bölümünü",
+   "Yalnız sağ ventrikülün kanını",
    "Akciğerlerin kanını",
    "Kalbin venöz kanının büyük bölümünü taşır"
   ],
@@ -2720,9 +2666,9 @@
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
   "a": "E",
   "x": {
-   "A": "Burayı ön venler drene eder.",
-   "B": "Burayı Marshall veni drene eder.",
-   "C": "Bu Thebesian venleri içindir.",
+   "A": "Burayı Marshall veni drene eder.",
+   "B": "Bu Thebesian venleri içindir.",
+   "C": "Burayı ön venler drene eder.",
    "D": "Bunu pulmoner venler taşır."
   }
  },
@@ -2735,22 +2681,22 @@
   "src": "Komite slaytı",
   "stem": "V. cardiaca magna sulcus coronariusta hangi artere eşlik eder?",
   "o": [
-   "R. nodi atrioventricularise",
    "R. interventricularis posteriora",
-   "A. coronaria dextraya",
    "R. circumflexusa",
-   "R. marginalis dextere"
+   "R. marginalis dextere",
+   "R. nodi atrioventricularise",
+   "A. coronaria dextraya"
   ],
   "why": "Sulcus coronarius’ta ramus circumflexus’a eşlik / eder",
   "kod": "Magna: ön olukta LAD, sulcus coronariusta **circumflexus**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu küçük bir nodal daldır.",
-   "B": "Buna v. cardiaca media eşlik eder.",
-   "C": "Buna v. cardiaca parva eşlik eder.",
-   "E": "Slaytta bu eşlik verilmez."
+   "A": "Buna v. cardiaca media eşlik eder.",
+   "C": "Slaytta bu eşlik verilmez.",
+   "D": "Bu küçük bir nodal daldır.",
+   "E": "Buna v. cardiaca parva eşlik eder."
   }
  },
  {
@@ -2762,22 +2708,22 @@
   "src": "Komite slaytı",
   "stem": "V. cardiaca parva sinus coronariusa nereden açılır ve hangi veni alabilir?",
   "o": [
-   "Sağ ucundan; bazen v. marginalis dextrayı",
-   "Sol ucundan; bazen v. cardiaca mediayı",
+   "Açılmaz; doğrudan sağ atriyuma gider",
    "Sağ ucundan; bazen pulmoner venleri",
    "Sol ucundan; bazen Marshall venini",
-   "Açılmaz; doğrudan sağ atriyuma gider"
+   "Sol ucundan; bazen v. cardiaca mediayı",
+   "Sağ ucundan; bazen v. marginalis dextrayı"
   ],
   "why": "Sinus coronarius’a sağ ucundan açılır. Bazen v. / marginalis dextra’yı alır",
   "kod": "V. cardiaca parva: **sağ uç**, bazen marginalis dextra.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Media sağ uçtan açılır.",
-   "C": "Pulmoner venler sol atriyuma açılır.",
-   "D": "Bu sol taraf venlerinin özelliğidir.",
-   "E": "Bu v. marginalis dextranın özelliğidir."
+   "A": "Bu v. marginalis dextranın özelliğidir.",
+   "B": "Pulmoner venler sol atriyuma açılır.",
+   "C": "Bu sol taraf venlerinin özelliğidir.",
+   "D": "Media sağ uçtan açılır."
   }
  },
  {
@@ -2789,22 +2735,22 @@
   "src": "Komite slaytı",
   "stem": "Vv. ventriculi sinistri posteriores nerede seyreder ve nereden açılır?",
   "o": [
-   "Sol atriyumun arka yüzünde; sinusun sağ ucundan",
    "Sağ ventrikülün önünde; doğrudan sağ atriyuma",
-   "Sol ventrikülün arkasında; sinusun sol ucundan",
    "Sulcus interventricularis anteriorda; sinusun sol ucundan",
-   "Sağ atriyum ile ventrikül arasında; sinusun sağ ucundan"
+   "Sağ atriyum ile ventrikül arasında; sinusun sağ ucundan",
+   "Sol ventrikülün arkasında; sinusun sol ucundan",
+   "Sol atriyumun arka yüzünde; sinusun sağ ucundan"
   ],
   "why": "diafragmatik yüzde, sol ventrikülün arkasında / seyreder",
   "kod": "Sol arka ventrikül venleri: **sol uç**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Burada Marshall veni seyreder.",
-   "B": "Bu ön venlerin özelliğidir.",
-   "D": "Burada v. cardiaca magna seyreder.",
-   "E": "Burada v. cardiaca parva seyreder."
+   "A": "Bu ön venlerin özelliğidir.",
+   "B": "Burada v. cardiaca magna seyreder.",
+   "C": "Burada v. cardiaca parva seyreder.",
+   "E": "Burada Marshall veni seyreder."
   }
  },
  {
@@ -2816,9 +2762,9 @@
   "src": "Komite slaytı",
   "stem": "Vv. cardiacae minimae nerede başlar?",
   "o": [
-   "Sulcus coronariusun arkasında",
    "Miyokarddaki kapiller yatakta",
    "Sağ ventrikülün ön yüzünde",
+   "Sulcus coronariusun arkasında",
    "Apex cordiste",
    "Sol atriyum arka yüzünde"
   ],
@@ -2826,10 +2772,10 @@
   "kod": "Thebesian venleri: **miyokard kapilleri**nden.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Burada parva seyreder.",
-   "C": "Burada ön venler başlar.",
+   "B": "Burada ön venler başlar.",
+   "C": "Burada parva seyreder.",
    "D": "Burada magna ve media başlar.",
    "E": "Burada Marshall veni başlar."
   }
@@ -2845,19 +2791,19 @@
   "o": [
    "Ön ve arka yarı olarak iki parçaya",
    "Üst ve alt yarı olarak iki parçaya",
-   "Atriyum ve ventrikül olarak iki parçaya",
    "Sağ ve sol kalp olarak iki parçaya",
+   "Atriyum ve ventrikül olarak iki parçaya",
    "Birbirine eşit dört ayrı boşluğa"
   ],
   "why": "fonksiyonel / olarak kalbi sağ ve sol kalp olmak üzere 2 ana parçaya",
   "kod": "İki septum: kalp → **sağ ve sol** kalp.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Slaytta bu ayrım verilmez.",
    "B": "Slayt sağ-sol ayrımı belirtir.",
-   "C": "Bunu AV septum yapar.",
+   "D": "Bunu AV septum yapar.",
    "E": "Boşlukları iki septum birlikte oluşturur."
   }
  },
@@ -2870,11 +2816,11 @@
   "src": "Komite slaytı",
   "stem": "Kalp kapaklarının slaytta belirtilen işlevi nedir?",
   "o": [
-   "Koroner damarların akımını başlatmak",
-   "Geçen kanın yönünü göstermek",
    "Elektriksel uyarıyı iletmek",
+   "Geçen kanın yönünü göstermek",
+   "Kalbi sağ ve sol yarıya ayırmak",
    "Damarlardaki kan basıncını üretmek",
-   "Kalbi sağ ve sol yarıya ayırmak"
+   "Koroner damarların akımını başlatmak"
   ],
   "why": "Kalp kapakları kalbin her iki tarafından geçen kanın / yönünü",
   "kod": "Kapaklar: kan **yönünü** belirler.",
@@ -2882,10 +2828,10 @@
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
   "a": "B",
   "x": {
-   "A": "Koroner akım diastolde olur.",
-   "C": "Bunu iletim sistemi yapar.",
+   "A": "Bunu iletim sistemi yapar.",
+   "C": "Bunu septumlar yapar.",
    "D": "Basıncı ventrikül kasılması üretir.",
-   "E": "Bunu septumlar yapar."
+   "E": "Koroner akım diastolde olur."
   }
  },
  {
@@ -2897,22 +2843,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ kalpte kan nereden gelerek dolar?",
   "o": [
-   "Vv. pulmonales ile atrium sinistruma",
-   "Aorta ile sol ventriküle",
-   "Vv. cavae ile atrium dextruma",
+   "Truncus pulmonalis ile sağ ventriküle",
    "Sinus coronarius ile sol atriyuma",
-   "Truncus pulmonalis ile sağ ventriküle"
+   "Vv. pulmonales ile atrium sinistruma",
+   "Vv. cavae ile atrium dextruma",
+   "Aorta ile sol ventriküle"
   ],
   "why": "V. cava superior ve v. cava inferior ile gelen kan atriyum / dextrum’a",
   "kod": "Sağ kalp dolumu: **VCS + VCİ**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu sol kalbin dolumudur.",
-   "B": "Aorta kanı kalpten götürür.",
-   "D": "Sinus coronarius sağ atriyuma açılır.",
-   "E": "Bu damar kanı ventrikülden alır."
+   "A": "Bu damar kanı ventrikülden alır.",
+   "B": "Sinus coronarius sağ atriyuma açılır.",
+   "C": "Bu sol kalbin dolumudur.",
+   "E": "Aorta kanı kalpten götürür."
   }
  },
  {
@@ -2924,22 +2870,22 @@
   "src": "Komite slaytı",
   "stem": "Sol kalbe gelen kanın özelliği nedir?",
   "o": [
-   "Karın ve alt taraftan gelen kirli kandır",
-   "Sağ ventrikülden gelen kirli kandır",
-   "Baş ve boyundan gelen kandır",
    "Kalbin kendi venöz kanıdır",
-   "Akciğerlerde oksijen yüklenmiş kandır"
+   "Akciğerlerde oksijen yüklenmiş kandır",
+   "Sağ ventrikülden gelen kirli kandır",
+   "Karın ve alt taraftan gelen kirli kandır",
+   "Baş ve boyundan gelen kandır"
   ],
   "why": "Akciğerlerde / oksijen",
   "kod": "Sol kalp: **oksijenli** kan.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bu VCİ kanıdır.",
-   "B": "Bu truncus pulmonalis kanıdır.",
-   "C": "Bu VCS kanıdır.",
-   "D": "Bunu sinus coronarius taşır."
+   "A": "Bunu sinus coronarius taşır.",
+   "C": "Bu truncus pulmonalis kanıdır.",
+   "D": "Bu VCİ kanıdır.",
+   "E": "Bu VCS kanıdır."
   }
  },
  {
@@ -2951,21 +2897,21 @@
   "src": "Komite slaytı",
   "stem": "Kalpten çıkan damarlar hangileridir?",
   "o": [
+   "V. cava superior ve inferior",
+   "Vv. pulmonales",
    "Truncus pulmonalis ve aorta",
    "Sinus coronarius",
-   "Vv. pulmonales",
-   "V. cava superior ve inferior",
    "Aa. coronariae"
   ],
   "why": "Kalpten çıkan damarlar (arterler);",
   "kod": "Çıkan: **truncus pulmonalis + aorta**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu kalbin venöz toplayıcısıdır.",
-   "C": "Bunlar da kalbe gelir.",
-   "D": "Bunlar kalbe gelen venlerdir.",
+   "A": "Bunlar kalbe gelen venlerdir.",
+   "B": "Bunlar da kalbe gelir.",
+   "D": "Bu kalbin venöz toplayıcısıdır.",
    "E": "Bunlar aortadan çıkar ve kalbi besler."
   }
  },
@@ -2978,22 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus pulmonalis'in özelliği nedir?",
   "o": [
-   "Arter olmasına rağmen venöz kan taşır",
-   "Sol ventrikülden çıkar",
-   "Kalbe kan getirir",
    "Ven olmasına rağmen temiz kan taşır",
-   "Temiz kan taşıyan bir arterdir"
+   "Kalbe kan getirir",
+   "Sol ventrikülden çıkar",
+   "Temiz kan taşıyan bir arterdir",
+   "Arter olmasına rağmen venöz kan taşır"
   ],
   "why": "Arter olmasına rağmen venöz kan taşır",
   "kod": "Truncus pulmonalis: arter ama **kirli kan**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu damar sağ ventrikülden çıkar.",
-   "C": "Bu damar kalpten çıkar.",
-   "D": "Bu pulmoner venlerin özelliğidir.",
-   "E": "Bu aortanın özelliğidir."
+   "A": "Bu pulmoner venlerin özelliğidir.",
+   "B": "Bu damar kalpten çıkar.",
+   "C": "Bu damar sağ ventrikülden çıkar.",
+   "D": "Bu aortanın özelliğidir."
   }
  },
  {
@@ -3005,22 +2951,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta nereden başlar ve başlangıç yerinin adı nedir?",
   "o": [
+   "Sol ventrikül; bulbus aortae",
    "Sağ atriyum; sinus coronarius",
    "Sol atriyum; bulbus aortae",
-   "Sol ventrikül; arcus aortae",
-   "Sol ventrikül; bulbus aortae",
-   "Sağ ventrikül; conus arteriosus"
+   "Sağ ventrikül; conus arteriosus",
+   "Sol ventrikül; arcus aortae"
   ],
   "why": "Başlangıç yeri bulbus aortae",
   "kod": "Aorta: sol ventrikül, **bulbus aortae**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu bir vendir.",
-   "B": "Buraya pulmoner venler açılır.",
-   "C": "Arcus, aorta ascendensin devamıdır.",
-   "E": "Bu truncus pulmonalis içindir."
+   "B": "Bu bir vendir.",
+   "C": "Buraya pulmoner venler açılır.",
+   "D": "Bu truncus pulmonalis içindir.",
+   "E": "Arcus, aorta ascendensin devamıdır."
   }
  },
  {
@@ -3032,22 +2978,22 @@
   "src": "Komite slaytı",
   "stem": "Aortanın bölümleri hangileridir?",
   "o": [
-   "Yalnız pars thoracica ve pars abdominalis",
+   "Pars ascendens, arcus aortae, pars descendens",
    "Truncus brachiocephalicus ve dalları",
    "Bulbus aortae, sinus aortae, valva aortae",
    "Yalnız pars ascendens ve arcus",
-   "Pars ascendens, arcus aortae, pars descendens"
+   "Yalnız pars thoracica ve pars abdominalis"
   ],
   "why": "Pars descendens aortae",
   "kod": "Aorta: ascendens → arcus → **descendens**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bunlar inen bölümün parçalarıdır.",
    "B": "Bunlar arcus dallarıdır.",
    "C": "Bunlar başlangıç yapılarıdır.",
-   "D": "İnen bölüm de vardır."
+   "D": "İnen bölüm de vardır.",
+   "E": "Bunlar inen bölümün parçalarıdır."
   }
  },
  {
@@ -3059,22 +3005,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta ascendensin dalları hangileridir?",
   "o": [
+   "A. phrenica superior",
    "A. pulmonalis dextra ve sinistra",
-   "A. coronaria dextra ve sinistra",
-   "Truncus brachiocephalicus ve a. subclavia sinistra",
    "A. bronchialis ve oesophagea",
-   "A. phrenica superior"
+   "A. coronaria dextra ve sinistra",
+   "Truncus brachiocephalicus ve a. subclavia sinistra"
   ],
   "why": "A. coronaria dextra ve sinistra bu arterin dallarıdır",
   "kod": "Aorta ascendens dalları: **koroner arterler**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bunlar truncus pulmonalis dallarıdır.",
-   "C": "Bunlar arcus dallarıdır.",
-   "D": "Bunlar aorta thoracica dallarıdır.",
-   "E": "Bu da torakal aorta dalıdır."
+   "A": "Bu da torakal aorta dalıdır.",
+   "B": "Bunlar truncus pulmonalis dallarıdır.",
+   "C": "Bunlar aorta thoracica dallarıdır.",
+   "E": "Bunlar arcus dallarıdır."
   }
  },
  {
@@ -3086,22 +3032,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae nerede aorta descendens adını alır?",
   "o": [
-   "Sağ 2. sternokostal eklem seviyesinde",
+   "Sol 3. kıkırdak kaburga seviyesinde",
    "4. bel omurunun üst kenarı seviyesinde",
-   "T4 vertebranın alt kenarı seviyesinde",
    "T3-T4 arası diskus seviyesinde",
-   "Sol 3. kıkırdak kaburga seviyesinde"
+   "Sağ 2. sternokostal eklem seviyesinde",
+   "T4 vertebranın alt kenarı seviyesinde"
   ],
   "why": "aorta / descendens adını alır",
   "kod": "Arcus sonu: **T4 alt kenarı**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Burada arcus başlar.",
+   "A": "Burada aorta ascendens başlar.",
    "B": "Burada aorta abdominalis sonlanır.",
-   "D": "Bu düzeyde arcus dalları çıkar.",
-   "E": "Burada aorta ascendens başlar."
+   "C": "Bu düzeyde arcus dalları çıkar.",
+   "D": "Burada arcus başlar."
   }
  },
  {
@@ -3113,10 +3059,10 @@
   "src": "Komite slaytı",
   "stem": "Glomera aortica'daki kemoreseptörler neye duyarlıdır?",
   "o": [
-   "Damar duvarının gerilme derecesine",
-   "Düşük O₂, yüksek CO₂ veya yüksek H⁺ düzeyine",
    "Kanın ve damar duvarının ısı değişimine",
+   "Düşük O₂, yüksek CO₂ veya yüksek H⁺ düzeyine",
    "Yalnız arteryel kan basıncının yükselmesine",
+   "Damar duvarının gerilme derecesine",
    "Dakikadaki kalp atım sayısının artışına"
   ],
   "why": "düşük oksijen konsantrasyonuna yada yüksek / karbondioksit",
@@ -3125,9 +3071,9 @@
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
   "a": "B",
   "x": {
-   "A": "Slayt bu uyaranı saymaz.",
-   "C": "Slaytta bu uyaran verilmez.",
-   "D": "Buna baroreseptörler duyarlıdır.",
+   "A": "Slaytta bu uyaran verilmez.",
+   "C": "Buna baroreseptörler duyarlıdır.",
+   "D": "Slayt bu uyaranı saymaz.",
    "E": "Slaytta bu ilişki yoktur."
   }
  },
@@ -3140,22 +3086,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus aortae'nin dalları nereden çıkar ve kaç tanedir?",
   "o": [
-   "Konveksliğinden; üç dal",
-   "Bulbus aortaeden; iki dal",
-   "Arka yüzünden; dört dal",
    "Konkavlığından; iki dal",
-   "Alt yüzünden; beş dal"
+   "Bulbus aortaeden; iki dal",
+   "Konveksliğinden; üç dal",
+   "Alt yüzünden; beş dal",
+   "Arka yüzünden; dört dal"
   ],
   "why": "Arcus aorta’nın konveksliğinden üç dal",
   "kod": "Arcus: konveksten **3 dal**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Slaytta konvekslik ve üç dal verilir.",
    "B": "Buradan koronerler çıkar.",
-   "C": "Slaytta bu sayı yoktur.",
-   "D": "Slaytta konvekslik ve üç dal verilir.",
-   "E": "Slayt üç dal belirtir."
+   "D": "Slayt üç dal belirtir.",
+   "E": "Slaytta bu sayı yoktur."
   }
  },
  {
@@ -3168,21 +3114,21 @@
   "stem": "Truncus brachiocephalicus hangi dallara ayrılır?",
   "o": [
    "A. pulmonalis dextra ve sinistra",
-   "A. coronaria dextra ve sinistra",
    "A. carotis communis dextra ve a. subclavia dextra",
-   "A. thoracica interna ve musculophrenica",
-   "A. carotis communis sinistra ve a. subclavia sinistra"
+   "A. coronaria dextra ve sinistra",
+   "A. carotis communis sinistra ve a. subclavia sinistra",
+   "A. thoracica interna ve musculophrenica"
   ],
   "why": "A. carotis communis dextra / A. subclavia dextra",
   "kod": "Truncus brachiocephalicus: **sağ karotis + sağ subklavia**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bunlar truncus pulmonalistendir.",
-   "B": "Bunlar aorta ascendenstendir.",
-   "D": "Bunlar subklavia ve dalıdır.",
-   "E": "Bunlar arcustan ayrı ayrı çıkar."
+   "C": "Bunlar aorta ascendenstendir.",
+   "D": "Bunlar arcustan ayrı ayrı çıkar.",
+   "E": "Bunlar subklavia ve dalıdır."
   }
  },
  {
@@ -3194,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta descendens hangi iki bölüme ayrılır?",
   "o": [
-   "Bulbus ve sinus aortae",
+   "Aorta thoracica ve aorta abdominalis",
    "A. coronaria dextra ve sinistra",
-   "Truncus brachiocephalicus ve dalları",
+   "Bulbus ve sinus aortae",
    "Pars ascendens ve arcus",
-   "Aorta thoracica ve aorta abdominalis"
+   "Truncus brachiocephalicus ve dalları"
   ],
   "why": "Aorta thoracica",
   "kod": "Descendens: **torasik + abdominal**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bunlar başlangıç yapılarıdır.",
    "B": "Bunlar aorta ascendens dallarıdır.",
-   "C": "Bunlar arcus dallarıdır.",
-   "D": "Bunlar aortanın önceki bölümleridir."
+   "C": "Bunlar başlangıç yapılarıdır.",
+   "D": "Bunlar aortanın önceki bölümleridir.",
+   "E": "Bunlar arcus dallarıdır."
   }
  },
  {
@@ -3222,21 +3168,21 @@
   "stem": "Koroner anjiyografide koroner arterler nasıl gösterilir?",
   "o": [
    "Damara stent yerleştirilerek",
-   "Ultrasonografik dalgalarla",
    "Perikard sıvısı boşaltılarak",
    "Radyoopak madde enjeksiyonuyla",
-   "Safen ven köprüsü takılarak"
+   "Safen ven köprüsü takılarak",
+   "Ultrasonografik dalgalarla"
   ],
   "why": "radyoopak / madde / enjeksiyonu ile koroner / arterler / arteriogram",
   "kod": "Anjiyografi: **radyoopak madde** + floroskopi.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Bu anjiyoplastinin bir basamağıdır.",
-   "B": "Bu ekokardiyografidir.",
-   "C": "Bu perikardiyosentezdir.",
-   "E": "Bu baypastır."
+   "B": "Bu perikardiyosentezdir.",
+   "D": "Bu baypastır.",
+   "E": "Bu ekokardiyografidir."
   }
  },
  {
@@ -3248,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "Kalbin sempatik postganglionik lifleri nereden gelir?",
   "o": [
-   "Üst 5 torakal medulla spinalis segmentinden",
    "N. vagusun dorsal çekirdeğinden",
+   "T1-T3 dermatomlarının derisinden",
    "Plexus brachialisin köklerinden",
-   "Servikal ve üst torakal ganglionlardan",
-   "T1-T3 dermatomlarının derisinden"
+   "Üst 5 torakal medulla spinalis segmentinden",
+   "Servikal ve üst torakal ganglionlardan"
   ],
   "why": "postsinaptik lifler servikal ve / üst torakal paravertebral / ganglionlardan",
   "kod": "Postsinaptik: **servikal + üst torakal** ganglionlar.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Buradan presinaptik lifler gelir.",
-   "B": "Bu parasempatik yoldur.",
+   "A": "Bu parasempatik yoldur.",
+   "B": "Bunlar yansıyan ağrı sahasıdır.",
    "C": "Bu somatik bir ağdır.",
-   "E": "Bunlar yansıyan ağrı sahasıdır."
+   "D": "Buradan presinaptik lifler gelir."
   }
  },
  {
@@ -3275,22 +3221,22 @@
   "src": "Komite slaytı",
   "stem": "Doppler ekokardiyografi ile ne tespit edilebilir?",
   "o": [
+   "Miyokard nekrozu doğrudan",
    "Koroner darlık arteriogramı",
    "Perikard sıvısının boşaltılması",
-   "Miyokard nekrozu doğrudan",
-   "İletim sistemi haritası",
-   "Kardiyak defektler"
+   "Kardiyak defektler",
+   "İletim sistemi haritası"
   ],
   "why": "Dopler eko da ise dopler usg / tekniği kullanılır ve kardiyak / defektler",
   "kod": "Doppler eko: **kardiyak defekt**.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bunu anjiyografi gösterir.",
-   "B": "Bu perikardiyosentezdir.",
-   "C": "Slaytta bu bilgi verilmez.",
-   "D": "Slayt bu bilgiyi vermez."
+   "A": "Slaytta bu bilgi verilmez.",
+   "B": "Bunu anjiyografi gösterir.",
+   "C": "Bu perikardiyosentezdir.",
+   "E": "Slayt bu bilgiyi vermez."
   }
  },
  {
@@ -3302,22 +3248,22 @@
   "src": "Komite slaytı",
   "stem": "Vieusens halkası nasıl oluşur?",
   "o": [
-   "Sağ ve sol koronerin konus dallarının anastomozuyla",
-   "Sinoatriyal düğüm dallarının birbiriyle anastomozuyla",
-   "Septal dalların apekste birbiriyle birleşmesiyle",
+   "Sağ ve sol marjinal dalların anastomozuyla",
    "İki interventriküler dalın apekste anastomozuyla",
-   "Sağ ve sol marjinal dalların anastomozuyla"
+   "Sinoatriyal düğüm dallarının birbiriyle anastomozuyla",
+   "Sağ ve sol koronerin konus dallarının anastomozuyla",
+   "Septal dalların apekste birbiriyle birleşmesiyle"
   ],
   "why": "R. coni arteriosi (Konus arteri): A. coronaria dextra’nın başlangıcından ayrılır.",
   "kod": "**Vieusens halkası** = sağ ve sol koronerin r. coni arteriosi dallarının anastomozu.",
   "bolum": "Koroner damarlar ve aorta: ek sorular",
   "akilda": "LCA besler|Sol atriyum · Sol ventrikülün çoğu · Septum ön 2/3 · His demeti + bacakları · SA düğüm %40",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Halkayı konus arteri dalları oluşturur.",
-   "C": "Septal dallar interventriküler septumu besler.",
-   "D": "Bu anastomoz incisura apicis cordistedir.",
-   "E": "Vieusens halkasını konus dalları yapar."
+   "A": "Vieusens halkasını konus dalları yapar.",
+   "B": "Bu anastomoz incisura apicis cordistedir.",
+   "C": "Halkayı konus arteri dalları oluşturur.",
+   "E": "Septal dallar interventriküler septumu besler."
   }
  }
 ]
