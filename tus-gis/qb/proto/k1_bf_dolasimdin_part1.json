@@ -3268,5 +3268,275 @@
    "C": "Düzgün akış ses üretmez.",
    "E": "Manşon sistoliğin üstündeyken olur."
   }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 11,
+  "hl": "Damarlar seri ve paralel bağlı elektrik devrelerine benzerler ve karmaşık bir ağ oluşturur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Damar sistemi için doğru olan hangisidir?",
+  "o": [
+   "Yalnız seri bağlı devreye benzerler",
+   "Kanın taşındığı silindirik borulardır, sistemik dolaşımdaki damarların boyut ve yapıları birbirinden farklıdır, seri ve paralel bağlı elektrik devrelerine benzerler",
+   "Tüm damarların boyut ve yapısı aynıdır",
+   "Damarlar küresel yapılardır",
+   "Damarlar basit tek hatlı bir sistemdir"
+  ],
+  "why": "Damarlar seri ve paralel bağlı elektrik devrelerine benzerler ve karmaşık bir ağ",
+  "kod": "Damarlar = silindirik borular; **seri + paralel** bağlı devre benzeri karmaşık ağ.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "B",
+  "x": {
+   "A": "Hem seri hem paralel bağlı devrelere benzerler.",
+   "C": "Damarların relatif boyut ve yapıları farklıdır.",
+   "D": "Damarlar silindirik borulardır.",
+   "E": "Karmaşık bir ağ oluştururlar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 15,
+  "hl": "Akışkanı iten (Kanı kalbden) kuvvet, basınç",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Dolaşımdaki biyofizik kavramlar hangileridir?",
+  "o": [
+   "Yalnız basınç ve direnç",
+   "Yalnız viskozite",
+   "Kanın yoğunluğu, kanı iten kuvvet olan basınç, dolaşımda rastlanan direnç, kan akımının hızı ve dolaşan kanın hacmi",
+   "Yalnız akım hızı ve hacim",
+   "Yalnız kanın yoğunluğu"
+  ],
+  "why": "Dolaşımdaki Biyofizik kavramlar Akışkanın (kan) yoğunluğu Akışkanı iten (Kanı kalbden) kuvvet,",
+  "kod": "Biyofizik kavramlar: yoğunluk, **basınç**, direnç, hız, hacim.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "C",
+  "x": {
+   "A": "Yoğunluk, hız ve hacim de kavramlar arasındadır.",
+   "B": "Slaytta kavram listesi daha geniştir.",
+   "D": "Basınç, direnç ve yoğunluk da sayılmıştır.",
+   "E": "Slaytta beş kavram sayılmıştır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 25,
+  "hl": "Çalışmalar viskozluk katsayısının hemen tüm akışkanlıklarda sabit olmayıp makaslama zoru ile değiştiğini göstermiştir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Viskozluk katsayısı için doğru olan hangisidir?",
+  "o": [
+   "Hemen tüm akışkanlarda sabit olmayıp makaslama zoru ile değişir",
+   "Yalnız Newtoniyen akışkanlarda değişir",
+   "Yalnız sıcaklıkla değişir",
+   "Tüm akışkanlarda sabittir",
+   "Makaslama zorundan bağımsızdır"
+  ],
+  "why": "Çalışmalar viskozluk katsayısının hemen tüm akışkanlıklarda sabit olmayıp makaslama zoru ile değiştiğini",
+  "kod": "Viskozluk katsayısı sabit değil: **makaslama zoru** ile değişir.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "A",
+  "x": {
+   "B": "Değişim hemen tüm akışkanlarda görülür.",
+   "C": "Slaytta değişim makaslama zoruna bağlanmıştır.",
+   "D": "Katsayı makaslama zoruyla değişir.",
+   "E": "Slaytta katsayının makaslama zoruyla değiştiği belirtilmiştir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 30,
+  "hl": "Viskozitesi makaslama kuvvetlerine bağlı olan akışkanlardır. 1. Bingham Plastik Akışkanlar",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Newtoniyen olmayan viskoz akışkanlar hangileridir?",
+  "o": [
+   "Bu akışkanlarda viskozite her zaman sıfırdır",
+   "Yalnız Bingham plastik akışkanları kapsar",
+   "Viskozitesi makaslama kuvvetinden bağımsız akışkanlardır",
+   "Yalnız dilatant akışkanları kapsar",
+   "Viskozitesi makaslama kuvvetlerine bağlı olan akışkanlardır: Bingham plastik, pseudoplastik ve dilatant akışkanlar"
+  ],
+  "why": "Newtoniyen Olmayan Viskos Akışkanlar Viskozitesi makaslama kuvvetlerine bağlı olan akışkanlardır. 1.",
+  "kod": "Non-Newtoniyen: viskozite makaslamaya bağlı → **Bingham plastik, pseudoplastik, dilatant**.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "E",
+  "x": {
+   "A": "Viskozite makaslama kuvvetine bağlı değişir.",
+   "B": "Pseudoplastik ve dilatant akışkanlar da vardır.",
+   "C": "Bu tanım Newtoniyen akışkanlara uyar.",
+   "D": "Üç grup sayılmıştır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 38,
+  "hl": "Akışkanın niteliğine ve akış yatağının özelliklerine bağlı R parametresine akış direnci adı verilir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Akış direnci (R) neye bağlıdır ve birimi nedir?",
+  "o": [
+   "Debinin kendisidir",
+   "Birimi mmHgdir",
+   "Akışkanın niteliğine ve akış yatağının özelliklerine bağlıdır, birimi Pa.s/m³tür",
+   "Basınç farkının birimidir",
+   "Yalnız basınç farkına bağlıdır"
+  ],
+  "why": "Akışkanın niteliğine ve akış yatağının özelliklerine bağlı R parametresine akış direnci",
+  "kod": "R = akış direnci (**Pa.s/m³**); akışkan niteliği + yatak özellikleri.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "C",
+  "x": {
+   "A": "Debi Q ile gösterilir.",
+   "B": "Birim Pa.s/m³tür.",
+   "D": "ΔP basınç farkını gösterir.",
+   "E": "Direnç akışkan ve yatak özelliklerine bağlıdır."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 40,
+  "hl": "Basınç farkından kaynaklanan; harekete zorlanırken; F p = πy2(P1 –P2) kuvveti ile",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Yarıçapı y olan silindirde akışkana etki eden kuvvetler nelerdir?",
+  "o": [
+   "Sürtünme kuvveti akışı hızlandırır",
+   "Basınç farkından kaynaklanan Fp = πy²(P1−P2) kuvveti harekete zorlar, sürtünmeden doğan Fs = n(dv/dy)·2πyl kuvveti engeller",
+   "Sürtünme kuvveti viskoziteden bağımsızdır",
+   "Fp yarıçapla ters orantılıdır",
+   "Basınç kuvveti akışı engeller"
+  ],
+  "why": "Yarıçapı y olan bir silindirde; Basınç farkından kaynaklanan; harekete zorlanırken; F",
+  "kod": "Fp = πy²(P1−P2) iter · Fs = n(dv/dy)·2πyl engeller.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "B",
+  "x": {
+   "A": "Sürtünme kuvveti engellemeye zorlar.",
+   "C": "Fs viskoziteyi içerir.",
+   "D": "Fp = πy²ΔP, yarıçapın karesiyle doğru orantılıdır.",
+   "E": "Basınç farkı kuvveti harekete zorlar."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 43,
+  "hl": "dQ = vdA = v.2πy.dy olur.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Debi ile basınç farkı ilişkisinde halka kesitinden geçen akışkan hacmi nasıl yazılır?",
+  "o": [
+   "dQ = dA/v",
+   "dQ = v/dA",
+   "dA = πy²",
+   "dA = 2Πy·dy kesit alanı için dQ = v·dA = v·2πy·dy",
+   "Halka kesitinde hız her yerde farklı kabul edilir"
+  ],
+  "why": "dA = 2Πy.dy kesit alanlı, halka kesitinin her yerinde hız aynı",
+  "kod": "dA = 2Πy·dy · **dQ = v·2πy·dy**.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "D",
+  "x": {
+   "A": "Debi hız ve alanın çarpımıdır.",
+   "B": "Debi hız ile kesit alanının çarpımıdır.",
+   "C": "Halka kesitinin alanı 2Πy·dydir.",
+   "E": "Halka kesitinin her yerinde hız aynı kabul edilir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 51,
+  "hl": "Elektriksel dirençlerin seri ve paralel bağlanmaları ile ilgili kural ve bağıntılar, dolaşım sistemindeki seri ve paralel bağlı damar sistemleri içinde geçerlidir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Elektriksel direnç kuralları dolaşım sistemi için geçerli midir?",
+  "o": [
+   "Yalnız seri bağlı damarlar için geçerlidir",
+   "Dolaşım sistemi için hiç geçerli değildir",
+   "Yalnız kapiller yatakta geçerlidir",
+   "Yalnız kalp için geçerlidir",
+   "Seri ve paralel bağlanma kural ve bağıntıları dolaşımdaki seri ve paralel bağlı damar sistemleri için de geçerlidir"
+  ],
+  "why": "Elektriksel dirençlerin seri ve paralel bağlanmaları ile ilgili kural ve bağıntılar, dolaşım",
+  "kod": "Elektrik devre kuralları (seri/paralel) **damar sistemlerinde de geçerli**.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "E",
+  "x": {
+   "A": "Paralel bağlı sistemler için de geçerlidir.",
+   "B": "Kurallar damar sistemleri için de geçerlidir.",
+   "C": "Kurallar tüm seri ve paralel damar sistemlerinde geçerlidir.",
+   "D": "Kurallar damar sistemleri içindir."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 65,
+  "hl": "Akış düzgünse, akışkanda akışa karşı oluşan direnç, akışkanın viskozitesi terimleri cinsinden ifade edilebilir.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Borularda laminer (düzgün) akışta direnç nasıl ifade edilir?",
+  "o": [
+   "Akış düzgünse akışa karşı oluşan direnç akışkanın viskozitesi terimleri cinsinden ifade edilebilir",
+   "Direnç yalnız basınç farkıyla ifade edilir",
+   "Laminer akışta direnç oluşmaz",
+   "Direnç yalnız debiyle ifade edilir",
+   "Viskozite laminer akışta tanımsızdır"
+  ],
+  "why": "Akış düzgünse, akışkanda akışa karşı oluşan direnç, akışkanın viskozitesi terimleri cinsinden",
+  "kod": "Laminer akış: direnç **viskozite** cinsinden ifade edilir.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "A",
+  "x": {
+   "B": "Direnç viskozite terimleriyle ifade edilir.",
+   "C": "Laminer akışta da akışa karşı direnç vardır.",
+   "D": "Direnç viskozite cinsinden ifade edilebilir.",
+   "E": "Viskozite laminer akışta direnci belirler."
+  }
+ },
+ {
+  "sec": "full",
+  "deck": "k1_bf_dolasimdin",
+  "p": 87,
+  "hl": "Geniş hazneli U-borulu ve geniş hazneli manometreler basıncı hidrostatik yükseklik farkına dönüştürür.",
+  "tag": "slayt",
+  "src": "Komite slaytı",
+  "stem": "Sıvılı manometreler ve sfigmomanometre nasıl çalışır?",
+  "o": [
+   "U-borulu ve geniş hazneli manometreler basıncı hidrostatik yükseklik farkına dönüştürür; sfigmomanometrede manşon basıncı manometreyle izlenirken brakiyal arter akımındaki değişiklikler sistolik ve diyastolik basıncı verir",
+   "Sfigmomanometrede manşon basıncı izlenmez",
+   "Manometreler yalnız akım hızını ölçer",
+   "Sfigmomanometre radial arterden ölçer",
+   "Manometreler basıncı elektriksel sinyale dönüştürür"
+  ],
+  "why": "Sıvılı Manometreler U-borulu Sfigmomanometre Geniş hazneli U-borulu ve geniş hazneli manometreler basıncı",
+  "kod": "Manometre: basınç → **hidrostatik yükseklik farkı** · Sfigmomanometre: manşon P + brakiyal arter akımı.",
+  "bolum": "Kan basıncı ve ölçülmesi",
+  "akilda": "Basınç ve manometre|**Sistolik**: kasılmada ulaşılan **maksimum**; **diyastolik**: gevşemede görülen **minimum** arter basıncı; farkı **puls basıncı** · **120/80 → puls 40, ortalama ~93 mmHg** · Yaşla **sistolik basınç artar** (arter elastikiyetini kaybedip sertleşir), puls basıncı genişler · **Nabız 60-80/dk**, genellikle **arteria radialis** · **Manometre**: atmosfer basıncına göre basınç farkını ölçer; **sıvılı, yaylı, elektronik** · U-borulu: **ΔP = ρgΔh** · **Yaylı**: elastik elemanda **deformasyon** · **İnvaziv (doğrudan)**: arter içi kanül + sıvı dolu hat + **transdüser** · **Noninvaziv (dolaylı)**: manşon **brakiyal arteri** sıkıştırır, **Korotkoff sesleri** · Manşon > sistolik: arter kapalı, **ses yok**; ≈ sistolik: **ilk ses = sistolik**; sistolik-diyastolik arası: sesler duyulur; < diyastolik: **ses kaybolur = diyastolik**",
+  "a": "A",
+  "x": {
+   "B": "Manşon basıncı manometreyle izlenir.",
+   "C": "Manometreler basıncı ölçer.",
+   "D": "Slaytta brakiyal arter belirtilmiştir.",
+   "E": "Manometreler hidrostatik yükseklik farkına dönüştürür."
+  }
  }
 ]
