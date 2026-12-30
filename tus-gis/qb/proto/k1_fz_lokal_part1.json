@@ -256,7 +256,7 @@
    "Saniyeler, dakikalar",
    "Haftalar, aylar",
    "Aylar, yıllar",
-   "Saatler, günler"
+   "Saatler, birkaç gün"
   ],
   "why": "Akut kontrol: düz kasların kasılıp gevşemeleri sonucu (saniyeler ve dakikalar içinde) meydana gelir.",
   "kod": "**A**kut = **a**nında: saniye, dakika.",
@@ -1281,7 +1281,7 @@
    "Anjiyotensin peptitleri",
    "Endotelin ve türevleri",
    "Serotonin ve türevleri",
-   "Adenozin fosfat bileşikleri",
+   "Adenozin fosfatlar",
    "Tromboksan ve türevleri"
   ],
   "why": "Adenozin fosfat bileşikleri: Özellikle kalp kasında güçlü vazodilatasyon yapar, koroner kan akımını artırır.",
@@ -1333,9 +1333,9 @@
   "stem": "Epinefrin aşağıdaki dokuların hangisinde vazodilatör ajan olarak etki eder?",
   "o": [
    "Tiroit ve adrenal",
-   "Deri ve böbrek",
+   "Deri ve böbrek dokusu",
    "Dalak ve bağırsak",
-   "Beyin ve akciğer",
+   "Beyin dokusu ve akciğer",
    "İskelet kası ve karaciğer"
   ],
   "why": "Vazodilatatör ajanlar: iskelet kası ve karaciğerde epinefrin.",
@@ -1685,7 +1685,7 @@
   "o": [
    "Miyojenik otoregülasyon",
    "Reaktif hiperemi",
-   "Kollateral dolaşım gelişimi",
+   "Kollateral gelişimi",
    "Vazomosyon",
    "Venokonstriksiyon"
   ],
@@ -1710,11 +1710,11 @@
   "src": "Komite slaytı",
   "stem": "Miyojenik otoregülasyonun en belirgin olduğu organlar hangileridir?",
   "o": [
-   "Yalnız akciğer ve dalak",
+   "Akciğer, dalak, tiroit ve kemik iliği",
    "Yalnız böbrek",
-   "Yalnız deri ve kemik",
+   "Deri, kemik, yağ dokusu ve eklem kıkırdağı",
    "Yalnız tiroid ve adrenal bez",
-   "Böbrek, beyin, karaciğer, iskelet kası, mezenter ve kalp kası"
+   "Böbrek, beyin, karaciğer ve iskelet kası"
   ],
   "why": "Miyojenik otoregülasyonun en belirgin olduğu organlar:  Böbrek  Beyin",
   "kod": "Miyojenik otoregülasyon: **böbrek, beyin, karaciğer, iskelet kası, mezenter, kalp kası**.",
@@ -1738,7 +1738,7 @@
   "stem": "Miyojenik etkinin kapiller basınç kontrolündeki rolü nedir?",
   "o": [
    "Arteriyoller gevşeyerek direnci azaltır",
-   "Kan basıncı yükseldiğinde arteriyollerin kasılması periferik direnci artırır ve kapillerler yüksek sistemik basınçtan korunur",
+   "Kapilleri yüksek sistemik basınçtan korur",
    "Kapiller basıncı yükselterek filtrasyonu artırır",
    "Yalnız venlerde etkilidir",
    "Kapiller sayısını artırır"
@@ -1764,11 +1764,11 @@
   "src": "Komite slaytı",
   "stem": "Metabolik regülasyon zinciri nasıl işler?",
   "o": [
-   "Metabolitler arteriyollerde kasılma yapar",
-   "Metabolitler kan yoluyla uzak dokuya taşınır",
-   "O2 eksikliği vazodilatör metabolitlerin oluşumunu tetikler, metabolitler interstisyel alandan arteriyollere difüze olur, arteriyoller gevşer ve doku kan akımı artar",
-   "Doku kan akımı azalır",
-   "O2 fazlalığı vazodilatör metabolit oluşturur"
+   "O2 azlığı → metabolit → arteriyol kasılır → akım azalır",
+   "O2 azlığı → metabolit kanla uzak dokuya taşınır",
+   "O2 azlığı → metabolit → arteriyol gevşer → akım artar",
+   "O2 azlığı → metabolit → arteriyol gevşer → akım azalır",
+   "O2 fazlalığı → metabolit → arteriyol gevşer → akım artar"
   ],
   "why": "Ortamda O 2 eksikliğine yol açan herhangi bir etmen vazodilatör",
   "kod": "O2 ↓ → vazodilatör metabolit → interstisyumdan arteriyole difüzyon → vd → akım ↑.",
@@ -1795,7 +1795,7 @@
    "Eksiklik kapiller sayısını azaltır",
    "Vitamin eksikliğinde vazokonstriksiyon olur",
    "B vitaminleri düz kas kasılmasında rol oynamaz",
-   "Tiyamin, niyasin ve riboflavin gibi B vitaminleri ATP sentezi için gerekli olduğundan eksikliklerinde düz kasın kasılma yeteneği bozulur ve vazodilatasyon olur"
+   "B vitamini eksikliğinde vazodilatasyon olur"
   ],
   "why": "( Tiyamin, niyasin ve riboflamin gibi B vit. eksikliği- Beriberi)",
   "kod": "B vitamini (tiyamin, niyasin, riboflavin) eksikliği → ATP ↓ → düz kas kasılamaz → **vd** (beriberi).",
@@ -1819,7 +1819,7 @@
   "stem": "Lokal kan akımının kontrolünde besin eksikliklerinin etkisi nasıldır?",
   "o": [
    "Yalnız yağ asidi eksikliği vazokonstriksiyon yapar",
-   "Glikoz, amino asit, yağ asidi ve vitamin eksikliklerinin hepsi vazodilatasyon yapar",
+   "Hepsi vazodilatasyon yapar",
    "Besin eksikliğinin damar tonusuna etkisi yoktur",
    "Hepsi vazokonstriksiyon yapar",
    "Yalnız glikoz eksikliği etkilidir"
@@ -1845,7 +1845,7 @@
   "src": "Komite slaytı",
   "stem": "Uzun süreli kontrolde doku damarlanmasını artıran etkenler ve kollateral dolaşım için doğru olan hangisidir?",
   "o": [
-   "Oksijen azlığı, anjiyojenik faktörler, endotelyal hücre büyüme faktörü ve fibroblast büyüme faktörü damarlanmayı artırır; kollateral dolaşım akımın kesildiği bölgenin altı ve üstü arasında bağlantı sağlar",
+   "Oksijen azlığı doku damarlanmasını artırır",
    "Kollateral dolaşım yalnız kapiller düzeyde oluşur",
    "Oksijen fazlalığı damarlanmayı artırır",
    "Kollateral dolaşım akımın kesildiği bölgeyi atlamaz",

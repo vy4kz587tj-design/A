@@ -198,7 +198,7 @@ Atriyumlardan 400-600/dk hızında düzensiz uyarı çıkması aşağıdakilerde
 
 14 |  İletinin atriyumlardan ventriküllere … Blok olarak tanımlanır.
 İletinin atriyumlardan ventriküllere geçişte yavaşlaması veya tamamen durmasına ne ad verilir?
-+ Atriyoventriküler blok
++ AV blok
 - Sinoatriyal blok :: Uyarının SA noddan çıkışıyla ilgilidir.
 - Atriyal fibrilasyon :: Atriyumdan düzensiz uyarı çıkmasıdır.
 - Purkinje bloğu :: Ventrikül içindeki iletim sorunudur, QRS'yi uzatır.
@@ -252,7 +252,7 @@ PR aralığı hangi hastalığın şiddetini belirlemek için ölçülür?
 - Akut miyokard enfarktüsü :: ST segmentindeki yükselmeyle izlenir.
 - Sol ventrikül hipertrofisi :: QRS'deki uzamayla anlaşılır.
 - Ventriküler taşikardi :: Geniş QRS ve görülmeyen P ile tanınır.
-- Doğumsal pulmoner darlık :: Sağ ventrikül hipertrofisi ve QRS uzaması yapar.
+- Doğumsal pulmoner kapak darlığı :: Sağ ventrikül hipertrofisi ve QRS uzaması yapar.
 = Akut romatizmal kalp hastalığı şiddetini belirlemek için PR aralığı ölçülür.
 & **R**omatizmayı P**R** ölçer.
 
@@ -355,7 +355,7 @@ Tam AV blokta atriyum ve ventrikül ritimleri için aşağıdakilerden hangisi d
 
 20 | 1) Kalp hipertrofisi, QRS … uzun bir yol katetmek zorunda)
 Kalp hipertrofisinde QRS kompleksi neden uzar?
-+ Uyarı ventrikülde daha uzun yol kat ettiği için
++ Uyarı ventrikülde uzun yol kat ettiği için
 - Uyarı AV düğümde daha uzun beklediği için :: Bu bekleme PR aralığını uzatır.
 - SA nod daha seyrek uyarı çıkardığı için :: R-R aralığını uzatır, QRS'yi değil.
 - Ventrikül daha geç repolarize olduğu için :: T dalgasının zamanını değiştirir.
@@ -416,7 +416,7 @@ Uzun süredir hipertansiyonu olan hastada EKG'de hafif uzamış QRS görülüyor
 22 |  ST yükselmesi (ST elevasyonu): ST … anormal derecede yüksek olmasıdır.
 ST segmentinin taban çizgisine göre anormal derecede yüksek olmasına ne ad verilir?
 + ST elevasyonu
-- ST çökmesi :: Segmentin taban çizgisinin altına inmesidir.
+- ST depresyonu :: Segmentin taban çizgisinin altına inmesidir.
 - PR uzaması :: P ile QRS arasındaki sürenin artmasıdır.
 - Kayıp vuru :: P'yi QRS'nin izlememesidir.
 - QT uzaması :: Ventrikül döngüsünün süresinin artmasıdır.
@@ -522,8 +522,8 @@ Ventriküler fibrilasyonda kan akımı neden durur?
 
 4 | Her QRS kompleksinden önce P dalgası var mı ?
 EKG değerlendirmesinde izlenecek basamaklar arasında aşağıdakilerden hangisi yer alır?
-+ Kalp hızını belirlemek, ritmin düzenli olup olmadığını saptamak, her QRSten önce P dalgası ve her Pden sonra QRS olup olmadığına bakmak
-- Yalnız kalp hızını belirlemek :: Ritim ve dalga ilişkileri de değerlendirilir.
++ Hızı, ritmi ve P-QRS ilişkisini belirlemek
+- Yalnız dakikadaki kalp hızını belirlemek :: Ritim ve dalga ilişkileri de değerlendirilir.
 - Yalnız ST segmentini ölçmek :: Slaytta basamaklar daha geniştir.
 - Yalnız QT aralığını ölçmek :: Bu tek başına değerlendirme basamağı değildir.
 - Yalnız derivasyon sayısını saymak :: Slaytta böyle bir basamak yoktur.
@@ -532,17 +532,17 @@ EKG değerlendirmesinde izlenecek basamaklar arasında aşağıdakilerden hangis
 
 8 | PR aralığı : 0.12 - 0.20 sn  QRS kompleksi : 0.04 - 0.10 sn  QT: 0.39- 0.44 sn
 Normal EKG ölçütleri nelerdir?
-+ Hız 60-100 atım/dk, normal sinüs ritmi, PR 0.12-0.20 sn, QRS 0.04-0.10 sn, QT 0.39-0.44 sn
-- PR 0.20-0.40 sn :: Normal PR 0.12-0.20 sndir.
-- QRS 0.12-0.20 sn :: Normal QRS 0.04-0.10 sndir.
-- QT 0.20-0.30 sn :: Normal QT 0.39-0.44 sndir.
-- Hız 40-60 atım/dk :: Normal hız 60-100 atım/dkdır.
++ Hız 60-100/dk, PR 0.12-0.20, QRS 0.04-0.10 sn
+- Hız 60-100/dk, PR 0.20-0.40, QRS 0.04-0.10 sn :: Normal PR 0.12-0.20 sn'dir.
+- Hız 60-100/dk, PR 0.12-0.20, QRS 0.12-0.20 sn :: Normal QRS 0.04-0.10 sn'dir.
+- Hız 60-100/dk, PR 0.12-0.20, QT 0.20-0.30 sn :: Normal QT 0.39-0.44 sn'dir.
+- Hız 40-60/dk, PR 0.12-0.20, QRS 0.04-0.10 sn :: Normal hız 60-100 atım/dk'dır.
 = Normal EKG  Kalp hızı: 60 – 100 atım/dk  Ritim
 & Normal: hız 60-100 · **PR 0.12-0.20** · **QRS 0.04-0.10** · **QT 0.39-0.44 sn**.
 
 11 | - Ateş (1 derecelik bir artış dakikada 18 atımlık bir artışa neden olur)
 Ateşin kalp hızına etkisi nedir?
-+ 1 derecelik artış dakikada 18 atımlık artışa neden olur
++ 1 derecelik artış dakikada 18 atımlık artış yapar
 - 1 derecelik artış dakikada 5 atımlık artış yapar :: Slaytta verilen artış bundan daha fazladır.
 - 1 derecelik artış dakikada 30 atımlık artış yapar :: Slaytta verilen artış bundan daha azdır.
 - Ateş kalp hızını azaltır :: Ateş taşikardi yapar.
@@ -556,14 +556,14 @@ Atriyal fibrilasyonda atriyum uyarı hızı kaçtır?
 - 180-250 atım/dk :: Bu hız ventriküler flatter için verilmiştir.
 - 100-150 atım/dk :: Bu düzey sinüs taşikardisine uyar.
 - 60-100 atım/dk :: Bu normal kalp hızıdır.
-- 250-300 atım/dk :: Slaytta AF hızı 400-600 atım/dkdır.
+- 250-300 atım/dk :: Slaytta AF hızı 400-600 atım/dk'dır.
 = Atriyumlardan 400-600 atım/dk hızında düzensiz uyarıların çıkması durumunda atrial fibrilasyondan bahsedilir.
 & AF: atriyumdan **400-600/dk** düzensiz uyarı.
 
 16 | PR aralığının bir ventrikül atımının tamamen oluşmamasına yol açana kadar uzaması ve bu döngünün tekrarlaması
 Tip I ikinci derece AV blok (Wenckebach) nasıl tanımlanır?
-+ PR aralığının bir ventrikül atımı tamamen oluşmayana kadar uzaması ve bu döngünün tekrarlaması
-- PR aralığının sabit kalması ve bazı P dalgalarını QRSin izlememesi :: Bu tanım Tip II ikinci derece bloğa aittir.
++ PR'nin bir vuru düşene kadar giderek uzaması
+- PR aralığının sabit kalması ve bazı P dalgalarını QRS'in izlememesi :: Bu tanım Tip II ikinci derece bloğa aittir.
 - Atriyum ve ventrikül ritminin tümüyle bağımsız olması :: Bu tanım üçüncü derece bloğa aittir.
 - Yalnız PR aralığının 0.20 sn üzerinde sabit uzaması :: Bu tanım birinci derece bloğa aittir.
 - QRS kompleksinin genişlemesi :: Bu bulgu hipertrofi ve dal bloğunda görülür.
@@ -572,7 +572,7 @@ Tip I ikinci derece AV blok (Wenckebach) nasıl tanımlanır?
 
 18 | EKG kaydında birbirinden bağımsız P dalgaları ve QRS kompleksleri görülür.
 Üçüncü derece (tam) AV blokta EKG nasıl görülür?
-+ Atriyum ve ventrikül ritmi arasında düzen kalmaz, birbirinden bağımsız P dalgaları ve QRS kompleksleri görülür
++ P ve QRS birbirinden bağımsız görülür
 - PR aralığı giderek uzar :: Bu bulgu Tip I bloğa aittir.
 - PR sabit, bazı P dalgalarını QRS izlemez :: Bu bulgu Tip II bloğa aittir.
 - P dalgaları hiç görülmez :: Bağımsız P dalgaları görülür.
@@ -582,18 +582,18 @@ Tip I ikinci derece AV blok (Wenckebach) nasıl tanımlanır?
 
 23 | QRS kompleksi geniş Ventrikül hızı yüksek P dalgası görülmez
 Ventriküler taşikardinin EKG özellikleri nelerdir?
-+ QRS kompleksi geniş, ventrikül hızı yüksek ve P dalgası görülmez
++ QRS geniş, hız yüksek, P görülmez
 - QRS kompleksi dar, P dalgası belirgindir :: Ventriküler taşikardide QRS geniştir ve P görülmez.
 - Ventrikül hızı düşüktür :: Ventrikül hızı yüksektir.
 - PR aralığı giderek uzar :: Bu bulgu Tip I AV bloğa aittir.
-- ST segmenti yükselir :: ST elevasyonu MInin bulgusudur.
+- ST segmenti yükselir :: ST elevasyonu MI'nin bulgusudur.
 = QRS kompleksi geniş Ventrikül hızı yüksek P dalgası görülmez
 & VT: **geniş QRS**, hız yüksek, **P yok**; tedavisiz ölümcül olabilir.
 
 24 | Ventriküler taşikardinin çok hızlı (180-250 atım/dakika) ve düzenli olduğu durumlar Ventriküler Flatter
 Ventriküler flatter ve ventriküler fibrilasyon nasıl ayrılır?
-+ Flatterde ritim çok hızlı (180-250 atım/dakika) ve düzenlidir, fibrilasyonda düzensizdir
-- Flatterde ritim düzensizdir :: Flatterde ritim düzenlidir.
++ Flatter düzenli, fibrilasyon düzensizdir
+- Flatter düzensiz, fibrilasyon düzenlidir :: Flatterde ritim düzenlidir.
 - Fibrilasyonda ritim düzenlidir :: Fibrilasyonda ritim düzensizdir.
 - Flatter hızı 60-100 atım/dakikadır :: Flatter hızı 180-250 atım/dakikadır.
 - İkisi de atriyum kaynaklıdır :: İkisi de ventrikül kaynaklıdır.

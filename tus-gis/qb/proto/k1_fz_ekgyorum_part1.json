@@ -501,7 +501,7 @@
    "Purkinje bloğu",
    "Sinoatriyal blok",
    "Atriyal fibrilasyon",
-   "Atriyoventriküler blok"
+   "AV blok"
   ],
   "why": "İletinin atriyumlardan ventriküllere geçişte hızının azalması veya tamamen durması atriyoventriküler blok olarak tanımlanır.",
   "kod": "**A**'dan **V**'ye yol tıkalı: **AV** blok.",
@@ -636,7 +636,7 @@
    "Akut romatizmal kalp hastalığı",
    "Ventriküler taşikardi",
    "Sol ventrikül hipertrofisi",
-   "Doğumsal pulmoner darlık"
+   "Doğumsal pulmoner kapak darlığı"
   ],
   "why": "Akut romatizmal kalp hastalığı şiddetini belirlemek için PR aralığı ölçülür.",
   "kod": "**R**omatizmayı P**R** ölçer.",
@@ -908,7 +908,7 @@
    "SA nod daha seyrek uyarı çıkardığı için",
    "Atriyum kası daha hızlı uyarıldığı için",
    "Ventrikül daha geç repolarize olduğu için",
-   "Uyarı ventrikülde daha uzun yol kat ettiği için"
+   "Uyarı ventrikülde uzun yol kat ettiği için"
   ],
   "why": "Bu uzamanın nedeni; uyarının ventriküller boyunca iletisinin uzun sürmesidir (uyarı daha uzun bir yol katetmek zorunda).",
   "kod": "**Kalın** duvar = **uzun** tünel = **geniş** QRS.",
@@ -1068,7 +1068,7 @@
   "o": [
    "QT uzaması",
    "Kayıp vuru",
-   "ST çökmesi",
+   "ST depresyonu",
    "PR uzaması",
    "ST elevasyonu"
   ],
@@ -1338,8 +1338,8 @@
   "src": "Komite slaytı",
   "stem": "EKG değerlendirmesinde izlenecek basamaklar arasında aşağıdakilerden hangisi yer alır?",
   "o": [
-   "Yalnız kalp hızını belirlemek",
-   "Kalp hızını belirlemek, ritmin düzenli olup olmadığını saptamak, her QRSten önce P dalgası ve her Pden sonra QRS olup olmadığına bakmak",
+   "Yalnız dakikadaki kalp hızını belirlemek",
+   "Hızı, ritmi ve P-QRS ilişkisini belirlemek",
    "Yalnız derivasyon sayısını saymak",
    "Yalnız ST segmentini ölçmek",
    "Yalnız QT aralığını ölçmek"
@@ -1365,11 +1365,11 @@
   "src": "Komite slaytı",
   "stem": "Normal EKG ölçütleri nelerdir?",
   "o": [
-   "PR 0.20-0.40 sn",
-   "QRS 0.12-0.20 sn",
-   "Hız 60-100 atım/dk, normal sinüs ritmi, PR 0.12-0.20 sn, QRS 0.04-0.10 sn, QT 0.39-0.44 sn",
-   "Hız 40-60 atım/dk",
-   "QT 0.20-0.30 sn"
+   "Hız 60-100/dk, PR 0.20-0.40, QRS 0.04-0.10 sn",
+   "Hız 60-100/dk, PR 0.12-0.20, QRS 0.12-0.20 sn",
+   "Hız 60-100/dk, PR 0.12-0.20, QRS 0.04-0.10 sn",
+   "Hız 40-60/dk, PR 0.12-0.20, QRS 0.04-0.10 sn",
+   "Hız 60-100/dk, PR 0.12-0.20, QT 0.20-0.30 sn"
   ],
   "why": "Normal EKG  Kalp hızı: 60 – 100 atım/dk  Ritim",
   "kod": "Normal: hız 60-100 · **PR 0.12-0.20** · **QRS 0.04-0.10** · **QT 0.39-0.44 sn**.",
@@ -1377,10 +1377,10 @@
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
   "a": "C",
   "x": {
-   "A": "Normal PR 0.12-0.20 sndir.",
-   "B": "Normal QRS 0.04-0.10 sndir.",
-   "D": "Normal hız 60-100 atım/dkdır.",
-   "E": "Normal QT 0.39-0.44 sndir."
+   "A": "Normal PR 0.12-0.20 sn'dir.",
+   "B": "Normal QRS 0.04-0.10 sn'dir.",
+   "D": "Normal hız 60-100 atım/dk'dır.",
+   "E": "Normal QT 0.39-0.44 sn'dir."
   }
  },
  {
@@ -1395,7 +1395,7 @@
    "1 derecelik artış dakikada 5 atımlık artış yapar",
    "Ateşin kalp hızına etkisi yoktur",
    "1 derecelik artış dakikada 30 atımlık artış yapar",
-   "1 derecelik artış dakikada 18 atımlık artışa neden olur",
+   "1 derecelik artış dakikada 18 atımlık artış yapar",
    "Ateş kalp hızını azaltır"
   ],
   "why": "- Ateş (1 derecelik bir artış dakikada 18 atımlık bir artışa",
@@ -1433,7 +1433,7 @@
   "x": {
    "A": "Bu normal kalp hızıdır.",
    "B": "Bu hız ventriküler flatter için verilmiştir.",
-   "C": "Slaytta AF hızı 400-600 atım/dkdır.",
+   "C": "Slaytta AF hızı 400-600 atım/dk'dır.",
    "D": "Bu düzey sinüs taşikardisine uyar."
   }
  },
@@ -1447,8 +1447,8 @@
   "stem": "Tip I ikinci derece AV blok (Wenckebach) nasıl tanımlanır?",
   "o": [
    "Yalnız PR aralığının 0.20 sn üzerinde sabit uzaması",
-   "PR aralığının bir ventrikül atımı tamamen oluşmayana kadar uzaması ve bu döngünün tekrarlaması",
-   "PR aralığının sabit kalması ve bazı P dalgalarını QRSin izlememesi",
+   "PR'nin bir vuru düşene kadar giderek uzaması",
+   "PR aralığının sabit kalması ve bazı P dalgalarını QRS'in izlememesi",
    "Atriyum ve ventrikül ritminin tümüyle bağımsız olması",
    "QRS kompleksinin genişlemesi"
   ],
@@ -1473,7 +1473,7 @@
   "src": "Komite slaytı",
   "stem": "Üçüncü derece (tam) AV blokta EKG nasıl görülür?",
   "o": [
-   "Atriyum ve ventrikül ritmi arasında düzen kalmaz, birbirinden bağımsız P dalgaları ve QRS kompleksleri görülür",
+   "P ve QRS birbirinden bağımsız görülür",
    "P dalgaları hiç görülmez",
    "QRS kompleksleri hiç görülmez",
    "PR aralığı giderek uzar",
@@ -1500,7 +1500,7 @@
   "src": "Komite slaytı",
   "stem": "Ventriküler taşikardinin EKG özellikleri nelerdir?",
   "o": [
-   "QRS kompleksi geniş, ventrikül hızı yüksek ve P dalgası görülmez",
+   "QRS geniş, hız yüksek, P görülmez",
    "ST segmenti yükselir",
    "QRS kompleksi dar, P dalgası belirgindir",
    "PR aralığı giderek uzar",
@@ -1512,7 +1512,7 @@
   "akilda": "Ventriküler fibrilasyon|Uyarılar kas içinde dolaşıp **kendi kendini uyarır** · Ventrikül bütün olarak çalışamaz, **pompa durur**",
   "a": "A",
   "x": {
-   "B": "ST elevasyonu MInin bulgusudur.",
+   "B": "ST elevasyonu MI'nin bulgusudur.",
    "C": "Ventriküler taşikardide QRS geniştir ve P görülmez.",
    "D": "Bu bulgu Tip I AV bloğa aittir.",
    "E": "Ventrikül hızı yüksektir."
@@ -1527,11 +1527,11 @@
   "src": "Komite slaytı",
   "stem": "Ventriküler flatter ve ventriküler fibrilasyon nasıl ayrılır?",
   "o": [
-   "Flatterde ritim düzensizdir",
+   "Flatter düzensiz, fibrilasyon düzenlidir",
    "İkisi de atriyum kaynaklıdır",
    "Flatter hızı 60-100 atım/dakikadır",
    "Fibrilasyonda ritim düzenlidir",
-   "Flatterde ritim çok hızlı (180-250 atım/dakika) ve düzenlidir, fibrilasyonda düzensizdir"
+   "Flatter düzenli, fibrilasyon düzensizdir"
   ],
   "why": "Ventriküler taşikardinin çok hızlı (180-250 atım/dakika) ve düzenli olduğu durumlar",
   "kod": "VT çok hızlı (**180-250/dk**): düzenli = flatter · düzensiz = **fibrilasyon**.",

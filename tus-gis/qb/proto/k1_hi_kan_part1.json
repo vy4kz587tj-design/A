@@ -2281,7 +2281,7 @@
    "Yapım 11 gün, depolama 6-7 saat",
    "Yapım 7 gün, depolama 12-100 saat sürer",
    "Yapım 4 gün, depolama 7 gün olarak verilir",
-   "Yapım 7 gün (3 mitoz + 4 maturasyon), depolama 4 gün",
+   "Yapım 7 gün, depolama 4 gün",
    "Yapım 3 gün, depolama 1-4 gün"
   ],
   "why": "1. Meduller yapım kompartmanı (mitotik 3 gün, maturasyon 4 gün) 2. Meduller depolama 4 gün",
@@ -2305,7 +2305,7 @@
   "src": "Komite slaytı",
   "stem": "Nötrofili hangi durumlarda görülür?",
   "o": [
-   "Bakteri enfeksiyonu, kas etkinliği, epinefrin",
+   "Bakteri enfeksiyonu, epinefrin",
    "Viral enfeksiyon, parazit, allerji",
    "Kronik enfeksiyon, tüberküloz ve sifiliz",
    "Allerji, parazit enfeksiyonu, astım",
@@ -2575,11 +2575,11 @@
   "src": "Komite slaytı",
   "stem": "Plazmanın içeriği arasında aşağıdakilerden hangisi yer alır?",
   "o": [
-   "Yalnız eritrositler",
-   "Yalnız fibrin ağı",
-   "Yalnız su ve elektrolitler",
-   "Yalnız trombositler",
-   "Su, protein, elektrolitler, kan gazları, hormonlar ve enzimler"
+   "Eritrositler ve içindeki hemoglobin",
+   "Fibrin ağı ve içine takılan hücreler",
+   "Yalnız su ile suda çözünen elektrolitler",
+   "Trombositler ve granül içerikleri",
+   "Su, protein, elektrolit, gaz ve hormon"
   ],
   "why": "-Plazma (kan hücrelerinin içinde yüzdüğü sıvı: su, protein,",
   "kod": "Plazma: su + protein + elektrolit + gaz + hormon + enzim.",
@@ -2650,60 +2650,6 @@
  {
   "sec": "full",
   "deck": "k1_hi_kan",
-  "p": 6,
-  "hl": "Erkekte Htc: %40-45 Kadında: %35-45",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Hematokrit değerleri için doğru olan hangisidir?",
-  "o": [
-   "Kadında %50-60",
-   "Her iki cinste de %20-25",
-   "Erkekte %35-45, kadında %40-45",
-   "Erkekte %40-45, kadında %35-45",
-   "Erkekte %60-70"
-  ],
-  "why": "Erkekte Htc: %40-45 Kadında: %35-45",
-  "kod": "Htc: erkek **%40-45**, kadın **%35-45**.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
-  "x": {
-   "A": "Slaytta kadın değeri %35-45tir.",
-   "B": "Slaytta bu değerler verilmemiştir.",
-   "C": "Değerler yer değiştirmiş.",
-   "E": "Slaytta hematokrit bu düzeyde verilmemiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 15,
-  "hl": "Eritrosit zarı:  %50 protein  %40 lipid",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Eritrosit zarının bileşimi için doğru olan hangisidir?",
-  "o": [
-   "%50 protein, %40 lipid, %10 karbonhidrat",
-   "%40 protein, %50 lipid, %10 karbonhidrat",
-   "%90 protein, %10 lipid",
-   "%10 protein, %50 lipid, %40 karbonhidrat",
-   "%100 lipid"
-  ],
-  "why": "Eritrosit zarı:  %50 protein  %40 lipid",
-  "kod": "Eritrosit zarı: **%50 protein / %40 lipid / %10 karbonhidrat**.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
-  "x": {
-   "B": "Protein ve lipit oranları yer değiştirmiş.",
-   "C": "Slaytta üç bileşen verilmiştir.",
-   "D": "Oranlar slaytla uyuşmaz.",
-   "E": "Zar protein ve karbonhidrat da içerir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
   "p": 15,
   "hl": "Eritrositlerin şekil değiştirmesi ve esnekliklerinden sorumludur.",
   "tag": "slayt",
@@ -2712,101 +2658,20 @@
   "o": [
    "Pıhtılaşmanın başlatılması",
    "Çekirdeğin korunması",
-   "Oksijen bağlama kapasitesinin artması",
-   "Granül içeriğinin salınması",
-   "Eritrositlerin şekil değiştirebilmesi ve çok küçük çaplı kapillerlerden geçebilmesi"
+   "Eritrositin oksijen bağlama kapasitesinin artması",
+   "Şekil değiştirip dar kapillerlerden geçebilmesi",
+   "Granül içeriğinin salınması"
   ],
   "why": "Eritrositlerin şekil değiştirmesi ve esnekliklerinden sorumludur.",
   "kod": "Zar proteinleri + iskelet → esneklik → dar kapillerden geçiş.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Pıhtılaşmayı trombositler uyarır.",
    "B": "Olgun eritrositte çekirdek bulunmaz.",
    "C": "Oksijen bağlama hemoglobinin işlevidir.",
-   "D": "Granül içeriği lökositlerde bulunur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 17,
-  "hl": "HEREDİTER SFEROSİTOZİS : Spektrin eksikliği veya defekti vardır.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Herediter sferositozda hangi protein defekti vardır ve sonucu nedir?",
-  "o": [
-   "Glikoforin defekti",
-   "Hemoglobin beta zincir mutasyonu",
-   "Spektrin eksikliği veya defekti; eritrositler frajildir ve anemi oluşur",
-   "Alfa zincir eksikliği",
-   "Band 4.1 proteini defekti"
-  ],
-  "why": "HEREDİTER SFEROSİTOZİS : Spektrin eksikliği veya defekti vardır.",
-  "kod": "Sferositoz = **spektrin** defekti → frajil eritrosit → anemi.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "C",
-  "x": {
-   "A": "Slaytta sferositozun nedeni spektrindir.",
-   "B": "Bu mutasyon orak hücreli anemidedir.",
-   "D": "Slaytta bu neden verilmemiştir.",
-   "E": "Bu defekt herediter eliptositozda verilmiştir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 21,
-  "hl": "Hemoglobin A1 (α2β2) -%96",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Normal erişkinde hemoglobin tipleri ve oranları için doğru olan hangisidir?",
-  "o": [
-   "HbA1 (α2β2) %96, HbA2 (α2δ2) %2, HbF (α2γ2) %2",
-   "HbA2 (α2β2) %2",
-   "HbA1 (α2γ2) %96",
-   "HbA1 %50, HbF %50",
-   "HbF (α2β2) %96"
-  ],
-  "why": "Hemoglobin A1 (α2β2) -%96",
-  "kod": "HbA1 α2β2 %96 · HbA2 α2δ2 %2 · HbF α2γ2 %2.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
-  "x": {
-   "B": "HbA2 α2δ2 yapısındadır.",
-   "C": "HbA1in yapısı α2β2dir.",
-   "D": "Oranlar slaytla uyuşmaz.",
-   "E": "HbF α2γ2 yapısındadır ve %2 oranındadır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 25,
-  "hl": "Karboksihemoglobin; karbonmonoksit bağlı hemoglobin (geri dönüşümsüzdür.)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Hemoglobin türevleri için doğru eşleştirme hangisidir?",
-  "o": [
-   "Karboksihemoglobin karbondioksit bağlıdır",
-   "Oksihemoglobin karbonmonoksit bağlıdır",
-   "Karbaminohemoglobin karbonmonoksit bağlıdır",
-   "Oksihemoglobin oksijen, karbaminohemoglobin karbondioksit, karboksihemoglobin karbonmonoksit bağlıdır",
-   "Karboksihemoglobin oluşumu geri dönüşümlüdür"
-  ],
-  "why": "Karboksihemoglobin; karbonmonoksit bağlı hemoglobin (geri dönüşümsüzdür.)",
-  "kod": "Oksi = O2 · karbamino = CO2 · **karboksi = CO (geri dönüşümsüz)**.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
-  "x": {
-   "A": "Karbondioksit bağlı olan karbaminohemoglobindir.",
-   "B": "Oksihemoglobinde oksijen bağlıdır.",
-   "C": "Karbonmonoksit bağlı olan karboksihemoglobindir.",
-   "E": "Slaytta geri dönüşümsüz olduğu belirtilmiştir."
+   "E": "Granül içeriği lökositlerde bulunur."
   }
  },
  {
@@ -2818,9 +2683,9 @@
   "src": "Komite slaytı",
   "stem": "Lökositler granül içeriğine göre nasıl ayrılır?",
   "o": [
-   "Alfa ve delta granüllü olarak",
-   "Granülositler (PNL) ve agranülositler (MNL) olarak",
+   "Granülositler ve agranülositler olarak",
    "Eritrositler ve trombositler olarak",
+   "Alfa ve delta granüllü olarak",
    "Mononükleer ve binükleer olarak",
    "Yalnız T ve B olarak"
   ],
@@ -2828,10 +2693,10 @@
   "kod": "Granülosit = PNL · Agranülosit = MNL (spesifik granül yok, azurofilik var).",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu granüller trombositlerde bulunur.",
-   "C": "Bunlar lökosit değildir.",
+   "B": "Bunlar lökosit değildir.",
+   "C": "Bu granüller trombositlerde bulunur.",
    "D": "Çekirdek şekline göre ayrım mononükleer-polimorfonükleerdir.",
    "E": "Bu ayrım lenfositlere özgüdür."
   }
@@ -2845,49 +2710,22 @@
   "src": "Komite slaytı",
   "stem": "Granülositlerin glikojen içermesinin işlevsel anlamı nedir?",
   "o": [
-   "Oksijen taşınmasını sağlaması",
-   "Çekirdeğin loblanmasını sağlaması",
-   "İnflamasyonlu gibi oksijeni az alanlarda enerji kaynağı olarak kullanılması",
    "Pıhtılaşmayı başlatması",
-   "Granüllerin boyanmasını sağlaması"
+   "Sitoplazma granüllerinin boyanmasını sağlaması",
+   "Dokulara oksijen taşınmasını sağlaması",
+   "Çekirdeğin loblanmasını sağlaması",
+   "Oksijeni az alanlarda enerji kaynağı olması"
   ],
   "why": "Glikojen içerirler; inflamasyonlu alanlar gibi oksijeni az alanlarda işlev görürler.",
   "kod": "Granülosit glikojeni = hipoksik bölgede **enerji kaynağı**.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "C",
-  "x": {
-   "A": "Oksijen taşıma hemoglobinin işlevidir.",
-   "B": "Loblanma hücre olgunlaşmasıyla ilgilidir.",
-   "D": "Pıhtılaşmayı trombositler uyarır.",
-   "E": "Boyanma granül içeriğine bağlıdır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 32,
-  "hl": "Azurofilik granüller (primer g). Bazik boyalarla mor renkte boyanma gösteren granüller.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Azurofilik granüller için doğru olan hangisidir?",
-  "o": [
-   "Yalnız eozinofillerde bulunur",
-   "Asit boyalarla kırmızı boyanır",
-   "Sekonder granüllerdir",
-   "Ca iyonları ve ADP içerir",
-   "Primer granüllerdir, bazik boyalarla mor boyanır ve primer lizozomlara uyar"
-  ],
-  "why": "Azurofilik granüller (primer g). Bazik boyalarla mor renkte boyanma gösteren granüller.",
-  "kod": "Azurofilik = primer granül = **primer lizozom**, mor boyanır.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
   "a": "E",
   "x": {
-   "A": "Bu granüller granülositlerde ve agranülositlerde bulunur.",
-   "B": "Slaytta bazik boyalarla mor boyandığı belirtilmiştir.",
-   "C": "Sekonder granüller spesifik granüllerdir.",
-   "D": "Bu içerik trombositin delta granülüdür."
+   "A": "Pıhtılaşmayı trombositler uyarır.",
+   "B": "Boyanma granül içeriğine bağlıdır.",
+   "C": "Oksijen taşıma hemoglobinin işlevidir.",
+   "D": "Loblanma hücre olgunlaşmasıyla ilgilidir."
   }
  },
  {
@@ -2899,22 +2737,22 @@
   "src": "Komite slaytı",
   "stem": "Nötrofilin spesifik granüllerinde aşağıdakilerden hangisi bulunur?",
   "o": [
-   "TGF",
-   "Myeloperoksidaz",
    "Asit hidrolaz",
-   "Laktoferrin ve alkalen fosfataz",
-   "Seratonin"
+   "Seratonin",
+   "Laktoferrin",
+   "TGF",
+   "Myeloperoksidaz"
   ],
   "why": "Spesifik granüller: çeşitli enzimler içerir (antimikrobial fonks.) (Tip IV kollegenaz, fosfolipaz",
   "kod": "Spesifik granül: tip IV kollajenaz, fosfolipaz A2, laktoferrin, lizozim, fagositin, ALP (küçük, bol).",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu faktör trombositin alfa granülündedir.",
-   "B": "Bu enzim azurofilik granüllerde bulunur.",
-   "C": "Bu enzim azurofilik granül içeriğidir.",
-   "E": "Bu madde trombositin delta granülündedir."
+   "A": "Bu enzim azurofilik granül içeriğidir.",
+   "B": "Bu madde trombositin delta granülündedir.",
+   "D": "Bu faktör trombositin alfa granülündedir.",
+   "E": "Bu enzim azurofilik granüllerde bulunur."
   }
  },
  {
@@ -2927,9 +2765,9 @@
   "stem": "Nötrofilde azurofilik granüllerin boyut ve sayı özelliği nedir?",
   "o": [
    "Büyük ve az sayıdadır",
-   "Yuvarlak veya pirinç tanesi şeklindedir",
    "Küçük ve az sayıdadır",
    "Küçük ve bol sayıdadır",
+   "Yuvarlak veya pirinç tanesi şeklindedir",
    "Büyük ve bol sayıdadır"
   ],
   "why": "Azurofilik granüller: lizozomlara uyarlar (asit hidrolaz, myeloperoksidaz…) granüller büyük, az sayıdadır.",
@@ -2938,9 +2776,9 @@
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
   "a": "A",
   "x": {
-   "B": "Bu tanım spesifik granüllere aittir.",
-   "C": "Azurofilik granüller büyüktür.",
-   "D": "Bu özellik spesifik granüllere aittir.",
+   "B": "Azurofilik granüller büyüktür.",
+   "C": "Bu özellik spesifik granüllere aittir.",
+   "D": "Bu tanım spesifik granüllere aittir.",
    "E": "Azurofilik granüller az sayıdadır."
   }
  },
@@ -2953,22 +2791,22 @@
   "src": "Komite slaytı",
   "stem": "Eozinofil için doğru olan hangisidir?",
   "o": [
+   "Lökositlerin %20-30'unu oluşturur",
    "Çekirdeği at nalı şeklindedir",
-   "Lökositlerin %2-4ünü oluşturur, çapı 12-15 µ, çekirdeği 2 lobludur",
-   "Çapı 2-4 µdur",
-   "Lökositlerin %20-30unu oluşturur",
-   "Lökositlerin %2-10unu oluşturur"
+   "Lökositlerin %2-10'unu oluşturur",
+   "Çekirdeği 2 lobludur, oranı %2-4'tür",
+   "Çapı 2-4 µ'dur"
   ],
   "why": "EOZİNOFİL: lökositlerin % 2-4 ü",
   "kod": "Eozinofil: **%2-4**, 12-15 µ, **2 loblu** çekirdek, ~200 büyük granül.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu çekirdek monosite aittir.",
-   "C": "Bu çap trombosite aittir.",
-   "D": "Bu oran lenfositlere aittir.",
-   "E": "Bu oran monositlere aittir."
+   "A": "Bu oran lenfositlere aittir.",
+   "B": "Bu çekirdek monosite aittir.",
+   "C": "Bu oran monositlere aittir.",
+   "E": "Bu çap trombosite aittir."
   }
  },
  {
@@ -2980,22 +2818,22 @@
   "src": "Komite slaytı",
   "stem": "Lenfosit için doğru olan hangisidir?",
   "o": [
-   "Çapı 12-20 µdur",
-   "Çekirdeği at nalı şeklindedir",
-   "Lökositlerin %20-30unu oluşturur ve viral enfeksiyonlarda sayıları artar",
-   "Lökositlerin %2-4ünü oluşturur",
-   "Bakteriyel enfeksiyonlarda azalır"
+   "Çapı 12-20 µ'dur",
+   "Viral enfeksiyonlarda sayıları artar",
+   "Lökositlerin %2-4'ünü oluşturur",
+   "Bakteriyel enfeksiyonlarda azalır",
+   "Çekirdeği at nalı şeklindedir"
   ],
   "why": "LENFOSİT:(% 20-30)  Viral enfeksiyonlarda sayıları artar",
   "kod": "Lenfosit **%20-30**, viral enfeksiyonda ↑; küçük 6-8 µ, büyük 18 µ; CD'ye göre T, B, NK.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bu çap monosite aittir.",
-   "B": "Bu çekirdek monosite aittir.",
-   "D": "Bu oran eozinofillere aittir.",
-   "E": "Slaytta viral enfeksiyonlarda arttığı belirtilmiştir."
+   "C": "Bu oran eozinofillere aittir.",
+   "D": "Slaytta viral enfeksiyonlarda arttığı belirtilmiştir.",
+   "E": "Bu çekirdek monosite aittir."
   }
  },
  {
@@ -3007,21 +2845,21 @@
   "src": "Komite slaytı",
   "stem": "Dolaşım kanında yüksek oranda bulunan lenfositler hangileridir?",
   "o": [
-   "Çapı 2-4 µ olan hücreler",
-   "Yalnız NK hücreleri",
    "Çapı 18 µ olan büyük boy lenfositler",
+   "Çapı 2-4 µ olan hücreler",
    "Çapı 6-8 µ olan küçük boy lenfositler",
+   "Yalnız NK hücreleri",
    "Çapı 12-20 µ olan hücreler"
   ],
   "why": "Çap 6-8 µ küçük boy lenfosit . Dolanım kanında yüksek oranda bulunurlar.",
   "kod": "Dolaşımda baskın: **küçük lenfosit 6-8 µ**.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu çap trombosite aittir.",
-   "B": "Sınıflandırma CD moleküllerine göredir.",
-   "C": "Dolaşımda yüksek oranda olan küçük boy lenfositlerdir.",
+   "A": "Dolaşımda yüksek oranda olan küçük boy lenfositlerdir.",
+   "B": "Bu çap trombosite aittir.",
+   "D": "Sınıflandırma CD moleküllerine göredir.",
    "E": "Bu çap monosite aittir."
   }
  },
@@ -3035,21 +2873,21 @@
   "stem": "Lökositlerin en büyüğü hangisidir ve oranı nedir?",
   "o": [
    "Eozinofil; %2-4, çap 12-15 µ",
-   "Monosit; %2-10, çap 12-20 µ",
    "Nötrofil; çap 2-4 µ",
    "Lenfosit; %20-30, çap 6-8 µ",
-   "Bazofil; çap 25-50 µ"
+   "Bazofil; çap 25-50 µ",
+   "Monosit; %2-10, çap 12-20 µ"
   ],
   "why": "MONOSİT: % 2-10  Çap 12-20 µ Lökositlerin en büyükleridir",
   "kod": "Monosit = **en büyük lökosit**, %2-10, 12-20 µ, at nalı/böbrek çekirdek.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "En büyük lökosit monosittir.",
-   "C": "Bu çap trombosite aittir.",
-   "D": "Lenfosit en büyük lökosit değildir.",
-   "E": "Bu çap megakaryoblasta aittir."
+   "B": "Bu çap trombosite aittir.",
+   "C": "Lenfosit en büyük lökosit değildir.",
+   "D": "Bu çap megakaryoblasta aittir."
   }
  },
  {
@@ -3061,21 +2899,21 @@
   "src": "Komite slaytı",
   "stem": "Monositte diğer lökositlere göre hangi organel daha iyi gelişmiştir?",
   "o": [
-   "Golgi cisimciği",
+   "Çekirdekçik",
    "Granüllü endoplazma retikulumu",
    "Lizozom dışı granüller",
-   "Çekirdekçik",
+   "Golgi cisimciği",
    "Mitokondri sayısı az olduğu için mitokondri"
   ],
   "why": "Golgi cisimciği diğer lökositlere oranla iyi gelişmiştir.",
   "kod": "Monosit: **Golgi iyi gelişmiş**, bol mitokondri, az gER, bazofilik sitoplazma.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Slaytta bu özellik belirtilmemiştir.",
    "B": "Monositte az gER bulunur.",
    "C": "Monositin granülleri azurofiliktir (lizozom).",
-   "D": "Slaytta bu özellik belirtilmemiştir.",
    "E": "Monositte çok sayıda mitokondri vardır."
   }
  },
@@ -3088,22 +2926,22 @@
   "src": "Komite slaytı",
   "stem": "Trombosit için doğru olan hangisidir?",
   "o": [
-   "Çap 12-20 µ, yaşam süresi 120 gün",
-   "Çekirdekleri vardır",
+   "Çap 2-4 µ, yaşam süresi 8-12 gün",
    "Yaşam süresi 1-2 gündür",
-   "Sayı 4-6 milyon/mm3",
-   "Çap 2-4 µ, sayı 200.000-400.000/mm3, yaşam süresi 8-12 gün"
+   "Çekirdekleri vardır",
+   "Çap 12-20 µ, yaşam süresi 120 gün",
+   "Sayı 4-6 milyon/mm3"
   ],
   "why": "Çap 2-4 µ  200.000-400.000/ mm3",
   "kod": "Trombosit: 2-4 µ, **200-400 bin/mm3**, çekirdeksiz, 8-12 gün, megakaryositten.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu çap monosite aittir.",
-   "B": "Trombositlerde çekirdek yoktur.",
-   "C": "Slaytta süre 8-12 gündür.",
-   "D": "Bu sayı eritrositlere yakındır."
+   "B": "Slaytta süre 8-12 gündür.",
+   "C": "Trombositlerde çekirdek yoktur.",
+   "D": "Bu çap monosite aittir.",
+   "E": "Bu sayı eritrositlere yakındır."
   }
  },
  {
@@ -3115,22 +2953,22 @@
   "src": "Komite slaytı",
   "stem": "Trombositteki açık kanaliküler sistemin işlevi nedir?",
   "o": [
-   "Çekirdeği korumak",
-   "Granül sentezlemek",
-   "Kalsiyum depolamak",
    "Oksijen taşımak",
-   "Plazmadan faktörlerin alınmasını kolaylaştırmak"
+   "Plazmadan faktör alımını kolaylaştırmak",
+   "Çekirdeği korumak",
+   "Kasılma için gerekli kalsiyumu depolamak",
+   "Granül sentezlemek"
   ],
   "why": "Trombositlerde plazma zarının stoplazma içine girmesiyle oluşan yüzeye açılan açık kanaliküler",
   "kod": "Açık kanaliküler sistem → plazma faktörlerinin alımı.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Trombositte çekirdek yoktur.",
-   "B": "Granüller megakaryositten kalır.",
-   "C": "Bu işlev yoğun tübüler sisteme aittir.",
-   "D": "Bu işlev eritrositindir."
+   "A": "Bu işlev eritrositindir.",
+   "C": "Trombositte çekirdek yoktur.",
+   "D": "Bu işlev yoğun tübüler sisteme aittir.",
+   "E": "Granüller megakaryositten kalır."
   }
  },
  {
@@ -3142,9 +2980,9 @@
   "src": "Komite slaytı",
   "stem": "Trombositteki yoğun tübüler sistem için doğru olan hangisidir?",
   "o": [
-   "ERden oluşur ve Ca depolar",
-   "Mitokondriden oluşur",
    "Lizozomdan oluşur",
+   "Mitokondriden oluşur",
+   "ERden oluşur ve Ca depolar",
    "Plazma zarının içeri girmesiyle oluşur",
    "Golgiden oluşur ve enzim depolar"
   ],
@@ -3152,93 +2990,12 @@
   "kod": "Yoğun tübüler sistem: **ER kökenli, Ca deposu**, hyalomerde.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
-  "x": {
-   "B": "Slaytta böyle bir köken verilmemiştir.",
-   "C": "Lizozomlar lamda granülleridir.",
-   "D": "Bu tanım açık kanaliküler sisteme aittir.",
-   "E": "Slaytta kaynak ER, içerik kalsiyumdur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 64,
-  "hl": "Delta gr; yoğun granüllerdir, 250-300nm, Ca iyonları, pirofosfat, ADP, ATP, seratonin içerir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Trombosit granülleri için doğru eşleştirme hangisidir?",
-  "o": [
-   "Alfa granül 250-300 nmdir",
-   "Delta granül TGF içerir",
-   "Lamda granül serotonin içerir",
-   "Alfa granül 300-500 nm TGF, delta granül 250-300 nm Ca/ADP/ATP/serotonin, lamda granül lizozom",
-   "Alfa granül lizozomdur"
-  ],
-  "why": "Delta gr; yoğun granüllerdir, 250-300nm, Ca iyonları, pirofosfat, ADP, ATP, seratonin",
-  "kod": "Alfa 300-500 nm TGF · **Delta 250-300 nm Ca/ADP/ATP/serotonin** · Lamda = lizozom.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
-  "x": {
-   "A": "Alfa granül 300-500 nmdir.",
-   "B": "TGF alfa granülündedir.",
-   "C": "Serotonin delta granülündedir.",
-   "E": "Lizozomlar lamda granülleridir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 66,
-  "hl": "Endotel hasarında trombositler glikokaliksle hasar bölgesine yapışır- trombosit plağı",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Pıhtılaşma sürecinde doğru sıralama hangisidir?",
-  "o": [
-   "Plazminle yıkım → trombosit plağı → trombüs",
-   "Trombosit plağı → trombüs oluşumu → aktin-miyozinle büzüşme → plazminle ortadan kaldırılma",
-   "Trombosit plağı → plazminle yıkım → trombüs",
-   "Büzüşme → trombosit plağı → trombüs",
-   "Trombüs → trombosit plağı → büzüşme"
-  ],
-  "why": "Endotel hasarında trombositler glikokaliksle hasar bölgesine yapışır- trombosit plağı",
-  "kod": "Plak → fibrinojenle trombüs → aktin/miyozin büzüşme → **plazmin** ile yıkım.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
-  "x": {
-   "A": "Plazmin en sonda etkilidir.",
-   "C": "Yıkım endotel onarıldıktan sonra olur.",
-   "D": "Büzüşme pıhtı oluştuktan sonradır.",
-   "E": "Önce trombosit plağı oluşur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 71,
-  "hl": "Kırmızı Kİ: Olgun kan hücreleri ve hemopoetik kök hücrelerle sıkıca doldurulur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kırmızı kemik iliğinin işlevleri nelerdir?",
-  "o": [
-   "Yalnız trombosit yıkmak",
-   "Yalnız yağ depolamak",
-   "Kan hücresi üretimi ve eritrosit yıkımı sonucu demirin depolanması",
-   "Yalnız hormon üretmek",
-   "Yalnız lenfosit olgunlaştırmak"
-  ],
-  "why": "Kırmızı Kİ: Olgun kan hücreleri ve hemopoetik kök hücrelerle sıkıca doldurulur.",
-  "kod": "Kırmızı Kİ: kan hücresi üretimi + hemoglobinden **demir depolama**.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
   "a": "C",
   "x": {
-   "A": "Slaytta bu işlev verilmemiştir.",
-   "B": "Yağ hücreleriyle dolan sarı kemik iliğidir.",
-   "D": "Kemik iliği kan hücresi üretir.",
-   "E": "Kırmızı ilikte tüm kan hücreleri üretilir."
+   "A": "Lizozomlar lamda granülleridir.",
+   "B": "Slaytta böyle bir köken verilmemiştir.",
+   "D": "Bu tanım açık kanaliküler sisteme aittir.",
+   "E": "Slaytta kaynak ER, içerik kalsiyumdur."
   }
  },
  {
@@ -3250,10 +3007,10 @@
   "src": "Komite slaytı",
   "stem": "Sarı kemik iliği nasıl oluşur?",
   "o": [
-   "Eritrosit sayısı arttığı için",
-   "Sinüzoidal kapillerlerin kaybolmasıyla",
    "Makrofaj artışı nedeniyle",
-   "Yaşla kemik iliği aktivitesi azalır ve ilik yağ hücreleriyle dolar",
+   "Sinüzoidal kapillerlerin kaybolmasıyla",
+   "Eritrosit sayısı arttığı için",
+   "Yaşla azalan aktivite ve yağlanmayla",
    "Demir birikimi nedeniyle"
   ],
   "why": "Sarı Kİ: yaşın artmasıyla Kİ aktivitesi azalır. Giderek yağ hücreleriyle dolar",
@@ -3262,37 +3019,10 @@
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
   "a": "D",
   "x": {
-   "A": "Sarı ilik aktivite azalmasıyla oluşur.",
+   "A": "Slaytta bu neden verilmemiştir.",
    "B": "Slaytta böyle bir mekanizma yoktur.",
-   "C": "Slaytta bu neden verilmemiştir.",
+   "C": "Sarı ilik aktivite azalmasıyla oluşur.",
    "E": "Demir kırmızı ilikte depolanır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 72,
-  "hl": "Sinüzoidal kapillerler: Diyaframsız pencereli, BL kesintili kapillerlerdir.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Kemik iliğindeki sinüzoidal kapillerlerin özelliği nedir?",
-  "o": [
-   "Endotel hücreleri arasında megakaryosit bulunur",
-   "Diyaframsız pencereli, bazal laminası kesintili kapillerlerdir",
-   "Sürekli tip kapillerlerdir",
-   "Diyaframlı pencereli, bazal laminası sürekli",
-   "Düz kas hücreleriyle desteklenir"
-  ],
-  "why": "Sinüzoidal kapillerler: Diyaframsız pencereli, BL kesintili kapillerlerdir.",
-  "kod": "Kİ sinüzoidi: diyaframsız pencereli, **BL kesintili**, aralarda makrofaj.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
-  "x": {
-   "A": "Endotel arasında makrofajlar bulunur.",
-   "C": "Kemik iliğinde sinüzoidal kapiller bulunur.",
-   "D": "Slaytta diyaframsız ve kesintili verilmiştir.",
-   "E": "Retiküler hücre ve liflerle desteklenir."
   }
  },
  {
@@ -3304,76 +3034,22 @@
   "src": "Komite slaytı",
   "stem": "Olgun kemik iliği hücrelerinin kana verilmesini kontrol eden faktörler arasında hangisi yer alır?",
   "o": [
-   "Eritropoetin ve trombopoetin",
-   "Oksihemoglobin ve karbaminohemoglobin",
    "Laktoferrin ve lizozim",
+   "Eritropoetin ve trombopoetin",
+   "Serotonin ve pirofosfat",
    "Spektrin ve band 4.1",
-   "Serotonin ve pirofosfat"
+   "Oksihemoglobin ve karbaminohemoglobin"
   ],
   "why": "Olgunlaşmış kemik iliği hücrelerinin kana verilmesi gereksinime göre salgılatıcı faktörlerle kontrol edilir.",
   "kod": "Salım kontrolü: **eritropoetin, trombopoetin**, hormonlar, bakteriyel toksinler.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bunlar hemoglobin türevleridir.",
-   "C": "Bunlar nötrofilin spesifik granül içerikleridir.",
+   "A": "Bunlar nötrofilin spesifik granül içerikleridir.",
+   "C": "Bunlar trombositin delta granül içerikleridir.",
    "D": "Bunlar eritrosit iskelet proteinleridir.",
-   "E": "Bunlar trombositin delta granül içerikleridir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 76,
-  "hl": "Sabit kök hücre havuzunu korumak üzere kendilerini yenilerler.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Pluripotent kök hücreler için doğru olan hangisidir?",
-  "o": [
-   "Oluşturacağı hücreyi düşündüren öncü hücrelerdir",
-   "Bölünerek yalnız olgun hücre oluşturur",
-   "Bütün kan hücrelerini oluşturma potansiyeline sahiptir ve kendilerini yenileyerek kök hücre havuzunu korur",
-   "Kendini yenileyemez",
-   "Yalnız bir hücre tipine farklanır"
-  ],
-  "why": "Sabit kök hücre havuzunu korumak üzere kendilerini yenilerler.",
-  "kod": "Pluripotent: tüm kan hücreleri + **kendini yenileme**.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "C",
-  "x": {
-   "A": "Bu tanım progenitör hücrelere aittir.",
-   "B": "Bu özellik blastlara aittir.",
-   "D": "Kök hücreler kendilerini yeniler.",
-   "E": "Bu özellik unipotansiyel hücrelere aittir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 76,
-  "hl": "Progenitör hücreler bölünerek hem progenitör hücreleri hemde blastları oluşturur.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Progenitör hücreler ve blastlar için doğru olan hangisidir?",
-  "o": [
-   "Progenitör hücreler pluripotenttir",
-   "Progenitör hücreler yalnız kök hücre oluşturur",
-   "Blastlar kendilerini yenileyerek havuz oluşturur",
-   "Blastlar bölünerek progenitör hücre oluşturur",
-   "Progenitör hücreler bölünerek hem progenitör hem blast oluşturur; blastlar bölünerek yalnız olgun hücre oluşturur"
-  ],
-  "why": "Progenitör hücreler bölünerek hem progenitör hücreleri hemde blastları oluşturur.",
-  "kod": "Kök → progenitör (uni/bipotansiyel) → blast → olgun hücre.",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "E",
-  "x": {
-   "A": "Progenitör hücrelerde farklanma potansiyeli sınırlanmıştır.",
-   "B": "Progenitör hücreler blast da oluşturur.",
-   "C": "Bu özellik kök hücrelere aittir.",
-   "D": "Blastlar yalnız olgun hücre oluşturur."
+   "E": "Bunlar hemoglobin türevleridir."
   }
  },
  {
@@ -3385,22 +3061,22 @@
   "src": "Komite slaytı",
   "stem": "Granülopoezde doğru sıralama ve granül özellikleri hangisidir?",
   "o": [
-   "Metamiyelositte Golgi büyür",
+   "Miyelositte özgül granül üretimi başlar",
    "Miyeloblastta özgül granüller bulunur",
    "Promiyelositte ilk özgül granüller oluşur",
-   "Miyeloblastta granül yok, promiyelositte ilk azurofilik granüller, miyelositte özgül granüller başlar",
-   "Miyelositte hiç granül bulunmaz"
+   "Miyelositte hiç granül bulunmaz",
+   "Metamiyelositte Golgi büyür"
   ],
   "why": "Promiyelosit İlk azurofilik granüller Golgi aygıtında salgılanır",
   "kod": "Miyeloblast (granül yok) → promiyelosit (azurofilik) → miyelosit (özgül) → metamiyelosit (Golgi küçülmüş).",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Metamiyelositte Golgi küçülmüştür.",
    "B": "Miyeloblastta sitoplazmik granül yoktur.",
    "C": "Promiyelositte ilk azurofilik granüller oluşur.",
-   "E": "Miyelositte özgül granüller üretilmeye başlar."
+   "D": "Miyelositte özgül granüller üretilmeye başlar.",
+   "E": "Metamiyelositte Golgi küçülmüştür."
   }
  },
  {
@@ -3412,22 +3088,22 @@
   "src": "Komite slaytı",
   "stem": "Megakaryoblast için doğru olan hangisidir?",
   "o": [
-   "35-150 µm, çekirdek loblu",
-   "25-50 µm, çekirdek büyük ve poliploid, DNA 30 kat, sitoplazma bazofilik",
-   "Çekirdekçik yoktur",
+   "Çapı 35-150 µm, çekirdeği loblu",
    "Alfa ve lamda granülleri bulunur",
-   "Demarkasyon membranları bulunur"
+   "Demarkasyon membranları bulunur",
+   "Çekirdekçik yoktur",
+   "Çekirdek büyük ve poliploid, DNA 30 kat"
   ],
   "why": "25-50µm  Çekirdek büyük –poliploidi  DNA 30 kat",
   "kod": "Megakaryoblast 25-50 µm, poliploid, DNA ×30, bazofilik sitoplazma.",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bu özellikler megakaryosite aittir.",
-   "C": "Megakaryoblastta çok sayıda çekirdekçik vardır.",
-   "D": "Bu granüller megakaryositte bulunur.",
-   "E": "Bu yapılar megakaryositte bulunur."
+   "B": "Bu granüller megakaryositte bulunur.",
+   "C": "Bu yapılar megakaryositte bulunur.",
+   "D": "Megakaryoblastta çok sayıda çekirdekçik vardır."
   }
  },
  {
@@ -3439,11 +3115,11 @@
   "src": "Komite slaytı",
   "stem": "Megakaryosit için doğru olan hangisidir?",
   "o": [
-   "25-50 µm, çok sayıda çekirdekçik",
-   "Granül içermez",
-   "Demarkasyon membranı bulunmaz",
    "Çekirdeği yoktur",
-   "35-150 µm, çekirdek loblu ve çekirdekçik yok, alfa-lamda granülleri ve demarkasyon membranları bulunur"
+   "Granül içermez",
+   "Çapı 25-50 µm'dir, çok sayıda çekirdekçiği vardır",
+   "Demarkasyon membranı bulunmaz",
+   "Çekirdeği lobludur, demarkasyon membranı vardır"
   ],
   "why": "35-150 µm  Çekirdek loblu, çekirdekçik yok, iyi gelişmiş gER, GK, bol",
   "kod": "Megakaryosit 35-150 µm, loblu çekirdek, **demarkasyon membranları** → trombosit.",
@@ -3451,37 +3127,10 @@
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
   "a": "E",
   "x": {
-   "A": "Bu özellikler megakaryoblasta aittir.",
+   "A": "Çekirdek loblu olarak bulunur.",
    "B": "Megakaryositte alfa ve lamda granülleri vardır.",
-   "C": "Bu membranlar megakaryositte bulunur.",
-   "D": "Çekirdek loblu olarak bulunur."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_hi_kan",
-  "p": 110,
-  "hl": "Hedef hücrelerine 3 yolla ulaşır:",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Hemopoetik büyüme faktörleri hedef hücrelerine hangi yollarla ulaşır?",
-  "o": [
-   "Kan akışıyla, stromal hücrelerden parakrin salgılanarak ve doğrudan hücre-hücre ilişkisiyle",
-   "Lenf dolaşımıyla",
-   "Sinir uçlarından salgılanarak",
-   "Yalnız doğrudan hücre-hücre ilişkisiyle",
-   "Yalnız kan akışıyla"
-  ],
-  "why": "Hedef hücrelerine 3 yolla ulaşır:",
-  "kod": "3 yol: kan (endokrin) + stromal parakrin + hücre-hücre (yüzey sinyali).",
-  "bolum": "Kemik iliği ve hematopoez",
-  "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "A",
-  "x": {
-   "B": "Slaytta bu yol verilmemiştir.",
-   "C": "Slaytta böyle bir yol yoktur.",
-   "D": "Diğer iki yol da vardır.",
-   "E": "Slaytta üç yol verilmiştir."
+   "C": "Bu özellikler megakaryoblasta aittir.",
+   "D": "Bu membranlar megakaryositte bulunur."
   }
  },
  {
@@ -3493,22 +3142,22 @@
   "src": "Komite slaytı",
   "stem": "Hemopoetik büyüme faktörlerinin yapısı çoğunlukla nedir?",
   "o": [
-   "Steroid",
-   "Fosfolipid",
    "Glikoprotein",
    "Glikolipid",
-   "Nükleik asit"
+   "Nükleik asit",
+   "Steroid",
+   "Fosfolipid"
   ],
   "why": "Birçok hemopoetik growth faktör glikoproteindir.",
   "kod": "Hemopoetik growth faktörler = **glikoprotein** (CSF).",
   "bolum": "Kemik iliği ve hematopoez",
   "akilda": "Kemik iliği|**Vücut ağırlığının %5'ini** oluşturur; **uzun kemiklerin medüller kanalları ve spongioz kemik boşluklarında** · **Stroma, sinüzoidal kapiller ve hemopoetik hücre kordonlarından** oluşur · **Stroma**: retiküler hücre, makrofaj, **yağ hücreleri** ve retiküler lifler · **Matriks**: fibronektin, laminin, **hemonektin (hücreleri matrikse bağlar)**, proteoglikanlar · **Kırmızı Kİ**: olgun kan hücreleri ve kök hücrelerle sıkıca dolu, **aktif**; işlevi **kan hücresi üretimi** ve **eritrositlerin yıkımıyla demirin hemoglobinden serbestleştirilip depolanması** · **Sarı Kİ**: yaşla etkinlik azalır, **yağ hücreleriyle dolar**, **büyük kısmı inaktiftir** · **Sinüzoidal kapiller**: **diyaframsız pencereli**, **bazal laminası kesintili**; endotel hücreleri arasında **makrofajlar** bulunur · Olgun hücrelerin kana verilmesi **eritropoetin, trombopoetin, hormonlar, bakteriyel toksinler** gibi etkenlerle denetlenir",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Slaytta yapı glikoprotein olarak verilmiştir.",
-   "B": "Bu yapı zar bileşenidir.",
-   "D": "Slaytta yapı glikoproteindir.",
-   "E": "Büyüme faktörleri protein yapılıdır."
+   "B": "Slaytta yapı glikoproteindir.",
+   "C": "Büyüme faktörleri protein yapılıdır.",
+   "D": "Slaytta yapı glikoprotein olarak verilmiştir.",
+   "E": "Bu yapı zar bileşenidir."
   }
  }
 ]
