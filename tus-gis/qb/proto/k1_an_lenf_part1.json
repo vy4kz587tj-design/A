@@ -272,55 +272,28 @@
  {
   "sec": "full",
   "deck": "k1_an_lenf",
-  "p": 15,
-  "hl": "büyüme hormonu (somatotrop hormon)",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Thymus'un gelişmesini hangi hormonlar etkiler?",
-  "o": [
-   "Kortizol ve adrenalin",
-   "Aldosteron ve renin",
-   "İnsülin ve glukagon",
-   "Büyüme hormonu ve tiroksin",
-   "Hiçbir hormon etkilemez"
-  ],
-  "why": "büyüme hormonu (somatotrop hormon)",
-  "kod": "Timusu **GH + tiroksin** büyütür.",
-  "bolum": "Lenfatik sistem ve thymus",
-  "akilda": "Lenfatik sistem|Lenf damarları + lenf düğümleri + lenfoid organlar · Lenfoid organlar: thymus, dalak, tonsilla, appendix, kemik iliği",
-  "a": "D",
-  "x": {
-   "A": "Slaytta farklı hormonlar verilir.",
-   "B": "Slaytta bu hormon verilmez.",
-   "C": "Slaytta büyüme hormonu ve tiroksin verilir.",
-   "E": "Endokrin organlarla ilişkisi vardır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_lenf",
   "p": 16,
   "hl": "lenfopoetin hem thymus korteksindeki",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Lenfopoetin ne yapar?",
   "o": [
-   "Lenfoid organlarda lenfosit yapımını uyarır",
-   "Lenfoid organlarda eritrosit yapımını uyarır",
-   "Lenfoid organlarda lenfosit yapımını baskılar",
    "Yalnız kemik iliğinde lenfosit yapımını uyarır",
-   "Böbrek üstü bezinde kortizol salgısını artırır"
+   "Böbrek üstü bezinde kortizol salgısını artırır",
+   "Lenfoid organlarda lenfosit yapımını baskılar",
+   "Lenfoid organlarda lenfosit yapımını uyarır",
+   "Lenfoid organlarda eritrosit yapımını uyarır"
   ],
   "why": "lenfopoetin hem thymus korteksindeki",
   "kod": "Lenfopoetin: **lenfosit yapımını uyarır**.",
   "bolum": "Lenfatik sistem ve thymus",
   "akilda": "Lenfatik sistem|Lenf damarları + lenf düğümleri + lenfoid organlar · Lenfoid organlar: thymus, dalak, tonsilla, appendix, kemik iliği",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta lenfosit yapımı verilir.",
+   "A": "Timus ve diğer lenfoid organlarda etkilidir.",
+   "B": "Slaytta böyle bir etki verilmez.",
    "C": "Slaytta uyardığı verilir.",
-   "D": "Timus ve diğer lenfoid organlarda etkilidir.",
-   "E": "Slaytta böyle bir etki verilmez."
+   "E": "Slaytta lenfosit yapımı verilir."
   }
  },
  {
@@ -332,22 +305,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf sıvısı ve lenf kapillerleri nasıl adlandırılır?",
   "o": [
-   "Sıvı serum, venöz dolaşıma hiç katılmaz",
-   "Sıvı lenf, kapiller vasa lymphatica",
    "Sıvı lenf, kapiller vasa lymphocapillaria",
+   "Sıvı lenf, kapiller vasa lymphatica",
+   "Sıvı plazma, kapiller vasa lymphocapillaria",
    "Sıvı lenf, kapiller vasa vasorum",
-   "Sıvı plazma, kapiller vasa lymphocapillaria"
+   "Sıvı serum, venöz dolaşıma hiç katılmaz"
   ],
   "why": "Lenf damarları içerisinde taşınan ve sonunda venöz dolaşıma",
   "kod": "Kapiller: **vasa lymphocapillaria** → vasa lymphatica.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Sonunda venöz dolaşıma aktarılır.",
    "B": "Bu ad lenf damarlarınındır.",
+   "C": "Slaytta lenf sıvısı verilir.",
    "D": "Bu ad damar duvarı damarlarına aittir.",
-   "E": "Slaytta lenf sıvısı verilir."
+   "E": "Sonunda venöz dolaşıma aktarılır."
   }
  },
  {
@@ -360,21 +333,21 @@
   "stem": "Lenf kapillerlerinin kan kapillerlerinden farkı hangisidir?",
   "o": [
    "Lümenleri daha dar ve düzgündür",
-   "Kan kapillerleriyle doğrudan bağlantılıdırlar",
    "Kan kapillerlerine dik uzanırlar",
-   "Lümenleri daha dar ve düzensizdir",
-   "Lümenleri daha geniş ve düzensizdir"
+   "Lümenleri daha geniş ve düzensizdir",
+   "Kan kapillerleriyle doğrudan bağlantılıdırlar",
+   "Lümenleri daha dar ve düzensizdir"
   ],
   "why": "Kan kapillerlerinden / daha geniş lümene",
   "kod": "Lenf kapilleri: **geniş, düzensiz**, kan damarına bağlanmaz.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Lümenleri daha düzensizdir.",
-   "B": "Bağlantıları yoktur.",
-   "C": "Paralel uzanırlar.",
-   "D": "Slaytta daha geniş olduğu verilir."
+   "B": "Paralel uzanırlar.",
+   "D": "Bağlantıları yoktur.",
+   "E": "Slaytta daha geniş olduğu verilir."
   }
  },
  {
@@ -386,22 +359,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf kapillerleri nasıl başlar ve lenf nasıl oluşur?",
   "o": [
-   "Uçları kapalı başlar; doku sıvısının içeri geçmesiyle",
-   "Kemik içinde başlar; doku sıvısının içeri geçmesiyle",
    "Uçları kapalı başlar; plazmanın doğrudan süzülmesiyle",
+   "Uçları kapalı başlar; arter kanının içeri dolmasıyla",
+   "Kemik içinde başlar; doku sıvısının içeri geçmesiyle",
    "İki ucu açık başlar; doku sıvısının içeri geçmesiyle",
-   "Uçları kapalı başlar; arter kanının içeri dolmasıyla"
+   "Uçları kapalı başlar; doku sıvısının içeri geçmesiyle"
   ],
   "why": "uçları kapalı olarak başlarlar",
   "kod": "Lenf kapilleri **kör uçlu** başlar.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bağ dokusu içinde başlar.",
-   "C": "Doku sıvısının geçişiyle oluşur.",
-   "D": "Uçları kapalı başlar.",
-   "E": "Doku sıvısından oluşur."
+   "A": "Doku sıvısının geçişiyle oluşur.",
+   "B": "Doku sıvısından oluşur.",
+   "C": "Bağ dokusu içinde başlar.",
+   "D": "Uçları kapalı başlar."
   }
  },
  {
@@ -413,21 +386,21 @@
   "src": "Komite slaytı",
   "stem": "Lenf kapillerlerinin esas görevi hangisidir?",
   "o": [
-   "Dokulara oksijen ve glukoz taşımak",
    "Fazla doku sıvısını ve proteini geri emmek",
-   "Dokudaki karbondioksiti akciğere atmak",
    "Dolaşıma hormon salgılamak",
+   "Dokudaki karbondioksiti akciğere atmak",
+   "Dokulara oksijen ve glukoz taşımak",
    "Eritrosit ve trombosit üretmek"
   ],
   "why": "fazla interstitisiel sıvıyı / ve extravasküler proteini",
   "kod": "Lenf kapilleri: **sıvı + protein** geri emer.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu görev kan damarlarınındır.",
+   "B": "Slaytta böyle bir görev verilmez.",
    "C": "Slaytta farklı görev verilir.",
-   "D": "Slaytta böyle bir görev verilmez.",
+   "D": "Bu görev kan damarlarınındır.",
    "E": "Bu görev kemik iliğine aittir."
   }
  },
@@ -440,22 +413,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf kapilleri bulunmayan yapılar arasında hangisi sayılmamıştır?",
   "o": [
-   "Kornea",
-   "Merkezi sinir sistemi",
    "Epidermis",
    "Deri altı bağ dokusu",
-   "Kemik iliği"
+   "Merkezi sinir sistemi",
+   "Kemik iliği",
+   "Kornea"
   ],
   "why": "Lenf kapillerleri olmayan yapılar",
   "kod": "Lenfsiz: epidermis, kıl, tırnak, kornea, kemik iliği, MSS, labirent.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Damarsız yapı olduğu için lenf kapilleri yoktur.",
-   "B": "Beyin ve zarlarında lenf kapilleri yoktur.",
-   "C": "Derinin üst tabakasında lenf kapilleri yoktur.",
-   "E": "Slaytta lenf kapilleri olmayanlar arasında sayılır."
+   "A": "Derinin üst tabakasında lenf kapilleri yoktur.",
+   "C": "Beyin ve zarlarında lenf kapilleri yoktur.",
+   "D": "Slaytta lenf kapilleri olmayanlar arasında sayılır.",
+   "E": "Damarsız yapı olduğu için lenf kapilleri yoktur."
   }
  },
  {
@@ -467,22 +440,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf damarlarının duvar ve kapakçık özellikleri hangisidir?",
   "o": [
+   "Venlere benzer; daha az kapakçık içerir",
    "Venlere benzer; kapakçıkları kas dokusudur",
-   "Venlere benzer; hiç kapakçık içermez",
-   "Venlere benzer; daha çok kapakçık içerir",
    "Arterlere benzer; daha çok kapakçık içerir",
-   "Venlere benzer; daha az kapakçık içerir"
+   "Venlere benzer; daha çok kapakçık içerir",
+   "Venlere benzer; hiç kapakçık içermez"
   ],
   "why": "Lenf damarları venlere oranla daha fazla sayıda kapakçık",
   "kod": "Lenf damarı: ven gibi ama **daha çok kapakçık**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Kapakçıklar tunica intima kıvrımlarıdır.",
-   "B": "Çok sayıda kapakçığı vardır.",
-   "D": "Slaytta venlere benzediği verilir.",
-   "E": "Daha fazla kapakçık içerir."
+   "A": "Daha fazla kapakçık içerir.",
+   "B": "Kapakçıklar tunica intima kıvrımlarıdır.",
+   "C": "Slaytta venlere benzediği verilir.",
+   "E": "Çok sayıda kapakçığı vardır."
   }
  },
  {
@@ -494,22 +467,22 @@
   "src": "Komite slaytı",
   "stem": "Yüzeyel lenf damarları nerede bulunur?",
   "o": [
-   "Kemik laminalarının arasında",
    "Periton yapraklarının arasında",
    "Büyük damarların duvarı içinde",
+   "Yüzeyel fasyanın iki yaprağı arasında",
    "Derin fasyanın altında, arter yanında",
-   "Yüzeyel fasyanın iki yaprağı arasında"
+   "Kemik laminalarının arasında"
   ],
   "why": "Yüzeyel lenf damarları yüzeyel / fasyanın iki yaprağı",
   "kod": "Yüzeyel lenfatikler **yüzeyel venlerle** gider.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Slaytta fasya yaprakları arası verilir.",
-   "B": "Slaytta yüzeyel fasya verilir.",
-   "C": "Slaytta böyle bir yerleşim verilmez.",
-   "D": "Burada derin lenf damarları bulunur."
+   "A": "Slaytta yüzeyel fasya verilir.",
+   "B": "Slaytta böyle bir yerleşim verilmez.",
+   "D": "Burada derin lenf damarları bulunur.",
+   "E": "Slaytta fasya yaprakları arası verilir."
   }
  },
  {
@@ -521,22 +494,22 @@
   "src": "Komite slaytı",
   "stem": "Elefantiyazis nasıl gelişir?",
   "o": [
-   "Bakteri toksininin lenf düğümünü bozmasıyla",
+   "Arterlerin aterom plağıyla daralmasıyla",
    "Kalp yetmezliğinde venöz basıncın artmasıyla",
-   "Filarial parazitlerin lenf damarlarını tıkamasıyla",
+   "Bakteri toksininin lenf düğümünü bozmasıyla",
    "Derin venlerin trombüsle tıkanmasıyla",
-   "Arterlerin aterom plağıyla daralmasıyla"
+   "Filarial parazitlerin lenf damarlarını tıkamasıyla"
   ],
   "why": "Elefantiyazis (fil hastalığı)",
   "kod": "Elefantiyazis: **filarya → lenf tıkanması**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Slaytta filarial parazit verilir.",
+   "A": "Slaytta lenf damarları verilir.",
    "B": "Slaytta lenfatik tıkanma verilir.",
-   "D": "Slaytta lenfatik obstrüksiyon verilir.",
-   "E": "Slaytta lenf damarları verilir."
+   "C": "Slaytta filarial parazit verilir.",
+   "D": "Slaytta lenfatik obstrüksiyon verilir."
   }
  },
  {
@@ -548,22 +521,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümlerinin görevleri ve sayısı hangisinde doğru verilmiştir?",
   "o": [
-   "Yalnız eritrosit üretir; 500-1000 adet",
-   "Lenfayı süzer, antikor oluşturur; 50-100 adet",
+   "Lenfayı süzmez, yalnız depolar; 500-1000 adet",
    "Lenfayı süzer; yalnız karın boşluğunda bulunur",
    "Lenfayı süzer, antikor oluşturur; 500-1000 adet",
-   "Lenfayı süzmez, yalnız depolar; 500-1000 adet"
+   "Lenfayı süzer, antikor oluşturur; 50-100 adet",
+   "Yalnız eritrosit üretir; 500-1000 adet"
   ],
   "why": "İnsan vücudunda 500– / 1000 adet lenf düğümü",
   "kod": "Lenf düğümü: süzer + lenfosit + antikor; **500-1000 adet**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Lenfosit ve antikor görevleri vardır.",
-   "B": "Slaytta 500-1000 verilir.",
-   "C": "Vücuda dağılmışlardır.",
-   "E": "Süzme görevi vardır."
+   "A": "Süzme görevi vardır.",
+   "B": "Vücuda dağılmışlardır.",
+   "D": "Slaytta 500-1000 verilir.",
+   "E": "Lenfosit ve antikor görevleri vardır."
   }
  },
  {
@@ -575,22 +548,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümlerinin görünüm ve boyutu hangisidir?",
   "o": [
-   "Gri-pembemsi, fasulye şeklinde; 5-10 cm",
    "Kırmızı, tam yuvarlak; 1-25 mm",
+   "Gri-pembemsi, fasulye şeklinde; 5-10 cm",
    "Gri-pembemsi, üçgen şeklinde; 1-25 mm",
-   "Gri-pembemsi, oval; her zaman 1 cm",
-   "Gri-pembemsi, fasulye şeklinde; 1-25 mm"
+   "Gri-pembemsi, fasulye şeklinde; 1-25 mm",
+   "Gri-pembemsi, oval; her zaman 1 cm"
   ],
   "why": "1–25mm uzunluğunda",
   "kod": "Lenf düğümü: **1-25 mm**, fasulye biçimi.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Slaytta 1-25 mm verilir.",
-   "B": "Slaytta gri-pembemsi renk verilir.",
+   "A": "Slaytta gri-pembemsi renk verilir.",
+   "B": "Slaytta 1-25 mm verilir.",
    "C": "Oval ya da fasulye şeklindedir.",
-   "D": "Slaytta aralık verilir."
+   "E": "Slaytta aralık verilir."
   }
  },
  {
@@ -602,22 +575,22 @@
   "src": "Komite slaytı",
   "stem": "Afferent ve efferent lenf damarları düğüme nereden girer-çıkar?",
   "o": [
-   "Afferent konveks taraftan girer, efferent hilumdan çıkar",
    "Afferent hilumdan girer, efferent hilumun üstünden çıkar",
-   "Afferent hilumdan girer, efferent de hilumdan çıkar",
    "Afferent konveks taraftan girer, efferent konveksten çıkar",
-   "Afferent ve efferent kapsülü geçmeden yüzeyde sonlanır"
+   "Afferent ve efferent kapsülü geçmeden yüzeyde sonlanır",
+   "Afferent hilumdan girer, efferent de hilumdan çıkar",
+   "Afferent konveks taraftan girer, efferent hilumdan çıkar"
   ],
   "why": "nodülün konveks tarafından girerler",
   "kod": "Afferent **konveksten** girer, efferent **hilumdan** çıkar.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Afferentler konveks taraftan girer.",
-   "C": "Giriş konveks taraftadır.",
-   "D": "Efferent hilumdan çıkar.",
-   "E": "Damarlar kapsülü geçer."
+   "A": "Afferentler konveks taraftan girer.",
+   "B": "Efferent hilumdan çıkar.",
+   "C": "Damarlar kapsülü geçer.",
+   "D": "Giriş konveks taraftadır."
   }
  },
  {
@@ -629,8 +602,8 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümünün parankimi nasıl ayrılır?",
   "o": [
-   "Yalnız medulla; kapsülün altını doldurur",
    "Korteks ve medulla; korteks hilum dışını kuşatır",
+   "Yalnız medulla; kapsülün altını doldurur",
    "Korteks, medulla ve pelvis; üç tabakadır",
    "Korteks ve medulla; korteks yalnız hilumdadır",
    "Parankimi yoktur; yalnız kapsül ve sinüstür"
@@ -639,9 +612,9 @@
   "kod": "Lenf düğümü: **korteks + medulla**, korteks hilum hariç.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Korteks de bulunur.",
+   "B": "Korteks de bulunur.",
    "C": "Slaytta iki bölüm verilir.",
    "D": "Hilum hariç her tarafı kuşatır.",
    "E": "Korteks ve medulla parankimi oluşturur."
@@ -657,20 +630,20 @@
   "stem": "Lenf follikülünün merkezindeki lenfoblastların bulunduğu alana ne denir?",
   "o": [
    "Hilum",
+   "Germinal merkez",
    "Medulla",
    "Trabecula",
-   "Germinal merkez",
    "Sinus subcapsularis"
   ],
   "why": "Buraya germinal merkez denir",
   "kod": "Follikül ortası: **germinal merkez**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu, damarların girdiği çöküntüdür.",
-   "B": "Bu, parankimin iç bölümüdür.",
-   "C": "Bu, kapsülden uzanan bölmedir.",
+   "C": "Bu, parankimin iç bölümüdür.",
+   "D": "Bu, kapsülden uzanan bölmedir.",
    "E": "Slaytta bu ad verilmez."
   }
  },
@@ -683,22 +656,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf sıvısının akışını sağlayan etkenler arasında hangisi sayılmamıştır?",
   "o": [
-   "Yerçekimi",
-   "Kasların lenf damarlarına basınç yapması",
    "Filtrasyon basıncının yükselmesi",
-   "Lenf damarlarındaki düz kasların etkisi",
-   "Yanındaki arterin pulsasyonu"
+   "Yanındaki arterin pulsasyonu",
+   "Kasların lenf damarlarına basınç yapması",
+   "Yerçekimi",
+   "Lenf damarlarındaki düz kasların etkisi"
   ],
   "why": "Lenf sıvısının akışını sağlayan etkenler",
   "kod": "Akış: filtrasyon ↑, kas, arter nabzı, düz kas.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Kas pompası etkisidir.",
-   "C": "Sıvıyı kapillere iten etkendir.",
-   "D": "Damarın kendi kasılmasıdır.",
-   "E": "Nabız dalgası damarı sıkıştırır."
+   "A": "Sıvıyı kapillere iten etkendir.",
+   "B": "Nabız dalgası damarı sıkıştırır.",
+   "C": "Kas pompası etkisidir.",
+   "E": "Damarın kendi kasılmasıdır."
   }
  },
  {
@@ -710,9 +683,9 @@
   "src": "Komite slaytı",
   "stem": "Günlük sıvı dengesinde lenf sisteminin yeri hangisidir?",
   "o": [
-   "3 litrenin 1i kana döner, 2si lenfa olur",
-   "30 litrenin tümü kana döner, lenfa oluşmaz",
    "30 litrenin 27si kana döner, 3ü lenfa olur",
+   "30 litrenin tümü kana döner, lenfa oluşmaz",
+   "3 litrenin 1i kana döner, 2si lenfa olur",
    "Lenf sisteminin sıvı dengesinde yeri yoktur",
    "10 litrenin 7si kana döner, 3ü lenfa olur"
   ],
@@ -720,10 +693,10 @@
   "kod": "30 L çıkar, 27 L döner, **3 L lenf**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Slaytta 30 ve 27 litre verilir.",
    "B": "Yaklaşık 3 litre lenfa olarak kalır.",
+   "C": "Slaytta 30 ve 27 litre verilir.",
    "D": "Sıvı dengesine yardım eder.",
    "E": "Slaytta 30 litre verilir."
   }
@@ -738,21 +711,21 @@
   "stem": "Lenf sisteminin görevleri arasında hangisi sayılmamıştır?",
   "o": [
    "Dokuların sıvı dengesine yardım etmek",
-   "Fazla doku sıvısını geri döndürmek",
    "İmmün sistemin parçası olmak",
-   "Sindirim sisteminden yağların emilmesine yardım etmek",
-   "Oksijen taşımak"
+   "Oksijen taşımak",
+   "Fazla doku sıvısını geri döndürmek",
+   "Sindirim sisteminden yağların emilmesine yardım etmek"
   ],
   "why": "3-Sindirim sisteminden yağların",
   "kod": "Lenf: sıvı dengesi, bağışıklık, **yağ emilimi**.",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Fazla sıvıyı dolaşıma döndürür.",
-   "B": "Lenf sisteminin işlevidir.",
-   "C": "Lenfosit ve antikor görevi vardır.",
-   "D": "Görevlerindendir."
+   "B": "Lenfosit ve antikor görevi vardır.",
+   "D": "Lenf sisteminin işlevidir.",
+   "E": "Görevlerindendir."
   }
  },
  {
@@ -764,22 +737,22 @@
   "src": "Komite slaytı",
   "stem": "Mide kanserinde ilk belirti olarak hangi lenf nodu şişer?",
   "o": [
-   "Derin popliteal",
-   "Supraklaviküler (Virchow)",
-   "Yüzeyel inguinal",
    "Submental (çene altı)",
-   "Aksiller apikal"
+   "Derin popliteal",
+   "Yüzeyel inguinal",
+   "Aksiller apikal",
+   "Supraklaviküler (Virchow)"
   ],
   "why": "supraklavikuler (Virchow / nodülü) lenf nodları",
   "kod": "Mide Ca → **Virchow nodülü** (sol supraklaviküler).",
   "bolum": "Lenf kapilleri, damarları ve düğümleri",
   "akilda": "Lenf kapilleri|Uçları kapalı başlar · Kan damarıyla bağlantısı yok · Lümen daha geniş ve düzensiz · Epidermis, kornea, MSS'te yok",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu grup diz arkasındadır.",
+   "A": "Bu grup alt dudak ortasını drene eder.",
+   "B": "Bu grup diz arkasındadır.",
    "C": "Bu grup alt ekstremiteyi drene eder.",
-   "D": "Bu grup alt dudak ortasını drene eder.",
-   "E": "Bu grup üst ekstremite ve memeyi drene eder."
+   "D": "Bu grup üst ekstremite ve memeyi drene eder."
   }
  },
  {
@@ -791,22 +764,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf trunkusları arasında hangisi tek taraflıdır?",
   "o": [
-   "Truncus intestinalis",
-   "Truncus bronchomediastinalis",
-   "Truncus jugularis",
    "Truncus lumbalis",
-   "Truncus subclavius"
+   "Truncus intestinalis",
+   "Truncus subclavius",
+   "Truncus jugularis",
+   "Truncus bronchomediastinalis"
   ],
   "why": "Truncus jugularis sinister ve dexter",
   "kod": "Tek olan: **truncus intestinalis**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Göğüs için sağlı sollu bulunur.",
-   "C": "Baş-boyun için sağ ve solda birer adettir.",
-   "D": "Aort yanı düğümlerden sağlı sollu çıkar.",
-   "E": "Kol için sağ ve solda birer adettir."
+   "A": "Aort yanı düğümlerden sağlı sollu çıkar.",
+   "C": "Kol için sağ ve solda birer adettir.",
+   "D": "Baş-boyun için sağ ve solda birer adettir.",
+   "E": "Göğüs için sağlı sollu bulunur."
   }
  },
  {
@@ -818,21 +791,21 @@
   "src": "Komite slaytı",
   "stem": "Truncus jugularis neyi toplar ve nereye açılır?",
   "o": [
-   "Üst ekstremite; sağda ductus lymphaticus dexter",
-   "Baş-boyun; sağda ve solda cisterna chyli",
    "Baş-boyun; sağda ductus lymphaticus dexter",
    "Baş-boyun; sağda ve solda ductus thoracicus",
+   "Üst ekstremite; sağda ductus lymphaticus dexter",
+   "Baş-boyun; sağda ve solda cisterna chyli",
    "Göğüs boşluğu; sağda ductus lymphaticus dexter"
   ],
   "why": "Truncus jugularis: Sağ ve solda birer adet",
   "kod": "Juguler trunkus: **baş-boyun**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bunu truncus subclavius toplar.",
-   "B": "Buraya lumbal ve intestinal trunkuslar açılır.",
-   "D": "Sağdaki sağ lenfatik kanala açılır.",
+   "B": "Sağdaki sağ lenfatik kanala açılır.",
+   "C": "Bunu truncus subclavius toplar.",
+   "D": "Buraya lumbal ve intestinal trunkuslar açılır.",
    "E": "Bunu bronkomediastinal trunkus toplar."
   }
  },
@@ -845,22 +818,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus subclavius neyi toplar?",
   "o": [
+   "Baş ve boynun lenfini",
    "Göğüs organlarının lenfini",
    "Üst ekstremitenin lenfini",
-   "Alt ekstremitenin lenfini",
-   "Baş ve boynun lenfini",
-   "Karın organlarının lenfini"
+   "Karın organlarının lenfini",
+   "Alt ekstremitenin lenfini"
   ],
   "why": "Truncus subclavius: Üst extremitenin lenfini",
   "kod": "Subklavian trunkus: **kol**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bunu bronkomediastinal trunkus toplar.",
-   "C": "Bunu lumbal trunkuslar toplar.",
-   "D": "Bunu truncus jugularis toplar.",
-   "E": "Bunu truncus intestinalis toplar."
+   "A": "Bunu truncus jugularis toplar.",
+   "B": "Bunu bronkomediastinal trunkus toplar.",
+   "D": "Bunu truncus intestinalis toplar.",
+   "E": "Bunu lumbal trunkuslar toplar."
   }
  },
  {
@@ -872,21 +845,21 @@
   "src": "Komite slaytı",
   "stem": "Truncus lumbalis nasıl oluşur ve nereye açılır?",
   "o": [
-   "Nodi preaorticiden; cisterna chyliye",
-   "Nodi aortici lateralesten; angulus venosusa",
    "Üst ekstremite nodüllerinden; cisterna chyliye",
    "Nodi aortici lateralesten; cisterna chyliye",
+   "Nodi aortici lateralesten; angulus venosusa",
+   "Nodi preaorticiden; cisterna chyliye",
    "Yalnız sağdaki lumbal nodüllerden; cisterna chyliye"
   ],
   "why": "Truncus / lumbalis: / Aortun / yan",
   "kod": "Lumbal trunkuslar → **cisterna chyli**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu köken truncus intestinalise aittir.",
-   "B": "Cisterna chyliye açılır.",
-   "C": "Alt yarının lenfini taşır.",
+   "A": "Alt yarının lenfini taşır.",
+   "C": "Cisterna chyliye açılır.",
+   "D": "Bu köken truncus intestinalise aittir.",
    "E": "Sağ ve sol olmak üzere iki tanedir."
   }
  },
@@ -899,22 +872,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus intestinalis nasıl oluşur ve nereye açılır?",
   "o": [
-   "Baş ve boyun nodüllerinden; ductus thoracicusa",
-   "Sağ ve sol iki kök hâlinde; cisterna chyliye",
-   "Nodi preaorticiden; angulus venosus dextraya",
    "Nodi aortici lateralesten; cisterna chyliye",
-   "Nodi preaorticiden; cisterna chyliye"
+   "Nodi preaorticiden; angulus venosus dextraya",
+   "Sağ ve sol iki kök hâlinde; cisterna chyliye",
+   "Nodi preaorticiden; cisterna chyliye",
+   "Baş ve boyun nodüllerinden; ductus thoracicusa"
   ],
   "why": "Truncus / intestinalis: / Aortun / önyüzünde",
   "kod": "İntestinal trunkus: preaortik düğümlerden, **cisterna chyli**ye.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Karın içi yapıları drene eder.",
-   "B": "Tek bir trunkustur.",
-   "C": "Cisterna chyliye açılır.",
-   "D": "Bu köken lumbal trunkusa aittir."
+   "A": "Bu köken lumbal trunkusa aittir.",
+   "B": "Cisterna chyliye açılır.",
+   "C": "Tek bir trunkustur.",
+   "E": "Karın içi yapıları drene eder."
   }
  },
  {
@@ -926,22 +899,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus hangi bölgelerin lenfini toplamaz?",
   "o": [
+   "Sol üst ekstremite ve göğsün solu",
    "Pelvis organları ve perine",
    "Karın boşluğundaki tek organlar",
-   "Sol üst ekstremite ve göğsün solu",
-   "Baş, boyun ve göğsün sağ yarısı",
-   "Sağ ve sol alt ekstremite"
+   "Sağ ve sol alt ekstremite",
+   "Baş, boyun ve göğsün sağ yarısı"
   ],
   "why": "Lenfin büyük bölümünü / dolaşım sistemine getiren en",
   "kod": "Sağ üst çeyrek **ductus lymphaticus dexter**e gider.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Pelvis lenfi de ductus thoracicusa gider.",
-   "B": "Karın lenfi de ductus thoracicusa gider.",
-   "C": "Sol kol lenfi ductus thoracicusa gider.",
-   "E": "Bunu ductus thoracicus toplar."
+   "A": "Sol kol lenfi ductus thoracicusa gider.",
+   "B": "Pelvis lenfi de ductus thoracicusa gider.",
+   "C": "Karın lenfi de ductus thoracicusa gider.",
+   "D": "Bunu ductus thoracicus toplar."
   }
  },
  {
@@ -953,22 +926,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus'un uzunluğu ve başlangıç düzeyi hangisidir?",
   "o": [
+   "6-7 cm; L1-L2 önü",
+   "60-70 cm; T4 alt kenarı",
    "1 cm; angulus venosus dexter",
    "38-45 cm; T12 alt kenarı",
-   "6-7 cm; L1-L2 önü",
-   "10-15 cm; L4 alt kenarı",
-   "60-70 cm; T4 alt kenarı"
+   "10-15 cm; L4 alt kenarı"
   ],
   "why": "Yetişkinlerde / 38-45 / cm",
   "kod": "Duktus torasikus: **38-45 cm**, T12 altından.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu değerler sağ lenfatik kanala aittir.",
-   "C": "Bu değerler cisterna chyliye aittir.",
-   "D": "Slaytta farklı değerler verilir.",
-   "E": "Slaytta 38-45 cm verilir."
+   "A": "Bu değerler cisterna chyliye aittir.",
+   "B": "Slaytta 38-45 cm verilir.",
+   "C": "Bu değerler sağ lenfatik kanala aittir.",
+   "E": "Slaytta farklı değerler verilir."
   }
  },
  {
@@ -980,21 +953,21 @@
   "src": "Komite slaytı",
   "stem": "Cisterna chyli'nin yeri ve boyutu hangisidir?",
   "o": [
-   "T4 hizası, aortanın solu; 6-7 cm",
    "L1-L2 önü, aortanın ön yüzü; 6-7 cm",
    "L1-L2 önü, aortanın arka-sağı; 6-7 cm",
    "L1-L2 önü; ductus thoracicustan dar",
+   "T4 hizası, aortanın solu; 6-7 cm",
    "L1-L2 önü, aortanın arka-sağı; 38-45 cm"
   ],
   "why": "Cisterna chyli: 1.ve 2.bel omurları önünde",
   "kod": "Sisterna şili: **L1-L2**, aortanın arka-sağı, 6-7 cm.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Slaytta L1-L2 ve sağ-arka verilir.",
-   "B": "Arka-sağ tarafında bulunur.",
-   "D": "Daha geniştir.",
+   "A": "Arka-sağ tarafında bulunur.",
+   "C": "Daha geniştir.",
+   "D": "Slaytta L1-L2 ve sağ-arka verilir.",
    "E": "Bu ölçü ductus thoracicusa aittir."
   }
  },
@@ -1007,22 +980,22 @@
   "src": "Komite slaytı",
   "stem": "Cisterna chyliye açılan üç trunkus hangileridir?",
   "o": [
-   "İki truncus subclavius ve truncus jugularis",
-   "Yalnız truncus intestinalisin üç kökü",
    "İki truncus jugularis ve bir truncus subclavius",
-   "İki truncus bronchomediastinalis ve ductus thoracicus",
-   "İki truncus lumbalis ve truncus intestinalis"
+   "Yalnız truncus intestinalisin üç kökü",
+   "İki truncus lumbalis ve truncus intestinalis",
+   "İki truncus subclavius ve truncus jugularis",
+   "İki truncus bronchomediastinalis ve ductus thoracicus"
   ],
   "why": "Buraya 3 adet lenf truncusu açılır",
   "kod": "Sisterna şili: **2 lumbal + 1 intestinal**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Kol lenfini kanallara boşaltır.",
+   "A": "Bunlar boyun kökündeki kanallara açılır.",
    "B": "Üç trunkus açılır.",
-   "C": "Bunlar boyun kökündeki kanallara açılır.",
-   "D": "Bunlar göğüs lenfini kanallara taşır."
+   "D": "Kol lenfini kanallara boşaltır.",
+   "E": "Bunlar göğüs lenfini kanallara taşır."
   }
  },
  {
@@ -1034,22 +1007,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus'un bölümleri hangileridir?",
   "o": [
-   "Pars abdominalis, thoracica, cervicalis ve arcus",
    "Yalnız pars abdominalis, thoracica ve cervicalis",
-   "Pars petrosa, pars cavernosa ve pars cerebralis",
    "Pars mandibularis, pterygoidea ve pterygopalatina",
-   "Yalnız pars abdominalis ve pars thoracica"
+   "Yalnız pars abdominalis ve pars thoracica",
+   "Pars petrosa, pars cavernosa ve pars cerebralis",
+   "Pars abdominalis, thoracica, cervicalis ve arcus"
   ],
   "why": "Ductus thoracicus’un dört bölümü",
   "kod": "Duktus torasikus: **abdominal, torasik, servikal + arkus**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Slaytta dört bölüm verilir.",
-   "C": "Bunlar a. carotis interna bölümleridir.",
-   "D": "Bunlar a. maxillaris bölümleridir.",
-   "E": "Dört bölüm sayılır."
+   "A": "Slaytta dört bölüm verilir.",
+   "B": "Bunlar a. maxillaris bölümleridir.",
+   "C": "Dört bölüm sayılır.",
+   "D": "Bunlar a. carotis interna bölümleridir."
   }
  },
  {
@@ -1061,22 +1034,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus göğüs boşluğuna nereden geçer?",
   "o": [
-   "Hiatus oesophageustan",
+   "Hiatus aorticustan",
    "Doğrudan diaphragmayı delerek",
-   "Trigonum sternocostaleden",
    "Foramen venae cavadan",
-   "Hiatus aorticustan"
+   "Trigonum sternocostaleden",
+   "Hiatus oesophageustan"
   ],
   "why": "aort’un arkasında hiatus / aorticus’tan",
   "kod": "Duktus torasikus **hiatus aorticus**tan geçer.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Buradan özofagus ve vagus geçer.",
    "B": "Slaytta aorta deliğinden geçtiği yazılıdır.",
-   "C": "Slaytta bu geçiş verilmez.",
-   "D": "Buradan VCI geçer."
+   "C": "Buradan VCI geçer.",
+   "D": "Slaytta bu geçiş verilmez.",
+   "E": "Buradan özofagus ve vagus geçer."
   }
  },
  {
@@ -1088,22 +1061,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus'un göğüs parçası nerede yükselir?",
   "o": [
-   "Aorta ile v. azygos arasında",
    "Sternum ile pericardium arasında",
    "V. cava superiorun duvarı içinde",
+   "Pericardiumun iki yaprağı arasında",
    "Aorta ile özofagus arasında",
-   "Pericardiumun iki yaprağı arasında"
+   "Aorta ile v. azygos arasında"
   ],
   "why": "Göğüs parçası aorta ve v. / azygos",
   "kod": "Göğüste: **aorta ile azygos arasında**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Slaytta posterior mediasten verilir.",
-   "C": "Slaytta böyle bir seyir verilmez.",
-   "D": "Slaytta aorta ve azygos arası verilir.",
-   "E": "Slaytta mediastinum posterius verilir."
+   "A": "Slaytta posterior mediasten verilir.",
+   "B": "Slaytta böyle bir seyir verilmez.",
+   "C": "Slaytta mediastinum posterius verilir.",
+   "D": "Slaytta aorta ve azygos arası verilir."
   }
  },
  {
@@ -1115,22 +1088,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus hangi omur hizasında sola döner?",
   "o": [
-   "1. bel omuru hizasında",
    "5. göğüs omuru hizasında",
-   "7. göğüs omuru hizasında",
+   "12. göğüs omuru hizasında",
    "4. göğüs omuru hizasında",
-   "12. göğüs omuru hizasında"
+   "7. göğüs omuru hizasında",
+   "1. bel omuru hizasında"
   ],
   "why": "Pars thoracica 5. göğüs omuru",
   "kod": "Duktus torasikus **T5'te sola** geçer.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu düzey cisterna chyliye aittir.",
-   "C": "Bu düzey aksesuar hemiazygosa aittir.",
-   "D": "Slaytta sola dönüş düzeyi Th5'tir.",
-   "E": "Burada başlar."
+   "B": "Burada başlar.",
+   "C": "Slaytta sola dönüş düzeyi Th5'tir.",
+   "D": "Bu düzey aksesuar hemiazygosa aittir.",
+   "E": "Bu düzey cisterna chyliye aittir."
   }
  },
  {
@@ -1143,8 +1116,8 @@
   "stem": "Ductus thoracicus'un boyun parçası ve kıvrımı hangisidir?",
   "o": [
    "3-4 cm; claviculanın üstünde arkaya kıvrılır",
-   "3-4 cm; claviculanın altında öne kıvrılır",
    "3-4 cm; claviculanın üstünde öne kıvrılır",
+   "3-4 cm; claviculanın altında öne kıvrılır",
    "Boyun parçası bulunmaz; göğüste sonlanır",
    "10 cm; claviculanın üstünde öne kıvrılır"
   ],
@@ -1152,10 +1125,10 @@
   "kod": "Boyun parçası **3-4 cm**, sonra arkus yapar.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Öne doğru kıvrılır.",
-   "B": "Slaytta klavikulanın üstü verilir.",
+   "C": "Slaytta klavikulanın üstü verilir.",
    "D": "Pars cervicalis bulunur.",
    "E": "Slaytta 3-4 cm verilir."
   }
@@ -1169,22 +1142,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus nereye açılır?",
   "o": [
-   "Sağ angulus venosusa",
-   "Cisterna chylinin üst ucuna",
    "Sağ atriumun arka duvarına",
+   "Doğrudan v. cava superiora",
    "Sol angulus venosusa",
-   "Doğrudan v. cava superiora"
+   "Cisterna chylinin üst ucuna",
+   "Sağ angulus venosusa"
   ],
   "why": "angulus venosus sinistra: Pirogow açısı",
   "kod": "Duktus torasikus → **sol angulus venosus**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Buraya ductus lymphaticus dexter açılır.",
-   "B": "Burası başlangıç genişlemesidir.",
-   "C": "Slaytta venöz açıya açıldığı verilir.",
-   "E": "Slaytta angulus venosus verilir."
+   "A": "Slaytta venöz açıya açıldığı verilir.",
+   "B": "Slaytta angulus venosus verilir.",
+   "D": "Burası başlangıç genişlemesidir.",
+   "E": "Buraya ductus lymphaticus dexter açılır."
   }
  },
  {
@@ -1196,11 +1169,11 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus'un çapı seyri boyunca nasıl değişir?",
   "o": [
+   "1 cm başlar, incelir, açılmadan önce artar",
    "3-4 mm başlar, açılmadan hemen önce incelir",
-   "3-4 mm başlar, yukarı çıktıkça kalınlaşır",
    "3-4 mm başlar ve sonuna dek hiç değişmez",
    "3-4 mm başlar, incelir, açılmadan önce artar",
-   "1 cm başlar, incelir, açılmadan önce artar"
+   "3-4 mm başlar, yukarı çıktıkça kalınlaşır"
   ],
   "why": "başlangıcında 3-4mm. çapındadır",
   "kod": "Çap: 3-4 mm → incelir → **ağızda tekrar genişler**.",
@@ -1208,10 +1181,10 @@
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
   "a": "D",
   "x": {
-   "A": "Açılmadan önce tekrar artar.",
-   "B": "Yukarı doğru incelir.",
+   "A": "Slaytta 3-4 mm verilir.",
+   "B": "Açılmadan önce tekrar artar.",
    "C": "Çapı seyri boyunca değişir.",
-   "E": "Slaytta 3-4 mm verilir."
+   "E": "Yukarı doğru incelir."
   }
  },
  {
@@ -1223,22 +1196,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus'un dış görünümü nasıldır?",
   "o": [
-   "Kıvrıntılı ve boğumlu; tespih görünümünde",
-   "Düz ve boğumsuz; boru görünümünde",
-   "Kıvrıntılı ve boğumlu; hiç dallanmaz",
    "Tek kıvrımlı ve boğumsuz; yay görünümünde",
-   "Kıvrıntılı ve ince; kas tabakasız"
+   "Kıvrıntılı ve boğumlu; hiç dallanmaz",
+   "Kıvrıntılı ve ince; kas tabakasız",
+   "Kıvrıntılı ve boğumlu; tespih görünümünde",
+   "Düz ve boğumsuz; boru görünümünde"
   ],
   "why": "Belirli / aralıklarla / boğumlanmıştır ve tespih",
   "kod": "Duktus torasikus: **tespih gibi boğumlu**.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Kıvrıntılı ve boğumludur.",
-   "C": "Seyri boyunca dallanıp birleşir.",
-   "D": "Kıvrıntılı bir seyir gösterir.",
-   "E": "Slaytta böyle bir bilgi verilmez."
+   "A": "Kıvrıntılı bir seyir gösterir.",
+   "B": "Seyri boyunca dallanıp birleşir.",
+   "C": "Slaytta böyle bir bilgi verilmez.",
+   "E": "Kıvrıntılı ve boğumludur."
   }
  },
  {
@@ -1250,22 +1223,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus lymphaticus dexter'in uzunluğu ve açıldığı yer hangisidir?",
   "o": [
-   "1 cm; cisterna chylinin üst ucu",
+   "1 cm; angulus venosus dextra",
    "38-45 cm; angulus venosus dextra",
-   "1 cm; kapakçıksız ağızla sağ venöz açı",
    "1 cm; angulus venosus sinistra",
-   "1 cm; angulus venosus dextra"
+   "1 cm; cisterna chylinin üst ucu",
+   "1 cm; kapakçıksız ağızla sağ venöz açı"
   ],
   "why": "Ductus lymphaticus dexter: 1 cm uzunluğunda",
   "kod": "Sağ lenfatik kanal: **1 cm**, sağ venöz açı.",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Buradan ductus thoracicus başlar.",
    "B": "Bu ölçü ductus thoracicusa aittir.",
-   "C": "Ağzında kapakçık vardır.",
-   "D": "Sağ venöz açıya açılır."
+   "C": "Sağ venöz açıya açılır.",
+   "D": "Buradan ductus thoracicus başlar.",
+   "E": "Ağzında kapakçık vardır."
   }
  },
  {
@@ -1277,22 +1250,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus lymphaticus dextere açılan trunkuslar hangileridir?",
   "o": [
-   "Truncus lumbalis dexter ve truncus lumbalis sinister",
    "Truncus jugularis sinister ve subclavius sinister",
-   "Truncus jugularis, subclavius ve bronchomediastinalis",
+   "Truncus lumbalis dexter ve truncus lumbalis sinister",
+   "Yalnız sağ taraftaki truncus jugularis dexter",
    "Truncus intestinalis ve truncus lumbalis dexter",
-   "Yalnız sağ taraftaki truncus jugularis dexter"
+   "Truncus jugularis, subclavius ve bronchomediastinalis"
   ],
   "why": "Truncus jugularis / dexter, truncus subclavius, truncus",
   "kod": "Sağ kanala: juguler + subklavian + bronkomediastinal (sağ).",
   "bolum": "Lenf trunkusları ve kanallar",
   "akilda": "Trunkuslar|Jugularis, subclavius, bronchomediastinalis (çift) · Lumbalis (çift) · Intestinalis (tek) · Cisterna chyli'ye 3 trunkus",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bunlar cisterna chyliye açılır.",
-   "B": "Sol taraftaki ductus thoracicusa açılır.",
-   "D": "Bu trunkus cisterna chyliye açılır.",
-   "E": "Üç trunkus açılır."
+   "A": "Sol taraftaki ductus thoracicusa açılır.",
+   "B": "Bunlar cisterna chyliye açılır.",
+   "C": "Üç trunkus açılır.",
+   "D": "Bu trunkus cisterna chyliye açılır."
   }
  },
  {
@@ -1305,20 +1278,20 @@
   "stem": "Nodi lymphatici occipitales hakkında hangisi doğrudur?",
   "o": [
    "10-20 adettir, a. occipitalis boyunca sıralanır",
+   "1-3 adettir, yüz bölgesini drene eder",
    "1-3 adettir, a. occipitalis boyunca sıralanır",
    "1-3 adettir, a. facialis boyunca sıralanır",
-   "1-3 adettir, yüz bölgesini drene eder",
    "1-3 adettir, efferentleri submental gruba gider"
   ],
   "why": "Nodi lym. occipitales: 1-3 adet",
   "kod": "Oksipital nodüller: **1-3 adet**, a. occipitalis boyunca.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Slaytta 1-3 adet verilir.",
-   "C": "A. occipitalis boyunca dizilir.",
-   "D": "Oksipital bölgeden afferent alır.",
+   "B": "Oksipital bölgeden afferent alır.",
+   "D": "A. occipitalis boyunca dizilir.",
    "E": "Derin lateral servikal gruba gider."
   }
  },
@@ -1332,20 +1305,20 @@
   "stem": "Nodi lymphatici parotidei hangi bölgelerden afferent alır?",
   "o": [
    "Alt dudağın ortası ve ağız döşemesi",
-   "Alt ekstremite, perine ve gluteal bölge",
-   "Dilin uç kısmı ve alt kesici dişler",
    "Dış-orta kulak, burun kökü ve göz kapakları",
+   "Dilin uç kısmı ve alt kesici dişler",
+   "Alt ekstremite, perine ve gluteal bölge",
    "Burun boşluğu, nazofarinks ve tuba"
   ],
   "why": "Nodi lym. parotidei: Afferentleri dış kulak",
   "kod": "Parotid nodüller: **kulak + saçlı deri + göz kapağı**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu bölge submental grubun alanıdır.",
-   "B": "Bu alan inguinal gruba aittir.",
    "C": "Dil ucu submental grupla drene edilir.",
+   "D": "Bu alan inguinal gruba aittir.",
    "E": "Bu alan retrofaringeal gruba aittir."
   }
  },
@@ -1358,22 +1331,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici retropharyngeales neyi drene eder?",
   "o": [
-   "Alt dudağın yan kısımlarını",
    "Dil ucu ve ağız döşemesini",
    "Ense ve oksipital bölgeyi",
    "Dış kulak ve orta kulağı",
-   "Burun boşluğu ve nazofarinksi"
+   "Burun boşluğu ve nazofarinksi",
+   "Alt dudağın yan kısımlarını"
   ],
   "why": "Nodi lym. retropharyngeales",
   "kod": "Retrofaringeal: **burun + nazofarinks**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu alan submandibular grup alanıdır.",
-   "B": "Bu alan submental grup alanıdır.",
-   "C": "Bu alan oksipital grup alanıdır.",
-   "D": "Bu alan parotid grup alanıdır."
+   "A": "Bu alan submental grup alanıdır.",
+   "B": "Bu alan oksipital grup alanıdır.",
+   "C": "Bu alan parotid grup alanıdır.",
+   "E": "Bu alan submandibular grup alanıdır."
   }
  },
  {
@@ -1386,21 +1359,21 @@
   "stem": "Nodi lymphatici submandibulares nerede ve kaç adettir?",
   "o": [
    "Trigonum femoralede, 12-20 adet",
-   "Corpus mandibulanın altında, 3-6 adet",
    "M. digastricusun ön karınları arasında, 2-3 adet",
+   "Mezenteriumda, 100-150 adet",
    "Fossa poplitea'da, 6-7 adet",
-   "Mezenteriumda, 100-150 adet"
+   "Corpus mandibulanın altında, 3-6 adet"
   ],
   "why": "Nodi lym. submandibulares: Corpus mandibulanın altında",
   "kod": "Submandibular: mandibula altında **3-6 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bu grup inguinal nodüllerdir.",
-   "C": "Burası submental gruptur.",
-   "D": "Bu grup alt ekstremitededir.",
-   "E": "Bu grup mezenterik nodüllerdir."
+   "B": "Burası submental gruptur.",
+   "C": "Bu grup mezenterik nodüllerdir.",
+   "D": "Bu grup alt ekstremitededir."
   }
  },
  {
@@ -1413,21 +1386,21 @@
   "stem": "Stahr'ın lenf nodülü nerede bulunur?",
   "o": [
    "Hilum lienalisin üst ucunda",
-   "V. jugularis externa boyunca",
    "A. facialisin mandibula üzerine geçtiği yerde",
    "M. digastricusun ön karınları arasında",
-   "Trochlea humerinin hemen yakınında"
+   "Trochlea humerinin hemen yakınında",
+   "V. jugularis externa boyunca"
   ],
   "why": "(Starh’ın lenf nodülü)",
   "kod": "Stahr nodülü: **a. facialisin mandibulayı aştığı yer**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Burada dalak nodülleri bulunur.",
-   "B": "Burada yüzeyel servikal nodüller dizilir.",
-   "D": "Burada submental nodüller bulunur.",
-   "E": "Burada supratroklear nodüller vardır."
+   "C": "Burada submental nodüller bulunur.",
+   "D": "Burada supratroklear nodüller vardır.",
+   "E": "Burada yüzeyel servikal nodüller dizilir."
   }
  },
  {
@@ -1439,21 +1412,21 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici submentales nerede bulunur ve neyi drene eder?",
   "o": [
-   "M. digastricus ön karınları arası; dil ucu",
-   "Fossa poplitea içi; bacağın arka yüzü",
-   "Corpus mandibula altı; yanaklar",
    "V. jugularis externa boyunca; parotis bölgesi",
+   "Fossa poplitea içi; bacağın arka yüzü",
+   "M. digastricus ön karınları arası; dil ucu",
+   "Corpus mandibula altı; yanaklar",
    "A. occipitalis boyunca; ense bölgesi"
   ],
   "why": "Nodi lym. submentales: M. digastricus’un ön karınları",
   "kod": "Submental: **alt dudak ortası + dil ucu + ağız tabanı**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Burada yüzeyel servikal nodüller bulunur.",
    "B": "Bu grup alt ekstremitededir.",
-   "C": "Burası submandibular gruptur.",
-   "D": "Burada yüzeyel servikal nodüller bulunur.",
+   "D": "Burası submandibular gruptur.",
    "E": "Bu grup oksipital nodüllerdir."
   }
  },
@@ -1494,8 +1467,8 @@
   "stem": "Nodi lymphatici cervicales anteriores neyi drene eder?",
   "o": [
    "Larynx, trachea ve tiroidi",
-   "Uyluk, bacak ve ayağı",
    "Memenin iç ve dış yarısını",
+   "Uyluk, bacak ve ayağı",
    "İnce bağırsak mezenteriumunu",
    "Dış kulak ve parotisi"
   ],
@@ -1505,8 +1478,8 @@
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
   "a": "A",
   "x": {
-   "B": "Bu alan inguinal gruba aittir.",
-   "C": "Bu alan parasternal-aksiller gruplara aittir.",
+   "B": "Bu alan parasternal-aksiller gruplara aittir.",
+   "C": "Bu alan inguinal gruba aittir.",
    "D": "Bu alan mezenterik gruba aittir.",
    "E": "Bu alan parotid gruba aittir."
   }
@@ -1520,21 +1493,21 @@
   "src": "Komite slaytı",
   "stem": "Yüzeyel lateral servikal lenf nodülleri nerede dizilir ve neyi drene eder?",
   "o": [
+   "V. jugularis externa boyunca; parotis bölgesi",
+   "A. occipitalis boyunca; parotis bölgesi",
    "V. jugularis externa boyunca; ductus thoracicus alanı",
    "V. jugularis externa boyunca; dil ve dil kökü",
-   "A. occipitalis boyunca; parotis bölgesi",
-   "V. jugularis externa boyunca; parotis bölgesi",
    "Larynxin önünde; auriculanın alt bölümü"
   ],
   "why": "Nodi lym. cervicales lateralis superficiales: V. jugularis externa",
   "kod": "Yüzeyel lateral servikal: **VJE boyunca**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Efferentleri derin gruba drene olur.",
-   "B": "Dil lingual ve submental gruplarla drene edilir.",
-   "C": "Burada oksipital nodüller bulunur.",
+   "B": "Burada oksipital nodüller bulunur.",
+   "C": "Efferentleri derin gruba drene olur.",
+   "D": "Dil lingual ve submental gruplarla drene edilir.",
    "E": "Burada ön servikal nodüller bulunur."
   }
  },
@@ -1547,22 +1520,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus jugularis nasıl oluşur ve nereye açılır?",
   "o": [
-   "Derin lateral servikal gruptan; sağda ductus thoracicusa",
+   "Üst ekstremite nodüllerinden; solda ductus thoracicusa",
+   "Derin lateral servikal gruptan; solda cisterna chyliye",
    "Yüzeyel servikal gruptan; solda ductus thoracicusa",
    "Derin lateral servikal gruptan; solda ductus thoracicusa",
-   "Derin lateral servikal gruptan; solda cisterna chyliye",
-   "Üst ekstremite nodüllerinden; solda ductus thoracicusa"
+   "Derin lateral servikal gruptan; sağda ductus thoracicusa"
   ],
   "why": "Üst grubun efferentlerinin bir kısmı alt gruba",
   "kod": "Juguler trunkus: derin servikal gruplardan.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Sağdaki sağ lenfatik kanala açılır.",
-   "B": "Derin grubun efferentlerinden oluşur.",
-   "D": "Buraya lumbal ve intestinal trunkuslar açılır.",
-   "E": "Baş ve boynu drene eder."
+   "A": "Baş ve boynu drene eder.",
+   "B": "Buraya lumbal ve intestinal trunkuslar açılır.",
+   "C": "Derin grubun efferentlerinden oluşur.",
+   "E": "Sağdaki sağ lenfatik kanala açılır."
   }
  },
  {
@@ -1575,21 +1548,21 @@
   "stem": "Üst ekstremitenin yüzeyel lenf damarları nerede başlar?",
   "o": [
    "Fossa cubitideki nodüllerde",
-   "Önkol kemiklerinin iliğinde",
    "Aksilladaki nodüllerde",
-   "Göğüs ön duvarında",
-   "Parmak ve el pleksuslarında"
+   "Parmak ve el pleksuslarında",
+   "Önkol kemiklerinin iliğinde",
+   "Göğüs ön duvarında"
   ],
   "why": "Yüzeyel lenf damarları: Parmaklar ile elin dorsal",
   "kod": "Kol lenfatiği: **elin iki yüzündeki pleksus**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Burada kubital nodüller bulunur.",
-   "B": "Kemik iliğinde lenf kapilleri yoktur.",
-   "C": "Burada bölgesel nodüller bulunur.",
-   "D": "Bu alan göğüs lenfatiklerine aittir."
+   "B": "Burada bölgesel nodüller bulunur.",
+   "D": "Kemik iliğinde lenf kapilleri yoktur.",
+   "E": "Bu alan göğüs lenfatiklerine aittir."
   }
  },
  {
@@ -1602,21 +1575,21 @@
   "stem": "Aksiller lenf düğümü grupları arasında hangisi sayılmamıştır?",
   "o": [
    "Anterior (pectoral)",
-   "Parasternal",
-   "Lateral (humeral)",
    "Posterior (subscapular)",
-   "Apikal"
+   "Lateral (humeral)",
+   "Apikal",
+   "Parasternal"
   ],
   "why": "2-Aksiller lenf düğümleri; / lateral (humeral)",
   "kod": "Aksiller: lateral, anterior, posterior, santral, apikal.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Meme ve göğüs ön duvarını alır.",
+   "B": "Sırt bölgesinin lenfini alır.",
    "C": "Kolun lenfini alan gruptur.",
-   "D": "Sırt bölgesinin lenfini alır.",
-   "E": "Aksillanın tepesinde yer alan gruptur."
+   "D": "Aksillanın tepesinde yer alan gruptur."
   }
  },
  {
@@ -1628,22 +1601,22 @@
   "src": "Komite slaytı",
   "stem": "Ulnar taraftaki yüzeyel lenf damarlarının küçük kısmı nereye gider?",
   "o": [
-   "Doğrudan ductus thoracicusa",
    "Nodi lymphatici parasternalese",
    "Nodi supratrochlearese",
-   "Nodi lymphatici coeliacilere",
-   "Nodi lymphatici popliteslere"
+   "Doğrudan ductus thoracicusa",
+   "Nodi lymphatici popliteslere",
+   "Nodi lymphatici coeliacilere"
   ],
   "why": "nodi / lymphatici supratrochlearis",
   "kod": "Ulnar yüzeyel: **supratroklear** nodüller.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Önce bölgesel nodüllere gider.",
-   "B": "Bu grup göğüs duvarındadır.",
-   "D": "Bu grup karın içindedir.",
-   "E": "Bu grup diz arkasındadır."
+   "A": "Bu grup göğüs duvarındadır.",
+   "C": "Önce bölgesel nodüllere gider.",
+   "D": "Bu grup diz arkasındadır.",
+   "E": "Bu grup karın içindedir."
   }
  },
  {
@@ -1655,22 +1628,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici supratrochleares nerede ve kaç adettir?",
   "o": [
-   "Fossa poplitea'da, 6-7 adet",
-   "Trigonum femoralede",
    "Epicondylus lateralisin yukarısında, 10 adet",
    "Fossa axillarisde, 20 adet",
-   "Epicondylus medialisin yukarısında, 2-3 adet"
+   "Epicondylus medialisin yukarısında, 2-3 adet",
+   "Trigonum femoralede",
+   "Fossa poplitea'da, 6-7 adet"
   ],
   "why": "Nodi lymph. supratrochleares: Epicondylus",
   "kod": "Supratroklear: medial epikondil üstü, **2-3 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu grup popliteal nodüllerdir.",
-   "B": "Bu grup inguinal nodüllerdir.",
-   "C": "Slaytta medial epikondil ve 2-3 adet verilir.",
-   "D": "Bu grup aksiller nodüllerdir."
+   "A": "Slaytta medial epikondil ve 2-3 adet verilir.",
+   "B": "Bu grup aksiller nodüllerdir.",
+   "D": "Bu grup inguinal nodüllerdir.",
+   "E": "Bu grup popliteal nodüllerdir."
   }
  },
  {
@@ -1683,21 +1656,21 @@
   "stem": "Nodi lymphatici parasternales nerede dizilir ve nereden afferent alır?",
   "o": [
    "A. thoracica interna boyunca; uyluk ve alt karın duvarı",
-   "A. thoracica interna boyunca; meme ve ön göğüs duvarı",
    "Mezenteriumun yaprakları arasında; ince bağırsaklar",
    "Aa. intercostales posteriores boyunca; meme ve ön duvar",
-   "Diaphragmanın üst yüzünde; karaciğer ve pericardium"
+   "Diaphragmanın üst yüzünde; karaciğer ve pericardium",
+   "A. thoracica interna boyunca; meme ve ön göğüs duvarı"
   ],
   "why": "Nodi lym. parasternales: A. thoracica interna boyunca",
   "kod": "Parasternal: **torasika interna boyunca**, meme drenajı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Göğüs ve meme bölgesinden alır.",
-   "C": "Burada mezenterik nodüller vardır.",
-   "D": "Burada interkostal nodüller bulunur.",
-   "E": "Burada frenik nodüller bulunur."
+   "B": "Burada mezenterik nodüller vardır.",
+   "C": "Burada interkostal nodüller bulunur.",
+   "D": "Burada frenik nodüller bulunur."
   }
  },
  {
@@ -1709,22 +1682,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici intercostales nerede yerleşir?",
   "o": [
+   "Hilum pulmonisin çevresinde",
    "İnterkostal aralıkların arka kısmında",
-   "Diaphragmanın üst yüzünde",
-   "Sternumun iki yanında",
    "Mediastinum anteriorun içinde",
-   "Hilum pulmonisin çevresinde"
+   "Sternumun iki yanında",
+   "Diaphragmanın üst yüzünde"
   ],
   "why": "Nodi lym. intercostales: İnterkostal",
   "kod": "İnterkostal nodüller: aralığın **arka** bölümü.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Burada frenik nodüller bulunur.",
-   "C": "Burada parasternal nodüller bulunur.",
-   "D": "Burada ön mediastinal nodüller bulunur.",
-   "E": "Burada trakeobronşiyal nodüller bulunur."
+   "A": "Burada trakeobronşiyal nodüller bulunur.",
+   "C": "Burada ön mediastinal nodüller bulunur.",
+   "D": "Burada parasternal nodüller bulunur.",
+   "E": "Burada frenik nodüller bulunur."
   }
  },
  {
@@ -1736,22 +1709,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici phrenici superiores nerede bulunur ve kaç grup oluşturur?",
   "o": [
-   "Hilum lienalisde",
-   "Fossa axillarisde",
-   "Diaphragmanın alt yüzünde, iki grup",
    "Diaphragmanın üst yüzünde, üç grup",
-   "Mediastinum posteriusta, tek grup"
+   "Mediastinum posteriusta, tek grup",
+   "Diaphragmanın alt yüzünde, iki grup",
+   "Fossa axillarisde",
+   "Hilum lienalisde"
   ],
   "why": "Nodi lym. phrenici superiores: Diaphragmanın üst yüzünde",
   "kod": "Üst frenik nodüller: diyafram üstü, **3 grup**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Burada dalak nodülleri bulunur.",
-   "B": "Burada aksiller nodüller bulunur.",
+   "B": "Burada posterior mediastinal nodüller vardır.",
    "C": "Slaytta üst yüz ve üç grup verilir.",
-   "E": "Burada posterior mediastinal nodüller vardır."
+   "D": "Burada aksiller nodüller bulunur.",
+   "E": "Burada dalak nodülleri bulunur."
   }
  },
  {
@@ -1763,22 +1736,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici iliaci communes kaç adettir ve nereden afferent alır?",
   "o": [
-   "4-6; mezenteriumdaki bağırsak nodüllerinden",
-   "100-150; iliaca externa ve interna nodüllerinden",
    "4-6; doğrudan bacağın yüzeyel damarlarından",
+   "4-6; mezenteriumdaki bağırsak nodüllerinden",
    "8-10; iliaca externa ve interna nodüllerinden",
-   "4-6; iliaca externa ve interna nodüllerinden"
+   "4-6; iliaca externa ve interna nodüllerinden",
+   "100-150; iliaca externa ve interna nodüllerinden"
   ],
   "why": "Nodi lym. iliaci communes: A. iliaca / communis boyunca",
   "kod": "İliaka kommunis nodülleri: **4-6 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu alan mezenterik gruba aittir.",
-   "B": "Bu sayı mezenterik nodüllere aittir.",
-   "C": "İliak nodüllerden afferent alır.",
-   "D": "Bu sayı iliaka eksterna nodüllerine aittir."
+   "A": "İliak nodüllerden afferent alır.",
+   "B": "Bu alan mezenterik gruba aittir.",
+   "C": "Bu sayı iliaka eksterna nodüllerine aittir.",
+   "E": "Bu sayı mezenterik nodüllere aittir."
   }
  },
  {
@@ -1790,22 +1763,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici iliaci externi kaç adettir?",
   "o": [
-   "100-150 adet",
    "2-3 adet",
-   "8-10 adet",
    "12-20 adet",
-   "4-6 adet"
+   "100-150 adet",
+   "4-6 adet",
+   "8-10 adet"
   ],
   "why": "Nodi lym. iliaci externi: A. v. iliaca externi çevresinde",
   "kod": "İliaka eksterna nodülleri: **8-10 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu sayı mezenterik nodüllere aittir.",
-   "B": "Bu sayı supratroklear nodüllere aittir.",
-   "D": "Bu sayı inguinal nodüllere aittir.",
-   "E": "Bu sayı iliaka kommunis nodüllerine aittir."
+   "A": "Bu sayı supratroklear nodüllere aittir.",
+   "B": "Bu sayı inguinal nodüllere aittir.",
+   "C": "Bu sayı mezenterik nodüllere aittir.",
+   "D": "Bu sayı iliaka kommunis nodüllerine aittir."
   }
  },
  {
@@ -1817,22 +1790,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici coeliaci nerede bulunur?",
   "o": [
-   "A. mesenterica superior çevresinde",
-   "Truncus coeliacusun başlangıcında",
-   "Porta hepatiste",
    "Hilum lienalisde",
-   "A. iliaca communis boyunca"
+   "Porta hepatiste",
+   "Truncus coeliacusun başlangıcında",
+   "A. iliaca communis boyunca",
+   "A. mesenterica superior çevresinde"
   ],
   "why": "1-Nodi lym. coeliaci: Truncus coeliacus’un başlangıcında",
   "kod": "Çöliak nodüller: **trunkus çöliakusun başı**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Burada mezenterik nodüller bulunur.",
-   "C": "Burada hepatik nodüller bulunur.",
-   "D": "Burada dalak nodülleri bulunur.",
-   "E": "Burada iliak nodüller bulunur."
+   "A": "Burada dalak nodülleri bulunur.",
+   "B": "Burada hepatik nodüller bulunur.",
+   "D": "Burada iliak nodüller bulunur.",
+   "E": "Burada mezenterik nodüller bulunur."
   }
  },
  {
@@ -1844,22 +1817,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici pancreatici nerede dizilir ve neyi drene eder?",
   "o": [
-   "Pylor çevresinde; duodenumun ilk bölümü",
-   "Mezenteriumda; ince bağırsaklar ve çekum",
    "A. hepatica propria boyunca; mide fundusu ve pankreas",
    "V. lienalis boyunca; mide fundusu ve pankreas",
-   "V. lienalis boyunca; yalnız duodenum"
+   "Mezenteriumda; ince bağırsaklar ve çekum",
+   "V. lienalis boyunca; yalnız duodenum",
+   "Pylor çevresinde; duodenumun ilk bölümü"
   ],
   "why": "5-Nodi lym. pancreatici: V. lienalis boyunca",
   "kod": "Pankreatik nodüller: **v. lienalis boyunca**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Burada pilorik nodüller bulunur.",
-   "B": "Burada mezenterik nodüller bulunur.",
-   "C": "Burada hepatik nodüller bulunur.",
-   "E": "Fundus ve pankreası drene eder."
+   "A": "Burada hepatik nodüller bulunur.",
+   "C": "Burada mezenterik nodüller bulunur.",
+   "D": "Fundus ve pankreası drene eder.",
+   "E": "Burada pilorik nodüller bulunur."
   }
  },
  {
@@ -1871,21 +1844,21 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici lienales ve pancreatici birlikte nasıl adlandırılır?",
   "o": [
-   "Nodi pancreaticolienales",
-   "Nodi coeliaci",
-   "Nodi pylorici",
    "Nodi hepatici",
+   "Nodi pylorici",
+   "Nodi coeliaci",
+   "Nodi pancreaticolienales",
    "Nodi gastroomentales"
   ],
   "why": "iki / grup birlikte nodi lym. pancreatcolienalis",
   "kod": "Dalak + pankreas nodülleri = **pankreatikolienal**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu grup çöliak trunkus başındadır.",
-   "C": "Bu grup pilor çevresindedir.",
-   "D": "Bu grup porta hepatis çevresindedir.",
+   "A": "Bu grup porta hepatis çevresindedir.",
+   "B": "Bu grup pilor çevresindedir.",
+   "C": "Bu grup çöliak trunkus başındadır.",
    "E": "Bu grup omentum majus içindedir."
   }
  },
@@ -1898,22 +1871,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici hepatici nerede bulunur ve nereden afferent alır?",
   "o": [
-   "Mezenteriumun yaprakları arası; ince bağırsaklar",
-   "Pylorun çevresi; yalnız pylor ve bulbus duodeni",
-   "Hilum lienalisin çevresi; dalak ve mide fundusu",
    "A. hepatica propria-porta hepatis arası; karaciğer, mide",
-   "A. iliaca communis çevresi; pelvis organları"
+   "Hilum lienalisin çevresi; dalak ve mide fundusu",
+   "A. iliaca communis çevresi; pelvis organları",
+   "Pylorun çevresi; yalnız pylor ve bulbus duodeni",
+   "Mezenteriumun yaprakları arası; ince bağırsaklar"
   ],
   "why": "8-Nodi lymphatici hepatici: A. hepatica proprianın başlangıç",
   "kod": "Hepatik nodüller: **porta hepatis** çevresi.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Burası mezenterik nodüllerin alanıdır.",
-   "B": "Burası pilorik nodüllerin yeridir.",
-   "C": "Burası dalak nodüllerinin yeridir.",
-   "E": "Bu grup pelvis bölgesindedir."
+   "B": "Burası dalak nodüllerinin yeridir.",
+   "C": "Bu grup pelvis bölgesindedir.",
+   "D": "Burası pilorik nodüllerin yeridir.",
+   "E": "Burası mezenterik nodüllerin alanıdır."
   }
  },
  {
@@ -1925,22 +1898,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici mesenterici kaç adettir ve nerede bulunur?",
   "o": [
-   "100-150; mesenterium yapraklarında",
-   "12-20; trigonum femoralede",
-   "10-20; a. ileocolica çevresinde",
    "6-7; fossa popliteada",
-   "4-6; pylor çevresinde"
+   "4-6; pylor çevresinde",
+   "10-20; a. ileocolica çevresinde",
+   "100-150; mesenterium yapraklarında",
+   "12-20; trigonum femoralede"
   ],
   "why": "1-Nodi lym. mesenterici: mesenterium’un yaprakları",
   "kod": "Mezenterik nodüller: **100-150 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu grup inguinal nodüllerdir.",
+   "A": "Bu grup popliteal nodüllerdir.",
+   "B": "Bu grup pilorik nodüllerdir.",
    "C": "Bu sayı ileokolik nodüllere aittir.",
-   "D": "Bu grup popliteal nodüllerdir.",
-   "E": "Bu grup pilorik nodüllerdir."
+   "E": "Bu grup inguinal nodüllerdir."
   }
  },
  {
@@ -1952,22 +1925,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi poplitales nerede ve kaç adettir?",
   "o": [
-   "Mezenteriumda 100-150 adet",
+   "Fossa popliteada 6-7 adet",
    "Epicondylus medialis üstünde 2-3 adet",
-   "Membrana interossea üzerinde tek adet",
    "Trigonum femoralede 12-20 adet",
-   "Fossa popliteada 6-7 adet"
+   "Mezenteriumda 100-150 adet",
+   "Membrana interossea üzerinde tek adet"
   ],
   "why": "Nodi poplitales: Fossa",
   "kod": "Popliteal nodüller: **6-7 adet**, diz arkası yağ dokusunda.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu grup mezenterik nodüllerdir.",
    "B": "Bu grup supratroklear nodüllerdir.",
-   "C": "Bu, nodus tibialis anteriordur.",
-   "D": "Bu grup inguinal nodüllerdir."
+   "C": "Bu grup inguinal nodüllerdir.",
+   "D": "Bu grup mezenterik nodüllerdir.",
+   "E": "Bu, nodus tibialis anteriordur."
   }
  },
  {
@@ -1979,22 +1952,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi inguinales kaç adettir ve nerede bulunur?",
   "o": [
+   "Membrana interossea üzerinde 1",
    "Corpus mandibula altında 3-6",
-   "Trigonum femoralede 12-20",
    "Mesenteriumda 100-150",
    "Fossa popliteada 6-7",
-   "Membrana interossea üzerinde 1"
+   "Trigonum femoralede 12-20"
   ],
   "why": "Nodi inguinales: Trigonum",
   "kod": "İnguinal nodüller: femoral üçgen üstü, **12-20 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu grup submandibular nodüllerdir.",
+   "A": "Burada nodus tibialis anterior bulunur.",
+   "B": "Bu grup submandibular nodüllerdir.",
    "C": "Bu grup mezenterik nodüllerdir.",
-   "D": "Bu grup popliteal nodüllerdir.",
-   "E": "Burada nodus tibialis anterior bulunur."
+   "D": "Bu grup popliteal nodüllerdir."
   }
  },
  {
@@ -2006,21 +1979,21 @@
   "src": "Komite slaytı",
   "stem": "Thymus puberteye kadar büyüyerek kaç grama ulaşır?",
   "o": [
-   "10-15 gr",
-   "10 gr",
-   "30-40 gr",
    "100 gr",
+   "30-40 gr",
+   "10 gr",
+   "10-15 gr",
    "50-60 gr"
   ],
   "why": "Puberteye kadar büyümeye devam ederek",
   "kod": "Thymus: doğumda 10-15 gr, puberte 30-40 gr, sonra 10 gr.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Bu ağırlık doğumdaki ağırlıktır.",
-   "B": "Bu değer puberteden sonraki atrofik ağırlıktır.",
-   "D": "Bu değer thymus için çok fazladır.",
+   "A": "Bu değer thymus için çok fazladır.",
+   "C": "Bu değer puberteden sonraki atrofik ağırlıktır.",
+   "D": "Bu ağırlık doğumdaki ağırlıktır.",
    "E": "Slaytta bu ağırlık verilmemiştir."
   }
  },
@@ -2033,21 +2006,21 @@
   "src": "Komite slaytı",
   "stem": "Yaşla birlikte thymus dokusunun rengi neden sarımtırak olur?",
   "o": [
-   "Yağ dokusunun artması nedeniyle",
-   "Kapsülün kalınlaşması nedeniyle",
    "Kanlanmanın azalması nedeniyle",
    "Lenfosit sayısının artması nedeniyle",
+   "Yağ dokusunun artması nedeniyle",
+   "Kapsülün kalınlaşması nedeniyle",
    "Kalsiyum birikimi nedeniyle"
   ],
   "why": "Thymus dokusu yerini yağ dokusuna bırakır.",
   "kod": "Thymusta yağ artar → renk **sarımtırak**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Renk değişikliği kapsülle açıklanmamıştır.",
-   "C": "Slaytta renk değişimi kanlanmaya bağlanmamıştır.",
-   "D": "Lenfositler azalır, artmaz.",
+   "A": "Slaytta renk değişimi kanlanmaya bağlanmamıştır.",
+   "B": "Lenfositler azalır, artmaz.",
+   "D": "Renk değişikliği kapsülle açıklanmamıştır.",
    "E": "Slaytta kalsifikasyondan söz edilmemiştir."
   }
  },
@@ -2060,22 +2033,22 @@
   "src": "Komite slaytı",
   "stem": "Thymusun alt ucu nereye kadar iner?",
   "o": [
-   "Altıncı kıkırdak kaburgaya kadar",
+   "Dördüncü kıkırdak kaburgaya kadar",
    "Processus xiphoideusa kadar",
    "İkinci kıkırdak kaburgaya kadar",
-   "Diaphragmaya kadar",
-   "Dördüncü kıkırdak kaburgaya kadar"
+   "Altıncı kıkırdak kaburgaya kadar",
+   "Diaphragmaya kadar"
   ],
   "why": "Alt ucu 4. kıkırdak kaburgaya kadar iner.",
   "kod": "Thymus: üstte tiroide, altta **4. kıkırdak kaburga**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu sınır verilmemiştir.",
    "B": "Thymus bu düzeye inmez.",
    "C": "Bu hizada v. cava superior perikardı deler.",
-   "D": "Organ diyaframa ulaşmaz."
+   "D": "Slaytta bu sınır verilmemiştir.",
+   "E": "Organ diyaframa ulaşmaz."
   }
  },
  {
@@ -2087,22 +2060,22 @@
   "src": "Komite slaytı",
   "stem": "Thymusun ön komşuluğunda hangi kaslar bulunur?",
   "o": [
-   "M. scalenus anterior ve medius",
    "M. pectoralis major ve minor",
-   "M. sternohyoideus ve m. sternothyroideus",
+   "Mm. intercostales",
    "M. sternocleidomastoideus ve m. trapezius",
-   "Mm. intercostales"
+   "M. scalenus anterior ve medius",
+   "M. sternohyoideus ve m. sternothyroideus"
   ],
   "why": "Önde: Sternum, ilk 4 kaburganın sternum’a yakın kısımları",
   "kod": "Thymus ÖNÜ: sternum + ilk 4 kaburga + **sternohyoideus/sternothyroideus**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu kaslar boyun kökünde bulunur.",
-   "B": "Bu kaslar göğüs ön duvarının dış tabakasıdır.",
-   "D": "Bu kaslar boynun yan bölgesindedir.",
-   "E": "Bu kaslar kaburgalar arasındadır."
+   "A": "Bu kaslar göğüs ön duvarının dış tabakasıdır.",
+   "B": "Bu kaslar kaburgalar arasındadır.",
+   "C": "Bu kaslar boynun yan bölgesindedir.",
+   "D": "Bu kaslar boyun kökünde bulunur."
   }
  },
  {
@@ -2115,21 +2088,21 @@
   "stem": "Thymusun arka komşuluğunda aşağıdakilerden hangisi bulunmaz?",
   "o": [
    "Arcus aortae",
+   "Sol v. brachiocephalica",
    "Sternum",
    "Trachea",
-   "Pericardium",
-   "Sol v. brachiocephalica"
+   "Pericardium"
   ],
   "why": "sol v. brachiocephalica,",
   "kod": "Thymus ARKASI: trachea + sol brachiocephalica + arcus aortae + perikard.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Aort kavsi arkada yer alır.",
-   "C": "Trachea ön ve yan kısımlarıyla arkada komşudur.",
-   "D": "Perikard arka komşuluktadır.",
-   "E": "Bu ven arka komşuluktadır."
+   "B": "Bu ven arka komşuluktadır.",
+   "D": "Trachea ön ve yan kısımlarıyla arkada komşudur.",
+   "E": "Perikard arka komşuluktadır."
   }
  },
  {
@@ -2141,22 +2114,22 @@
   "src": "Komite slaytı",
   "stem": "Boyunda thymus dokusundan oluşan küçük bezciklere ne ad verilir?",
   "o": [
-   "Nodi lymphatici retropharyngeales",
-   "Nodi lymphatici linguales",
-   "Nodi lymphatici cervicales",
+   "Corpuscula thymi",
    "Nodi lymphatici accessorii",
-   "Corpuscula thymi"
+   "Nodi lymphatici cervicales",
+   "Nodi lymphatici linguales",
+   "Nodi lymphatici retropharyngeales"
   ],
   "why": "nodi lymphatici accesorii denilen küçük",
   "kod": "Boyunda artık thymus dokusu = **nodi lymphatici accessorii**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bunlar yutak arkasında bulunur.",
-   "B": "Bunlar dil altındaki nodüllerdir.",
+   "A": "Slaytta bu ad verilmemiştir.",
    "C": "Bunlar boynun normal lenf nodülleridir.",
-   "E": "Slaytta bu ad verilmemiştir."
+   "D": "Bunlar dil altındaki nodüllerdir.",
+   "E": "Bunlar yutak arkasında bulunur."
   }
  },
  {
@@ -2168,22 +2141,22 @@
   "src": "Komite slaytı",
   "stem": "Thymus lopçukları arasındaki bölmeler için doğru olan hangisidir?",
   "o": [
-   "Tam bir bölme oluşturmazlar",
-   "Lopçukları tamamen ayırırlar",
-   "Kıkırdak dokudan yapılmıştır",
    "Yalnızca korteksi ayırırlar",
-   "Medullayı tamamen kuşatırlar"
+   "Medullayı tamamen kuşatırlar",
+   "Lopçukları tamamen ayırırlar",
+   "Tam bir bölme oluşturmazlar",
+   "Kıkırdak dokudan yapılmıştır"
   ],
   "why": "Bir lopçuğun medullası diğer",
   "kod": "Thymus bölmeleri **tam değil**: medullalar birleşebilir.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta bölmelerin tam olmadığı belirtilmiştir.",
-   "C": "Bölmeler fibröz kapsülden ayrılır.",
-   "D": "Bölmelerin korteksle sınırlı olduğu söylenmemiştir.",
-   "E": "Medullalar birbiriyle devam edebilir."
+   "A": "Bölmelerin korteksle sınırlı olduğu söylenmemiştir.",
+   "B": "Medullalar birbiriyle devam edebilir.",
+   "C": "Slaytta bölmelerin tam olmadığı belirtilmiştir.",
+   "E": "Bölmeler fibröz kapsülden ayrılır."
   }
  },
  {
@@ -2195,22 +2168,22 @@
   "src": "Komite slaytı",
   "stem": "Pubertede cinsel hormonların etkisiyle görülen thymus gerilemesine ne ad verilir?",
   "o": [
-   "Lenfadenomegali",
-   "Thymektomi",
-   "Thymus hiperplazisi",
    "Thymus involusyonu",
-   "Thymus aplazisi"
+   "Thymus hiperplazisi",
+   "Thymus aplazisi",
+   "Thymektomi",
+   "Lenfadenomegali"
   ],
   "why": "Pubertede cinsel hormonların etkisi ile",
   "kod": "Puberte sonrası gerileme = **thymus (yaşlılık) involusyonu**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu terim lenf düğümü büyümesini anlatır.",
-   "B": "Bu terim organın cerrahi olarak çıkarılmasıdır.",
-   "C": "Bu terim büyümeyi anlatır.",
-   "E": "Bu terim organın hiç gelişmemesini belirtir."
+   "B": "Bu terim büyümeyi anlatır.",
+   "C": "Bu terim organın hiç gelişmemesini belirtir.",
+   "D": "Bu terim organın cerrahi olarak çıkarılmasıdır.",
+   "E": "Bu terim lenf düğümü büyümesini anlatır."
   }
  },
  {
@@ -2222,22 +2195,22 @@
   "src": "Komite slaytı",
   "stem": "Thymusun yaşlılık involusyonunu hızlandıran etken nedir?",
   "o": [
-   "C vitamini eksikliği",
-   "Gonadların hormonal salgısı",
-   "Büyüme hormonunun salınımı",
    "Lenfopoetin salınımı",
-   "Tiroid bezinden thyroxin salınımı"
+   "Tiroid bezinden thyroxin salınımı",
+   "Büyüme hormonunun salınımı",
+   "Gonadların hormonal salgısı",
+   "C vitamini eksikliği"
   ],
   "why": "Yaşlılık involusyonu seksüel",
   "kod": "İnvolusyonu **gonad hormonları** hızlandırır; GH ve tiroksin geciktirir.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Slaytta bu etken involusyonla ilişkilendirilmemiştir.",
+   "A": "Bu faktör lenfosit yapımını uyarır.",
+   "B": "Bu hormon da gelişimi uyarır.",
    "C": "Bu hormon thymus gelişimini uyarır.",
-   "D": "Bu faktör lenfosit yapımını uyarır.",
-   "E": "Bu hormon da gelişimi uyarır."
+   "E": "Slaytta bu etken involusyonla ilişkilendirilmemiştir."
   }
  },
  {
@@ -2249,22 +2222,22 @@
   "src": "Komite slaytı",
   "stem": "Vv. thymicae aşağıdaki venlerden hangisine açılmaz?",
   "o": [
-   "Hiçbiri",
-   "V. brachiocephalica sinistra",
-   "V. thoracica interna",
    "V. thyroidea inferior",
-   "V. azygos"
+   "V. azygos",
+   "V. brachiocephalica sinistra",
+   "Hiçbiri",
+   "V. thoracica interna"
   ],
   "why": "Venleri: Vv. thymica adını alır ve v. brachiocephalica sinistra",
   "kod": "Thymus venleri → brachiocephalica sin + thoracica interna + thyroidea inf.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Slaytta azygos thymus venleri arasında verilmemiştir.",
-   "B": "Bu ven thymus venlerinin açıldığı venlerdendir.",
-   "C": "Bu vene de thymus venleri dökülür.",
-   "D": "Bu ven de thymus drenajında sayılmıştır."
+   "A": "Bu ven de thymus drenajında sayılmıştır.",
+   "C": "Bu ven thymus venlerinin açıldığı venlerdendir.",
+   "D": "Slaytta azygos thymus venleri arasında verilmemiştir.",
+   "E": "Bu vene de thymus venleri dökülür."
   }
  },
  {
@@ -2278,20 +2251,20 @@
   "o": [
    "N. intercostalis",
    "N. phrenicus",
-   "N. vagus",
+   "Ansa subclavia",
    "Ganglion cervicothoracicum",
-   "Ansa subclavia"
+   "N. vagus"
   ],
   "why": "Parasempatik lifler: N. vagus,",
   "kod": "Thymus: parasempatik **vagus**, sempatik gangl. cervicothoracicum + ansa subclavia.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Bu sinir göğüs duvarını innerve eder.",
    "B": "Bu sinirin dalları kapsülden duyu alır.",
-   "D": "Bu ganglion sempatik kaynaktır.",
-   "E": "Bu yapı sempatik lifleri taşır."
+   "C": "Bu yapı sempatik lifleri taşır.",
+   "D": "Bu ganglion sempatik kaynaktır."
   }
  },
  {
@@ -2303,22 +2276,22 @@
   "src": "Komite slaytı",
   "stem": "Thymus kapsülünden duyu alan dallar hangi sinirden gelir?",
   "o": [
-   "N. intercostalis",
-   "N. phrenicus",
-   "N. laryngeus recurrens",
+   "Truncus sympathicus",
    "N. vagus",
-   "Truncus sympathicus"
+   "N. phrenicus",
+   "N. intercostalis",
+   "N. laryngeus recurrens"
   ],
   "why": "N. phrenicus’tan gelen bazı dallar kapsülden duyu alır.",
   "kod": "Thymus kapsül duyusu: **n. phrenicus** dalları.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu sinir göğüs duvarının duyusunu alır.",
-   "C": "Bu sinir larinks kaslarını innerve eder.",
-   "D": "Bu sinir parasempatik lifleri verir.",
-   "E": "Bu yapı sempatik lifleri taşır."
+   "A": "Bu yapı sempatik lifleri taşır.",
+   "B": "Bu sinir parasempatik lifleri verir.",
+   "D": "Bu sinir göğüs duvarının duyusunu alır.",
+   "E": "Bu sinir larinks kaslarını innerve eder."
   }
  },
  {
@@ -2331,20 +2304,20 @@
   "stem": "Thymusun gelişimini uyaran ve engelleyen hormonlar hangileridir?",
   "o": [
    "Kortizol uyarır, thyroxin inhibe eder",
+   "Büyüme hormonu uyarır, cinsiyet hormonları inhibe eder",
    "Lenfopoetin uyarır, büyüme hormonu inhibe eder",
    "Cinsiyet hormonları uyarır, thyroxin inhibe eder",
-   "Büyüme hormonu uyarır, cinsiyet hormonları inhibe eder",
    "Yalnız thyroxin uyarır, hiçbir hormon inhibe etmez"
   ],
   "why": "thyroxin thymus’un gelişmesini stimüle, cinsiyet hormonları ise",
   "kod": "**GH + tiroksin uyarır**, cinsiyet hormonları **baskılar**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Slaytta kortizolden söz edilmemiştir.",
-   "B": "Büyüme hormonu uyarıcıdır.",
-   "C": "Slaytta etkiler bunun tersidir.",
+   "C": "Büyüme hormonu uyarıcıdır.",
+   "D": "Slaytta etkiler bunun tersidir.",
    "E": "Büyüme hormonu ve cinsiyet hormonları da etkilidir."
   }
  },
@@ -2357,22 +2330,22 @@
   "src": "Komite slaytı",
   "stem": "Thymusun salgıladığı özel hormon konusunda slaytta ne belirtilmiştir?",
   "o": [
-   "Özel hormonu olarak thyroxin salgılar",
-   "Hormon yerine antikor salgılar",
-   "Tek özel hormonu lenfopoetindir",
    "Özel hormonu somatotrop hormondur",
-   "Özel bir hormonu elde edilememiştir"
+   "Özel hormonu olarak thyroxin salgılar",
+   "Tek özel hormonu lenfopoetindir",
+   "Özel bir hormonu elde edilememiştir",
+   "Hormon yerine antikor salgılar"
   ],
   "why": "Bugüne kadar salgıladığı özel bir hormonu elde",
   "kod": "Thymusun **özel hormonu elde edilemedi**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu hormon tiroid bezinden salınır.",
-   "B": "Antikorları plazma hücreleri üretir.",
+   "A": "Bu hormon hipofiz ön lobundan salınır.",
+   "B": "Bu hormon tiroid bezinden salınır.",
    "C": "Lenfopoetin medulla hücrelerinden salındığı düşünülen bir faktördür.",
-   "D": "Bu hormon hipofiz ön lobundan salınır."
+   "E": "Antikorları plazma hücreleri üretir."
   }
  },
  {
@@ -2384,22 +2357,22 @@
   "src": "Komite slaytı",
   "stem": "Thymus hangi hücrelerin yapım yeridir?",
   "o": [
-   "B lenfositler",
-   "Makrofajlar",
-   "T lenfositler",
    "Eritrositler",
-   "Trombositler"
+   "Makrofajlar",
+   "B lenfositler",
+   "Trombositler",
+   "T lenfositler"
   ],
   "why": "Hücresel bağışıklıktan",
   "kod": "Thymus = **T lenfosit** fabrikası; B lenfositlere yardımcı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Thymus B lenfositlere yardımcı olur, onları üretmez.",
+   "A": "Bu hücreler kemik iliğinde yapılır.",
    "B": "Slaytta thymus bu hücrelerin yapım yeri olarak verilmemiştir.",
-   "D": "Bu hücreler kemik iliğinde yapılır.",
-   "E": "Bu hücreler megakaryositlerden oluşur."
+   "C": "Thymus B lenfositlere yardımcı olur, onları üretmez.",
+   "D": "Bu hücreler megakaryositlerden oluşur."
   }
  },
  {
@@ -2411,22 +2384,22 @@
   "src": "Komite slaytı",
   "stem": "Cortex thymideki lenfositler nereden gelen ana hücrelerden oluşur?",
   "o": [
-   "Kemik iliğinden kanla gelen",
-   "Lenf düğümlerinden gelen",
-   "Medulla thymiden göç eden",
    "Dalaktan göç ederek gelen",
-   "Tonsillalardan lenfle gelen"
+   "Lenf düğümlerinden gelen",
+   "Kemik iliğinden kanla gelen",
+   "Tonsillalardan lenfle gelen",
+   "Medulla thymiden göç eden"
   ],
   "why": "Cortex thymi’deki lenfositler kemik iliğinden kan yoluyla",
   "kod": "Korteks lenfositleri **kemik iliğinden** kan yoluyla gelir.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Slaytta kaynak kemik iliği olarak verilmiştir.",
    "B": "Bu kaynak slaytta belirtilmemiştir.",
-   "C": "Hücreler korteksten medullaya doğru farklılaşır.",
-   "D": "Slaytta kaynak kemik iliği olarak verilmiştir.",
-   "E": "Tonsillalar lenfoid organdır ama kaynak değildir."
+   "D": "Tonsillalar lenfoid organdır ama kaynak değildir.",
+   "E": "Hücreler korteksten medullaya doğru farklılaşır."
   }
  },
  {
@@ -2438,22 +2411,22 @@
   "src": "Komite slaytı",
   "stem": "Günde kan kapillerlerinden hücreler arasına geçen sıvının ne kadarı lenf damarlarıyla dolaşıma katılır?",
   "o": [
-   "10 litresi",
+   "2-3 litresi",
+   "500 ml",
    "27 litresi",
    "20-30 litresi",
-   "500 ml",
-   "2-3 litresi"
+   "10 litresi"
   ],
   "why": "Günde 20-30 litre sıvı kan",
   "kod": "Günde 20-30 L geçer, **2-3 L** lenfle döner.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu değer verilmemiştir.",
-   "B": "Bu miktar kan kapillerlerine geri dönen sıvıdır.",
-   "C": "Bu miktar hücreler arasına geçen toplam sıvıdır.",
-   "D": "Bu değer slaytla uyuşmaz."
+   "B": "Bu değer slaytla uyuşmaz.",
+   "C": "Bu miktar kan kapillerlerine geri dönen sıvıdır.",
+   "D": "Bu miktar hücreler arasına geçen toplam sıvıdır.",
+   "E": "Slaytta bu değer verilmemiştir."
   }
  },
  {
@@ -2465,22 +2438,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf kütükleri kaç adet lenf duktusuna açılır?",
   "o": [
-   "Altı",
    "Üç",
-   "İki",
+   "Dört",
    "Bir",
-   "Dört"
+   "Altı",
+   "İki"
   ],
   "why": "Lenf kütükleri de iki adet lenf duktusuna",
   "kod": "**2 duktus**: thoracicus + lymphaticus dexter.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu sayı slaytla uyuşmaz.",
-   "B": "Cisterna chyliye üç trunkus açılır, duktus sayısı ikidir.",
-   "D": "Slaytta iki duktus belirtilmiştir.",
-   "E": "Ductus thoracicusun dört bölümü vardır, duktus sayısı değil."
+   "A": "Cisterna chyliye üç trunkus açılır, duktus sayısı ikidir.",
+   "B": "Ductus thoracicusun dört bölümü vardır, duktus sayısı değil.",
+   "C": "Slaytta iki duktus belirtilmiştir.",
+   "D": "Bu sayı slaytla uyuşmaz."
   }
  },
  {
@@ -2492,21 +2465,21 @@
   "src": "Komite slaytı",
   "stem": "Lenf kapillerlerinin kan kapillerleriyle ilişkisi için doğru olan hangisidir?",
   "o": [
+   "Yalnızca derin dokularda bulunurlar",
    "Kan kapillerlerinden daha dar lümenlidirler",
    "Paralel uzanır ama onlara bağlanmazlar",
    "Doğrudan kan kapillerlerine açılırlar",
-   "Yalnızca derin dokularda bulunurlar",
    "Kan kapillerleriyle aynı endotel yapısındadır"
   ],
   "why": "Kan kapillerlerine paralel olarak uzanırlar",
   "kod": "Lenf kapilleri: paralel, **bağlantısız**, lümen **daha geniş** ve düzensiz.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Lümenleri daha geniştir.",
-   "C": "Slaytta bağlantı olmadığı belirtilmiştir.",
-   "D": "Lenf kapilleri yaygın bir ağ oluşturur.",
+   "A": "Lenf kapilleri yaygın bir ağ oluşturur.",
+   "B": "Lümenleri daha geniştir.",
+   "D": "Slaytta bağlantı olmadığı belirtilmiştir.",
    "E": "Lenf kapilleri büyük moleküllerin geçişine izin verir."
   }
  },
@@ -2519,21 +2492,21 @@
   "src": "Komite slaytı",
   "stem": "Lenf oluşumunu kolaylaştıran etken hangisidir?",
   "o": [
-   "Vücut sıcaklığının düşmesi",
    "Plazma proteinlerinin artması",
-   "Arteryel kan basıncının düşmesi",
    "Doku içi basıncının artması",
+   "Arteryel kan basıncının düşmesi",
+   "Vücut sıcaklığının düşmesi",
    "Lenf kapiller ağının daralması"
   ],
   "why": "Doku içi basıncı arttırabilen her",
   "kod": "Doku içi basınç ↑ → lenf oluşumu ↑.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu etken slaytta geçmez.",
-   "B": "Bu durum lenf oluşumunu kolaylaştıran etken olarak sayılmamıştır.",
+   "A": "Bu durum lenf oluşumunu kolaylaştıran etken olarak sayılmamıştır.",
    "C": "Slaytta bu etken verilmemiştir.",
+   "D": "Bu etken slaytta geçmez.",
    "E": "Ağın şekli yaşam boyu değişir, lenf oluşumunu bu belirlemez."
   }
  },
@@ -2546,22 +2519,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf sıvısının kan serumuna göre farkı nedir?",
   "o": [
-   "Albümin ve tuzdan fakirdir",
-   "Albüminden daha zengindir",
-   "Bol eritrosit içerir",
+   "Her zaman süt beyazıdır",
    "Tuzlardan daha zengindir",
-   "Her zaman süt beyazıdır"
+   "Albüminden daha zengindir",
+   "Albümin ve tuzdan fakirdir",
+   "Bol eritrosit içerir"
   ],
   "why": "Lenf sıvısı oldukça berrak ve renksiz bir sıvıdır.",
   "kod": "Lenf: berrak, renksiz, albümin ve tuzdan **fakir**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta albüminden fakir olduğu belirtilmiştir.",
-   "C": "Lenf berrak ve renksizdir.",
-   "D": "Lenf tuzlardan da fakirdir.",
-   "E": "Bu görünüm yalnızca bağırsaklardan gelen lenfe aittir."
+   "A": "Bu görünüm yalnızca bağırsaklardan gelen lenfe aittir.",
+   "B": "Lenf tuzlardan da fakirdir.",
+   "C": "Slaytta albüminden fakir olduğu belirtilmiştir.",
+   "E": "Lenf berrak ve renksizdir."
   }
  },
  {
@@ -2573,22 +2546,22 @@
   "src": "Komite slaytı",
   "stem": "Bağırsaklardan gelen lenf sıvısı neden süt beyazı görünümdedir?",
   "o": [
-   "Tuz oranı yüksek olduğu için",
-   "Albümin oranı yüksek olduğu için",
+   "Yağ tanecikleri içerdiği için",
    "İçinde eritrosit bulunduğu için",
    "Lenfosit sayısı fazla olduğu için",
-   "Yağ tanecikleri içerdiği için"
+   "Albümin oranı yüksek olduğu için",
+   "Tuz oranı yüksek olduğu için"
   ],
   "why": "Bağırsaklardan gelen lenf sıvısı içerisinde emülsüyon",
   "kod": "Bağırsak lenfi (chyl): **yağ** → süt beyazı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Lenf tuzlardan fakirdir.",
-   "B": "Lenf albüminden fakirdir.",
-   "C": "Lenfte eritrosit bulunmaz.",
-   "D": "Renk lenfosit sayısına bağlanmamıştır."
+   "B": "Lenfte eritrosit bulunmaz.",
+   "C": "Renk lenfosit sayısına bağlanmamıştır.",
+   "D": "Lenf albüminden fakirdir.",
+   "E": "Lenf tuzlardan fakirdir."
   }
  },
  {
@@ -2600,22 +2573,22 @@
   "src": "Komite slaytı",
   "stem": "Aşağıdaki yapılardan hangisinde lenf kapilleri bulunur?",
   "o": [
-   "Kornea",
-   "Eklem kıkırdağı",
-   "Deri dermisi",
    "Merkezi sinir sistemi",
-   "Epidermis"
+   "Kornea",
+   "Epidermis",
+   "Eklem kıkırdağı",
+   "Deri dermisi"
   ],
   "why": "Epidermis, kıl, tırnak, kornea, / kemik iliği",
   "kod": "Lenf kapilleri YOK: epidermis, kıl, tırnak, kornea, kemik iliği, kıkırdak, MSS, beyin zarları, membranöz labirent.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Korneada lenf kapilleri yoktur.",
-   "B": "Eklem kıkırdağında lenf kapilleri bulunmaz.",
-   "D": "Burada da lenf kapilleri yoktur.",
-   "E": "Bu tabakada lenf kapilleri bulunmaz."
+   "A": "Burada da lenf kapilleri yoktur.",
+   "B": "Korneada lenf kapilleri yoktur.",
+   "C": "Bu tabakada lenf kapilleri bulunmaz.",
+   "D": "Eklem kıkırdağında lenf kapilleri bulunmaz."
   }
  },
  {
@@ -2627,22 +2600,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf damarlarındaki kapakçıklar hangi tabakanın kıvrımlarıdır?",
   "o": [
-   "Tunica intima",
+   "Tunica adventitia",
    "Tunica serosa",
-   "Tunica media",
+   "Tunica intima",
    "Lamina elastica externa",
-   "Tunica adventitia"
+   "Tunica media"
   ],
   "why": "Kapakçıklar bağ dokusu ile kuvvetlendirilmiş tunica intima",
   "kod": "Lenf kapakçığı = **tunica intima** kıvrımı, bağ dokusuyla güçlü.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Bu tabaka damarın en dışıdır.",
    "B": "Bu tabaka organların dış örtüsüdür.",
-   "C": "Bu tabakada düz kaslar bulunur.",
    "D": "Bu yapı arter duvarında bulunur.",
-   "E": "Bu tabaka damarın en dışıdır."
+   "E": "Bu tabakada düz kaslar bulunur."
   }
  },
  {
@@ -2654,22 +2627,22 @@
   "src": "Komite slaytı",
   "stem": "Derin lenf damarları hangi yapılarla birlikte seyreder?",
   "o": [
-   "Yüzeyel venlerle",
-   "Periferik sinirlerle",
-   "Yüzeyel fascia yaprakları arasında",
    "Derin kan damarlarıyla",
-   "Kaslar içinde bağımsız olarak"
+   "Periferik sinirlerle",
+   "Yüzeyel venlerle",
+   "Kaslar içinde bağımsız olarak",
+   "Yüzeyel fascia yaprakları arasında"
   ],
   "why": "Derin lenf damarları ise derin",
   "kod": "Yüzeyel lenf: yüzeyel venle · Derin lenf: **derin damarla**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu özellik yüzeyel lenf damarlarına aittir.",
    "B": "Slaytta bu eşlik belirtilmemiştir.",
-   "C": "Burada yüzeyel lenf damarları bulunur.",
-   "E": "Derin damarlara eşlik ederler."
+   "C": "Bu özellik yüzeyel lenf damarlarına aittir.",
+   "D": "Derin damarlara eşlik ederler.",
+   "E": "Burada yüzeyel lenf damarları bulunur."
   }
  },
  {
@@ -2681,21 +2654,21 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümlerinin görevleri arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "Antikor oluşturmak",
-   "Eritrosit üretmek",
    "Lenfayı süzmek",
+   "Antikor oluşturmak",
    "Lenfositleri dolaşıma vermek",
+   "Eritrosit üretmek",
    "Fasulye şeklinde oluşumlar olmak"
   ],
   "why": "içinden geçen lenfayı süzerler. Lenfositleri",
   "kod": "Lenf düğümü: süzer + lenfosit verir + **antikor** yapar.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu görev slaytta sayılmıştır.",
-   "C": "Bu görev slaytta verilmiştir.",
-   "D": "Bu da düğümlerin görevidir.",
+   "A": "Bu görev slaytta verilmiştir.",
+   "B": "Bu görev slaytta sayılmıştır.",
+   "C": "Bu da düğümlerin görevidir.",
    "E": "Bu bir yapı özelliğidir, görev değildir."
   }
  },
@@ -2708,22 +2681,22 @@
   "src": "Komite slaytı",
   "stem": "Vücutta lenf düğümleri en fazla hangi bölgede bulunur?",
   "o": [
-   "Koltuk altında",
    "Mezenteriumda",
    "Baş ve boyunda",
-   "Fossa popliteada",
-   "Kasıkta"
+   "Koltuk altında",
+   "Kasıkta",
+   "Fossa popliteada"
   ],
   "why": "En fazla baş ve boyunda (200 adet)",
   "kod": "Toplam 500-1000; en çok **baş-boyun (200)**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Aksiller nodüller sayıca baş-boyun grubunun altındadır.",
-   "B": "Burada 100-150 nodül bulunur.",
-   "D": "Burada 6-7 nodül vardır.",
-   "E": "İnguinal nodüller 12-20 adettir."
+   "A": "Burada 100-150 nodül bulunur.",
+   "C": "Aksiller nodüller sayıca baş-boyun grubunun altındadır.",
+   "D": "İnguinal nodüller 12-20 adettir.",
+   "E": "Burada 6-7 nodül vardır."
   }
  },
  {
@@ -2735,49 +2708,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümünü besleyen damarlar hangi bölümden girip çıkar?",
   "o": [
-   "Korteksten",
-   "Medulladan",
    "Konveks yüzden",
+   "Medulladan",
+   "Hilumdan",
    "Trabeculalardan",
-   "Hilumdan"
+   "Korteksten"
   ],
   "why": "Bir kenarı",
   "kod": "**Hilum**: damar giriş-çıkışı + efferent lenf damarı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Korteks hilum dışında her tarafı kuşatır.",
+   "A": "Buradan vas lymphaticum afferens girer.",
    "B": "Medulla merkezde bulunur.",
-   "C": "Buradan vas lymphaticum afferens girer.",
-   "D": "Bunlar kapsülden ayrılan uzantılardır."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_lenf",
-  "p": 30,
-  "hl": "Lenf nodüllerine gelen lenf damarları (vas lymphaticum afferens) / nodülün konveks tarafından girerler.",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "Vas lymphaticum afferens lenf nodülüne nereden girer?",
-  "o": [
-   "Germinal merkezden",
-   "Konkav taraftan",
-   "Hilumdan",
-   "Konveks taraftan",
-   "Medulladan doğrudan"
-  ],
-  "why": "Lenf nodüllerine gelen lenf damarları (vas lymphaticum afferens)",
-  "kod": "Afferent: **konveks** giriş · Efferent: **konkav (hilum)** çıkış.",
-  "bolum": "Bölgesel lenf nodülleri",
-  "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
-  "x": {
-   "A": "Burası follikülün merkezidir.",
-   "B": "Buradan efferent damar çıkar.",
-   "C": "Hilum efferent damarın çıkış yeridir.",
-   "E": "Lenf önce korteks sinuslarına geçer."
+   "D": "Bunlar kapsülden ayrılan uzantılardır.",
+   "E": "Korteks hilum dışında her tarafı kuşatır."
   }
  },
  {
@@ -2789,22 +2735,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümü kapsülünden ayrılan uzantılara ne ad verilir?",
   "o": [
-   "Trabecula",
-   "Follikül",
+   "Hilum",
    "Sinus",
    "Septula",
-   "Hilum"
+   "Follikül",
+   "Trabecula"
   ],
   "why": "Bu",
   "kod": "Kapsül uzantısı = **trabecula** (kollajen + az elastik + düz kas).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu yapı kortekste lenfosit topluluğudur.",
-   "C": "Bu yapı medullada lenfin aktığı boşluktur.",
-   "D": "Slaytta bu ad kullanılmamıştır.",
-   "E": "Bu, kapsüldeki çöküntüdür."
+   "A": "Bu, kapsüldeki çöküntüdür.",
+   "B": "Bu yapı medullada lenfin aktığı boşluktur.",
+   "C": "Slaytta bu ad kullanılmamıştır.",
+   "D": "Bu yapı kortekste lenfosit topluluğudur."
   }
  },
  {
@@ -2816,22 +2762,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümü içindeki düz kas hücreleri ve elastik liflerin görevi nedir?",
   "o": [
-   "Lenf akımını tümüyle durdurmak",
-   "Nodülün hacim değiştirmesini sağlamak",
    "Kapsülü ve trabekülleri beslemek",
    "Antikor üretip lenfaya vermek",
-   "Follikülde lenfosit üretmek"
+   "Follikülde lenfosit üretmek",
+   "Nodülün hacim değiştirmesini sağlamak",
+   "Lenf akımını tümüyle durdurmak"
   ],
   "why": "görevi bu nodüllerin gerektiğinde hacim",
   "kod": "Düz kas + elastik lif → nodül **hacmini ayarlar**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Lifler akımı durdurmaz, uyum sağlar.",
-   "C": "Beslenmeyi hilumdan giren damarlar sağlar.",
-   "D": "Bu görevi lenfoid hücreler yapar.",
-   "E": "Lenfositler follikülde üretilir."
+   "A": "Beslenmeyi hilumdan giren damarlar sağlar.",
+   "B": "Bu görevi lenfoid hücreler yapar.",
+   "C": "Lenfositler follikülde üretilir.",
+   "E": "Lifler akımı durdurmaz, uyum sağlar."
   }
  },
  {
@@ -2843,9 +2789,9 @@
   "src": "Komite slaytı",
   "stem": "Lenf follikülünün germinal merkezinde hangi hücreler bulunur?",
   "o": [
-   "Megakaryositler",
-   "Düz kas hücreleri",
    "Lenfoblastlar",
+   "Düz kas hücreleri",
+   "Megakaryositler",
    "Olgun eritrositler",
    "Epitelial retiküler hücreler"
   ],
@@ -2853,10 +2799,10 @@
   "kod": "Follikül merkezi = **germinal merkez** (lenfoblast).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu hücreler kemik iliğindedir.",
    "B": "Bunlar kapsül ve trabeculada bulunur.",
+   "C": "Bu hücreler kemik iliğindedir.",
    "D": "Lenf follikülünde eritrosit bulunmaz.",
    "E": "Bu hücreler thymus medullasında tanımlanmıştır."
   }
@@ -2871,20 +2817,20 @@
   "stem": "Lenf düğümünün medullasında hangi yapılar bulunur?",
   "o": [
    "Cortex ve paracortex",
+   "Lenfatik doku kordonları ve lenf sinusları",
    "Yalnızca yağ dokusu",
    "Lenf follikülleri ve germinal merkezler",
-   "Lenfatik doku kordonları ve lenf sinusları",
    "Trabeculalar ve kapsül"
   ],
   "why": "Medullada lenfatik doku kordonları ve",
   "kod": "Korteks: follikül · **Medulla: kordon + sinus**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bunlar nodülün dış bölümleridir.",
-   "B": "Medulla yağ dokusundan oluşmaz.",
-   "C": "Bu yapılar kortekste bulunur.",
+   "C": "Medulla yağ dokusundan oluşmaz.",
+   "D": "Bu yapılar kortekste bulunur.",
    "E": "Bunlar nodülün dış iskeletidir."
   }
  },
@@ -2897,22 +2843,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf düğümünün hangi bölgesinde follikül bulunmaz?",
   "o": [
-   "Konveks yüzün altında",
-   "Hiluma yakın bölgelerde",
    "Trabeculalar arasında",
+   "Kapsülün hemen altında",
+   "Hiluma yakın bölgelerde",
    "Korteksin dış kısmında",
-   "Kapsülün hemen altında"
+   "Konveks yüzün altında"
   ],
   "why": "Fakat",
   "kod": "Hilum çevresinde **follikül yok**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu bölgede korteks ve follikül bulunur.",
-   "C": "Follikül yokluğu bu alanla tanımlanmamıştır.",
+   "A": "Follikül yokluğu bu alanla tanımlanmamıştır.",
+   "B": "Burada korteks ve follikül yer alır.",
    "D": "Burada follikül yoğundur.",
-   "E": "Burada korteks ve follikül yer alır."
+   "E": "Bu bölgede korteks ve follikül bulunur."
   }
  },
  {
@@ -2924,22 +2870,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf akışını sağlayan etkenler arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "Lenf düğümlerinin sayısının azalması",
-   "Komşu arterin pulsasyonu",
-   "Kasların lenf damarına basınç yapması",
+   "Filtrasyon basıncının yükselmesi",
    "Solunum hareketleri",
-   "Filtrasyon basıncının yükselmesi"
+   "Komşu arterin pulsasyonu",
+   "Lenf düğümlerinin sayısının azalması",
+   "Kasların lenf damarına basınç yapması"
   ],
   "why": "Lenf damarının yanındaki arterin pulsasyonu",
   "kod": "Akış: filtrasyon basıncı + kas + arter nabzı + düz kas + hareket + solunum + sempatik.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu etken lenf akışını destekler.",
-   "C": "Bu etken slaytta sayılmıştır.",
-   "D": "Solunum ve venöz negatif basınç akışa etki eder.",
-   "E": "Bu da akışı sağlayan etkenlerdendir."
+   "A": "Bu da akışı sağlayan etkenlerdendir.",
+   "B": "Solunum ve venöz negatif basınç akışa etki eder.",
+   "C": "Bu etken lenf akışını destekler.",
+   "E": "Bu etken slaytta sayılmıştır."
   }
  },
  {
@@ -2951,22 +2897,22 @@
   "src": "Komite slaytı",
   "stem": "Sempatik etki lenf akımını nasıl etkiler?",
   "o": [
-   "Düz kasları gevşeterek akımı yavaşlatır",
-   "Lenf damarlarını genişleterek basıncı düşürür",
-   "Hiçbir etkisi yoktur",
    "Kapakçıkları kapatarak akımı durdurur",
-   "Düz kasları kasarak akımı kolaylaştırır"
+   "Düz kasları kasarak akımı kolaylaştırır",
+   "Lenf damarlarını genişleterek basıncı düşürür",
+   "Düz kasları gevşeterek akımı yavaşlatır",
+   "Hiçbir etkisi yoktur"
   ],
   "why": "Simpatik etkide düz kaslara kontraksiyon yaptırarak lenf",
   "kod": "Sempatik → düz kas kasılır → lenf akımı **artar**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Slaytta kontraksiyon yaptırdığı belirtilmiştir.",
-   "B": "Bu etki slaytta verilmemiştir.",
-   "C": "Sempatik etki akımı kolaylaştırır.",
-   "D": "Kapakçıklar geri kaçışı önler, sempatik etkiyle kapanmaz."
+   "A": "Kapakçıklar geri kaçışı önler, sempatik etkiyle kapanmaz.",
+   "C": "Bu etki slaytta verilmemiştir.",
+   "D": "Slaytta kontraksiyon yaptırdığı belirtilmiştir.",
+   "E": "Sempatik etki akımı kolaylaştırır."
   }
  },
  {
@@ -2978,22 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "Günde hücreler arasına geçen 30 litre sıvının ne kadarı kan kapillerlerine geri döner?",
   "o": [
-   "30 litresinin tamamı",
-   "20 litresi",
+   "27 litresi",
    "3 litresi",
-   "2 litresi",
-   "27 litresi"
+   "20 litresi",
+   "30 litresinin tamamı",
+   "2 litresi"
   ],
   "why": "27 litresi",
   "kod": "30 L geçer → **27 L** kana döner → 3 L lenf.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bir kısmı lenf olarak kalır.",
-   "B": "Slaytta bu değer verilmemiştir.",
-   "C": "Bu miktar lenf kapillerlerinde kalan lenftir.",
-   "D": "Bu değer başka bir slayttaki lenf miktarıdır."
+   "B": "Bu miktar lenf kapillerlerinde kalan lenftir.",
+   "C": "Slaytta bu değer verilmemiştir.",
+   "D": "Bir kısmı lenf olarak kalır.",
+   "E": "Bu değer başka bir slayttaki lenf miktarıdır."
   }
  },
  {
@@ -3005,22 +2951,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf damarlarının iltihabına verilen ad nedir?",
   "o": [
-   "Lenfanjit",
-   "Elefantiyazis",
-   "Lenfödem",
    "Lenfadenit",
-   "Lenfadenomegali"
+   "Lenfödem",
+   "Elefantiyazis",
+   "Lenfadenomegali",
+   "Lenfanjit"
   ],
   "why": "Lenfanjit (lymphangisit): Lenf damarlarının iltihabı",
   "kod": "**Lenfanjit** damar · **Lenfadenit** düğüm · **Lenfadenomegali** büyüme.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu tablo ileri derecede lenfödemdir.",
-   "C": "Bu terim sıvı birikimini anlatır.",
-   "D": "Bu terim lenf düğümü enfeksiyonudur.",
-   "E": "Bu terim lenf düğümü büyümesidir."
+   "A": "Bu terim lenf düğümü enfeksiyonudur.",
+   "B": "Bu terim sıvı birikimini anlatır.",
+   "C": "Bu tablo ileri derecede lenfödemdir.",
+   "D": "Bu terim lenf düğümü büyümesidir."
   }
  },
  {
@@ -3034,20 +2980,20 @@
   "o": [
    "Damar anastomozuna yer açmak için",
    "Ameliyat sonrası ödemi önlemek için",
+   "Ameliyatta kanamayı azaltmak için",
    "Antikor yapımını durdurmak için",
-   "Kanser lenf yoluyla yayıldığı için",
-   "Ameliyatta kanamayı azaltmak için"
+   "Kanser lenf yoluyla yayıldığı için"
   ],
   "why": "Lenf damarları ve lenf düğümleri vücudun herhangi bir",
   "kod": "Kanser lenfle yayılır → doku + lenf düğümü birlikte çıkarılır.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Bu gerekçe slaytta geçmez.",
    "B": "Lenf düğümlerinin alınması ödemi önlemez.",
-   "C": "Böyle bir amaç belirtilmemiştir.",
-   "E": "Slaytta bu gerekçe verilmemiştir."
+   "C": "Slaytta bu gerekçe verilmemiştir.",
+   "D": "Böyle bir amaç belirtilmemiştir."
   }
  },
  {
@@ -3059,22 +3005,22 @@
   "src": "Komite slaytı",
   "stem": "Lenf trunkusları nasıl oluşur?",
   "o": [
-   "Lenf kapillerlerinin doğrudan birleşmesiyle",
    "Lenf damarlarının birleşmesiyle",
    "Lenf düğümlerinin birleşmesiyle",
    "Venlerin birleşmesiyle",
-   "Lenf duktuslarının ayrılmasıyla"
+   "Lenf duktuslarının ayrılmasıyla",
+   "Lenf kapillerlerinin doğrudan birleşmesiyle"
   ],
   "why": "Lenf damarlarının birleşmesiyle oluşan daha",
   "kod": "Trunkus = lenf damarlarının birleşmesi, bölgesel toplayıcı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Kapillerler önce lenf damarlarını oluşturur.",
-   "C": "Düğümler damar yolları üzerinde yer alır.",
-   "D": "Venler lenfatik sistemin parçası değildir.",
-   "E": "Trunkuslar duktuslara açılır, onlardan ayrılmaz."
+   "B": "Düğümler damar yolları üzerinde yer alır.",
+   "C": "Venler lenfatik sistemin parçası değildir.",
+   "D": "Trunkuslar duktuslara açılır, onlardan ayrılmaz.",
+   "E": "Kapillerler önce lenf damarlarını oluşturur."
   }
  },
  {
@@ -3086,22 +3032,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus bronchomediastinalis hangi bölgenin lenfini toplar?",
   "o": [
+   "Karın içindeki tek organların",
    "Üst ekstremitenin",
-   "Baş ve boynun",
-   "Göğüs boşluğundaki yapıların",
    "Alt ekstremitenin",
-   "Karın içindeki tek organların"
+   "Göğüs boşluğundaki yapıların",
+   "Baş ve boynun"
   ],
   "why": "Truncus broncomediastinalis: Göğüs boşluğundaki yapıların",
   "kod": "Bronchomediastinalis = **göğüs boşluğu**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu bölgeyi truncus subclavius toplar.",
-   "B": "Bu bölgeyi truncus jugularis toplar.",
-   "D": "Bu bölge truncus lumbalisin alanındadır.",
-   "E": "Bu bölgeyi truncus intestinalis toplar."
+   "A": "Bu bölgeyi truncus intestinalis toplar.",
+   "B": "Bu bölgeyi truncus subclavius toplar.",
+   "C": "Bu bölge truncus lumbalisin alanındadır.",
+   "E": "Bu bölgeyi truncus jugularis toplar."
   }
  },
  {
@@ -3113,22 +3059,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus lumbalis karın içindeki hangi organların lenfini toplar?",
   "o": [
-   "Tek organların",
+   "Yalnız böbreklerin",
+   "Çift organların",
    "Baş ve boynun",
    "Göğüs organlarının",
-   "Çift organların",
-   "Yalnız böbreklerin"
+   "Tek organların"
   ],
   "why": "Bu truncus karın",
   "kod": "Lumbalis: **çift organ** + genital + alt ekstremite.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu alan truncus intestinalisin görevidir.",
-   "B": "Bu bölgeyi truncus jugularis toplar.",
-   "C": "Bu alanı truncus bronchomediastinalis toplar.",
-   "E": "Toplama alanı böbreklerle sınırlı değildir."
+   "A": "Toplama alanı böbreklerle sınırlı değildir.",
+   "C": "Bu bölgeyi truncus jugularis toplar.",
+   "D": "Bu alanı truncus bronchomediastinalis toplar.",
+   "E": "Bu alan truncus intestinalisin görevidir."
   }
  },
  {
@@ -3140,21 +3086,21 @@
   "src": "Komite slaytı",
   "stem": "Truncus intestinalisin taşıdığı lenf sıvısının özelliği nedir?",
   "o": [
-   "Albüminden zengindir",
-   "İçinde yağ bulunur",
    "Eritrositten zengindir",
    "Berrak ve yağsızdır",
+   "İçinde yağ bulunur",
+   "Albüminden zengindir",
    "Kan serumuyla aynı bileşimdedir"
   ],
   "why": "Bu lenf sıvısı içerisinde yağ bulunur.",
   "kod": "İntestinalis lenfi = **yağlı** (chylus).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Lenf albüminden fakirdir.",
-   "C": "Lenfte eritrosit bulunmaz.",
-   "D": "Bağırsak lenfi yağ içerir.",
+   "A": "Lenfte eritrosit bulunmaz.",
+   "B": "Bağırsak lenfi yağ içerir.",
+   "D": "Lenf albüminden fakirdir.",
    "E": "Lenf serumdan farklıdır."
   }
  },
@@ -3167,22 +3113,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus aşağıdaki bölgelerden hangisinin lenfini toplamaz?",
   "o": [
-   "Sağ üst ekstremite",
-   "Karın organları",
-   "Sol akciğer",
    "Sol üst ekstremite",
-   "Alt ekstremiteler"
+   "Karın organları",
+   "Alt ekstremiteler",
+   "Sağ üst ekstremite",
+   "Sol akciğer"
   ],
   "why": "Baş,",
   "kod": "Thoracicus HARİÇ: sağ baş-boyun-göğüs yarısı, sağ üst ekstremite, sağ akciğer, karaciğer diyafram yüzü.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Bu bölgenin lenfi ductus thoracicusa gider.",
    "B": "Karın lenfi cisterna chyli yoluyla bu duktusa gider.",
-   "C": "Sol akciğerin lenfi ductus thoracicusa açılır.",
-   "D": "Bu bölgenin lenfi ductus thoracicusa gider.",
-   "E": "Her iki alt ekstremite bu duktusa drene olur."
+   "C": "Her iki alt ekstremite bu duktusa drene olur.",
+   "E": "Sol akciğerin lenfi ductus thoracicusa açılır."
   }
  },
  {
@@ -3195,21 +3141,21 @@
   "stem": "Cisterna chyli aortaya göre nerede yerleşmiştir?",
   "o": [
    "Tam arkasında",
-   "Tam önünde",
    "Arka-sağ tarafında",
-   "Sol yan tarafında",
-   "Ön-sol tarafında"
+   "Tam önünde",
+   "Ön-sol tarafında",
+   "Sol yan tarafında"
   ],
   "why": "aortanın arka-sağ",
   "kod": "Cisterna chyli: L1-L2 önü, aortanın **arka-sağı**, 6-7 cm.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Yerleşim arka-sağdır.",
-   "B": "Aortanın önünde nodi preaortici bulunur.",
-   "D": "Burada sol trunkus lumbalis zinciri uzanır.",
-   "E": "Slaytta yerleşim arka-sağ olarak verilmiştir."
+   "C": "Aortanın önünde nodi preaortici bulunur.",
+   "D": "Slaytta yerleşim arka-sağ olarak verilmiştir.",
+   "E": "Burada sol trunkus lumbalis zinciri uzanır."
   }
  },
  {
@@ -3221,22 +3167,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicusun bölümleri arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "Pars thoracica",
+   "Pars pelvina",
    "Arcus ductus thoracici",
-   "Pars cervicalis",
+   "Pars thoracica",
    "Pars abdominalis",
-   "Pars pelvina"
+   "Pars cervicalis"
   ],
   "why": "Pars abdominalis,",
   "kod": "4 bölüm: abdominalis + thoracica + cervicalis + **arcus**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu bölüm göğüs parçasıdır.",
    "B": "Bu bölüm clavicula üstündeki kavistir.",
-   "C": "Bu bölüm boyun parçasıdır.",
-   "D": "Bu bölüm duktusun karın parçasıdır."
+   "C": "Bu bölüm göğüs parçasıdır.",
+   "D": "Bu bölüm duktusun karın parçasıdır.",
+   "E": "Bu bölüm boyun parçasıdır."
   }
  },
  {
@@ -3249,21 +3195,21 @@
   "stem": "Ductus thoracicus apertura thoracis superiora ulaşırken hangi oluşumların arkasından geçer?",
   "o": [
    "Pericardium ve kalp",
-   "V. cava superior ve aorta ascendens",
    "Trachea ve bronkuslar",
    "Arcus aorta ve a. subclavia sinistra",
-   "Thymus ve sternum"
+   "Thymus ve sternum",
+   "V. cava superior ve aorta ascendens"
   ],
   "why": "Arcus aorta ve a. subclavia",
   "kod": "Üst mediastinumda: arcus aorta + subclavia sin **arkası**, pleura-özofagus arası.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Duktus perikardın arkasından geçmez.",
-   "B": "Bu damarlar mediastinumun sağ-ön bölümündedir.",
-   "C": "Slaytta bu komşuluk verilmemiştir.",
-   "E": "Bu oluşumlar mediastinumun ön bölümündedir."
+   "B": "Slaytta bu komşuluk verilmemiştir.",
+   "D": "Bu oluşumlar mediastinumun ön bölümündedir.",
+   "E": "Bu damarlar mediastinumun sağ-ön bölümündedir."
   }
  },
  {
@@ -3275,22 +3221,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicus claviculanın üstünde öne kıvrılınca hangi adı alır?",
   "o": [
-   "Pars cervicalis ductus",
-   "Arcus ductus thoracici",
    "Cisterna chyli",
+   "Truncus jugularis sinister",
    "Angulus venosus sinister",
-   "Truncus jugularis sinister"
+   "Pars cervicalis ductus",
+   "Arcus ductus thoracici"
   ],
   "why": "Clavicula’nın",
   "kod": "Boyunda öne kavis = **arcus ductus thoracici**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu bölüm kavisten önceki boyun parçasıdır.",
-   "C": "Bu yapı duktusun başlangıcındaki genişlemedir.",
-   "D": "Bu, venlerin birleştiği köşedir.",
-   "E": "Bu, baş-boyun lenfini toplayan trunkustur."
+   "A": "Bu yapı duktusun başlangıcındaki genişlemedir.",
+   "B": "Bu, baş-boyun lenfini toplayan trunkustur.",
+   "C": "Bu, venlerin birleştiği köşedir.",
+   "D": "Bu bölüm kavisten önceki boyun parçasıdır."
   }
  },
  {
@@ -3302,22 +3248,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicusun seyri için doğru olan hangisidir?",
   "o": [
+   "Kıvrıntılıdır ve hiç dallanmaz",
    "Düzdür ve birçok kapakçık içerir",
    "Kıvrıntılıdır ve hiç kapakçık içermez",
-   "Kıvrıntılıdır ve hiç dallanmaz",
-   "Kıvrıntılıdır ve tek kapakçık içerir",
-   "Kıvrıntılıdır ve birçok kapakçık içerir"
+   "Kıvrıntılıdır ve birçok kapakçık içerir",
+   "Kıvrıntılıdır ve tek kapakçık içerir"
   ],
   "why": "Ductus",
   "kod": "Thoracicus: kıvrıntılı, tespih gibi boğumlu, **çok kapakçıklı**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Seyri kıvrıntılıdır.",
-   "B": "Duktusta birçok kapakçık vardır.",
-   "C": "Seyri boyunca bazen dallanır ve yeniden birleşir.",
-   "D": "Kapakçık sayısı çoktur."
+   "A": "Seyri boyunca bazen dallanır ve yeniden birleşir.",
+   "B": "Seyri kıvrıntılıdır.",
+   "C": "Duktusta birçok kapakçık vardır.",
+   "E": "Kapakçık sayısı çoktur."
   }
  },
  {
@@ -3329,22 +3275,22 @@
   "src": "Komite slaytı",
   "stem": "Ductus thoracicusa açılan köklerden biri hangi aralıklardan gelir?",
   "o": [
+   "İlk 2 interkostal aralıktan",
    "Son 6-7 interkostal aralıktan",
-   "Tüm interkostal aralıklardan",
-   "Yalnızca sol aralıklardan",
    "Yalnızca 12. aralıktan",
-   "İlk 2 interkostal aralıktan"
+   "Tüm interkostal aralıklardan",
+   "Yalnızca sol aralıklardan"
   ],
   "why": "Son 6-7 interkostal",
   "kod": "Thoracicusa: **son 6-7** interkostal aralıktan sağlı sollu iki kök.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Slaytta son 6-7 aralık belirtilmiştir.",
-   "C": "Kökler sağlı sollu iki tanedir.",
-   "D": "Köklerin kaynağı son 6-7 aralıktır.",
-   "E": "Üst aralıkların lenfi farklı yollarla taşınır."
+   "A": "Üst aralıkların lenfi farklı yollarla taşınır.",
+   "C": "Köklerin kaynağı son 6-7 aralıktır.",
+   "D": "Slaytta son 6-7 aralık belirtilmiştir.",
+   "E": "Kökler sağlı sollu iki tanedir."
   }
  },
  {
@@ -3358,20 +3304,20 @@
   "o": [
    "3; submandibular gruba",
    "1; parotis grubuna",
-   "2; derin lateral servikal gruba",
+   "6; submental gruba",
    "2; doğrudan ductus thoracicusa",
-   "6; submental gruba"
+   "2; derin lateral servikal gruba"
   ],
   "why": "Nodi lym. mastoidei: İki adettir.",
   "kod": "Mastoidei: **2 adet** → derin lateral servikal.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Slaytta sayı iki olarak verilmiştir.",
    "B": "Sayı ve hedef grup uyuşmaz.",
-   "D": "Efferentler önce derin servikal gruba gider.",
-   "E": "Bu sayı submandibular grubunkine yakındır."
+   "C": "Bu sayı submandibular grubunkine yakındır.",
+   "D": "Efferentler önce derin servikal gruba gider."
   }
  },
  {
@@ -3383,22 +3329,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici parotidei aşağıdaki bölgelerden hangisinden afferent almaz?",
   "o": [
+   "Dilin uç kısmı",
    "Burun kökü",
    "Göz kapakları",
    "Orta kulak",
-   "Dış kulak",
-   "Dilin uç kısmı"
+   "Dış kulak"
   ],
   "why": "Afferentleri dış kulak, orta kulak, kafa / derisi, burun kökü ve göz kapaklarından gelir.",
   "kod": "Parotidei: dış-orta kulak + kafa derisi + burun kökü + göz kapakları.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu bölgeden lenf alır.",
-   "B": "Bu bölge de parotis grubuna drene olur.",
-   "C": "Bu bölge de drenaj alanındadır.",
-   "D": "Bu bölgeden afferent alır."
+   "B": "Bu bölgeden lenf alır.",
+   "C": "Bu bölge de parotis grubuna drene olur.",
+   "D": "Bu bölge de drenaj alanındadır.",
+   "E": "Bu bölgeden afferent alır."
   }
  },
  {
@@ -3410,22 +3356,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici faciales nerede dağınık olarak bulunur?",
   "o": [
+   "Karotis kılıfı içinde",
    "M. genioglossusun altında",
-   "M. digastricusun ön karınları arasında",
-   "Yutağın arkasında",
    "Yanak, dudak ve burun çevresinde",
-   "Karotis kılıfı içinde"
+   "Yutağın arkasında",
+   "M. digastricusun ön karınları arasında"
   ],
   "why": "Nodi lym. faciales: Yanakta, burun ve dudak çevresinde,",
   "kod": "Faciales: yanak + burun-dudak çevresi + mandibula çevresi.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Burada nodi lymphatici linguales yer alır.",
-   "B": "Burada submental nodüller bulunur.",
-   "C": "Burada retrofaringeal nodüller vardır.",
-   "E": "Burada derin lateral servikal nodüller bulunur."
+   "A": "Burada derin lateral servikal nodüller bulunur.",
+   "B": "Burada nodi lymphatici linguales yer alır.",
+   "D": "Burada retrofaringeal nodüller vardır.",
+   "E": "Burada submental nodüller bulunur."
   }
  },
  {
@@ -3437,22 +3383,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici linguales nerede bulunur ve görevi nedir?",
   "o": [
-   "M. genioglossusun altında bulunur, ara istasyon görevi görür",
+   "Karotis kılıfında bulunur, tüm başı drene eder",
    "Yutak arkasında bulunur, burun boşluğunu drene eder",
    "Corpus mandibulanın altında bulunur, yanağı drene eder",
-   "Karotis kılıfında bulunur, tüm başı drene eder",
-   "M. digastricus ön karınları arasında bulunur, dil ucunu drene eder"
+   "M. digastricus ön karınları arasında bulunur, dil ucunu drene eder",
+   "M. genioglossusun altında bulunur, ara istasyon görevi görür"
   ],
   "why": "Nodi lym. linguales: M. genioglossus’un altında yerleşmiş 2-3 adet",
   "kod": "Linguales: genioglossus altı, **2-3 adet**, ara istasyon.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "E",
   "x": {
+   "A": "Bu tanım derin lateral servikal gruba aittir.",
    "B": "Bu tanım retrofaringeal nodüllere aittir.",
    "C": "Bu tanım submandibular gruba uyar.",
-   "D": "Bu tanım derin lateral servikal gruba aittir.",
-   "E": "Bu tanım submental nodüllere aittir."
+   "D": "Bu tanım submental nodüllere aittir."
   }
  },
  {
@@ -3464,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici cervicales laterales nerede sıralanır?",
   "o": [
-   "Larynx ve tracheanın önünde, orta hatta",
    "Yutağın arkasında, omurganın önünde",
-   "Kafa tabanından göğüs girişine, boynun yanında",
    "Corpus mandibulanın altında, gl. submandibularis çevresinde",
-   "Fossa cubitide, damarların yanında"
+   "Fossa cubitide, damarların yanında",
+   "Kafa tabanından göğüs girişine, boynun yanında",
+   "Larynx ve tracheanın önünde, orta hatta"
   ],
   "why": "Boynun yan tarafında, kafa tasının",
   "kod": "Cervicales laterales: kafa tabanı → göğüs girişi, 2 grup.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Burada ön servikal nodüller bulunur.",
-   "B": "Burada retrofaringeal nodüller yer alır.",
-   "D": "Burada submandibular nodüller bulunur.",
-   "E": "Burada kubital nodüller yer alır."
+   "A": "Burada retrofaringeal nodüller yer alır.",
+   "B": "Burada submandibular nodüller bulunur.",
+   "C": "Burada kubital nodüller yer alır.",
+   "E": "Burada ön servikal nodüller bulunur."
   }
  },
  {
@@ -3491,22 +3437,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici cervicales laterales profundi nerede bulunur?",
   "o": [
-   "A. thoracica interna boyunca",
    "Karotis kılıfı içinde",
-   "V. jugularis externa boyunca",
+   "Fossa poplitea içinde",
    "A. occipitalis boyunca",
-   "Fossa poplitea içinde"
+   "A. thoracica interna boyunca",
+   "V. jugularis externa boyunca"
   ],
   "why": "Nodi lym. cervicales lateralis profundi: Karotis kılıfı içerisinde,",
   "kod": "Derin grup: **karotis kılıfı** veya a. transversa colli.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Burada parasternal nodüller yer alır.",
-   "C": "Burada yüzeyel grup dizilir.",
-   "D": "Burada oksipital nodüller bulunur.",
-   "E": "Burada popliteal nodüller bulunur."
+   "B": "Burada popliteal nodüller bulunur.",
+   "C": "Burada oksipital nodüller bulunur.",
+   "D": "Burada parasternal nodüller yer alır.",
+   "E": "Burada yüzeyel grup dizilir."
   }
  },
  {
@@ -3518,22 +3464,22 @@
   "src": "Komite slaytı",
   "stem": "Derin lateral servikal nodüllerin üst grubu için doğru olan hangisidir?",
   "o": [
+   "Yalnızca occipital bölgeden dal alır",
+   "Yalnızca dil ve larynxten dal alır",
    "Başın hemen tüm nodüllerinden dal alır",
    "Kol ve önkolun derin yapılarından dal alır",
-   "Pectoral bölgeden dal alır",
-   "Yalnızca dil ve larynxten dal alır",
-   "Yalnızca occipital bölgeden dal alır"
+   "Pectoral bölgeden dal alır"
   ],
   "why": "Üst kısmının",
   "kod": "Üst grup: baş nodüllerinin (alt grup hariç) **hepsinden** dal alır.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Koldan gelen dallar alt grubun alanındadır.",
-   "C": "Bu bölge de alt gruba drene olur.",
-   "D": "Damak, yutak ve tiroidden de dal alır.",
-   "E": "Drenaj alanı çok daha geniştir."
+   "A": "Drenaj alanı çok daha geniştir.",
+   "B": "Damak, yutak ve tiroidden de dal alır.",
+   "D": "Koldan gelen dallar alt grubun alanındadır.",
+   "E": "Bu bölge de alt gruba drene olur."
   }
  },
  {
@@ -3546,21 +3492,21 @@
   "stem": "Derin lateral servikal nodüllerin alt grubu nerede bulunur?",
   "o": [
    "V. jugularis externa boyunca",
-   "Karotis kılıfının dışında",
    "M. omohyoideus ara kirişinin altında",
-   "Clavicula altında",
-   "M. omohyoideusun üst karnının yanında"
+   "M. omohyoideusun üst karnının yanında",
+   "Karotis kılıfının dışında",
+   "Clavicula altında"
   ],
   "why": "Alt grup ise m. omohyoideus’un ara kirişinin alt tarafında",
   "kod": "Alt grup: **omohyoideus ara kirişi altı**; boyun arkası, pektoral yüzey, kol.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Burada yüzeyel grup dizilir.",
-   "B": "Derin grup karotis kılıfı içindedir.",
-   "D": "Burada infraklaviküler nodüller bulunur.",
-   "E": "Alt grubun yeri ara kirişin altıdır."
+   "C": "Alt grubun yeri ara kirişin altıdır.",
+   "D": "Derin grup karotis kılıfı içindedir.",
+   "E": "Burada infraklaviküler nodüller bulunur."
   }
  },
  {
@@ -3572,22 +3518,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus jugularis sağ tarafta nereye açılır?",
   "o": [
-   "Cisterna chylinin üst ucuna",
    "Ductus lymphaticus dextere",
    "V. azygosun kavsine",
-   "Ductus thoracicusun ucuna",
-   "Truncus subclavius dextere"
+   "Truncus subclavius dextere",
+   "Cisterna chylinin üst ucuna",
+   "Ductus thoracicusun ucuna"
   ],
   "why": "Truncus jugularis sol tarafta ductus thoracicus’a, sağ tarafta ise",
   "kod": "Jugularis: solda thoracicus, sağda **angulus venosus dexter / lymphaticus dexter**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Buraya lumbal ve intestinal trunkuslar açılır.",
-   "C": "Bu ven göğüs duvarı venlerini toplar.",
-   "D": "Bu yol sol taraf içindir.",
-   "E": "Bu trunkus üst ekstremite lenfini toplar."
+   "B": "Bu ven göğüs duvarı venlerini toplar.",
+   "C": "Bu trunkus üst ekstremite lenfini toplar.",
+   "D": "Buraya lumbal ve intestinal trunkuslar açılır.",
+   "E": "Bu yol sol taraf içindir."
   }
  },
  {
@@ -3599,22 +3545,22 @@
   "src": "Komite slaytı",
   "stem": "Üst ekstremitenin palmar yüzeyel lenf damarları kaç grupta toplanır?",
   "o": [
-   "Dört; radial, ulnar, median, dorsal",
-   "Beş; her parmak için bir grup",
    "Tek; yalnız median",
-   "İki; radial ve ulnar",
-   "Üç; radial, ulnar ve median"
+   "Dört; radial, ulnar, median, dorsal",
+   "Üç; radial, ulnar ve median",
+   "Beş; her parmak için bir grup",
+   "İki; radial ve ulnar"
   ],
   "why": "Palmar tarafta el bileğinden proximale doğru yükselen lenf",
   "kod": "Palmar yüzeyel lenf: **radial + ulnar + median** (cephalica, basilica, mediana antebrachii).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Slaytta üç grup verilmiştir.",
-   "B": "Bu sayı slaytla uyuşmaz.",
-   "C": "Damarlar üç gruba ayrılır.",
-   "D": "Median grup da sayılmıştır."
+   "A": "Damarlar üç gruba ayrılır.",
+   "B": "Slaytta üç grup verilmiştir.",
+   "D": "Bu sayı slaytla uyuşmaz.",
+   "E": "Median grup da sayılmıştır."
   }
  },
  {
@@ -3626,22 +3572,22 @@
   "src": "Komite slaytı",
   "stem": "Aksiller lenf düğümü grupları arasında aşağıdakilerden hangisi yer almaz?",
   "o": [
-   "Lateral (humeral) grup",
-   "Apikal grup",
-   "Posterior (subscapular) grup",
+   "Anterior (pectoral) grup",
    "Supratroklear grup",
-   "Anterior (pectoral) grup"
+   "Posterior (subscapular) grup",
+   "Lateral (humeral) grup",
+   "Apikal grup"
   ],
   "why": "2-Aksiller lenf düğümleri;",
   "kod": "Aksiller 5 grup: lateral + anterior + posterior + central + apikal.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu grup aksiller nodüller arasındadır.",
-   "B": "Apikal grup aksillanın tepesinde yer alır.",
+   "A": "Bu grup da aksiller nodüllerdendir.",
    "C": "Subskapular grup aksiller nodüllerin arka bölümüdür.",
-   "E": "Bu grup da aksiller nodüllerdendir."
+   "D": "Bu grup aksiller nodüller arasındadır.",
+   "E": "Apikal grup aksillanın tepesinde yer alır."
   }
  },
  {
@@ -3653,22 +3599,22 @@
   "src": "Komite slaytı",
   "stem": "Üst ekstremite lenfi hangi trunkus yoluyla duktuslara ulaşır?",
   "o": [
-   "Truncus jugularis",
-   "Truncus subclavius",
-   "Truncus lumbalis",
+   "Truncus bronchomediastinalis",
    "Truncus intestinalis",
-   "Truncus bronchomediastinalis"
+   "Truncus lumbalis",
+   "Truncus jugularis",
+   "Truncus subclavius"
   ],
   "why": "Truncus subclavius yolu ile",
   "kod": "Üst ekstremite → **truncus subclavius** → solda thoracicus, sağda dexter.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bu trunkus baş ve boyun lenfini taşır.",
+   "A": "Bu trunkus göğüs boşluğunu toplar.",
+   "B": "Bu trunkus karın tek organlarını toplar.",
    "C": "Bu trunkus alt yarının lenfini taşır.",
-   "D": "Bu trunkus karın tek organlarını toplar.",
-   "E": "Bu trunkus göğüs boşluğunu toplar."
+   "D": "Bu trunkus baş ve boyun lenfini taşır."
   }
  },
  {
@@ -3680,22 +3626,22 @@
   "src": "Komite slaytı",
   "stem": "Radial tarafta seyreden yüzeyel lenf damarları hangi nodüllere açılır?",
   "o": [
-   "Nodi lymphatici infraclaviculares",
-   "Nodi lymphatici parasternales",
-   "Nodi lymphatici cubitales",
    "Nodi lymphatici supratrochleares",
-   "Nodi lymphatici brachiales"
+   "Nodi lymphatici parasternales",
+   "Nodi lymphatici brachiales",
+   "Nodi lymphatici infraclaviculares",
+   "Nodi lymphatici cubitales"
   ],
   "why": "Radial tarafta seyredenler birleşerek daha büyük bir damar",
   "kod": "Radial yüzeyel lenf + v. cephalica → **deltoideopectorales**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Buraya ulnar taraf damarlarının bir kısmı açılır.",
    "B": "Bu nodüller göğüs duvarına aittir.",
-   "C": "Bu nodüller fossa cubitide bulunan derin nodüllerdir.",
-   "D": "Buraya ulnar taraf damarlarının bir kısmı açılır.",
-   "E": "Bu nodüller a. brachialisin medialindedir."
+   "C": "Bu nodüller a. brachialisin medialindedir.",
+   "E": "Bu nodüller fossa cubitide bulunan derin nodüllerdir."
   }
  },
  {
@@ -3707,22 +3653,22 @@
   "src": "Komite slaytı",
   "stem": "Üst ekstremitenin derin lenf damarları için doğru olan hangisidir?",
   "o": [
-   "Supratroklear nodüllere açılırlar",
-   "Yüzeyel damarlarla hiç bağlantı kurmazlar",
-   "Doğrudan ductus thoracicusa açılırlar",
    "Yüzeyel venlerle birlikte seyreder",
-   "Çoğu aksiller dış nodüllere açılır"
+   "Çoğu aksiller dış nodüllere açılır",
+   "Doğrudan ductus thoracicusa açılırlar",
+   "Supratroklear nodüllere açılırlar",
+   "Yüzeyel damarlarla hiç bağlantı kurmazlar"
   ],
   "why": "Üst ekstremitenin derin lenf damarları: Derin kan damarları ile",
   "kod": "Derin lenf: damarla seyreder, yüzeyelle bağlantılı, → aksiller dış nodüller.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Buraya ulnar yüzeyel damarların bir kısmı gider.",
-   "B": "Slaytta bağlantı kurdukları belirtilmiştir.",
+   "A": "Bu özellik yüzeyel lenf damarlarına aittir.",
    "C": "Önce aksiller nodüllere uğrarlar.",
-   "D": "Bu özellik yüzeyel lenf damarlarına aittir."
+   "D": "Buraya ulnar yüzeyel damarların bir kısmı gider.",
+   "E": "Slaytta bağlantı kurdukları belirtilmiştir."
   }
  },
  {
@@ -3734,22 +3680,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici cubitales nerede bulunur?",
   "o": [
-   "Epicondylus medialisin yukarısında",
-   "Fossa axillariste",
-   "Claviculanın altında",
    "Fossa cubitide",
-   "A. brachialisin medialinde"
+   "Fossa axillariste",
+   "A. brachialisin medialinde",
+   "Epicondylus medialisin yukarısında",
+   "Claviculanın altında"
   ],
   "why": "Nodi lymphatici cubitales: Fossa cubitide bulunan bir kaç küçük",
   "kod": "Cubitales: **fossa cubiti**, derin grup.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Burada supratroklear nodüller bulunur.",
    "B": "Burada aksiller nodüller yer alır.",
-   "C": "Burada infraklaviküler nodüller bulunur.",
-   "E": "Burada brakiyal nodüller yer alır."
+   "C": "Burada brakiyal nodüller yer alır.",
+   "D": "Burada supratroklear nodüller bulunur.",
+   "E": "Burada infraklaviküler nodüller bulunur."
   }
  },
  {
@@ -3761,22 +3707,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici brachiales nerede sıralanır?",
   "o": [
-   "Epicondylus medialisin üstünde",
-   "Fossa cubitinin tabanında",
-   "A. brachialisin medialinde",
    "Axillanın apikal bölümünde",
-   "A. radialisin lateralinde"
+   "Fossa cubitinin tabanında",
+   "Epicondylus medialisin üstünde",
+   "A. radialisin lateralinde",
+   "A. brachialisin medialinde"
   ],
   "why": "Nodi lymphatici brachiales: Kolda a. brachialis’in medial",
   "kod": "Brachiales: a. brachialis **medialinde**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Burada supratroklear nodüller yer alır.",
+   "A": "Burada apikal grup bulunur.",
    "B": "Burada kubital nodüller bulunur.",
-   "D": "Burada apikal grup bulunur.",
-   "E": "Slaytta bu yerleşim verilmemiştir."
+   "C": "Burada supratroklear nodüller yer alır.",
+   "D": "Slaytta bu yerleşim verilmemiştir."
   }
  },
  {
@@ -3788,9 +3734,9 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici infraclaviculares nerede bulunur?",
   "o": [
+   "Fossa cubitide, a. brachialisin yanında",
    "Diaphragmanın üst yüzünde",
    "İnterkostal aralıkların arka kısmında",
-   "Fossa cubitide, a. brachialisin yanında",
    "Claviculanın altında, m. deltoideusun yanında",
    "Sternumun yanında, a. thoracica interna boyunca"
   ],
@@ -3800,9 +3746,9 @@
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
   "a": "D",
   "x": {
-   "A": "Burada frenik nodüller yer alır.",
-   "B": "Burada interkostal nodüller bulunur.",
-   "C": "Burada kubital nodüller bulunur.",
+   "A": "Burada kubital nodüller bulunur.",
+   "B": "Burada frenik nodüller yer alır.",
+   "C": "Burada interkostal nodüller bulunur.",
    "E": "Burada parasternal nodüller yer alır."
   }
  },
@@ -3815,21 +3761,21 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici infraclavicularesin efferentleri nereye açılır?",
   "o": [
-   "Aksiller apikal gruba",
-   "Kubital nodüllere",
    "Doğrudan truncus subclaviusa",
    "Parasternal nodüllere",
+   "Aksiller apikal gruba",
+   "Kubital nodüllere",
    "Supratroklear gruba"
   ],
   "why": "Efferentleri fascia clavipectoralis’i delerek axilladaki apikal",
   "kod": "İnfraclaviculares efferenti: clavipectoral fasyayı delip **apikal gruba**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu nodüller fossa cubitidedir.",
-   "C": "Efferentler önce apikal gruba uğrar.",
-   "D": "Bu grup göğüs ön duvarını drene eder.",
+   "A": "Efferentler önce apikal gruba uğrar.",
+   "B": "Bu grup göğüs ön duvarını drene eder.",
+   "D": "Bu nodüller fossa cubitidedir.",
    "E": "Bu nodüller dirsek bölgesindedir."
   }
  },
@@ -3842,22 +3788,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici parasternales aşağıdakilerden hangisinden afferent almaz?",
   "o": [
-   "Meme",
-   "Göbeğin üstünde kalan karın ön duvarı",
-   "Karaciğerin üst yüzü",
    "Göğüs ön duvarı",
-   "Göbeğin altındaki karın ön duvarı"
+   "Karaciğerin üst yüzü",
+   "Meme",
+   "Göbeğin altındaki karın ön duvarı",
+   "Göbeğin üstünde kalan karın ön duvarı"
   ],
   "why": "Afferentleri memeden, göbeğin üstünde kalan karın",
   "kod": "Parasternales: meme + göbek üstü karın ön duvarı + karaciğer üst yüzü + göğüs ön duvarı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu bölgeden afferent alır.",
-   "B": "Bu bölge drenaj alanındadır.",
-   "C": "Bu yüzden afferent alır.",
-   "D": "Bu bölge de drenaj alanındadır."
+   "A": "Bu bölge de drenaj alanındadır.",
+   "B": "Bu yüzden afferent alır.",
+   "C": "Bu bölgeden afferent alır.",
+   "E": "Bu bölge drenaj alanındadır."
   }
  },
  {
@@ -3869,22 +3815,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici intercostalesin alt kısımdaki nodüllerinin efferentleri nereye açılır?",
   "o": [
-   "Truncus jugularise",
    "Cisterna chyliye",
+   "Nodi lymphatici mediastinales anterioresa",
+   "Truncus jugularise",
    "Nodi lymphatici parasternalese",
-   "Doğrudan angulus venosus dextraya",
-   "Nodi lymphatici mediastinales anterioresa"
+   "Doğrudan angulus venosus dextraya"
   ],
   "why": "Alt",
   "kod": "İnterkostal nodüller: **altta cisterna chyli**, üstte sağda dexter / solda thoracicus.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu trunkus baş-boyun lenfini taşır.",
-   "C": "Buraya frenik nodüllerin ön grubu drene olur.",
-   "D": "Bu yol üst taraftaki nodüller için geçerlidir.",
-   "E": "Slaytta bu yol verilmemiştir."
+   "B": "Slaytta bu yol verilmemiştir.",
+   "C": "Bu trunkus baş-boyun lenfini taşır.",
+   "D": "Buraya frenik nodüllerin ön grubu drene olur.",
+   "E": "Bu yol üst taraftaki nodüller için geçerlidir."
   }
  },
  {
@@ -3897,21 +3843,21 @@
   "stem": "Nodi lymphatici intercostales hangi bölgeden lenf alır?",
   "o": [
    "Memenin iç yarısından",
+   "Diaphragmanın üst yüzünden",
    "Göğüs ön duvarından",
-   "Göğüs duvarının arkasından",
    "Akciğerlerden",
-   "Diaphragmanın üst yüzünden"
+   "Göğüs duvarının arkasından"
   ],
   "why": "Göğüs duvarının arka kısmından",
   "kod": "İntercostales: a. intercostalis posterior yanında, **arka** göğüs duvarı.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Memeyi parasternal ve aksiller gruplar drene eder.",
-   "B": "Bu alanı parasternal nodüller drene eder.",
-   "D": "Akciğerleri trakeabronşiyal nodüller drene eder.",
-   "E": "Bu alanı frenik nodüller drene eder."
+   "B": "Bu alanı frenik nodüller drene eder.",
+   "C": "Bu alanı parasternal nodüller drene eder.",
+   "D": "Akciğerleri trakeabronşiyal nodüller drene eder."
   }
  },
  {
@@ -3924,8 +3870,8 @@
   "stem": "Nodi lymphatici phrenici superioresin orta grubu nerede bulunur ve nereye drene olur?",
   "o": [
    "A. thoracica interna boyunca; aksiller apikal gruba",
-   "Karaciğerin üst yüzünde; cisterna chyliye",
    "N. phrenicusun diaphragmaya girdiği yerde; arka mediastinale",
+   "Karaciğerin üst yüzünde; cisterna chyliye",
    "Diaphragma kuruslarının yakınında; parasternal gruba",
    "İnterkostal aralıkların arkasında; truncus jugularise"
   ],
@@ -3933,10 +3879,10 @@
   "kod": "Phrenici superiores: ön → parasternal, **orta (n. phrenicus girişi) → mediastinales posteriores**, arka → kruslar.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bu yerleşim parasternal nodüllere aittir.",
-   "B": "Bu tanım ön gruba daha yakındır.",
+   "C": "Bu tanım ön gruba daha yakındır.",
    "D": "Bu yerleşim arka gruba aittir.",
    "E": "Bu yerleşim interkostal nodüllere aittir."
   }
@@ -3951,21 +3897,21 @@
   "stem": "Nodi lymphatici phrenici superioresin ön grubunun efferentleri nereye drene olur?",
   "o": [
    "Nodi lymphatici mediastinales posteriorese",
-   "Nodi lymphatici parasternalese",
    "Truncus subclaviusa",
-   "Cisterna chyliye",
-   "Nodi lymphatici coeliaciye"
+   "Nodi lymphatici parasternalese",
+   "Nodi lymphatici coeliaciye",
+   "Cisterna chyliye"
   ],
   "why": "Ön grup: Karaciğerin üst yüzünden, diaphragmanın ön",
   "kod": "Frenik ÖN grup → **parasternal**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Buraya orta grup drene olur.",
-   "C": "Bu trunkus üst ekstremite lenfini taşır.",
-   "D": "Buraya interkostal nodüllerin alt kısmı açılır.",
-   "E": "Bu nodüller karın içindedir."
+   "B": "Bu trunkus üst ekstremite lenfini taşır.",
+   "D": "Bu nodüller karın içindedir.",
+   "E": "Buraya interkostal nodüllerin alt kısmı açılır."
   }
  },
  {
@@ -3977,22 +3923,22 @@
   "src": "Komite slaytı",
   "stem": "Göğüs organlarının lenf nodüllerinin efferentleri hangi trunkusu oluşturur?",
   "o": [
-   "Truncus jugularis dexter ve sinister",
    "Truncus intestinalis",
    "Truncus subclavius dexter ve sinister",
-   "Truncus lumbalis",
-   "Truncus bronchomediastinalis"
+   "Truncus bronchomediastinalis",
+   "Truncus jugularis dexter ve sinister",
+   "Truncus lumbalis"
   ],
   "why": "Bu",
   "kod": "Mediastinales ant + post + tracheabronchiales → **bronchomediastinalis**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu trunkus baş-boyun lenfini toplar.",
-   "B": "Bu trunkus karın tek organlarını toplar.",
-   "C": "Bu trunkus üst ekstremiteyi toplar.",
-   "D": "Bu trunkus alt yarının lenfini toplar."
+   "A": "Bu trunkus karın tek organlarını toplar.",
+   "B": "Bu trunkus üst ekstremiteyi toplar.",
+   "D": "Bu trunkus baş-boyun lenfini toplar.",
+   "E": "Bu trunkus alt yarının lenfini toplar."
   }
  },
  {
@@ -4005,20 +3951,20 @@
   "stem": "Nodi lymphatici iliaci communes kaç adettir ve efferentleri nereye gider?",
   "o": [
    "8-10 adettir, efferentleri cisterna chyliye gider",
-   "3-4 adettir, efferentleri preaortik nodüllere gider",
-   "12-20 adettir, efferentleri inguinal nodüllere gider",
    "4-6 adettir, efferentleri nodi lymphatici aortici lateralese gider",
+   "12-20 adettir, efferentleri inguinal nodüllere gider",
+   "3-4 adettir, efferentleri preaortik nodüllere gider",
    "4-6 adettir, efferentleri doğrudan ductus thoracicusa gider"
   ],
   "why": "Nodi lym. iliaci communes: A. iliaca",
   "kod": "İliaci communes: **4-6**, efferent → aortici laterales.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu sayı eksternal iliyak nodüllere aittir.",
-   "B": "Bu sayı epigastrik nodüllerindir.",
    "C": "Bu sayı inguinal nodül grubuna aittir.",
+   "D": "Bu sayı epigastrik nodüllerindir.",
    "E": "Efferentler önce aortik yan nodüllere gider."
   }
  },
@@ -4031,22 +3977,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici iliaci externi aşağıdakilerden hangisinden lenf damarı almaz?",
   "o": [
-   "Testis",
-   "Uyluğun iç bölgesi",
-   "Prostat",
    "Mesane",
-   "Uterus"
+   "Uterus",
+   "Prostat",
+   "Uyluğun iç bölgesi",
+   "Testis"
   ],
   "why": "penis, vagina, clitoris, uterus, prostat ve mesaneden",
   "kod": "İliaci externi: **8-10**; inguinal nodüller + göbek altı karın duvarı + pelvis organları (testis değil).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu bölge de drenaj alanındadır.",
+   "A": "Bu organdan lenf damarı alır.",
+   "B": "Bu organdan da lenf alır.",
    "C": "Bu organ drenaj alanındadır.",
-   "D": "Bu organdan lenf damarı alır.",
-   "E": "Bu organdan da lenf alır."
+   "D": "Bu bölge de drenaj alanındadır."
   }
  },
  {
@@ -4058,22 +4004,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici iliaci internin efferentleri nereye gider?",
   "o": [
-   "Nodi lymphatici epigastricilere",
    "Nodi lymphatici aortici lateralese",
-   "Nodi lymphatici inguinales profundiye",
    "Cisterna chyliye",
-   "Nodi lymphatici iliaci communise"
+   "Nodi lymphatici inguinales profundiye",
+   "Nodi lymphatici iliaci communise",
+   "Nodi lymphatici epigastricilere"
   ],
   "why": "Efferentleri nodi lymphatici iliaci communise",
   "kod": "İliaci interni → **iliaci communes** → aortici laterales.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu nodüller karın ön duvarındadır.",
-   "B": "Buraya iliaci communes efferentleri gider.",
+   "A": "Buraya iliaci communes efferentleri gider.",
+   "B": "Buraya trunkuslar açılır.",
    "C": "Bu grup uylukta yer alır.",
-   "D": "Buraya trunkuslar açılır."
+   "E": "Bu nodüller karın ön duvarındadır."
   }
  },
  {
@@ -4086,10 +4032,10 @@
   "stem": "Nodi lymphatici epigastrici nerede bulunur ve kaç adettir?",
   "o": [
    "A. epigastrica inferior boyunca, 3-4 adet",
-   "Sacrum ön yüzünde, 6-7 adet",
-   "A. thoracica interna boyunca, 2-3 adet",
+   "Mesocolon transversumda, 10-20 adet",
    "A. iliaca communis boyunca, 4-6 adet",
-   "Mesocolon transversumda, 10-20 adet"
+   "A. thoracica interna boyunca, 2-3 adet",
+   "Sacrum ön yüzünde, 6-7 adet"
   ],
   "why": "Nodi lym. epigastrici: A. v.",
   "kod": "Epigastrici: epigastrica inferior alt bölümü, **3-4 adet**.",
@@ -4097,10 +4043,10 @@
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
   "a": "A",
   "x": {
-   "B": "Bu sayı popliteal nodüllere aittir.",
-   "C": "Bu yerleşim parasternal nodüllere aittir.",
-   "D": "Bu tanım iliaci communese uyar.",
-   "E": "Bu sayı ileokolik nodüllerindir."
+   "B": "Bu sayı ileokolik nodüllerindir.",
+   "C": "Bu tanım iliaci communese uyar.",
+   "D": "Bu yerleşim parasternal nodüllere aittir.",
+   "E": "Bu sayı popliteal nodüllere aittir."
   }
  },
  {
@@ -4112,22 +4058,22 @@
   "src": "Komite slaytı",
   "stem": "Sacrumun ön yüzünde a. sacralis media çevresindeki lenf nodülleri nereden lenf alır?",
   "o": [
-   "Uyluğun iç bölgesinden",
    "Karın ön duvarından",
    "Mesaneden ve prostattan",
-   "Rectum ve pelvis arka duvarından",
-   "Böbrek ve böbrek üstü bezinden"
+   "Uyluğun iç bölgesinden",
+   "Böbrek ve böbrek üstü bezinden",
+   "Rectum ve pelvis arka duvarından"
   ],
   "why": "Bunlar rectumdan ve pelvisin arka duvarından",
   "kod": "Sacralis media çevresi: **rectum + pelvis arka duvarı**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Bu bölge eksternal iliyak grubun alanındadır.",
-   "B": "Bu bölgeyi epigastrik nodüller drene eder.",
-   "C": "Bu organları iliyak nodüller drene eder.",
-   "E": "Bu organları lumbal nodüller drene eder."
+   "A": "Bu bölgeyi epigastrik nodüller drene eder.",
+   "B": "Bu organları iliyak nodüller drene eder.",
+   "C": "Bu bölge eksternal iliyak grubun alanındadır.",
+   "D": "Bu organları lumbal nodüller drene eder."
   }
  },
  {
@@ -4139,22 +4085,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici lumbalesin sağ taraftakileri nerede bulunur?",
   "o": [
-   "A. iliaca communis boyunca",
-   "M. psoas majorun lateralinde",
    "V. cava inferiorun çevresinde",
-   "Mesenterium yaprakları arasında",
-   "Aorta abdominalisin solunda"
+   "A. iliaca communis boyunca",
+   "Aorta abdominalisin solunda",
+   "M. psoas majorun lateralinde",
+   "Mesenterium yaprakları arasında"
   ],
   "why": "Sağ tarafında bulunanlar v.",
   "kod": "Lumbales: sağda VCİ çevresi + sağ crus; solda aorta solu + sol crus/psoas.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Burada iliaci communes bulunur.",
-   "B": "Sol zincir psoas üzerinde tanımlanmıştır.",
-   "D": "Burada mezenterik nodüller yer alır.",
-   "E": "Bu yerleşim sol taraftaki nodüllere aittir."
+   "B": "Burada iliaci communes bulunur.",
+   "C": "Bu yerleşim sol taraftaki nodüllere aittir.",
+   "D": "Sol zincir psoas üzerinde tanımlanmıştır.",
+   "E": "Burada mezenterik nodüller yer alır."
   }
  },
  {
@@ -4166,22 +4112,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici lumbales aşağıdakilerden hangisinden lenf almaz?",
   "o": [
-   "Testis",
-   "Dalak",
    "Uterus",
    "Karın arka duvarı",
-   "Böbrek"
+   "Böbrek",
+   "Dalak",
+   "Testis"
   ],
   "why": "Her iki taraftaki lenf nodülleri",
   "kod": "Lumbales: karın arka duvarı + böbrek + sürrenal + gonad + uterus/tuba + iliyak nodüller.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bu organ drenaj alanındadır.",
-   "C": "Bu organdan da lenf alır.",
-   "D": "Bu bölge drenaj alanındadır.",
-   "E": "Bu organdan lenf alır."
+   "A": "Bu organdan da lenf alır.",
+   "B": "Bu bölge drenaj alanındadır.",
+   "C": "Bu organdan lenf alır.",
+   "E": "Bu organ drenaj alanındadır."
   }
  },
  {
@@ -4193,22 +4139,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici preaortici nerede bulunur?",
   "o": [
+   "A. iliaca externanın çevresinde",
    "V. cava inferiorun ön ve yan yüzünde",
    "Aortadan çıkan tek arterlerin başlangıcında",
    "Mesocolon transversumun yaprakları arasında",
-   "Aortanın sağ ve sol yan taraflarında",
-   "A. iliaca externanın çevresinde"
+   "Aortanın sağ ve sol yan taraflarında"
   ],
   "why": "Aortun ön tarafındaki lenf nodülleri (nodi lymphatici preaortici)",
   "kod": "Preaortici: **tek arterlerin** kökünde → truncus intestinalis.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Burada sağ lumbal nodüller yer alır.",
-   "C": "Burada mezokolik nodüller yer alır.",
-   "D": "Burada nodi aortici laterales bulunur.",
-   "E": "Burada eksternal iliyak nodüller bulunur."
+   "A": "Burada eksternal iliyak nodüller bulunur.",
+   "B": "Burada sağ lumbal nodüller yer alır.",
+   "D": "Burada mezokolik nodüller yer alır.",
+   "E": "Burada nodi aortici laterales bulunur."
   }
  },
  {
@@ -4220,22 +4166,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici coeliaci hangi organlardan lenf damarı alır?",
   "o": [
-   "Böbrek ve böbrek üstü bezinden",
    "Colon descendens ve rectumdan",
-   "İnce bağırsakların tamamından",
    "Dalak, karaciğer, pancreas ve mideden",
-   "Mesane ve prostattan"
+   "Böbrek ve böbrek üstü bezinden",
+   "Mesane ve prostattan",
+   "İnce bağırsakların tamamından"
   ],
   "why": "1-Nodi lym. coeliaci: Truncus coeliacus’un başlang",
   "kod": "Coeliaci: dalak + karaciğer + pankreas + mide + duodenum.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu organları lumbal nodüller drene eder.",
-   "B": "Bu alanı inferior mezenterik nodüller toplar.",
-   "C": "Bu alanı mezenterik nodüller toplar.",
-   "E": "Bu organları iliyak nodüller drene eder."
+   "A": "Bu alanı inferior mezenterik nodüller toplar.",
+   "C": "Bu organları lumbal nodüller drene eder.",
+   "D": "Bu organları iliyak nodüller drene eder.",
+   "E": "Bu alanı mezenterik nodüller toplar."
   }
  },
  {
@@ -4247,22 +4193,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici gastrici hangi arterler boyunca dizilir?",
   "o": [
+   "A. hepatica propria",
    "A. gastrica dextra ve sinistra",
-   "A. pancreaticoduodenalis",
-   "A. gastroepiploica dextra ve sinistra",
    "V. lienalis",
-   "A. hepatica propria"
+   "A. gastroepiploica dextra ve sinistra",
+   "A. pancreaticoduodenalis"
   ],
   "why": "2-Nodi lymphatici gastrici: A. gastrica dextra ve sinistra boyunca",
   "kod": "Gastrici: **gastrica dextra + sinistra** boyunca.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu arter pankreatikoduodenal nodüllerle komşudur.",
-   "C": "Bu arterler boyunca gastroomental nodüller dizilir.",
-   "D": "Bu ven boyunca pankreatik nodüller dizilir.",
-   "E": "Bu arter çevresinde hepatik nodüller bulunur."
+   "A": "Bu arter çevresinde hepatik nodüller bulunur.",
+   "C": "Bu ven boyunca pankreatik nodüller dizilir.",
+   "D": "Bu arterler boyunca gastroomental nodüller dizilir.",
+   "E": "Bu arter pankreatikoduodenal nodüllerle komşudur."
   }
  },
  {
@@ -4275,21 +4221,21 @@
   "stem": "Nodi lymphatici gastroomentales nerede bulunur?",
   "o": [
    "Hilum lienalisin çevresinde",
+   "Pylorun ön ve arka yüzünde",
    "Mesocolon transversumun içinde",
    "Omentum majusun yaprakları arasında",
-   "Porta hepatisin içinde",
-   "Pylorun ön ve arka yüzünde"
+   "Porta hepatisin içinde"
   ],
   "why": "3-Nodi lym. gastroomentalis (Epiploica): A. gastro epiploica",
   "kod": "Gastroomentales: gastroepiploik arterler, **omentum majus** yaprakları arası.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Burada dalak nodülleri bulunur.",
-   "B": "Burada mezokolik nodüller bulunur.",
-   "D": "Burada hepatik nodüller yer alır.",
-   "E": "Burada pilorik nodüller yer alır."
+   "B": "Burada pilorik nodüller yer alır.",
+   "C": "Burada mezokolik nodüller bulunur.",
+   "E": "Burada hepatik nodüller yer alır."
   }
  },
  {
@@ -4301,22 +4247,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici pylorici nereden lenf alır?",
   "o": [
-   "Midenin fundusundan",
-   "Dalaktan",
-   "Safra kesesinden",
+   "Pylor ve duodenumdan",
    "Colon transversumdan",
-   "Pylor ve duodenumdan"
+   "Midenin fundusundan",
+   "Safra kesesinden",
+   "Dalaktan"
   ],
   "why": "4-Nodi lym. pylorici: Pylor çevresinde bulunurlar.",
   "kod": "Pylorici: **pylor + duodenum**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu bölgeyi pankreatik nodüller drene eder.",
-   "B": "Dalağı lienal nodüller drene eder.",
-   "C": "Bu organ hepatik nodüllerin alanındadır.",
-   "D": "Bu bölgeyi mezokolik nodüller drene eder."
+   "B": "Bu bölgeyi mezokolik nodüller drene eder.",
+   "C": "Bu bölgeyi pankreatik nodüller drene eder.",
+   "D": "Bu organ hepatik nodüllerin alanındadır.",
+   "E": "Dalağı lienal nodüller drene eder."
   }
  },
  {
@@ -4328,22 +4274,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici lienalesin efferentleri nereye açılır?",
   "o": [
-   "Pancreasın lenf nodüllerine",
-   "Nodi lymphatici pyloricilere",
    "Doğrudan cisterna chyliye",
+   "Nodi lymphatici hepaticilere",
+   "Pancreasın lenf nodüllerine",
    "Nodi lymphatici mesentericilere",
-   "Nodi lymphatici hepaticilere"
+   "Nodi lymphatici pyloricilere"
   ],
   "why": "6-Nodi lym. lienales: Hilum lienaliste bulunurlar.",
   "kod": "Lienales (hilum lienalis) + pancreatici = **pancreaticolienalis**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu nodüller pylor çevresindedir.",
-   "C": "Efferentler önce pankreas nodüllerine gider.",
+   "A": "Efferentler önce pankreas nodüllerine gider.",
+   "B": "Bu nodüller karaciğer çevresindedir.",
    "D": "Bu nodüller mezenteriumdadır.",
-   "E": "Bu nodüller karaciğer çevresindedir."
+   "E": "Bu nodüller pylor çevresindedir."
   }
  },
  {
@@ -4358,19 +4304,19 @@
    "Nodi lymphatici preaorticiye",
    "Nodi lymphatici lienalese",
    "Nodi lymphatici gastricilere",
-   "Nodi lymphatici coeliaciye",
-   "Doğrudan truncus intestinalise"
+   "Doğrudan truncus intestinalise",
+   "Nodi lymphatici coeliaciye"
   ],
   "why": "7-Nodi lym. pancreaticoduodenales: Pancreas başı üzerinde",
   "kod": "Pancreaticoduodenales → **coeliaci**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Buraya mezokolik nodüllerin efferentleri gider.",
    "B": "Dalak nodülleri pankreas nodüllerine açılır.",
    "C": "Bu nodüller mide arterleri boyuncadır.",
-   "E": "Efferentler önce çölyak nodüllere uğrar."
+   "D": "Efferentler önce çölyak nodüllere uğrar."
   }
  },
  {
@@ -4382,22 +4328,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici ileocolici kaç adettir?",
   "o": [
-   "1-3",
+   "10-20",
    "3-4",
-   "100-150",
    "6-7",
-   "10-20"
+   "1-3",
+   "100-150"
   ],
   "why": "2-Nodi lym. ileocolici: A. ileocolica etrafında bulunurlar. 10-20",
   "kod": "İleocolici: a. ileocolica çevresi, **10-20 adet**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu sayı oksipital nodüllerindir.",
    "B": "Bu sayı epigastrik nodüllerindir.",
-   "C": "Bu sayı mezenterik nodüllere aittir.",
-   "D": "Bu sayı popliteal nodüllere aittir."
+   "C": "Bu sayı popliteal nodüllere aittir.",
+   "D": "Bu sayı oksipital nodüllerindir.",
+   "E": "Bu sayı mezenterik nodüllere aittir."
   }
  },
  {
@@ -4409,22 +4355,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi lymphatici mesocolici hangi bölgelerden lenf toplar?",
   "o": [
-   "Rectumun üst, orta ve alt bölümü",
+   "Yalnız colon sigmoideumun son bölümü",
+   "İnce bağırsakların jejunum ve ileumu",
    "Mide, duodenum ve karaciğer",
    "Colon ascendens, transversum ve descendens",
-   "İnce bağırsakların jejunum ve ileumu",
-   "Yalnız colon sigmoideumun son bölümü"
+   "Rectumun üst, orta ve alt bölümü"
   ],
   "why": "3-Nodi lym. mesocolici: Mesocolon transversum içerisinde",
   "kod": "Mesocolici: ascendens + transversum + descendens → **preaortici**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu alanı pararektal ve rektal nodüller toplar.",
-   "B": "Bu organları çölyak grubu drene eder.",
-   "D": "Bu alanı mezenterik nodüller toplar.",
-   "E": "Bu bölgeyi inferior mezenterik grup toplar."
+   "A": "Bu bölgeyi inferior mezenterik grup toplar.",
+   "B": "Bu alanı mezenterik nodüller toplar.",
+   "C": "Bu organları çölyak grubu drene eder.",
+   "E": "Bu alanı pararektal ve rektal nodüller toplar."
   }
  },
  {
@@ -4437,21 +4383,21 @@
   "stem": "Nodi lymphatici mesenterici inferioresin alt grupları arasında hangisi yer almaz?",
   "o": [
    "Hiçbiri",
-   "Nodi lymphatici ileocolici",
    "Nodi lymphatici pararectales",
    "Nodi lymphatici sigmoidei",
-   "Nodi lymphatici rectales superiores"
+   "Nodi lymphatici rectales superiores",
+   "Nodi lymphatici ileocolici"
   ],
   "why": "Nodi lym. sigmoidei, nodi lym.",
   "kod": "İnferior mezenterik: sigmoidei + pararectales + rectales superiores.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "İleokolik nodüller superior mezenterik alandadır.",
-   "C": "Bu grup da alt gruplardandır.",
-   "D": "Bu grup alt gruplardandır.",
-   "E": "Bu grup alt gruplar arasındadır."
+   "B": "Bu grup da alt gruplardandır.",
+   "C": "Bu grup alt gruplardandır.",
+   "D": "Bu grup alt gruplar arasındadır."
   }
  },
  {
@@ -4463,22 +4409,22 @@
   "src": "Komite slaytı",
   "stem": "Alt ekstremitenin yüzeyel lenf damarlarının medial grubu nereye açılır?",
   "o": [
+   "Nodi lymphatici iliaci externiye doğrudan",
    "Nodus tibialis anteriora",
-   "Fossa popliteada nodi popliteales superficialese",
-   "Nodi inguinales profundiye",
    "Kasıkta nodi inguinales superficialese",
-   "Nodi lymphatici iliaci externiye doğrudan"
+   "Nodi inguinales profundiye",
+   "Fossa popliteada nodi popliteales superficialese"
   ],
   "why": "Birincisi ayak sırtının medial tarafından başlayan ve",
   "kod": "Medial grup (saphena magna) → **inguinales superficiales**.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu nodül her zaman bulunmaz ve membrana interossea üzerindedir.",
-   "B": "Buraya lateral grup açılır.",
-   "C": "Yüzeyel medial grup yüzeyel inguinal nodüllere gider.",
-   "E": "Önce inguinal nodüllere uğrar."
+   "A": "Önce inguinal nodüllere uğrar.",
+   "B": "Bu nodül her zaman bulunmaz ve membrana interossea üzerindedir.",
+   "D": "Yüzeyel medial grup yüzeyel inguinal nodüllere gider.",
+   "E": "Buraya lateral grup açılır."
   }
  },
  {
@@ -4492,9 +4438,9 @@
   "o": [
    "Nodi inguinales profundiye",
    "Nodi popliteales superficialese",
-   "Nodus tibialis anteriora",
    "Nodi lymphatici iliaci interniye",
-   "Nodi inguinales superficialese"
+   "Nodi inguinales superficialese",
+   "Nodus tibialis anteriora"
   ],
   "why": "Bacağın arkasında v. saphena parva ile birlikte",
   "kod": "Lateral grup (saphena parva) → **popliteales superficiales**.",
@@ -4503,9 +4449,9 @@
   "a": "B",
   "x": {
    "A": "Bu grup v. femoralisin medialindedir.",
-   "C": "Bu nodül her zaman bulunmaz.",
-   "D": "Bu grup pelvis içindedir.",
-   "E": "Buraya medial grup açılır."
+   "C": "Bu grup pelvis içindedir.",
+   "D": "Buraya medial grup açılır.",
+   "E": "Bu nodül her zaman bulunmaz."
   }
  },
  {
@@ -4517,22 +4463,22 @@
   "src": "Komite slaytı",
   "stem": "Alt ekstremitenin yüzeyel lenf damarları nerede bulunur?",
   "o": [
-   "Fascia subcutaneada",
-   "Membrana interossea üzerinde",
    "Canalis adductorius içinde",
-   "Fossa popliteanın yağ dokusu içinde",
-   "Derin fascianın altında"
+   "Derin fascianın altında",
+   "Membrana interossea üzerinde",
+   "Fascia subcutaneada",
+   "Fossa popliteanın yağ dokusu içinde"
   ],
   "why": "Yüzeyel lenf damarları: Fascia",
   "kod": "Alt ekstremite yüzeyel lenf: **fascia subcutanea**, 2 alt grup.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Burada nodus tibialis anterior bulunur.",
-   "C": "Burada v. femoralis uzanır.",
-   "D": "Burada popliteal nodüller yer alır.",
-   "E": "Burada derin lenf damarları seyreder."
+   "A": "Burada v. femoralis uzanır.",
+   "B": "Burada derin lenf damarları seyreder.",
+   "C": "Burada nodus tibialis anterior bulunur.",
+   "E": "Burada popliteal nodüller yer alır."
   }
  },
  {
@@ -4545,21 +4491,21 @@
   "stem": "Nodus tibialis anterior nerede bulunur?",
   "o": [
    "Hiatus saphenusta",
-   "Trigonum femoralede",
+   "Membrana interosseada",
    "Canalis adductoriusta",
-   "Fossa poplitea içinde",
-   "Membrana interosseada"
+   "Trigonum femoralede",
+   "Fossa poplitea içinde"
   ],
   "why": "Nodus tibialis anterior: Her zaman",
   "kod": "Tibialis anterior: her zaman yok, **membrana interossea** üzeri.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Buradan v. saphena magna geçer.",
-   "B": "Burada inguinal nodüller yer alır.",
    "C": "Burada v. femoralis seyreder.",
-   "D": "Burada popliteal nodüller bulunur."
+   "D": "Burada inguinal nodüller yer alır.",
+   "E": "Burada popliteal nodüller bulunur."
   }
  },
  {
@@ -4571,22 +4517,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi inguinales superficiales kaç adettir ve nerede bulunur?",
   "o": [
-   "1-3 adet; v. femoralisin medialinde",
-   "12-20 adet; canalis femoralisin içinde",
    "8-12 adet; lig. inguinalenin hemen altında",
    "6-7 adet; fossa popliteanın içinde",
-   "4-6 adet; a. iliaca communis boyunca"
+   "4-6 adet; a. iliaca communis boyunca",
+   "12-20 adet; canalis femoralisin içinde",
+   "1-3 adet; v. femoralisin medialinde"
   ],
   "why": "Yüzeyelde bulunanlar (nodi",
   "kod": "İnguinales superficiales: **8-12**, lig. inguinale altı, saphena magna sonu.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu tanım derin inguinal nodüllere aittir.",
-   "B": "Bu sayı inguinal grubun toplamıdır.",
-   "D": "Bu tanım popliteal nodüllere aittir.",
-   "E": "Bu tanım iliaci communese aittir."
+   "B": "Bu tanım popliteal nodüllere aittir.",
+   "C": "Bu tanım iliaci communese aittir.",
+   "D": "Bu sayı inguinal grubun toplamıdır.",
+   "E": "Bu tanım derin inguinal nodüllere aittir."
   }
  },
  {
@@ -4598,22 +4544,22 @@
   "src": "Komite slaytı",
   "stem": "Nodi inguinales profundi nerede bulunur?",
   "o": [
-   "Fossa poplitea içinde",
-   "V. femoralisin medial tarafında",
    "Membrana interossea üzerinde",
+   "Fossa poplitea içinde",
+   "A. iliaca externa çevresinde",
    "V. saphena magnanın son kısmına yakın",
-   "A. iliaca externa çevresinde"
+   "V. femoralisin medial tarafında"
   ],
   "why": "Derinde bulunanlar",
   "kod": "İnguinales profundi: **v. femoralis medialinde**, 1-3 adet.",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Burada popliteal nodüller yer alır.",
-   "C": "Burada nodus tibialis anterior yer alır.",
-   "D": "Burada yüzeyel inguinal nodüller bulunur.",
-   "E": "Burada eksternal iliyak nodüller bulunur."
+   "A": "Burada nodus tibialis anterior yer alır.",
+   "B": "Burada popliteal nodüller yer alır.",
+   "C": "Burada eksternal iliyak nodüller bulunur.",
+   "D": "Burada yüzeyel inguinal nodüller bulunur."
   }
  },
  {
@@ -4625,22 +4571,22 @@
   "src": "Komite slaytı",
   "stem": "Testisin lenf sıvısı aşağıdakilerden hangisine dökülür?",
   "o": [
-   "Nodi aortici laterales",
    "Nodi inguinales superficiales",
-   "Nodi iliaci interni",
+   "Nodi iliaci externi",
+   "Nodi aortici laterales",
    "Nodi inguinales profundi",
-   "Nodi iliaci externi"
+   "Nodi iliaci interni"
   ],
   "why": "testislerden,",
   "kod": "Testis lenfi → **lumbal/aortici laterales** (TUS 2014 sonbahar).",
   "bolum": "Bölgesel lenf nodülleri",
   "akilda": "Baş-boyun nodülleri|Oksipital, mastoid, parotid, fasyal, submandibular, submental · Çoğunun efferenti derin lateral servikal gruba",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu grup lig. inguinale altında, saphena magna sonuna yakın bulunur.",
-   "C": "Bu grup a. iliaca internanın beslediği organlardan lenf alır.",
+   "A": "Bu grup lig. inguinale altında, saphena magna sonuna yakın bulunur.",
+   "B": "Bu grup penis, vagina, prostat ve mesaneden lenf alır.",
    "D": "Bu grup v. femoralisin medial tarafındadır.",
-   "E": "Bu grup penis, vagina, prostat ve mesaneden lenf alır."
+   "E": "Bu grup a. iliaca internanın beslediği organlardan lenf alır."
   }
  }
 ]

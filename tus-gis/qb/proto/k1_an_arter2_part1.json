@@ -2190,54 +2190,27 @@
   "sec": "full",
   "deck": "k1_an_arter2",
   "p": 19,
-  "hl": "a-A.pericardiophyrenica: Pericardın iki yanında / n.phyrenicus ile birlikte",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. pericardiacophrenica hangi sinirle birlikte seyreder?",
-  "o": [
-   "N. intercostalis",
-   "N. phrenicus",
-   "N. vagus",
-   "N. axillaris",
-   "N. laryngeus recurrens"
-  ],
-  "why": "a-A.pericardiophyrenica: Pericardın iki yanında / n.phyrenicus ile birlikte",
-  "kod": "Pericardiacophrenica: **n. phrenicus** ile.",
-  "bolum": "A. subclavia ve dalları (ek)",
-  "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "B",
-  "x": {
-   "A": "Bu sinirler kaburga oluğunda uzanır.",
-   "C": "Vagus arcus ve özofagus boyunca iner.",
-   "D": "Bu sinir humerus boynunu dolanır.",
-   "E": "Bu dal larynx'e çıkar."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter2",
-  "p": 19,
   "hl": "c-Rr.thymici: Thymus artıklarını besler",
   "tag": "slayt",
   "src": "Komite slaytı",
   "stem": "Rr. thymici hangi yapıyı besler?",
   "o": [
+   "Memeyi",
    "Thymusu",
-   "Özofagusu",
    "Perikardı",
-   "Diyaframı",
-   "Memeyi"
+   "Özofagusu",
+   "Diyaframı"
   ],
   "why": "c-Rr.thymici: Thymus artıklarını besler",
   "kod": "Rr. thymici → **timus artıkları**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Özofagusu rr. oesophageales besler.",
+   "A": "Memeyi perforan ve lateral torasik dallar besler.",
    "C": "Perikardı pericardiacophrenica besler.",
-   "D": "Diyaframı musculophrenica ve frenik dallar besler.",
-   "E": "Memeyi perforan ve lateral torasik dallar besler."
+   "D": "Özofagusu rr. oesophageales besler.",
+   "E": "Diyaframı musculophrenica ve frenik dallar besler."
   }
  },
  {
@@ -2249,22 +2222,22 @@
   "src": "Komite slaytı",
   "stem": "A. axillaris'in birinci bölümünden kaç arter çıkar?",
   "o": [
+   "Bir arter",
    "Hiç dal çıkmaz",
    "İki arter",
-   "Bir arter",
-   "Dört arter",
-   "Üç arter"
+   "Üç arter",
+   "Dört arter"
   ],
   "why": "Bu bölümden 1 tane arter (a. thoracicae superior) çıkar",
   "kod": "1. bölüm: **1 dal** (thoracica superior).",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Birinci bölümden bir dal çıkar.",
-   "B": "İki arter ikinci bölümden çıkar.",
-   "D": "Slaytta böyle bir sayı verilmez.",
-   "E": "Üç arter üçüncü bölümden çıkar."
+   "B": "Birinci bölümden bir dal çıkar.",
+   "C": "İki arter ikinci bölümden çıkar.",
+   "D": "Üç arter üçüncü bölümden çıkar.",
+   "E": "Slaytta böyle bir sayı verilmez."
   }
  },
  {
@@ -2276,22 +2249,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracica superior hangi yapıları besler?",
   "o": [
-   "Humerus boynunu çevreleyen kasları",
-   "Pericardium ve diyaframı",
-   "Memeyi ve aksiller lenf düğümlerini",
    "Scapula arka yüzünü",
-   "M. pectoralis minor ve m. serratus anterior"
+   "Memeyi ve aksiller lenf düğümlerini",
+   "M. pectoralis minor ve m. serratus anterior",
+   "Humerus boynunu çevreleyen kasları",
+   "Pericardium ve diyaframı"
   ],
   "why": "M. pectoralis minor’u, ilk iki interksotal / aralıktaki kasları",
   "kod": "Thoracica superior: pektoralis minor + ilk 2 aralık + **serratus anterior**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bunları sirkumfleks dallar besler.",
-   "B": "Bunları pericardiacophrenica besler.",
-   "C": "Bunları a. thoracica lateralis besler.",
-   "D": "Burayı subskapular dallar besler."
+   "A": "Burayı subskapular dallar besler.",
+   "B": "Bunları a. thoracica lateralis besler.",
+   "D": "Bunları sirkumfleks dallar besler.",
+   "E": "Bunları pericardiacophrenica besler."
   }
  },
  {
@@ -2306,19 +2279,19 @@
    "Kasın ön yüzeyinde",
    "Kasın altında",
    "Kasın üst kısmında",
-   "Kasın arkasında",
-   "Kasın dış kenarı ile 1. kaburga arasında"
+   "Kasın dış kenarı ile 1. kaburga arasında",
+   "Kasın arkasında"
   ],
   "why": "2. bölüm: M. pectoralis minor’un arkasında kalan bölüm olup",
   "kod": "2. bölüm: **pektoralis minor arkası**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Slaytta arka konum verilir.",
    "B": "Burası üçüncü bölüm olarak tanımlanır.",
    "C": "Burası birinci bölüm olarak tanımlanır.",
-   "E": "Bu ölçüt a. subclavia içindir."
+   "D": "Bu ölçüt a. subclavia içindir."
   }
  },
  {
@@ -2330,22 +2303,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracoacromialis'in dallarından biri hangisidir?",
   "o": [
-   "Rr. perforantes",
-   "A. thoracodorsalis",
-   "Rr. mammarii laterales",
    "A. circumflexa scapulae",
-   "Rr. pectorales"
+   "Rr. perforantes",
+   "Rr. mammarii laterales",
+   "Rr. pectorales",
+   "A. thoracodorsalis"
   ],
   "why": "rr. pectorales",
   "kod": "Thoracoacromialis: **pektoral**, akromiyal, klaviküler, deltoid dallar.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bu dallar thoracica interna'dandır.",
-   "B": "Bu dal da subscapularis'tendir.",
+   "A": "Bu dal subscapularis'tendir.",
+   "B": "Bu dallar thoracica interna'dandır.",
    "C": "Bu dallar thoracica lateralis'tendir.",
-   "D": "Bu dal subscapularis'tendir."
+   "E": "Bu dal da subscapularis'tendir."
   }
  },
  {
@@ -2357,22 +2330,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracoacromialis'in akromiyal dalının oluşturduğu ağ hangisidir?",
   "o": [
-   "Arcus palmaris superficialis",
-   "Arcus palmaris profundus",
-   "Rete acromiale",
    "Rete articulare cubiti",
-   "Circulus arteriosus labiorum"
+   "Arcus palmaris profundus",
+   "Arcus palmaris superficialis",
+   "Circulus arteriosus labiorum",
+   "Rete acromiale"
   ],
   "why": "rete acromiale",
   "kod": "Akromiyal dal → **rete acromiale**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu kavis el ayasındadır.",
+   "A": "Slaytta bu ağ verilmez.",
    "B": "Bu kavis derin el ayasındadır.",
-   "D": "Slaytta bu ağ verilmez.",
-   "E": "Bu halka dudaklardadır."
+   "C": "Bu kavis el ayasındadır.",
+   "D": "Bu halka dudaklardadır."
   }
  },
  {
@@ -2384,49 +2357,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracica lateralis nereye kadar iner?",
   "o": [
+   "Clavicula'ya kadar",
    "Crista iliaca'ya kadar",
    "6. kaburgaya kadar",
-   "Fossa cubiti'ye kadar",
-   "Clavicula'ya kadar",
-   "12. kaburgaya kadar"
+   "12. kaburgaya kadar",
+   "Fossa cubiti'ye kadar"
   ],
   "why": "M. serratus anterior’a dayalı olarak 6. / kaburgaya kadar iner",
   "kod": "Thoracica lateralis: **6. kaburgaya** kadar.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Slaytta böyle bir seviye yoktur.",
-   "C": "Burası brachialis'in sonlandığı yerdir.",
-   "D": "Arter aşağı doğru iner.",
-   "E": "Bu seviye subkostal arterle ilgilidir."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter2",
-  "p": 30,
-  "hl": "a- a. subscapularis",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. axillaris'in üçüncü bölümünden çıkan arterlerden biri hangisidir?",
-  "o": [
-   "A. subscapularis",
-   "A. thoracica superior",
-   "A. thoracica lateralis",
-   "A. thoracoacromialis",
-   "A. profunda brachii"
-  ],
-  "why": "a- a. subscapularis",
-  "kod": "3. bölüm: subscapularis + **sirkumfleks humeral** dallar.",
-  "bolum": "A. subclavia ve dalları (ek)",
-  "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "A",
-  "x": {
-   "B": "Bu dal birinci bölümdendir.",
-   "C": "Lateral torasik dal ikinci bölümden çıkar.",
-   "D": "Bu dal ikinci bölümdendir.",
-   "E": "Bu dal brachialis'tendir."
+   "A": "Arter aşağı doğru iner.",
+   "B": "Slaytta böyle bir seviye yoktur.",
+   "D": "Bu seviye subkostal arterle ilgilidir.",
+   "E": "Burası brachialis'in sonlandığı yerdir."
   }
  },
  {
@@ -2439,21 +2385,21 @@
   "stem": "A. subscapularis kaç santimetre seyrettikten sonra dallarına ayrılır?",
   "o": [
    "2 cm",
-   "25 cm",
-   "1 cm",
+   "4-5 cm",
    "10-12 cm",
-   "4-5 cm"
+   "1 cm",
+   "25 cm"
   ],
   "why": "Aşağıya doğru 4-5cm seyrederek dallarına ayrılır",
   "kod": "Subscapularis: **4-5 cm** sonra dallanır.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Bu değer thoracica interna çıkış yeri içindir.",
-   "B": "Bu değer a. brachialis uzunluğudur.",
-   "C": "Bu değer a. ulnaris başlangıcı içindir.",
-   "D": "Slaytta bu ölçü verilmez."
+   "C": "Slaytta bu ölçü verilmez.",
+   "D": "Bu değer a. ulnaris başlangıcı içindir.",
+   "E": "Bu değer a. brachialis uzunluğudur."
   }
  },
  {
@@ -2465,22 +2411,22 @@
   "src": "Komite slaytı",
   "stem": "A. axillaris'in en kalın dalı hangisidir?",
   "o": [
-   "A. thoracoacromialis",
    "A. subscapularis",
+   "A. thoracoacromialis",
+   "A. circumflexa anterior humeri",
    "A. thoracica lateralis",
-   "A. thoracica superior",
-   "A. circumflexa anterior humeri"
+   "A. thoracica superior"
   ],
   "why": "A. subscapularis: A. axillaris’in en kalın dalıdır",
   "kod": "Axillaris'in en kalını: **a. subscapularis**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu dal kısa seyreder.",
-   "C": "Bu dal daha incedir.",
-   "D": "Bu dal bazen hiç bulunmaz.",
-   "E": "Bu dal humerus boynunu dolanır."
+   "B": "Bu dal kısa seyreder.",
+   "C": "Bu dal humerus boynunu dolanır.",
+   "D": "Bu dal daha incedir.",
+   "E": "Bu dal bazen hiç bulunmaz."
   }
  },
  {
@@ -2495,19 +2441,19 @@
    "N. medianus ile fossa cubiti'den",
    "N. ulnaris ile epikondil arkasından",
    "N. radialis ile sulcus nervi radialis'ten",
-   "N. axillaris ile humerotricipital aralıktan",
-   "N. phrenicus ile perikard yanından"
+   "N. phrenicus ile perikard yanından",
+   "N. axillaris ile humerotricipital aralıktan"
   ],
   "why": "A. circumflexa posterior humeri: N. axillaris ile / birlikte humerotricipital aralıktan",
   "kod": "Circumflexa post.: **n. axillaris**, spatium axillare laterale.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Slaytta böyle bir geçiş verilmez.",
    "B": "Burada kollateral ulnar dal geçer.",
    "C": "Burada a. profunda brachii seyreder.",
-   "E": "Burada pericardiacophrenica gider."
+   "D": "Burada pericardiacophrenica gider."
   }
  },
  {
@@ -2519,22 +2465,22 @@
   "src": "Komite slaytı",
   "stem": "A. brachialis humerusa göre nasıl seyreder?",
   "o": [
-   "Baştan sona arka tarafında",
-   "Önce önünde, sonra arkasında",
-   "Önce iç tarafında, sonra önünde",
    "Baştan sona dış tarafında",
-   "Kemiğin içinde kanal boyunca"
+   "Önce iç tarafında, sonra önünde",
+   "Baştan sona arka tarafında",
+   "Kemiğin içinde kanal boyunca",
+   "Önce önünde, sonra arkasında"
   ],
   "why": "Bütün seyri boyunca önce humerus’un iç / tarafında sonra önündedir",
   "kod": "Brachialis: humerusun **içi → önü**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Arkada a. profunda brachii seyreder.",
-   "B": "Slayttaki sıra bunun tersidir.",
-   "D": "Slayt iç tarafı belirtir.",
-   "E": "Arter kemik içinde seyretmez."
+   "A": "Slayt iç tarafı belirtir.",
+   "C": "Arkada a. profunda brachii seyreder.",
+   "D": "Arter kemik içinde seyretmez.",
+   "E": "Slayttaki sıra bunun tersidir."
   }
  },
  {
@@ -2546,21 +2492,21 @@
   "src": "Komite slaytı",
   "stem": "A. brachialis'in koldaki seyri hangi çizgiyle gösterilir?",
   "o": [
-   "Clavicula ortasını fossa cubiti ortasına birleştiren çizgi",
    "Processus mastoideus ile sternum arası çizgi",
    "Angulus sterni ile xiphoid arası çizgi",
    "Fossa cubiti ortasını processus styloideus radii'ye birleştiren çizgi",
+   "Clavicula ortasını fossa cubiti ortasına birleştiren çizgi",
    "Acromion ile epicondylus lateralis arası çizgi"
   ],
   "why": "claviculanın / ortasını fossa cubitinin ortasına bileştiren / çizgi",
   "kod": "Brachialis hattı: **klavikula ortası → fossa cubiti ortası**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu hat SCM yönüdür.",
-   "C": "Bu çizgi göğüs duvarı ölçüsüdür.",
-   "D": "Bu çizgi a. radialis içindir.",
+   "A": "Bu hat SCM yönüdür.",
+   "B": "Bu çizgi göğüs duvarı ölçüsüdür.",
+   "C": "Bu çizgi a. radialis içindir.",
    "E": "Slaytta bu çizgi verilmez."
   }
  },
@@ -2573,11 +2519,11 @@
   "src": "Komite slaytı",
   "stem": "A. profunda brachii hangi oluk içinde hangi sinirle seyreder?",
   "o": [
-   "Epicondylus medialis arkasında n. ulnaris ile",
+   "Sulcus costae'de n. intercostalis ile",
    "Humerotricipital aralıkta n. axillaris ile",
    "Sulcus nervi radialis'te n. radialis ile",
-   "Canalis caroticus'ta sempatik lifle",
-   "Sulcus costae'de n. intercostalis ile"
+   "Epicondylus medialis arkasında n. ulnaris ile",
+   "Canalis caroticus'ta sempatik lifle"
   ],
   "why": "Sulcus nervi radialiste n. radialis ile / birlikte seyreder",
   "kod": "Profunda brachii: **sulcus n. radialis**.",
@@ -2585,10 +2531,10 @@
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
   "a": "C",
   "x": {
-   "A": "Burada kollateral ulnar dal geçer.",
+   "A": "Burada interkostal damarlar gider.",
    "B": "Burada arka sirkumfleks dal geçer.",
-   "D": "Burada ICA seyreder.",
-   "E": "Burada interkostal damarlar gider."
+   "D": "Burada kollateral ulnar dal geçer.",
+   "E": "Burada ICA seyreder."
   }
  },
  {
@@ -2601,10 +2547,10 @@
   "stem": "A. brachialis'in uç dallarından hangisi daha kalındır?",
   "o": [
    "A. ulnaris",
-   "A. collateralis ulnaris inferior",
-   "A. radialis",
    "A. interossea communis",
-   "A. profunda brachii"
+   "A. profunda brachii",
+   "A. radialis",
+   "A. collateralis ulnaris inferior"
   ],
   "why": "A. ulnaris: A. brachialis’in iki uç / dalından daha kalın olanıdır",
   "kod": "Uç dallar: **ulnaris kalın**, radialis ince.",
@@ -2612,10 +2558,10 @@
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
   "a": "A",
   "x": {
-   "B": "Bu da uç dal değildir.",
-   "C": "Radialis daha incedir.",
-   "D": "Slaytta uç dal olarak verilmez.",
-   "E": "Bu dal uç dal değildir."
+   "B": "Slaytta uç dal olarak verilmez.",
+   "C": "Bu dal uç dal değildir.",
+   "D": "Radialis daha incedir.",
+   "E": "Bu da uç dal değildir."
   }
  },
  {
@@ -2627,22 +2573,22 @@
   "src": "Komite slaytı",
   "stem": "A. radialis el sırtında hangi çukura gelir?",
   "o": [
-   "Fossa cubiti'ye",
-   "Fossa supraclavicularis'e",
    "Fossa axillaris'e",
+   "Fossa supraclavicularis'e",
    "Fovea radialis'e",
-   "Fossa retromandibularis'e"
+   "Fossa retromandibularis'e",
+   "Fossa cubiti'ye"
   ],
   "why": "A. radialis radius’un alt ucunu dış taraftan / dolanarak el sırtında fovea radialis’e",
   "kod": "Radialis: radius alt ucunu dolanıp **fovea radialis**.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Burası brachialis'in bölünme yeridir.",
+   "A": "Burada a. axillaris seyreder.",
    "B": "Burada subklavianın 3. bölümü bulunur.",
-   "C": "Burada a. axillaris seyreder.",
-   "E": "Burası ECA bölünme yeridir."
+   "D": "Burası ECA bölünme yeridir.",
+   "E": "Burası brachialis'in bölünme yeridir."
   }
  },
  {
@@ -2654,22 +2600,22 @@
   "src": "Komite slaytı",
   "stem": "A. radialis'ten el bileğinde nabız alınmasının nedeni nedir?",
   "o": [
+   "Doğrudan radius üzerinde yer alması",
    "Arcus palmaris profundus'u oluşturması",
    "Derin kas kirişlerinin altında olması",
-   "El bileğinin en kalın arteri olması",
    "N. radialis ile birlikte seyretmesi",
-   "Doğrudan radius üzerinde yer alması"
+   "El bileğinin en kalın arteri olması"
   ],
   "why": "a. radialis / parmakla / kemik / arasına / sıkıştırıldığında nabız alınır",
   "kod": "Bilekte radialis **kemik üstünde** → nabız.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu özellik nabızla ilgili değildir.",
-   "B": "Derin seyirde nabız alınmaz.",
-   "C": "Slaytta radialis ince olan daldır.",
-   "D": "Bu birliktelik profunda brachii içindir."
+   "B": "Bu özellik nabızla ilgili değildir.",
+   "C": "Derin seyirde nabız alınmaz.",
+   "D": "Bu birliktelik profunda brachii içindir.",
+   "E": "Slaytta radialis ince olan daldır."
   }
  },
  {
@@ -2682,21 +2628,21 @@
   "stem": "Arcus palmaris superficialis'ten kaç adet a. digitalis palmaris communis çıkar?",
   "o": [
    "5 adet",
-   "3 adet",
    "4 adet",
-   "9 adet",
-   "2 adet"
+   "2 adet",
+   "3 adet",
+   "9 adet"
   ],
   "why": "Bu arkustan 3 adet a. digitalis palmaris / communis çıkar",
   "kod": "Yüzeyel kavis → **3** ortak palmar dijital dal.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Slaytta bu sayı verilmez.",
-   "C": "Bu sayı aa. lumbales çiftleriyle karışır.",
-   "D": "Bu sayı interkostal çiftlerdir.",
-   "E": "Slayt üç dal belirtir."
+   "B": "Bu sayı aa. lumbales çiftleriyle karışır.",
+   "C": "Slayt üç dal belirtir.",
+   "E": "Bu sayı interkostal çiftlerdir."
   }
  },
  {
@@ -2708,9 +2654,9 @@
   "src": "Komite slaytı",
   "stem": "Küçük parmağın ulnar tarafındaki arter hangisinin dalıdır?",
   "o": [
-   "A. interossea anterior'un",
    "A. brachialis'in",
    "A. radialis'in",
+   "A. interossea anterior'un",
    "A. profunda brachii'nin",
    "A. ulnaris'in"
   ],
@@ -2720,9 +2666,9 @@
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
   "a": "E",
   "x": {
-   "A": "Slaytta bu dal verilmez.",
-   "B": "Bu arter kolda sonlanır.",
-   "C": "Radialisten başparmak dalları çıkar.",
+   "A": "Bu arter kolda sonlanır.",
+   "B": "Radialisten başparmak dalları çıkar.",
+   "C": "Slaytta bu dal verilmez.",
    "D": "Bu dal dirseğe kadar uzanır."
   }
  },
@@ -2735,22 +2681,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus palmaris profundus hangi arterin son bölümüdür?",
   "o": [
-   "A. profunda brachii'nin",
    "A. ulnaris'in",
-   "A. brachialis'in",
    "A. radialis'in",
-   "A. interossea communis'in"
+   "A. interossea communis'in",
+   "A. profunda brachii'nin",
+   "A. brachialis'in"
   ],
   "why": "Arcus palmaris profundus: A. / radialisin kavis şeklindeki son / bölümüdür",
   "kod": "Derin kavis = **radialis**'in son bölümü.",
   "bolum": "A. subclavia ve dalları (ek)",
   "akilda": "Subclavia 4 dal|Vertebralis (ilk, en kalın) · Truncus thyrocervicalis · A. thoracica interna · Truncus costocervicalis",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Bu dal dirsek ekleminde biter.",
-   "B": "Ulnaris yüzeyel kavsi oluşturur.",
-   "C": "Bu arter fossa cubiti'de sonlanır.",
-   "E": "Slaytta bu arter verilmez."
+   "A": "Ulnaris yüzeyel kavsi oluşturur.",
+   "C": "Slaytta bu arter verilmez.",
+   "D": "Bu dal dirsek ekleminde biter.",
+   "E": "Bu arter fossa cubiti'de sonlanır."
   }
  },
  {
@@ -2762,22 +2708,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica'nın visseral dallarından biri hangisidir?",
   "o": [
-   "Rr. bronchiales",
-   "Aa. lumbales",
+   "A. subcostalis",
    "A. phrenica superior",
    "Aa. intercostales posteriores",
-   "A. subcostalis"
+   "Aa. lumbales",
+   "Rr. bronchiales"
   ],
   "why": "Bunlar / akciğerlerin besleyici arterleridir",
   "kod": "Thoracica visseral: bronşial, özofageal, **perikardiyal, mediastinal**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dallar aorta abdominalis'in parietal dallarıdır.",
-   "C": "Bu dal parietal dal olarak verilir.",
-   "D": "Bu dallar parietal gruptandır.",
-   "E": "Bu dal da parietal gruptandır."
+   "A": "Bu dal da parietal gruptandır.",
+   "B": "Bu dal parietal dal olarak verilir.",
+   "C": "Bu dallar parietal gruptandır.",
+   "D": "Bu dallar aorta abdominalis'in parietal dallarıdır."
   }
  },
  {
@@ -2789,22 +2735,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica hangi yapıların beslenmesini sağlar?",
   "o": [
-   "Yalnız sağ ve sol akciğer",
    "Karın organları ve karın duvarı",
-   "Kalp dışı göğüs organları ve göğüs duvarı",
    "Kalp dahil göğüs organları ve göğüs duvarı",
-   "Yalnız göğüs duvarının kas ve derisi"
+   "Yalnız göğüs duvarının kas ve derisi",
+   "Kalp dışı göğüs organları ve göğüs duvarı",
+   "Yalnız sağ ve sol akciğer"
   ],
   "why": "Göğüs içerisindeki organların / (kalp hariç) ve göğüs duvarının",
   "kod": "Thoracica: göğüs organları (**kalp hariç**) + duvar.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Özofagus ve perikarda da dal verir.",
-   "B": "Bunları aorta abdominalis besler.",
-   "D": "Kalbi koroner arterler besler.",
-   "E": "Visseral dallar organlara da gider."
+   "A": "Bunları aorta abdominalis besler.",
+   "B": "Kalbi koroner arterler besler.",
+   "C": "Visseral dallar organlara da gider.",
+   "E": "Özofagus ve perikarda da dal verir."
   }
  },
  {
@@ -2816,9 +2762,9 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica'nın ön tarafında hangi yapılar bulunur?",
   "o": [
-   "Sol akciğer ve sol plevra",
    "Oesophagus ve sol radix pulmonis",
    "Trachea ve truncus brachiocephalicus",
+   "Sol akciğer ve sol plevra",
    "Columna vertebralis ve v. hemiazygos",
    "Ductus thoracicus ve v. azygos"
   ],
@@ -2826,10 +2772,10 @@
   "kod": "Thoracica önü: özofagus, diyafram, **sol akciğer kökü**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bunlar sol taraftadır.",
-   "C": "Bunlar arcus düzeyindedir.",
+   "B": "Bunlar arcus düzeyindedir.",
+   "C": "Bunlar sol taraftadır.",
    "D": "Bunlar arka komşuluktur.",
    "E": "Bunlar sağ taraftadır."
   }
@@ -2845,19 +2791,19 @@
   "o": [
    "V. brachiocephalica sinistra",
    "V. pulmonalis sinistra",
-   "V. azygos",
    "V. hemiazygos",
+   "V. azygos",
    "V. cava inferior"
   ],
   "why": "arka tarafında columna / vertebralis ve / v.hemiazygos",
   "kod": "Thoracica arkası: omurga + **v. hemiazygos**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Bu ven üst mediastinumdadır.",
    "B": "Bu ven akciğer kökündedir.",
-   "C": "Azygos sağ tarafta yer alır.",
+   "D": "Azygos sağ tarafta yer alır.",
    "E": "Bu ven diyaframın sağındadır."
   }
  },
@@ -2870,11 +2816,11 @@
   "src": "Komite slaytı",
   "stem": "Sol bronşiyal arterler nereden çıkar?",
   "o": [
-   "Truncus costocervicalis'ten",
-   "Doğrudan pars thoracica aortae'den",
    "A. thoracica interna'dan",
+   "Doğrudan pars thoracica aortae'den",
+   "Truncus coeliacus'tan",
    "3. sağ a. intercostalis posterior'dan",
-   "Truncus coeliacus'tan"
+   "Truncus costocervicalis'ten"
   ],
   "why": "Sol bronşial arter direkt pars / thoracica aortae’den çıkarken",
   "kod": "Sol bronşiyal: **doğrudan aortadan**; sağ: 3. interkostalden.",
@@ -2882,10 +2828,10 @@
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
   "a": "B",
   "x": {
-   "A": "Bu gövde boyun kökündedir.",
-   "C": "Bu dal göğüs ön duvarındadır.",
+   "A": "Bu dal göğüs ön duvarındadır.",
+   "C": "Bu gövde karın bölgesindedir.",
    "D": "Bu çıkış sağ bronşiyal arter içindir.",
-   "E": "Bu gövde karın bölgesindedir."
+   "E": "Bu gövde boyun kökündedir."
   }
  },
  {
@@ -2897,22 +2843,22 @@
   "src": "Komite slaytı",
   "stem": "Rr. oesophageales'in sayısı ve çıkış yeri hangisidir?",
   "o": [
-   "Aortanın arka yüzünden çıkan 9 çift dal",
-   "Aortanın yan yüzünden çıkan 2 çift dal",
-   "Aortanın ön yüzünden çıkan 4-5 ince dal",
+   "Aortanın alt ucundan çıkan tek dal",
    "Aortanın ön yüzünden çıkan 3 büyük dal",
-   "Aortanın alt ucundan çıkan tek dal"
+   "Aortanın arka yüzünden çıkan 9 çift dal",
+   "Aortanın ön yüzünden çıkan 4-5 ince dal",
+   "Aortanın yan yüzünden çıkan 2 çift dal"
   ],
   "why": "2-Rr. oesophageales: Aortun ön / yüzünden ayrılan 4-5 adet ince dal",
   "kod": "Özofageal dallar: **4-5**, ön yüzden.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu tanım interkostal dallara aittir.",
-   "B": "Bu tanım bronşiyal dallarla karışır.",
-   "D": "Bu tanım visseral tek dallarla karışır.",
-   "E": "Bu tanım a. phrenica superior içindir."
+   "A": "Bu tanım a. phrenica superior içindir.",
+   "B": "Bu tanım visseral tek dallarla karışır.",
+   "C": "Bu tanım interkostal dallara aittir.",
+   "E": "Bu tanım bronşiyal dallarla karışır."
   }
  },
  {
@@ -2924,22 +2870,22 @@
   "src": "Komite slaytı",
   "stem": "Sağ ve sol arka interkostal arterler arasındaki fark nedir?",
   "o": [
-   "Sol taraftakiler daha uzundur",
-   "Sağdakiler membran delmez",
-   "Soldakiler 12 çifttir",
    "İkisi de eşit uzunluktadır",
-   "Sağ taraftakiler daha uzundur"
+   "Sağ taraftakiler daha uzundur",
+   "Sağdakiler membran delmez",
+   "Sol taraftakiler daha uzundur",
+   "Soldakiler 12 çifttir"
   ],
   "why": "Sağ a.intercostalis posterior’lar daha uzundur",
   "kod": "Aorta solda olduğu için **sağ interkostaller uzun**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Slaytta uzun olan sağ taraftır.",
-   "B": "Her ikisi de membranı deler.",
-   "C": "Toplam 9 çift olarak verilir.",
-   "D": "Slayt uzunluk farkını belirtir."
+   "A": "Slayt uzunluk farkını belirtir.",
+   "C": "Her ikisi de membranı deler.",
+   "D": "Slaytta uzun olan sağ taraftır.",
+   "E": "Toplam 9 çift olarak verilir."
   }
  },
  {
@@ -2951,21 +2897,21 @@
   "src": "Komite slaytı",
   "stem": "İnterkostal aralıkta damar-sinir dizilimi yukarıdan aşağıya nasıldır?",
   "o": [
+   "Arter, ven, sinir",
+   "Sinir, arter, ven",
    "Ven, arter, sinir",
    "Ven, sinir, arter",
-   "Sinir, arter, ven",
-   "Arter, ven, sinir",
    "Arter, sinir, ven"
   ],
   "why": "bunların / dizilimi yukarıdan aşağıya doğru VAN / şeklindedir",
   "kod": "Sulcus costae: **V-A-N** (üstten alta).",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Ortada arter bulunur.",
-   "C": "Bu sıra tersine çevrilmiş hâlidir.",
-   "D": "Slaytta en üstte ven verilir.",
+   "A": "Slaytta en üstte ven verilir.",
+   "B": "Bu sıra tersine çevrilmiş hâlidir.",
+   "D": "Ortada arter bulunur.",
    "E": "Slayttaki sıra bu değildir."
   }
  },
@@ -2978,22 +2924,22 @@
   "src": "Komite slaytı",
   "stem": "Arka interkostal arterler hangi dallarla anastomoz yapar?",
   "o": [
-   "Ön interkostal dallarla",
-   "A. sacralis mediana ile",
-   "A. phrenica inferior ile",
    "Aa. lumbales ile",
-   "Rr. bronchiales ile"
+   "A. phrenica inferior ile",
+   "A. sacralis mediana ile",
+   "Rr. bronchiales ile",
+   "Ön interkostal dallarla"
   ],
   "why": "a. / intercostalis / anterioris’ler ile anastomoz yaparlar",
   "kod": "Arka ↔ **ön interkostal** anastomozu.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dal orta hatta aşağı iner.",
-   "C": "Bu dal diyafram alt yüzüne gider.",
-   "D": "Bu dallar karın duvarına gider.",
-   "E": "Bu dallar akciğer beslenmesine katılır."
+   "A": "Bu dallar karın duvarına gider.",
+   "B": "Bu dal diyafram alt yüzüne gider.",
+   "C": "Bu dal orta hatta aşağı iner.",
+   "D": "Bu dallar akciğer beslenmesine katılır."
   }
  },
  {
@@ -3005,22 +2951,22 @@
   "src": "Komite slaytı",
   "stem": "Pars abdominalis aortae hangi omur seviyeleri arasındadır?",
   "o": [
+   "Th12 ile L4 arasında",
    "Th12 ile S1 arasında",
    "Th1 ile Th4 arasında",
-   "L1 ile L5 arasında",
-   "Th12 ile L4 arasında",
-   "Th4 ile Th12 arasında"
+   "Th4 ile Th12 arasında",
+   "L1 ile L5 arasında"
   ],
   "why": "Pars descendens aortae’nın / Th12-L4 / arasında / kalan / parçasıdır",
   "kod": "Abdominalis: **T12 → L4**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Alt sınır 4. bel omurudur.",
-   "B": "Bu düzey arcus bölgesidir.",
-   "C": "Slaytta bu sınırlar verilmez.",
-   "E": "Bu aralık torakal parçadır."
+   "B": "Alt sınır 4. bel omurudur.",
+   "C": "Bu düzey arcus bölgesidir.",
+   "D": "Bu aralık torakal parçadır.",
+   "E": "Slaytta bu sınırlar verilmez."
   }
  },
  {
@@ -3032,22 +2978,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta hangi delikten geçtikten sonra pars abdominalis adını alır?",
   "o": [
-   "Foramen venae cavae'den",
+   "Hiatus aorticus'tan",
    "Canalis caroticus'tan",
    "Foramen magnum'dan",
    "Hiatus oesophageus'tan",
-   "Hiatus aorticus'tan"
+   "Foramen venae cavae'den"
   ],
   "why": "diaphragmadaki kendine ait / deliğinden (hiatus aorticus) / geçtikten / sonra",
   "kod": "Geçit: **hiatus aorticus** (T12).",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Buradan VCİ geçer.",
    "B": "Buradan a. carotis interna geçer.",
    "C": "Buradan a. vertebralis geçer.",
-   "D": "Buradan özofagus geçer."
+   "D": "Buradan özofagus geçer.",
+   "E": "Buradan VCİ geçer."
   }
  },
  {
@@ -3059,22 +3005,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta abdominalis'in tek visseral dalları hangi organları besler?",
   "o": [
+   "Diyaframı ve plevrayı",
    "Testisleri ve ovariumları",
-   "Sindirim organlarını ve dalağı",
-   "Böbrekleri ve sürrenal bezleri",
    "Karın ön ve yan duvarını",
-   "Diyaframı ve plevrayı"
+   "Sindirim organlarını ve dalağı",
+   "Böbrekleri ve sürrenal bezleri"
   ],
   "why": "Visseral dalların bir kısmı tek / (sindirim sistemi organlarını ve / dalağı besler)",
   "kod": "Tek dallar: **sindirim + dalak**, ön yüzden.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Bunları da çift dallar besler.",
-   "C": "Bunları çift dallar besler.",
-   "D": "Burayı parietal dallar besler.",
-   "E": "Diyaframı a. phrenica inferior besler."
+   "A": "Diyaframı a. phrenica inferior besler.",
+   "B": "Bunları da çift dallar besler.",
+   "C": "Burayı parietal dallar besler.",
+   "E": "Bunları çift dallar besler."
   }
  },
  {
@@ -3086,22 +3032,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta abdominalis'in çift visseral dalları nereden çıkar?",
   "o": [
-   "Aortanın ön yüzünden",
+   "Aortanın arka yüzünden",
    "Hiatus aorticus hizasından",
-   "Aortanın yan yüzlerinden",
    "Bifurcatio aortae'den",
-   "Aortanın arka yüzünden"
+   "Aortanın ön yüzünden",
+   "Aortanın yan yüzlerinden"
   ],
   "why": "bir kısmı / çift (sindirim sistemi dışında / kalan organları besler)",
   "kod": "Çift visseral dallar: **yan yüzler**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Ön yüzden tek dallar çıkar.",
+   "A": "Arka yüzden lumbal dallar çıkar.",
    "B": "Burası geçiş yeridir.",
-   "D": "Buradan iliak dallar çıkar.",
-   "E": "Arka yüzden lumbal dallar çıkar."
+   "C": "Buradan iliak dallar çıkar.",
+   "D": "Ön yüzden tek dallar çıkar."
   }
  },
  {
@@ -3113,10 +3059,10 @@
   "src": "Komite slaytı",
   "stem": "Özofagus alt ucunun ve midenin beslenmesine katılan truncus coeliacus dalı hangisidir?",
   "o": [
-   "A. mesenterica superior",
-   "A. gastrica sinistra",
    "A. hepatica communis",
+   "A. gastrica sinistra",
    "A. lienalis",
+   "A. mesenterica superior",
    "A. suprarenalis media"
   ],
   "why": "A. gastrica / sinistra; truncus coeliacus’un en küçük dalı",
@@ -3125,9 +3071,9 @@
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
   "a": "B",
   "x": {
-   "A": "Bu ayrı bir aorta dalıdır.",
-   "C": "Bu dal karaciğere gider.",
-   "D": "Lienalis en kalın daldır.",
+   "A": "Bu dal karaciğere gider.",
+   "C": "Lienalis en kalın daldır.",
+   "D": "Bu ayrı bir aorta dalıdır.",
    "E": "Bu çift visseral daldır."
   }
  },
@@ -3140,22 +3086,22 @@
   "src": "Komite slaytı",
   "stem": "A. hepatica communis hangi organları besler?",
   "o": [
-   "Karaciğer, mide ve duodenumu",
-   "Colon descendens'i",
-   "Yalnız karaciğeri",
    "Dalak, pankreas ve mideyi",
-   "Jejunum ve ileumu"
+   "Colon descendens'i",
+   "Karaciğer, mide ve duodenumu",
+   "Jejunum ve ileumu",
+   "Yalnız karaciğeri"
   ],
   "why": "A. hepatica / communis; karaciğeri, mideyi, duodenum ve pancreas’ı besler",
   "kod": "Hepatica communis: karaciğer + mide + **duodenum + pankreas**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "A",
+  "a": "C",
   "x": {
+   "A": "Bu dağılım a. lienalis içindir.",
    "B": "Burayı a. mesenterica inferior besler.",
-   "C": "Slaytta mide ve duodenum da sayılır.",
-   "D": "Bu dağılım a. lienalis içindir.",
-   "E": "Bunları a. mesenterica superior besler."
+   "D": "Bunları a. mesenterica superior besler.",
+   "E": "Slaytta mide ve duodenum da sayılır."
   }
  },
  {
@@ -3168,21 +3114,21 @@
   "stem": "Truncus coeliacus'un en kalın dalı hangisidir ve neyi besler?",
   "o": [
    "A. mesenterica superior; ince bağırsağı besler",
-   "A. hepatica communis; yalnız karaciğeri besler",
    "A. lienalis; pankreas, dalak ve mideyi besler",
-   "A. renalis; böbrekleri besler",
-   "A. gastrica sinistra; yalnız özofagus alt ucunu besler"
+   "A. hepatica communis; yalnız karaciğeri besler",
+   "A. gastrica sinistra; yalnız özofagus alt ucunu besler",
+   "A. renalis; böbrekleri besler"
   ],
   "why": "A. / lienalis; truncus coeliacus’un en kalın dalı",
   "kod": "Lienalis: en kalın; pankreas, **dalak**, mide.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bu arter coeliacus dalı değildir.",
-   "B": "Bu dal mide ve pankreası da besler.",
-   "D": "Bu dal çift visseral gruptandır.",
-   "E": "Bu dal en küçüktür."
+   "C": "Bu dal mide ve pankreası da besler.",
+   "D": "Bu dal en küçüktür.",
+   "E": "Bu dal çift visseral gruptandır."
   }
  },
  {
@@ -3194,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "A. mesenterica superior nereden çıkar?",
   "o": [
-   "Aortanın sol yan yüzünden",
+   "Truncus coeliacus'un altında ön yüzden",
    "Hiatus aorticus üzerinden",
-   "Bifurcatio aortae hizasından",
+   "Aortanın sol yan yüzünden",
    "Truncus coeliacus'un üstünde ön yüzden",
-   "Truncus coeliacus'un altında ön yüzden"
+   "Bifurcatio aortae hizasından"
   ],
   "why": "A. mesenterica superior: Truncus coeliacus’un altında aorta’nın / ön yüzünden çıkar",
   "kod": "Mes. sup.: coeliacus **altında**, ön yüz.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Yan yüzden çift dallar çıkar.",
    "B": "Burası torakal parçadır.",
-   "C": "Burada iliak dallar ayrılır.",
-   "D": "Üstte coeliacus bulunur."
+   "C": "Yan yüzden çift dallar çıkar.",
+   "D": "Üstte coeliacus bulunur.",
+   "E": "Burada iliak dallar ayrılır."
   }
  },
  {
@@ -3222,21 +3168,21 @@
   "stem": "A. suprarenalis media hangi bezi besler?",
   "o": [
    "Gl. parotidea'yı",
-   "Gl. thyroidea'yı",
    "Pancreas'ı",
    "Gl. suprarenalis'i",
-   "Testis'i"
+   "Testis'i",
+   "Gl. thyroidea'yı"
   ],
   "why": "A. suprarenalis media: Sağ ve sol glandulae suprarenalis’leri",
   "kod": "Suprarenalis media: **sürrenal bez**, çift dal.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Parotisi ECA dalları besler.",
-   "B": "Tiroidi tiroid arterleri besler.",
-   "C": "Pankreası lienalis ve hepatik dallar besler.",
-   "E": "Testisi a. testicularis besler."
+   "B": "Pankreası lienalis ve hepatik dallar besler.",
+   "D": "Testisi a. testicularis besler.",
+   "E": "Tiroidi tiroid arterleri besler."
   }
  },
  {
@@ -3248,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "A. testicularis'in kadınlardaki karşılığı hangisidir?",
   "o": [
-   "A. uterina",
    "A. suprarenalis media",
+   "A. phrenica inferior",
    "A. renalis",
-   "A. ovarica",
-   "A. phrenica inferior"
+   "A. uterina",
+   "A. ovarica"
   ],
   "why": "A. testicularis (a. ovarica): Erkeklerde testisleri, kadınlarda / ovarium’ları",
   "kod": "Testicularis = kadında **a. ovarica**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Slaytta bu arter verilmez.",
-   "B": "Bu dal sürrenal bezi besler.",
+   "A": "Bu dal sürrenal bezi besler.",
+   "B": "Bu dal diyaframa gider.",
    "C": "Bu dal böbreğe gider.",
-   "E": "Bu dal diyaframa gider."
+   "D": "Slaytta bu arter verilmez."
   }
  },
  {
@@ -3275,22 +3221,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta abdominalis'in çift parietal dalları hangileridir?",
   "o": [
+   "A. subcostalis ve a. phrenica superior",
    "A. sacralis mediana ve truncus coeliacus",
    "A. renalis ve a. testicularis",
-   "A. subcostalis ve a. phrenica superior",
-   "Aa. intercostales posteriores",
-   "A. phrenica inferior ve aa. lumbales"
+   "A. phrenica inferior ve aa. lumbales",
+   "Aa. intercostales posteriores"
   ],
   "why": "Çift olanlar: A. phrenica inferior ve aa. lumbales (4 çift)",
   "kod": "Çift parietal: **phrenica inferior + 4 çift lumbal**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Bunlar tek dallardır.",
-   "B": "Bunlar çift visseral dallardır.",
-   "C": "Bunlar torakal aorta dallarıdır.",
-   "D": "Bunlar da torakal parietal dallardır."
+   "A": "Bunlar torakal aorta dallarıdır.",
+   "B": "Bunlar tek dallardır.",
+   "C": "Bunlar çift visseral dallardır.",
+   "E": "Bunlar da torakal parietal dallardır."
   }
  },
  {
@@ -3302,22 +3248,22 @@
   "src": "Komite slaytı",
   "stem": "A. phrenica inferior aorta abdominalis'in neresinden doğar?",
   "o": [
-   "Başlangıç kısmından",
-   "Sağ yan yüzünden böbrek hizasından",
-   "Bifurcatio aortae'den",
+   "Uç dallarına ayrılmadan hemen önce",
    "Arka yüzünden L3 hizasında",
-   "Uç dallarına ayrılmadan hemen önce"
+   "Sağ yan yüzünden böbrek hizasından",
+   "Başlangıç kısmından",
+   "Bifurcatio aortae'den"
   ],
   "why": "A. phrenica inferior: Aorta abdominalis’in başlangıç kısmından",
   "kod": "Phrenica inferior: aortanın **başlangıcı**, diyafram alt yüzü.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Burada a. renalis çıkar.",
-   "C": "Buradan iliak dallar çıkar.",
-   "D": "Buradan lumbal dallar çıkar.",
-   "E": "Burada a. sacralis mediana çıkar."
+   "A": "Burada a. sacralis mediana çıkar.",
+   "B": "Buradan lumbal dallar çıkar.",
+   "C": "Burada a. renalis çıkar.",
+   "E": "Buradan iliak dallar çıkar."
   }
  },
  {
@@ -3331,20 +3277,20 @@
   "o": [
    "M. pectoralis minor",
    "M. subscapularis",
-   "M. teres major",
+   "M. scalenus anterior",
    "M. serratus anterior",
-   "M. scalenus anterior"
+   "M. teres major"
   ],
   "why": "A. brachialis: A. axillaris m. teres major’un / alt kenarını geçtikten sonra",
   "kod": "Teres major altı → **a. brachialis**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Bu kas axillaris'in bölümlerini belirler.",
    "B": "Bu kasın kenarında subskapular dal ayrılır.",
-   "D": "Bu kasa lateral torasik dal dayanır.",
-   "E": "Bu kas subklavian bölümlerini ayırır."
+   "C": "Bu kas subklavian bölümlerini ayırır.",
+   "D": "Bu kasa lateral torasik dal dayanır."
   }
  },
  {
@@ -3356,8 +3302,8 @@
   "src": "Komite slaytı",
   "stem": "A. digitalis palmaris communis parmak köklerinde hangi dallara ayrılır?",
   "o": [
-   "Dört r. perforans'a",
    "İki a. digitalis palmaris propria'ya",
+   "Dört r. perforans'a",
    "İki r. mammarius lateralis'e",
    "Bir r. palmaris profundus'a",
    "Üç a. metacarpalis palmaris'e"
@@ -3366,9 +3312,9 @@
   "kod": "Ortak dijital dal → **2 proprius**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu dallar göğüs ön duvarındadır.",
+   "B": "Bu dallar göğüs ön duvarındadır.",
    "C": "Bu dallar memeye gider.",
    "D": "Bu dal derin kavsi tamamlar.",
    "E": "Bunlar derin kavisten doğar."
@@ -3383,22 +3329,22 @@
   "src": "Komite slaytı",
   "stem": "Ortak palmar dijital arterler hangi dalları alır?",
   "o": [
+   "Rr. mammarii laterales'i",
    "Rr. perforantes'i",
-   "A. interossea posterioru",
-   "A. profunda brachiiyi",
    "Aa. metacarpeae palmares'i",
-   "Rr. mammarii laterales'i"
+   "A. profunda brachiiyi",
+   "A. interossea posterioru"
   ],
   "why": "arcus palmaris / profundus’tan gelen aa. metacarpea / palmares’leri alırlar",
   "kod": "Yüzeyel ↔ derin kavis bağlantısı: **aa. metacarpeae palmares**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu dallar thoracica interna'dandır.",
-   "B": "Slaytta bu dallar verilmez.",
-   "C": "Bu dal kolda sonlanır.",
-   "E": "Bu dallar göğüs duvarındadır."
+   "A": "Bu dallar göğüs duvarındadır.",
+   "B": "Bu dallar thoracica interna'dandır.",
+   "D": "Bu dal kolda sonlanır.",
+   "E": "Slaytta bu dallar verilmez."
   }
  },
  {
@@ -3410,22 +3356,22 @@
   "src": "Komite slaytı",
   "stem": "Rr. mediastinales hangi bölgeyi besler?",
   "o": [
+   "Akciğer dokusunu",
+   "Mediastinum anterius'taki bağ dokusunu",
    "Diyaframın alt yüzünü",
    "Perikardın arka yüzünü",
-   "Akciğer dokusunu",
-   "Mediastinum posterius'taki özofagusu",
-   "Mediastinum anterius'taki bağ dokusunu"
+   "Mediastinum posterius'taki özofagusu"
   ],
   "why": "b-Rr.mediastinales: Mediastinum anteriustaki bağ doku",
   "kod": "Rr. mediastinales: **ön mediastinum** bağ dokusu.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Burayı a. phrenica inferior besler.",
-   "B": "Burayı rr. pericardiaci besler.",
-   "C": "Akciğeri rr. bronchiales besler.",
-   "D": "Özofagusu rr. oesophageales besler."
+   "A": "Akciğeri rr. bronchiales besler.",
+   "C": "Burayı a. phrenica inferior besler.",
+   "D": "Burayı rr. pericardiaci besler.",
+   "E": "Özofagusu rr. oesophageales besler."
   }
  },
  {
@@ -3437,22 +3383,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica hangi hizada tam orta hatta bulunur?",
   "o": [
-   "Arcus aortae hizasında",
    "4. göğüs omuru hizasında",
-   "Hiatus aorticus hizasında",
    "Bifurcatio aortae hizasında",
-   "1. göğüs omuru hizasında"
+   "1. göğüs omuru hizasında",
+   "Hiatus aorticus hizasında",
+   "Arcus aortae hizasında"
   ],
   "why": "Hiatus aorticus hizasında tam / orta hattadır",
   "kod": "Orta hat: **hiatus aorticus** hizası.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Burada aorta sola kavis yapar.",
-   "B": "Burada torakal parça solda başlar.",
-   "D": "Burası abdominal parçanın sonudur.",
-   "E": "Burası apertura superior düzeyidir."
+   "A": "Burada torakal parça solda başlar.",
+   "B": "Burası abdominal parçanın sonudur.",
+   "C": "Burası apertura superior düzeyidir.",
+   "E": "Burada aorta sola kavis yapar."
   }
  },
  {
@@ -3464,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "Aorta abdominalis hangi seviyede uç dallarına ayrılır?",
   "o": [
-   "1. sakral omur seviyesinde",
-   "4. bel omuru seviyesinde",
-   "12. göğüs omuru seviyesinde",
+   "4. göğüs omuru seviyesinde",
    "2. bel omuru seviyesinde",
-   "4. göğüs omuru seviyesinde"
+   "1. sakral omur seviyesinde",
+   "12. göğüs omuru seviyesinde",
+   "4. bel omuru seviyesinde"
   ],
   "why": "4. bel / omuru / seviyesinde / uç / dallarına ayrılarak",
   "kod": "Bifurkasyon: **L4**.",
   "bolum": "Aorta thoracica ve abdominalis dalları",
   "akilda": "Aorta dalları|Thoracica: bronşial, özofageal, perikardiyal, mediastinal + 9 çift interkostal, subkostal, phrenica superior · Abdominalis tek: coeliacus, mes. sup., mes. inf. · çift: suprarenalis media, renalis, testicularis",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Bifurkasyon daha yukarıdadır.",
-   "C": "Burası hiatus aorticus düzeyidir.",
-   "D": "Slaytta bu düzey verilmez.",
-   "E": "Burada arcus sonlanır."
+   "A": "Burada arcus sonlanır.",
+   "B": "Slaytta bu düzey verilmez.",
+   "C": "Bifurkasyon daha yukarıdadır.",
+   "D": "Burası hiatus aorticus düzeyidir."
   }
  },
  {
@@ -3491,22 +3437,22 @@
   "src": "Komite slaytı",
   "stem": "Slayttaki şemada a. ileocolica ile ilişkili olarak görülen dal hangisidir?",
   "o": [
+   "A. colica sinistra",
+   "Aa. sigmoideae",
    "A. appendicularis",
    "A. rectalis superior",
-   "A. gastrica dextra",
-   "Aa. sigmoideae",
-   "A. colica sinistra"
+   "A. gastrica dextra"
   ],
   "why": "A. appendiculans",
   "kod": "İleokolik dal → **a. appendicularis**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu dal rektum üstüne gider.",
-   "C": "Bu dal hepatik sistemdendir.",
-   "D": "Bu dallar da mesenterica inferior'dandır.",
-   "E": "Bu dal a. mesenterica inferior'dandır."
+   "A": "Bu dal a. mesenterica inferior'dandır.",
+   "B": "Bu dallar da mesenterica inferior'dandır.",
+   "D": "Bu dal rektum üstüne gider.",
+   "E": "Bu dal hepatik sistemdendir."
   }
  },
  {
@@ -3519,21 +3465,21 @@
   "stem": "A. mesenterica superior'un ince bağırsağa giden dalları hangileridir?",
   "o": [
    "A. gastrica dextra ve a. gastroduodenalis",
-   "Rr. pancreatici ve a. gastroomentalis sinistra",
    "Aa. jejunales ve aa. ileales",
-   "Aa. lumbales ve a. sacralis mediana",
-   "Aa. sigmoideae ve a. colica sinistra"
+   "Aa. sigmoideae ve a. colica sinistra",
+   "Rr. pancreatici ve a. gastroomentalis sinistra",
+   "Aa. lumbales ve a. sacralis mediana"
   ],
   "why": "Aa jejunales",
   "kod": "Mes. sup.: **jejunal + ileal** dallar.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bunlar hepatica communis dallarıdır.",
-   "B": "Bunlar a. lienalis dallarıdır.",
-   "D": "Bunlar parietal dallardır.",
-   "E": "Bunlar mesenterica inferior dallarıdır."
+   "C": "Bunlar mesenterica inferior dallarıdır.",
+   "D": "Bunlar a. lienalis dallarıdır.",
+   "E": "Bunlar parietal dallardır."
   }
  },
  {
@@ -3545,22 +3491,22 @@
   "src": "Komite slaytı",
   "stem": "Colon ascendens'i besleyen, a. mesenterica superior'dan çıkan dal hangisidir?",
   "o": [
-   "Aa. sigmoideae",
    "A. colica dextra",
    "A. rectalis superior",
-   "A. colica sinistra",
-   "A. caecalis posterior"
+   "A. caecalis posterior",
+   "Aa. sigmoideae",
+   "A. colica sinistra"
   ],
   "why": "A. colicadextra",
   "kod": "Sağ kolon: **a. colica dextra**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu dallar sigmoid kolona gider.",
-   "C": "Bu dal rektuma gider.",
-   "D": "Bu dal mesenterica inferior'dandır.",
-   "E": "Bu dal çekuma gider."
+   "B": "Bu dal rektuma gider.",
+   "C": "Bu dal çekuma gider.",
+   "D": "Bu dallar sigmoid kolona gider.",
+   "E": "Bu dal mesenterica inferior'dandır."
   }
  },
  {
@@ -3572,22 +3518,22 @@
   "src": "Komite slaytı",
   "stem": "A. mesenterica inferior'un dallarından biri hangisidir?",
   "o": [
-   "A. ileocolica",
-   "A. lienalis",
    "A. gastroduodenalis",
-   "A. colica dextra",
-   "A. colica sinistra"
+   "A. ileocolica",
+   "A. colica sinistra",
+   "A. lienalis",
+   "A. colica dextra"
   ],
   "why": "Aa.sigmoidea (o A. colica sinistra",
   "kod": "Mes. inf.: **colica sinistra**, sigmoid dallar, rectalis superior.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Bu dal da mesenterica superior'dandır.",
-   "B": "Bu dal truncus coeliacus'tandır.",
-   "C": "Bu dal hepatica communis'tendir.",
-   "D": "Bu dal mesenterica superior'dandır."
+   "A": "Bu dal hepatica communis'tendir.",
+   "B": "Bu dal da mesenterica superior'dandır.",
+   "D": "Bu dal truncus coeliacus'tandır.",
+   "E": "Bu dal mesenterica superior'dandır."
   }
  },
  {
@@ -3599,22 +3545,22 @@
   "src": "Komite slaytı",
   "stem": "A. mesenterica inferior'un rektuma giden uç dalı hangisidir?",
   "o": [
-   "A. rectalis media",
-   "A. colica media",
-   "A. sacralis mediana",
+   "A. rectalis inferior",
    "A. rectalis superior",
-   "A. rectalis inferior"
+   "A. sacralis mediana",
+   "A. rectalis media",
+   "A. colica media"
   ],
   "why": "A. rectalis / superior",
   "kod": "Mes. inf. ucu: **a. rectalis superior**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Şemada bu dal iliaca interna ile ilişkilidir.",
-   "B": "Bu dal mesenterica superior'dandır.",
+   "A": "Bu dal da alt pelvik kaynaklıdır.",
    "C": "Bu dal orta hatta iner.",
-   "E": "Bu dal da alt pelvik kaynaklıdır."
+   "D": "Şemada bu dal iliaca interna ile ilişkilidir.",
+   "E": "Bu dal mesenterica superior'dandır."
   }
  },
  {
@@ -3626,22 +3572,22 @@
   "src": "Komite slaytı",
   "stem": "Colon transversum'un sağ yarısını besleyen dal hangisidir?",
   "o": [
-   "A. colica media",
-   "A. colica sinistra",
-   "A. caecalis anterior",
+   "Aa. sigmoideae",
    "A. rectalis superior",
-   "Aa. sigmoideae"
+   "A. caecalis anterior",
+   "A. colica sinistra",
+   "A. colica media"
   ],
   "why": "A colica A, mesenterica / media",
   "kod": "Transversumun sağ yarısı: **a. colica media**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu dal sol yarıya gider.",
+   "A": "Bu dallar sigmoid kolona gider.",
+   "B": "Bu dal rektuma gider.",
    "C": "Bu dal çekuma gider.",
-   "D": "Bu dal rektuma gider.",
-   "E": "Bu dallar sigmoid kolona gider."
+   "D": "Bu dal sol yarıya gider."
   }
  },
  {
@@ -3653,22 +3599,22 @@
   "src": "Komite slaytı",
   "stem": "A. hepatica communis'in duodenum ve pankreas çevresine giden dalı hangisidir?",
   "o": [
-   "A. gastroduodenalis",
-   "A. renalis",
-   "A. lienalis",
    "A. gastrica sinistra",
-   "A. colica media"
+   "A. renalis",
+   "A. colica media",
+   "A. gastroduodenalis",
+   "A. lienalis"
   ],
   "why": "A. gastroduodenalis",
   "kod": "Hepatica communis → **a. gastroduodenalis**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "D",
   "x": {
+   "A": "Bu dal doğrudan truncus coeliacus'tandır.",
    "B": "Bu dal böbreğe gider.",
-   "C": "Bu dal dalağa gider.",
-   "D": "Bu dal doğrudan truncus coeliacus'tandır.",
-   "E": "Bu dal mesenterica superior'dandır."
+   "C": "Bu dal mesenterica superior'dandır.",
+   "E": "Bu dal dalağa gider."
   }
  },
  {
@@ -3680,22 +3626,22 @@
   "src": "Komite slaytı",
   "stem": "Üst pankreatikoduodenal arterler hangi dalın devamında yer alır?",
   "o": [
-   "A. testicularis'in",
-   "A. gastrica sinistra'nın",
-   "A. suprarenalis media'nın",
+   "A. gastroduodenalis'in",
    "A. mesenterica inferior'un",
-   "A. gastroduodenalis'in"
+   "A. suprarenalis media'nın",
+   "A. testicularis'in",
+   "A. gastrica sinistra'nın"
   ],
   "why": "A. pancreaticoduodenalis / superior (anterior / ve posterior}",
   "kod": "Gastroduodenalis → **süperior pankreatikoduodenal** dallar.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu dal gonadlara gider.",
-   "B": "Bu dal mide küçük kurvaturuna gider.",
+   "B": "Bu arter sol kolonu besler.",
    "C": "Bu dal sürrenal beze gider.",
-   "D": "Bu arter sol kolonu besler."
+   "D": "Bu dal gonadlara gider.",
+   "E": "Bu dal mide küçük kurvaturuna gider."
   }
  },
  {
@@ -3707,22 +3653,22 @@
   "src": "Komite slaytı",
   "stem": "Karaciğere giden, a. hepatica communis'in devamı olan dal hangisidir?",
   "o": [
-   "A. gastrica dextra",
    "A. hepatica propria",
    "A. lienalis",
-   "A. colica dextra",
-   "A. gastroomentalis dextra"
+   "A. gastroomentalis dextra",
+   "A. gastrica dextra",
+   "A. colica dextra"
   ],
   "why": "A, hepatica propria",
   "kod": "Karaciğer: **a. hepatica propria**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu dal mide küçük kurvaturuna gider.",
-   "C": "Bu dal dalağa gider.",
-   "D": "Bu dal sağ kolona gider.",
-   "E": "Bu dal büyük kurvatura gider."
+   "B": "Bu dal dalağa gider.",
+   "C": "Bu dal büyük kurvatura gider.",
+   "D": "Bu dal mide küçük kurvaturuna gider.",
+   "E": "Bu dal sağ kolona gider."
   }
  },
  {
@@ -3734,22 +3680,22 @@
   "src": "Komite slaytı",
   "stem": "Şemada a. lienalis ile ilişkili olarak büyük kurvatura giden dal hangisidir?",
   "o": [
-   "A. pancreaticoduodenalis inferior",
-   "A. hepatica propria",
    "A. rectalis superior",
-   "A. gastroomentalis sinistra",
-   "A. gastrica sinistra"
+   "A. hepatica propria",
+   "A. pancreaticoduodenalis inferior",
+   "A. gastrica sinistra",
+   "A. gastroomentalis sinistra"
   ],
   "why": "A. gastroomentalis / sinistra",
   "kod": "Lienalis → **gastroomentalis sinistra**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "E",
   "x": {
-   "A": "Bu dal mesenterik sistemdendir.",
+   "A": "Bu dal rektuma gider.",
    "B": "Bu dal karaciğere gider.",
-   "C": "Bu dal rektuma gider.",
-   "E": "Bu dal küçük kurvatura gider."
+   "C": "Bu dal mesenterik sistemdendir.",
+   "D": "Bu dal küçük kurvatura gider."
   }
  },
  {
@@ -3761,21 +3707,21 @@
   "src": "Komite slaytı",
   "stem": "Karnın üç büyük arteryel anastomozu hangi damarlar arasındadır?",
   "o": [
+   "A. renalis, a. suprarenalis media ve a. testicularis arasında",
+   "Truncus coeliacus ve iki mezenterik arter",
    "A. iliaca interna ile externa arasında",
    "A. phrenica inferior ile a. phrenica superior arasında",
-   "Truncus coeliacus ve iki mezenterik arter",
-   "A. renalis, a. suprarenalis media ve a. testicularis arasında",
    "Aa. lumbales ve a. sacralis mediana arasında"
   ],
   "why": "Karnın üç büyük atardamarsal anastomozu",
   "kod": "Anastomoz: coeliacus ↔ **mes. sup.** ↔ mes. inf.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Bunlar pelvik dallardır.",
-   "B": "Bunlar diyafram dallarıdır.",
-   "D": "Bunlar çift visseral dallardır.",
+   "A": "Bunlar çift visseral dallardır.",
+   "C": "Bunlar pelvik dallardır.",
+   "D": "Bunlar diyafram dallarıdır.",
    "E": "Bunlar parietal dallardır."
   }
  },
@@ -3788,49 +3734,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus coeliacus embriyolojik olarak hangi bağırsak bölümünü besler?",
   "o": [
-   "Ön bağırsağı",
-   "Yalnız çekumu",
    "Yalnız rektumu",
    "Son bağırsağı",
+   "Yalnız çekumu",
+   "Ön bağırsağı",
    "Orta bağırsağı"
   ],
   "why": "(ön bağırsağı besler):",
   "kod": "Coeliacus = **ön bağırsak**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
-  "x": {
-   "B": "Çekumu mesenterica superior besler.",
-   "C": "Rektum üstünü mesenterica inferior besler.",
-   "D": "Son bağırsağı a. mesenterica inferior besler.",
-   "E": "Orta bağırsağı a. mesenterica superior besler."
-  }
- },
- {
-  "sec": "full",
-  "deck": "k1_an_arter2",
-  "p": 19,
-  "hl": "d-A.intercostalis anterior: İlk beş altı",
-  "tag": "slayt",
-  "src": "Komite slaytı",
-  "stem": "A. thoracica interna'nın ön interkostal dalları kaç aralığa gider?",
-  "o": [
-   "Tüm on bir aralığa",
-   "Yalnız ilk iki aralığa",
-   "3-11. aralıklara",
-   "İlk beş altı aralığa",
-   "Yalnız 12. aralığa"
-  ],
-  "why": "d-A.intercostalis anterior: İlk beş altı",
-  "kod": "Ön interkostal: **ilk 5-6 aralık**.",
-  "bolum": "Karın arterleri şeması ve kol dalları (ek)",
-  "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
   "a": "D",
   "x": {
-   "A": "Slaytta ilk aralıklar belirtilir.",
-   "B": "Bu tanım a. intercostalis suprema içindir.",
-   "C": "Bu aralıklar aorta thoracica dallarıdır.",
-   "E": "Burada a. subcostalis uzanır."
+   "A": "Rektum üstünü mesenterica inferior besler.",
+   "B": "Son bağırsağı a. mesenterica inferior besler.",
+   "C": "Çekumu mesenterica superior besler.",
+   "E": "Orta bağırsağı a. mesenterica superior besler."
   }
  },
  {
@@ -3842,22 +3761,22 @@
   "src": "Komite slaytı",
   "stem": "A. profunda brachii hangi yapıları besler?",
   "o": [
+   "Göğüs ön duvarını",
    "Scapula arka yüzünü",
    "Humerus ve çevresindeki kasları",
-   "El ayası kaslarını",
    "Ön kol fleksör kaslarını",
-   "Göğüs ön duvarını"
+   "El ayası kaslarını"
   ],
   "why": "Humerus’u ve çevresindeki kasları / besleyen dallar verir",
   "kod": "Profunda brachii: **humerus + çevre kaslar**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Burayı skapular dallar besler.",
-   "C": "Burayı palmar kavisler besler.",
+   "A": "Burayı thoracica interna besler.",
+   "B": "Burayı skapular dallar besler.",
    "D": "Bu bölgeyi ulnaris ve radialis besler.",
-   "E": "Burayı thoracica interna besler."
+   "E": "Burayı palmar kavisler besler."
   }
  },
  {
@@ -3869,22 +3788,22 @@
   "src": "Komite slaytı",
   "stem": "A. collateralis ulnaris inferior hangi yöne uzanır?",
   "o": [
-   "Yukarıya ve dışa doğru, akromiyona kadar",
-   "Fossa axillaris'e doğru",
+   "Aşağıya ve içe doğru, iç epikondile kadar",
    "El bileğine kadar",
+   "Fossa axillaris'e doğru",
    "Humerus arkasında sulcus nervi radialis'e",
-   "Aşağıya ve içe doğru, iç epikondile kadar"
+   "Yukarıya ve dışa doğru, akromiyona kadar"
   ],
   "why": "3-A. / collateralis / ulnaris / inferior: / A. / brachialis’ten / ayrıldıktan sonra aşağıya ve içe",
   "kod": "Kollateral ulnaris inf.: **iç epikondile** kadar.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Slaytta bu yön verilmez.",
-   "B": "Burada a. axillaris dallanır.",
-   "C": "Arter dirsek çevresinde kalır.",
-   "D": "Burada a. profunda brachii seyreder."
+   "B": "Arter dirsek çevresinde kalır.",
+   "C": "Burada a. axillaris dallanır.",
+   "D": "Burada a. profunda brachii seyreder.",
+   "E": "Slaytta bu yön verilmez."
   }
  },
  {
@@ -3896,21 +3815,21 @@
   "src": "Komite slaytı",
   "stem": "A. radialis'in ön koldaki seyri hangi çizgiyle gösterilir?",
   "o": [
-   "Epicondylus medialis ile os pisiforme arası",
-   "Acromion ile olecranonun tepesi arası",
-   "Fossa cubiti ortası ile processus styloideus radii arası",
    "Clavicula ortası ile fossa cubiti ortası arası",
+   "Acromion ile olecranonun tepesi arası",
+   "Epicondylus medialis ile os pisiforme arası",
+   "Fossa cubiti ortası ile processus styloideus radii arası",
    "Angulus sterni ile processus xiphoideus arası"
   ],
   "why": "Ön koldaki seyri fossa cubiti’nin orta / noktasını processus styloideus radi’nin hemen / iç kısmına birleştiren bir çizgi",
   "kod": "Radialis hattı: fossa cubiti ortası → **radius stiloidi içi**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu hat ulnar seyirle karışır.",
+   "A": "Bu çizgi a. brachialis içindir.",
    "B": "Slaytta bu çizgi verilmez.",
-   "D": "Bu çizgi a. brachialis içindir.",
+   "C": "Bu hat ulnar seyirle karışır.",
    "E": "Bu hat göğüs duvarı ölçüsüdür."
   }
  },
@@ -3923,21 +3842,21 @@
   "src": "Komite slaytı",
   "stem": "A. radialis el sırtında hangi aralığa gelir?",
   "o": [
-   "Dördüncü metakarpal aralığa",
    "Fossa cubiti'ye",
    "Birinci metakarpal aralığa",
    "Carpal tünel içine",
+   "Dördüncü metakarpal aralığa",
    "Spatium axillare laterale'ye"
   ],
   "why": "el / sırtında I. metakarpal aralığa gelir",
   "kod": "Radialis: el sırtı → **1. metakarpal aralık**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Slaytta birinci aralık verilir.",
-   "B": "Burası ön koldaki başlangıç noktasıdır.",
-   "D": "Buradan ulnaris değil sinir geçer.",
+   "A": "Burası ön koldaki başlangıç noktasıdır.",
+   "C": "Buradan ulnaris değil sinir geçer.",
+   "D": "Slaytta birinci aralık verilir.",
    "E": "Burası arka sirkumfleks dalın geçididir."
   }
  },
@@ -3951,21 +3870,21 @@
   "stem": "Ön kolda a. radialis'in arkasında ne bulunur?",
   "o": [
    "Radius'un tamamı",
-   "Kaslar",
    "N. radialis'in derin dalı",
+   "Arcus palmaris profundus",
    "Retinaculum flexorum",
-   "Arcus palmaris profundus"
+   "Kaslar"
   ],
   "why": "Ön kolda a. radialis’in arkasında / kaslar bulunur",
   "kod": "Ön kolda radialis arkası: **kaslar**; bilekte kemik.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Kemik üzerine yalnız bilek yakınında oturur.",
-   "C": "Slaytta bu komşuluk verilmez.",
-   "D": "Bu yapı ulnarisin geçtiği yerdedir.",
-   "E": "Bu kavis el ayasındadır."
+   "B": "Slaytta bu komşuluk verilmez.",
+   "C": "Bu kavis el ayasındadır.",
+   "D": "Bu yapı ulnarisin geçtiği yerdedir."
   }
  },
  {
@@ -3977,22 +3896,22 @@
   "src": "Komite slaytı",
   "stem": "Arcus palmaris superficialis hangi arterin eldeki kavisli distal kısmıdır?",
   "o": [
-   "A. radialis'in",
-   "A. interossea communis'in",
    "A. brachialis'in",
-   "A. profunda brachii'nin",
-   "A. ulnaris'in"
+   "A. interossea communis'in",
+   "A. ulnaris'in",
+   "A. radialis'in",
+   "A. profunda brachii'nin"
   ],
   "why": "A. ulnaris’in eldeki kavisli / distal kısmına arcus palmaris / superficialis denir",
   "kod": "Yüzeyel kavis = **ulnaris**'in son kısmı.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Radialis derin kavsi oluşturur.",
+   "A": "Bu arter dirsekte sonlanır.",
    "B": "Slaytta bu arter verilmez.",
-   "C": "Bu arter dirsekte sonlanır.",
-   "D": "Bu dal kolda kalır."
+   "D": "Radialis derin kavsi oluşturur.",
+   "E": "Bu dal kolda kalır."
   }
  },
  {
@@ -4004,22 +3923,22 @@
   "src": "Komite slaytı",
   "stem": "A. ulnaris elde hangi yöne kıvrılarak yüzeyel kavsi oluşturur?",
   "o": [
-   "Palmar yüzde dışa doğru",
-   "Başparmak tabanına doğru",
-   "El sırtına doğru",
    "Palmar yüzde içe doğru",
-   "Yukarı ön kola doğru"
+   "Yukarı ön kola doğru",
+   "Palmar yüzde dışa doğru",
+   "El sırtına doğru",
+   "Başparmak tabanına doğru"
   ],
   "why": "Palmar yüzün ortasında dışa doğru / kıvrılarak arcus palmaris superficialis’i",
   "kod": "Ulnaris: palmar ortada **dışa** kıvrılır.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Burayı radialis dalları besler.",
-   "C": "Arter palmar yüzde kalır.",
-   "D": "Slaytta dışa kıvrılma verilir.",
-   "E": "Arter distale ilerler."
+   "A": "Slaytta dışa kıvrılma verilir.",
+   "B": "Arter distale ilerler.",
+   "D": "Arter palmar yüzde kalır.",
+   "E": "Burayı radialis dalları besler."
   }
  },
  {
@@ -4031,22 +3950,22 @@
   "src": "Komite slaytı",
   "stem": "Arka interkostal arterler başlangıçta hangi iki yapı arasında yer alır?",
   "o": [
-   "Perikard ile diyafram arasında",
    "M. intercostalis externus ile internus arasında",
-   "Plevra ile akciğer arasında",
    "Plevra ile membrana intercostalis interna arasında",
-   "Fascia endothoracica ile periost arasında"
+   "Plevra ile akciğer arasında",
+   "Fascia endothoracica ile periost arasında",
+   "Perikard ile diyafram arasında"
   ],
   "why": "Başlangıçta pelvra ile membrana / intercostalis interna arasında",
   "kod": "Başlangıç: plevra ile **iç interkostal membran** arası.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "B",
   "x": {
-   "A": "Burada pericardiacophrenica seyreder.",
-   "B": "Buraya daha sonra geçerler.",
+   "A": "Buraya daha sonra geçerler.",
    "C": "Arter plevra boşluğuna girmez.",
-   "E": "Slaytta bu komşuluk verilmez."
+   "D": "Slaytta bu komşuluk verilmez.",
+   "E": "Burada pericardiacophrenica seyreder."
   }
  },
  {
@@ -4058,22 +3977,22 @@
   "src": "Komite slaytı",
   "stem": "Rr. pericardiaci nerede dağılır?",
   "o": [
-   "Perikardın arka yüzünde",
-   "Akciğer hilusunda",
    "Perikardın ön yüzünde",
    "Diyaframın alt yüzünde",
-   "Mediastinum anterius'ta"
+   "Akciğer hilusunda",
+   "Mediastinum anterius'ta",
+   "Perikardın arka yüzünde"
   ],
   "why": "3-Rr. pericardiaci: Perikardın arka / yüzünde dağılan",
   "kod": "Rr. pericardiaci: perikard **arka yüzü**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Burada bronşiyal dallar dağılır.",
-   "C": "Ön yüze pericardiacophrenica gider.",
-   "D": "Burayı a. phrenica inferior besler.",
-   "E": "Burayı rr. mediastinales besler."
+   "A": "Ön yüze pericardiacophrenica gider.",
+   "B": "Burayı a. phrenica inferior besler.",
+   "C": "Burada bronşiyal dallar dağılır.",
+   "D": "Burayı rr. mediastinales besler."
   }
  },
  {
@@ -4085,22 +4004,22 @@
   "src": "Komite slaytı",
   "stem": "A. subclavia'nın birinci bölümü nereye kadar uzanır?",
   "o": [
-   "Fossa axillaris'e kadar",
-   "Clavicula ortasına kadar",
-   "Kasın dış kenarı ile 1. kaburga arasına kadar",
    "M. scalenus anterior'un iç kenarına kadar",
-   "Kasın arkasına kadar"
+   "Clavicula ortasına kadar",
+   "Kasın arkasına kadar",
+   "Kasın dış kenarı ile 1. kaburga arasına kadar",
+   "Fossa axillaris'e kadar"
   ],
   "why": "Birinci bölüm m.scalenus / anterior’un iç kenarına kadar",
   "kod": "1. bölüm: **scalenus anterior iç kenarına** kadar.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Burada a. axillaris başlar.",
    "B": "Slaytta bu sınır verilmez.",
-   "C": "Burası üçüncü bölümdür.",
-   "E": "Burası ikinci bölümdür."
+   "C": "Burası ikinci bölümdür.",
+   "D": "Burası üçüncü bölümdür.",
+   "E": "Burada a. axillaris başlar."
   }
  },
  {
@@ -4112,22 +4031,22 @@
   "src": "Komite slaytı",
   "stem": "A. subclavia'nın en yüzeyel bölümü hangisidir ve nerede bulunur?",
   "o": [
-   "Üçüncü bölüm; fossa axillaris'te",
-   "İkinci bölüm; skalen kaslar arasında",
-   "Üçüncü bölüm; fossa supraclavicularis'te",
    "Birinci bölüm; trigonum caroticum'da",
-   "Birinci bölüm; mediastinum superius'ta"
+   "Birinci bölüm; mediastinum superius'ta",
+   "Üçüncü bölüm; fossa axillaris'te",
+   "Üçüncü bölüm; fossa supraclavicularis'te",
+   "İkinci bölüm; skalen kaslar arasında"
   ],
   "why": "A.subclavia’nın en yüzeyel bölümü / olup fossa supraclavicularis’te",
   "kod": "En yüzeyel: **3. bölüm**, fossa supraclavicularis.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Fossa axillaris'te a. axillaris bulunur.",
-   "B": "Bu bölüm kas altında kalır.",
-   "D": "Burada a. carotis dalları ayrılır.",
-   "E": "Birinci bölüm derinde kalır."
+   "A": "Burada a. carotis dalları ayrılır.",
+   "B": "Birinci bölüm derinde kalır.",
+   "C": "Fossa axillaris'te a. axillaris bulunur.",
+   "E": "Bu bölüm kas altında kalır."
   }
  },
  {
@@ -4139,22 +4058,22 @@
   "src": "Komite slaytı",
   "stem": "Truncus costocervicalis a. subclavia'nın neresinden çıkar?",
   "o": [
-   "Ön yüzünden üçüncü bölümden",
    "Arka üst kısmından",
    "M. scalenus medius iç kenarından",
-   "Fossa supraclavicularis'ten",
-   "Alt yüzünden birinci bölümden"
+   "Alt yüzünden birinci bölümden",
+   "Ön yüzünden üçüncü bölümden",
+   "Fossa supraclavicularis'ten"
   ],
   "why": "A.subclavia’nın arka üst kısmında çıkar",
   "kod": "Costocervicalis: **arka üst** yüz.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Bu bölümden dal verilmez.",
-   "C": "Burada thyrocervicalis çıkar.",
-   "D": "Burası üçüncü bölümün yeridir.",
-   "E": "Buradan a. thoracica interna çıkar."
+   "B": "Burada thyrocervicalis çıkar.",
+   "C": "Buradan a. thoracica interna çıkar.",
+   "D": "Bu bölümden dal verilmez.",
+   "E": "Burası üçüncü bölümün yeridir."
   }
  },
  {
@@ -4166,22 +4085,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracica interna hangi yapıların arka yüzünde iner?",
   "o": [
-   "Manubrium ve corpus sterninin",
+   "Diaphragmanın lumbal parçasının",
    "Göğüs omurlarının gövdesinin",
    "Son 6 kıkırdak kaburganın",
-   "Diaphragmanın lumbal parçasının",
-   "İlk 6 kıkırdak kaburganın"
+   "İlk 6 kıkırdak kaburganın",
+   "Manubrium ve corpus sterninin"
   ],
   "why": "ilk 6 kıkırdak kaburganın arka yüzünde aşağı doğru",
   "kod": "Thoracica interna: **ilk 6 kıkırdak kaburga** arkası.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "D",
   "x": {
-   "A": "Arter sternumun arkasında kalır.",
+   "A": "Burayı frenik dallar besler.",
    "B": "Burada aorta thoracica iner.",
    "C": "Slaytta ilk altı kıkırdak verilir.",
-   "D": "Burayı frenik dallar besler."
+   "E": "Arter sternumun arkasında kalır."
   }
  },
  {
@@ -4194,21 +4113,21 @@
   "stem": "A. axillaris hangi boşluk içinde dal vererek ilerler?",
   "o": [
    "Fossa retromandibularis içinde",
-   "Fossa axillaris içinde",
    "Fossa supraclavicularis içinde",
-   "Fossa cubiti içinde",
-   "Fovea radialis içinde"
+   "Fossa axillaris içinde",
+   "Fovea radialis içinde",
+   "Fossa cubiti içinde"
   ],
   "why": "Bu arter fossa / axillaris içerisinde dal / vererek ilerler",
   "kod": "Axillaris: **fossa axillaris** içinde dallanır.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Burası ECA bölünme yeridir.",
-   "C": "Burada subklavianın 3. bölümü bulunur.",
-   "D": "Burada brachialis uç dallarına ayrılır.",
-   "E": "Burası radialisin el sırtı geçididir."
+   "B": "Burada subklavianın 3. bölümü bulunur.",
+   "D": "Burası radialisin el sırtı geçididir.",
+   "E": "Burada brachialis uç dallarına ayrılır."
   }
  },
  {
@@ -4220,22 +4139,22 @@
   "src": "Komite slaytı",
   "stem": "A. axillaris'in birinci bölümü nerededir?",
   "o": [
+   "Kasın altında",
    "M. pectoralis minor'un üst kısmında",
    "Clavicula ile 1. kaburga arasında",
-   "Kasın arkasında",
    "M. teres major altında",
-   "Kasın altında"
+   "Kasın arkasında"
   ],
   "why": "1. bölüm: M. pectoralis minor’un üst kısmında kalan bölümdür",
   "kod": "1. bölüm: pektoralis minor **üstü**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Burası subklavian geçişidir.",
-   "C": "Burası ikinci bölümdür.",
+   "A": "Burası üçüncü bölümdür.",
+   "C": "Burası subklavian geçişidir.",
    "D": "Burada brachialis başlar.",
-   "E": "Burası üçüncü bölümdür."
+   "E": "Burası ikinci bölümdür."
   }
  },
  {
@@ -4247,22 +4166,22 @@
   "src": "Komite slaytı",
   "stem": "A. thoracoacromialis nasıl bir seyir izler?",
   "o": [
-   "Scapula dış kenarı boyunca aşağı",
-   "M. serratus anterior'a dayalı olarak aşağı",
-   "M. pectoralis minor'un arkasında aşağı-içe",
+   "Humerus boynunu arkadan dolanarak",
    "Fossa cubiti'ye doğru",
-   "Humerus boynunu arkadan dolanarak"
+   "M. serratus anterior'a dayalı olarak aşağı",
+   "Scapula dış kenarı boyunca aşağı",
+   "M. pectoralis minor'un arkasında aşağı-içe"
   ],
   "why": "M. / pectoralis minor’un arka yüzünde aşağı ve içe doğru uzanır",
   "kod": "Thoracoacromialis: pektoralis minor arkası, **aşağı-içe**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Bu seyir subscapularis ile ilgilidir.",
-   "B": "Bu seyir thoracica lateralis içindir.",
-   "D": "Burası brachialis'in hedefidir.",
-   "E": "Bu seyir arka sirkumfleks dal içindir."
+   "A": "Bu seyir arka sirkumfleks dal içindir.",
+   "B": "Burası brachialis'in hedefidir.",
+   "C": "Bu seyir thoracica lateralis içindir.",
+   "D": "Bu seyir subscapularis ile ilgilidir."
   }
  },
  {
@@ -4274,22 +4193,22 @@
   "src": "Komite slaytı",
   "stem": "A. subscapularis a. axillaris'ten nereye yakın ayrılır?",
   "o": [
-   "M. pectoralis minor'un üst kenarına yakın",
-   "M. teres major'un alt kenarında",
-   "Clavicula ortasında",
    "Collum chirurgicum hizasında",
-   "M. subscapularis'in dış kenarına yakın"
+   "M. subscapularis'in dış kenarına yakın",
+   "M. teres major'un alt kenarında",
+   "M. pectoralis minor'un üst kenarına yakın",
+   "Clavicula ortasında"
   ],
   "why": "M. / subscapularis’in dış kenarına yakın olarak a. axillaris’ten ayrılır",
   "kod": "Subscapularis: **subskapular kasın dış kenarı**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Burası birinci bölüm sınırıdır.",
-   "B": "Burada brachialis başlar.",
-   "C": "Burası subklavian geçiş bölgesidir.",
-   "D": "Burayı sirkumfleks dallar dolanır."
+   "A": "Burayı sirkumfleks dallar dolanır.",
+   "C": "Burada brachialis başlar.",
+   "D": "Burası birinci bölüm sınırıdır.",
+   "E": "Burası subklavian geçiş bölgesidir."
   }
  },
  {
@@ -4301,22 +4220,22 @@
   "src": "Komite slaytı",
   "stem": "A. subscapularis'in dallarından biri hangisidir?",
   "o": [
-   "A. thoracoacromialis",
-   "A. thoracica superior",
-   "A. profunda brachii",
    "A. circumflexa scapulae",
-   "A. circumflexa anterior humeri"
+   "A. thoracica superior",
+   "A. circumflexa anterior humeri",
+   "A. profunda brachii",
+   "A. thoracoacromialis"
   ],
   "why": "a. circumflexa scapulae",
   "kod": "Subscapularis: **circumflexa scapulae + thoracodorsalis**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Bu dal ikinci bölümdendir.",
    "B": "Bu dal birinci bölümdendir.",
-   "C": "Bu dal brachialis'tendir.",
-   "E": "Bu dal doğrudan axillaris'tendir."
+   "C": "Bu dal doğrudan axillaris'tendir.",
+   "D": "Bu dal brachialis'tendir.",
+   "E": "Bu dal ikinci bölümdendir."
   }
  },
  {
@@ -4328,22 +4247,22 @@
   "src": "Komite slaytı",
   "stem": "A. subscapularis'in aşağı doğru devam eden dalı hangisidir?",
   "o": [
+   "A. collateralis ulnaris superior",
    "A. suprascapularis",
-   "A. transversa cervicis",
-   "A. intercostalis suprema",
    "A. thoracodorsalis",
-   "A. collateralis ulnaris superior"
+   "A. intercostalis suprema",
+   "A. transversa cervicis"
   ],
   "why": "a. thoracodorsalis",
   "kod": "Subscapularis dalı: **a. thoracodorsalis**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Bu dal truncus thyrocervicalis'tendir.",
-   "B": "Bu dal da thyrocervicalis'tendir.",
-   "C": "Bu dal costocervicalis'tendir.",
-   "E": "Bu dal brachialis'tendir."
+   "A": "Bu dal brachialis'tendir.",
+   "B": "Bu dal truncus thyrocervicalis'tendir.",
+   "D": "Bu dal costocervicalis'tendir.",
+   "E": "Bu dal da thyrocervicalis'tendir."
   }
  },
  {
@@ -4355,9 +4274,9 @@
   "src": "Komite slaytı",
   "stem": "A. brachialis'in çapı ve uzunluğu hangisidir?",
   "o": [
-   "1 mm çapında, 10 cm boyunda",
-   "1,75 cm çapında, 25 cm boyunda",
    "3 cm çapında, 15 cm boyunda",
+   "1,75 cm çapında, 25 cm boyunda",
+   "1 mm çapında, 10 cm boyunda",
    "5 cm çapında, 2,5 cm boyunda",
    "5 mm çapında, 25 cm boyunda"
   ],
@@ -4367,9 +4286,9 @@
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
   "a": "E",
   "x": {
-   "A": "Slayt daha büyük değerler verir.",
+   "A": "3 cm aortanın çapıdır.",
    "B": "1,75 cm aortanın alt uç çapıdır.",
-   "C": "3 cm aortanın çapıdır.",
+   "C": "Slayt daha büyük değerler verir.",
    "D": "Slaytta bu değerler yoktur."
   }
  },
@@ -4382,21 +4301,21 @@
   "src": "Komite slaytı",
   "stem": "Tansiyon hangi arterden ölçülür?",
   "o": [
+   "A. ulnaris",
    "A. axillaris",
    "A. subclavia",
    "A. brachialis",
-   "A. ulnaris",
    "A. radialis"
   ],
   "why": "-@8,30,92,62",
   "kod": "Tansiyon: **a. brachialis**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Bu arter koltuk altındadır.",
-   "B": "Bu arter klavikula altındadır.",
-   "D": "Bu arter elde kavis yapar.",
+   "A": "Bu arter elde kavis yapar.",
+   "B": "Bu arter koltuk altındadır.",
+   "C": "Bu arter klavikula altındadır.",
    "E": "Radialisten nabız alınır."
   }
  },
@@ -4409,21 +4328,21 @@
   "src": "Komite slaytı",
   "stem": "A. brachialis'in en kalın dalı hangisidir ve nerede ayrılır?",
   "o": [
-   "A. profunda brachii; m. teres major altında",
-   "A. ulnaris; dirseğin 1 cm distalinde",
-   "A. collateralis ulnaris inferior; iç epikondilde",
    "A. collateralis ulnaris superior; kolun ortasında",
+   "A. collateralis ulnaris inferior; iç epikondilde",
+   "A. ulnaris; dirseğin 1 cm distalinde",
+   "A. profunda brachii; m. teres major altında",
    "A. radialis; fossa cubiti'de"
   ],
   "why": "A. profunda brachii: A. brachialis’in / en kalın dalı",
   "kod": "En kalın dal: **a. profunda brachii**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bu da uç daldır.",
-   "C": "Bu dal da ince bir daldır.",
-   "D": "Bu dal daha incedir.",
+   "A": "Bu dal daha incedir.",
+   "B": "Bu dal da ince bir daldır.",
+   "C": "Bu da uç daldır.",
    "E": "Bu bir uç daldır."
   }
  },
@@ -4437,21 +4356,21 @@
   "stem": "A. subclavia'nın dört dalından biri hangisidir?",
   "o": [
    "A. profunda brachii",
-   "A. thoracica interna",
-   "A. thoracica lateralis",
    "A. thoracoacromialis",
-   "A. subscapularis"
+   "A. thoracica lateralis",
+   "A. subscapularis",
+   "A. thoracica interna"
   ],
   "why": "3.a.thoracica interna",
   "kod": "Subklavian 4 dal: vertebralis, thyrocervicalis, **thoracica interna**, costocervicalis.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Bu dal a. brachialis'tendir.",
+   "B": "Bu dal da axillaris'tendir.",
    "C": "Bu dal a. axillaris'tendir.",
-   "D": "Bu dal da axillaris'tendir.",
-   "E": "Bu dal axillaris'in en kalın dalıdır."
+   "D": "Bu dal axillaris'in en kalın dalıdır."
   }
  },
  {
@@ -4463,9 +4382,9 @@
   "src": "Komite slaytı",
   "stem": "Aorta thoracica'nın parietal dallarından biri hangisidir?",
   "o": [
+   "Rr. pericardiaci",
    "Rr. mediastinales",
    "Aa. intercostales posteriores",
-   "Rr. pericardiaci",
    "Rr. oesophageales",
    "Rr. bronchiales"
   ],
@@ -4473,10 +4392,10 @@
   "kod": "Parietal: **arka interkostaller**, subkostal, phrenica superior.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu dallar da visseral sayılır.",
-   "C": "Bu dallar perikarda gider.",
+   "A": "Bu dallar perikarda gider.",
+   "B": "Bu dallar da visseral sayılır.",
    "D": "Bu dallar da visseral gruptandır.",
    "E": "Bu dallar visseral gruptandır."
   }
@@ -4491,10 +4410,10 @@
   "stem": "Şemada özofagus alt ucuna dal veren mide arteri hangisidir?",
   "o": [
    "A. gastrica sinistra",
-   "A. gastroomentalis dextra",
    "A. renalis sinistra",
-   "A. colica media",
-   "A. gastrica dextra"
+   "A. gastroomentalis dextra",
+   "A. gastrica dextra",
+   "A. colica media"
   ],
   "why": "A. gastrica sinistra, / Rr. oesophageales",
   "kod": "Özofagus alt ucu: **a. gastrica sinistra** dalları.",
@@ -4502,10 +4421,10 @@
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
   "a": "A",
   "x": {
-   "B": "Bu dal büyük kurvaturdadır.",
-   "C": "Bu dal böbreğe gider.",
-   "D": "Bu dal kolona gider.",
-   "E": "Bu dal hepatik sistemdendir."
+   "B": "Bu dal böbreğe gider.",
+   "C": "Bu dal büyük kurvaturdadır.",
+   "D": "Bu dal hepatik sistemdendir.",
+   "E": "Bu dal kolona gider."
   }
  },
  {
@@ -4518,21 +4437,21 @@
   "stem": "Aorta abdominalis karın boşluğunda neye dayalı olarak iner?",
   "o": [
    "M. psoas major içinde",
-   "Diaphragma kubbesine dayalı olarak",
-   "Peritoneum parietale önünde serbest olarak",
+   "Columna vertebralis'e dayalı olarak",
    "V. cava inferior'un arkasında",
-   "Columna vertebralis'e dayalı olarak"
+   "Diaphragma kubbesine dayalı olarak",
+   "Peritoneum parietale önünde serbest olarak"
   ],
   "why": "Karın boşluğunda columna / vertebralis’e dayalı olarak",
   "kod": "Abdominal aorta: **omurga** üzerinde iner.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Slaytta böyle bir seyir yoktur.",
-   "B": "Diyaframı hiatustan geçer.",
-   "C": "Slayt omurga desteğini belirtir.",
-   "D": "Slaytta bu ilişki verilmez."
+   "C": "Slaytta bu ilişki verilmez.",
+   "D": "Diyaframı hiatustan geçer.",
+   "E": "Slayt omurga desteğini belirtir."
   }
  },
  {
@@ -4544,22 +4463,22 @@
   "src": "Komite slaytı",
   "stem": "Birinci ve ikinci arka interkostal arterler nereden gelir?",
   "o": [
-   "Pars thoracica aortaeden",
-   "Truncus thyrocervicalisten",
+   "A. axillaristen",
    "A. intercostalis supremadan",
+   "Truncus thyrocervicalisten",
    "A. thoracica internadan",
-   "A. axillaristen"
+   "Pars thoracica aortaeden"
   ],
   "why": "Birinci ve ikinci a. intercostalis posteriorlar a. / subclavia’nın truncus costocervicalis’inden",
   "kod": "İlk 2 aralık: **a. intercostalis suprema**.",
   "bolum": "Karın arterleri şeması ve kol dalları (ek)",
   "akilda": "Mezenterik dallar|Mes. sup.: colica media, colica dextra, ileocolica, jejunal-ileal dallar · Mes. inf.: colica sinistra, sigmoid dallar, rectalis superior",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "Aortadan 3-11. dallar çıkar.",
-   "B": "Bu gövdeden tiroid ve skapular dallar çıkar.",
+   "A": "Bu arter koltuk altında dallanır.",
+   "C": "Bu gövdeden tiroid ve skapular dallar çıkar.",
    "D": "Bu arter ön interkostal dalları verir.",
-   "E": "Bu arter koltuk altında dallanır."
+   "E": "Aortadan 3-11. dallar çıkar."
   }
  }
 ]
