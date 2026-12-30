@@ -9,20 +9,20 @@
   "stem": "Streptokokların temel özellikleri hangisinde doğru verilmiştir?",
   "o": [
    "Gram negatif, katalaz negatif",
-   "Gram pozitif, katalaz negatif",
    "Gram negatif, oksidaz pozitif",
    "Gram pozitif, katalaz pozitif",
+   "Gram pozitif, katalaz negatif",
    "Gram pozitif, koagülaz pozitif"
   ],
   "why": "Gram (+) / Katalaz (-)",
   "kod": "Streptokok = Gram (+), **katalaz (–)**.",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Streptokoklar Gram pozitiftir.",
-   "C": "Slaytta Gram pozitif ve katalaz negatif verilir.",
-   "D": "Katalaz pozitiflik stafilokokların özelliğidir.",
+   "B": "Slaytta Gram pozitif ve katalaz negatif verilir.",
+   "C": "Katalaz pozitiflik stafilokokların özelliğidir.",
    "E": "Koagülaz S. aureus'un enzimidir."
   }
  },
@@ -35,22 +35,22 @@
   "src": "Komite slaytı",
   "stem": "Streptokok ailesinde streptokok cinsi dışında hangi cinsler sayılmıştır?",
   "o": [
+   "Gemella ve Aerococcus",
    "Listeria ve Erysipelothrix",
    "Neisseria ve Moraxella",
    "Lactobacillus ve Bifidobacterium",
-   "Staphylococcus ve Micrococcus",
-   "Gemella ve Aerococcus"
+   "Staphylococcus ve Micrococcus"
   ],
   "why": "Streptokok ailesinde streptokok cinsi / Gemella / Aerococcus",
   "kod": "Aile: streptokok + **Gemella + Aerococcus**.",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Gram pozitif çomaklardır.",
-   "B": "Gram negatif koklardır.",
-   "C": "Slayttaki aile üyeleri arasında sayılmaz.",
-   "D": "Bunlar katalaz pozitif koklardır."
+   "B": "Gram pozitif çomaklardır.",
+   "C": "Gram negatif koklardır.",
+   "D": "Slayttaki aile üyeleri arasında sayılmaz.",
+   "E": "Bunlar katalaz pozitif koklardır."
   }
  },
  {
@@ -91,20 +91,20 @@
   "o": [
    "Boğaz sürüntüsünden",
    "İdrar örneğinden",
-   "Puerperal sepsisli hastanın kanından",
    "Deri apsesinden",
-   "Erizipel lezyonundan alınan sürüntüden"
+   "Erizipel lezyonundan alınan sürüntüden",
+   "Puerperal sepsisli hastanın kanından"
   ],
   "why": "1879 Pasteur püerperal sepsisli hastanın kanından / izole etmiştir",
   "kod": "Pasteur 1879: **lohusa humması**, kan.",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Pasteur'ün izolasyonu kandan yapılmıştır.",
    "B": "Slaytta kan örneği belirtilir.",
-   "D": "İzolasyon puerperal sepsiste kandan yapılmıştır.",
-   "E": "Billroth yara ve erizipel lezyonlarından izole etmiştir."
+   "C": "İzolasyon puerperal sepsiste kandan yapılmıştır.",
+   "D": "Billroth yara ve erizipel lezyonlarından izole etmiştir."
   }
  },
  {
@@ -147,7 +147,7 @@
    "A grubu ile C grubu streptokoklar",
    "B grubu ile F grubu streptokoklar",
    "Gemella ile Aerococcus",
-   "Grup D streptokoklar ile Enterococcus türleri"
+   "Grup D streptokoklar ile enterokoklar"
   ],
   "why": "Grup D streptokok ve Enterococcus türleri ayrılmış",
   "kod": "**D grubu ≠ enterokok**: moleküler ayrım.",
@@ -170,9 +170,9 @@
   "src": "Komite slaytı",
   "stem": "Streptokokların oksijen gereksinimi ile ilgili hangisi doğrudur?",
   "o": [
+   "Aerop ya da fakültatif anaeropturlar; peptostreptokoklar zorunlu anaeroptur",
    "Yalnız mikroaerofil ortamda ürerler",
    "Hepsi zorunlu aeroptur",
-   "Aerop ya da fakültatif anaeropturlar; peptostreptokoklar zorunlu anaeroptur",
    "Hepsi zorunlu anaeroptur",
    "Peptostreptokoklar dahil tümü zorunlu aerop olarak ürerler, anaerop üremezler"
   ],
@@ -180,10 +180,10 @@
   "kod": "**Peptostreptokok** = zorunlu anaerop.",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Slaytta böyle bir koşul verilmez.",
-   "B": "Fakültatif anaerop üreme gösterirler.",
+   "B": "Slaytta böyle bir koşul verilmez.",
+   "C": "Fakültatif anaerop üreme gösterirler.",
    "D": "Peptostreptokoklar dışındakiler aerop ya da fakültatif anaeroptur.",
    "E": "Peptostreptokoklar zorunlu anaeroptur."
   }
@@ -197,11 +197,11 @@
   "src": "Komite slaytı",
   "stem": "Streptokoklarda kapsül hangi türlerde bulunur?",
   "o": [
-   "Hiçbir streptokokta kapsül yoktur",
-   "Yalnız viridans streptokoklarda",
-   "Yalnız enterokoklarda",
-   "S. pyogenes, S. agalactiae ve S. pneumoniae",
-   "Yalnız S. pneumoniae"
+   "Hiçbir streptokok türünde bulunmaz",
+   "S. mutans, S. mitis, S. salivarius",
+   "E. faecalis, E. faecium, E. durans",
+   "S. pyogenes, S. agalactiae, S. pneumoniae",
+   "Yalnız S. pneumoniae ve S. mitis"
   ],
   "why": "Kapsülsüz (S.pyogenes, S.agalactia, / S.pneumoniae hariç)",
   "kod": "Kapsüllü üçlü: **pyogenes, agalactiae, pneumoniae**.",
@@ -224,21 +224,21 @@
   "src": "Komite slaytı",
   "stem": "Streptokokların üreme sıcaklığı ve enterokokların tuz özelliği hangisinde doğru verilmiştir?",
   "o": [
-   "4-25 °C arasında ürerler; enterokoklar tuzda ürer",
-   "30-40 °C arasında ürerler; enterokoklar %6,5 NaCl'de üreyebilir",
-   "10-45 °C arasında ürerler; enterokoklar tuzda üreyemez",
-   "Yalnız 37 °C'de ürerler; enterokoklar %10 NaCl'de ürer",
-   "30-40 °C arasında ürerler; enterokoklar tuzda üreyemez"
+   "4-25 °C; enterokoklar %6,5 NaCl'de ürer",
+   "10-45 °C; enterokoklar tuzda üremez",
+   "Yalnız 37 °C; enterokoklar %10 NaCl'de ürer",
+   "30-40 °C; enterokoklar %6,5 NaCl'de ürer",
+   "30-40 °C; enterokoklar tuzda üremez"
   ],
   "why": "30-400C aralığında ürerler / Enterokoklar %6,5 luk NaCl ürer",
   "kod": "Streptokok **30-40 °C**; enterokok **%6,5 NaCl** (+).",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Üreme aralığı 30-40 °C olarak verilir.",
-   "C": "Enterokoklar %6,5 NaCl'de ürer.",
-   "D": "Aralık 30-40 °C, tuz oranı %6,5'tir.",
+   "B": "Enterokoklar %6,5 NaCl'de ürer.",
+   "C": "Aralık 30-40 °C, tuz oranı %6,5'tir.",
    "E": "Enterokokların %6,5 NaCl'de ürediği belirtilir."
   }
  },
@@ -251,8 +251,8 @@
   "src": "Komite slaytı",
   "stem": "Hemoliz tipleri ile streptokok grupları hangisinde doğru eşleşmiştir?",
   "o": [
-   "Beta: A, B, C, G, F – Alfa: D, S. pneumoniae – Gama: non-hemolitik",
    "Gama: A grubu – Beta: non-hemolitik",
+   "Beta: A, B, C, G, F – Alfa: D, S. pneumoniae – Gama: non-hemolitik",
    "Beta: yalnız A grubu – Alfa: diğer tüm gruplar – Gama: yoktur",
    "Alfa: A, B, C – Beta: D grubu",
    "Beta: D ve pnömokok – Alfa: A ve B"
@@ -261,9 +261,9 @@
   "kod": "**Beta: ABCGF**; alfa: D + pnömokok; gama: hemolizsiz.",
   "bolum": "Streptokoklar: genel özellikler",
   "akilda": "Streptokok temel|Gram (+), katalaz (–), hareketsiz, zincir · Hemolize göre: beta (A,B,C,G,F) · alfa (D, pnömokok) · gama (non-hemolitik) · Lancefield 1933: hücre duvarı karbonhidratı",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "A grubu beta hemolitiktir.",
+   "A": "A grubu beta hemolitiktir.",
    "C": "B, C, G ve F grupları da beta hemoliz yapar.",
    "D": "A, B ve C grubu beta hemoliz yapar.",
    "E": "Gruplar yer değiştirmiştir."
@@ -281,19 +281,19 @@
    "Basitrasine duyarlıdır",
    "%10-40 safrada üremez",
    "PYR testi pozitiftir",
-   "%6,5 NaCl'li besiyerinde ürer",
-   "TMP-SXT'ye dirençlidir"
+   "TMP-SXT'ye dirençlidir",
+   "%6,5 NaCl'de ürer"
   ],
   "why": "PYR testi (+) L-pirolidonil / Basitrasine duyarlı / TMP-SXT dirençli / %10-40 Safrada ve %6,5 lik / NaCI üremez",
   "kod": "pyogenes: **PYR (+), basitrasin duyarlı, SXT dirençli, tuzda üremez**.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "A grubu streptokokların tanısında kullanılan özelliktir.",
    "B": "Safrada üreme göstermediği yazar.",
    "C": "L-pirolidonil arilamidaz üretir, PYR pozitiftir.",
-   "E": "Slaytta dirençli olduğu belirtilir."
+   "D": "Slaytta dirençli olduğu belirtilir."
   }
  },
  {
@@ -334,19 +334,19 @@
   "o": [
    "Kapsüllü suşlar daha virülandır",
    "Bakteriyi fagositozdan korur",
-   "Güçlü immünojendir",
    "Tutunmayı sağlar ve mukoid görünüm verir",
+   "Güçlü immünojendir",
    "Hyaluronik asit yapısındadır"
   ],
   "why": "Kapsül : Hyaluronik asit, tutunma, mukoid görünüm / Kapsül bakterileri fagositozdan korur / Kapsüllü suşlar daha virulan / İmmunojenik değil",
   "kod": "Kapsül **hyaluronik asit**: insan dokusuna benzer → immünojen değil.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Virülansı artırdığı yazar.",
    "B": "Kapsülün koruyucu işlevi belirtilir.",
-   "D": "Slaytta bu özellikler verilir.",
+   "C": "Slaytta bu özellikler verilir.",
    "E": "Kapsülün yapısı hyaluronik asittir."
   }
  },
@@ -360,8 +360,8 @@
   "stem": "S. pyogenes'te virülansla ilgili en önemli faktör hangisidir?",
   "o": [
    "Opaklık faktörü",
-   "M proteini",
    "Streptolizin S",
+   "M proteini",
    "C5a peptidaz",
    "Kapsül"
   ],
@@ -369,10 +369,10 @@
   "kod": "**M proteini** = virülansın başı.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "M proteini ile ilişkili yüzey antijenidir.",
-   "C": "Hemolizden sorumlu toksindir.",
+   "B": "Hemolizden sorumlu toksindir.",
    "D": "Kompleman parçalayan enzimdir.",
    "E": "Kapsül virülansı artırır ama en önemli faktör M proteinidir."
   }
@@ -386,22 +386,22 @@
   "src": "Komite slaytı",
   "stem": "M proteini ile ilgili hangisi yanlıştır?",
   "o": [
+   "Fagositozu kolaylaştırır",
    "Sınıf I romatizmal ateşle ilişkilidir",
    "Antifagositik etkilidir",
    "Tipe özgü bağışıklıktan sorumludur",
-   "Yaklaşık 100 farklı serotipi vardır",
-   "Fagositozu kolaylaştırır"
+   "Yaklaşık 100 farklı serotipi vardır"
   ],
   "why": "M proteini / Antifagositik etkili, / Tipe özgü bağışıklıktan sorumlu / 100 kadar farklı serotipi vardır.",
   "kod": "M proteini **antifagositik**, 100 serotip, tipe özgü bağışıklık.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Sınıf I romatizmal ateşle ilişkilendirilir.",
-   "B": "M proteini antifagositik etki gösterir.",
-   "C": "Bağışıklığın tipe özgü olmasını sağlar.",
-   "D": "100 kadar serotipi olduğu belirtilir."
+   "B": "Sınıf I romatizmal ateşle ilişkilendirilir.",
+   "C": "M proteini antifagositik etki gösterir.",
+   "D": "Bağışıklığın tipe özgü olmasını sağlar.",
+   "E": "100 kadar serotipi olduğu belirtilir."
   }
  },
  {
@@ -443,19 +443,19 @@
    "Kapsül üretemezler",
    "PYR testi negatiftir",
    "Daha virülandırlar",
-   "Avirülandırlar",
-   "Yalnız deri enfeksiyonu yaparlar"
+   "Yalnız deri enfeksiyonu yaparlar",
+   "Avirülandırlar"
   ],
   "why": "M proteinini eksprese etmeyen suşlar avirulandır",
   "kod": "**M yoksa virülans yok**.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Kapsül üretimiyle ilgili böyle bir bağ kurulmaz.",
    "B": "M proteini ile PYR testi arasında böyle bir bağ verilmez.",
    "C": "Slaytta avirülan oldukları belirtilir.",
-   "E": "Avirülan oldukları yazar."
+   "D": "Avirülan oldukları yazar."
   }
  },
  {
@@ -468,8 +468,8 @@
   "stem": "Opaklık faktörü (OF) için hangisi doğrudur?",
   "o": [
    "DNA'yı parçalayan bir nükleazdır",
-   "Fibrin pıhtısını çözen bir enzimdir",
    "M proteini ile ilişkili, ortamı opaklaştıran bir lipoproteinazdır",
+   "Fibrin pıhtısını çözen bir enzimdir",
    "Kapsül yapımını ve mukoid koloniyi sağlayan bir sentetaz enzimidir",
    "Hemolizden sorumlu bir toksindir"
   ],
@@ -477,10 +477,10 @@
   "kod": "**OF**: M ile ilişkili lipoproteinaz, deri suşlarında.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "DNA yıkımı streptodornazın işidir.",
-   "B": "Bu etki streptokinaza aittir.",
+   "C": "Bu etki streptokinaza aittir.",
    "D": "OF bir lipoproteinazdır.",
    "E": "Hemolizi streptolizinler yapar."
   }
@@ -494,11 +494,11 @@
   "src": "Komite slaytı",
   "stem": "Opaklık faktörü en çok hangi suşlarla ilişkilidir?",
   "o": [
-   "Deri enfeksiyonundan izole edilen A grubu suşlarla",
-   "B grubu streptokoklarla",
-   "Enterokoklarla",
-   "Pnömokoklarla",
-   "Boğaz enfeksiyonundan izole edilen suşlarla"
+   "Deri enfeksiyonundan A grubu suşlar",
+   "Vajen florasından B grubu suşlar",
+   "Dirençli enterokok suşları",
+   "Kapsüllü pnömokok suşları",
+   "Boğaz enfeksiyonundan A grubu suşlar"
   ],
   "why": "OF öncelikle deri enfeksiyonundan izole edilen grup / A grubu streptokok suşları ile ilişkilidir.",
   "kod": "OF = **deri** kökenli A grubu.",
@@ -523,20 +523,20 @@
   "o": [
    "Antijeniktir, ASO oluşur",
    "Cilt enfeksiyonlarından sonra ASO yanıtı zayıftır",
+   "Oksijene dirençlidir",
    "Lökosit, eritrosit ve trombositleri etkiler",
-   "Kanlı besiyerindeki hemolizden sorumludur",
-   "Oksijene dirençlidir"
+   "Kanlı besiyerindeki hemolizden sorumludur"
   ],
   "why": "Streptolizin O / Lökosit, eritrosit ve trombositleri etkiler. / Kanlı besiyerindeki hemolizden sorumlu / Oksijene duyarlı / Antijenik……Anti steptolizin O oluşur",
   "kod": "**SLO**: oksijene duyarlı, antijenik (ASO); ciltte ASO zayıf.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Antistreptolizin O yanıtı gelişir.",
    "B": "Ciltte inaktivasyon nedeniyle yanıt zayıftır.",
-   "C": "Bu hücrelere etkili olduğu yazar.",
-   "D": "Hemolizden sorumlu olduğu belirtilir."
+   "D": "Bu hücrelere etkili olduğu yazar.",
+   "E": "Hemolizden sorumlu olduğu belirtilir."
   }
  },
  {
@@ -577,20 +577,20 @@
   "o": [
    "Kızıl hastalığındaki döküntülerden sorumludur",
    "Süperantijendir",
-   "Kromozom kontrolünde üretilir",
    "SPE B nekrotizan fasiitle ilişkilidir",
-   "A, B ve C serotipleri vardır"
+   "A, B ve C serotipleri vardır",
+   "Kromozom kontrolünde üretilir"
   ],
   "why": "Eritrojenik toksin -Streptococcal pyrogenic / exotoxin / Kızıl hastalığı….Döküntülerin sebebi / Süperantijen / Faj kontrolünde / A,B,C serotipleri",
   "kod": "Eritrojenik toksin: **faj** kontrolünde, süperantijen, kızıl.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Döküntülerin nedeni olarak verilir.",
    "B": "Süperantijen olduğu belirtilir.",
-   "D": "SP B ile nekrotizan fasiit ilişkisi verilir.",
-   "E": "Üç serotipi olduğu yazar."
+   "C": "SP B ile nekrotizan fasiit ilişkisi verilir.",
+   "D": "Üç serotipi olduğu yazar."
   }
  },
  {
@@ -606,7 +606,7 @@
    "SPE B – glomerülonefrit; SPE C – impetigo",
    "SPE A – kızıl; SPE C – romatizmal ateş",
    "SPE A – erizipel; SPE B – farenjit",
-   "SPE A – toksik şok sendromu; SPE B – nekrotizan fasiit"
+   "SPE A – toksik şok; SPE B – nekrotizan fasiit"
   ],
   "why": "SP A streptokoksik toksik şok sendromu ilişkili / SP B ile nekrotizan fasiit ilişkisi",
   "kod": "**A = şok**, **B = fasiit (et yiyen)**.",
@@ -656,21 +656,21 @@
   "src": "Komite slaytı",
   "stem": "Streptodornaz (DNAse) için hangisi doğrudur?",
   "o": [
-   "Apse içindeki DNA'yı yıkar ve dört formu vardır",
-   "Fibrin pıhtısını çözer, iki formu vardır",
+   "Fibrin pıhtısını çözer",
    "Hyaluronik asidi yıkar",
    "Kompleman C5a'yı parçalar",
+   "Apse içindeki DNA'yı yıkar",
    "Hücre membranında por açar"
   ],
   "why": "DNAze (Streptodornaz); / Abse içindeki DNA’yı yıkar. Dört formu var (A,B,C, D)",
   "kod": "Streptodornaz: apsedeki **DNA**'yı sulandırır, 4 form (A-D).",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Fibrinolitik etki streptokinazındır.",
-   "C": "Hyaluronidazın işlevidir.",
-   "D": "Bu etki C5a peptidazındır.",
+   "A": "Fibrinolitik etki streptokinazındır.",
+   "B": "Hyaluronidazın işlevidir.",
+   "C": "Bu etki C5a peptidazındır.",
    "E": "Por açma streptolizinlerin etkisidir."
   }
  },
@@ -710,21 +710,21 @@
   "src": "Komite slaytı",
   "stem": "C5a peptidazın işlevi hangisidir?",
   "o": [
-   "Fibrin pıhtısını eritip yayılımı kolaylaştırır",
-   "DNA'yı parçalar",
-   "Eritrositleri parçalar",
-   "Kompleman C5a'yı parçalayıp lökosit aktivasyonunu önler",
-   "Hyaluronik asidi yıkar"
+   "Fibrin pıhtısını eritmek",
+   "Apse içindeki DNA'yı parçalamak",
+   "Lökosit aktivasyonunu önlemek",
+   "Eritrositleri parçalamak",
+   "Hyaluronik asidi yıkmak"
   ],
   "why": "C5a peptidase / Kompleman parçalayarak lökosit aktivasyonunu önler",
   "kod": "**C5a peptidaz**: çağrı sinyalini keser, lökosit gelmez.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Bu etki streptokinaza aittir.",
    "B": "Streptodornazın işlevidir.",
-   "C": "Hemoliz streptolizinlerin işidir.",
+   "D": "Hemoliz streptolizinlerin işidir.",
    "E": "Hyaluronidazın görevidir."
   }
  },
@@ -764,9 +764,9 @@
   "src": "Komite slaytı",
   "stem": "S. pyogenes'in non-süpüratif komplikasyonları hangileridir?",
   "o": [
+   "Romatizmal ateş ve glomerülonefrit",
    "Nekrotizan fasiit ve selülit",
    "Otit ve menenjit",
-   "Akut romatizmal ateş ve glomerülonefrit",
    "Peritonsiller apse ve sinüzit",
    "Kızıl ve erizipel"
   ],
@@ -774,10 +774,10 @@
   "kod": "Non-süpüratif ikili: **ARA + AGN**.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Süpüratif/toksik deri tablolarıdır.",
-   "B": "Süpüratif enfeksiyonlar arasında sayılır.",
+   "B": "Süpüratif/toksik deri tablolarıdır.",
+   "C": "Süpüratif enfeksiyonlar arasında sayılır.",
    "D": "Bunlar süpüratif tablolardır.",
    "E": "Toksin ve deri tablolarıdır, non-süpüratif komplikasyon değildir."
   }
@@ -845,21 +845,21 @@
   "src": "Komite slaytı",
   "stem": "Kızıl hastalığındaki yaygın eritematöz döküntüye ne yol açar?",
   "o": [
-   "Eritrojenik toksin",
    "Hyaluronidaz",
-   "Streptolizin S",
+   "Streptolizin S ve O",
    "M proteini",
+   "Eritrojenik toksin",
    "C5a peptidaz"
   ],
   "why": "Kızıl / Eritrojenik toksin/streptekokal pirojenik toksin / Vücutta yaygın eritematöz döküntü",
   "kod": "Kızıl = **eritrojenik toksin** döküntüsü.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Yayılma faktörüdür.",
-   "C": "Hemolizden sorumlu toksindir.",
-   "D": "Antifagositik virülans faktörüdür.",
+   "A": "Yayılma faktörüdür.",
+   "B": "Hemolizden sorumlu toksindir.",
+   "C": "Antifagositik virülans faktörüdür.",
    "E": "Kompleman parçalayan enzimdir."
   }
  },
@@ -872,21 +872,21 @@
   "src": "Komite slaytı",
   "stem": "Streptokoksik toksik şok sendromu ile ilgili hangisi doğrudur?",
   "o": [
-   "Yalnız kapsülsüz suşlarla oluşur",
-   "Eritrojenik toksin C ile ilişkilidir",
-   "Yalnız yenidoğanlarda görülür",
-   "Genelde pirojenik ekzotoksin A üreten ve belirgin kapsüllü suşlarla oluşur",
-   "Hiçbir zaman bakteriyemiye eşlik etmez ve toksin üretimi görülmez"
+   "Ekzotoksin A üreten kapsüllü suşlarla oluşur",
+   "Ekzotoksin A üreten kapsülsüz suşlarla oluşur",
+   "Eritrojenik toksin C ile oluşur",
+   "Yalnız yenidoğan döneminde görülür",
+   "Bakteriyemiye hiçbir zaman eşlik etmez"
   ],
   "why": "Genelde pirojenik ekzotoksin A ve belirgin kapsülü olan / suşların oluşturduğu stafilokoksik TŞS benzer tablo",
   "kod": "Strep TŞS: **SPE A + kapsül**, bakteriyemi/cilt enfeksiyonuyla.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Belirgin kapsüllü suşlar sorumlu tutulur.",
-   "B": "Slaytta ekzotoksin A ile ilişkilendirilir.",
-   "C": "Böyle bir yaş sınırlaması verilmez.",
+   "B": "Belirgin kapsüllü suşlar sorumlu tutulur.",
+   "C": "Slaytta ekzotoksin A ile ilişkilendirilir.",
+   "D": "Böyle bir yaş sınırlaması verilmez.",
    "E": "Sıklıkla bakteriyemi ya da ağır cilt enfeksiyonuna eşlik eder."
   }
  },
@@ -929,19 +929,19 @@
    "Geçirilmiş enterokolit",
    "Geçirilmiş idrar yolu enfeksiyonu",
    "Geçirilmiş pnömoni",
-   "Geçirilmiş deri enfeksiyonu",
-   "Geçirilmiş A grubu streptokok farenjiti"
+   "Geçirilmiş farenjit",
+   "Geçirilmiş impetigo"
   ],
   "why": "Akut romatizmal ateş (ARA) / Geçirilmiş grup A streptokokal farenjit ile ilişkilidir",
   "kod": "ARA = **boğaz** sonrası; AGN = boğaz ya da **deri** sonrası.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Böyle bir ilişki kurulmaz.",
    "B": "ARA farenjitle ilişkilendirilir.",
    "C": "Slaytta ARA farenjit sonrası verilir.",
-   "D": "Deri enfeksiyonu sonrası tablo glomerülonefrittir."
+   "E": "Deri enfeksiyonu sonrası tablo glomerülonefrittir."
   }
  },
  {
@@ -953,20 +953,20 @@
   "src": "Komite slaytı",
   "stem": "Poststreptokoksik akut glomerülonefritin patogenezi hangisinde doğru verilmiştir?",
   "o": [
-   "Bakterinin glomerülde çoğalması",
-   "Sitoplazmik membran antijeni ile glomerül bazal membranının antijenik benzerliği",
-   "Hemolizin böbrek hasarı yapması",
-   "Toksinin böbrek tübül hücrelerine doğrudan etkisiyle hasar yapması",
-   "Kapsülün damar tıkaması"
+   "Bakterinin glomerül içinde çoğalması",
+   "Hemolizinin glomerül bazal membranını eritmesi",
+   "Bakteri membranı ile glomerül arasında antijenik benzerlik",
+   "Toksinin böbrek tübül hücrelerine doğrudan etkisi",
+   "Kapsülün glomerül damarlarını tıkaması"
   ],
   "why": "Sitoplazmik membran Ag’i ile glomerular bazal / membranının antijenik benzerliği",
   "kod": "AGN: **moleküler taklit** (membran Ag ≈ bazal membran).",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Tablo immün aracılıdır.",
-   "C": "Mekanizma antijenik benzerliktir.",
+   "B": "Mekanizma antijenik benzerliktir.",
    "D": "Slaytta antijenik benzerlik mekanizması verilir.",
    "E": "Böyle bir mekanizma belirtilmez."
   }
@@ -981,21 +981,21 @@
   "stem": "Poststreptokoksik akut glomerülonefritin bulguları hangileridir?",
   "o": [
    "Ateş, eklem ağrısı ve kalp üfürümü",
-   "Döküntü ve boğaz ağrısı",
-   "Ödem, hipertansiyon, hematüri ve proteinüri",
+   "Döküntü, boğaz ağrısı ve ateş",
    "Sarılık ve kaşıntı",
-   "Kanlı ishal ve karın ağrısı"
+   "Kanlı ishal, karın ağrısı ve ateş",
+   "Hipertansiyon, hematüri ve proteinüri"
   ],
   "why": "Ödem, hipertansiyon, hematüri, proteinüri",
   "kod": "AGN dörtlüsü: **ödem, hipertansiyon, hematüri, proteinüri**.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Bu bulgular romatizmal ateşe aittir.",
    "B": "Bu bulgular kızıl ve farenjitte görülür.",
-   "D": "AGN bulguları arasında verilmez.",
-   "E": "Tablo böbrek tutulumuyla seyreder."
+   "C": "AGN bulguları arasında verilmez.",
+   "D": "Tablo böbrek tutulumuyla seyreder."
   }
  },
  {
@@ -1009,20 +1009,20 @@
   "o": [
    "Kapsül şişme reaksiyonu yapmak",
    "Hızlı antijen testi yapmak",
+   "Bakteriyi üretmek",
    "ASO bakmak",
-   "Anti-DNAse B bakmak",
-   "Bakteriyi üretmek"
+   "Anti-DNAse B bakmak"
   ],
   "why": "Tanı-AGBHS / En önemli nokta bakteriyi üretmek",
   "kod": "Tanıda önce **kültür**; hızlı antijen özgün, ASO geçmişi gösterir.",
   "bolum": "A grubu: S. pyogenes",
   "akilda": "S. pyogenes|PYR (+) · basitrasine duyarlı · TMP-SXT dirençli · safrada ve %6,5 NaCl'de üremez · M proteini en önemli virülans",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Pnömokok serotiplemesinde kullanılır.",
    "B": "Tanıyı çabuklaştırır ama en önemli nokta üretmektir.",
-   "C": "ASO geçirilmiş enfeksiyonu gösterir, en önemli nokta üretmektir.",
-   "D": "Deri enfeksiyonlarında yardımcı bir testtir."
+   "D": "ASO geçirilmiş enfeksiyonu gösterir, en önemli nokta üretmektir.",
+   "E": "Deri enfeksiyonlarında yardımcı bir testtir."
   }
  },
  {
@@ -1034,22 +1034,22 @@
   "src": "Komite slaytı",
   "stem": "S. agalactiae'nin hemoliz ve yerleşim özellikleri hangisinde doğru verilmiştir?",
   "o": [
-   "Beta hemoliz zonu dardır; ürogenital bölge, sindirim sistemi ve üst solunum yolu florasında bulunur",
-   "Beta hemoliz yapar; insanda bulunmaz",
-   "Hemoliz yapmaz; yalnız deride bulunur",
-   "Geniş zonlu beta hemoliz yapar; yalnız barsak florasında bulunur, vajende bulunmaz",
-   "Alfa hemoliz yapar; yalnız boğazda bulunur"
+   "Dar zonlu beta hemoliz; insanda bulunmaz",
+   "Hemolizsiz; yalnız deri yüzeyi",
+   "Geniş zonlu beta hemoliz; yalnız barsak",
+   "Alfa hemoliz; yalnız boğaz mukozası",
+   "Dar zonlu beta hemoliz; ürogenital bölge"
   ],
   "why": "Beta hemoliz zonu dardır / Ürogenital bölge, sindirim sistemi ve üst solunum yolları / florasında bulunur.",
   "kod": "B grubu: **dar zonlu** beta hemoliz, ürogenital flora.",
   "bolum": "B grubu ve diğer beta hemolitikler",
   "akilda": "S. agalactiae|Basitrasine dirençli · CAMP (+) · hippurat hidrolizi (+) · eskülin (–) · serotip III yenidoğanda en sık · kapsülde sialik asit",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Florada bulunduğu belirtilir.",
-   "C": "Dar zonlu beta hemoliz yapar.",
-   "D": "Zon dar olarak tarif edilir.",
-   "E": "Beta hemoliz yapar ve birçok bölgede bulunur."
+   "A": "Florada bulunduğu belirtilir.",
+   "B": "Dar zonlu beta hemoliz yapar.",
+   "C": "Zon dar olarak tarif edilir.",
+   "D": "Beta hemoliz yapar ve birçok bölgede bulunur."
   }
  },
  {
@@ -1062,20 +1062,20 @@
   "stem": "Ürogenital bölgeden izole edilen beta hemolitik streptokoklar arasında ilk sırada hangisi yer alır?",
   "o": [
    "S. pyogenes",
+   "S. agalactiae",
    "S. bovis",
    "Enterococcus faecalis",
-   "S. agalactiae",
    "S. pneumoniae"
   ],
   "why": "Ürogenital bölgede izole edilen beta hemolitik streptokoklar / arasında ilk sırada",
   "kod": "Ürogenital beta hemolitik = **agalactiae**.",
   "bolum": "B grubu ve diğer beta hemolitikler",
   "akilda": "S. agalactiae|Basitrasine dirençli · CAMP (+) · hippurat hidrolizi (+) · eskülin (–) · serotip III yenidoğanda en sık · kapsülde sialik asit",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Boğaz ve deri enfeksiyonlarının başlıca etkenidir.",
-   "B": "Alfa ya da non-hemolitik D grubu streptokoktur.",
-   "C": "Ürogenital bölgede bulunur ama beta hemolitik grupta ilk sırada verilmez.",
+   "C": "Alfa ya da non-hemolitik D grubu streptokoktur.",
+   "D": "Ürogenital bölgede bulunur ama beta hemolitik grupta ilk sırada verilmez.",
    "E": "Alfa hemolitiktir, ürogenital florada ilk sırada değildir."
   }
  },
@@ -1118,19 +1118,19 @@
    "Serotip V; sepsiste %60, menenjitte %80",
    "Serotip III; sepsiste %20, menenjitte %30",
    "Serotip II; sepsiste %40, menenjitte %50",
-   "Serotip I; sepsiste %80, menenjitte %60",
-   "Serotip III; sepsiste %60, menenjitte %80"
+   "Serotip III; sepsiste %60, menenjitte %80",
+   "Serotip I; sepsiste %80, menenjitte %60"
   ],
   "why": "Serotype III / Yenidoğan enfeksiyonlarında en sık suş / Neonatal sepsisli bebeklerde……………% 60 / Menenjitli bebeklerden…………. %80",
   "kod": "**Serotip III**: sepsis %60, menenjit %80.",
   "bolum": "B grubu ve diğer beta hemolitikler",
   "akilda": "S. agalactiae|Basitrasine dirençli · CAMP (+) · hippurat hidrolizi (+) · eskülin (–) · serotip III yenidoğanda en sık · kapsülde sialik asit",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "En sık suş serotip III'tür.",
    "B": "Oranlar %60 ve %80'dir.",
    "C": "Slayttaki serotip III'tür.",
-   "D": "Slaytta serotip III ve oranlar farklı verilir."
+   "E": "Slaytta serotip III ve oranlar farklı verilir."
   }
  },
  {
@@ -1196,11 +1196,11 @@
   "src": "Komite slaytı",
   "stem": "Grup B beta hemolitik streptokoklar hangi dönemde ve hangi tablolarda öne çıkar?",
   "o": [
-   "Ergende diş çürüğünde",
-   "Yaşlıda lober pnömonide",
-   "Çocukta idrar yolu enfeksiyonu ve piyelonefritte",
-   "Yenidoğan ve perinatal dönemde menenjit, sepsis ve pnömonide",
-   "Erişkinde farenjit ve kızılda"
+   "Ergende diş çürüğü",
+   "Yaşlıda lober pnömoni",
+   "Çocukta sistit ve piyelonefrit",
+   "Yenidoğanda menenjit ve sepsis",
+   "Erişkinde farenjit ve kızıl"
   ],
   "why": "Grup B β-hemolitik streptokoklar, yenidoğan ve perinatal / dönemlerde önemli bir hastalık sebebidir / Yenidoğanda menenjit, sepsis ve pnömoninin en önemli / nedenlerinden",
   "kod": "B grubu = **yenidoğan** (menenjit, sepsis, pnömoni).",
@@ -1250,11 +1250,11 @@
   "src": "Komite slaytı",
   "stem": "C grubu streptokoklar A grubuyla neden karışabilir ve nasıl ayrılır?",
   "o": [
-   "PYR negatif oldukları için karışır; eskülinle ayrılır",
-   "Hemoliz yapmadıkları için karışır; katalazla ayrılır",
-   "Optokine duyarlı oldukları için karışır; safrada erime testiyle birbirinden ayırt edilirler",
-   "CAMP pozitif oldukları için karışır; hippuratla ayrılır",
-   "Basitrasine duyarlı oldukları için karışır; serolojik tiplendirme ya da TMP-SXT duyarlılığıyla ayrılır"
+   "PYR negatifliği; eskülin ile ayrılır",
+   "Hemoliz yapmaması; katalaz ile ayrılır",
+   "Optokin duyarlılığı; safrada erime ile ayrılır",
+   "CAMP pozitifliği; hippurat ile ayrılır",
+   "Basitrasin duyarlılığı; TMP-SXT ile ayrılır"
   ],
   "why": "Basitrasine duyarlılıkları nedeniyle A grubuna ile karışabilir. / Bu durumda seroljik tiplendirme ya da TPM-SXT duyarlılığı",
   "kod": "C grubu basitrasine duyarlı → **SXT** ile ayır (A grubu SXT dirençli).",
@@ -1277,10 +1277,10 @@
   "src": "Komite slaytı",
   "stem": "C grubu streptokoklar için hangisi doğrudur?",
   "o": [
-   "ASO hiç yükselmez",
-   "Hemoliz yapmazlar",
-   "Glomerülonefrit yapmazlar",
-   "ASO yükselebilir ve poststreptokoksik AGN gelişebilir",
+   "ASO yükselmez, AGN gelişebilir",
+   "Hemoliz yapmaz, kapsülsüzdür",
+   "ASO yükselebilir, AGN gelişmez",
+   "ASO yükselebilir, AGN gelişebilir",
    "Yalnız yenidoğan döneminde hastalık yaparlar"
   ],
   "why": "Bu bakterilerle gelişen infeksiyonlarda ASO yükselebilir, / Poststreptokok AGN gelişebilir (S. equisimilis, S. anginosus).",
@@ -1332,21 +1332,21 @@
   "stem": "Pnömokokla ilgili tarihsel bilgiler arasında hangisi yanlıştır?",
   "o": [
    "1881'de keşfedilmiştir",
-   "1915'te Lancefield tarafından gruplandırılmıştır",
    "1940'a kadar 80 serotip saptanmıştır",
    "1883'te lober pnömoni ile bağlantısı saptanmıştır",
-   "1884'te Gram boyama ile ayrımı yapılmıştır"
+   "1884'te Gram boyama ile ayrımı yapılmıştır",
+   "1915'te Lancefield tarafından gruplandırılmıştır"
   ],
   "why": "1881 …….Leo Escolar keşfetmiş / 1883’te lober pnömoni ile bağlantı saptanmıştır / 1884’te Gram boyama ile ayırım / 1940’a kadar 80 serotip saptanmıştır",
   "kod": "Pnömokok: 1881 keşif, 1883 lober pnömoni, 1884 Gram, 1940'ta **80 serotip**.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Slaytta 1881 yılı verilir.",
-   "C": "Slaytta bu bilgi verilir.",
-   "D": "Bağlantı 1883'te kurulmuştur.",
-   "E": "Gram boyamayla ayrım 1884'tedir."
+   "B": "Slaytta bu bilgi verilir.",
+   "C": "Bağlantı 1883'te kurulmuştur.",
+   "D": "Gram boyamayla ayrım 1884'tedir."
   }
  },
  {
@@ -1358,22 +1358,22 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokun safrada erime özelliği hangi yoğunluklarda tanımlanmıştır?",
   "o": [
+   "%2 safra tuzu ya da %20 sığır safrası",
    "%0,5 safra tuzu ya da %2 sığır safrası",
    "%6,5 NaCl ya da %40 safra",
    "%20 safra tuzu ya da %2 sığır safrası",
-   "%10 safra tuzu ya da %5 sığır safrası",
-   "%2 safra tuzu ya da %20 sığır safrası"
+   "%10 safra tuzu ya da %5 sığır safrası"
   ],
   "why": "%2 lik safra tuzu yada %20 sığır safrasında / erirler………Safrada erime özelliği",
   "kod": "Safrada erime: **%2 safra tuzu / %20 sığır safrası**.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Oranlar slaytta farklıdır.",
-   "B": "Bu değerler enterokok ve D grubu için kullanılır.",
-   "C": "Oranlar yer değiştirmiştir.",
-   "D": "Slaytta %2 ve %20 verilir."
+   "B": "Oranlar slaytta farklıdır.",
+   "C": "Bu değerler enterokok ve D grubu için kullanılır.",
+   "D": "Oranlar yer değiştirmiştir.",
+   "E": "Slaytta %2 ve %20 verilir."
   }
  },
  {
@@ -1415,19 +1415,19 @@
    "Çin harfleri biçiminde çomaklar",
    "Böbrek biçiminde Gram negatif diplokoklar",
    "Üzüm salkımı gibi kümeler",
-   "Mum alevi şeklinde kapsüllü diplokoklar",
-   "Uzun zincirler yapan koklar"
+   "Uzun zincirler yapan koklar",
+   "Mum alevi şeklinde kapsüllü diplokoklar"
   ],
   "why": "Alfa hemolitik / Kapsüllü, Katalaz negatif / Mum alevi şeklinde diplokoklar",
   "kod": "Pnömokok = **mum alevi** diplokok, kapsüllü.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "Bu dizilim C. diphtheriae'ye aittir.",
    "B": "Bu görünüm Neisseria'ya aittir.",
    "C": "Bu görünüm stafilokoklara aittir.",
-   "E": "Zincir dizilim diğer streptokoklarda görülür."
+   "D": "Zincir dizilim diğer streptokoklarda görülür."
   }
  },
  {
@@ -1468,19 +1468,19 @@
   "o": [
    "Katalaz üretir; H₂O₂'yi parçalar",
    "Oksidaz üretir; kanlı ortamda erir",
-   "H₂O₂ üretir; katalaz varlığında (eritrositli besiyerinde) daha iyi ürer",
    "H₂O₂ üretir; katalaz varlığında hiç üreyemez, kanlı besiyerinde ölür",
+   "H₂O₂ üretir; katalaz varlığında (eritrositli besiyerinde) daha iyi ürer",
    "H₂O₂ üretmez; oksijensiz ortamda ürer"
   ],
   "why": "Flavoenzyme sistemi H2O2 üretir / Katalaz varlığında daha iyi büyür (Eritrosit)",
   "kod": "Pnömokok **H₂O₂** üretir; kanlı agardaki katalaz onu kurtarır.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Streptokoklar katalaz negatiftir.",
    "B": "Slaytta flavoenzim sistemi ve H₂O₂ verilir.",
-   "D": "Katalaz varlığında daha iyi ürediği belirtilir.",
+   "C": "Katalaz varlığında daha iyi ürediği belirtilir.",
    "E": "Flavoenzim sistemi H₂O₂ üretir."
   }
  },
@@ -1493,9 +1493,9 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokta serotiplendirme hangi yöntemle yapılır ve kaç serotip belirlenmiştir?",
   "o": [
-   "Kapsül şişme (Quellung) reaksiyonu; 80'den fazla serotip",
    "Hippurat hidroliz testi ile ayrım; 23 ayrı serotip",
    "PYR testi; 13 serotip",
+   "Kapsül şişme (Quellung) reaksiyonu; 80'den fazla serotip",
    "CAMP deneyi; 20 serotip",
    "Optokin diski; 5 serotip"
   ],
@@ -1503,10 +1503,10 @@
   "kod": "**Quellung** = kapsül şişmesi; 80'den çok serotip.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Hippurat testi B grubu için kullanılır.",
-   "C": "PYR enzim testidir, serotiplemede kullanılmaz.",
+   "A": "Hippurat testi B grubu için kullanılır.",
+   "B": "PYR enzim testidir, serotiplemede kullanılmaz.",
    "D": "CAMP deneyi B grubu streptokoklarda kullanılır.",
    "E": "Optokin tür ayrımında kullanılır."
   }
@@ -1521,20 +1521,20 @@
   "stem": "Türkiye'de en sık görülen pnömokok serogrupları hangileridir?",
   "o": [
    "8, 10, 11, 12, 14",
+   "19, 23, 6, 9, 3",
    "1, 2, 4, 5, 7",
    "5, 8, 15, 18, 20",
-   "19, 23, 6, 9, 3",
    "13, 16, 17, 21, 22"
   ],
   "why": "Türkiyede En sık serogrup 19, 23, 6, 9, 3",
   "kod": "Türkiye'de **19-23-6-9-3**.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Bu serogruplar slaytta verilmez.",
-   "B": "Slaytta en sık serogruplar 19, 23, 6, 9 ve 3'tür.",
-   "C": "En sık grupların listesi farklıdır.",
+   "C": "Slaytta en sık serogruplar 19, 23, 6, 9 ve 3'tür.",
+   "D": "En sık grupların listesi farklıdır.",
    "E": "Slayttaki liste 19, 23, 6, 9, 3'tür."
   }
  },
@@ -1551,7 +1551,7 @@
    "Hyaluronik asidi yıkar",
    "IgG'nin Fc kısmına bağlanır",
    "Fibrin pıhtısını çözer",
-   "IgA ve sekretuvar IgA'yı parçalar"
+   "Sekretuvar IgA'yı parçalar"
   ],
   "why": "Salgısal IgA1proteaz önemli bir virulans faktörü / IgA ve sekretuvar IgA yı parçalar",
   "kod": "**IgA1 proteaz**: mukozanın bekçisini keser.",
@@ -1574,11 +1574,11 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokun pnömolizin ve nöraminidazının etkileri hangisinde doğru verilmiştir?",
   "o": [
-   "İkisi de kapsül yapımını sağlar",
-   "Pnömolizin yayılımı sağlar; nöraminidaz eritrositlerde hemoliz yapar",
-   "Pnömolizin hücre membranında harabiyet yapar; nöraminidaz yayılımı kolaylaştırır",
-   "Pnömolizin IgA'yı parçalar",
-   "Nöraminidaz kompleman aktive eder"
+   "Pnömolizin de nöraminidaz da kapsül yapımını sağlar",
+   "Pnömolizin yayılımı sağlar; nöraminidaz hemoliz yapar",
+   "Pnömolizin membranı bozar; nöraminidaz yayılımı sağlar",
+   "Pnömolizin IgA'yı parçalar; nöraminidaz yayılımı sağlar",
+   "Pnömolizin membranı bozar; nöraminidaz komplemanı aktive eder"
   ],
   "why": "Pnomolizin / Hücre membranında harabiyete / Nöraminidaz / Hücre memranı parçalayarak bakterinin yayılımı / kolaylaştır",
   "kod": "Pnömolizin **deler**, nöraminidaz **yol açar**.",
@@ -1602,20 +1602,20 @@
   "stem": "Pnömokokun nazofarenks taşıyıcılık oranı hangi aralıkta verilmiştir?",
   "o": [
    "%1-5",
-   "%5-75",
    "%80-95",
    "Taşıyıcılık görülmez",
+   "%5-75",
    "%0,1-1"
   ],
   "why": "Nazofarenkste %5–75 taşıyıcılık",
   "kod": "Boğazda pnömokok taşıyıcılığı **%5-75**.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Slaytta aralık %5-75 olarak verilir.",
-   "C": "Taşıyıcılık aralığı %5-75'tir.",
-   "D": "Nazofarenkste taşıyıcılık belirtilir.",
+   "B": "Taşıyıcılık aralığı %5-75'tir.",
+   "C": "Nazofarenkste taşıyıcılık belirtilir.",
    "E": "Slayttaki oran çok daha yüksektir."
   }
  },
@@ -1628,9 +1628,9 @@
   "src": "Komite slaytı",
   "stem": "Toplumdan edinilen pnömonide en sık karşılaşılan etken hangisidir?",
   "o": [
+   "Streptococcus pneumoniae",
    "Enterococcus faecalis",
    "Viridans streptokoklar",
-   "Streptococcus pneumoniae",
    "Staphylococcus aureus",
    "Streptococcus pyogenes"
   ],
@@ -1638,10 +1638,10 @@
   "kod": "Toplum kökenli pnömoni = **pnömokok**.",
   "bolum": "Pnömokok",
   "akilda": "S. pneumoniae|Mum alevi diplokok · alfa hemolitik · optokine duyarlı · safrada erir · inülini fermente eder · kapsül = en belirgin virülans · Quellung ile serotip",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
-   "B": "Endokardit ve diş çürüğüyle ilişkilidir.",
+   "B": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
+   "C": "Endokardit ve diş çürüğüyle ilişkilidir.",
    "D": "Grip sonrası ve hastane kaynaklı tablolarda öne çıkar.",
    "E": "Boğaz ve deri enfeksiyonlarıyla anılır."
   }
@@ -1709,11 +1709,11 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokun koloni görünümü hangisidir?",
   "o": [
-   "Mukoid, yayılan koloniler",
-   "Pigmentli sarı koloniler",
-   "Beta hemolitik, kuru ve buruşuk koloniler",
-   "Alfa hemolitik, ortası göbekli S tipi koloniler",
-   "Hemolizsiz, siyah koloniler"
+   "Alfa hemolitik, mukoid yayılan koloni",
+   "Beta hemolitik, sarı pigmentli koloni",
+   "Beta hemolitik, kuru ve buruşuk koloni",
+   "Alfa hemolitik, ortası göbekli koloni",
+   "Hemolizsiz, siyah pigmentli koloni"
   ],
   "why": "Alfa hemolitik, S-tipi ortası göbekli koloniler",
   "kod": "Pnömokok kolonisi: **göbekli (otolizin) S** koloni.",
@@ -1871,7 +1871,7 @@
   "src": "Komite slaytı",
   "stem": "Viridans streptokoklar için hangisi yanlıştır?",
   "o": [
-   "Yüksek virülanslıdırlar ve serumla parçalanmazlar",
+   "Yüksek virülanslıdırlar",
    "Yalnız epitel yüzeyinde kolonize olurlar",
    "Serum ve lizozoma hassastırlar",
    "Düşük virülanslıdırlar",
@@ -1898,21 +1898,21 @@
   "src": "Komite slaytı",
   "stem": "Viridans streptokoklar pnömokoklardan ve enterokoklardan hangi özelliklerle ayrılır?",
   "o": [
-   "Pnömokoktan safrada erime; enterokoktan tuzlu buyyonda üreme ile ayrılır",
-   "Pnömokoktan PYR pozitifliği; enterokoktan katalaz ile",
-   "Pnömokoktan basitrasin; enterokoktan eskülin ile",
-   "Pnömokoktan optokin direnci ve safrada erimeme; enterokoktan %6,5 NaCl'de üreyememe",
-   "Pnömokoktan CAMP; enterokoktan hippurat ile"
+   "Pnömokoktan safrada erime; enterokoktan tuzda üreme",
+   "Pnömokoktan optokin direnci; enterokoktan tuzda ürememe",
+   "Pnömokoktan PYR pozitifliği; enterokoktan katalaz",
+   "Pnömokoktan basitrasin; enterokoktan eskülin",
+   "Pnömokoktan CAMP testi; enterokoktan hippurat"
   ],
   "why": "Optokine dirençli olmaları, / Safrada erimemeleri...... ile ayrılırlar. / %6.5 NaCl buyyonda üreyememeleri ile",
   "kod": "Viridans: optokin **dirençli**, safrada **erimez**, tuzda **üremez**.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "D",
+  "a": "B",
   "x": {
    "A": "Viridans safrada erimez, tuzda üremez.",
-   "B": "Slayttaki ölçütler optokin, safra ve tuzdur.",
-   "C": "Slaytta bu ölçütler verilmez.",
+   "C": "Slayttaki ölçütler optokin, safra ve tuzdur.",
+   "D": "Slaytta bu ölçütler verilmez.",
    "E": "Bu testler B grubu streptokoklarda kullanılır."
   }
  },
@@ -1927,20 +1927,20 @@
   "o": [
    "Protez kapak endokarditi",
    "Marantik endokardit",
+   "Subakut bakteriyel endokardit",
    "Sağ kalp (triküspit) endokarditi",
-   "Akut nekrotizan endokardit",
-   "Subakut bakteriyel endokardit"
+   "Akut nekrotizan endokardit"
   ],
   "why": "Subakut bakteriyel endokardit",
   "kod": "Viridans = **SBE** (subakut).",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Yabancı cisim enfeksiyonu S. epidermidis ile ilişkilidir.",
    "B": "Bakteriyel olmayan tablodur, slaytta geçmez.",
-   "C": "Bu tablo İV ilaç bağımlılarında S. aureus ile görülür.",
-   "D": "Slaytta subakut tablo verilir."
+   "D": "Bu tablo İV ilaç bağımlılarında S. aureus ile görülür.",
+   "E": "Slaytta subakut tablo verilir."
   }
  },
  {
@@ -1979,22 +1979,22 @@
   "src": "Komite slaytı",
   "stem": "Viridans streptokoklara bağlı endokardit en çok hangi durumda gelişir?",
   "o": [
-   "Konjenital ya da romatizmal kapak hastalığı olanlarda ağız içi girişimlerden sonra",
-   "Yenidoğan döneminde doğum sırasında, annenin vajen florasından bulaşla",
-   "Kateter takıldıktan sonra",
-   "Grip sonrası pnömoni sırasında",
-   "İdrar yolu enfeksiyonundan sonra"
+   "Yenidoğanda vajen florasından bulaş sonrası",
+   "Yoğun bakımda kateter takılması sonrası",
+   "Yaşlılarda grip ve pnömoni sonrası",
+   "Kadınlarda idrar yolu enfeksiyonu sonrası",
+   "Kapak hastalarında ağız içi girişim sonrası"
   ],
   "why": "Özellikle konjenital ya da romatizmal kapak / hastalığı olanlarda diş çekimi, tonsillektomi gibi / ağız içi girişimlerden sonra kana karışarak / endokardit",
   "kod": "Diş çekimi + hasarlı kapak → **viridans endokardit**.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Bu tablo B grubu streptokoklarla ilişkilidir.",
-   "C": "Kateter enfeksiyonu KNS ile ilişkilidir.",
-   "D": "Bu tablo S. aureus ile ilişkilidir.",
-   "E": "Slaytta ağız içi girişimler verilir."
+   "A": "Bu tablo B grubu streptokoklarla ilişkilidir.",
+   "B": "Kateter enfeksiyonu KNS ile ilişkilidir.",
+   "C": "Bu tablo S. aureus ile ilişkilidir.",
+   "D": "Slaytta ağız içi girişimler verilir."
   }
  },
  {
@@ -2006,9 +2006,9 @@
   "src": "Komite slaytı",
   "stem": "D grubu streptokokları diğer streptokoklardan ayıran özellikler hangileridir?",
   "o": [
+   "Eskülini hidrolize etme, safralı besiyerinde çoğalma ve ısıya dayanıklılık",
    "Katalaz pozitifliği ve koagülaz üretimi",
    "Optokine duyarlılık ve safrada erime",
-   "Eskülini hidrolize etme, safralı besiyerinde çoğalma ve ısıya dayanıklılık",
    "CAMP pozitifliği ve hippurat hidrolizi",
    "Basitrasin duyarlılığı, PYR pozitifliği ve geniş zonlu beta hemoliz"
   ],
@@ -2016,10 +2016,10 @@
   "kod": "D grubu: **eskülin (+), safrada ürer, ısıya dayanıklı**.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu özellikler stafilokoklara aittir.",
-   "B": "Bu özellikler pnömokoka aittir.",
+   "B": "Bu özellikler stafilokoklara aittir.",
+   "C": "Bu özellikler pnömokoka aittir.",
    "D": "Bunlar B grubunun özellikleridir.",
    "E": "Bu özellikler A grubu streptokoklarda görülür."
   }
@@ -2036,19 +2036,19 @@
    "Safrada üreyememeleriyle",
    "Isıya duyarlı olmalarıyla",
    "Eskülini hidrolize edememeleriyle",
-   "Katalaz pozitif olmalarıyla",
-   "%6,5 NaCl buyyonda üreyememeleriyle"
+   "%6,5 NaCl buyyonda üreyememeleriyle",
+   "Katalaz pozitif olmalarıyla"
   ],
   "why": "Enterokoklardan / %6.5 NaCl buyyonda üreyemezler / ile ayrılabilirler",
   "kod": "Ayıran tek şey: **%6,5 NaCl** (enterokok ürer, D grubu üremez).",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Safralı besiyerinde çoğalabilirler.",
    "B": "Isıya dayanıklı oldukları belirtilir.",
    "C": "D grubu da eskülini hidrolize eder.",
-   "D": "Streptokoklar katalaz negatiftir."
+   "E": "Streptokoklar katalaz negatiftir."
   }
  },
  {
@@ -2087,22 +2087,22 @@
   "src": "Komite slaytı",
   "stem": "Nutrisyonel defektli streptokoklar (Abiotrophia defectiva) için hangisi doğrudur?",
   "o": [
-   "Üremeleri için piridoksin gerekir; en sık endokarditte etkendir",
-   "Pasajlarda daha iyi ürerler",
-   "Üremeleri için demir gerekir; en sık menenjitte etkendir",
+   "Pasajlarda giderek daha iyi ürer",
+   "Demir gerektirir; menenjit yapar",
    "Tedaviye yanıtları çok iyidir",
-   "Hiçbir besiyerinde üremezler"
+   "Hiçbir besiyerinde üremez",
+   "Piridoksin gerektirir; endokardit yapar"
   ],
   "why": "Üremeleri için pridoksin ihtiyacı gösteren / Hemokültürlerde insan kanındaki pridoksal / nedeniyle üreyebilirken, pasajlarda üremez / En sık endokarditlerde etken",
   "kod": "Abiotrophia: **piridoksin** ister, kanda ürer, pasajda üremez, endokardit.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Pasajlarda üreyemedikleri yazar.",
-   "C": "Gereksinim piridoksindir, tablo endokardittir.",
-   "D": "Yanıtın az olduğu belirtilir.",
-   "E": "Hemokültürde üreyebildikleri belirtilir."
+   "A": "Pasajlarda üreyemedikleri yazar.",
+   "B": "Gereksinim piridoksindir, tablo endokardittir.",
+   "C": "Yanıtın az olduğu belirtilir.",
+   "D": "Hemokültürde üreyebildikleri belirtilir."
   }
  },
  {
@@ -2116,19 +2116,19 @@
   "o": [
    "İkisi de yalnız hastane kaynaklıdır",
    "E. faecium yalnız hayvanlarda bulunur",
-   "E. faecium toplum, E. faecalis hastane kaynaklı",
    "E. faecium hastane, E. faecalis toplum kaynaklı",
+   "E. faecium toplum, E. faecalis hastane kaynaklı",
    "İkisi de yalnız toplum kaynaklıdır"
   ],
   "why": "E. faecium (hastane) / E. fecalis (toplum)",
   "kod": "**faecium = hastane**, **faecalis = toplum**.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Slaytta faecalis toplum olarak verilir.",
    "B": "Böyle bir ayrım yapılmaz.",
-   "C": "Türler yer değiştirmiştir.",
+   "D": "Türler yer değiştirmiştir.",
    "E": "faecium hastane ile ilişkilendirilir."
   }
  },
@@ -2141,19 +2141,19 @@
   "src": "Komite slaytı",
   "stem": "Enterokoklar daha önce hangi grupta sayılıyordu ve nasıl ayrıldı?",
   "o": [
-   "A grubu streptokoklar arasında sayılıyordu; hemoliz tipiyle ayrıldı",
-   "D grubu streptokoklar arasında sayılıyordu; DNA/DNA çalışmalarıyla ayrı cins oldu",
-   "Viridans grubundaydı; optokinle ayrıldı",
-   "Stafilokoklar arasındaydı; katalazla ayrıldı",
-   "Hiçbir grupta sayılmıyordu"
+   "D grubu streptokoklar; DNA çalışmalarıyla",
+   "A grubu streptokoklar; hemoliz tipiyle",
+   "Viridans streptokoklar; optokin testiyle",
+   "Stafilokoklar; katalaz testiyle",
+   "Hiçbir grup; ayrı cins olarak bulundu"
   ],
   "why": "Daha önce D grubu streptokoklar arasında / sayılırken DNA/DNA çalışmaları ile ayrı bir cins / olarak ayrılmıştır.",
   "kod": "Enterokok: eski **D grubu**, DNA ile ayrı cins.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Slaytta D grubu ve DNA çalışmaları verilir.",
+   "B": "Slaytta D grubu ve DNA çalışmaları verilir.",
    "C": "Ayrım D grubundan DNA çalışmalarıyla olmuştur.",
    "D": "Enterokoklar streptokok grubundaydı.",
    "E": "Önce D grubunda sayıldıkları belirtilir."
@@ -2250,8 +2250,8 @@
   "stem": "Enterokoklarda beta laktam direncinin nedeni hangisidir?",
   "o": [
    "Kapsül kalınlaşması",
+   "PBP 5 taşımaları",
    "Porin kaybı",
-   "Farklı bir PBP (PBP 5) taşımaları",
    "Ribozomal hedef değişimi",
    "Efluks pompası çalışması"
   ],
@@ -2259,10 +2259,10 @@
   "kod": "Enterokok: **PBP 5**, sefalosporine doğal direnç, aminoglikozide yüksek düzey direnç.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Kapsül direnç mekanizması olarak sayılmaz.",
-   "B": "Direnç nedeni olarak PBP 5 verilir.",
+   "C": "Direnç nedeni olarak PBP 5 verilir.",
    "D": "Beta laktam hedefi hücre duvarı enzimleridir.",
    "E": "Slaytta direnç PBP 5 ile açıklanır."
   }
@@ -2276,22 +2276,22 @@
   "src": "Komite slaytı",
   "stem": "Enterokoklarda Van A ile Van B geninin farkı hangisidir?",
   "o": [
-   "Van A ve Van B tümüyle aynı direnci verir",
-   "Van B her iki glikopeptide direnç verir",
-   "Van A yalnız teikoplanine direnç verir",
-   "Van genleri yalnız streptokoklarda bulunur, enterokokta tanımlanmamıştır",
-   "Van A her iki glikopeptide direnç verir, Van B'de teikoplanin duyarlılığı korunur"
+   "Van A ile Van B'nin direnci aynıdır",
+   "Van B'de iki glikopeptide de direnç vardır",
+   "Van B'de teikoplanin duyarlılığı korunur",
+   "Van A'da teikoplanin duyarlılığı korunur",
+   "Van genleri yalnız streptokoklarda bulunur"
   ],
   "why": "Bu direnç Van A-E isimli genlerle / Van A direncinde hem vankomisin hem de / teikoplanine direnç varken / Van B direncinde teikoplanine duyarlı",
   "kod": "**Van A: iki glikopeptit**, **Van B: teikoplanin duyarlı**.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Aralarındaki fark teikoplanin duyarlılığıdır.",
    "B": "Van B'de teikoplanin duyarlılığı korunur.",
-   "C": "Van A her iki glikopeptidi kapsar.",
-   "D": "Van genleri enterokoklarda tanımlanmıştır."
+   "D": "Van A her iki glikopeptidi kapsar.",
+   "E": "Van genleri enterokoklarda tanımlanmıştır."
   }
  },
  {
@@ -2359,19 +2359,19 @@
   "o": [
    "Viridans streptokoklar",
    "B grubu streptokoklar",
-   "S. pneumoniae",
    "Enterokoklar",
+   "S. pneumoniae",
    "A grubu streptokoklar"
   ],
   "why": "α hemolitik streptokokların identifikasyonu / Optokine duyarlılık / +S.pneumoniae",
   "kod": "Alfa + **optokin duyarlı** = pnömokok.",
   "bolum": "Viridans, D grubu ve enterokoklar",
   "akilda": "Viridans/D/enterokok|Viridans: optokin dirençli, safrada erimez, dekstran, diş çürüğü, SBE · D grubu: eskülin (+), safrada ürer, ısıya dayanıklı, %6,5 NaCl (–) · Enterokok: %6,5 NaCl (+), PYR (+)",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Viridans optokine dirençlidir.",
    "B": "Beta hemolitik şemada değerlendirilir.",
-   "D": "Enterokoklar %6,5 NaCl'de üremeyle tanınır.",
+   "C": "Enterokoklar %6,5 NaCl'de üremeyle tanınır.",
    "E": "Beta hemolitik grupta yer alır."
   }
  },
@@ -2385,7 +2385,7 @@
   "stem": "Non-hemolitik streptokok şemasında %40 safra-eskülin pozitif, %6,5 NaCl'de üremeyen grup hangisidir?",
   "o": [
    "Pnömokok",
-   "D grubu (non-enterokok)",
+   "D grubu",
    "A grubu",
    "Enterokok",
    "Viridans grubu"
@@ -2409,24 +2409,24 @@
   "hl": "Eksüdatif tonsillitin en sık bakteriyel nedeni",
   "tag": "fakulte",
   "src": "2021-22 Kurul 1, S73",
-  "stem": "Aşağıdaki klinik tablolardan hangisinde Streptococcus pyogenes etken değildir?\n~",
+  "stem": "Aşağıdaki klinik tablolardan hangisinde Streptococcus pyogenes etken değildir?",
   "o": [
-   "Gıda zehirlenmesi",
+   "Erizipel",
    "Akut kalp/eklem romatizması",
    "Akut kriptik tonsillit",
-   "Erizipel",
-   "Kızıl"
+   "Kızıl",
+   "Gıda zehirlenmesi"
   ],
   "why": "Eksüdatif tonsillitin en sık bakteriyel nedeni / İmpetigo, selülit ve erizipelin en sık nedeni",
   "kod": "pyogenes: boğaz-deri-ARA-kızıl; **gıda zehirlenmesi** stafilokok işi.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "A",
+  "a": "E",
   "x": {
+   "A": "S. pyogenes'in en sık neden olduğu deri tablolarındandır.",
    "B": "Geçirilmiş A grubu farenjit sonrası gelişen non-süpüratif komplikasyondur.",
    "C": "Eksüdatif tonsillitin en sık nedeni S. pyogenes'tir.",
-   "D": "S. pyogenes'in en sık neden olduğu deri tablolarındandır.",
-   "E": "Eritrojenik toksine bağlı tablodur."
+   "D": "Eritrojenik toksine bağlı tablodur."
   }
  },
  {
@@ -2436,24 +2436,24 @@
   "hl": "Üriner infeksiyon, Santral SS inf,",
   "tag": "fakulte",
   "src": "2021-22 Kurul 1, S75",
-  "stem": "Aşağıdakilerden hangisi dışkı florasında bulunan ama kateter ve üriner sistem enfeksiyonlarına neden olan Gram pozitif koktur?\n~",
+  "stem": "Aşağıdakilerden hangisi dışkı florasında bulunan ama kateter ve üriner sistem enfeksiyonlarına neden olan Gram pozitif koktur?",
   "o": [
-   "Staphylococcus aureus",
-   "Streptococcus pneumoniae",
    "Streptococcus pyogenes",
+   "Enterococcus faecalis",
+   "Streptococcus pneumoniae",
    "Streptococcus agalactiae",
-   "Enterococcus faecalis"
+   "Staphylococcus aureus"
   ],
   "why": "Gastrointestinal sistem, daha az vajina ve erkeklerde / üretrada bulunur. / Üriner infeksiyon, Santral SS inf,",
   "kod": "Barsak florası + idrar/kateter = **E. faecalis**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Katalaz pozitif koktur, dışkı florasının tipik üyesi değildir.",
-   "B": "Solunum sistemi enfeksiyonlarıyla ilişkilidir.",
-   "C": "Boğaz ve deri enfeksiyonlarının etkenidir.",
-   "D": "Yenidoğan enfeksiyonlarıyla anılır."
+   "A": "Boğaz ve deri enfeksiyonlarının etkenidir.",
+   "C": "Solunum sistemi enfeksiyonlarıyla ilişkilidir.",
+   "D": "Yenidoğan enfeksiyonlarıyla anılır.",
+   "E": "Katalaz pozitif koktur, dışkı florasının tipik üyesi değildir."
   }
  },
  {
@@ -2466,21 +2466,21 @@
   "stem": "Aşağıdakilerden hangisi özellikle pnömoni ve menenjit etkeni olabilen kapsüllü Gram pozitif koktur?",
   "o": [
    "Enterococcus faecalis",
-   "Streptococcus pneumoniae",
+   "D grubu streptokok",
    "Streptococcus pyogenes",
    "B grubu streptokok",
-   "D grubu streptokok"
+   "Streptococcus pneumoniae"
   ],
   "why": "Kapsüllü, Katalaz negatif / Mum alevi şeklinde diplokoklar / Erişkin menenjitlerinde en sık etken",
   "kod": "Kapsüllü + pnömoni + menenjit = **pnömokok**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
+   "B": "Üriner enfeksiyon ve endokarditle anılır.",
    "C": "Kapsülü hyaluronik asittir; tipik tabloları boğaz ve deridir.",
-   "D": "Yenidoğan enfeksiyonlarının etkenidir.",
-   "E": "Üriner enfeksiyon ve endokarditle anılır."
+   "D": "Yenidoğan enfeksiyonlarının etkenidir."
   }
  },
  {
@@ -2490,24 +2490,24 @@
   "hl": "Optokine duyarlı olmaları",
   "tag": "fakulte",
   "src": "2021-22 Final, S98",
-  "stem": "Streptococcus pneumoniae tiplendirilmesinde hangi test ayırt edicidir?\n~",
+  "stem": "Streptococcus pneumoniae tiplendirilmesinde hangi test ayırt edicidir?",
   "o": [
-   "Eskülin",
-   "Katalaz",
    "Koagülaz",
+   "Katalaz",
    "Optokin",
-   "Basitrasin"
+   "Basitrasin",
+   "Eskülin"
   ],
   "why": "Optokine duyarlı olmaları / Safra tuzlarında erimeleri",
   "kod": "Pnömokok = **optokin duyarlı** (viridans dirençli).",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "D grubu ve enterokok ayrımında kullanılır.",
+   "A": "Stafilokoklarda kullanılan testtir.",
    "B": "Stafilokok-streptokok ayrımında kullanılır.",
-   "C": "Stafilokoklarda kullanılan testtir.",
-   "E": "A grubu streptokokların ayrımında kullanılır."
+   "D": "A grubu streptokokların ayrımında kullanılır.",
+   "E": "D grubu ve enterokok ayrımında kullanılır."
   }
  },
  {
@@ -2517,23 +2517,23 @@
   "hl": "Yenidoğanda menenjit, sepsis ve pnömoninin en önemli",
   "tag": "fakulte",
   "src": "2021-22 Bütünleme, S99",
-  "stem": "Aşağıdakilerden hangisi puerperal sepsis ve yenidoğan menenjitlerinin sık etkenidir?\n~",
+  "stem": "Aşağıdakilerden hangisi puerperal sepsis ve yenidoğan menenjitlerinin sık etkenidir?",
   "o": [
    "Streptococcus pyogenes",
-   "Staphylococcus aureus",
    "Streptococcus agalactiae",
    "Enterococcus faecalis",
+   "Staphylococcus aureus",
    "Streptococcus pneumoniae"
   ],
   "why": "Grup B β-hemolitik streptokoklar, yenidoğan ve perinatal / dönemlerde önemli bir hastalık sebebidir",
   "kod": "Lohusa + yenidoğan = **B grubu (agalactiae)**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Puerperal sepsis yapabilir ama yenidoğan menenjitinde B grubu öndedir.",
-   "B": "Apse ve toksik tablolarla anılır.",
-   "D": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
+   "C": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
+   "D": "Apse ve toksik tablolarla anılır.",
    "E": "Erişkin menenjitinde en sık etkendir."
   }
  },
@@ -2546,9 +2546,9 @@
   "src": "2022-23 Final, S103",
   "stem": "Aşağıdakilerden hangisi kapsüllüdür?",
   "o": [
-   "Streptococcus pneumoniae",
    "Staphylococcus aureus",
    "Staphylococcus epidermidis",
+   "Streptococcus pneumoniae",
    "Streptococcus viridans",
    "Enterococcus faecalis"
   ],
@@ -2556,10 +2556,10 @@
   "kod": "Pnömokokta **kapsül = en belirgin virülans**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Kapsülü vardır ama bu listede kok kapsülü pnömokokla sorulur.",
-   "C": "Slime faktör yapar, kapsüllü grupta sayılmaz.",
+   "A": "Kapsülü vardır ama bu listede kok kapsülü pnömokokla sorulur.",
+   "B": "Slime faktör yapar, kapsüllü grupta sayılmaz.",
    "D": "Viridans grubu kapsüllü olarak verilmez.",
    "E": "Kapsül taşıyan türler arasında verilmez."
   }
@@ -2573,22 +2573,22 @@
   "src": "2023-24 Kurul 1, S68",
   "stem": "Aşağıdaki bakterilerden hangisinin laboratuvar tanısında PYR testi pozitifliğinden yararlanılması en olasıdır?",
   "o": [
-   "Staphylococcus aureus",
-   "Neisseria meningitidis",
    "Streptococcus pyogenes",
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae",
    "Staphylococcus saprophyticus",
-   "Streptococcus pneumoniae"
+   "Neisseria meningitidis"
   ],
   "why": "PYR testi (+) L-pirolidonil / arilamidaz (S.pyogenes / tarafından üretilen bir / enzim)",
   "kod": "**PYR (+)**: pyogenes (ve enterokok).",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Katalaz ve koagülaz testleriyle tanınır.",
-   "B": "PYR testi tanısında kullanılmaz.",
+   "B": "Katalaz ve koagülaz testleriyle tanınır.",
+   "C": "Tanısında optokin ve safrada erime kullanılır.",
    "D": "Novobiyosin direnciyle tanınır.",
-   "E": "Tanısında optokin ve safrada erime kullanılır."
+   "E": "PYR testi tanısında kullanılmaz."
   }
  },
  {
@@ -2598,24 +2598,24 @@
   "hl": "CAMP deneyi pozitifliği",
   "tag": "fakulte",
   "src": "2023-24 Kurul 1, S69",
-  "stem": "Klinik bakteriyoloji laboratuvarında aşağıdaki bakterilerden hangisinin tanımlanmasında CAMP deneyi kullanılır?\n~",
+  "stem": "Klinik bakteriyoloji laboratuvarında aşağıdaki bakterilerden hangisinin tanımlanmasında CAMP deneyi kullanılır?",
   "o": [
+   "Streptococcus mitis",
+   "Streptococcus pneumoniae",
    "Streptococcus agalactiae",
    "Enterococcus faecium",
-   "Streptococcus mitis",
-   "Enterococcus gallinarum",
-   "Streptococcus pneumoniae"
+   "Enterococcus gallinarum"
   ],
   "why": "Basitrasine dirençli / CAMP deneyi pozitifliği / Hippuratı hidrolize",
   "kod": "**CAMP** = B grubu (agalactiae).",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Eskülin ve %6,5 NaCl'de üreme ile tanınır.",
-   "C": "Viridans grubundandır, CAMP ile tanımlanmaz.",
-   "D": "Enterokok testleriyle değerlendirilir.",
-   "E": "Optokin ve safrada erimeyle tanınır."
+   "A": "Viridans grubundandır, CAMP ile tanımlanmaz.",
+   "B": "Optokin ve safrada erimeyle tanınır.",
+   "D": "Eskülin ve %6,5 NaCl'de üreme ile tanınır.",
+   "E": "Enterokok testleriyle değerlendirilir."
   }
  },
  {
@@ -2627,11 +2627,11 @@
   "src": "2024-25 Kurul 1, S38",
   "stem": "A grubu beta hemolitik streptokok (S. pyogenes) için aşağıdakilerden hangisi doğru değildir?",
   "o": [
-   "Beta hemolitiktir",
-   "TMP-SXT'ye dirençlidir",
+   "%10-40 safrada ve %6,5 NaCl'de üremez",
    "Basitrasine duyarlıdır",
+   "Beta hemolitiktir",
    "PYR testi negatiftir",
-   "%10-40 safrada ve %6,5 NaCl'de üremez"
+   "TMP-SXT'ye dirençlidir"
   ],
   "why": "PYR testi (+) L-pirolidonil / Basitrasine duyarlı / TMP-SXT dirençli / %10-40 Safrada ve %6,5 lik / NaCI üremez",
   "kod": "pyogenes **PYR (+)**: \"negatif\" diyen şık yanlıştır.",
@@ -2639,10 +2639,10 @@
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
   "a": "D",
   "x": {
-   "A": "A grubu beta hemoliz yapar.",
-   "B": "Slaytta dirençli olduğu verilir.",
-   "C": "Basitrasin duyarlılığı tipik özelliğidir.",
-   "E": "Bu özellik slaytta belirtilir."
+   "A": "Bu özellik slaytta belirtilir.",
+   "B": "Basitrasin duyarlılığı tipik özelliğidir.",
+   "C": "A grubu beta hemoliz yapar.",
+   "E": "Slaytta dirençli olduğu verilir."
   }
  },
  {
@@ -2654,22 +2654,22 @@
   "src": "2024-25 Kurul 1, S43",
   "stem": "B grubu beta hemolitik streptokok (S. agalactiae) için aşağıdakilerden hangisi doğru değildir?",
   "o": [
-   "Eskülin negatiftir",
    "Basitrasine dirençlidir",
+   "Eskülin negatiftir",
+   "CAMP testi negatiftir",
    "Hippuratı hidrolize eder",
-   "Yenidoğan enfeksiyonlarında en sık etkendir",
-   "CAMP testi negatiftir"
+   "Yenidoğan enfeksiyonlarında en sık etkendir"
   ],
   "why": "Basitrasine dirençli / CAMP deneyi pozitifliği / Hippuratı hidrolize / Eskülin negatif",
   "kod": "agalactiae **CAMP (+)**: \"negatif\" diyen şık yanlıştır.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Eskülin hidrolizi yapmaz.",
-   "B": "B grubunun tipik özelliğidir.",
-   "C": "Hippurat hidrolizi pozitiftir.",
-   "D": "Yenidoğan tablolarının başlıca etkenidir."
+   "A": "B grubunun tipik özelliğidir.",
+   "B": "Eskülin hidrolizi yapmaz.",
+   "D": "Hippurat hidrolizi pozitiftir.",
+   "E": "Yenidoğan tablolarının başlıca etkenidir."
   }
  },
  {
@@ -2679,13 +2679,13 @@
   "hl": "Streptokinaz",
   "tag": "tus",
   "src": "2006 İlkbahar",
-  "stem": "Aşağıdakilerden hangisi streptokok türleri tarafından üretilen enzimlerden değildir?\n~",
+  "stem": "Aşağıdakilerden hangisi streptokok türleri tarafından üretilen enzimlerden değildir?",
   "o": [
    "Fibrinolizin",
    "Katalaz",
+   "Hyaluronidaz",
    "Difosfopiridin nükleotidaz",
-   "Hemolizin",
-   "Hyaluronidaz"
+   "Hemolizin"
   ],
   "why": "Streptokinaz / DNase (streptodornaz) / Hyaluronidaz (yayılma faktörü) / C5a peptidase",
   "kod": "Streptokok **katalaz (–)**: katalaz onun enzimi değil.",
@@ -2694,9 +2694,9 @@
   "a": "B",
   "x": {
    "A": "Streptokinaz fibrinolizin olarak da adlandırılır.",
-   "C": "Streptokok enzimleri arasında sayılır.",
-   "D": "Streptolizinler hemolizin etkisi gösterir.",
-   "E": "Yayılma faktörü olarak streptokoklarda bulunur."
+   "C": "Yayılma faktörü olarak streptokoklarda bulunur.",
+   "D": "Streptokok enzimleri arasında sayılır.",
+   "E": "Streptolizinler hemolizin etkisi gösterir."
   }
  },
  {
@@ -2708,10 +2708,10 @@
   "src": "2019 İlkbahar",
   "stem": "İki gündür devam eden ateş ve boğaz ağrısı şikâyetleriyle getirilen 8 yaşındaki erkek hastanın muayenesinde tonsillerinin hipertrofik ve üzerlerinde yer yer eksüdatif lezyonlar olduğu tespit ediliyor. Boğaz sürüntü kültüründe Gram pozitif kokların ürediği saptanıyor. Bu hastadaki tabloya neden olabilecek en olası etkenin karakteristik özellikleri hangisidir?",
   "o": [
-   "Beta hemolitik, katalaz pozitif, koagülaz pozitif",
-   "Beta hemolitik, katalaz negatif, CAMP pozitif",
-   "Alfa hemolitik, katalaz negatif, optokine duyarlı",
    "Alfa hemolitik, katalaz negatif, optokine dirençli",
+   "Beta hemolitik, katalaz pozitif, koagülaz pozitif",
+   "Alfa hemolitik, katalaz negatif, optokine duyarlı",
+   "Beta hemolitik, katalaz negatif, CAMP pozitif",
    "Beta hemolitik, katalaz negatif, basitrasine duyarlı"
   ],
   "why": "Eksüdatif tonsillitin en sık bakteriyel nedeni / Basitrasine duyarlı",
@@ -2720,10 +2720,10 @@
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
   "a": "E",
   "x": {
-   "A": "Bu özellikler S. aureus'a aittir.",
-   "B": "Bu özellikler B grubu streptokoka aittir.",
+   "A": "Bu özellikler viridans streptokoklara aittir.",
+   "B": "Bu özellikler S. aureus'a aittir.",
    "C": "Bu özellikler pnömokoka aittir.",
-   "D": "Bu özellikler viridans streptokoklara aittir."
+   "D": "Bu özellikler B grubu streptokoka aittir."
   }
  },
  {
@@ -2733,24 +2733,24 @@
   "hl": "Cilt enfeksiyonlarını takiben ASO cevabı zayıftır.",
   "tag": "tus",
   "src": "2020 İlkbahar",
-  "stem": "Streptococcus pyogenes'e bağlı gelişen deri enfeksiyonlarında serumda tespit edilmesi en az olası antikor aşağıdakilerden hangisidir?\n~",
+  "stem": "Streptococcus pyogenes'e bağlı gelişen deri enfeksiyonlarında serumda tespit edilmesi en az olası antikor aşağıdakilerden hangisidir?",
   "o": [
-   "Anti-M tip spesifik antikor",
    "Anti-DNAse B",
    "Anti-hyaluronidaz",
    "Anti-streptolizin O",
-   "Anti-streptokinaz"
+   "Anti-streptokinaz",
+   "Anti-M tip spesifik antikor"
   ],
   "why": "Cilt enfeksiyonlarını takiben ASO cevabı zayıftır. / (inaktivasyon)",
   "kod": "Deride **ASO zayıf** → anti-DNAse B'ye bak.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Tipe özgü bağışıklıkla ilişkili antikordur.",
-   "B": "Deri enfeksiyonlarında tanıda yararlı olan antikordur.",
-   "C": "Deri enfeksiyonu sonrası saptanabilir.",
-   "E": "Deri enfeksiyonlarından sonra ölçülebilir."
+   "A": "Deri enfeksiyonlarında tanıda yararlı olan antikordur.",
+   "B": "Deri enfeksiyonu sonrası saptanabilir.",
+   "D": "Deri enfeksiyonlarından sonra ölçülebilir.",
+   "E": "Tipe özgü bağışıklıkla ilişkili antikordur."
   }
  },
  {
@@ -2762,22 +2762,22 @@
   "src": "1991 İlkbahar",
   "stem": "Aşağıdaki laboratuvar bulgularından hangisi boğazda anjin geçiren bir kişiden, 15 gün sonra tanıyı desteklemek için istenir?",
   "o": [
+   "Sedimantasyon",
    "Antistreptolizin O",
-   "İdrar kültürü",
    "Lökosit sayımı",
-   "Kan kültürü",
-   "Sedimantasyon"
+   "İdrar kültürü",
+   "Kan kültürü"
   ],
   "why": "İnfeksiyonlardan sonra antikor yanıtı ölçülerek (ASO) / geçirilmiş infeksiyon",
   "kod": "Anjin sonrası 15. gün = **ASO**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Boğaz enfeksiyonunun tanısında kullanılmaz.",
+   "A": "Özgül olmayan bir akut faz göstergesidir.",
    "C": "Geçirilmiş streptokok enfeksiyonunu göstermez.",
-   "D": "Geçirilmiş enfeksiyonun göstergesi değildir.",
-   "E": "Özgül olmayan bir akut faz göstergesidir."
+   "D": "Boğaz enfeksiyonunun tanısında kullanılmaz.",
+   "E": "Geçirilmiş enfeksiyonun göstergesi değildir."
   }
  },
  {
@@ -2789,21 +2789,21 @@
   "src": "2021 Sonbahar",
   "stem": "Sekiz yaşındaki kız çocuğu, iki gün önce göğsünden başlayıp ekstremitelerine yayılan eritematöz döküntü nedeniyle getiriliyor. Birkaç gündür boğaz ağrısı olan hastanın muayenesinde döküntülerin eklem yerlerinde çizgi hâlini aldığı; ağız çevresi, avuç içi ve ayak tabanında döküntü olmadığı saptanıyor. Bu klinik tabloya yol açması en olası etkene ait sorumlu virülans faktörü hangisidir?",
   "o": [
-   "C5a peptidaz",
-   "Streptokinaz",
    "Pirojenik ekzotoksin",
+   "C5a peptidaz",
    "M proteini",
+   "Streptokinaz",
    "Kapsül"
   ],
   "why": "Kızıl / Eritrojenik toksin/streptekokal pirojenik toksin / Vücutta yaygın eritematöz döküntü",
   "kod": "Kızıl döküntüsü = **pirojenik (eritrojenik) ekzotoksin**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Kompleman parçalayan enzimdir.",
-   "B": "Fibrin pıhtısını çözen enzimdir.",
-   "D": "Antifagositik etkilidir, döküntüden sorumlu değildir.",
+   "B": "Kompleman parçalayan enzimdir.",
+   "C": "Antifagositik etkilidir, döküntüden sorumlu değildir.",
+   "D": "Fibrin pıhtısını çözen enzimdir.",
    "E": "Fagositozdan korur, döküntü yapmaz."
   }
  },
@@ -2814,24 +2814,24 @@
   "hl": "Poststreptokoksik akut glomerülonefrit (AGN)",
   "tag": "tus",
   "src": "2015 Sonbahar",
-  "stem": "Streptococcus pyogenes kaynaklı cilt enfeksiyonu öyküsü olan hasta akut glomerülonefrit tanısı alıyor. Bu durumun en olası nedeni aşağıdakilerden hangisidir?\n~",
+  "stem": "Streptococcus pyogenes kaynaklı cilt enfeksiyonu öyküsü olan hasta akut glomerülonefrit tanısı alıyor. Bu durumun en olası nedeni aşağıdakilerden hangisidir?",
   "o": [
-   "T hücresine bağlı aşırı duyarlılık",
-   "İmmün kompleks oluşumu",
-   "Sitotoksisite",
    "Anafilaksi",
-   "Atopi"
+   "Atopi",
+   "İmmün kompleks oluşumu",
+   "T hücresine bağlı aşırı duyarlılık",
+   "Sitotoksisite"
   ],
   "why": "Poststreptokoksik akut glomerülonefrit (AGN) / Geçirilmiş farenks veya cilt enfeksiyonu sonrası görülür.",
   "kod": "AGN **immün aracılı**: antijenik benzerlik + kompleks birikimi.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Gecikmiş tip aşırı duyarlılıktır.",
-   "C": "Hücreye karşı doğrudan antikor aracılı yıkımdır.",
-   "D": "Tip I aşırı duyarlılık tablosudur.",
-   "E": "Alerjik yatkınlıkla ilgilidir."
+   "A": "Tip I aşırı duyarlılık tablosudur.",
+   "B": "Alerjik yatkınlıkla ilgilidir.",
+   "D": "Gecikmiş tip aşırı duyarlılıktır.",
+   "E": "Hücreye karşı doğrudan antikor aracılı yıkımdır."
   }
  },
  {
@@ -2843,11 +2843,11 @@
   "src": "2015 Sonbahar",
   "stem": "Normal vajinal doğum sırasında bulaşarak yenidoğanda enfeksiyon oluşumunu önlemek amacıyla gebeliğin 35-37. haftalarında vajen sürüntüsünde rutin olarak araştırılması önerilen bakteri hangisidir?",
   "o": [
-   "Enterococcus faecalis",
-   "Escherichia coli",
    "Neisseria meningitidis",
+   "Enterococcus faecalis",
+   "Staphylococcus epidermidis",
    "Streptococcus agalactiae",
-   "Staphylococcus epidermidis"
+   "Escherichia coli"
   ],
   "why": "Hastalığı önlemek için tarama ve intrapartum",
   "kod": "Gebelikte 35-37. hafta taraması = **B grubu**.",
@@ -2855,10 +2855,10 @@
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
   "a": "D",
   "x": {
-   "A": "Rutin gebelik taramasında yer almaz.",
-   "B": "Yenidoğan enfeksiyonu yapabilir ama rutin tarama B grubu içindir.",
-   "C": "Gebelikte rutin taranan etken değildir.",
-   "E": "Flora üyesidir, taraması yapılmaz."
+   "A": "Gebelikte rutin taranan etken değildir.",
+   "B": "Rutin gebelik taramasında yer almaz.",
+   "C": "Flora üyesidir, taraması yapılmaz.",
+   "E": "Yenidoğan enfeksiyonu yapabilir ama rutin tarama B grubu içindir."
   }
  },
  {
@@ -2870,22 +2870,22 @@
   "src": "2019 Sonbahar",
   "stem": "Sepsis tanısıyla yoğun bakım ünitesine alınan bir yenidoğanın kan kültüründe beta hemolitik koloniler yapan Gram pozitif kok üremiştir. Koloniden yapılan CAMP testi pozitif, katalaz ve PYR testleri negatif bulunmuştur. Bu bebekte en olası etken hangisidir?",
   "o": [
-   "Staphylococcus aureus",
-   "Streptococcus agalactiae",
    "Enterococcus faecalis",
    "Listeria monocytogenes",
-   "Streptococcus pneumoniae"
+   "Staphylococcus aureus",
+   "Streptococcus pneumoniae",
+   "Streptococcus agalactiae"
   ],
   "why": "Beta hemoliz zonu dardır / CAMP deneyi pozitifliği / Yenidoğanda menenjit, sepsis ve pnömoninin en önemli",
   "kod": "Yenidoğan + **CAMP (+)** + PYR (–) = agalactiae.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Katalaz ve koagülaz pozitif koktur.",
-   "C": "PYR testi pozitiftir.",
-   "D": "Katalaz pozitif Gram pozitif çomaktır.",
-   "E": "Alfa hemolitiktir ve optokine duyarlıdır."
+   "A": "PYR testi pozitiftir.",
+   "B": "Katalaz pozitif Gram pozitif çomaktır.",
+   "C": "Katalaz ve koagülaz pozitif koktur.",
+   "D": "Alfa hemolitiktir ve optokine duyarlıdır."
   }
  },
  {
@@ -2898,10 +2898,10 @@
   "stem": "Vajinal yolla yeni doğmuş bir kız bebekte yüksek ateş ve ense sertliği bulguları saptanıyor. Beyin omurilik sıvısının mikroskobik incelemesinde bol nötrofil ve Gram pozitif koklar görülüyor. Bu durumda etken olarak öncelikle hangisi düşünülmelidir?",
   "o": [
    "Staphylococcus aureus",
-   "Listeria monocytogenes",
+   "Meningokoklar",
    "Grup B streptokoklar",
    "Peptostreptokoklar",
-   "Meningokoklar"
+   "Listeria monocytogenes"
   ],
   "why": "Grup B β-hemolitik streptokoklar, yenidoğan ve perinatal / dönemlerde önemli bir hastalık sebebidir",
   "kod": "Vajinal doğum + yenidoğan menenjiti = **B grubu**.",
@@ -2910,9 +2910,9 @@
   "a": "C",
   "x": {
    "A": "Penetran yaralanma sonrası menenjitle ilişkilidir.",
-   "B": "Gram pozitif çomaktır, kok değildir.",
+   "B": "Gram negatif diplokoklardır.",
    "D": "Zorunlu anaeroptur, yenidoğan menenjitinde beklenmez.",
-   "E": "Gram negatif diplokoklardır."
+   "E": "Gram pozitif çomaktır, kok değildir."
   }
  },
  {
@@ -2924,22 +2924,22 @@
   "src": "2014 Sonbahar",
   "stem": "İdrar yolu enfeksiyonu olan hastadan alınan idrar örneğinde hemoliz yapmayan Gram pozitif kok üremiştir. İzole edilen bakterinin katalaz negatif olduğu, safralı-eskülinli besiyerinde ve %6,5 NaCl'li besiyerinde ürediği tespit edilmiştir. Bu etken hangisidir?",
   "o": [
-   "Staphylococcus aureus",
-   "Streptococcus agalactiae",
-   "Streptococcus pyogenes",
    "Streptococcus bovis",
-   "Enterococcus faecalis"
+   "Enterococcus faecalis",
+   "Streptococcus agalactiae",
+   "Staphylococcus aureus",
+   "Streptococcus pyogenes"
   ],
   "why": "Eskülini hidroze etmeleri / % 6.5 NaCl buyyonda üreyebilmeleri,",
   "kod": "Eskülin (+) **ve** %6,5 NaCl (+) = enterokok.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Katalaz pozitiftir.",
-   "B": "Beta hemoliz yapar, tuzlu buyyonda üremez.",
-   "C": "Beta hemolitiktir ve tuzda üremez.",
-   "D": "%6,5 NaCl'de üreyemez."
+   "A": "%6,5 NaCl'de üreyemez.",
+   "C": "Beta hemoliz yapar, tuzlu buyyonda üremez.",
+   "D": "Katalaz pozitiftir.",
+   "E": "Beta hemolitiktir ve tuzda üremez."
   }
  },
  {
@@ -2953,8 +2953,8 @@
   "o": [
    "Enterococcus faecalis",
    "Neisseria meningitidis",
-   "Staphylococcus saprophyticus",
    "Streptococcus pneumoniae",
+   "Staphylococcus saprophyticus",
    "Staphylococcus aureus"
   ],
   "why": "PYR testi (+) olmaları / Pyrrolidonyl arylamidaz",
@@ -2964,8 +2964,8 @@
   "a": "A",
   "x": {
    "B": "PYR testi ile tanımlanmaz.",
-   "C": "Novobiyosin direnciyle tanınır.",
-   "D": "Optokin ve safrada erimeyle tanınır.",
+   "C": "Optokin ve safrada erimeyle tanınır.",
+   "D": "Novobiyosin direnciyle tanınır.",
    "E": "Koagülaz ve DNAse ile tanınır."
   }
  },
@@ -2978,22 +2978,22 @@
   "src": "2003 İlkbahar",
   "stem": "Glikopeptit yapılı antibiyotiklere karşı en fazla direnç gösteren bakteri aşağıdakilerden hangisidir?",
   "o": [
-   "Enterococcus faecalis",
    "Staphylococcus epidermidis",
    "Streptococcus pneumoniae",
    "Staphylococcus aureus",
-   "Streptococcus pyogenes"
+   "Streptococcus pyogenes",
+   "Enterococcus faecalis"
   ],
   "why": "Antibiyotik direnci / vankomisine dirençli enterokok (VRE) artışı",
   "kod": "Glikopeptit direnci = **VRE** (enterokok).",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Slaytta glikopeptit direnci enterokokla verilir.",
-   "C": "Glikopeptit direnciyle anılmaz.",
-   "D": "Glikopeptit direnci enterokoklarda öne çıkar.",
-   "E": "Penisilin direnci bile tanımlanmamıştır."
+   "A": "Slaytta glikopeptit direnci enterokokla verilir.",
+   "B": "Glikopeptit direnciyle anılmaz.",
+   "C": "Glikopeptit direnci enterokoklarda öne çıkar.",
+   "D": "Penisilin direnci bile tanımlanmamıştır."
   }
  },
  {
@@ -3005,22 +3005,22 @@
   "src": "1998 Sonbahar",
   "stem": "Doğal kalp kapağında gelişen romatizmal endokarditlerin en sık etkeni aşağıdakilerden hangisidir?",
   "o": [
-   "Treponema pallidum",
-   "Staphylococcus epidermidis",
    "Staphylococcus aureus",
+   "Treponema pallidum",
    "Streptococcus mutans",
-   "Escherichia coli"
+   "Escherichia coli",
+   "Staphylococcus epidermidis"
   ],
   "why": "Özellikle konjenital ya da romatizmal kapak / hastalığı olanlarda diş çekimi, tonsillektomi gibi / ağız içi girişimlerden sonra kana karışarak / endokardit",
   "kod": "Romatizmal kapak + ağız girişimi = **viridans (S. mutans)**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Endokardit etkeni olarak verilmez.",
-   "B": "Protez kapak endokarditiyle ilişkilidir.",
-   "C": "Akut endokardit ve İV bağımlılarla ilişkilidir.",
-   "E": "Romatizmal kapakta en sık etken viridans streptokoklardır."
+   "A": "Akut endokardit ve İV bağımlılarla ilişkilidir.",
+   "B": "Endokardit etkeni olarak verilmez.",
+   "D": "Romatizmal kapakta en sık etken viridans streptokoklardır.",
+   "E": "Protez kapak endokarditiyle ilişkilidir."
   }
  },
  {
@@ -3032,22 +3032,22 @@
   "src": "2003 Sonbahar",
   "stem": "Çocuklarda subakut toplum kaynaklı endokarditlerin en sık nedeni aşağıdaki bakterilerden hangisidir?",
   "o": [
-   "Streptococcus pneumoniae",
-   "Mycoplasma pneumoniae",
+   "Viridans streptokok",
    "Escherichia coli",
+   "Mycoplasma pneumoniae",
    "Staphylococcus aureus",
-   "Viridans streptokok"
+   "Streptococcus pneumoniae"
   ],
   "why": "Subakut bakteriyel endokardit",
   "kod": "Subakut endokardit = **viridans**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Endokardit etkeni olarak öne çıkmaz.",
-   "B": "Endokardit etkeni olarak verilmez.",
-   "C": "Subakut endokarditin tipik etkeni değildir.",
-   "D": "Akut endokarditle ilişkilidir."
+   "B": "Subakut endokarditin tipik etkeni değildir.",
+   "C": "Endokardit etkeni olarak verilmez.",
+   "D": "Akut endokarditle ilişkilidir.",
+   "E": "Endokardit etkeni olarak öne çıkmaz."
   }
  },
  {
@@ -3059,22 +3059,22 @@
   "src": "2010 Sonbahar",
   "stem": "Subakut endokardit nedeniyle izlenen bir hastanın kan kültüründen yapılan analizde katalaz negatif, alfa hemolitik, Gram pozitif kok üremiştir. Optokine dirençli olan ve safrada erime testi negatif olan bu bakteri hangisidir?",
   "o": [
-   "Streptococcus pyogenes",
-   "Streptococcus mutans",
-   "Streptococcus pneumoniae",
    "Streptococcus agalactiae",
-   "Enterococcus faecalis"
+   "Enterococcus faecalis",
+   "Streptococcus pneumoniae",
+   "Streptococcus mutans",
+   "Streptococcus pyogenes"
   ],
   "why": "Optokine dirençli olmaları, / Safrada erimemeleri...... ile ayrılırlar.",
   "kod": "Alfa + optokin **dirençli** + safrada erimez = viridans.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "B",
+  "a": "D",
   "x": {
-   "A": "Beta hemolitiktir.",
+   "A": "Beta hemolitiktir ve CAMP pozitiftir.",
+   "B": "%6,5 NaCl'de üremesiyle ayrılır.",
    "C": "Optokine duyarlıdır ve safrada erir.",
-   "D": "Beta hemolitiktir ve CAMP pozitiftir.",
-   "E": "%6,5 NaCl'de üremesiyle ayrılır."
+   "E": "Beta hemolitiktir."
   }
  },
  {
@@ -3086,22 +3086,22 @@
   "src": "2014 Sonbahar",
   "stem": "Öksürük, ateş, plevral ağrı ve balgam çıkarma şikâyetleri olan hastadan alınan balgam örneğinin kültüründe alfa hemolitik koloniler üremiştir. Bu etkenin kesin tanısı için aşağıdaki özelliklerden hangisi araştırılmalıdır?",
   "o": [
-   "Basitrasin duyarlılığı",
-   "DNAse aktivitesi",
+   "TMP-SXT duyarlılığı",
    "Optokin duyarlılığı",
    "Üreaz aktivitesi",
-   "TMP-SXT duyarlılığı"
+   "Basitrasin duyarlılığı",
+   "DNAse aktivitesi"
   ],
   "why": "Alfa hemolitik, S-tipi ortası göbekli koloniler / Optokin duyarlılığı,",
   "kod": "Alfa hemolitik koloni + pnömoni → **optokin**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "C",
+  "a": "B",
   "x": {
-   "A": "A grubu beta hemolitik streptokoklarda kullanılır.",
-   "B": "S. aureus tanısında kullanılır.",
-   "D": "Pnömokok tanısında kullanılmaz.",
-   "E": "A ve C grubu ayrımında kullanılır."
+   "A": "A ve C grubu ayrımında kullanılır.",
+   "C": "Pnömokok tanısında kullanılmaz.",
+   "D": "A grubu beta hemolitik streptokoklarda kullanılır.",
+   "E": "S. aureus tanısında kullanılır."
   }
  },
  {
@@ -3113,22 +3113,22 @@
   "src": "2001 Sonbahar",
   "stem": "Çocuklarda akut otitis mediaya en sık neden olan bakteri aşağıdakilerden hangisidir?",
   "o": [
-   "Branhamella catarrhalis",
-   "Streptococcus pneumoniae",
-   "Grup A streptokoklar",
    "Staphylococcus aureus",
-   "Gram negatif bakteriler"
+   "Grup A streptokoklar",
+   "Streptococcus pneumoniae",
+   "Gram negatif bakteriler",
+   "Branhamella catarrhalis"
   ],
   "why": "Sinüzit, otitis media, gibi solunum sistemi / infeksiyonlarında en sık",
   "kod": "Otit-sinüzitte en sık = **pnömokok**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|PYR → S. pyogenes · CAMP/hippurat → S. agalactiae · optokin/safra → pnömokok · eskülin + %6,5 NaCl → enterokok · dekstran/diş → viridans",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Otit etkeni olabilir ama en sık değildir.",
-   "C": "Farenjit ve deri enfeksiyonlarıyla anılır.",
-   "D": "Otitte en sık etken olarak verilmez.",
-   "E": "Çocukta akut otitte en sık etken pnömokoktur."
+   "A": "Otitte en sık etken olarak verilmez.",
+   "B": "Farenjit ve deri enfeksiyonlarıyla anılır.",
+   "D": "Çocukta akut otitte en sık etken pnömokoktur.",
+   "E": "Otit etkeni olabilir ama en sık değildir."
   }
  },
  {
@@ -3140,22 +3140,22 @@
   "src": "Komite slaytı",
   "stem": "S. pyogenes virülans faktörleri şemasında \"evasion\" (kaçış) başlığı altında hangisi yer alır?",
   "o": [
-   "M proteini",
-   "Streptococcal pyrogenic exotoxins",
-   "Lipoteikoik asit",
    "Streptokinaz",
-   "Protein F"
+   "M proteini",
+   "Protein F",
+   "Streptococcal pyrogenic exotoxins",
+   "Lipoteikoik asit"
   ],
   "why": "Capsule hyaluronan (evasion) / M Protein (evasion)",
   "kod": "Kaçış ögeleri: **kapsül + M proteini** (+ C5a peptidaz).",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Şemada toksin başlığı altındadır.",
-   "C": "Şemada toksin başlığıyla gösterilir.",
-   "D": "Şemada yayılma/enzim ögesi olarak verilir.",
-   "E": "Şemada adezyon/invazyon ögesidir."
+   "A": "Şemada yayılma/enzim ögesi olarak verilir.",
+   "C": "Şemada adezyon/invazyon ögesidir.",
+   "D": "Şemada toksin başlığı altındadır.",
+   "E": "Şemada toksin başlığıyla gösterilir."
   }
  },
  {
@@ -3167,22 +3167,22 @@
   "src": "Komite slaytı",
   "stem": "S. pyogenes şemasında tutunma ve invazyondan sorumlu gösterilen protein hangisidir?",
   "o": [
-   "Streptodornaz",
-   "Streptolizin O",
-   "Protein F",
    "Peptidoglikan",
-   "M proteini"
+   "Streptolizin O",
+   "M proteini",
+   "Streptodornaz",
+   "Protein F"
   ],
   "why": "Protein F (adhesion / invasion:",
   "kod": "**Protein F** = fibronektine tutun (adhesion/invasion).",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "C",
+  "a": "E",
   "x": {
-   "A": "Enzim olarak gösterilir.",
+   "A": "Hücre duvarı ögesidir.",
    "B": "Şemada kaçış/toksin ögesi olarak gösterilir.",
-   "D": "Hücre duvarı ögesidir.",
-   "E": "Şemada kaçış (evasion) başlığında yer alır."
+   "C": "Şemada kaçış (evasion) başlığında yer alır.",
+   "D": "Enzim olarak gösterilir."
   }
  },
  {
@@ -3194,22 +3194,22 @@
   "src": "Komite slaytı",
   "stem": "S. pyogenes'in toksinleri arasında hangisi sayılmamıştır?",
   "o": [
-   "Streptolizin S",
+   "Pnömolizin",
    "Streptokoksik pirojenik ekzotoksin",
    "Eritrojenik toksin",
    "Streptolizin O",
-   "Pnömolizin"
+   "Streptolizin S"
   ],
   "why": "Streptolizin O / Streptolizin S / Eritrojenik toksin",
   "kod": "pyogenes toksinleri: **SLO, SLS, eritrojenik**. Pnömolizin pnömokokta.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Toksin listesinde yer alır.",
    "B": "Eritrojenik toksinin diğer adıdır.",
    "C": "Toksinler arasında sayılır.",
-   "D": "Toksinler arasında verilir."
+   "D": "Toksinler arasında verilir.",
+   "E": "Toksin listesinde yer alır."
   }
  },
  {
@@ -3221,11 +3221,11 @@
   "src": "Komite slaytı",
   "stem": "Boğazda eksüdatif tonsillit görülen bir hastada ilk düşünülmesi gereken bakteri hangisidir?",
   "o": [
-   "Enterokok",
-   "Koagülaz negatif stafilokok",
+   "Viridans streptokok",
    "B grubu streptokok",
-   "A grubu beta hemolitik streptokok",
-   "Viridans streptokok"
+   "Enterokok",
+   "A grubu streptokok",
+   "Koagülaz negatif stafilokok"
   ],
   "why": "Eksüdatif tonsillitin en sık / bakteriyel nedeni",
   "kod": "Eksüdalı bademcik = **AGBHS**.",
@@ -3233,10 +3233,10 @@
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
   "a": "D",
   "x": {
-   "A": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
-   "B": "Flora üyesidir, tonsillit etkeni olarak öne çıkmaz.",
-   "C": "Yenidoğan enfeksiyonlarının etkenidir.",
-   "E": "Diş çürüğü ve endokarditle anılır."
+   "A": "Diş çürüğü ve endokarditle anılır.",
+   "B": "Yenidoğan enfeksiyonlarının etkenidir.",
+   "C": "Üriner ve batın içi enfeksiyonlarla ilişkilidir.",
+   "E": "Flora üyesidir, tonsillit etkeni olarak öne çıkmaz."
   }
  },
  {
@@ -3248,11 +3248,11 @@
   "src": "Komite slaytı",
   "stem": "Boğaz enfeksiyonlarında hızlı antijen testinin özelliği hangisidir?",
   "o": [
-   "Çok duyarlıdır, kültürün yerini tümüyle alır",
    "Yalnız deri enfeksiyonlarında kullanılır",
+   "Serotiplendirme sağlar",
    "Geçirilmiş enfeksiyonu gösterir",
    "Çok özgüldür ve tanıyı çabuklaştırır",
-   "Serotiplendirme sağlar"
+   "Çok duyarlıdır, kültürün yerini tümüyle alır"
   ],
   "why": "Boğaz infeksiyonlarında hızlı antijen testi çok / özgün ve tanıyı çabuklaştırabilir.",
   "kod": "Hızlı antijen: **özgül + hızlı**; yine de kültür esas.",
@@ -3260,10 +3260,10 @@
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
   "a": "D",
   "x": {
-   "A": "Slaytta özgüllüğü ve hız kazandırması vurgulanır.",
-   "B": "Boğaz enfeksiyonlarında kullanılır.",
+   "A": "Boğaz enfeksiyonlarında kullanılır.",
+   "B": "Test antijen varlığını gösterir, serotip vermez.",
    "C": "Geçirilmiş enfeksiyonu ASO gösterir.",
-   "E": "Test antijen varlığını gösterir, serotip vermez."
+   "E": "Slaytta özgüllüğü ve hız kazandırması vurgulanır."
   }
  },
  {
@@ -3275,22 +3275,22 @@
   "src": "Komite slaytı",
   "stem": "Alfa hemolitik streptokoklar başlığı altında hangi bakteriler incelenir?",
   "o": [
-   "A ve B grubu beta hemolitik streptokoklar",
    "C ve G grubu streptokoklar",
+   "Pnömokok ve viridans grubu streptokoklar",
+   "A ve B grubu beta hemolitik streptokoklar",
    "Yalnız enterokoklar",
-   "Yalnız peptostreptokoklar",
-   "Pnömokok ve viridans grubu streptokoklar"
+   "Yalnız peptostreptokoklar"
   ],
   "why": "Alfa Hemolitik Streptokoklar / Alfa hemoliz(D, S.pneumonia)",
   "kod": "Alfa grubu: **pnömokok + viridans** (ve D grubu).",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Bunlar beta hemolitik gruptadır.",
-   "B": "Beta hemolitik gruba girerler.",
-   "C": "Enterokoklar alfa, beta ya da non-hemolitik olabilir.",
-   "D": "Zorunlu anaerop grup olarak ayrı verilir."
+   "A": "Beta hemolitik gruba girerler.",
+   "C": "Bunlar beta hemolitik gruptadır.",
+   "D": "Enterokoklar alfa, beta ya da non-hemolitik olabilir.",
+   "E": "Zorunlu anaerop grup olarak ayrı verilir."
   }
  },
  {
@@ -3302,22 +3302,22 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokun Gram preparatındaki tipik görünümü hangisidir?",
   "o": [
-   "Kapsülle çevrili Gram pozitif diplokoklar",
-   "Gram pozitif sporlu çomaklar",
+   "Gram negatif çomaklar",
    "Gram negatif diplokoklar",
-   "Kümeler yapan Gram pozitif koklar",
-   "Gram negatif çomaklar"
+   "Kapsüllü Gram pozitif diplokoklar",
+   "Gram pozitif sporlu çomaklar",
+   "Kümeler yapan Gram pozitif koklar"
   ],
   "why": "Gram-positive diplococci / surrounded by a capsule",
   "kod": "Pnömokok: **kapsüllü Gram (+) diplokok**, yanında PNL.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Pnömokok sporsuz koktur.",
-   "C": "Bu görünüm Neisseria'ya aittir.",
-   "D": "Küme dizilim stafilokoklarda görülür.",
-   "E": "Pnömokok Gram pozitif koktur."
+   "A": "Pnömokok Gram pozitif koktur.",
+   "B": "Bu görünüm Neisseria'ya aittir.",
+   "D": "Pnömokok sporsuz koktur.",
+   "E": "Küme dizilim stafilokoklarda görülür."
   }
  },
  {
@@ -3329,22 +3329,22 @@
   "src": "Komite slaytı",
   "stem": "Lober pnömoni ve plörezi birlikteliğinde öncelikle hangi etken düşünülmelidir?",
   "o": [
-   "Enterokok",
-   "A grubu streptokok",
    "Pnömokok",
-   "Viridans streptokok",
-   "B grubu streptokok"
+   "B grubu streptokok",
+   "A grubu streptokok",
+   "Enterokok",
+   "Viridans streptokok"
   ],
   "why": "Lober pnomoni +plorezi birlikteliğinde öncelikle / pnomokok",
   "kod": "Lober pnömoni + plörezi = **pnömokok**.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Solunum sistemi tablosuyla anılmaz.",
-   "B": "Boğaz ve deri enfeksiyonlarıyla ilişkilidir.",
-   "D": "Endokardit ve diş çürüğüyle ilişkilidir.",
-   "E": "Yenidoğan enfeksiyonlarının etkenidir."
+   "B": "Yenidoğan enfeksiyonlarının etkenidir.",
+   "C": "Boğaz ve deri enfeksiyonlarıyla ilişkilidir.",
+   "D": "Solunum sistemi tablosuyla anılmaz.",
+   "E": "Endokardit ve diş çürüğüyle ilişkilidir."
   }
  },
  {
@@ -3356,22 +3356,22 @@
   "src": "Komite slaytı",
   "stem": "Polisakkarit pnömokok aşısı için hangisi doğrudur?",
   "o": [
-   "Bir kez yapılır, yinelenmez",
-   "Kapsül polisakkaritlerini içerir ve belirli aralıklarla (5 yılda bir) yinelenir",
-   "Yalnız yenidoğanlara tek doz biçiminde yapılır, erişkinlere yapılmaz",
-   "Toksoit aşıdır",
-   "Canlı attenüe aşıdır"
+   "Yalnız yenidoğanlara yapılır",
+   "Toksoit hâle getirilmiş toksin içerir",
+   "Canlı attenüe bakteri içerir",
+   "Tek doz yapılır, yinelenmez",
+   "Kapsül polisakkaritlerini içerir"
   ],
   "why": "Aşı kapsüler polisakkaritleri içerdiğinden belirli 5 / yılda bir tekrarlanmalı",
   "kod": "Polisakkarit aşı: **kapsül** antijeni, 5 yılda bir.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Belirli aralıklarla yinelenmesi gerektiği yazar.",
-   "C": "Risk gruplarına ve yaş gruplarına uygulanır.",
-   "D": "Toksoit aşı difteride kullanılır.",
-   "E": "Slaytta kapsül polisakkaritlerinden oluştuğu belirtilir."
+   "A": "Risk gruplarına ve yaş gruplarına uygulanır.",
+   "B": "Toksoit aşı difteride kullanılır.",
+   "C": "Slaytta kapsül polisakkaritlerinden oluştuğu belirtilir.",
+   "D": "Belirli aralıklarla yinelenmesi gerektiği yazar."
   }
  },
  {
@@ -3383,21 +3383,21 @@
   "src": "Komite slaytı",
   "stem": "Viridans streptokokların yaptığı enfeksiyonlar arasında hangisi sayılmamıştır?",
   "o": [
-   "Karaciğer apsesi",
    "Perikardit ve peritonit",
-   "Osteomiyelit ve septik artrit",
+   "Karaciğer apsesi",
    "Yenidoğan sepsisi",
+   "Osteomiyelit ve septik artrit",
    "Batın içi enfeksiyon"
   ],
   "why": "Bakteremi / Merkezi sinir sistemi / Batın içi infeksiyon / Karaciğer apsesi / Akciğer infeksiyonu / Perikardit, Peritonit / Sinüzit / Osteomyelit, Septik artrit",
   "kod": "Viridans: bakteriyemi, batın, karaciğer apsesi, perikardit, osteomiyelit. Yenidoğan = B grubu.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Enfeksiyonlar arasında verilir.",
-   "B": "Listede sayılan tablolardandır.",
-   "C": "Enfeksiyonlar listesinde geçer.",
+   "A": "Listede sayılan tablolardandır.",
+   "B": "Enfeksiyonlar arasında verilir.",
+   "D": "Enfeksiyonlar listesinde geçer.",
    "E": "Listede yer alan tablolardandır."
   }
  },
@@ -3410,22 +3410,22 @@
   "src": "Komite slaytı",
   "stem": "Streptokok patogenez tablosunda immün aracılı (post-streptokoksik) tablolar hangileridir?",
   "o": [
-   "Üriner enfeksiyon ve batın apsesi",
    "Toksik şok ve kızıl",
+   "Romatizmal ateş ve glomerülonefrit",
+   "Üriner enfeksiyon ve batın apsesi",
    "Yenidoğan sepsisi ve menenjit",
-   "İmpetigo ve selülit",
-   "Romatizmal ateş ve akut glomerülonefrit"
+   "İmpetigo ve selülit"
   ],
   "why": "3. İmmün aracılı Romatizmal ateş Kalp, eklemler (H) / (post-streptokokal, nonsupüratif) | Akut glomerulonefrit Böbrekler (H)",
   "kod": "İmmün aracılı: **ARA (kalp-eklem)** ve **AGN (böbrek)**.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "E",
+  "a": "B",
   "x": {
-   "A": "Enterokok tablolarıdır.",
-   "B": "Toksin aracılı tablolardır.",
-   "C": "B grubunun piyojenik tablolarıdır.",
-   "D": "Tabloda piyojenik grupta yer alır."
+   "A": "Toksin aracılı tablolardır.",
+   "C": "Enterokok tablolarıdır.",
+   "D": "B grubunun piyojenik tablolarıdır.",
+   "E": "Tabloda piyojenik grupta yer alır."
   }
  },
  {
@@ -3437,21 +3437,21 @@
   "src": "Komite slaytı",
   "stem": "Streptokok patogenez tablosunda toksijenik grupta hangi tablo yer alır?",
   "o": [
+   "Üriner sistem enfeksiyonu",
    "Farenjit",
    "Yenidoğan sepsisi",
-   "Toksik şok (multiorgan tutulumu)",
-   "Üriner sistem enfeksiyonu",
+   "Toksik şok",
    "İmpetigo"
   ],
   "why": "Toksik şok Multiorgan tutulumu (H)",
   "kod": "Tabloda üç tip: **piyojenik, toksijenik, immün aracılı**.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "C",
+  "a": "D",
   "x": {
-   "A": "Piyojenik grupta yer alır.",
-   "B": "B grubunun piyojenik tablosudur.",
-   "D": "Enterokok ve D grubu tablolarıdır.",
+   "A": "Enterokok ve D grubu tablolarıdır.",
+   "B": "Piyojenik grupta yer alır.",
+   "C": "B grubunun piyojenik tablosudur.",
    "E": "Piyojenik deri tablosudur."
   }
  },
@@ -3464,22 +3464,22 @@
   "src": "Komite slaytı",
   "stem": "Özet tabloda B grubu streptokokun basitrasin ve CAMP sonuçları hangisinde doğru verilmiştir?",
   "o": [
-   "Basitrasine duyarlı (S), CAMP pozitif",
-   "Basitrasine dirençli (R), CAMP pozitif",
    "Basitrasine duyarlı (S), CAMP negatif",
    "Basitrasine dirençli (R), CAMP negatif",
-   "Her ikisi de değişken"
+   "Basitrasine duyarlı (S), CAMP pozitif",
+   "Her ikisi de değişken",
+   "Basitrasine dirençli (R), CAMP pozitif"
   ],
   "why": "Group B Streptococus",
   "kod": "Tabloda B grubu: **R / CAMP (+) / hippurat (+)**.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "B grubu basitrasine dirençlidir.",
-   "C": "Basitrasin duyarlılığı A grubunun özelliğidir.",
-   "D": "B grubunda CAMP testi pozitiftir.",
-   "E": "Tabloda B grubu için kesin sonuçlar verilir."
+   "A": "Basitrasin duyarlılığı A grubunun özelliğidir.",
+   "B": "B grubunda CAMP testi pozitiftir.",
+   "C": "B grubu basitrasine dirençlidir.",
+   "D": "Tabloda B grubu için kesin sonuçlar verilir."
   }
  },
  {
@@ -3491,11 +3491,11 @@
   "src": "Komite slaytı",
   "stem": "Özet tabloda S. pyogenes'in yerleşim yeri ve yaptığı hastalıklar hangisinde doğru verilmiştir?",
   "o": [
-   "Boğaz ve deri; farenjit, impetigo, romatizmal ateş",
-   "Nazofarinks; lober pnömoni",
-   "Diş plağı; subakut endokardit",
+   "Boğaz ve deri; farenjit, impetigo",
+   "Kadın genital sistemi; yenidoğan sepsisi",
    "Kolon; batın apsesi",
-   "Kadın genital sistemi; yenidoğan sepsisi"
+   "Nazofarinks; lober pnömoni",
+   "Diş plağı; subakut endokardit"
   ],
   "why": "Streptococcus pyogenes A / Throat, skin / Pharyngitis, impetigo, / rheumatic fever,",
   "kod": "Tabloda pyogenes: **boğaz-deri**, farenjit-impetigo-ARA.",
@@ -3503,10 +3503,10 @@
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
   "a": "A",
   "x": {
-   "B": "Bu tablo pnömokoka aittir.",
-   "C": "Viridans streptokoklarla ilişkilidir.",
-   "D": "Bu satır Enterococcus faecalis'e aittir.",
-   "E": "Bu satır S. agalactiae'ye aittir."
+   "B": "Bu satır S. agalactiae'ye aittir.",
+   "C": "Bu satır Enterococcus faecalis'e aittir.",
+   "D": "Bu tablo pnömokoka aittir.",
+   "E": "Viridans streptokoklarla ilişkilidir."
   }
  },
  {
@@ -3518,21 +3518,21 @@
   "src": "Komite slaytı",
   "stem": "S. pyogenes'te kapsül hangi suşlarda bulunur?",
   "o": [
-   "Yalnız deri kökenlerinde",
-   "Hiçbir kökende",
    "Yalnız bazı kökenlerde",
+   "Yalnız deri kökenlerinde",
    "Yalnız boğaz kökenlerinde",
+   "Hiçbir kökende",
    "Tüm kökenlerde"
   ],
   "why": "Kapsül : Hyaluronik asit, tutunma, mukoid görünüm / Bazı kökenler",
   "kod": "Kapsül **bazı** pyogenes kökenlerinde (mukoid koloni).",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Böyle bir ayrım yapılmaz.",
-   "B": "Kapsül taşıyan kökenler vardır.",
-   "D": "Slaytta \"bazı kökenler\" ifadesi geçer.",
+   "B": "Böyle bir ayrım yapılmaz.",
+   "C": "Slaytta \"bazı kökenler\" ifadesi geçer.",
+   "D": "Kapsül taşıyan kökenler vardır.",
    "E": "Slaytta yalnız bazı kökenlerde bulunduğu belirtilir."
   }
  },
@@ -3545,22 +3545,22 @@
   "src": "Komite slaytı",
   "stem": "M proteini sınıfları ile ilişkili tablolar hangisinde doğru verilmiştir?",
   "o": [
+   "Sınıf II romatizmal ateş; sınıf I kızıl",
    "Sınıf I besin zehirlenmesi; sınıf II otit",
    "Sınıf I romatizmal ateş; sınıf I-II süpüratif enfeksiyon ve glomerülonefrit",
-   "Sınıf I yalnız impetigo ile; sınıf II yalnız farenjit ile ilişkilidir",
-   "Sınıf II romatizmal ateş; sınıf I kızıl",
-   "Sınıf I ve II aynı tabloları yapar"
+   "Sınıf I ve II aynı tabloları yapar",
+   "Sınıf I yalnız impetigo ile; sınıf II yalnız farenjit ile ilişkilidir"
   ],
   "why": "Sınıf I (romatizmal ateş) ve Sınıf I - II (süpüratif / enfeksiyona-glomerulonefrit) ile ilgili",
   "kod": "M sınıf **I = romatizmal**, **I-II = süpüratif/AGN**.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "B",
+  "a": "C",
   "x": {
-   "A": "Bu tablolar M sınıflarıyla ilişkilendirilmez.",
-   "C": "Slayttaki eşleşme farklıdır.",
-   "D": "Slaytta sınıf I romatizmal ateşle ilişkilidir.",
-   "E": "Sınıflar farklı tablolarla ilişkilendirilir."
+   "A": "Slaytta sınıf I romatizmal ateşle ilişkilidir.",
+   "B": "Bu tablolar M sınıflarıyla ilişkilendirilmez.",
+   "D": "Sınıflar farklı tablolarla ilişkilendirilir.",
+   "E": "Slayttaki eşleşme farklıdır."
   }
  },
  {
@@ -3572,11 +3572,11 @@
   "src": "Komite slaytı",
   "stem": "M tiplerinin hastalıkla ilişkisi hangisinde doğru verilmiştir?",
   "o": [
-   "M tipleri hastalıkla ilişkili değildir",
-   "M tiplerinin tümü yalnız hayvanlardaki hastalıklarla ilişkili bulunmuştur",
-   "Yalnız nefritojenik M tipleri vardır",
-   "Tüm M tipleri aynı hastalığı yapar",
-   "Bazı M tipleri romatojenik, bazıları nefritojenik, bazıları invazif enfeksiyonla ilişkilidir"
+   "Yalnız nefritojenik tipler vardır",
+   "Tiplerin tümü yalnız hayvanlarda hastalık yapar",
+   "Tiplerin hastalıkla ilişkisi yoktur",
+   "Tüm tipler aynı hastalığı yapar",
+   "Romatojenik, nefritojenik ve invazif tipler vardır"
   ],
   "why": "Bazı M tipleri romatojenik, bazıları nefritojenik, bazıları / da invaziv infeksiyonla ilgili bulunmuştur.",
   "kod": "M tipi: **romatojenik / nefritojenik / invazif**.",
@@ -3584,9 +3584,9 @@
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
   "a": "E",
   "x": {
-   "A": "Slaytta tiplerin farklı tablolarla ilişkisi verilir.",
+   "A": "Romatojenik ve invazif tipler de tanımlanmıştır.",
    "B": "Slaytta insan tabloları verilir.",
-   "C": "Romatojenik ve invazif tipler de tanımlanmıştır.",
+   "C": "Slaytta tiplerin farklı tablolarla ilişkisi verilir.",
    "D": "M tipleri farklı tablolarla ilişkilendirilir."
   }
  },
@@ -3599,11 +3599,11 @@
   "src": "Komite slaytı",
   "stem": "Streptokinazın bakteri için işlevi ve tıpta kullanımı hangisinde doğru verilmiştir?",
   "o": [
-   "DNA'yı yıkarak çoğalmayı sağlar; tedavide kanamayı durdurmak amacıyla kullanılır",
-   "Hyaluronik asidi yıkar; eklem içine verilir",
+   "Komplemanı parçalar; aşı yapımında kullanılır",
    "Hemoliz yapar; kan grubu tayininde kullanılır",
-   "Bakterinin yayılımına yardımcı olur; koroner ve beyin arter trombüslerini eritmek için kullanılır",
-   "Kompleman parçalar; aşı yapımında kullanılır"
+   "Hyaluronik asidi yıkar; eklem içine verilir",
+   "Yayılımı sağlar; damar trombüslerini eritir",
+   "DNA'yı yıkar; kanamayı durdurur"
   ],
   "why": "Streptokinaz; / Bakterinin yayılımına yardımcı olur. / Koroner ve beyin arter trombüslerini eritmek amacıyla TEDAVİDE / kullanılır",
   "kod": "**Streptokinaz**: bakteriye yayılım, hekime pıhtı eritici.",
@@ -3611,10 +3611,10 @@
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
   "a": "D",
   "x": {
-   "A": "DNA yıkımı streptodornazın işidir.",
-   "B": "Bu etki hyaluronidazındır.",
-   "C": "Hemoliz streptolizinlerin işidir.",
-   "E": "Bu etki C5a peptidaza aittir."
+   "A": "Bu etki C5a peptidaza aittir.",
+   "B": "Hemoliz streptolizinlerin işidir.",
+   "C": "Bu etki hyaluronidazındır.",
+   "E": "DNA yıkımı streptodornazın işidir."
   }
  },
  {
@@ -3626,22 +3626,22 @@
   "src": "Komite slaytı",
   "stem": "C grubu streptokokların yaptığı tablolar hangileridir?",
   "o": [
-   "Farenjit ve cilt enfeksiyonları",
-   "Yenidoğan menenjiti ve sepsisi",
-   "Diş çürüğü ve subakut endokardit",
    "Üriner enfeksiyon ve batın apsesi",
-   "Lober pnömoni ve otit"
+   "Farenjit ve cilt enfeksiyonları",
+   "Lober pnömoni ve otit",
+   "Diş çürüğü ve subakut endokardit",
+   "Yenidoğan menenjiti ve sepsisi"
   ],
   "why": "C grubu streptokoklar farenjit ve cilt infeksiyonlarını / yapabilirler.",
   "kod": "C grubu: **farenjit + cilt** (A grubuyla karışır).",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu tablolar B grubuyla ilişkilidir.",
-   "C": "Viridans grubunun tablolarıdır.",
-   "D": "Enterokok tablolarıdır.",
-   "E": "Pnömokok tablolarıdır."
+   "A": "Enterokok tablolarıdır.",
+   "C": "Pnömokok tablolarıdır.",
+   "D": "Viridans grubunun tablolarıdır.",
+   "E": "Bu tablolar B grubuyla ilişkilidir."
   }
  },
  {
@@ -3653,22 +3653,22 @@
   "src": "Komite slaytı",
   "stem": "Pnömokokta otolizin ve hyaluronidaz hangi başlık altında verilmiştir?",
   "o": [
-   "Virülans/enzim ögeleri olarak pnömolizin ve nöraminidazla birlikte",
-   "Antikor çeşitleri olarak",
-   "Aşı bileşenleri olarak",
-   "Kapsül tipleri olarak",
-   "Besiyerinin seçici ve zenginleştirici bileşenleri olarak"
+   "Kapsül tipleri",
+   "Aşı bileşenleri",
+   "Besiyeri bileşenleri",
+   "Virülans faktörleri",
+   "Antikor çeşitleri"
   ],
   "why": "Pnomolizin / Otolizin / Nöraminidaz / Hyaluronidaz",
   "kod": "Pnömokok ögeleri: pnömolizin, **otolizin**, nöraminidaz, hyaluronidaz.",
   "bolum": "Ek sorular: yapı, klinik ve şemalar",
   "akilda": "Ek ayrıntı|Streptolizin S: oksijene dayanıklı, antijenik değil · Hızlı antijen testi: özgül, tanıyı çabuklaştırır · A grubunda penisilin direnci yok",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Bunlar bakteri ögeleridir.",
-   "C": "Aşı kapsül polisakkaritlerini içerir.",
-   "D": "Kapsül polisakkarit yapısıyla ayrı verilir.",
-   "E": "Besiyeri ögesi değillerdir."
+   "A": "Kapsül polisakkarit yapısıyla ayrı verilir.",
+   "B": "Aşı kapsül polisakkaritlerini içerir.",
+   "C": "Besiyeri ögesi değillerdir.",
+   "E": "Bunlar bakteri ögeleridir."
   }
  }
 ]

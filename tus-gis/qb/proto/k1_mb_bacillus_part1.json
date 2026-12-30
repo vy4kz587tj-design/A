@@ -8,8 +8,8 @@
   "src": "Komite slaytı",
   "stem": "Aerop Gram pozitif çomaklar şemasında sporlu grupta hangi cins yer alır?",
   "o": [
-   "Listeria",
    "Bacillus",
+   "Listeria",
    "Gardnerella",
    "Corynebacterium",
    "Lactobacillus"
@@ -18,9 +18,9 @@
   "kod": "Aerop sporlu tek cins: **Bacillus**.",
   "bolum": "Genel özellikler ve sınıflama",
   "akilda": "Aerop sporlu çomak|Bacillus = aerop/fakültatif anaerop sporlu · Clostridium = mutlak anaerop sporlu · Ortak özellik: SPOR",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Sporsuz aerop çomaklar arasındadır.",
+   "B": "Sporsuz aerop çomaklar arasındadır.",
    "C": "Sporsuz grupta sayılır.",
    "D": "Sporsuz grupta yer alır.",
    "E": "Sporsuz çomaklar arasında verilir."
@@ -35,22 +35,22 @@
   "src": "Komite slaytı",
   "stem": "Bacillus cinsi içinde B. anthracis ile B. cereus şemada hangi iki özellikle ayrılır?",
   "o": [
+   "Hareket ve hemoliz",
    "Koagülaz ve DNAse",
    "Spor ve kapsül",
    "Optokin ve basitrasin",
-   "Katalaz ve oksidaz",
-   "Hareket ve hemoliz"
+   "Katalaz ve oksidaz"
   ],
   "why": "Bacillus cinsi / Hareket / Hemoliz / Pozitif / Negatif / B.cereus / B.anthracis",
   "kod": "Şemada ayrım: **hareket + hemoliz** (anthracis negatif).",
   "bolum": "Genel özellikler ve sınıflama",
   "akilda": "Aerop sporlu çomak|Bacillus = aerop/fakültatif anaerop sporlu · Clostridium = mutlak anaerop sporlu · Ortak özellik: SPOR",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu testler stafilokoklarda kullanılır.",
-   "B": "Şemada ayrım bu ikisiyle yapılmaz.",
-   "C": "Bu diskler streptokok ayrımında kullanılır.",
-   "D": "Şemada bu testler kullanılmaz."
+   "B": "Bu testler stafilokoklarda kullanılır.",
+   "C": "Şemada ayrım bu ikisiyle yapılmaz.",
+   "D": "Bu diskler streptokok ayrımında kullanılır.",
+   "E": "Şemada bu testler kullanılmaz."
   }
  },
  {
@@ -65,7 +65,7 @@
    "Kapsül taşıma",
    "Hareketsiz olma",
    "Zorunlu aerop üreme",
-   "Spor oluşturma yeteneği",
+   "Spor oluşturma",
    "Gram pozitif boyanma"
   ],
   "why": "Bacillaceae ailesi farklı / özelliklere sahiptir. /  Bu farklı ailenin ortak özelliği SPOR oluşturma yeteneğidir.",
@@ -116,8 +116,8 @@
   "src": "Komite slaytı",
   "stem": "Bacillus cinsinin yaklaşık kaç tür içerdiği ve en önemli türü hangisinde doğru verilmiştir?",
   "o": [
-   "Yaklaşık 200 tür; en önemlisi B. anthracis",
    "Yaklaşık 100 tür; en önemlisi B. stearothermophilus",
+   "Yaklaşık 200 tür; en önemlisi B. anthracis",
    "Yaklaşık 50 tür; en önemlisi B. cereus",
    "Yaklaşık 500 tür; en önemlisi B. pumilis",
    "Yaklaşık 20 tür; en önemlisi B. subtilis"
@@ -126,9 +126,9 @@
   "kod": "Bacillus ~**200 tür**, yıldızı **anthracis**.",
   "bolum": "Genel özellikler ve sınıflama",
   "akilda": "Aerop sporlu çomak|Bacillus = aerop/fakültatif anaerop sporlu · Clostridium = mutlak anaerop sporlu · Ortak özellik: SPOR",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu tür otoklav kontrolünde kullanılır.",
+   "A": "Bu tür otoklav kontrolünde kullanılır.",
    "C": "B. cereus ikinci sırada verilir.",
    "D": "Bu tür sterilizasyon kontrolünde kullanılır.",
    "E": "Slaytta tür sayısı ve en önemli tür farklıdır."
@@ -224,8 +224,8 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis'in sporu hücrede nerede yer alır?",
   "o": [
-   "Hücre dışında",
    "Santral (ortada)",
+   "Hücre dışında",
    "Terminal (uçta)",
    "Subterminal",
    "Spor oluşturmaz"
@@ -234,9 +234,9 @@
   "kod": "anthracis sporu **santral**, hücreyi şişirmez.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Spor hücre içinde oluşur.",
+   "B": "Spor hücre içinde oluşur.",
    "C": "Terminal spor başka cinslerin özelliğidir.",
    "D": "Slaytta santral yerleşim verilir.",
    "E": "Bacillus sporlu bir cinstir."
@@ -251,8 +251,8 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis kapsülünü diğer kapsüllü bakterilerden ayıran özellik hangisidir?",
   "o": [
-   "Kapsülünün poli-D-glutamik asit (polipeptit) yapıda olması",
    "Kapsülünün polisakkarit olması",
+   "Kapsülünün poli-D-glutamik asit (polipeptit) yapıda olması",
    "Kapsülünün mikolik asit olması",
    "Kapsülünün sialik asit olması",
    "Kapsülünün hyaluronik asit (polisakkarit) yapıda olması"
@@ -261,9 +261,9 @@
   "kod": "Şarbon kapsülü **protein (poli-D-glutamik asit)**, tek istisna.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Diğer kapsüllü bakterilerin genel özelliğidir.",
+   "A": "Diğer kapsüllü bakterilerin genel özelliğidir.",
    "C": "Mikolik asit mikobakteri duvarında bulunur.",
    "D": "Bu yapı B grubu streptokok kapsülüdür.",
    "E": "Bu yapı S. pyogenes kapsülüdür."
@@ -334,7 +334,7 @@
   "o": [
    "Çiçek demeti",
    "Yıldız biçimi",
-   "Ondüle saç ya da medusa başı",
+   "Medusa başı",
    "Tenis raketi",
    "Kaldırım taşı dizilimi"
   ],
@@ -360,21 +360,21 @@
   "stem": "B. anthracis'in yumuşak jelozdaki üreme görünümü hangisidir?",
   "o": [
    "Taç yaprağı",
-   "Ters çam ağacı",
    "Şemsiye",
    "Kurşun kalem ucu",
-   "Kuyruklu yıldız"
+   "Kuyruklu yıldız",
+   "Ters çam ağacı"
   ],
   "why": "Yumuşak jelozda ters çam ağacı görünümünde.",
   "kod": "Yumuşak jeloz: **ters çam ağacı**.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Slaytta böyle bir koloni benzetmesi verilmez.",
-   "C": "Slaytta geçmeyen bir görünümdür.",
-   "D": "Böyle bir benzetme yoktur.",
-   "E": "Böyle bir görünüm tanımlanmaz."
+   "B": "Slaytta geçmeyen bir görünümdür.",
+   "C": "Böyle bir benzetme yoktur.",
+   "D": "Böyle bir görünüm tanımlanmaz."
   }
  },
  {
@@ -386,22 +386,22 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis'te sporlanma hangi koşulda gerçekleşir?",
   "o": [
+   "Aerop koşullarda",
    "Yalnız 4 °C'de",
    "Yalnız kanlı besiyerinde",
    "Anaerop koşullarda",
-   "Yalnız konak dokusunda",
-   "Aerop koşullarda"
+   "Yalnız konak dokusunda"
   ],
   "why": "Sporlanma aerop koşullarda gerçekleşir.",
   "kod": "Spor için **hava** şart.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Sporlanma sıcaklıkla değil oksijenle ilişkilendirilir.",
-   "B": "Sporlanma oksijene bağlıdır.",
-   "C": "Sporlanma için oksijen gerekir.",
-   "D": "Dokuda vejetatif şekil bulunur."
+   "B": "Sporlanma sıcaklıkla değil oksijenle ilişkilendirilir.",
+   "C": "Sporlanma oksijene bağlıdır.",
+   "D": "Sporlanma için oksijen gerekir.",
+   "E": "Dokuda vejetatif şekil bulunur."
   }
  },
  {
@@ -494,22 +494,22 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis'in besiyerlerinde üreme süresi hangisidir?",
   "o": [
-   "24-48 saat",
    "3-5 gün",
    "6-8 hafta",
    "1-2 hafta",
-   "2-4 saat"
+   "2-4 saat",
+   "24-48 saat"
   ],
   "why": "Üreme süresi 24-48 saat.",
   "kod": "Şarbon **1-2 günde** ürer.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Üreme süresi 24-48 saat olarak verilir.",
-   "C": "Slaytta böyle bir süre verilmez.",
-   "D": "Bu süre mikobakterilere uyar.",
-   "E": "Slaytta verilen süre daha uzundur."
+   "A": "Üreme süresi 24-48 saat olarak verilir.",
+   "B": "Slaytta böyle bir süre verilmez.",
+   "C": "Bu süre mikobakterilere uyar.",
+   "D": "Slaytta verilen süre daha uzundur."
   }
  },
  {
@@ -523,20 +523,20 @@
   "o": [
    "Kırmızı pigment vererek",
    "Gaz kabarcıkları oluşturarak",
+   "Tüpün dibinde yapışkan, ipliksi görünümde",
    "Yüzeyde ince zar yaparak",
-   "Besiyerinde homojen bulanıklık yaparak",
-   "Tüpün dibinde yapışkan, ipliksi görünümde"
+   "Besiyerinde homojen bulanıklık yaparak"
   ],
   "why": "Sıvı bsy.de tüpün dibinde yapışkan ipliksi görünümde ürerken",
   "kod": "Sıvıda: **dipte pamuk/iplik**.",
   "bolum": "B. anthracis: morfoloji ve üreme",
   "akilda": "Şarbon basili|Uçları köşeli, paralel kenarlı · Santral spor · Kapsül poli-D-glutamik asit · Bambu kamışı · Medusa başı · Ters çam ağacı",
-  "a": "E",
+  "a": "C",
   "x": {
    "A": "Pigment oluşumu belirtilmez.",
    "B": "Gaz oluşumu verilmez.",
-   "C": "Slaytta dipte üreme tanımlanır.",
-   "D": "Slaytta dipte ipliksi üreme verilir."
+   "D": "Slaytta dipte üreme tanımlanır.",
+   "E": "Slaytta dipte ipliksi üreme verilir."
   }
  },
  {
@@ -551,7 +551,7 @@
    "5-6 mm çapında, mukoid ve beyaz",
    "0,1 mm çapında, parlak ve sarı",
    "10 mm çapında, yayılan ve yeşil",
-   "2-3 mm çapında, tanecikli ve gri renkli",
+   "2-3 mm çapında, tanecikli, gri",
    "1 mm çapında, siyah pigmentli"
   ],
   "why": "Koloniler 2-3 mm çapında, pürüzlü kenarlı, tanecikli görünümlü / ve gri renklidirler.",
@@ -577,20 +577,20 @@
   "o": [
    "pXO2 plazmiti",
    "Kromozom",
-   "pXO1 plazmiti",
    "Transpozon",
-   "Bakteriyofaj"
+   "Bakteriyofaj",
+   "pXO1 plazmiti"
   ],
   "why": "pXO1 plazmiti, üç TOKSİN protein geni taşır.",
   "kod": "**pXO1 = toksin**, pXO2 = kapsül.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Kapsül sentezinden sorumludur.",
    "B": "Slaytta toksin genleri plazmitte verilir.",
-   "D": "Slaytta böyle bir yapı verilmez.",
-   "E": "Difteri toksini fajla kodlanır."
+   "C": "Slaytta böyle bir yapı verilmez.",
+   "D": "Difteri toksini fajla kodlanır."
   }
  },
  {
@@ -602,22 +602,22 @@
   "src": "Komite slaytı",
   "stem": "Şarbon toksin bileşenlerinin eşleşmesi hangisinde doğru verilmiştir?",
   "o": [
+   "PA + EF = ödem toksini; PA + LF = letal toksin",
    "PA + EF = letal toksin; PA + LF = ödem toksini",
    "PA tek başına ödem yapar",
    "EF + LF = ödem toksini",
-   "LF tek başına letal toksindir",
-   "PA + EF = ödem toksini; PA + LF = letal toksin"
+   "LF tek başına letal toksindir"
   ],
   "why": "PA + EF ---------- ödem toksini /  PA + LF ---------- letal toksin",
   "kod": "**PA ortak anahtar**: EF ile ödem, LF ile ölüm.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Slaytta eşleşme tersidir.",
-   "B": "Toksik etki için birleşme gerekir.",
-   "C": "Bu birleşim nontoksiktir.",
-   "D": "Letal toksin için PA gerekir."
+   "B": "Slaytta eşleşme tersidir.",
+   "C": "Toksik etki için birleşme gerekir.",
+   "D": "Bu birleşim nontoksiktir.",
+   "E": "Letal toksin için PA gerekir."
   }
  },
  {
@@ -656,21 +656,21 @@
   "src": "Komite slaytı",
   "stem": "Üç toksin bileşeninin birlikte oluşturduğu tablo hangisidir?",
   "o": [
-   "Ödem ve nekroz",
    "Yalnız ateş",
    "Yalnız hemoliz",
    "Yalnız ishal",
+   "Ödem ve nekroz",
    "Hiçbir etki"
   ],
   "why": "PA + EF + LF----- ödem ve nekroz oluşturur.",
   "kod": "Üçü birlikte: **ödem + nekroz**.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta ödem ve nekroz verilir.",
-   "C": "Slaytta hemoliz bildirilmez.",
-   "D": "Bu tablo enterotoksinlerle ilgilidir.",
+   "A": "Slaytta ödem ve nekroz verilir.",
+   "B": "Slaytta hemoliz bildirilmez.",
+   "C": "Bu tablo enterotoksinlerle ilgilidir.",
    "E": "Üç bileşen birlikte en güçlü etkiyi yapar."
   }
  },
@@ -710,21 +710,21 @@
   "src": "Komite slaytı",
   "stem": "EF toksininin etki mekanizması hangisidir?",
   "o": [
-   "Metalloproteazı etkinleştirerek makrofajlardan sitokin salımını uyarır",
-   "Ribozomda protein sentezini durdurur",
-   "DNA'yı parçalar",
-   "Adenilat siklaz etkinliğini ve cAMP düzeyini artırarak sıvı toplanmasını sağlar",
-   "Hücre membranında por açar"
+   "Metalloproteazla sitokin salımını uyarmak",
+   "Ribozomda protein sentezini durdurmak",
+   "Adenilat siklazla cAMP düzeyini artırmak",
+   "Konak hücrenin DNA zincirini parçalamak",
+   "Hücre membranında por açmak"
   ],
   "why": "EF toksini: Adenilat siklaz aktivitesi ve siklik adenozin monofosfat / (cAMP) seviyesini artırarak sıvı toplanmasını sağlar.",
   "kod": "**EF = ödem**: cAMP artar, sıvı birikir.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Bu etki LF toksinine aittir.",
    "B": "Bu etki difteri toksinine aittir.",
-   "C": "Slaytta bu etki geçmez.",
+   "D": "Slaytta bu etki geçmez.",
    "E": "Böyle bir etki verilmez."
   }
  },
@@ -737,11 +737,11 @@
   "src": "Komite slaytı",
   "stem": "LF toksininin etkisi hangisidir?",
   "o": [
-   "Adenilat siklazı etkinleştirip cAMP düzeyini artırarak ödem yapar",
-   "Kompleman C5a'yı parçalar",
-   "Hücre yüzey reseptörüne bağlanır",
-   "Hyaluronik asidi parçalar",
-   "Metalloproteazı etkinleştirerek makrofajlardan TNF-α ve IL-1β salımını uyarır"
+   "Adenilat siklazla cAMP düzeyini artırıp ödem yapmak",
+   "Kompleman C5a bileşenini parçalamak",
+   "Hücre yüzey reseptörüne bağlanıp giriş yolu açmak",
+   "Bağ dokusundaki hyaluronik asidi parçalamak",
+   "Metalloproteazla TNF-α ve IL-1β salımını uyarmak"
   ],
   "why": "LF toksini: Metalloproteazı aktive ederek tümör nekroz faktör / (TNF)-α, interlökin (IL)-1β gibi sitokin salınımı için makrofajları / uyarır.",
   "kod": "**LF = sitokin fırtınası** (TNF-α, IL-1β).",
@@ -765,8 +765,8 @@
   "stem": "Şarbon toksin bileşenlerinin bağışık yanıtla ilişkisi hangisinde doğru verilmiştir?",
   "o": [
    "Üçü de bağışıklığı güçlendirir",
-   "EF ve LF toksinleri konağın doğal bağışıklığını güçlendirir",
    "PA en immünojen proteindir; LF ve EF doğal bağışıklığı baskılar",
+   "EF ve LF toksinleri konağın doğal bağışıklığını güçlendirir",
    "LF en immünojen proteindir",
    "PA bağışık yanıt oluşturmaz"
   ],
@@ -774,10 +774,10 @@
   "kod": "Aşı **PA**'ya karşı: en immünojen olan odur.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "LF ve EF baskılayıcıdır.",
-   "B": "Baskıladığı belirtilir.",
+   "C": "Baskıladığı belirtilir.",
    "D": "Slaytta PA en immünojen olarak verilir.",
    "E": "Aşı PA ile geliştirilmiştir."
   }
@@ -791,8 +791,8 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis kapsülünün bakteriye sağladığı özellik hangisidir?",
   "o": [
+   "Antifagositik etki",
    "Toksin üretimi",
-   "Antifagositik etki ile virülans",
    "Isıya dayanıklılık",
    "Besiyerinde hızlı üreme",
    "Hareket yeteneği"
@@ -801,9 +801,9 @@
   "kod": "Kapsül = **fagositten kaçış**.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Toksinler pXO1 ile kodlanır.",
+   "B": "Toksinler pXO1 ile kodlanır.",
    "C": "Isı direnci spor özelliğidir.",
    "D": "Kapsülün böyle bir işlevi verilmez.",
    "E": "B. anthracis hareketsizdir."
@@ -818,11 +818,11 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis kapsülünün in vitro durumu hangisidir?",
   "o": [
-   "Hem klinik örnekte hem de her türlü besiyerinde kolayca gözlenebilir",
-   "Yalnız sporlu şekilde görülür",
-   "Klinik örnekte görülür, in vitro gözlenmez; ancak özel besiyerinde üretilebilir",
-   "Yalnız in vitro görülür",
-   "Hiçbir koşulda görülmez"
+   "Her türlü besiyerinde kolayca görülür",
+   "Yalnız sporlu şekilde, özel besiyerinde görülür",
+   "Sıradan besiyerinde görülmez, özel besiyerinde üretilir",
+   "Klinik örnekte görülmez, besiyerinde görülür",
+   "Ne klinik örnekte ne besiyerinde görülür"
   ],
   "why": "Klinik örneklerde gözlenebilen kapsül İN-VİTRO GÖZLENMEZ / ANCAK özel bsy.de üretilebilir.",
   "kod": "Kapsül **hastada var, tüpte yok**.",
@@ -845,8 +845,8 @@
   "src": "Komite slaytı",
   "stem": "Kapsül sentezinden sorumlu plazmit ve operon hangisidir?",
   "o": [
-   "pXO2 plazmitindeki capBCADE operonu",
    "Transpozondaki van operonu",
+   "pXO2 plazmitindeki cap operonu",
    "Kromozomdaki cap operonu",
    "pXO1 plazmitindeki pag operonu",
    "Bakteriyofajdaki tox geni"
@@ -855,9 +855,9 @@
   "kod": "Kapsül: **pXO2 / capBCADE**.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Bu genler enterokok direnciyle ilgilidir.",
+   "A": "Bu genler enterokok direnciyle ilgilidir.",
    "C": "Kapsül genleri plazmittedir.",
    "D": "pXO1 toksin genlerini taşır.",
    "E": "Bu yapı difteri toksinini kodlar."
@@ -899,22 +899,22 @@
   "src": "Komite slaytı",
   "stem": "Kapsüllü B. anthracis vücutta nasıl yayılır?",
   "o": [
-   "Kan ve lenf yoluyla değil yalnızca solunum yolu ile vücuda yayılır",
-   "Fagositozdan kurtulup savunma hücreleriyle lenf düğümlerine, oradan kana geçer",
-   "Yalnız barsakta çoğalır",
-   "Yalnız deride kalır, yayılmaz",
-   "Doğrudan sinir boyunca ilerler"
+   "Yalnız solunum yollarında ilerleyerek",
+   "Yalnız barsak mukozasında çoğalarak",
+   "Yalnız deride çoğalıp yayılmayarak",
+   "Sinirler boyunca merkeze ilerleyerek",
+   "Lenf düğümlerine, oradan kana geçerek"
   ],
   "why": "Çoğalan bakteriler kapsül sayesinde fagositozdan kurtulur ve / vücudun savunma hc.leri tarafından lenf düğümlerine taşınır.",
   "kod": "Kapsülle fagositten kaçar → **lenf → kan**.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "B",
+  "a": "E",
   "x": {
    "A": "Yayılım lenf ve kan yoluyladır.",
-   "C": "Slaytta kanda çoğaldığı yazar.",
-   "D": "Slaytta kana geçtiği belirtilir.",
-   "E": "Bu yayılım tetanoz toksini için tanımlanır."
+   "B": "Slaytta kanda çoğaldığı yazar.",
+   "C": "Slaytta kana geçtiği belirtilir.",
+   "D": "Bu yayılım tetanoz toksini için tanımlanır."
   }
  },
  {
@@ -926,22 +926,22 @@
   "src": "Komite slaytı",
   "stem": "Şarbon toksinlerinin damar üzerindeki etkisi hangisidir?",
   "o": [
-   "Damarlarda hiçbir değişiklik",
-   "Damar duvarında kireçlenme",
+   "Damar yapısında değişiklik yapmama",
+   "Damar duvarında kireçlenme ve sertleşme",
    "Yalnız kılcal damarlarda daralma",
-   "Damar genişlemesi ve kan basıncında belirgin artış",
-   "Damarlarda tıkanma ve damar yapısının bozulması; ödem ve kanama"
+   "Tıkanma ve damar yapısında bozulma",
+   "Genişleme ve kan basıncında artış"
   ],
   "why": "Toksinleri aracılığıyla damarlarda tıkanma oluşur ve damar yapısını / bozar. Kan ve serum damar dışına sızarak ödem ve organlarda / kanamalara yol açar.",
   "kod": "Toksin damarı deler: **ödem + kanama**.",
   "bolum": "B. anthracis: virülans",
   "akilda": "Şarbon toksinleri|pXO1 → PA + EF + LF · PA+EF = ödem toksini · PA+LF = letal toksin · EF+LF = etkisiz · pXO2 → kapsül",
-  "a": "E",
+  "a": "D",
   "x": {
    "A": "Toksinler damar yapısını bozar.",
    "B": "Böyle bir etki verilmez.",
    "C": "Slaytta kanama ve ödem vurgulanır.",
-   "D": "Slaytta tıkanma ve sızma verilir."
+   "E": "Slaytta tıkanma ve sızma verilir."
   }
  },
  {
@@ -953,11 +953,11 @@
   "src": "Komite slaytı",
   "stem": "Şarbonun bulaş kaynağı hangisidir?",
   "o": [
-   "Kedi tırmığı",
-   "Sığır, koyun, keçi, deve gibi otçul hayvanlar",
-   "İnsandan insana damlacık yoluyla bulaşma",
-   "Kemirgenler ve pireleri",
-   "Kuşlar ve dışkıları"
+   "Kedi tırmığı ve ısırığı",
+   "Sığır, koyun gibi otçul hayvanlar",
+   "Hasta insandan damlacık yolu",
+   "Kemirgenler ve onların pireleri",
+   "Kuşlar ve kuş dışkıları"
   ],
   "why": "Zoonotik hastalıktır. Özellikle sığır, koyun, keçi, deve gibi ot yiyen / hayvanlardan insanlara bulaşır.",
   "kod": "Şarbon **zoonoz**: ot yiyen hayvanlar.",
@@ -1007,11 +1007,11 @@
   "src": "Komite slaytı",
   "stem": "Solunum yoluyla kazanılan şarbon hakkındaki bilgilerin kaynağı olan iki olay hangisidir?",
   "o": [
-   "1930'daki çiftlik salgını ve 1970'teki laboratuvar yangını",
+   "1930 çiftlik salgını ve 1970 laboratuvar yangını",
    "1960 maden kazası ve 1990 sel baskını",
-   "1918 grip salgını ve 1945 savaş",
+   "1918 grip salgını ve 1945 savaş dönemi",
    "1950 su kirliliği ve 1980 aşı kazası",
-   "1979 Sovyetler Birliği spor kazası ve 2001 ABD posta servisi olayı"
+   "1979 Sovyet spor kazası ve 2001 ABD posta olayı"
   ],
   "why": "1979’da eski Sovyetler Birliği’nden sporların kaza ile yayılması (68 / ölüm ile birlikte en az 79 şarbon vakası) ve",
   "kod": "İnhalasyon bilgisi: **1979 Sovyet kazası + 2001 ABD mektupları**.",
@@ -1064,19 +1064,19 @@
    "İnhalasyon şarbonu, %95",
    "Sepsis, %80",
    "Menenjit, %40",
-   "Deri inokülasyon şarbonu, yaklaşık %95",
-   "Gastrointestinal şarbon, %60"
+   "Gastrointestinal şarbon, %60",
+   "Deri şarbonu, %95"
   ],
   "why": "1. Deri inokülasyon şarbonu /  En sık görülen klinik tablo (~%95).",
   "kod": "Şarbonun %95'i **deride**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "D",
+  "a": "E",
   "x": {
    "A": "İnhalasyon tablosu nadirdir.",
    "B": "Sepsis ikincil olarak gelişir.",
    "C": "Menenjit birincil tablo olarak verilmez.",
-   "E": "Bu tablo insanda nadir görülür."
+   "D": "Bu tablo insanda nadir görülür."
   }
  },
  {
@@ -1115,22 +1115,22 @@
   "src": "Komite slaytı",
   "stem": "Deri şarbonunda giriş yerindeki ilk lezyon ve süresi hangisidir?",
   "o": [
-   "3 hafta sonra ülser",
-   "1 saat içinde bül",
-   "6 ay sonra skar",
-   "7-10 gün içinde ortaya çıkan ağrılı, sert nodül",
-   "12-36 saat içinde kaşıntılı, böcek ısırığı benzeri papül"
+   "3 haftada derin ülser",
+   "12-36 saatte kaşıntılı papül",
+   "1 saatte içi sıvı dolu bül",
+   "6 ayda kalıcı skar",
+   "7-10 günde ağrılı sert nodül"
   ],
   "why": "giriş yerinde jelatinöz ödem 12-36 saat içinde kaşıntılı böcek ısırığı gibi / kabarıklık (papül) oluşur.",
   "kod": "İlk 12-36 saat: **kaşıntılı papül**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Ülser daha sonra gelişir.",
-   "B": "İlk lezyon papüldür.",
-   "C": "Slaytta böyle bir süre verilmez.",
-   "D": "Slaytta süre çok daha kısadır."
+   "C": "İlk lezyon papüldür.",
+   "D": "Slaytta böyle bir süre verilmez.",
+   "E": "Slaytta süre çok daha kısadır."
   }
  },
  {
@@ -1143,8 +1143,8 @@
   "stem": "Deri şarbonunda lezyonun gelişim sırası hangisidir?",
   "o": [
    "Nodül → fistül → skar",
-   "Papül → vezikül → püstül → ülser",
    "Bül → makül → papül",
+   "Papül → vezikül → ülser",
    "Peteşi → purpura → ekimoz",
    "Ülser → püstül → papül"
   ],
@@ -1152,10 +1152,10 @@
   "kod": "Sıra: **papül-vezikül-püstül-ülser**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Slaytta bu basamaklar yoktur.",
-   "C": "Böyle bir sıra verilmez.",
+   "B": "Böyle bir sıra verilmez.",
    "D": "Bu lezyonlar şarbonda verilmez.",
    "E": "Slaytta sıra tersidir."
   }
@@ -1169,21 +1169,21 @@
   "src": "Komite slaytı",
   "stem": "Deri şarbonunda bakteriyemi ve bölgesel bulgular hangisinde doğru verilmiştir?",
   "o": [
-   "Bakteriyemi her olguda görülür",
-   "Hiçbir sistemik belirti ve bölgesel lenf bulgusu görülmez",
-   "Bakteriyemi pek görülmez; bölgesel lenfanjit ve lenf bezi şişmesi vardır",
-   "Yalnız bakteriyemi görülür",
-   "Lenf bezi tutulumu olmaz"
+   "Bakteriyemi her olguda; bölgesel lenfanjit vardır",
+   "Bakteriyemi nadir; ağrılı lenfadenopati ve ödem olmaz",
+   "Bakteriyemi tek bulgu; yerel lezyon olmaz",
+   "Bakteriyemi nadir; bölgesel lenfanjit vardır",
+   "Bakteriyemi nadir; lenf bezi tutulumu olmaz"
   ],
   "why": "Bakteriyemi pek görülmez, bölgesel lenfanjit ve lenf bezlerinde / şişme mevcut.",
   "kod": "Deri şarbonu **yerel kalır**, lenf şişer.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Slaytta pek görülmediği belirtilir.",
    "B": "Ağrılı lenfadenopati ve şiddetli ödem gelişebilir.",
-   "D": "Yerel bulgular öndedir.",
+   "C": "Yerel bulgular öndedir.",
    "E": "Bölgesel lenfadenopati bildirilir."
   }
  },
@@ -1279,19 +1279,19 @@
   "o": [
    "Bakteri havada yaşayamadığı için",
    "Hastalar belirtiler başlar başlamaz öldüğü ve çevreye saçılma olmadığı için",
-   "Bakteri kapsülsüz olduğu için",
    "Bakteri çoğalması bronkopulmoner alanda değil mediasten lenf nodlarında olduğu için",
+   "Bakteri kapsülsüz olduğu için",
    "Toksin üretilmediği için"
   ],
   "why": "Bakteri çoğalması, bronkopulmonerden ziyade mediasten lenf / nodlarında görüldüğü için kişiden kişiye geçiş GÖRÜLMEZ.",
   "kod": "Çoğalma **mediastende** → bulaş yok.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Sporlar çok dayanıklıdır.",
    "B": "Slaytta gösterilen gerekçe çoğalma yeridir.",
-   "C": "Dokuda kapsüllüdür.",
+   "D": "Dokuda kapsüllüdür.",
    "E": "Toksinler üretilir."
   }
  },
@@ -1305,8 +1305,8 @@
   "stem": "İnhalasyon şarbonunda pnömoni ve menenjit bulguları hangisinde doğru verilmiştir?",
   "o": [
    "Pnömoni her olguda görülür",
-   "Menenjeal belirti hiç görülmez",
    "Pnömoni nadirdir; menenjeal belirtiler olguların yarısında görülür",
+   "Menenjeal belirti hiç görülmez",
    "Pnömoni dışında hiçbir akciğer dışı bulgu ve belirti görülmez",
    "Yalnız pnömoni görülür"
   ],
@@ -1314,10 +1314,10 @@
   "kod": "İnhalasyon şarbonunda **pnömoni az, menenjit çok**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Slaytta nadir olduğu belirtilir.",
-   "B": "Olguların yarısında görülür.",
+   "C": "Olguların yarısında görülür.",
    "D": "Sepsis ve menenjit bildirilir.",
    "E": "Menenjeal belirtiler öndedir."
   }
@@ -1332,20 +1332,20 @@
   "stem": "İnhalasyon şarbonunda hızlı girişim yapılmazsa tablo nasıl ilerler?",
   "o": [
    "Olguların yarısı kendiliğinden iyileşir",
-   "Tüm olgularda üç gün içinde şok ve ölüm görülür",
-   "Hiçbir değişiklik olmaz",
-   "Hastalık kronikleşir",
-   "Yalnız deri lezyonu kalır"
+   "Akciğer bulguları değişmeden sürer",
+   "Aylar süren kronik tabloya döner",
+   "Üç gün içinde şok ve ölüm gelişir",
+   "Yalnız deri lezyonu kalarak geriler"
   ],
   "why": "Tedavisine ACİLEN BAŞLANMAZSA tüm vakalarda 3 gün içinde / şok ve ölüm görülür",
   "kod": "İnhalasyon şarbonu: **3 günde şok ve ölüm**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "B",
+  "a": "D",
   "x": {
    "A": "Slaytta tüm olgularda ölüm bildirilir.",
-   "C": "Tablo hızla ölümcül biçimde seyreder.",
-   "D": "Tablo hızlı ilerler.",
+   "B": "Tablo hızla ölümcül biçimde seyreder.",
+   "C": "Tablo hızlı ilerler.",
    "E": "Bu tablo deri şarbonuna aittir."
   }
  },
@@ -1386,10 +1386,10 @@
   "stem": "Bakterinin ileum ve çekuma yerleşmesiyle ortaya çıkan belirtiler hangileridir?",
   "o": [
    "Sarılık ve karaciğer büyümesi",
-   "Bulantı, kanlı kusma, diyare ve kırıklık",
-   "Kabızlık ve karın şişliği",
-   "Yalnız ateş ve döküntü",
-   "Yalnız boğaz ağrısı"
+   "Bulantı, kanlı kusma ve diyare",
+   "Kabızlık, karın şişliği ve gaz",
+   "Ateş, döküntü ve eklem ağrısı",
+   "Boğaz ağrısı ve boyunda ödem"
   ],
   "why": "Bakteri ileum ve çekuma yerleşirse kişide sistemik hastalığa / ilerleyen bulantı, kanlı kusma, diyare ve kırıklık görülür.",
   "kod": "İleum-çekum: **kanlı kusma + ishal**.",
@@ -1414,19 +1414,19 @@
   "o": [
    "Yaklaşık %50'dir",
    "Ölüm görülmez",
-   "%5'in altındadır",
    "%100'e yaklaşır",
+   "%5'in altındadır",
    "Yaklaşık %20'dir"
   ],
   "why": "Mortalite ~%100’lere yaklaşmakta.",
   "kod": "Barsak şarbonu: **neredeyse %100 ölüm**.",
   "bolum": "Epidemiyoloji ve klinik tablolar",
   "akilda": "Şarbon üç yoldan|Deri %95 · İnhalasyon (yün eğiricisi) · Gastrointestinal · Zoonoz: sığır-koyun-keçi-deve",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Slaytta %100'e yakın oran bildirilir.",
    "B": "Tablo çok ölümcül seyreder.",
-   "C": "Slaytta çok yüksek bir oran verilir.",
+   "D": "Slaytta çok yüksek bir oran verilir.",
    "E": "Bu oran deri şarbonuna aittir."
   }
  },
@@ -1466,9 +1466,9 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis'in sporsuz (vejetatif) şekli için hangisi doğrudur?",
   "o": [
+   "55-58 °C'de 10-15 dakikada ölür",
    "Kaynamaya saatlerce dayanır",
    "Otoklavda ölmez",
-   "Dayanıksızdır; 55-58 °C'de 10-15 dakikada ölür",
    "Açılmamış kadavrada yıllarca canlı kalır",
    "Dezenfektanlara dirençlidir"
   ],
@@ -1476,10 +1476,10 @@
   "kod": "Vejetatif şekil **çabuk ölür** (55-58 °C, 10-15 dk).",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Bu özellik spora aittir.",
-   "B": "Otoklavda spor bile inaktive olur.",
+   "B": "Bu özellik spora aittir.",
+   "C": "Otoklavda spor bile inaktive olur.",
    "D": "Açılmamış kadavrada 3-6 günde tahrip olur.",
    "E": "Sporsuz form dezenfektana dirençsizdir."
   }
@@ -1493,21 +1493,21 @@
   "src": "Komite slaytı",
   "stem": "Şarbon sporunun otoklav ve kuru sıcaklıkla inaktivasyon koşulları hangisidir?",
   "o": [
-   "Otoklavda 121 °C'de 15 dakika; kuru sıcaklıkta 160 °C'de 60 dakika",
    "Kuru sıcaklıkta 160 °C'de 5 dakika",
    "Otoklavda 121 °C'de 1 dakika",
    "Otoklavda nemli ortamda 100 °C'de 5 dakika; kuru sıcaklıkta 60 °C'de 10 dakika",
+   "Otoklavda 121 °C'de 15 dakika; kuru sıcaklıkta 160 °C'de 60 dakika",
    "Kuru sıcaklıkta 80 °C'de 10 dakika"
   ],
   "why": "Otoklavda nemli ortamda 121oC’de 15 dk.da ve kuru sıcaklıkta / 160oC’de 60 dk.da inaktif hale gelir.",
   "kod": "Spor: **121/15** nemli, **160/60** kuru.",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Süre 60 dakikadır.",
-   "C": "Süre 15 dakikadır.",
-   "D": "Slaytta verilen koşullar daha ağırdır.",
+   "A": "Süre 60 dakikadır.",
+   "B": "Süre 15 dakikadır.",
+   "C": "Slaytta verilen koşullar daha ağırdır.",
    "E": "Bu koşul yetersizdir."
   }
  },
@@ -1520,21 +1520,21 @@
   "src": "Komite slaytı",
   "stem": "Püstül kenarından alınan materyalin preparatında ne görülür?",
   "o": [
-   "Sporlu ince çomaklar",
-   "Gram negatif hareketli çomaklar",
-   "Gram pozitif, kümeler yapan hareketsiz koklar",
-   "Gram pozitif, hareketsiz, sporsuz kalın streptobasiller",
-   "Dallanan filamentler"
+   "Gram pozitif, sporlu ince çomaklar",
+   "Gram negatif, hareketli ince çomaklar",
+   "Gram pozitif, sporsuz kalın streptobasiller",
+   "Gram pozitif, kümeler yapan koklar",
+   "Gram pozitif, dallanan filamentler"
   ],
   "why": "Püstül kaldırılmadan kenarından alınan materyalin preparatında / Gram-pozitif, hareketsiz, sporsuz kalın streptobasil görülür.",
   "kod": "Hastada **sporsuz, kapsüllü**; kültürde sporlu, kapsülsüz.",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "D",
+  "a": "C",
   "x": {
    "A": "Klinik örnekte spor görülmez.",
    "B": "B. anthracis Gram pozitiftir.",
-   "C": "Bu görünüm stafilokoklara aittir.",
+   "D": "Bu görünüm stafilokoklara aittir.",
    "E": "Bu görünüm aktinomiçeslere aittir."
   }
  },
@@ -1549,9 +1549,9 @@
   "o": [
    "Gram boyası",
    "Albert boyası",
-   "Ziehl-Neelsen ve spor boyası",
+   "Ziehl-Neelsen boyası",
    "Lugol çözeltisi",
-   "Çini mürekkebi ya da metilen mavisi"
+   "Metilen mavisi"
   ],
   "why": "Kapsül çini mürekkebi / metilen mavisi ile pembe–kırmızı boyanır.",
   "kod": "Kapsül: **çini mürekkebi / metilen mavisi → pembe-kırmızı**.",
@@ -1574,20 +1574,20 @@
   "src": "Komite slaytı",
   "stem": "Kapsülün doğrulanmasında kullanılan testler hangileridir?",
   "o": [
-   "CAMP ve hippurat testi",
-   "Koagülaz ve katalaz testleriyle yapılan doğrulama",
-   "Direkt floresan antikor testi ve nükleik asit amplifikasyon testi (PCR)",
-   "Optokin ve basitrasin diski",
-   "Eskülin ve tuz testi"
+   "CAMP ve hippurat testleri",
+   "Direkt floresan antikor ve PCR",
+   "Koagülaz ve katalaz testleri",
+   "Optokin ve basitrasin diskleri",
+   "Eskülin ve %6,5 tuz testleri"
   ],
   "why": "Kapsül direkt fluoresan antikor testi (DFA) / nükleik amplifikasyon / testi (Ör: PCR) ile doğrulan",
   "kod": "Kapsül doğrulama: **DFA + PCR**.",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "C",
+  "a": "B",
   "x": {
    "A": "Bu testler B grubu streptokokta kullanılır.",
-   "B": "Bu testler stafilokoklarda kullanılır.",
+   "C": "Bu testler stafilokoklarda kullanılır.",
    "D": "Streptokok ayrımında kullanılır.",
    "E": "Enterokok ayrımında kullanılır."
   }
@@ -1602,8 +1602,8 @@
   "stem": "Laboratuvara gönderilen materyalden hangi boyalar hazırlanır ve ne görülür?",
   "o": [
    "Yalnız Ziehl-Neelsen; asidorezistan basiller",
-   "Gram ve Giemsa; tek tek ya da 2-8 basilli zincirler",
    "Yalnız Albert; metakromatik granüller",
+   "Gram ve Giemsa; 2-8 basilli zincirler",
    "Yalnız çini mürekkebi; mantar hücreleri",
    "Yalnız Neisser; Babes-Ernst cisimcikleri"
   ],
@@ -1611,10 +1611,10 @@
   "kod": "Şarbonda boya: **Gram + Giemsa**.",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "B",
+  "a": "C",
   "x": {
    "A": "Bu boya mikobakteriler içindir.",
-   "C": "Difteri tanısında kullanılır.",
+   "B": "Difteri tanısında kullanılır.",
    "D": "Slaytta böyle bir inceleme verilmez.",
    "E": "Korinebakterilerde kullanılır."
   }
@@ -1630,20 +1630,20 @@
   "o": [
    "Kültürde Gram negatif boyanır",
    "Kültürde hiç üremez",
-   "Kültürde sporlu ve kapsülsüzdür",
    "Kültürde kapsüllü ve sporsuzdur",
-   "Kültürde hareketlidir"
+   "Kültürde hareketlidir",
+   "Kültürde sporlu ve kapsülsüzdür"
   ],
   "why": "Basit bsy.de ürer. Klinik numuneden FARKI: Kültürde sporlu ve / kapsülsüzdür.",
   "kod": "Kültür = **sporlu, kapsülsüz**; hasta = kapsüllü, sporsuz.",
   "bolum": "Direnç, tanı ve korunma",
   "akilda": "Spor direnci|Otoklav 121 °C 15 dk · Kuru sıcak 160 °C 60 dk · Sporsuz form 55-58 °C'de 10-15 dk'da ölür",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Gram pozitif boyanır.",
    "B": "Basit besiyerinde ürer.",
-   "D": "Bu durum klinik örnekte görülür.",
-   "E": "B. anthracis hareketsizdir."
+   "C": "Bu durum klinik örnekte görülür.",
+   "D": "B. anthracis hareketsizdir."
   }
  },
  {
@@ -1655,11 +1655,11 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis'in kanlı agardaki kolonileri nasıldır?",
   "o": [
-   "Siyah pigmentli",
-   "Hemolizsiz ve medusa başı görünümünde",
-   "Mukoid ve parlak",
-   "Geniş zonlu beta hemoliz yapan",
-   "Alfa hemolizli ve yeşil"
+   "Hemolizsiz, siyah pigmentli",
+   "Hemolizsiz, medusa başı görünümlü",
+   "Hemolizsiz, mukoid ve parlak",
+   "Geniş zonlu beta hemolizli",
+   "Alfa hemolizli, yeşil zonlu"
   ],
   "why": "Kanlı agarda koloniler hemolizsiz ve medusa başı şk.dir.",
   "kod": "anthracis **hemoliz yapmaz**.",
@@ -1817,11 +1817,11 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un besin zehirlenmesinden sorumlu toksin sayısı ve özelliği hangisidir?",
   "o": [
-   "Üç ayrı nörotoksin ve bir nekrotik toksin",
-   "Hiç toksin üretmez",
-   "Tek bir ısıya dirençli toksin",
-   "Isıya dirençli ve ısıya duyarlı iki ayrı enterotoksin",
-   "Yalnız bir nekrotik toksin"
+   "Üç; hepsi ısıya duyarlı nörotoksin",
+   "Hiç; zehirlenme invazyonla oluşur",
+   "Bir; yalnız ısıya dirençli enterotoksin",
+   "İki; biri ısıya dirençli, biri duyarlı",
+   "Bir; yalnız nekrotik toksin"
   ],
   "why": "Isıya dirençli ve duyarlı iki farklı enterotoksini var.",
   "kod": "cereus'ta **iki enterotoksin**: biri ısıya dayanır, biri dayanmaz.",
@@ -1844,22 +1844,22 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un hareket, hemoliz ve beta laktamaz özellikleri hangisinde doğru verilmiştir?",
   "o": [
-   "Hareketsizdir, hemoliz ve beta laktamaz yapmaz",
-   "Beta laktamaz oluşturmaz",
-   "Hareketlidir ama hemoliz yapmaz",
-   "Hareketsizdir ama hemoliz yapar",
-   "Hareketlidir, hemoliz yapar, beta laktamaz oluşturur"
+   "Hareketli; hemoliz ve beta laktamaz pozitif",
+   "Hareketsiz; hemoliz ve beta laktamaz negatif",
+   "Hareketli; hemoliz pozitif, beta laktamaz negatif",
+   "Hareketli; hemoliz negatif, beta laktamaz pozitif",
+   "Hareketsiz; hemoliz ve beta laktamaz pozitif"
   ],
   "why": "Kanlı besiyerinde hemoliz mevcut. /  Hareketli.",
   "kod": "cereus **hareketli + hemolitik**; anthracis ikisinde de negatif.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "E",
+  "a": "A",
   "x": {
-   "A": "Bu özellikler B. anthracis'e aittir.",
-   "B": "Slaytta beta laktamaz ürettiği belirtilir.",
-   "C": "Kanlı besiyerinde hemoliz vardır.",
-   "D": "B. cereus hareketlidir."
+   "B": "Bu özellikler B. anthracis'e aittir.",
+   "C": "Slaytta beta laktamaz ürettiği belirtilir.",
+   "D": "Kanlı besiyerinde hemoliz vardır.",
+   "E": "B. cereus hareketlidir."
   }
  },
  {
@@ -1871,21 +1871,21 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un hayvan patojenitesi konusunda slaytta ne belirtilmiştir?",
   "o": [
-   "Fındık faresi için patojen değildir",
    "Tüm memelilerde ölümcüldür",
    "Yalnız sığırlarda hastalık yapar",
    "Fındık faresi için öldürücüdür",
+   "Fındık faresi için patojen değildir",
    "Yalnız kuşlarda hastalık yapar"
   ],
   "why": "Fındık faresi için patojen değil.",
   "kod": "cereus **fındık faresine zararsız** (anthracis'ten ayırır).",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "A",
+  "a": "D",
   "x": {
-   "B": "Slaytta bu bilgi yoktur.",
-   "C": "Böyle bir bilgi verilmez.",
-   "D": "Slaytta patojen olmadığı belirtilir.",
+   "A": "Slaytta bu bilgi yoktur.",
+   "B": "Böyle bir bilgi verilmez.",
+   "C": "Slaytta patojen olmadığı belirtilir.",
    "E": "Slaytta kuşlarla ilgili bilgi verilmez."
   }
  },
@@ -1898,21 +1898,21 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un yaptığı enfeksiyonlar arasında en yaygın görülen hangisidir?",
   "o": [
+   "İntravenöz kateter ilişkili sepsis",
    "Osteomiyelit",
    "Menenjit",
    "Endokardit",
-   "İntravenöz kateter ilişkili sepsis",
    "İdrar yolu enfeksiyonu ve sistit"
   ],
   "why": "Yaptığı enfeksiyonlar gastroenterit, oküler enf. ve en yaygın / görülen intravenöz kateter ilişkili sepsis ve pnömoni.",
   "kod": "cereus: karın, göz, **kateter sepsisi**.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "D",
+  "a": "A",
   "x": {
-   "A": "Verilen tablolar arasında yer almaz.",
-   "B": "Slaytta sayılan tablolar arasında yoktur.",
-   "C": "Slaytta bu tablo sayılmaz.",
+   "B": "Verilen tablolar arasında yer almaz.",
+   "C": "Slaytta sayılan tablolar arasında yoktur.",
+   "D": "Slaytta bu tablo sayılmaz.",
    "E": "B. cereus tabloları arasında verilmez."
   }
  },
@@ -1979,20 +1979,20 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un ısıya duyarlı toksini (HLET) hangi gıdalarla bulaşır ve nasıl etki eder?",
   "o": [
-   "İyi pişmemiş et ve sebzelerle bulaşır; cAMP artışıyla ishal yapar",
-   "Pirinçli gıdalarla bulaşır; kusma yapar",
-   "Konserve ürünlerle bulaşır; kaslarda gevşek felç yapar",
-   "Deniz ürünleriyle bulaşır; yüksek ateş yapar",
-   "Sütle bulaşır; kanlı ishal yapar"
+   "Pirinçli gıdalar; kısa sürede kusma",
+   "Konserve ürünler; kaslarda gevşek felç",
+   "Az pişmiş et ve sebze; cAMP artışıyla ishal",
+   "Deniz ürünleri; ishalsiz yüksek ateş",
+   "Süt ve süt ürünleri; kanlı ishal"
   ],
   "why": "Isıya duyarlı toksin (HLET): İyi pişmemiş etler ve sebzelerle bulaşır. / Sporlar bağırsakta vejetatif şekle döner, çoğalır ve ısıya duyarlı / enterotoksin üretir. Bağırsağa etkisi cAMP artışı nedeni ile ishal.",
   "kod": "**HLET**: et-sebze, cAMP, **ishal**, 6-9 saat.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "A",
+  "a": "C",
   "x": {
-   "B": "Bu özellikler ısıya dirençli toksine aittir.",
-   "C": "Bu tablo botulizme aittir.",
+   "A": "Bu özellikler ısıya dirençli toksine aittir.",
+   "B": "Bu tablo botulizme aittir.",
    "D": "Slaytta böyle bir bulaş ve tablo verilmez.",
    "E": "Slaytta böyle bir bilgi yoktur."
   }
@@ -2006,9 +2006,9 @@
   "src": "Komite slaytı",
   "stem": "HLET ve HSET toksinlerinin kuluçka süreleri hangisinde doğru verilmiştir?",
   "o": [
+   "HLET 6-9 saat, HSET 1-2 saat",
    "İkisi de 1 hafta",
    "HLET 1-2 saat, HSET 6-9 saat",
-   "HLET 6-9 saat, HSET 1-2 saat",
    "İkisi de 24 saat",
    "HLET 30 dakika, HSET 12 saat"
   ],
@@ -2016,10 +2016,10 @@
   "kod": "Kısa süre (1-2 s) **kusma**, uzun süre (6-9 s) ishal.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Besin zehirlenmesinde süre saatlerle ölçülür.",
-   "B": "Slaytta süreler tersidir.",
+   "B": "Besin zehirlenmesinde süre saatlerle ölçülür.",
+   "C": "Slaytta süreler tersidir.",
    "D": "Slaytta verilen süreler çok daha kısadır.",
    "E": "Bu süreler slaytta yer almaz."
   }
@@ -2033,11 +2033,11 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'un ısıya dirençli toksini (HSET) için hangisi doğrudur?",
   "o": [
-   "Konserve gıdalarla ilişkilidir",
-   "Isıya duyarlıdır",
-   "Kuluçka süresi 6-9 saattir; cAMP artışıyla sulu ishal yapar, etlerle bulaşır",
-   "Süperantijen değildir",
-   "Kuluçka süresi 1-2 saattir, kusma yapar, pirinçli gıdalarla ilişkilidir ve süperantijendir"
+   "Konserve gıdalarla ilişkilidir, kusma yapar",
+   "Pirinçli gıdalarla ilişkilidir, ısıya duyarlıdır",
+   "Et ve sebzeyle ilişkilidir, sulu ishal yapar",
+   "Pirinçli gıdalarla ilişkilidir, süperantijen değildir",
+   "Pirinçli gıdalarla ilişkilidir, kusma yapar"
   ],
   "why": "Isıya dirençli toksin (HSET): Kuluçka süresi 1-2 s., KUSMA gelişir. / Pirinçli gıdalarla oluşan gıda zehirlenmelerinde etkilidir. / Süperantijendir.",
   "kod": "**Pirinç + kusma = HSET** (süperantijen).",
@@ -2060,11 +2060,11 @@
   "src": "Komite slaytı",
   "stem": "B. cereus'a bağlı posttravmatik panoftalmi nasıl gelişir ve nasıl sonlanır?",
   "o": [
-   "Yalnız yenidoğanda görülür; körlük yapmaz",
-   "Damlacık yoluyla bulaşır; hafif konjonktivit yapar",
-   "Göze yabancı cisim travmasıyla gelişir; hızla keratit, panoftalmi ve körlükle sonuçlanır",
-   "Kan yoluyla yayılarak gelişir; hiçbir girişim yapılmadan kendiliğinden geçer",
-   "Yavaş gelişir ve aylar sürer"
+   "Yalnız yenidoğanda; görme kaybı bırakmaz",
+   "Damlacık yoluyla; hafif konjonktivitle geçer",
+   "Yabancı cisim travmasıyla; körlükle sonlanır",
+   "Kan yoluyla yayılarak; kendiliğinden iyileşir",
+   "Yabancı cisim travmasıyla; aylar içinde ilerler"
   ],
   "why": "Posttravmatik panoftalmi: /  Göze yabancı cisim travması ile gelişir. /  Hızla keratit, panoftalmi ve körlükle sonuçlanır.",
   "kod": "Göze yabancı cisim + cereus = **hızlı körlük**.",
@@ -2087,22 +2087,22 @@
   "src": "Komite slaytı",
   "stem": "B. anthracis ile B. cereus ayrımında jelatin hidrolizi ve fenil etil alkolde üreme sonuçları hangisinde doğru verilmiştir?",
   "o": [
-   "B. anthracis her ikisinde negatif, B. cereus her ikisinde pozitif",
-   "İkisi de jelatini hidrolize eder",
-   "B. anthracis her ikisinde pozitif",
-   "İkisi de fenil etil alkolde üreyemez",
-   "B. cereus jelatini hidrolize etmez, alkolde üremez"
+   "İki tür de jelatini hidrolize eder",
+   "B. anthracis ikisinde negatif, B. cereus pozitif",
+   "B. anthracis ikisinde pozitif, B. cereus negatif",
+   "İki tür de fenil etil alkolde üremez",
+   "İki tür de her iki testte negatif"
   ],
   "why": "Jelatin hidrolizi / - / + / Fenil etil alkolde / üreme / - / +",
   "kod": "Tabloda anthracis hep **(–)**, cereus hep **(+)** (lesitinaz dışında).",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "anthracis negatiftir.",
+   "A": "anthracis negatiftir.",
    "C": "Tabloda anthracis negatiftir.",
    "D": "B. cereus ürer.",
-   "E": "Tabloda ikisi de pozitiftir."
+   "E": "Tabloda B. cereus ikisinde de pozitiftir."
   }
  },
  {
@@ -2115,9 +2115,9 @@
   "stem": "Ayrım tablosunda B. anthracis ve B. cereus için ortak olan özellik hangisidir?",
   "o": [
    "Hareket",
-   "Fenil etil alkolde üreme özelliği",
+   "Alkolde üreme",
    "Hemoliz",
-   "Lesitinaz etkinliği (her ikisinde pozitif)",
+   "Lesitinaz",
    "Jelatin hidrolizi"
   ],
   "why": "Lesitanaz duyarlılığı / + / +",
@@ -2141,8 +2141,8 @@
   "src": "Komite slaytı",
   "stem": "B. subtilis'in üreme sıcaklığı ve oksijen ilişkisi hangisinde doğru verilmiştir?",
   "o": [
-   "37-42 °C; zorunlu anaerop",
    "20-30 °C; zorunlu aerop bilinirken fakültatif anaerop olabildiği gösterilmiştir",
+   "37-42 °C; zorunlu anaerop",
    "45-55 °C; zorunlu aerop",
    "4-10 °C; mikroaerofil",
    "20-30 °C; her koşulda yalnızca zorunlu anaerop olarak ürer, oksijende ölür"
@@ -2151,9 +2151,9 @@
   "kod": "subtilis **serinde (20-30 °C)** ürer.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "B",
+  "a": "A",
   "x": {
-   "A": "Slaytta farklı değerler verilir.",
+   "B": "Slaytta farklı değerler verilir.",
    "C": "Üreme sıcaklığı daha düşüktür.",
    "D": "Böyle bir bilgi yoktur.",
    "E": "Slaytta fakültatif anaerop olabildiği belirtilir."
@@ -2171,7 +2171,7 @@
    "Vitamin sentezlemesine",
    "Süt mayalamasına",
    "Antibiyotik üretmesine",
-   "En fazla enzim üreten bakterilerden biri olmasına",
+   "Çok sayıda enzim üretmesine",
    "Aşı üretiminde yaygın kullanılmasına"
   ],
   "why": "En fazla enzim üreten bakterilerden biridir ve biyoteknoloji / firmaları tarafından endüstriyel ölçekte kullanılmaktadır.",
@@ -2195,11 +2195,11 @@
   "src": "Komite slaytı",
   "stem": "B. subtilis sütte çoğaldığında ne olur?",
   "o": [
-   "Hiçbir değişiklik yapmaz",
-   "Kazeini parçalayarak zehirli maddeler açığa çıkarır",
-   "Laktozu fermente ederek bol gaz oluşturur",
-   "Yalnız yağları parçalar",
-   "Sütü pıhtılaştırmadan ürer"
+   "Sütte hiçbir değişiklik görülmez",
+   "Kazein parçalanır, zehirli maddeler çıkar",
+   "Laktoz fermente olur, bol gaz çıkar",
+   "Yalnız yağlar parçalanır, kazein kalır",
+   "Süt pıhtılaşmaz, kazein değişmez"
   ],
   "why": "Özellikle sütte çoğaldıkları zaman kazeini parçalayarak zehirli / maddeler açığa çıkarırlar.",
   "kod": "subtilis sütte **kazeini parçalar** → toksik.",
@@ -2222,22 +2222,22 @@
   "src": "Komite slaytı",
   "stem": "B. subtilis besin zehirlenmesinde kuluçka süresi hangisidir?",
   "o": [
-   "2-18 saat",
    "6 ay",
    "1-2 dakika",
    "2-18 gün",
-   "30-60 gün"
+   "30-60 gün",
+   "2-18 saat"
   ],
   "why": "Kuluçka süresi: 2-18 saat.",
   "kod": "subtilis kuluçka: **2-18 saat**.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Slaytta çok daha kısa bir süre verilir.",
-   "C": "Slaytta saatlerle ölçülen bir süre verilir.",
-   "D": "Süre saat cinsindendir.",
-   "E": "Böyle bir süre verilmez."
+   "A": "Slaytta çok daha kısa bir süre verilir.",
+   "B": "Slaytta saatlerle ölçülen bir süre verilir.",
+   "C": "Süre saat cinsindendir.",
+   "D": "Böyle bir süre verilmez."
   }
  },
  {
@@ -2251,7 +2251,7 @@
   "o": [
    "Spor oluşumunu engeller",
    "Mantar ve bakterilerin üremesini artırır",
-   "Mantar ve bakterilerin güçlü bir inhibitörüdür",
+   "Mantar ve bakterileri inhibe eder",
    "Kapsül yapımını sağlar",
    "İnsanlarda ishal yapar"
   ],
@@ -2277,21 +2277,21 @@
   "stem": "Sterilizasyon kontrolünde kullanılan Bacillus türleri hangisinde doğru eşleştirilmiştir?",
   "o": [
    "B. anthracis-otoklav, B. cereus-radyasyon",
+   "B. stearothermophilus-otoklav, B. pumilis-radyasyon",
    "B. pumilis-etilen oksit, B. subtilis-radyasyon",
    "B. subtilis-otoklav, B. stearothermophilus-radyasyon",
-   "B. stearothermophilus-etilen oksit, B. pumilis-otoklav kontrolü",
-   "B. subtilis-etilen oksit, B. stearothermophilus-otoklav, B. pumilis-radyasyon"
+   "B. stearothermophilus-etilen oksit, B. pumilis-otoklav"
   ],
   "why": "B. Subtilis, etilen oksit /  B. Sterothermophilus, otoklav / Sterilizatör kontrolünde kullanılır. /  B. pumilis, radyasyonla sterilizasyonda kontrol olarak kullanılır.",
   "kod": "Kontrol: **subtilis-EO, stearothermophilus-otoklav, pumilis-radyasyon**.",
   "bolum": "Bacillus cereus ve diğer türler",
   "akilda": "B. cereus|Hareketli, hemolitik · HLET (ısıya duyarlı, 6-9 s, ishal) · HSET (ısıya dirençli, 1-2 s, kusma, pirinç) · Panoftalmi",
-  "a": "E",
+  "a": "B",
   "x": {
    "A": "Bu türler kontrol amaçlı kullanılmaz.",
-   "B": "Eşleşmeler karışmıştır.",
-   "C": "Slaytta eşleşme farklıdır.",
-   "D": "Slaytta eşleşme böyle değildir."
+   "C": "Eşleşmeler karışmıştır.",
+   "D": "Slaytta eşleşme farklıdır.",
+   "E": "Slaytta eşleşme böyle değildir."
   }
  },
  {
@@ -2328,12 +2328,12 @@
   "hl": "Spor formu, fiziksel ve kimyasal etkenlere karşı çok dirençli",
   "tag": "fakulte",
   "src": "2021-22 Bütünleme, S101",
-  "stem": "Aşağıdaki verilere göre hangi mikroorganizma tanımlanmıştır? I- Bakteri çeşitli organ ve dokularda, en çok deride yerleşir. II- Sporlu şekilleri dış ortama çok dayanıklıdır. III- Meslek riski vardır. IV- Aşısı vardır. V- Ölen hayvanlar yakılarak yok edilir.\n~",
+  "stem": "Aşağıdaki verilere göre hangi mikroorganizma tanımlanmıştır? I- Bakteri çeşitli organ ve dokularda, en çok deride yerleşir. II- Sporlu şekilleri dış ortama çok dayanıklıdır. III- Meslek riski vardır. IV- Aşısı vardır. V- Ölen hayvanlar yakılarak yok edilir.",
   "o": [
-   "Staphylococcus aureus",
-   "Clostridium spp.",
    "Listeria monocytogenes",
+   "Staphylococcus aureus",
    "Corynebacterium diphtheriae",
+   "Clostridium spp.",
    "Bacillus anthracis"
   ],
   "why": "Spor formu, fiziksel ve kimyasal etkenlere karşı çok dirençli.",
@@ -2342,10 +2342,10 @@
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
   "a": "E",
   "x": {
-   "A": "Sporsuz, kümeler yapan Gram pozitif koktur.",
-   "B": "Sporludur ama mutlak anaeroptur ve en çok deride yerleşmez.",
-   "C": "Sporsuz bir Gram pozitif çomaktır.",
-   "D": "Sporsuz Gram pozitif çomaktır."
+   "A": "Sporsuz bir Gram pozitif çomaktır.",
+   "B": "Sporsuz, kümeler yapan Gram pozitif koktur.",
+   "C": "Sporsuz Gram pozitif çomaktır.",
+   "D": "Sporludur ama mutlak anaeroptur ve en çok deride yerleşmez."
   }
  },
  {
@@ -2355,24 +2355,24 @@
   "hl": "ülserler (1-3 cm)",
   "tag": "tus",
   "src": "1991 İlkbahar",
-  "stem": "Seyrinde malign püstüle neden olan hastalık aşağıdakilerden hangisidir?\n~",
+  "stem": "Seyrinde malign püstüle neden olan hastalık aşağıdakilerden hangisidir?",
   "o": [
    "Kızıl",
-   "Behçet hastalığı",
-   "Şarbon",
    "Kızamık",
-   "Beşinci hastalık"
+   "Beşinci hastalık",
+   "Şarbon",
+   "Behçet hastalığı"
   ],
   "why": "1-2 gün içinde vezikül → püstül → ülserler (1-3 cm) görülür.",
   "kod": "Malign püstül (karakabarcık) = **şarbon**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "C",
+  "a": "D",
   "x": {
    "A": "Eritrojenik toksine bağlı döküntüyle seyreder.",
-   "B": "Yineleyen aft ve genital ülserle seyreder.",
-   "D": "Viral döküntülü bir hastalıktır.",
-   "E": "Viral döküntülü hastalıklardandır."
+   "B": "Viral döküntülü bir hastalıktır.",
+   "C": "Viral döküntülü hastalıklardandır.",
+   "E": "Yineleyen aft ve genital ülserle seyreder."
   }
  },
  {
@@ -2382,24 +2382,24 @@
   "hl": "Bacillus spp: Aerop ve fakültatif anaerop sporlu.",
   "tag": "tus",
   "src": "2002 Sonbahar",
-  "stem": "Aşağıdaki bakterilerden hangisi spor oluşturur?\n~",
+  "stem": "Aşağıdaki bakterilerden hangisi spor oluşturur?",
   "o": [
-   "Escherichia coli",
-   "Bacillus anthracis",
-   "Staphylococcus aureus",
    "Streptococcus pneumoniae",
-   "Pseudomonas aeruginosa"
+   "Pseudomonas aeruginosa",
+   "Staphylococcus aureus",
+   "Escherichia coli",
+   "Bacillus anthracis"
   ],
   "why": "Bacillus spp: Aerop ve fakültatif anaerop sporlu.",
   "kod": "Aerop sporlu = **Bacillus**; anaerop sporlu = Clostridium.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "B",
+  "a": "E",
   "x": {
-   "A": "Sporsuz, laktoz pozitif Gram negatif çomaktır.",
+   "A": "Sporsuz, kapsüllü Gram pozitif diplokoktur.",
+   "B": "Sporsuz Gram negatif çomaktır.",
    "C": "Sporsuz Gram pozitif koktur.",
-   "D": "Sporsuz, kapsüllü Gram pozitif diplokoktur.",
-   "E": "Sporsuz Gram negatif çomaktır."
+   "D": "Sporsuz, laktoz pozitif Gram negatif çomaktır."
   }
  },
  {
@@ -2411,22 +2411,22 @@
   "src": "2003 Sonbahar",
   "stem": "Vezikül sıvısında Gram pozitif, zincirler yapan basiller ve polimorf nüveli lökositler saptanıyor. Metilen mavisi ile yapılan boyamada bu bakterilerin pembe bir kapsülle çevrili olduğu görülüyor. Bu olgudan sorumlu en olası etken hangisidir?",
   "o": [
-   "Bacillus anthracis",
    "Klebsiella pneumoniae",
-   "Legionella micdadei",
+   "Streptococcus pneumoniae",
    "Listeria monocytogenes",
-   "Streptococcus pneumoniae"
+   "Legionella micdadei",
+   "Bacillus anthracis"
   ],
   "why": "Kapsül çini mürekkebi / metilen mavisi ile pembe–kırmızı boyanır.",
   "kod": "Vezikül + zincir basil + **pembe kapsül** = şarbon.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "A",
+  "a": "E",
   "x": {
-   "B": "Kapsüllüdür ama Gram negatif çomaktır.",
-   "C": "Gram negatif, kültürde zor üreyen bir çomaktır.",
-   "D": "Kapsülsüz, hareketli Gram pozitif çomaktır.",
-   "E": "Kapsüllüdür ama diplokok biçimindedir."
+   "A": "Kapsüllüdür ama Gram negatif çomaktır.",
+   "B": "Kapsüllüdür ama diplokok biçimindedir.",
+   "C": "Kapsülsüz, hareketli Gram pozitif çomaktır.",
+   "D": "Gram negatif, kültürde zor üreyen bir çomaktır."
   }
  },
  {
@@ -2438,22 +2438,22 @@
   "src": "2023 İlkbahar",
   "stem": "Kasap olarak çalışan erkek hasta, elinin üzerinde önce kaşıntılı, kabarık bir şişlik olduğunu, sonra içi su dolu kabarcığa dönüştüğünü ve sonunda ağrısız, ortası siyah renkli yara hâline geldiğini belirtiyor. Yaradan alınan örneğin kültüründe üreyen kolonilerden yapılan Gram boyamada Gram pozitif, santral sporlu, uzun zincirler yapan basiller görülüyor. Bu tabloya yol açması en olası bakteri hangisidir?",
   "o": [
-   "Clostridium perfringens",
-   "Erysipelothrix rhusiopathiae",
    "Listeria monocytogenes",
-   "Corynebacterium diphtheriae",
-   "Bacillus anthracis"
+   "Clostridium perfringens",
+   "Bacillus anthracis",
+   "Erysipelothrix rhusiopathiae",
+   "Corynebacterium diphtheriae"
   ],
   "why": "Kültürde sporlu ve / kapsülsüzdür. /  Uçları düzgün köşeli çomak",
   "kod": "Kasap + ağrısız siyah yara + santral spor = **şarbon**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "E",
+  "a": "C",
   "x": {
-   "A": "Anaerop sporlu çomaktır, gazlı gangren yapar.",
-   "B": "Sporsuz çomaktır, eritemli deri lezyonu yapar.",
-   "C": "Sporsuzdur ve bu deri tablosunu yapmaz.",
-   "D": "Sporsuzdur, boğaz tablosu yapar."
+   "A": "Sporsuzdur ve bu deri tablosunu yapmaz.",
+   "B": "Anaerop sporlu çomaktır, gazlı gangren yapar.",
+   "D": "Sporsuz çomaktır, eritemli deri lezyonu yapar.",
+   "E": "Sporsuzdur, boğaz tablosu yapar."
   }
  },
  {
@@ -2463,13 +2463,13 @@
   "hl": "biyolojik savaşın en korkulan",
   "tag": "tus",
   "src": "2018 İlkbahar",
-  "stem": "Aşağıdakilerden hangisi yüksek düzeyde öldürücü ve halk sağlığı üzerinde ciddi etkileri olan Kategori A düzeyinde bir biyoterörizm ajanıdır?\n~",
+  "stem": "Aşağıdakilerden hangisi yüksek düzeyde öldürücü ve halk sağlığı üzerinde ciddi etkileri olan Kategori A düzeyinde bir biyoterörizm ajanıdır?",
   "o": [
-   "Coxiella burnetii",
-   "Bacillus anthracis",
    "Rickettsia prowazekii",
-   "Bacillus cereus",
-   "Bacillus subtilis"
+   "Bacillus anthracis",
+   "Coxiella burnetii",
+   "Bacillus subtilis",
+   "Bacillus cereus"
   ],
   "why": "Şarbon hastalığı etkeni olan bu tür biyolojik savaşın en korkulan / etkenlerinden birisidir.",
   "kod": "Kategori A biyoterör = **B. anthracis**.",
@@ -2477,10 +2477,10 @@
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
   "a": "B",
   "x": {
-   "A": "Slaytta Kategori A ajanı olarak şarbon verilir.",
-   "C": "Kategori A şarbon basili olarak verilir.",
-   "D": "Besin zehirlenmesi etkenidir, biyoterör ajanı olarak verilmez.",
-   "E": "Çok nadir enfeksiyon yapar, biyoterör ajanı değildir."
+   "A": "Kategori A şarbon basili olarak verilir.",
+   "C": "Slaytta Kategori A ajanı olarak şarbon verilir.",
+   "D": "Çok nadir enfeksiyon yapar, biyoterör ajanı değildir.",
+   "E": "Besin zehirlenmesi etkenidir, biyoterör ajanı olarak verilmez."
   }
  },
  {
@@ -2490,24 +2490,24 @@
   "hl": "Pirinçli gıdalarla oluşan gıda zehirlenmelerinde",
   "tag": "tus",
   "src": "2005 İlkbahar",
-  "stem": "Çin lokantasında yenen pirinçli bir yemeği takiben 1-6 saatte ortaya çıkan bulantı, kusma ve abdominal kramp ile seyreden besin zehirlenmesi tablosundan sorumlu mikroorganizma hangisidir?\n~",
+  "stem": "Çin lokantasında yenen pirinçli bir yemeği takiben 1-6 saatte ortaya çıkan bulantı, kusma ve abdominal kramp ile seyreden besin zehirlenmesi tablosundan sorumlu mikroorganizma hangisidir?",
   "o": [
-   "Campylobacter jejuni",
-   "Clostridium botulinum",
    "Clostridium perfringens",
+   "Clostridium botulinum",
    "Bacillus cereus",
-   "Vibrio parahaemolyticus"
+   "Vibrio parahaemolyticus",
+   "Campylobacter jejuni"
   ],
   "why": "Isıya dirençli toksin (HSET): Kuluçka süresi 1-2 s., KUSMA gelişir. / Pirinçli gıdalarla oluşan gıda zehirlenmelerinde etkilidir.",
   "kod": "Pirinç + erken kusma = **B. cereus (HSET)**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "D",
+  "a": "C",
   "x": {
-   "A": "Kanlı ishalle seyreden tablo yapar.",
+   "A": "Daha uzun kuluçkayla ishal yapar.",
    "B": "Felçle seyreden tablo yapar.",
-   "C": "Daha uzun kuluçkayla ishal yapar.",
-   "E": "Deniz ürünleriyle ilişkili ishal etkenidir."
+   "D": "Deniz ürünleriyle ilişkili ishal etkenidir.",
+   "E": "Kanlı ishalle seyreden tablo yapar."
   }
  },
  {
@@ -2519,22 +2519,22 @@
   "src": "2024-25 Kurul 1, S40",
   "stem": "Uzak Doğu lokantasında yenen pirinçli bir yemeği takiben 1-6 saatte ortaya çıkan bulantı, kusma ve abdominal krampla seyreden enfeksiyonda olası mikroorganizma ve toksini hangisidir?",
   "o": [
-   "Bacillus cereus — ısıya duyarlı toksin",
-   "Listeria monocytogenes — listeriolizin O",
    "Bacillus cereus — ısıya dirençli toksin",
-   "Bacillus anthracis — ödem toksini",
-   "Corynebacterium diphtheriae — ekzotoksin A"
+   "Corynebacterium diphtheriae — ekzotoksin A",
+   "Listeria monocytogenes — listeriolizin O",
+   "Bacillus cereus — ısıya duyarlı toksin",
+   "Bacillus anthracis — ödem toksini"
   ],
   "why": "Isıya dirençli toksin (HSET): Kuluçka süresi 1-2 s., KUSMA gelişir.",
   "kod": "Kusma erken (1-2 s) → **ısıya dirençli** toksin.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "C",
+  "a": "A",
   "x": {
-   "A": "Isıya duyarlı toksin 6-9 saatte ishal yapar.",
-   "B": "Gebelerde ve yenidoğanda tablo yapar.",
-   "D": "Şarbon toksini besin zehirlenmesi yapmaz.",
-   "E": "Difteri toksini boğaz tablosu yapar."
+   "B": "Difteri toksini boğaz tablosu yapar.",
+   "C": "Gebelerde ve yenidoğanda tablo yapar.",
+   "D": "Isıya duyarlı toksin 6-9 saatte ishal yapar.",
+   "E": "Şarbon toksini besin zehirlenmesi yapmaz."
   }
  },
  {
@@ -2544,24 +2544,24 @@
   "hl": "ortak özelliği SPOR oluşturma",
   "tag": "fakulte",
   "src": "2023-24 Kurul 1, S71",
-  "stem": "Bacillus ve Corynebacterium cinsleri arasındaki morfolojik ve fizyolojik açıdan en büyük fark hangisidir?\n~",
+  "stem": "Bacillus ve Corynebacterium cinsleri arasındaki morfolojik ve fizyolojik açıdan en büyük fark hangisidir?",
   "o": [
-   "Spor oluşumu",
-   "Toksin üretimi",
-   "Oksijen ihtiyacı",
    "Gram boyama görüntüsü",
-   "Mikroskoptaki morfolojik görünüm"
+   "Spor oluşumu",
+   "Oksijen ihtiyacı",
+   "Mikroskoptaki morfolojik görünüm",
+   "Toksin üretimi"
   ],
   "why": "Bu farklı ailenin ortak özelliği SPOR oluşturma yeteneğidir.",
   "kod": "Bacillus **sporlu**, Corynebacterium sporsuz.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "A",
+  "a": "B",
   "x": {
-   "B": "Her iki cinste de toksin üreten türler vardır.",
+   "A": "İkisi de Gram pozitif boyanır.",
    "C": "İkisi de aerop koşullarda ürer.",
-   "D": "İkisi de Gram pozitif boyanır.",
-   "E": "İkisi de çomak biçimindedir."
+   "D": "İkisi de çomak biçimindedir.",
+   "E": "Her iki cinste de toksin üreten türler vardır."
   }
  },
  {
@@ -2575,20 +2575,20 @@
   "o": [
    "Bacillus subtilis",
    "Staphylococcus aureus",
-   "Bacillus cereus",
+   "Bacillus anthracis",
    "Clostridium botulinum",
-   "Bacillus anthracis"
+   "Bacillus cereus"
   ],
   "why": "Gastroenteritlerde ısıya duyarlı (HLET) ve ısıya dirençli (HSET) iki / enterotoksine sahip.",
   "kod": "İki enterotoksin + pirinç = **B. cereus**.",
   "bolum": "Çıkmış sorular",
   "akilda": "Çıkmışlarda sık|Malign püstül = şarbon · Metilen mavisinde pembe kapsül = anthracis · Pirinç + kusma = B. cereus · Kategori A biyoterör ajanı",
-  "a": "C",
+  "a": "E",
   "x": {
    "A": "Sütte kazeini parçalar, iki enterotoksini yoktur.",
    "B": "Enterotoksini vardır ama pirinçle anılmaz.",
-   "D": "Nörotoksinle felç tablosu yapar.",
-   "E": "Besin zehirlenmesi değil şarbon tablosu yapar."
+   "C": "Besin zehirlenmesi değil şarbon tablosu yapar.",
+   "D": "Nörotoksinle felç tablosu yapar."
   }
  }
 ]
