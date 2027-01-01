@@ -1,5 +1,5 @@
 """Uygulamadaki kurul, ders ve konu sırası. Spotu olmayan konu uygulamada görünmez."""
-ANATOMI, FHE, BIYOKIMYA, MIKRO = "#7744ec", "#009f1f", "#ff5b00", "#c311b6"
+ANATOMI, FHE, BIYOKIMYA, MIKRO, PANEL = "#7744ec", "#009f1f", "#ff5b00", "#c311b6", "#00829b"
 
 KURULLAR = [
     {"id": "k1", "ad": "1. Kurul", "alt": "Dolaşım sistemi ve mikrobiyoloji", "renk": "#7700c6", "dersler": [
@@ -69,7 +69,9 @@ KURULLAR = [
             ("mb_chlamydia", "Chlamydia ve Mycoplasma"),
             ("mb_rickettsia", "Rickettsia ve Nocardia"),
             ("mb_borrelia", "Borrelia ve Leptospira"),
-            ("mb_lab", "Gram Negatif Bakterilerde Laboratuvar Tanısı")]}]},
+            ("mb_lab", "Gram Negatif Bakterilerde Laboratuvar Tanısı")]},
+        {"id": "k3-pn", "ad": "Panel", "renk": PANEL, "konular": [
+            ("pn_obezite", "Erişkin Obezitesi")]}]},
 ]
 
 # Slayt metni farklı adlı dosyada duran konular (denetim için)
